@@ -28,8 +28,10 @@ def un(blocs, vrai, lg, segfn):
 
 def main():
     S = X.sources(); res = json.load(open(SORTIE)) if os.path.exists(SORTIE) else {}
-    clairs = dict(latin=normaliser(open(os.path.join(T, "dl/lat/columella_columella.rr12.txt"), encoding="utf-8", errors="ignore").read())[1500:],
-                  italien=normaliser(open(os.path.join(X.RACINE, "voynich_phase2/data/dante.txt"), encoding="utf-8").read())[-160000:])
+    # Textes clairs absents des modèles de langue : Columelle 12 puis Pline 16 ; derniers 120 000 signes de Dante.
+    clairs = dict(latin=normaliser(open(os.path.join(T, "dl/lat/columella_columella.rr12.txt"), encoding="utf-8", errors="ignore").read())[1500:]
+                        + normaliser(open(os.path.join(X.RACINE, "voynich_20261028/controls/input/nathist_book16.txt"), encoding="utf-8").read()),
+                  italien=normaliser(open(os.path.join(X.RACINE, "voynich_phase2/data/dante.txt"), encoding="utf-8").read())[-120000:])
     def sauver(k, o):
         res[k] = o; json.dump(res, open(SORTIE, "w"), ensure_ascii=False, indent=1)
         print(k, {a: b for a, b in o.items() if a != "extrait"}, flush=True)
