@@ -2,7 +2,7 @@
 
 ## État au 8 décembre 2026
 
-Les clés selon la position (phase 18) ont été testées. Le signal obtenu en finale se retrouve dans des textes produits sans message (phase 19). Les phases 20 à 51 et les 68 études thématiques n'ont validé aucune lecture ; voir le [bilan](BILAN.md) et les [découvertes](../DECOUVERTES.md).
+Les clés selon la position (phase 18) ont été testées. Le signal obtenu en finale se retrouve dans des textes produits sans message (phase 19). Les phases 20 à 51 et les 69 études thématiques n'ont validé aucune lecture ; voir le [bilan](BILAN.md) et les [découvertes](../DECOUVERTES.md).
 
 ## Dernier test : un mot pour une ou deux lettres
 
@@ -13,6 +13,10 @@ Suites directes, par ordre d'utilité :
 - Refaire le test en italien et dans d'autres langues avec un modèle de lettres construit sur plusieurs auteurs. Vérifier d'abord, sur le témoin apparié, que le test a de la puissance.
 - Essayer d'autres découpages des mots (trois morceaux, découpage par familles de signes), chacun avec son témoin apparié.
 - Tester la famille opposée, où un mot renvoie à une entrée de répertoire. Elle ne se résout pas par le texte seul : il faut un passage dont le contenu est connu par ailleurs.
+
+## Mots et dessins
+
+L'étude [mots et couleurs](../research/2026-12-09-mots-et-couleurs/RAPPORT.md) ne trouve aucun mot attaché au bleu ou au rouge des plantes. Suites possibles avec la même méthode : tester les débuts et fins de mots plutôt que les mots entiers ; mesurer d'autres traits par pixels (part de vert, taille du dessin) ; appliquer le test aux étiquettes des sections pharmaceutique et astronomique.
 
 ## Autres pistes non épuisées
 

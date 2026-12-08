@@ -1,0 +1,44 @@
+{
+ "transcription": "ZL",
+ "pages": 119,
+ "bifeuillets": 33,
+ "mots": 3121,
+ "tailles_bifeuillets": {
+  "3": 1,
+  "4": 27,
+  "2": 3,
+  "1": 2
+ },
+ "bleu": {
+  "gain_bits": -1.4856,
+  "p_cahier_langue": 0.2419,
+  "hasard_moyen_cahier_langue": -1.7026,
+  "p_bifeuillet": 0.4053,
+  "hasard_moyen_bifeuillet": -1.5379,
+  "pages_avec_trait": 53,
+  "puissance": {
+   "0.6/0.1": 0.25,
+   "0.4/0.1": 0.0,
+   "0.3/0.05": 0.0
+  }
+ },
+ "rouge": {
+  "gain_bits": -1.1931,
+  "p_cahier_langue": 0.1764,
+  "hasard_moyen_cahier_langue": -1.4527,
+  "p_bifeuillet": 0.4518,
+  "hasard_moyen_bifeuillet": -1.2245,
+  "pages_avec_trait": 42,
+  "puissance": {
+   "0.6/0.1": 0.525,
+   "0.4/0.1": 0.075,
+   "0.3/0.05": 0.05
+  }
+ },
+ "controle_langue_currier": {
+  "gain_bits": 0.6712,
+  "p_toutes_pages": 0.002,
+  "hasard_moyen_toutes_pages": -1.4257,
+  "pages_B": 27
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "transcription": "IT",
+ "pages": 119,
+ "bifeuillets": 33,
+ "mots": 3168,
+ "tailles_bifeuillets": {
+  "3": 1,
+  "4": 27,
+  "2": 3,
+  "1": 2
+ },
+ "bleu": {
+  "gain_bits": -1.6143,
+  "p_cahier_langue": 0.4108,
+  "hasard_moyen_cahier_langue": -1.6776,
+  "p_bifeuillet": 0.7321,
+  "hasard_moyen_bifeuillet": -1.463,
+  "pages_avec_trait": 53
+ },
+ "rouge": {
+  "gain_bits": -1.3135,
+  "p_cahier_langue": 0.2819,
+  "hasard_moyen_cahier_langue": -1.486,
+  "p_bifeuillet": 0.5332,
+  "hasard_moyen_bifeuillet": -1.2972,
+  "pages_avec_trait": 42
+ },
+ "controle_langue_currier": {
+  "gain_bits": 0.6742,
+  "p_toutes_pages": 0.002,
+  "hasard_moyen_toutes_pages": -1.4414,
+  "pages_B": 27
+ }
+}
