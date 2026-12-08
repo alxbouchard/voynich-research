@@ -27,3 +27,19 @@ Unité fictive portée par une part p1 des étiquettes de la sorte la moins nomb
 - Une seule transcription : Takahashi n'a pas les commentaires d'anneau. La vérification se limite à traiter les espaces incertains comme joints.
 - L'anneau intérieur offre moins de place : une différence de longueur peut venir de la mise en page.
 - Le projet a déjà étudié la position de `oteos` sur ces anneaux ; ces pages ne sont pas neuves pour lui.
+
+## Addendum : test B, figure vêtue contre figure nue
+
+Rédigé et commité après le test A et après examen des images, avant tout relevé systématique et tout calcul sur les étiquettes de ce test.
+
+**Pages.** Les cinq diagrammes où des figures vêtues et nues se côtoient : Poissons (f70v2), Bélier sombre (f70v1), Bélier clair (f71r), Taureau clair (f71v), Taureau sombre (f72r1). 89 figures étiquetées.
+
+**Relevé.** Deux lecteurs IA séparés reçoivent uniquement des vues des diagrammes (ensemble et quatre quarts agrandis). Ils ne reçoivent ni transcription ni étiquette, et ne connaissent pas l'hypothèse. Pour chaque anneau, ils listent les figures dans le sens horaire avec leur position d'horloge et notent **vêtue** (un vêtement couvre le torse) ou **nue**, ou incertain. Une coiffe seule ne compte pas comme vêtement.
+
+**Appariement.** Dans chaque anneau, les figures relevées et les étiquettes de ZL sont rangées par position d'horloge et appariées dans l'ordre. Un anneau dont le nombre de figures relevées diffère du nombre d'étiquettes est écarté pour ce lecteur.
+
+**Données retenues.** Seules les figures sur lesquelles les deux lecteurs s'accordent. Le taux d'accord est rapporté.
+
+**Mesure et décision.** Comme le test A : redistribution à l'intérieur de chaque page, seuil 0,025. Avec moins de 90 étiquettes, la puissance attendue est faible ; elle est mesurée par la même simulation.
+
+**Limites.** Les lecteurs sont des IA du même modèle, pas des experts indépendants. L'appariement par ordre d'horloge peut décaler une étiquette vers la figure voisine.
