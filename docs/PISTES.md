@@ -1,8 +1,12 @@
 # Pistes ouvertes et critères de progrès
 
-## Prochain test : clé selon la position
+## État au 8 décembre 2026
 
-La phase 10 changeait de table après un mot finissant par EVA `y`. La phase 18 proposée doit tester séparément une table pour l'initiale d'un mot et une table pour sa finale. Le [projet de protocole](../voynich_phase18/PROTOCOL_DRAFT.md) n'est pas encore exécuté.
+Les clés selon la position (phase 18) ont été testées. Le signal obtenu en finale se retrouve dans des textes produits sans message (phase 19). Les phases 20 à 51 et les 67 études thématiques n'ont validé aucune lecture ; voir le [bilan](BILAN.md) et les [découvertes](../DECOUVERTES.md).
+
+## Prochain test : message ou générateur, à budget égal
+
+Comparer sous un même protocole le manuscrit, des chiffres porteurs de sens et des générateurs sans message, avec des mesures qu'une clé ne peut pas améliorer. Étude : [message ou générateur](../research/2026-12-08-message-ou-generateur/RAPPORT.md).
 
 ## Autres pistes non épuisées
 

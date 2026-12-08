@@ -21,7 +21,41 @@ Les rapports sont conservés intégralement. Les extractions texte facilitent la
 | 15 | [PDF](../voynich_phase15/output/Voynich_phase15_variantes_et_prediction.pdf) | [Lire](phases/15_rapport_integral.txt) | [Notice](../voynich_phase15/README.txt) · [Dossier](../voynich_phase15/) · [Protocole](../voynich_phase15/PROTOCOL.json) · [Résultats](../voynich_phase15/results) |
 | 16 | [PDF](../voynich_phase16/output/Voynich_phase16_points_appui_historiques.pdf) | [Lire](phases/16_rapport_integral.txt) | [Notice](../voynich_phase16/README.txt) · [Dossier](../voynich_phase16/) · [Protocole](../voynich_phase16/PROTOCOL.json) · [Résultats](../voynich_phase16/results) |
 | 17 | [PDF](../voynich_phase17/output/Voynich_phase17_spectral_et_cryptanalyse.pdf) | [Lire](phases/17_rapport_integral.txt) | [Notice](../voynich_phase17/README.txt) · [Dossier](../voynich_phase17/) · [Protocole](../voynich_phase17/PROTOCOL.json) · [Résultats](../voynich_phase17/results) |
+| 18 | — | [RAPPORT.md](../voynich_phase18/RAPPORT.md) | [Dossier](../voynich_phase18/) · [Protocole](../voynich_phase18/PROTOCOL.json) · [Résultats](../voynich_phase18/results) |
+| 19 | — | [RAPPORT.md](../voynich_phase19/RAPPORT.md) | [Dossier](../voynich_phase19/) · [Protocole](../voynich_phase19/PROTOCOL.json) · [Résultats](../voynich_phase19/results) |
+| 20 | — | [RAPPORT.md](../voynich_phase20/RAPPORT.md) | [Dossier](../voynich_phase20/) · [Résultats](../voynich_phase20/results) |
+| 21 | — | [RAPPORT.md](../voynich_phase21/RAPPORT.md) | [Dossier](../voynich_phase21/) · [Protocole](../voynich_phase21/PROTOCOL.json) · [Résultats](../voynich_phase21/results) |
+| 22 | — | [RAPPORT.md](../voynich_phase22/RAPPORT.md) | [Dossier](../voynich_phase22/) · [Protocole](../voynich_phase22/PROTOCOL.json) · [Résultats](../voynich_phase22/results) |
+| 23 | — | [RAPPORT.md](../voynich_phase23/RAPPORT.md) | [Dossier](../voynich_phase23/) · [Protocole](../voynich_phase23/PROTOCOL.json) · [Résultats](../voynich_phase23/results) |
+| 24 | — | [RAPPORT.md](../voynich_phase24/RAPPORT.md) | [Dossier](../voynich_phase24/) · [Protocole](../voynich_phase24/PROTOCOL.json) · [Résultats](../voynich_phase24/results) |
+| 25 | — | [RAPPORT.md](../voynich_phase25/RAPPORT.md) | [Dossier](../voynich_phase25/) · [Protocole](../voynich_phase25/PROTOCOL.json) · [Résultats](../voynich_phase25/results) |
+| 26 | — | [RAPPORT.md](../voynich_phase26/RAPPORT.md) | [Dossier](../voynich_phase26/) · [Protocole](../voynich_phase26/PROTOCOL.json) · [Résultats](../voynich_phase26/results) |
+| 27 | — | [RAPPORT.md](../voynich_phase27/RAPPORT.md) | [Dossier](../voynich_phase27/) · [Protocole](../voynich_phase27/PROTOCOL.json) · [Résultats](../voynich_phase27/results) |
+| 28 | — | [RAPPORT.md](../voynich_phase28/RAPPORT.md) | [Dossier](../voynich_phase28/) · [Protocole](../voynich_phase28/PROTOCOL.json) · [Résultats](../voynich_phase28/results) |
+| 29 | — | [RAPPORT.md](../voynich_phase29/RAPPORT.md) | [Dossier](../voynich_phase29/) · [Protocole](../voynich_phase29/PROTOCOL.json) · [Résultats](../voynich_phase29/results) |
+| 30 | — | [RAPPORT.md](../voynich_phase30/RAPPORT.md) | [Dossier](../voynich_phase30/) · [Protocole](../voynich_phase30/PROTOCOL.json) · [Résultats](../voynich_phase30/results) |
+| 31 | — | [RAPPORT.md](../voynich_phase31/RAPPORT.md) | [Dossier](../voynich_phase31/) · [Protocole](../voynich_phase31/PROTOCOL.json) · [Résultats](../voynich_phase31/results) |
+| 32 | — | [RAPPORT.md](../voynich_phase32/RAPPORT.md) | [Dossier](../voynich_phase32/) · [Protocole](../voynich_phase32/PROTOCOL.json) · [Résultats](../voynich_phase32/results) |
+| 33 | — | [RAPPORT.md](../voynich_phase33/RAPPORT.md) | [Dossier](../voynich_phase33/) · [Protocole](../voynich_phase33/PROTOCOL.json) · [Résultats](../voynich_phase33/results) |
+| 34 | — | [RAPPORT.md](../voynich_phase34/RAPPORT.md) | [Dossier](../voynich_phase34/) · [Protocole](../voynich_phase34/PROTOCOL.json) · [Résultats](../voynich_phase34/results) |
+| 35 | — | [RAPPORT.md](../voynich_phase35/RAPPORT.md) | [Dossier](../voynich_phase35/) · [Protocole](../voynich_phase35/PROTOCOL.json) · [Résultats](../voynich_phase35/results) |
+| 36 | — | [RAPPORT.md](../voynich_phase36/RAPPORT.md) | [Dossier](../voynich_phase36/) · [Protocole](../voynich_phase36/PROTOCOL.json) · [Résultats](../voynich_phase36/results) |
+| 37 | — | [RAPPORT.md](../voynich_phase37/RAPPORT.md) | [Dossier](../voynich_phase37/) · [Protocole](../voynich_phase37/PROTOCOL.json) · [Résultats](../voynich_phase37/results) · [Reproduction](../voynich_phase37/REPRODUCTION.md) |
+| 38 | — | [RAPPORT.md](../voynich_phase38/RAPPORT.md) | [Dossier](../voynich_phase38/) · [Protocole](../voynich_phase38/PROTOCOL.json) · [Résultats](../voynich_phase38/results) · [Reproduction](../voynich_phase38/REPRODUCTION.md) |
+| 39 | — | [RAPPORT.md](../voynich_phase39/RAPPORT.md) | [Dossier](../voynich_phase39/) · [Protocole](../voynich_phase39/PROTOCOL.json) · [Résultats](../voynich_phase39/results) · [Reproduction](../voynich_phase39/REPRODUCTION.md) |
+| 40 | — | [RAPPORT.md](../voynich_phase40/RAPPORT.md) | [Dossier](../voynich_phase40/) · [Protocole](../voynich_phase40/PROTOCOL.json) · [Résultats](../voynich_phase40/results) · [Reproduction](../voynich_phase40/REPRODUCTION.md) |
+| 41 | — | [RAPPORT.md](../voynich_phase41/RAPPORT.md) | [Dossier](../voynich_phase41/) · [Protocole](../voynich_phase41/PROTOCOL.json) · [Résultats](../voynich_phase41/results) · [Reproduction](../voynich_phase41/REPRODUCTION.md) |
+| 42 | — | [RAPPORT.md](../voynich_phase42/RAPPORT.md) | [Dossier](../voynich_phase42/) · [Protocole](../voynich_phase42/PROTOCOL.json) · [Résultats](../voynich_phase42/results) · [Reproduction](../voynich_phase42/REPRODUCTION.md) |
+| 43 | — | [RAPPORT.md](../voynich_phase43/RAPPORT.md) | [Dossier](../voynich_phase43/) · [Protocole](../voynich_phase43/PROTOCOL.json) · [Résultats](../voynich_phase43/results) · [Reproduction](../voynich_phase43/REPRODUCTION.md) |
+| 44 | — | [RAPPORT.md](../voynich_phase44/RAPPORT.md) | [Dossier](../voynich_phase44/) · [Protocole](../voynich_phase44/PROTOCOL.json) · [Résultats](../voynich_phase44/results) · [Reproduction](../voynich_phase44/REPRODUCTION.md) |
+| 45 | — | [RAPPORT.md](../voynich_phase45/RAPPORT.md) | [Dossier](../voynich_phase45/) · [Protocole](../voynich_phase45/PROTOCOL.json) · [Résultats](../voynich_phase45/results) · [Reproduction](../voynich_phase45/REPRODUCTION.md) |
+| 46 | — | [RAPPORT.md](../voynich_phase46/RAPPORT.md) | [Dossier](../voynich_phase46/) · [Protocole](../voynich_phase46/PROTOCOL.json) · [Résultats](../voynich_phase46/results) · [Reproduction](../voynich_phase46/REPRODUCTION.md) |
+| 47 | — | [RAPPORT.md](../voynich_phase47/RAPPORT.md) | [Dossier](../voynich_phase47/) · [Protocole](../voynich_phase47/PROTOCOL.json) · [Résultats](../voynich_phase47/results) · [Reproduction](../voynich_phase47/REPRODUCTION.md) |
+| 48 | — | [RAPPORT.md](../voynich_phase48/RAPPORT.md) | [Dossier](../voynich_phase48/) · [Protocole](../voynich_phase48/PROTOCOL.json) · [Résultats](../voynich_phase48/results) · [Reproduction](../voynich_phase48/REPRODUCTION.md) |
+| 49 | — | [RAPPORT.md](../voynich_phase49/RAPPORT.md) | [Dossier](../voynich_phase49/) · [Protocole](../voynich_phase49/PROTOCOL.json) · [Résultats](../voynich_phase49/results) · [Reproduction](../voynich_phase49/REPRODUCTION.md) |
+| 50 | — | [RAPPORT.md](../voynich_phase50/RAPPORT.md) | [Dossier](../voynich_phase50/) · [Reproduction](../voynich_phase50/REPRODUCTION.md) |
+| 51 | — | [RAPPORT.md](../voynich_phase51/RAPPORT.md) | [Dossier](../voynich_phase51/) · [Protocole](../voynich_phase51/PROTOCOL.json) · [Reproduction](../voynich_phase51/REPRODUCTION.md) |
 
-Phase 18 : [projet de protocole non exécuté](../voynich_phase18/PROTOCOL_DRAFT.md).
+Les phases 18 à 51 n'ont pas de PDF. Le [projet de protocole initial de la phase 18](../voynich_phase18/PROTOCOL_DRAFT.md) est conservé ; la phase a ensuite été exécutée. Campagne longue de la phase 51 : [bilan](../voynich_phase51_longbudget/fin_deux_essais/RAPPORT.md).
 
 Les fichiers `source_archive_phase` de l’inventaire indiquent la provenance exacte de chaque pièce. Les fichiers gzip sont restaurés avec `python3 tools/hydrate.py`.

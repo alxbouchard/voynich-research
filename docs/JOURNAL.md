@@ -17,7 +17,9 @@ Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe.
 | Phase 16 | Identifier comme antérieur le rapprochement f116v/f104r ; ne pas revendiquer une découverte nouvelle. |
 | Phase 17 | Déclarer postérieurs aux premiers résultats les diagnostics de mélange et l'extension vers `maria`. Régénérer les PNG dérivés tronqués à partir des données natives valides et vérifier les pixels. |
 | Consolidation Git | Vérifier les archives sources ; récupérer la phase 5 dans la dépendance de phase 6 ; compresser sans perte les gros textes ; inventorier les fichiers binaires omis. |
-| Phase 18 | Définir une nouvelle piste de clés selon la position dans le mot. Aucun ajustement exécuté à ce stade. |
+| Phase 18 | Définir puis exécuter la piste des clés selon la position dans le mot. |
+| Phases 19-51 | Voir le [bilan](BILAN.md) : contrôles sans message, calibrations de solveurs, audits de clés publiées. |
+| 8 décembre 2026 | Resynchroniser README, BILAN, PHASES et PISTES avec les phases 18 à 51. |
 
 ## Règle pour les prochaines contributions
 

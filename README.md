@@ -6,17 +6,17 @@
 
 **Documentation sur Google Drive : [ouvrir le dossier partagé](https://drive.google.com/drive/folders/1bHdug2Ng5kM1uNuCQiDq9LqFK9kDE2hm?usp=sharing).** Ce dossier a été fourni par Alex pour centraliser la documentation de recherche. Ses autorisations de partage sont gérées dans Google Drive.
 
-Ce dépôt réunit les 17 phases d'une étude exploratoire du manuscrit Voynich, Beinecke MS 408, menée avec l'assistance de ChatGPT/Codex. Il conserve les expériences réellement exécutées, leurs sources, les résultats négatifs, les corrections et les limites. Il ne constitue ni un article évalué par les pairs ni une expertise paléographique indépendante.
+Ce dépôt réunit les 51 phases et 67 études thématiques d'une étude exploratoire du manuscrit Voynich, Beinecke MS 408, menée avec l'assistance de ChatGPT/Codex. Il conserve les expériences réellement exécutées, leurs sources, les résultats négatifs, les corrections et les limites. Il ne constitue ni un article évalué par les pairs ni une expertise paléographique indépendante.
 
 ## Commencer
 
-- [Bilan des 17 phases](docs/BILAN.md) : question, résultat et limite de chaque étape.
+- [Bilan des 51 phases](docs/BILAN.md) : question, résultat et limite de chaque étape.
 - [Index détaillé des phases](docs/PHASES.md) : rapports PDF, texte intégral, protocoles, code et résultats.
 - [Reproduire les calculs](docs/REPRODUCTION.md) : installation, restauration des fichiers compressés et dépendances externes.
 - [Sources et ressources](docs/SOURCES.md) : transcriptions, images Yale, imagerie multispectrale et travaux étudiés.
 - [Journal et corrections](docs/JOURNAL.md) : évolution des hypothèses et traçabilité de cette migration.
 - [Pistes ouvertes](docs/PISTES.md) : tests possibles et critères de réussite.
-- [Phase 18, projet de protocole](voynich_phase18/PROTOCOL_DRAFT.md) : clés selon la position dans les mots. **Non exécutée.**
+- [Découvertes et études thématiques](DECOUVERTES.md) : les 67 études menées après les phases numérotées.
 
 ## Ce que nous avons établi
 
@@ -26,16 +26,16 @@ Les espaces incertains restent des variantes. Les rapprochements entre les marge
 
 ## Organisation
 
-Les dossiers historiques `voynich_20261028/` et `voynich_phase2/` à `voynich_phase17/` restent côte à côte pour préserver les chemins des scripts. Le dossier de phase 1 s'appelle `voynich_20261028` pour une raison historique. Chaque phase conserve ses propres conventions de filtrage, ses unités et ses critères ; les chiffres ne sont pas automatiquement comparables entre phases.
+Les dossiers historiques `voynich_20261028/` et `voynich_phase2/` à `voynich_phase51/` restent côte à côte pour préserver les chemins des scripts. Le dossier de phase 1 s'appelle `voynich_20261028` pour une raison historique. Chaque phase conserve ses propres conventions de filtrage, ses unités et ses critères ; les chiffres ne sont pas automatiquement comparables entre phases.
 
-Les gros fichiers textuels sont conservés sous forme gzip, sans perte, dans `artifacts/compressed/`. Leur chemin d'origine et leur SHA-256 figurent dans [l'inventaire](artifacts/file_index.json). Les images sources et les grandes matrices binaires sont référencées séparément. Les 17 rapports PDF et leur extraction textuelle sont inclus.
+Les gros fichiers textuels sont conservés sous forme gzip, sans perte, dans `artifacts/compressed/`. Leur chemin d'origine et leur SHA-256 figurent dans [l'inventaire](artifacts/file_index.json). Les images sources et les grandes matrices binaires sont référencées séparément. Les 17 rapports PDF des premières phases et leur extraction textuelle sont inclus ; les phases 18 à 51 et les études thématiques ont un `RAPPORT.md` dans leur dossier.
 
 ```bash
 python3 tools/verify_snapshot.py
 python3 tools/hydrate.py
 ```
 
-La première commande vérifie l'intégrité de cette édition. Elle ne réexécute pas les 17 expériences. Consulter ensuite les instructions de la phase concernée.
+La première commande vérifie l'intégrité de cette édition. Elle ne réexécute aucune expérience et ne couvre que l'édition consolidée des phases 1 à 17. Consulter ensuite les instructions de la phase concernée.
 
 ## Lire les résultats correctement
 
@@ -50,4 +50,4 @@ La première commande vérifie l'intégrité de cette édition. Elle ne réexéc
 
 Les textes, codes et images tiers conservent leurs droits et crédits d'origine. Aucune licence globale n'est attribuée aux transcriptions ou aux travaux d'autres auteurs. Voir [NOTICE](NOTICE.md). Aucun service automatique, entraînement distant ou publication publique n'est activé par ce dépôt.
 
-Date de cette édition : 30 octobre 2026 UTC. Les dates internes des rapports sont conservées telles quelles, avec leurs conventions UTC ou Montréal.
+Date de l'édition consolidée des phases 1 à 17 : 30 octobre 2026 UTC. Documentation resynchronisée avec les phases 18 à 51 le 8 décembre 2026. Les dates internes des rapports sont conservées telles quelles, avec leurs conventions UTC ou Montréal.
