@@ -16,7 +16,7 @@ Suites directes, par ordre d'utilité :
 
 ## Mots et dessins
 
-L'étude [mots et couleurs](../research/2026-12-09-mots-et-couleurs/RAPPORT.md) ne trouve aucun mot attaché au bleu ou au rouge des plantes. Suites possibles avec la même méthode : tester les débuts et fins de mots plutôt que les mots entiers ; mesurer d'autres traits par pixels (part de vert, taille du dessin) ; appliquer le test aux étiquettes des sections pharmaceutique et astronomique.
+L'étude [mots et couleurs](../research/2026-12-09-mots-et-couleurs/RAPPORT.md) ne trouve aucun mot, début ou fin de mot attaché au bleu ou au rouge des plantes. Suites possibles avec la même méthode : mesurer d'autres traits par pixels (part de vert, taille du dessin) ; appliquer le test aux étiquettes des sections pharmaceutique et astronomique.
 
 ## Autres pistes non épuisées
 
