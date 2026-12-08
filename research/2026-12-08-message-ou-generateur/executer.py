@@ -15,7 +15,7 @@ import calibrer as C
 T = sys.argv[1]; SORTIE = sys.argv[2] if len(sys.argv) > 2 else ""; CHOIX = set(sys.argv[3:])
 SOLVEUR = os.path.join(T, "solveur")
 SEUIL = int(os.environ.get("SEUIL", "1"))
-LM = dict(latin=os.path.join(T, "latin.bin"), italien=os.path.join(T, "italien.bin"))
+LM = dict(latin=os.path.join(T, "latin.bin"), italien=os.path.join(T, os.environ.get("LM_ITALIEN", "italien.bin")))
 
 
 def blocs_lignes(lignes, taille=10):

@@ -58,6 +58,10 @@ Pour **B en latin**, le témoin est lu : le test peut donc voir un message de ce
 
 Les trois autres lignes étaient déclarées non concluantes avant calcul, parce que le témoin lui-même n'y est pas lu. Pour B en italien, le gain du Voynich (0,47 à 0,51) est du même ordre que celui du témoin non lu (0,74) : cette ligne ne permet ni d'écarter ni de retenir quoi que ce soit. Le modèle italien repose sur un seul auteur et 0,7 million de lettres ; c'est la faiblesse la plus simple à corriger.
 
+### Complément : modèle italien élargi
+
+Le modèle italien a été reconstruit sur 9,5 millions de lettres et six auteurs (Dante, Arioste, Manzoni, Capponi, Cantù, et quatre romans et recueils du XIXe siècle ; [sources](SOURCES_ITALIEN.json)). Avec lui, le témoin apparié des pages B n'est toujours pas lu : 26,5 % de mots exacts parmi les mots lus, gain d'ordre 0,75 ; pages A : 14,5 % ([détail](TEMOIN_APPARIE_ITALIEN2.json)). Le test n'ayant pas de puissance démontrée en italien, il n'a pas été lancé sur le Voynich avec ce modèle. **L'italien reste non concluant.** Les textes ajoutés sont surtout du XIXe siècle, alors que le témoin chiffré est de Dante ; cet écart peut expliquer une part de l'échec.
+
 Avec le même seuil, le générateur de Timm donne un gain de −0,04 en latin et 0,07 en italien.
 
 ## Trois mesures qu'aucune clé ne peut améliorer

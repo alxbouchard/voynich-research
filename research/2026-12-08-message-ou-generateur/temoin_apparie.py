@@ -61,7 +61,7 @@ def main():
         latin=normaliser(open(os.path.join(T, "dl/lat/columella_columella.rr12.txt"), encoding="utf-8", errors="ignore").read())[1500:],
         italien=normaliser(open(os.path.join(X.RACINE, "voynich_phase2/data/dante.txt"), encoding="utf-8").read())[-120000:])
     for sec in ("voynich_ZL_A", "voynich_ZL_B"):
-        for lg in ("latin", "italien"):
+        for lg in os.environ.get("LANGUES", "latin,italien").split(","):
             uni = np.fromfile(X.LM[lg], dtype=np.float32, count=len(LETTRES))
             blocs, vrai = fabriquer(S[sec][0], clairs[lg], uni, 20261208)
             for etiq, bb in (("reel", blocs), ("melange1", X.melanger(blocs, 1))):
