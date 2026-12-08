@@ -2,7 +2,7 @@
 
 ## État au 8 décembre 2026
 
-Les clés selon la position (phase 18) ont été testées. Le signal obtenu en finale se retrouve dans des textes produits sans message (phase 19). Les phases 20 à 51 et les 69 études thématiques n'ont validé aucune lecture ; voir le [bilan](BILAN.md) et les [découvertes](../DECOUVERTES.md).
+Les clés selon la position (phase 18) ont été testées. Le signal obtenu en finale se retrouve dans des textes produits sans message (phase 19). Les phases 20 à 51 et les 70 études thématiques n'ont validé aucune lecture ; voir le [bilan](BILAN.md) et les [découvertes](../DECOUVERTES.md).
 
 ## Dernier test : un mot pour une ou deux lettres
 
@@ -16,7 +16,9 @@ Suites directes, par ordre d'utilité :
 
 ## Mots et dessins
 
-L'étude [mots et couleurs](../research/2026-12-09-mots-et-couleurs/RAPPORT.md) ne trouve aucun mot, début ou fin de mot attaché au bleu ou au rouge des plantes. Suites possibles avec la même méthode : mesurer d'autres traits par pixels (part de vert, taille du dessin) ; appliquer le test aux étiquettes des sections pharmaceutique et astronomique.
+L'étude [mots et couleurs](../research/2026-12-09-mots-et-couleurs/RAPPORT.md) ne trouve aucun mot, début ou fin de mot attaché au bleu ou au rouge des plantes. Suites possibles avec la même méthode : mesurer d'autres traits par pixels (part de vert, taille du dessin).
+
+L'étude [étiquettes et objets](../research/2026-12-10-etiquettes-et-objets/RAPPORT.md) ne trouve aucun lien au seuil fixé entre la forme d'une étiquette et l'objet voisin. Piste à vérifier sur une attribution indépendante des objets : l'absence de la fin `r` sur les étiquettes de récipients. Les étiquettes du zodiaque demandent d'abord de relever la position et la nature de chaque objet.
 
 ## Autres pistes non épuisées
 
