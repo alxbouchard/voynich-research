@@ -122,7 +122,8 @@ def lancer(blocs, lm, mode, grp, fl, vraie=None):
     j = resoudre(lm, tr, te, mode, grp)
     o = dict(test_bits=j["test_bits"], train_bits=j["train_bits"], symboles=j["symboles"], signes_recherche=j["N"])
     occ = collections.Counter(x for x in tr if x >= 0); nopt = A + (len(grp) if mode == "abrev" else 0)
-    val = {s: ("" if j["cle"][i] >= nopt else valeur(j["cle"][i], grp)) for s, i in ids.items()}
+    # Un signe absent des signes de recherche n'a pas de valeur : le solveur le traite comme une coupure.
+    val = {s: ("" if j["cle"][i] >= nopt else valeur(j["cle"][i], grp)) for s, i in ids.items() if i < len(j["cle"])}
     o["part_nulle"] = round(sum(occ[ids[s]] for s in val if val[s] == "") / sum(occ.values()), 3)
     o["part_abregee"] = round(sum(occ[ids[s]] for s in val if len(val[s]) == 2) / sum(occ.values()), 3)
     if vraie is not None:
