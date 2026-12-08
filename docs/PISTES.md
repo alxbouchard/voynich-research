@@ -2,7 +2,7 @@
 
 ## État au 8 décembre 2026
 
-Les clés selon la position (phase 18) ont été testées. Le signal obtenu en finale se retrouve dans des textes produits sans message (phase 19). Les phases 20 à 51 et les 72 études thématiques n'ont validé aucune lecture ; voir le [bilan](BILAN.md) et les [découvertes](../DECOUVERTES.md).
+Les clés selon la position (phase 18) ont été testées. Le signal obtenu en finale se retrouve dans des textes produits sans message (phase 19). Les phases 20 à 51 et les 73 études thématiques n'ont validé aucune lecture ; voir le [bilan](BILAN.md) et les [découvertes](../DECOUVERTES.md).
 
 ## Dernier test : un mot pour une ou deux lettres
 
@@ -11,7 +11,8 @@ L'étude [message ou générateur](../research/2026-12-08-message-ou-generateur/
 Suites directes, par ordre d'utilité :
 
 - Refaire le test en italien et dans d'autres langues avec un modèle de lettres construit sur plusieurs auteurs. Vérifier d'abord, sur le témoin apparié, que le test a de la puissance.
-- Essayer d'autres découpages des mots (trois morceaux, découpage par familles de signes), chacun avec son témoin apparié.
+- Autres découpages : [fait le 13 décembre](../research/2026-12-13-autres-decoupages/RAPPORT.md). Les signes composés sont écartés avec un test puissant ; le mot entier et les trois morceaux restent sans puissance.
+- Ajouter au modèle des signes nuls ou des abréviations, avec témoin apparié.
 - Tester la famille opposée, où un mot renvoie à une entrée de répertoire. Elle ne se résout pas par le texte seul : il faut un passage dont le contenu est connu par ailleurs.
 
 ## Mots et dessins
