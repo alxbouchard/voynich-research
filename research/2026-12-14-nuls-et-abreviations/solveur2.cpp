@@ -40,12 +40,15 @@ int main(int argc,char**argv){
   vector<int> ord(ns); for(int s=0;s<ns;s++) ord[s]=s;
   vector<double> sc(NOPT); double cnt[A]; long nt;
   for(int it=0;it<sweeps;it++){
-    double T= sweeps>1? T0*pow(T1/T0,(double)it/(sweeps-1)) : T1; if(it>=sweeps-2) T=1e-9;
+    int demi=sweeps/2; int ph= nul? it%demi : it; int np= nul? demi : sweeps;   // avec nuls : deux recuits successifs
+    double T= np>1? T0*pow(T1/T0,(double)ph/(np-1)) : T1; if(nul && it>=demi) T=min(T, 40.0*pow(T1/40.0,(double)ph/(np-1))); if(ph>=np-2) T=1e-9;
     shuffle(ord.begin(),ord.end(),rng);
     for(int s:ord){ double mx=-1e300;
-      for(int o=0;o<NOPT;o++){ key[s]=o; double v=note(c,key,cnt,nt); sc[o]=v-lambda*pen(cnt); mx=max(mx,sc[o]); }
-      double z=0; for(int o=0;o<NOPT;o++){ sc[o]=exp((sc[o]-mx)/T); z+=sc[o]; }
-      double r=U(rng)*z; int o=0; for(;o<NOPT-1;o++){ r-=sc[o]; if(r<=0) break; }
+      // Les nuls ne sont permis qu'en seconde moitié : sinon « tout est nul » piège la recherche dès le départ.
+      int nopt = (nul && it < sweeps/2) ? NOPT-1 : NOPT;
+      for(int o=0;o<nopt;o++){ key[s]=o; double v=note(c,key,cnt,nt); sc[o]=v-lambda*pen(cnt); mx=max(mx,sc[o]); }
+      double z=0; for(int o=0;o<nopt;o++){ sc[o]=exp((sc[o]-mx)/T); z+=sc[o]; }
+      double r=U(rng)*z; int o=0; for(;o<nopt-1;o++){ r-=sc[o]; if(r<=0) break; }
       key[s]=o; }
   }
   long n1,n2; double a=note(c,key,cnt,n1); double obj=a-lambda*pen(cnt); double b=note(te,key,cnt,n2);
