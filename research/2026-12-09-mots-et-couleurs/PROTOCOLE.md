@@ -42,3 +42,11 @@ Deux façons de redistribuer le trait entre pages, 2 000 tirages chacune :
 - La couleur peut avoir été posée par une autre main que celle du texte, plus tard.
 - Un texte peut décrire une plante sans nommer sa couleur.
 - Un lien positif montrerait une dépendance entre mots et dessin, pas le sens des mots.
+
+## Addendum, après le premier résultat sur le bleu
+
+Le classifieur global a peu de puissance : un mot fictif présent sur 60 % des pages bleues et 10 % des autres n'est détecté que 10 fois sur 40. Une seconde mesure est ajoutée, écrite après avoir vu ce résultat et avant tout calcul mot par mot.
+
+**Mesure mot par mot** (`lien_mot.py`). Pour chaque mot présent sur au moins 5 pages, test exact de Fisher unilatéral entre « le mot est sur la page » et « la page porte le trait ». La statistique est la plus petite probabilité obtenue parmi tous les mots. Elle est comparée à la même statistique après redistribution du trait, 2 000 fois, selon les deux mêmes hasards de référence. Cela tient compte du nombre de mots essayés.
+
+Même règle de décision : lien retenu si la probabilité est inférieure à 0,025 dans les deux redistributions pour ZL, avec le même mot en tête dans IT. Même simulation de puissance, 100 essais par niveau.
