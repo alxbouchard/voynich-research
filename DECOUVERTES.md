@@ -27,6 +27,7 @@ Les rapports distinguent les lectures des signes, les ressemblances visuelles et
 
 | Étude | Observation ou état |
 |---|---|
+| [Chaque mot note-t-il une ou deux lettres ? Message ou générateur, à budget égal](research/2026-12-08-message-ou-generateur/RAPPORT.md) | Un solveur lit à 96 % trois textes chiffrés par Naibbe sans leurs tables. Sur les pages B en latin, seul cas où le test a une puissance démontrée, le Voynich donne un gain d’ordre de 0,10 à 0,15 bit contre 2,19 pour un témoin construit avec le même inventaire de symboles. Pages A et italien : non concluant. |
 | [Fréquence de qokeey après chedy sur d’autres feuillets](research/2026-11-18-chedy-qokeey/RAPPORT.md) | Zéro succès sur onze annonces vérifiables dans le lot principal. La paire est confirmée à f111v et f116r dans le complément (2/72, pour 0,975 attendu par redistribution sur les mêmes faces). |
 | [Suites répétées et groupes masqués sur d’autres feuillets](research/2026-11-18-suites-masquees/RAPPORT.md) | Onze triplets se répètent en EVA dans le premier lot. Les quatre prédictions échouent. Dans le second test, la paire `chedy qokeey` revient sur f113v.29, mais le groupe annoncé devant elle, `qol`, se lit `ykeeol` dans les deux relevés EVA. Le relevé v101 confirme le changement. |
 | [Abréviations en contexte sur un manuscrit connu](research/2026-11-18-formes-abregees/RAPPORT.md) | Dans le *Piers Plowman* de la Huntington Library, 1 développement exact sur 23 annonces. Les 22 autres allongent un mot déjà complet. Le seuil pour essayer cette règle sur le Voynich est manqué. |

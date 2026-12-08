@@ -20,6 +20,7 @@ Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe.
 | Phase 18 | Définir puis exécuter la piste des clés selon la position dans le mot. |
 | Phases 19-51 | Voir le [bilan](BILAN.md) : contrôles sans message, calibrations de solveurs, audits de clés publiées. |
 | 8 décembre 2026 | Resynchroniser README, BILAN, PHASES et PISTES avec les phases 18 à 51. |
+| Étude du 8 décembre 2026 | Premier passage sans puissance : ajouter après coup un contrôle de puissance, un témoin apparié et un seuil de 20 occurrences, déclarés dans l'addendum avant le second passage. |
 
 ## Règle pour les prochaines contributions
 

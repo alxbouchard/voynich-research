@@ -1,0 +1,130 @@
+{
+ "criteres_B_latin": {
+  "seuil_gain": 1.095,
+  "seuil_bits": 3.754
+ },
+ "temoins_apparies": {
+  "A|latin|seuil1": {
+   "bits_reserves": 4.701,
+   "gain_ordre": 0.155,
+   "mots_exacts_parmi_lus": 0.1136,
+   "mots_exacts": 0.111
+  },
+  "A|italien|seuil1": {
+   "bits_reserves": 5.071,
+   "gain_ordre": 0.344,
+   "mots_exacts_parmi_lus": 0.0562,
+   "mots_exacts": 0.055
+  },
+  "B|latin|seuil1": {
+   "bits_reserves": 4.821,
+   "gain_ordre": 0.333,
+   "mots_exacts_parmi_lus": 0.0813,
+   "mots_exacts": 0.0801
+  },
+  "B|italien|seuil1": {
+   "bits_reserves": 5.193,
+   "gain_ordre": 0.661,
+   "mots_exacts_parmi_lus": 0.1485,
+   "mots_exacts": 0.1471
+  },
+  "A|latin|seuil20": {
+   "bits_reserves": 5.001,
+   "gain_ordre": 0.442,
+   "mots_exacts_parmi_lus": 0.0152,
+   "mots_exacts": 0.0103
+  },
+  "A|italien|seuil20": {
+   "bits_reserves": 5.405,
+   "gain_ordre": 0.575,
+   "mots_exacts_parmi_lus": 0.0844,
+   "mots_exacts": 0.0569
+  },
+  "B|latin|seuil20": {
+   "bits_reserves": 3.454,
+   "gain_ordre": 2.189,
+   "mots_exacts_parmi_lus": 0.9311,
+   "mots_exacts": 0.714
+  },
+  "B|italien|seuil20": {
+   "bits_reserves": 5.537,
+   "gain_ordre": 0.736,
+   "mots_exacts_parmi_lus": 0.2775,
+   "mots_exacts": 0.2144
+  }
+ },
+ "textes": {
+  "timm|latin": {
+   "bits_reserves": 5.296,
+   "bits_melanges": 5.253,
+   "gain_ordre": -0.042,
+   "reel_sous_tous_les_melanges": false,
+   "symboles_gardes": 145
+  },
+  "timm|italien": {
+   "bits_reserves": 5.807,
+   "bits_melanges": 5.876,
+   "gain_ordre": 0.069,
+   "reel_sous_tous_les_melanges": false,
+   "symboles_gardes": 145
+  },
+  "voynich_ZL_A|latin": {
+   "bits_reserves": 5.157,
+   "bits_melanges": 5.127,
+   "gain_ordre": -0.029,
+   "reel_sous_tous_les_melanges": false,
+   "symboles_gardes": 145
+  },
+  "voynich_ZL_A|italien": {
+   "bits_reserves": 5.387,
+   "bits_melanges": 5.665,
+   "gain_ordre": 0.279,
+   "reel_sous_tous_les_melanges": true,
+   "symboles_gardes": 145
+  },
+  "voynich_ZL_B|latin": {
+   "bits_reserves": 5.343,
+   "bits_melanges": 5.441,
+   "gain_ordre": 0.099,
+   "reel_sous_tous_les_melanges": true,
+   "symboles_gardes": 292,
+   "compatible": false
+  },
+  "voynich_ZL_B|italien": {
+   "bits_reserves": 5.596,
+   "bits_melanges": 6.107,
+   "gain_ordre": 0.511,
+   "reel_sous_tous_les_melanges": true,
+   "symboles_gardes": 292
+  },
+  "voynich_IT_A|latin": {
+   "bits_reserves": 5.026,
+   "bits_melanges": 4.877,
+   "gain_ordre": -0.149,
+   "reel_sous_tous_les_melanges": false,
+   "symboles_gardes": 139
+  },
+  "voynich_IT_A|italien": {
+   "bits_reserves": 5.121,
+   "bits_melanges": 5.192,
+   "gain_ordre": 0.071,
+   "reel_sous_tous_les_melanges": true,
+   "symboles_gardes": 139
+  },
+  "voynich_IT_B|latin": {
+   "bits_reserves": 5.226,
+   "bits_melanges": 5.376,
+   "gain_ordre": 0.15,
+   "reel_sous_tous_les_melanges": true,
+   "symboles_gardes": 295,
+   "compatible": false
+  },
+  "voynich_IT_B|italien": {
+   "bits_reserves": 5.46,
+   "bits_melanges": 5.928,
+   "gain_ordre": 0.468,
+   "reel_sous_tous_les_melanges": true,
+   "symboles_gardes": 295
+  }
+ }
+}

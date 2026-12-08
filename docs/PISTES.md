@@ -2,11 +2,17 @@
 
 ## État au 8 décembre 2026
 
-Les clés selon la position (phase 18) ont été testées. Le signal obtenu en finale se retrouve dans des textes produits sans message (phase 19). Les phases 20 à 51 et les 67 études thématiques n'ont validé aucune lecture ; voir le [bilan](BILAN.md) et les [découvertes](../DECOUVERTES.md).
+Les clés selon la position (phase 18) ont été testées. Le signal obtenu en finale se retrouve dans des textes produits sans message (phase 19). Les phases 20 à 51 et les 68 études thématiques n'ont validé aucune lecture ; voir le [bilan](BILAN.md) et les [découvertes](../DECOUVERTES.md).
 
-## Prochain test : message ou générateur, à budget égal
+## Dernier test : un mot pour une ou deux lettres
 
-Comparer sous un même protocole le manuscrit, des chiffres porteurs de sens et des générateurs sans message, avec des mesures qu'une clé ne peut pas améliorer. Étude : [message ou générateur](../research/2026-12-08-message-ou-generateur/RAPPORT.md).
+L'étude [message ou générateur](../research/2026-12-08-message-ou-generateur/RAPPORT.md) écarte, pour les pages B lues en latin et pour le découpage essayé, la famille où chaque mot note une ou deux lettres. Elle ne conclut rien pour les pages A ni pour l'italien, faute de puissance.
+
+Suites directes, par ordre d'utilité :
+
+- Refaire le test en italien et dans d'autres langues avec un modèle de lettres construit sur plusieurs auteurs. Vérifier d'abord, sur le témoin apparié, que le test a de la puissance.
+- Essayer d'autres découpages des mots (trois morceaux, découpage par familles de signes), chacun avec son témoin apparié.
+- Tester la famille opposée, où un mot renvoie à une entrée de répertoire. Elle ne se résout pas par le texte seul : il faut un passage dont le contenu est connu par ailleurs.
 
 ## Autres pistes non épuisées
 
