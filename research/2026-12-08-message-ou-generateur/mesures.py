@@ -59,7 +59,7 @@ def mesurer(pages, lignes_reelles):
     r = random.Random(7)
     blocs = [[w for l in p for w in l] for p in pages]
     P = paires_de(blocs)
-    im, rs, dl = [], [], []
+    im, rs, dl, reps = [], [], [], []
     for _ in range(N_MEL):
         mp = []
         for p in pages:
@@ -67,10 +67,14 @@ def mesurer(pages, lignes_reelles):
             it = iter(mots); mp.append([[next(it) for _ in l] for l in p])
         Q = paires_de([[w for l in p for w in l] for p in mp])
         im.append(info_mutuelle(Q)); rs.append(ressemblance(Q)); dl.append(debut_ligne(mp))
+        reps.append(sum(a == b for a, b in Q) / len(Q))
     moy = lambda v: sum(v) / len(v)
     o = dict(mots=sum(len(b) for b in blocs), types=len({w for b in blocs for w in b if w}),
              ordre_bits=round(info_mutuelle(P) - moy(im), 4),
              ressemblance_voisins=round(ressemblance(P) - moy(rs), 4))
+    rep = lambda Q: sum(a == b for a, b in Q) / len(Q)
+    o["repetition_immediate"] = round(rep(P), 4)
+    o["repetition_attendue"] = round(moy(reps), 4)
     if lignes_reelles:
         o["debut_de_ligne_bits"] = round(debut_ligne(pages) - moy(dl), 4)
     return o

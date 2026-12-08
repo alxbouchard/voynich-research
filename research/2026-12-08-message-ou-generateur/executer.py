@@ -12,8 +12,9 @@ from commun import lire_ivtff
 import essai as E
 import calibrer as C
 
-T = sys.argv[1]; SORTIE = sys.argv[2]; CHOIX = set(sys.argv[3:])
+T = sys.argv[1]; SORTIE = sys.argv[2] if len(sys.argv) > 2 else ""; CHOIX = set(sys.argv[3:])
 SOLVEUR = os.path.join(T, "solveur")
+SEUIL = int(os.environ.get("SEUIL", "1"))
 LM = dict(latin=os.path.join(T, "latin.bin"), italien=os.path.join(T, "italien.bin"))
 
 
@@ -75,13 +76,13 @@ def main():
             blocs = melanger(blocs, melange)
         tr, te = partage(blocs)
         t0 = time.time()
-        r = E.essai(SOLVEUR, LM[lg], tr, te)
+        r = E.essai(SOLVEUR, LM[lg], tr, te, seuil=SEUIL)
         b = r["res"][0]
-        o = dict(train_bits=b["train_bits"], test_bits=b["test_bits"], symboles=r["n_symboles"],
+        o = dict(seuil=SEUIL, symboles_gardes=r["n_gardes"], train_bits=b["train_bits"], test_bits=b["test_bits"], symboles=r["n_symboles"],
                  lettres_train=b["N"], fenetres_test=b["test_fenetres"], inconnus_test=round(r["inconnus_test"], 4),
                  graines=[(j["graine"], j["train_bits"], j["test_bits"]) for j in r["res"]],
                  secondes=round(time.time() - t0, 1))
-        d = E.decoder(te, r["ana"], r["ids"], b["cle"])
+        d = E.decoder(te, r["ana"], r["ids"], b["cle"], r["gardes"])
         o["extrait_test"] = " ".join(d[0][:30])
         if vrai is not None and not melange:
             _, vte = partage(vrai)

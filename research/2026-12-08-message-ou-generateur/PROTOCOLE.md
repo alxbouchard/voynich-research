@@ -52,3 +52,27 @@ Si la calibration n'est pas validée, aucun résultat sur le Voynich n'est inter
 - Le projet et l'auteur de ce test connaissent déjà ces transcriptions. Les blocs réservés ne sont pas des pages jamais vues.
 - Un succès sur Naibbe établit une capacité dans cette famille, pas une capacité générale.
 - Les sorties du solveur sur le Voynich ne sont pas des traductions.
+
+## Addendum du 8 décembre 2026, après les premiers résultats
+
+Rédigé et commité **après** la campagne initiale et **avant** tout calcul du Voynich avec le seuil décrit ici.
+
+**Ce qui a été constaté.** Aucune combinaison ne passe le critère initial. Mais deux contrôles ajoutés montrent que ce résultat n'est pas informatif :
+
+- `puissance.py` : les contrôles Naibbe raccourcis à 16–44 lettres par symbole ne sont plus lus (0 à 18 % de mots exacts). Le Voynich découpé n'offre que 14,5 à 18,6 lettres par symbole.
+- `temoin_apparie.py` : un texte connu, chiffré avec l'inventaire exact de symboles d'une section du Voynich, n'est pas lu non plus sans autre précaution.
+
+**Modification.** Les symboles vus moins de 20 fois dans les blocs d'ajustement sont traités comme illisibles (`seuil=20`). Le reste de la chaîne et le budget sont inchangés.
+
+**Puissance mesurée avec ce seuil, sur les témoins appariés :**
+
+| Section, langue | Mots exacts parmi les mots lus | Gain d'ordre |
+|---|---:|---:|
+| B, latin | 93,1 % | 2,19 |
+| B, italien | 27,8 % | 0,74 |
+| A, latin | 1,5 % | 0,44 |
+| A, italien | 8,4 % | 0,58 |
+
+Le test n'a de puissance démontrée que pour **les pages B en latin**. Les trois autres combinaisons sont calculées et publiées, mais déclarées d'avance **non concluantes**.
+
+**Critère pour B en latin** (transcription ZL, vérification IT) : compatible avec un message de cette famille seulement si le gain d'ordre du Voynich atteint au moins la moitié de celui du témoin apparié (1,09) et si ses bits réservés ne dépassent pas ceux du témoin de plus de 0,3 (3,75). Sinon : la famille testée, avec ce découpage et le latin classique, est écartée pour les pages B.

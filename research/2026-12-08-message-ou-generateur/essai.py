@@ -48,18 +48,24 @@ def resoudre(solveur, lm, train, test, balayages=BALAYAGES, lam=LAMBDA, graines=
     return res
 
 
-def essai(solveur, lm, seg_train, seg_test, **kw):
+def essai(solveur, lm, seg_train, seg_test, seuil=1, **kw):
+    """seuil > 1 : les symboles vus moins de `seuil` fois à l'ajustement sont traités comme illisibles."""
     compte = collections.Counter(w for s in seg_train + seg_test for w in s if w)
     ana = decouper(compte, bits_par_signe=BITS_PAR_SIGNE)
     ids = {}
     tr = flux(seg_train, ana, ids)
     te = flux(seg_test, ana, ids, figer=True)
+    occ = collections.Counter(x for x in tr if x >= 0)
+    gardes = {i for i, n in occ.items() if n >= seuil}
+    if seuil > 1:
+        tr = [x if x in gardes else -1 for x in tr]
+        te = [x if x in gardes or x < 0 else -1 for x in te]
     res = resoudre(solveur, lm, tr, te, **kw)
-    return dict(ana=ana, ids=ids, res=res, n_symboles=len(ids),
+    return dict(ana=ana, ids=ids, res=res, n_symboles=len(ids), n_gardes=len(gardes), gardes=gardes,
                 inconnus_test=sum(1 for x in te if x == -2) / max(1, sum(1 for x in te if x != -1)))
 
 
-def decoder(seg, ana, ids, cle):
+def decoder(seg, ana, ids, cle, gardes=None):
     lignes = []
     for s in seg:
         mots = []
@@ -68,6 +74,6 @@ def decoder(seg, ana, ids, cle):
                 mots.append("?"); continue
             a = ana[w]
             syms = [("U", a[0])] if a[1] is None else [("P", a[0]), ("S", a[1])]
-            mots.append("".join(LETTRES[cle[ids[x]]] if x in ids and ids[x] < len(cle) else "?" for x in syms))
+            mots.append("".join(LETTRES[cle[ids[x]]] if x in ids and ids[x] < len(cle) and (gardes is None or ids[x] in gardes) else "?" for x in syms))
         lignes.append(mots)
     return lignes
