@@ -50,3 +50,17 @@ Le classifieur global a peu de puissance : un mot fictif présent sur 60 % des p
 **Mesure mot par mot** (`lien_mot.py`). Pour chaque mot présent sur au moins 5 pages, test exact de Fisher unilatéral entre « le mot est sur la page » et « la page porte le trait ». La statistique est la plus petite probabilité obtenue parmi tous les mots. Elle est comparée à la même statistique après redistribution du trait, 2 000 fois, selon les deux mêmes hasards de référence. Cela tient compte du nombre de mots essayés.
 
 Même règle de décision : lien retenu si la probabilité est inférieure à 0,025 dans les deux redistributions pour ZL, avec le même mot en tête dans IT. Même simulation de puissance, 100 essais par niveau.
+
+## Second addendum : débuts et fins de mots
+
+10 décembre 2026. Rédigé et commité avant tout calcul sur les débuts et fins de mots.
+
+**Idée.** Une couleur pourrait être notée par un début ou une fin de mot plutôt que par un mot entier.
+
+**Unités** (`lien_affixe.py`). Les débuts de 1, 2 et 3 signes EVA et les fins de 1, 2 et 3 signes EVA de chaque mot des paragraphes. Un début ou une fin est gardé s'il apparaît sur au moins 10 pages.
+
+**Mesure.** Pour chaque unité, la part des mots de la page qui la portent. On compare cette part entre les pages avec et sans la couleur (écart des moyennes divisé par son erreur type, dans les deux sens). La statistique est le plus grand écart absolu parmi toutes les unités. Elle est comparée à 2 000 redistributions de la couleur, selon les deux mêmes hasards de référence.
+
+**Décision.** Lien retenu si la probabilité est inférieure à 0,025 dans les deux redistributions pour ZL, avec la même unité en tête dans IT.
+
+**Puissance.** Une unité fictive est portée par une part q des mots sur les pages avec la couleur et q0 sur les autres : (5 % ; 1 %), (3 % ; 1 %), (2 % ; 0,5 %). 100 essais par niveau.
