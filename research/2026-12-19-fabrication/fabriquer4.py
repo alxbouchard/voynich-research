@@ -25,6 +25,9 @@ def section(L, n_reserve):
     return mep, c.most_common(n_reserve), set(c), marques
 
 
+NOYAU = 50   # nombre de mots favoris
+
+
 def mot_neuf(r):
     out = []; ctx = ["^", "^"]
     while len(out) < 10:
@@ -48,8 +51,10 @@ def fabriquer(mep, reserve, R, marques, graine):
             ligne = []
             while len(ligne) < n:
                 j = len(ligne); u = r.random(); src = None; variante = False
-                src_modele = True
-                if fil is not None and fil + 1 < len(ecrits) - 1 and (not jetables or modele[fil + 1]) and r.random() < R["suite"]:
+                src_modele = True; direct = False
+                if r.random() < R.get("noyau", 0.0):            # version 7 : revenir à l'un des mots favoris, écrit tel quel
+                    k = min(NOYAU, len(mots_r)); src = r.choices(mots_r[:k], poids[:k])[0]; direct = True; fil = None
+                elif fil is not None and fil + 1 < len(ecrits) - 1 and (not jetables or modele[fil + 1]) and r.random() < R["suite"]:
                     fil += 1; src = ecrits[fil]
                 elif page and u < R["haut"]:
                     h = page[-1]; src = h[min(len(h) - 1, max(0, j + r.choice((-1, 0, 0, 1))))]
@@ -59,7 +64,8 @@ def fabriquer(mep, reserve, R, marques, graine):
                     fil = r.choice(idx_modeles) if jetables else r.randrange(len(ecrits)); src = ecrits[fil]   # version 6 : seuls les mots habituels servent de modèles
                 if src is None: src = r.choices(mots_r, poids)[0]
                 w = src
-                if r.random() < R.get("neuf", 0.0):          # version 5 : inventer un mot neuf selon l'enchaînement habituel des signes
+                if direct: pass
+                elif r.random() < R.get("neuf", 0.0):          # version 5 : inventer un mot neuf selon l'enchaînement habituel des signes
                     w = mot_neuf(r) or w
                 elif variante or r.random() > R["tel_quel"]:
                     w = F3.retoucher(w, r)
@@ -114,9 +120,10 @@ if __name__ == "__main__":
         best = json.load(open(os.path.join(ICI, os.environ.get("DEPART", "REGLAGES3.json")))); best.setdefault("marque_paragraphe", 0.9)
         if os.environ.get("NEUF"): best["neuf"] = float(os.environ["NEUF"])
         if os.environ.get("JETABLES"): best["variantes_jetables"] = 1
+        if os.environ.get("NOYAU"): best["noyau"] = float(os.environ["NOYAU"])
         cb = cout(mesurer(SEC, best, 1)); print(0, round(cb, 1), flush=True); c0 = cb
         for t in range(1, n):
-            R = F2.varier(best, r); c = cout(mesurer(SEC, R, 1))
+            R = F2.varier(best, r, os.environ["CLES"].split(",") if os.environ.get("CLES") else None); c = cout(mesurer(SEC, R, 1))
             if c < cb: best, cb = R, c
             json.dump(dict(meilleur=best, cout_depart=round(c0, 1), cout=round(cb, 1), essais=t + 1), open(sys.argv[3], "w"), indent=1); print(t, round(c, 1), "meilleur", round(cb, 1), flush=True)
     else:

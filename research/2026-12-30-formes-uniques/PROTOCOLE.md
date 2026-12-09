@@ -49,3 +49,15 @@ Rédigé et commité avant le calcul.
 **Même discipline.** 60 essais sur les pages A en partant des réglages de la version 5, puis 30 tirages sur A (graines 1001 à 1030) et 30 tirages sur B sans retouche (graines 1101 à 1130).
 
 **Lecture.** Le changement est retenu s'il réduit l'écart sur les formes uniques pour A et pour B, sans augmenter le nombre d'écarts sur B par rapport à la version 5 non retouchée (10 sur 13). On rapporte aussi la part des mots dont la forme apparaît 6 à 20 fois, cible du diagnostic.
+
+## Addendum du 1er janvier : un noyau de mots favoris (version 7)
+
+Rédigé et commité avant le calcul.
+
+**Changement.** Avec une certaine probabilité, le scribe ne recopie rien et ne retouche rien : il écrit tel quel l'un de ses 50 mots favoris, tiré selon sa fréquence parmi les 50 premiers mots de départ. Le nombre 50 est fixé ici et n'est pas réglé.
+
+**Réglages bloqués.** Tous les réglages de la version 6 sont gardés tels quels, sauf deux : la probabilité du noyau, qui est nouvelle, et la part de variantes du mot voisin, que la version 6 avait trop montée. 40 essais sur les pages A, en partant de 15 % pour le noyau.
+
+**Évaluation.** 30 tirages sur A (graines 1201 à 1230), puis 30 tirages sur B sans retouche (graines 1301 à 1330), et la répartition par fréquence sur cinq tirages.
+
+**Lecture.** Le changement est retenu s'il rapproche du manuscrit la part des mots dont la forme apparaît plus de 20 fois, pour A et pour B, sans augmenter le nombre d'écarts sur B par rapport à la version 6 (10 sur 13).
