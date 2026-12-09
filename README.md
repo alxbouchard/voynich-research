@@ -1,12 +1,12 @@
 # Voynich : carnet de recherche et expériences
 
-**Mise à jour du 8 décembre 2026.** Le carnet couvre les 51 phases et 83 études sur les signes, les plantes, les bains et les diagrammes. [Consulter les découvertes et leurs rapports](DECOUVERTES.md).
+**Mise à jour du 9 décembre 2026.** Le carnet couvre les 51 phases et 83 études sur les signes, les plantes, les bains et les diagrammes. [Consulter les découvertes et leurs rapports](DECOUVERTES.md).
 
 **État : aucun déchiffrement, aucune langue et aucune traduction validés dans ce projet.**
 
 **Documentation sur Google Drive : [ouvrir le dossier partagé](https://drive.google.com/drive/folders/1bHdug2Ng5kM1uNuCQiDq9LqFK9kDE2hm?usp=sharing).** Ce dossier a été fourni par Alex pour centraliser la documentation de recherche. Ses autorisations de partage sont gérées dans Google Drive.
 
-Ce dépôt réunit les 51 phases et 83 études thématiques d'une étude exploratoire du manuscrit Voynich, Beinecke MS 408, menée avec l'assistance de ChatGPT/Codex. Il conserve les expériences réellement exécutées, leurs sources, les résultats négatifs, les corrections et les limites. Il ne constitue ni un article évalué par les pairs ni une expertise paléographique indépendante.
+Ce dépôt réunit les 51 phases et 83 études thématiques d'une étude exploratoire du manuscrit Voynich, Beinecke MS 408, menée avec l'assistance de ChatGPT/Codex pour les phases 1 à 51 et les 67 premières études, puis de Claude (Anthropic) pour les 16 études de décembre 2026. Il conserve les expériences réellement exécutées, leurs sources, les résultats négatifs, les corrections et les limites. Il ne constitue ni un article évalué par les pairs ni une expertise paléographique indépendante.
 
 ## Commencer
 
@@ -24,6 +24,18 @@ Ce dépôt réunit les 51 phases et 83 études thématiques d'une étude explora
 Les transcriptions possèdent une organisation graphique prédictible. Des solveurs récupèrent des textes artificiellement chiffrés dans les familles qu'ils savent modéliser, mais n'ont fourni aucune lecture validée du Voynich. Les scores de couverture, les correspondances de motifs et les proximités lexicales ne suffisent pas à attribuer un sens.
 
 Les espaces incertains restent des variantes. Les rapprochements entre les marges et le texte principal restent des hypothèses. Le traitement de 22 captures multispectrales de f116v n'a pas levé de façon sûre l'ambiguïté initiale `oror/aror sheey`.
+
+## Études de décembre 2026
+
+Seize études, toutes faites les 8 et 9 décembre 2026 ; les dates de leurs dossiers (du 8 décembre au 2 janvier 2027) indiquent leur ordre, pas le jour réel.
+
+- **Chiffres écartés avec témoins.** Une ou deux lettres par mot (pages B, latin) ; une lettre par signe composé, avec ou sans signes nuls, abréviations, mots à l'envers, signes déplacés ou anagrammes (pages A et B, latin et italien) ; un mot pour un mot d'un texte suivi. Chaque test a d'abord lu un texte connu chiffré de la même façon.
+- **Listes et nombres.** Table en colonnes, énumération et liste à formules écartées.
+- **Mots et dessins.** Aucun lien établi entre le texte et la couleur des plantes, les objets étiquetés ou les figures du zodiaque.
+- **Fabrication.** Un procédé de copie sans message reproduit l'ordre des mots ; jugé sur le bruit de 30 tirages, il reste distinct du manuscrit sur 7 à 10 mesures sur 13, surtout pour le vocabulaire.
+- **Veille.** Les travaux publiés en 2026 par d'autres équipes arrivent au même point.
+
+Détail dans [DECOUVERTES](DECOUVERTES.md) et la [veille](docs/VEILLE_2026-12.md). Ces études n'ont pas été relues par un tiers.
 
 ## Organisation
 
