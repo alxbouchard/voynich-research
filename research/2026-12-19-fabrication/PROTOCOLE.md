@@ -119,3 +119,13 @@ Les signes de début de ligne et de paragraphe, et leurs poids, sont relevés da
 **Évaluation.** Trente textes neufs (graines 301 à 330), même règle : une mesure est un vrai écart si la valeur du Voynich est hors de l'étendue des 30 tirages. Point de comparaison : 9 écarts sur 13 pour la version 3, 8 après réglage sur le bruit.
 
 **Lecture.** L'essai réussit si l'effet de début de ligne rentre dans le bruit sans que les mesures de formes en sortent.
+
+## Addendum du 28 décembre : notation des essais corrigée
+
+Écrit après l'évaluation de la quatrième version (10 écarts sur 13) et avant le nouveau calcul.
+
+**Constat.** La quatrième version met l'effet de début de ligne dans le bruit, comme visé. Mais la mise au point a fait sortir trois mesures d'ordre des mots (répétition, suites répétées, sens). La notation des essais divise chaque écart par l'écart-type de la mesure ; pour les mesures de vocabulaire, cet écart-type est minuscule, et elles écrasent toutes les autres.
+
+**Correction.** L'écart de chaque mesure est divisé par le plus grand de deux nombres : son écart-type sur 30 tirages, ou 5 % de la valeur du Voynich. Rien d'autre ne change : mêmes règles, 60 essais en partant des réglages de la quatrième version, puis 30 tirages neufs (graines 401 à 430) et la même règle d'écart.
+
+Cette correction est faite après avoir vu un résultat décevant. Les deux évaluations sont rapportées.
