@@ -2,7 +2,7 @@
 
 ## État au 8 décembre 2026
 
-Les clés selon la position (phase 18) ont été testées. Le signal obtenu en finale se retrouve dans des textes produits sans message (phase 19). Les phases 20 à 51 et les 78 études thématiques n'ont validé aucune lecture ; voir le [bilan](BILAN.md) et les [découvertes](../DECOUVERTES.md).
+Les clés selon la position (phase 18) ont été testées. Le signal obtenu en finale se retrouve dans des textes produits sans message (phase 19). Les phases 20 à 51 et les 79 études thématiques n'ont validé aucune lecture ; voir le [bilan](BILAN.md) et les [découvertes](../DECOUVERTES.md).
 
 ## Dernier test : un mot pour une ou deux lettres
 
@@ -26,6 +26,10 @@ L'étude [mots et couleurs](../research/2026-12-09-mots-et-couleurs/RAPPORT.md) 
 L'étude [étiquettes et objets](../research/2026-12-10-etiquettes-et-objets/RAPPORT.md) ne trouve aucun lien au seuil fixé entre la forme d'une étiquette et l'objet voisin. L'absence de la fin `r` sur les étiquettes de récipients a été [vérifiée](../research/2026-12-12-recipients-fin-r/RAPPORT.md) : elle résiste aux contrôles mais ne peut pas être confirmée, faute d'autres récipients étiquetés dans le manuscrit.
 
 L'étude du [zodiaque](../research/2026-12-11-zodiaque-anneaux/RAPPORT.md) ne trouve aucun lien entre la forme d'une étiquette et l'anneau de sa figure. La tenue des figures varie trop peu à l'intérieur d'une page pour être testée.
+
+## Procédé de fabrication
+
+L'étude [fabrication](../research/2026-12-19-fabrication/RAPPORT.md) reproduit presque toutes les mesures des pages B avec un procédé sans message. Suites : des règles de construction des mots à la place de la liste de retouches ; un réglage propre aux pages A ; une mesure des formes de mots dans la batterie.
 
 ## Autres pistes non épuisées
 
