@@ -50,7 +50,7 @@ La transcription IT donne le même classement ([détail](RESULTATS.json)).
 
 ## Lecture
 
-- **L'enchaînement de signes gagne sur les deux mesures.** Avec une mémoire de deux signes, une forme inédite sur dix existe réellement dans l'autre moitié du manuscrit. C'est quatre fois mieux que la grille et six fois mieux que la retouche d'un signe.
+- **L'enchaînement de signes gagne sur les deux mesures.** Avec une mémoire de deux signes, une forme inédite sur dix existe réellement dans l'autre moitié du manuscrit. C'est deux à quatre fois mieux que la grille et six fois mieux que la retouche d'un signe.
 - **La grille en douze cases est la moins bonne en surprise.** Elle décrit l'ordre des signes, mais des cases remplies indépendamment produisent surtout des combinaisons que le manuscrit n'emploie pas.
 - **La retouche d'un signe** atteint 77 à 82 % des formes nouvelles, mais elle se disperse : presque tout ce qu'elle fabrique est inédit, et 1,5 % seulement existe.
 - **Allonger la mémoire à trois signes** n'aide pas : la surprise remonte, faute de données.
