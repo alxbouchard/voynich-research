@@ -22,6 +22,10 @@ Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe.
 | 8 décembre 2026 | Resynchroniser README, BILAN, PHASES et PISTES avec les phases 18 à 51. |
 | Étude du 8 décembre 2026 | Premier passage sans puissance : ajouter après coup un contrôle de puissance, un témoin apparié et un seuil de 20 occurrences, déclarés dans l'addendum avant le second passage. |
 
+## Correction sur les dates des études de décembre
+
+Les dossiers `research/2026-12-08-…` à `research/2027-01-02-…` portent des dates qui se suivent jour après jour. **Ces dates sont des étiquettes d'ordre, pas des dates réelles.** Tout ce travail a été fait les 8 et 9 décembre 2026, comme le montrent les dates des commits. Les mentions « 13 décembre », « 2 janvier 2027 », etc. dans les rapports et protocoles désignent donc l'ordre des études, rien de plus. Les dossiers ne sont pas renommés pour ne pas casser les liens.
+
 ## Règle pour les prochaines contributions
 
 Conserver les hypothèses abandonnées, expliquer chaque changement de protocole, enregistrer les versions et graines, distinguer les résultats calculés des interprétations et réserver des données avant d'ajuster les clés. Toute traduction proposée doit fournir une règle reproductible, des prédictions hors ajustement et des vérifications linguistiques indépendantes.

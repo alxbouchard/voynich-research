@@ -25,6 +25,8 @@ Les rapports distinguent les lectures des signes, les ressemblances visuelles et
 
 ## Études thématiques
 
+**Note sur les dates.** Les études dont le dossier va du 8 décembre 2026 au 2 janvier 2027 ont toutes été faites les 8 et 9 décembre 2026. Les dates des dossiers indiquent leur ordre, pas le jour réel ; voir le [journal](docs/JOURNAL.md).
+
 | Étude | Observation ou état |
 |---|---|
 | [Les signes interchangeables cachent-ils une structure de langue ?](research/2027-01-02-signes-interchangeables/RAPPORT.md) | Vérification d’une observation publiée fin 2026. Fusionner `ch`/`sh`/`cth`/`ckh`, `k`/`t`, `d`/`s` et cinq fins de mot augmente la dépendance entre mots voisins de 1,2 à 1,4 fois, plus que 98,5 % des fusions au hasard. Mais le texte fabriqué sans message de ce dépôt monte de 1,4 à 1,6 fois : non confirmé comme signe de langue. |
