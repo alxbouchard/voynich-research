@@ -36,3 +36,24 @@ Un succès montre qu'un tel procédé **suffit** à produire ces propriétés. I
 - Onze mesures choisies par ce projet ; un texte peut les satisfaire et différer du Voynich sur d'autres points.
 - Les réglages sont ajustés sur la section visée. Seule la validation sur A échappe à cet ajustement.
 - Le procédé reprend le principe publié par Timm et Schinner (2020) ; ce n'est pas une idée nouvelle.
+
+## Addendum du 20 décembre : règles de formation des mots
+
+Rédigé et commité avant la construction de la seconde version.
+
+**Défaut à corriger.** La première version invente trop de formes absentes du manuscrit : 62 % de ses mots existent dans les pages B, contre 83 % quand on compare une moitié du Voynich à l'autre.
+
+**Changement.** La liste de 43 retouches est remplacée par une grille de formation des mots tirée de la littérature (Zattera, 2022, citée de mémoire) : un mot est une suite de douze cases dans un ordre fixe, chacune vide ou remplie par un signe de sa liste.
+
+| Case | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Signes | q s d | o y | l r | t k p f | ch sh | cth ckh cph cfh | e ee eee | s d | o a | i ii iii | d l r m n | y |
+
+Une retouche consiste à changer le contenu d'une case, à la vider ou à la remplir. Les marques de début et de fin de ligne, l'accord et la coupure agissent aussi sur les cases. Le choix d'un signe suit sa fréquence dans la réserve de départ. Les six gestes restent les mêmes.
+
+**Deux mesures ajoutées à la batterie**, soit treize en tout :
+
+- part des mots fabriqués dont la forme existe dans la section ; cible : 0,8 à 1,2 fois la part des mots d'une moitié du Voynich présents dans l'autre moitié ;
+- part des formes fabriquées qui existent dans la section ; même règle.
+
+**Évaluation.** Comme avant : mise au point sur B, puis trois textes pour B, puis les pages A sans rien retoucher. Ajout : un second essai sur A où seuls trois réglages sont repris (marque de début de ligne, copie de suites, copie telle quelle), pour voir si cela suffit à passer de B à A.
