@@ -1,0 +1,109 @@
+#!/usr/bin/env python3
+"""Quatrième version : version 3 + débuts de ligne et de paragraphe corrigés.
+usage : fabriquer4.py chercher N sortie.json | evaluer REGLAGES4.json sortie.json"""
+import collections, json, os, random, re, statistics, sys
+ICI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, ICI); sys.path.insert(0, os.path.join(ICI, "../2026-12-26-debuts-de-ligne"))
+_a = sys.argv; sys.argv = [sys.argv[0]]
+import batterie as B
+import fabriquer as F1
+import fabriquer2 as F2
+import fabriquer3 as F3
+import debuts as D
+sys.argv = _a
+SIGNES = F3.SIGNES
+
+
+def section(L, n_reserve):
+    pages = [p for p in D.lire(os.path.join(D.RACINE, "voynich_20261028/data/ZL3b-n.txt")) if p["langue"] == L]
+    mep = [[(len([w for w in l if w]), para) for para, l in p["lignes"]] for p in pages]; mep = [[x for x in p if x[0]] for p in mep]; mep = [p for p in mep if len(p) >= 2]
+    c = collections.Counter(w for p in pages for _, l in p["lignes"] for w in l if w)
+    r = D.roles(pages); prem = lambda w: SIGNES.findall(w)[0]
+    fo = collections.Counter(map(prem, r["ordinaire"])); no = sum(fo.values()); marques = {}
+    for role in ("debut", "paragraphe"):
+        f = collections.Counter(map(prem, r[role])); n = sum(f.values())
+        marques[role] = {s: f[s] / n - fo[s] / no for s in f if f[s] / n - fo[s] / no > 0.01}
+    return mep, c.most_common(n_reserve), set(c), marques
+
+
+def fabriquer(mep, reserve, R, marques, graine):
+    r = random.Random(graine); mots_r = [w for w, _ in reserve]; poids = [n for _, n in reserve]; pages = []
+    par_signe = collections.defaultdict(list)
+    for w, n in reserve: par_signe[SIGNES.findall(w)[0]].append((w, n))
+    def tirer_marque(role):
+        m = marques[role]; return r.choices(list(m), list(m.values()))[0]
+    for lignes in mep:
+        page = []; ecrits = []; fil = None
+        for n, para in lignes:
+            ligne = []
+            while len(ligne) < n:
+                j = len(ligne); u = r.random(); src = None; variante = False
+                if fil is not None and fil + 1 < len(ecrits) - 1 and r.random() < R["suite"]:
+                    fil += 1; src = ecrits[fil]
+                elif page and u < R["haut"]:
+                    h = page[-1]; src = h[min(len(h) - 1, max(0, j + r.choice((-1, 0, 0, 1))))]
+                elif ligne and u < R["haut"] + R["gauche"]:
+                    src = ligne[-r.choice((1, 1, 2, 3)) if len(ligne) >= 3 else -1]; variante = True
+                elif ecrits and u < R["haut"] + R["gauche"] + R["page"]:
+                    fil = r.randrange(len(ecrits)); src = ecrits[fil]
+                if src is None: src = r.choices(mots_r, poids)[0]
+                w = src
+                if variante or r.random() > R["tel_quel"]:
+                    w = F3.retoucher(w, r)
+                    if r.random() < R["deux_retouches"]: w = F3.retoucher(w, r)
+                if ligne and r.random() < R["accord"]:
+                    p = ligne[-1]
+                    if p.endswith("y") and w.startswith("o"): w = "q" + w
+                    elif p[-1] in "rlns" and w.startswith("qo"): w = w[1:]
+                    elif p[-1] in "rl" and w.startswith("d") and len(w) > 2: w = w[1:]
+                if j == 0 and n > 1:
+                    if para and marques["paragraphe"] and r.random() < R["marque_paragraphe"]:
+                        w = tirer_marque("paragraphe") + w                      # signe orné devant un mot ordinaire
+                    elif not para and marques["debut"] and r.random() < R["marque_debut"]:
+                        s = tirer_marque("debut")
+                        if r.random() < 0.5:                                    # mot choisi : un mot qui commence déjà par ce signe
+                            cand = [x for x in ecrits if x.startswith(s)]
+                            if cand and r.random() < 0.5: w = r.choice(cand)
+                            elif par_signe[s]: w = r.choices([x for x, _ in par_signe[s]], [k for _, k in par_signe[s]])[0]
+                            else: w = s + w
+                        elif not w.startswith(s): w = s + w                     # signe ajouté, jamais remplacé
+                if j == n - 1 and n > 1 and r.random() < R["marque_fin"]:
+                    for a, b in r.sample(F1.FINALES, len(F1.FINALES)):
+                        if w.endswith(a) and len(w) > len(a): w = w[:len(w) - len(a)] + b; break
+                if j < n - 1 and len(w) >= 4 and r.random() < R["coupure"]:
+                    for g in r.sample(F1.COUPES, len(F1.COUPES)):
+                        k = w.rfind(g)
+                        if k >= 2 and k + len(g) == len(w): ligne.append(w[:k]); ecrits.append(w[:k]); w = g; break
+                ligne.append(w); ecrits.append(w)
+            page.append(ligne)
+        pages.append(page)
+    return pages
+
+
+def mesurer(L, R, graine):
+    mep, res, V, marques = section(L, R["reserve"]); F3.CHAINE.clear(); F3.CHAINE.update(F3.apprendre(res))
+    p = fabriquer(mep, res, R, marques, graine); m = B.mesurer(p); fab = [w for pg in p for l in pg for w in l]
+    m["mots_existants"] = round(sum(w in V for w in fab) / len(fab), 4); m["formes_existantes"] = round(sum(w in V for w in set(fab)) / len(set(fab)), 4)
+    return m
+
+
+bruit = json.load(open(os.path.join(ICI, "BRUIT.json")))["B"]
+CIBLE = {m: b["voynich_ZL"] for m, b in bruit["bilan"].items()}
+SD = {m: max(1e-6, statistics.pstdev(t[m] for t in bruit["tirages"])) for m in CIBLE}
+cout = lambda m: sum(((m[k] - CIBLE[k]) / SD[k]) ** 2 for k in CIBLE)
+
+if __name__ == "__main__":
+    if sys.argv[1] == "chercher":
+        n = int(sys.argv[2]); r = random.Random(20261227); B.N_MEL = 8
+        best = json.load(open(os.path.join(ICI, "REGLAGES3.json"))); best["marque_paragraphe"] = 0.9
+        cb = cout(mesurer("B", best, 1)); print(0, round(cb, 1), flush=True); c0 = cb
+        for t in range(1, n):
+            R = F2.varier(best, r); c = cout(mesurer("B", R, 1))
+            if c < cb: best, cb = R, c
+            json.dump(dict(meilleur=best, cout_depart=round(c0, 1), cout=round(cb, 1), essais=t + 1), open(sys.argv[3], "w"), indent=1); print(t, round(c, 1), "meilleur", round(cb, 1), flush=True)
+    else:
+        R = json.load(open(sys.argv[2])); B.N_MEL = 15; tir = [mesurer("B", R, g) for g in range(301, 331)]; bilan = {}
+        for k in CIBLE:
+            v = sorted(t[k] for t in tir); bilan[k] = dict(min=v[0], mediane=v[15], max=v[-1], voynich_ZL=CIBLE[k], ecart=not v[0] <= CIBLE[k] <= v[-1])
+            print(k.ljust(32), v[0], v[15], v[-1], "| ZL", CIBLE[k], "| ÉCART" if bilan[k]["ecart"] else "")
+        json.dump(dict(reglages=R, tirages=tir, bilan=bilan), open(sys.argv[3], "w"), ensure_ascii=False, indent=1)
+        print(sum(b["ecart"] for b in bilan.values()), "écarts sur", len(bilan))

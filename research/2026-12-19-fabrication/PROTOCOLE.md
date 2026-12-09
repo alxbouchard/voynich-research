@@ -101,3 +101,21 @@ Rédigé et commité avant le calcul.
 **Lecture.**
 - Si le nombre d'écarts tombe à 2 ou moins, les écarts tenaient aux réglages.
 - S'il reste des écarts sur le vocabulaire, le procédé ne produit pas la richesse de formes du manuscrit, quels que soient ses réglages.
+
+## Addendum du 27 décembre : quatrième version, débuts de ligne corrigés
+
+Rédigé et commité avant la construction.
+
+**Changement.** L'[étude des débuts de ligne](../2026-12-26-debuts-de-ligne/RAPPORT.md) donne trois corrections, appliquées à la version 3 sans toucher aux autres gestes :
+
+1. en début de paragraphe, un signe orné est mis devant un mot ordinaire ;
+2. en début de ligne, une fois sur deux on choisit un mot qui commence par un signe de début de ligne, une fois sur deux on met ce signe devant un mot ordinaire ;
+3. le premier signe d'un mot n'est jamais remplacé.
+
+Les signes de début de ligne et de paragraphe, et leurs poids, sont relevés dans la section (excès de chaque signe en tête de ligne par rapport aux mots ordinaires). Le texte fabriqué reprend en plus la place des débuts de paragraphe du manuscrit.
+
+**Mise au point.** 60 essais sur les pages B, notés sur le bruit mesuré comme le 25 décembre, en partant des réglages de la version 3.
+
+**Évaluation.** Trente textes neufs (graines 301 à 330), même règle : une mesure est un vrai écart si la valeur du Voynich est hors de l'étendue des 30 tirages. Point de comparaison : 9 écarts sur 13 pour la version 3, 8 après réglage sur le bruit.
+
+**Lecture.** L'essai réussit si l'effet de début de ligne rentre dans le bruit sans que les mesures de formes en sortent.
