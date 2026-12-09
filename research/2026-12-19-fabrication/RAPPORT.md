@@ -2,7 +2,7 @@
 
 19 décembre 2026. **Aucun déchiffrement. Aucune traduction.** Le texte fabriqué ici n'a aucun sens par construction.
 
-**Bilan au 24 décembre.** Un procédé de copiste en six gestes, sans message, reproduit l'ordre des mots du Voynich et s'approche de la plupart de ses autres propriétés à 3–20 % près. Jugé sur son propre bruit, il reste distinct du manuscrit sur 9 mesures sur 13 pour les pages B et 7 pour les pages A, surtout pour le vocabulaire. Régler le procédé sur ce bruit n'y change presque rien : 8 écarts sur 13, parce que fermer un écart en ouvre un autre. Le détail des versions successives suit.
+**Bilan au 28 décembre.** Un procédé de copiste en six gestes, sans message, reproduit l'ordre des mots du Voynich, ses effets de début et de fin de ligne et la ressemblance entre mots voisins. Jugée sur le bruit de 30 tirages, sa quatrième version reste distincte du manuscrit sur 7 mesures sur 13 pour les pages B, presque toutes de vocabulaire : trop peu de formes uniques (0,56 pour 0,68), et des formes rares qui existent moins souvent dans le manuscrit (0,30 pour 0,40). Le détail des versions successives suit.
 
 **Résultat de la première version.** Un procédé de copiste en six gestes, sans aucun message, reproduit les onze propriétés mesurées des pages B : 32 valeurs sur 33 tombent dans l'intervalle fixé, sur trois textes fabriqués. Le critère strict, les trois textes à 11 sur 11, est manqué d'une valeur. Appliqué aux pages A sans rien retoucher, le même procédé n'en reproduit que 7 à 8 sur 11. Et il fabrique trop de formes de mots qui n'existent pas dans le manuscrit. Un tel procédé **suffit presque** à expliquer la structure du texte ; cela ne prouve pas que le manuscrit a été fait ainsi. Une seconde version, avec une grille de formation des mots, ne corrige pas le défaut des formes ; une troisième, fondée sur l'enchaînement habituel des signes, atteint 12 mesures sur 13 (voir plus bas).
 
@@ -266,6 +266,48 @@ Les quatre mesures d'ordre des mots restent dans le bruit. [Détail](EVALUATION3
 2. marquer le début des lignes avec des mots qui existent ailleurs ;
 3. rapprocher les mots voisins autant que le manuscrit sans les répéter davantage.
 
+## Quatrième version : débuts de ligne et de paragraphe corrigés
+
+Ajout des 27 et 28 décembre. Code et addendum commités avant la mise au point (commit `647d363`), réglages avant chaque évaluation (dernier : commit `c923d7c`).
+
+**Résultat.** C'est la meilleure version : 7 écarts sur 13 pour les pages B, contre 9 pour la version 3. Les effets de début et de fin de ligne et la ressemblance entre voisins sont maintenant dans le bruit. Ce qui reste est presque entièrement du vocabulaire : le procédé produit toujours trop peu de formes uniques, et ses formes rares existent moins souvent dans le manuscrit.
+
+**Ce qui a changé**, d'après l'[étude des débuts de ligne](../2026-12-26-debuts-de-ligne/RAPPORT.md) :
+
+1. en début de paragraphe, un signe orné (`p`, `t`, `k`, `f`) est mis devant un mot ordinaire ;
+2. en début de ligne, une fois sur deux le scribe choisit un mot commençant par `d`, `y`, `s` ou `t`, une fois sur deux il met ce signe devant un mot ordinaire ;
+3. le premier signe n'est jamais remplacé.
+
+Le texte fabriqué reprend la place des débuts de paragraphe du manuscrit.
+
+**Deux évaluations**, chacune sur 30 tirages neufs :
+
+| Mesure | Voynich | Version 3 | Version 4, première notation | Version 4, notation corrigée |
+|---|---:|---:|---:|---:|
+| Répétition immédiate | 1,35 | 1,02 – 1,55 | 0,62 – 1,12 ✗ | 0,77 – 1,15 ✗ |
+| Ressemblance entre voisins | 0,012 | 0,003 – 0,008 ✗ | 0,002 – 0,007 ✗ | **0,010 – 0,016** |
+| Effet de début de ligne | 0,218 | 0,186 – 0,212 ✗ | **0,217 – 0,245** | **0,194 – 0,223** |
+| Effet de fin de ligne | 0,096 | 0,101 – 0,123 ✗ | 0,055 – 0,067 ✗ | **0,090 – 0,107** |
+| Alignement vertical | 1,67 | 1,17 – 1,96 | 1,15 – 2,03 | 1,16 – 1,90 |
+| Suites de trois mots répétées | 3,85 | 1,96 – 3,86 | 0,73 – 3,85 ✗ | 1,83 – 7,67 |
+| Sens dans l'ordre des mots | 0,203 | 0,177 – 0,278 | 0,220 – 0,336 ✗ | 0,124 – 0,272 |
+| Formes différentes par mot | 0,207 | 0,181 – 0,187 ✗ | 0,187 – 0,195 ✗ | 0,180 – 0,189 ✗ |
+| Part de formes uniques | 0,678 | 0,548 – 0,566 ✗ | 0,573 – 0,597 ✗ | 0,539 – 0,575 ✗ |
+| Longueur moyenne des mots | 5,09 | 4,93 – 4,99 ✗ | 5,07 – 5,15 | 5,12 – 5,18 ✗ |
+| Prévisibilité du signe suivant | 2,18 | 2,22 – 2,25 ✗ | 2,19 – 2,21 ✗ | 2,19 – 2,22 ✗ |
+| Mots existant dans la section | 0,83 | 0,78 – 0,79 ✗ | 0,80 – 0,81 ✗ | 0,79 – 0,80 ✗ |
+| Formes existant dans la section | 0,40 | 0,27 – 0,28 ✗ | 0,30 – 0,31 ✗ | 0,29 – 0,30 ✗ |
+| **Écarts sur 13** | | **9** | **10** | **7** |
+
+✗ : la valeur du Voynich est hors de l'étendue des 30 tirages.
+
+- **Première notation : 10 écarts.** L'effet de début de ligne était corrigé, mais la mise au point avait cassé trois mesures d'ordre des mots. La notation des essais divisait chaque écart par l'écart-type de la mesure, minuscule pour le vocabulaire, qui écrasait tout le reste.
+- **Notation corrigée : 7 écarts.** L'écart-type est borné par 5 % de la valeur du Voynich. Cette correction a été décidée après avoir vu le résultat décevant ; les deux évaluations sont donc données.
+- **Ce qui reste** se range en deux groupes. Des écarts très petits : longueur des mots (+1 %), prévisibilité du signe suivant (+1 %), mots existants (−4 %). Et trois écarts nets : formes uniques (0,56 pour 0,68), formes existantes (0,30 pour 0,40), répétition immédiate (0,96 pour 1,35).
+- **La répétition immédiate est sortie du bruit** alors qu'elle y était dans la version 3. Avec ces réglages, le procédé ne recopie tel quel que 18 % du temps.
+
+[Détail de la première évaluation](EVALUATION4.json) · [notation corrigée](EVALUATION4b.json)
+
 ## Ce que cela dit, et ne dit pas
 
 - Six gestes simples, sans message, suffisent à produire à la fois la répétition des mots, la ressemblance entre voisins, les effets de début et de fin de ligne, l'ordre privilégié de certains mots et les statistiques de vocabulaire des pages B.
@@ -277,7 +319,7 @@ Les quatre mesures d'ordre des mots restent dans le bruit. [Détail](EVALUATION3
 ## Suites possibles
 
 - Trouver des règles de formation plus fines que la grille en douze cases : elles doivent produire beaucoup de formes rares qui restent bien formées.
-- Étudier comment sont faits les mots de début de ligne du manuscrit : ils sont différents des autres et pourtant bien formés.
+- Refaire la validation sur les pages A avec la quatrième version.
 - Chercher ce qui donne au manuscrit autant de formes uniques : une réserve de départ bien plus large, ou une règle de formation que le procédé n'a pas.
 - Ajouter à la batterie la mesure sur les formes, et une mesure de la répartition des mots d'une page à l'autre.
 
@@ -292,6 +334,8 @@ python3 fabriquer3.py evaluer REGLAGES3_A.json EVALUATION3_reglagesA.json A
 python3 fabriquer3.py evaluer REGLAGES3.json EVALUATION3_reglagesB.json B
 python3 bruit.py BRUIT.json
 python3 regler_bruit.py evaluer REGLAGES3_bruit.json EVALUATION3_bruit.json
+python3 fabriquer4.py evaluer REGLAGES4.json EVALUATION4.json
+GRAINE0=401 python3 fabriquer4.py evaluer REGLAGES4b.json EVALUATION4b.json
 ```
 
 Environ dix minutes. La recherche des réglages se relance avec `python3 fabriquer.py chercher 30 essais.json` ; ses journaux n'ont pas été conservés dans le dépôt.
