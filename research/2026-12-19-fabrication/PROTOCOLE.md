@@ -87,3 +87,17 @@ Rédigé et commité avant le calcul.
 Pour les deux mesures de formes des mots, la valeur de référence reste celle d'une moitié du Voynich comparée à l'autre, qui n'est pas construite exactement comme celle du texte fabriqué ; elles sont rapportées à part.
 
 **Lecture.** Le compte des vrais écarts remplace le compte des mesures « dans l'intervalle » comme bilan du procédé.
+
+## Addendum du 25 décembre : régler sur le bruit mesuré
+
+Rédigé et commité avant le calcul.
+
+**Question.** Les neuf écarts des pages B tiennent-ils aux réglages, cherchés jusqu'ici pour entrer dans des intervalles trop larges, ou au procédé lui-même ?
+
+**Essai.** Mêmes règles (version 3). Les onze réglages sont cherchés à nouveau sur les pages B. Chaque essai est noté par la somme, sur les 13 mesures, des carrés de l'écart au Voynich divisé par l'écart-type de la mesure sur les 30 tirages du 24 décembre. La recherche part des réglages actuels et retient à chaque pas le meilleur essai : 80 essais.
+
+**Évaluation.** Trente textes neufs (graines 201 à 230) avec les réglages retenus. Même règle que le 24 décembre : une mesure est un vrai écart si la valeur du Voynich est hors de l'étendue des 30 tirages.
+
+**Lecture.**
+- Si le nombre d'écarts tombe à 2 ou moins, les écarts tenaient aux réglages.
+- S'il reste des écarts sur le vocabulaire, le procédé ne produit pas la richesse de formes du manuscrit, quels que soient ses réglages.
