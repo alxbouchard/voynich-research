@@ -2,7 +2,7 @@
 
 30 décembre 2026. **Aucun déchiffrement. Aucune traduction.**
 
-**Résultat.** Le premier geste essayé, inventer parfois un mot neuf, ne ferme pas l'écart : la part de formes uniques passe de 0,55 à 0,57 sur les pages A, pour 0,69 dans le manuscrit, et la vérification sur les pages B échoue (10 écarts sur 13). L'étude donne en revanche un diagnostic précis. Le manuscrit oppose un petit noyau de mots très fréquents à un grand nombre de mots écrits une seule fois ; le procédé fabrique à la place trop de mots de fréquence moyenne. Un second changement, ne plus recopier les variantes, est retenu : il porte la part de formes uniques à 0,64–0,65 dans les deux groupes de pages, sans fermer l'écart ni réduire le nombre total d'écarts.
+**Résultat.** Le premier geste essayé, inventer parfois un mot neuf, ne ferme pas l'écart : la part de formes uniques passe de 0,55 à 0,57 sur les pages A, pour 0,69 dans le manuscrit, et la vérification sur les pages B échoue (10 écarts sur 13). L'étude donne en revanche un diagnostic précis. Le manuscrit oppose un petit noyau de mots très fréquents à un grand nombre de mots écrits une seule fois ; le procédé fabrique à la place trop de mots de fréquence moyenne. Un second changement, ne plus recopier les variantes, est retenu : il porte la part de formes uniques à 0,64–0,65 dans les deux groupes de pages, sans fermer l'écart ni réduire le nombre total d'écarts. Un troisième, un noyau de mots favoris, rétablit la concentration du texte sur quelques mots mais n'est pas retenu : il ajoute un écart sur les pages B.
 
 Tout a été mis au point sur les pages A ; les pages B n'ont été regardées qu'une fois, à la fin, sans retouche. [Protocole](PROTOCOLE.md) commité avant le calcul (commit `d538ee1`), addendum et geste avant la mise au point (commit `468a339`), réglages avant les évaluations (commit `b891af6`).
 
@@ -101,6 +101,42 @@ La règle fixée demandait une réduction de l'écart sur les formes uniques pou
 
 Les mots écrits une seule fois ont maintenant la bonne part. La classe moyenne reste trop nombreuse, et le noyau de mots très fréquents trop maigre. Ne plus recopier les variantes règle donc la moitié du diagnostic : le nuage de formes jetables, pas le noyau. [Détail](SPECTRE_version6.json)
 
+## Version 7 : un noyau de mots favoris
+
+Ajout du 1er janvier. Code et addendum commités avant la mise au point (commit `5829c45`), réglages avant les évaluations (commit `0b57cbf`).
+
+**Résultat.** Le noyau fait ce qu'on lui demandait : la part du texte tenue par les formes très fréquentes se rapproche du manuscrit dans les deux groupes de pages. Sur les pages A, le procédé descend à 8 écarts sur 13. Mais sur les pages B, non retouchées, il monte à 11. La règle fixée d'avance n'est pas remplie : **le changement n'est pas retenu tel quel.**
+
+**Ce qui a changé.** Une fois sur cinq (20,5 % après mise au point), le scribe écrit tel quel l'un de ses 50 mots favoris. Tous les autres réglages de la version 6 sont restés bloqués, sauf la part de variantes du mot voisin.
+
+| Part des mots dont la forme apparaît… | Manuscrit A | Version 6 | Version 7 | Manuscrit B | Version 6 | Version 7 |
+|---|---:|---:|---:|---:|---:|---:|
+| 1 fois | 19,6 % | 18,9 % | 15,8 % | 14,0 % | 14,7 % | 12,1 % |
+| 6 à 20 fois | 18,5 % | 32,6 % | 24,7 % | 14,3 % | 23,3 % | 21,6 % |
+| plus de 20 fois | 44,5 % | 29,8 % | **42,0 %** | 59,3 % | 48,0 % | **53,8 %** |
+
+Cinq tirages par groupe. Le noyau est presque rétabli pour A. La classe moyenne diminue sans atteindre sa valeur, et les mots écrits une seule fois reculent un peu. [Détail](SPECTRE_version7.json)
+
+| 30 tirages | Pages A, version 6 | Pages A, version 7 | Pages B sans retouche, version 6 | Pages B sans retouche, version 7 |
+|---|---:|---:|---:|---:|
+| Écarts sur 13 | 9 | **8** | 10 | **11** |
+
+- **Pages A :** la répétition immédiate, la ressemblance entre voisins, le début de ligne, l'alignement vertical et le sens dans l'ordre des mots sont dans le bruit. Les formes existantes y sont presque (0,37 – 0,39 pour 0,39). Restent le vocabulaire (formes uniques 0,62 – 0,65 pour 0,69), la longueur des mots, devenue trop courte (4,59 pour 4,79), et la fin de ligne.
+- **Pages B :** les mots existants entrent dans le bruit, mais la longueur des mots chute (4,88 pour 5,09), l'alignement vertical et les suites répétées deviennent trop faibles, le début de ligne trop fort.
+- **La longueur des mots** est le prix du noyau : les mots favoris sont courts, et en écrire un sur cinq raccourcit tout le texte.
+
+[Pages A](../2026-12-19-fabrication/EVALUATION7_A.json) · [pages B](../2026-12-19-fabrication/EVALUATION7_B_sans_retouche.json)
+
+## Bilan des versions mises au point sur A
+
+| Version | Changement | Écarts A | Écarts B, sans retouche | Retenu ? |
+|---|---|---:|---:|---|
+| 5 | Inventer parfois un mot neuf | 9 | 10 | non |
+| 6 | Ne pas recopier les variantes | 9 | 10 | oui : formes uniques rapprochées dans les deux groupes |
+| 7 | Noyau de 50 mots favoris | 8 | 11 | non : plus d'écarts sur B |
+
+Chaque geste corrige ce qu'il vise et dérègle autre chose. Les réglages trouvés sur A ne se transportent pas à B : le compte d'écarts sur B ne descend jamais sous 10 sans retouche.
+
 ## Ce que cela dit, et ne dit pas
 
 - L'écart de vocabulaire ne vient pas d'un manque d'invention : inventer davantage ne le ferme pas.
@@ -110,7 +146,7 @@ Les mots écrits une seule fois ont maintenant la bonne part. La classe moyenne 
 
 ## Suite possible
 
-Le noyau reste à corriger : dans le manuscrit, moins d'une centaine de formes font près de la moitié du texte des pages A. Il faudrait que le scribe revienne beaucoup plus souvent à ses quelques mots favoris. Et la ressemblance entre voisins est à ramener à sa valeur, sans reperdre les formes uniques.
+Deux points précis restent : le noyau raccourcit les mots, et les réglages de A ne valent pas pour B. Avant d'ajouter un geste de plus, il serait plus utile de faire relire l'ensemble : sept versions ont été essayées par la même personne, avec une batterie de mesures qu'elle a elle-même choisie.
 
 ## Reproduction
 
@@ -121,4 +157,6 @@ SECTION=A GRAINE0=801 python3 fabriquer4.py evaluer REGLAGES5_A.json EVALUATION5
 SECTION=B GRAINE0=901 python3 fabriquer4.py evaluer REGLAGES5_A.json EVALUATION5_B_sans_retouche.json
 SECTION=A GRAINE0=1001 python3 fabriquer4.py evaluer REGLAGES6_A.json EVALUATION6_A.json
 SECTION=B GRAINE0=1101 python3 fabriquer4.py evaluer REGLAGES6_A.json EVALUATION6_B_sans_retouche.json
+SECTION=A GRAINE0=1201 python3 fabriquer4.py evaluer REGLAGES7_A.json EVALUATION7_A.json
+SECTION=B GRAINE0=1301 python3 fabriquer4.py evaluer REGLAGES7_A.json EVALUATION7_B_sans_retouche.json
 ```
