@@ -2,7 +2,7 @@
 
 19 décembre 2026. **Aucun déchiffrement. Aucune traduction.** Le texte fabriqué ici n'a aucun sens par construction.
 
-**Résultat.** Un procédé de copiste en six gestes, sans aucun message, reproduit les onze propriétés mesurées des pages B : 32 valeurs sur 33 tombent dans l'intervalle fixé, sur trois textes fabriqués. Le critère strict, les trois textes à 11 sur 11, est manqué d'une valeur. Appliqué aux pages A sans rien retoucher, le même procédé n'en reproduit que 7 à 8 sur 11. Et il fabrique trop de formes de mots qui n'existent pas dans le manuscrit. Un tel procédé **suffit presque** à expliquer la structure du texte ; cela ne prouve pas que le manuscrit a été fait ainsi.
+**Résultat de la première version.** Un procédé de copiste en six gestes, sans aucun message, reproduit les onze propriétés mesurées des pages B : 32 valeurs sur 33 tombent dans l'intervalle fixé, sur trois textes fabriqués. Le critère strict, les trois textes à 11 sur 11, est manqué d'une valeur. Appliqué aux pages A sans rien retoucher, le même procédé n'en reproduit que 7 à 8 sur 11. Et il fabrique trop de formes de mots qui n'existent pas dans le manuscrit. Un tel procédé **suffit presque** à expliquer la structure du texte ; cela ne prouve pas que le manuscrit a été fait ainsi. Une seconde version, avec une grille de formation des mots, ne corrige pas le défaut des formes (voir plus bas).
 
 Le [protocole](PROTOCOLE.md), la batterie et les intervalles ont été commités avant la construction du procédé (commit `a2cd70f`), les réglages avant l'évaluation (commit `cef7114`).
 
@@ -71,6 +71,40 @@ Mesure ajoutée après l'évaluation, hors protocole ([détail](FORMES.json)).
 
 Le procédé invente environ deux fois trop de formes inconnues du manuscrit, par exemple `dqotey`, `lqol`, `qoqor`. Le vrai texte respecte des règles de construction des mots plus strictes que mes 43 retouches. La batterie ne mesurait pas ce point.
 
+## Seconde version : une grille de formation des mots
+
+Ajout du 20 décembre. Addendum commité avant la construction (commit `25845b3`), réglages avant l'évaluation (commit `d048c2f`).
+
+**Résultat.** La grille ne règle pas le défaut. Elle rapproche un peu les formes fabriquées de celles du manuscrit, mais pas assez, et l'ensemble est moins bon que la première version : 8 mesures sur 13 pour les pages B, contre 11 sur 11 auparavant sur la batterie d'origine.
+
+**Ce qui a changé.** Les 43 retouches sont remplacées par une grille en douze cases tirée de la littérature : un mot est une suite de cases dans un ordre fixe (`q s d`, `o y`, `l r`, `t k p f`, `ch sh`, `cth ckh cph cfh`, `e ee eee`, `s d`, `o a`, `i ii iii`, `d l r m n`, `y`). Une retouche change, vide ou remplit une case. La grille lit 78 % des mots des pages B en un passage et 12 % en deux ; 11 % lui échappent.
+
+Trois étapes de mise au point, 96 essais :
+
+| Étape | Mots fabriqués existant dans les pages B | Formes existantes | Part de formes uniques |
+|---|---:|---:|---:|
+| Cible | 0,66 – 0,99 | 0,32 – 0,48 | 0,54 – 0,81 |
+| Première version (43 retouches) | 0,62 | 0,18 | 0,60 |
+| Grille seule | 0,52 | 0,15 | 0,57 |
+| Grille + enchaînements déjà présents dans 200 mots de départ | 0,79 – 0,82 | 0,34 – 0,38 | 0,33 – 0,39 |
+| Grille + enchaînements, 800 mots de départ (version figée) | 0,64 | 0,27 | 0,53 |
+
+- La grille seule fait pire que les retouches : des cases remplies au hasard donnent des combinaisons que le manuscrit n'emploie pas.
+- En n'autorisant que les enchaînements de signes déjà présents dans les mots de départ, les formes deviennent réalistes, mais le procédé n'invente plus assez : trop peu de formes uniques.
+- Aucun réglage n'a donné les deux à la fois. Le Voynich a beaucoup de formes rares **et** ces formes rares respectent des règles : c'est ce que ce procédé ne sait pas faire.
+
+**Évaluation de la version figée**, trois textes par ligne :
+
+| Texte | Mesures dans l'intervalle, sur 13 | Mesures manquées chaque fois |
+|---|---:|---|
+| Pages B | 8 · 8 · 8 | suites répétées, formes uniques, mots existants, formes existantes |
+| Pages A, sans rien retoucher | 5 · 6 · 4 | répétition, début et fin de ligne, alignement vertical, suites répétées, mots et formes existants |
+| Pages A, trois réglages repris | 7 · 9 · 7 | début de ligne, suites répétées, formes existantes |
+
+Reprendre trois réglages pour les pages A (marque de début de ligne, copie de suites, copie telle quelle) ne suffit pas : 7 à 9 mesures sur 13. Les suites répétées restent 6 à 15 fois au-dessus du hasard, pour une cible de 1,3 à 2,8. [Détail](EVALUATION2.json)
+
+**Bilan des deux versions.** La première reproduit la structure du texte (ordre, lignes, répétitions) mais invente des mots mal formés. La seconde forme mieux les mots mais perd une partie de la structure. La fabrication des mots est donc la partie du manuscrit que ce procédé n'explique pas.
+
 ## Ce que cela dit, et ne dit pas
 
 - Six gestes simples, sans message, suffisent à produire à la fois la répétition des mots, la ressemblance entre voisins, les effets de début et de fin de ligne, l'ordre privilégié de certains mots et les statistiques de vocabulaire des pages B.
@@ -81,8 +115,8 @@ Le procédé invente environ deux fois trop de formes inconnues du manuscrit, pa
 
 ## Suites possibles
 
-- Remplacer la liste de retouches par des règles de construction des mots, pour ne plus inventer de formes impossibles.
-- Régler séparément les pages A et vérifier si trois réglages suffisent à passer de B à A.
+- Trouver des règles de formation plus fines que la grille en douze cases : elles doivent produire beaucoup de formes rares qui restent bien formées.
+- Régler entièrement à part les pages A ; trois réglages ne suffisent pas.
 - Ajouter à la batterie la mesure sur les formes, et une mesure de la répartition des mots d'une page à l'autre.
 
 ## Reproduction
@@ -90,6 +124,7 @@ Le procédé invente environ deux fois trop de formes inconnues du manuscrit, pa
 ```sh
 python3 batterie.py REFERENCES.json
 python3 fabriquer.py evaluer REGLAGES.json EVALUATION.json
+python3 fabriquer2.py evaluer REGLAGES2.json EVALUATION2.json REGLAGES2_A.json
 ```
 
 Environ dix minutes. La recherche des réglages se relance avec `python3 fabriquer.py chercher 30 essais.json` ; ses journaux n'ont pas été conservés dans le dépôt.

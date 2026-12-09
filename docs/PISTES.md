@@ -29,7 +29,7 @@ L'étude du [zodiaque](../research/2026-12-11-zodiaque-anneaux/RAPPORT.md) ne tr
 
 ## Procédé de fabrication
 
-L'étude [fabrication](../research/2026-12-19-fabrication/RAPPORT.md) reproduit presque toutes les mesures des pages B avec un procédé sans message. Suites : des règles de construction des mots à la place de la liste de retouches ; un réglage propre aux pages A ; une mesure des formes de mots dans la batterie.
+L'étude [fabrication](../research/2026-12-19-fabrication/RAPPORT.md) reproduit presque toutes les mesures des pages B avec un procédé sans message. Une grille de formation en douze cases a été essayée sans succès. Suites : des règles de formation plus fines, qui donnent beaucoup de formes rares bien formées ; un réglage entièrement propre aux pages A.
 
 ## Autres pistes non épuisées
 
