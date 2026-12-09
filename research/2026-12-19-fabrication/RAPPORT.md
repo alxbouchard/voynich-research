@@ -2,7 +2,7 @@
 
 19 décembre 2026. **Aucun déchiffrement. Aucune traduction.** Le texte fabriqué ici n'a aucun sens par construction.
 
-**Bilan au 28 décembre.** Un procédé de copiste en six gestes, sans message, reproduit l'ordre des mots du Voynich, ses effets de début et de fin de ligne et la ressemblance entre mots voisins. Jugée sur le bruit de 30 tirages, sa quatrième version reste distincte du manuscrit sur 7 mesures sur 13 pour les pages B, presque toutes de vocabulaire : trop peu de formes uniques (0,56 pour 0,68), et des formes rares qui existent moins souvent dans le manuscrit (0,30 pour 0,40). Le détail des versions successives suit.
+**Bilan au 29 décembre.** Un procédé de copiste en six gestes, sans message, reproduit l'ordre des mots du Voynich et, sur les pages B, ses effets de ligne et la ressemblance entre mots voisins. Jugée sur le bruit de 30 tirages, sa quatrième version reste distincte du manuscrit sur 7 mesures sur 13 pour les pages B et sur 9 à 10 pour les pages A, où elle fait moins bien que la version précédente. L'écart constant est le vocabulaire : trop peu de formes uniques, et des formes rares qui existent moins souvent dans le manuscrit. Une partie du progrès obtenu sur B tient à l'ajustement. Le détail des versions successives suit.
 
 **Résultat de la première version.** Un procédé de copiste en six gestes, sans aucun message, reproduit les onze propriétés mesurées des pages B : 32 valeurs sur 33 tombent dans l'intervalle fixé, sur trois textes fabriqués. Le critère strict, les trois textes à 11 sur 11, est manqué d'une valeur. Appliqué aux pages A sans rien retoucher, le même procédé n'en reproduit que 7 à 8 sur 11. Et il fabrique trop de formes de mots qui n'existent pas dans le manuscrit. Un tel procédé **suffit presque** à expliquer la structure du texte ; cela ne prouve pas que le manuscrit a été fait ainsi. Une seconde version, avec une grille de formation des mots, ne corrige pas le défaut des formes ; une troisième, fondée sur l'enchaînement habituel des signes, atteint 12 mesures sur 13 (voir plus bas).
 
@@ -308,6 +308,39 @@ Le texte fabriqué reprend la place des débuts de paragraphe du manuscrit.
 
 [Détail de la première évaluation](EVALUATION4.json) · [notation corrigée](EVALUATION4b.json)
 
+## La quatrième version sur les pages A : la validation échoue
+
+Ajout du 29 décembre. Addendum commité avant le calcul (commit `ee06b8a`), réglages avant la seconde évaluation (commit `a5c39ae`).
+
+**Résultat.** La quatrième version décrit moins bien les pages A que la version 3 : 10 écarts sur 13 avec les réglages de B, 9 après un réglage à part, contre 7 pour la version 3. Le progrès obtenu sur les pages B ne se transporte pas aux pages A.
+
+| Mesure | Voynich A | Version 3, réglée sur A | Version 4, réglages de B | Version 4, réglée sur A |
+|---|---:|---:|---:|---:|
+| Répétition immédiate | 1,22 | 1,15 – 1,64 | 0,667 – 1,12 ✗ | 0,634 – 1,18 ✗ |
+| Ressemblance entre voisins | 0,018 | 0,006 – 0,015 ✗ | 0,009 – 0,017 ✗ | 0,010 – 0,017 ✗ |
+| Effet de début de ligne | 0,129 | 0,096 – 0,121 ✗ | 0,088 – 0,122 ✗ | 0,117 – 0,148 |
+| Effet de fin de ligne | 0,086 | 0,064 – 0,081 ✗ | 0,082 – 0,101 | 0,068 – 0,087 |
+| Alignement vertical | 1,05 | 1,03 – 1,67 | 1,11 – 2,05 ✗ | 1,11 – 2,18 ✗ |
+| Suites de trois mots répétées | 2,37 | 1,67 – 15,00 | 0,882 – 33,75 | 2,41 – 12,50 ✗ |
+| Sens dans l'ordre des mots | 0,173 | -0,005 – 0,389 | -0,076 – 0,521 | 0,013 – 0,504 |
+| Formes différentes par mot | 0,286 | 0,249 – 0,266 ✗ | 0,240 – 0,253 ✗ | 0,215 – 0,229 ✗ |
+| Part de formes uniques | 0,688 | 0,568 – 0,598 ✗ | 0,554 – 0,591 ✗ | 0,534 – 0,568 ✗ |
+| Longueur moyenne des mots | 4,79 | 4,76 – 4,87 | 4,89 – 4,98 ✗ | 4,75 – 4,86 |
+| Prévisibilité du signe suivant | 2,32 | 2,33 – 2,36 ✗ | 2,29 – 2,32 ✗ | 2,28 – 2,30 ✗ |
+| Mots existant dans la section | 0,760 | 0,751 – 0,769 | 0,762 – 0,776 ✗ | 0,773 – 0,799 ✗ |
+| Formes existant dans la section | 0,393 | 0,327 – 0,353 ✗ | 0,325 – 0,347 ✗ | 0,333 – 0,354 ✗ |
+| **Écarts sur 13** | | **7** | **10** | **9** |
+
+✗ : la valeur du Voynich est hors de l'étendue des 30 tirages.
+
+- **Ce qui marche pour A une fois réglé :** les effets de début et de fin de ligne, la longueur des mots, le sens dans l'ordre des mots.
+- **Ce qui ne marche pas :** le vocabulaire, comme pour B, mais plus nettement. Les formes différentes par mot tombent à 0,22 pour 0,29 dans le manuscrit, et les formes uniques à 0,55 pour 0,69.
+- **La répétition immédiate est trop faible** dans les deux essais, comme pour B avec cette version.
+- **Deux écarts dépendent de la transcription ou du bruit.** L'alignement vertical vaut 1,05 dans ZL mais 1,34 dans IT, valeur qui tombe dans l'étendue des tirages. Les suites répétées varient de 0,9 à 34 d'un tirage à l'autre sans retouche : cette mesure reste inutilisable sur une section de cette taille.
+- **Régler à part n'apporte presque rien** : 10 écarts sans retouche, 9 après. Ce qui sépare le procédé des pages A ne tient donc pas à ses réglages.
+
+**Ce que cela veut dire.** Sur les pages B, la quatrième version passait de 9 à 7 écarts. Mais elle avait été mise au point sur ces pages, au fil de plusieurs séries d'essais. Sur les pages A, qui n'ont servi à aucune de ces mises au point, elle fait moins bien que la version précédente. Une partie du progrès sur B tient donc à l'ajustement et non au procédé. [Sans retouche](EVALUATION4_A_sans_retouche.json) · [réglée à part](EVALUATION4_A_reglee.json)
+
 ## Ce que cela dit, et ne dit pas
 
 - Six gestes simples, sans message, suffisent à produire à la fois la répétition des mots, la ressemblance entre voisins, les effets de début et de fin de ligne, l'ordre privilégié de certains mots et les statistiques de vocabulaire des pages B.
@@ -319,7 +352,7 @@ Le texte fabriqué reprend la place des débuts de paragraphe du manuscrit.
 ## Suites possibles
 
 - Trouver des règles de formation plus fines que la grille en douze cases : elles doivent produire beaucoup de formes rares qui restent bien formées.
-- Refaire la validation sur les pages A avec la quatrième version.
+- Chercher une règle de vocabulaire sur les pages A d'abord, puis la vérifier sur B, pour ne plus ajuster et valider sur les mêmes pages.
 - Chercher ce qui donne au manuscrit autant de formes uniques : une réserve de départ bien plus large, ou une règle de formation que le procédé n'a pas.
 - Ajouter à la batterie la mesure sur les formes, et une mesure de la répartition des mots d'une page à l'autre.
 
@@ -336,6 +369,8 @@ python3 bruit.py BRUIT.json
 python3 regler_bruit.py evaluer REGLAGES3_bruit.json EVALUATION3_bruit.json
 python3 fabriquer4.py evaluer REGLAGES4.json EVALUATION4.json
 GRAINE0=401 python3 fabriquer4.py evaluer REGLAGES4b.json EVALUATION4b.json
+SECTION=A GRAINE0=501 python3 fabriquer4.py evaluer REGLAGES4b.json EVALUATION4_A_sans_retouche.json
+SECTION=A GRAINE0=601 python3 fabriquer4.py evaluer REGLAGES4_A.json EVALUATION4_A_reglee.json
 ```
 
 Environ dix minutes. La recherche des réglages se relance avec `python3 fabriquer.py chercher 30 essais.json` ; ses journaux n'ont pas été conservés dans le dépôt.
