@@ -2,7 +2,7 @@
 
 ## État au 8 décembre 2026
 
-Les clés selon la position (phase 18) ont été testées. Le signal obtenu en finale se retrouve dans des textes produits sans message (phase 19). Les phases 20 à 51 et les 75 études thématiques n'ont validé aucune lecture ; voir le [bilan](BILAN.md) et les [découvertes](../DECOUVERTES.md).
+Les clés selon la position (phase 18) ont été testées. Le signal obtenu en finale se retrouve dans des textes produits sans message (phase 19). Les phases 20 à 51 et les 76 études thématiques n'ont validé aucune lecture ; voir le [bilan](BILAN.md) et les [découvertes](../DECOUVERTES.md).
 
 ## Dernier test : un mot pour une ou deux lettres
 
@@ -15,7 +15,8 @@ Suites directes, par ordre d'utilité :
 - Signes nuls et abréviations de deux lettres : [faits le 14 décembre](../research/2026-12-14-nuls-et-abreviations/RAPPORT.md), écartés avec des tests puissants.
 - Transposition : [faite le 15 décembre](../research/2026-12-15-transposition/RAPPORT.md). Mots à l'envers, signes déplacés et anagrammes sont écartés.
 - Reste dans cette famille : transpositions par colonnes ou par grille, abréviations plus longues ou dépendant de la place dans le mot.
-- Tester la famille opposée, où un mot renvoie à une entrée de répertoire. Elle ne se résout pas par le texte seul : il faut un passage dont le contenu est connu par ailleurs.
+- Répertoire mot pour mot appliqué à un texte suivi : [écarté le 16 décembre](../research/2026-12-16-repertoire/RAPPORT.md) par la répétition immédiate des mots.
+- Restent hors de portée du texte seul : une liste ou une table de nombres, une notation propre, ou un texte sans message. Un progrès demanderait un passage dont le contenu est connu par ailleurs.
 
 ## Mots et dessins
 
