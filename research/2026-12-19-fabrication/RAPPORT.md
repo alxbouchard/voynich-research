@@ -341,6 +341,10 @@ Ajout du 29 décembre. Addendum commité avant le calcul (commit `ee06b8a`), ré
 
 **Ce que cela veut dire.** Sur les pages B, la quatrième version passait de 9 à 7 écarts. Mais elle avait été mise au point sur ces pages, au fil de plusieurs séries d'essais. Sur les pages A, qui n'ont servi à aucune de ces mises au point, elle fait moins bien que la version précédente. Une partie du progrès sur B tient donc à l'ajustement et non au procédé. [Sans retouche](EVALUATION4_A_sans_retouche.json) · [réglée à part](EVALUATION4_A_reglee.json)
 
+## Cinquième version
+
+Un geste « mot neuf » a été ajouté et mis au point sur les pages A, puis vérifié une seule fois sur B. Il n'est pas retenu : voir l'[étude des formes uniques](../2026-12-30-formes-uniques/RAPPORT.md).
+
 ## Ce que cela dit, et ne dit pas
 
 - Six gestes simples, sans message, suffisent à produire à la fois la répétition des mots, la ressemblance entre voisins, les effets de début et de fin de ligne, l'ordre privilégié de certains mots et les statistiques de vocabulaire des pages B.
