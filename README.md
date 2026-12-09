@@ -1,12 +1,12 @@
 # Voynich : carnet de recherche et expériences
 
-**Mise à jour du 8 décembre 2026.** Le carnet couvre les 51 phases et 74 études sur les signes, les plantes, les bains et les diagrammes. [Consulter les découvertes et leurs rapports](DECOUVERTES.md).
+**Mise à jour du 8 décembre 2026.** Le carnet couvre les 51 phases et 75 études sur les signes, les plantes, les bains et les diagrammes. [Consulter les découvertes et leurs rapports](DECOUVERTES.md).
 
 **État : aucun déchiffrement, aucune langue et aucune traduction validés dans ce projet.**
 
 **Documentation sur Google Drive : [ouvrir le dossier partagé](https://drive.google.com/drive/folders/1bHdug2Ng5kM1uNuCQiDq9LqFK9kDE2hm?usp=sharing).** Ce dossier a été fourni par Alex pour centraliser la documentation de recherche. Ses autorisations de partage sont gérées dans Google Drive.
 
-Ce dépôt réunit les 51 phases et 74 études thématiques d'une étude exploratoire du manuscrit Voynich, Beinecke MS 408, menée avec l'assistance de ChatGPT/Codex. Il conserve les expériences réellement exécutées, leurs sources, les résultats négatifs, les corrections et les limites. Il ne constitue ni un article évalué par les pairs ni une expertise paléographique indépendante.
+Ce dépôt réunit les 51 phases et 75 études thématiques d'une étude exploratoire du manuscrit Voynich, Beinecke MS 408, menée avec l'assistance de ChatGPT/Codex. Il conserve les expériences réellement exécutées, leurs sources, les résultats négatifs, les corrections et les limites. Il ne constitue ni un article évalué par les pairs ni une expertise paléographique indépendante.
 
 ## Commencer
 
@@ -16,7 +16,7 @@ Ce dépôt réunit les 51 phases et 74 études thématiques d'une étude explora
 - [Sources et ressources](docs/SOURCES.md) : transcriptions, images Yale, imagerie multispectrale et travaux étudiés.
 - [Journal et corrections](docs/JOURNAL.md) : évolution des hypothèses et traçabilité de cette migration.
 - [Pistes ouvertes](docs/PISTES.md) : tests possibles et critères de réussite.
-- [Découvertes et études thématiques](DECOUVERTES.md) : les 74 études menées après les phases numérotées.
+- [Découvertes et études thématiques](DECOUVERTES.md) : les 75 études menées après les phases numérotées.
 
 ## Ce que nous avons établi
 
