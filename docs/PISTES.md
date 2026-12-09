@@ -29,7 +29,7 @@ L'étude du [zodiaque](../research/2026-12-11-zodiaque-anneaux/RAPPORT.md) ne tr
 
 ## Procédé de fabrication
 
-L'étude [fabrication](../research/2026-12-19-fabrication/RAPPORT.md) reproduit presque toutes les mesures des pages B avec un procédé sans message. La troisième version, fondée sur l'[enchaînement des signes](../research/2026-12-21-formation-des-mots/RAPPORT.md), atteint 12 mesures sur 13 pour B. Réglé à part, il atteint 10 à 11 mesures sur 13 pour A. Jugé sur le bruit de 30 tirages, il reste distinct du manuscrit sur 9 mesures sur 13 pour B. Suites : régler le procédé sur le bruit mesuré plutôt que sur des intervalles fixes ; enrichir son vocabulaire.
+L'étude [fabrication](../research/2026-12-19-fabrication/RAPPORT.md) reproduit presque toutes les mesures des pages B avec un procédé sans message. La troisième version, fondée sur l'[enchaînement des signes](../research/2026-12-21-formation-des-mots/RAPPORT.md), atteint 12 mesures sur 13 pour B. Réglé à part, il atteint 10 à 11 mesures sur 13 pour A. Jugé sur le bruit de 30 tirages, il reste distinct du manuscrit sur 9 mesures sur 13 pour B. Réglé sur ce bruit, il garde 8 écarts : fermer un écart en ouvre un autre. Suites : étudier les mots de début de ligne, différents des autres et pourtant bien formés ; chercher d'où vient l'abondance de formes uniques.
 
 ## Autres pistes non épuisées
 

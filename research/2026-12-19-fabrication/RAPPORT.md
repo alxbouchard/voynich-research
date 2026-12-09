@@ -2,7 +2,7 @@
 
 19 décembre 2026. **Aucun déchiffrement. Aucune traduction.** Le texte fabriqué ici n'a aucun sens par construction.
 
-**Bilan au 24 décembre.** Un procédé de copiste en six gestes, sans message, reproduit l'ordre des mots du Voynich et s'approche de la plupart de ses autres propriétés à 3–20 % près. Jugé sur son propre bruit, il reste distinct du manuscrit sur 9 mesures sur 13 pour les pages B et 7 pour les pages A, surtout pour le vocabulaire. Le détail des versions successives suit.
+**Bilan au 24 décembre.** Un procédé de copiste en six gestes, sans message, reproduit l'ordre des mots du Voynich et s'approche de la plupart de ses autres propriétés à 3–20 % près. Jugé sur son propre bruit, il reste distinct du manuscrit sur 9 mesures sur 13 pour les pages B et 7 pour les pages A, surtout pour le vocabulaire. Régler le procédé sur ce bruit n'y change presque rien : 8 écarts sur 13, parce que fermer un écart en ouvre un autre. Le détail des versions successives suit.
 
 **Résultat de la première version.** Un procédé de copiste en six gestes, sans aucun message, reproduit les onze propriétés mesurées des pages B : 32 valeurs sur 33 tombent dans l'intervalle fixé, sur trois textes fabriqués. Le critère strict, les trois textes à 11 sur 11, est manqué d'une valeur. Appliqué aux pages A sans rien retoucher, le même procédé n'en reproduit que 7 à 8 sur 11. Et il fabrique trop de formes de mots qui n'existent pas dans le manuscrit. Un tel procédé **suffit presque** à expliquer la structure du texte ; cela ne prouve pas que le manuscrit a été fait ainsi. Une seconde version, avec une grille de formation des mots, ne corrige pas le défaut des formes ; une troisième, fondée sur l'enchaînement habituel des signes, atteint 12 mesures sur 13 (voir plus bas).
 
@@ -235,6 +235,37 @@ Ces écarts ne sont pas forcément hors de portée du procédé : les réglages 
 
 Les deux mesures de formes comparent le texte fabriqué au vocabulaire entier de la section, et le Voynich à lui-même par moitiés ; ces deux constructions ne sont pas strictement équivalentes. [Détail des 30 tirages](BRUIT.json)
 
+## Réglage sur le bruit mesuré : les écarts ne se ferment pas ensemble
+
+Ajout du 25 décembre. Addendum commité avant le calcul (commit `8901639`), réglages avant l'évaluation (commit `91c299e`).
+
+**Résultat.** Après 80 essais notés sur le bruit mesuré, il reste 8 écarts sur 13 pour les pages B, contre 9 avant. Le réglage ferme certains écarts en en ouvrant d'autres. Les écarts ne tiennent donc pas seulement aux réglages : le procédé ne sait pas satisfaire toutes les mesures à la fois.
+
+| Mesure | Voynich | Réglages précédents (30 tirages) | Réglages sur le bruit (30 tirages neufs) |
+|---|---:|---:|---:|
+| Formes existant dans la section | 0,40 | 0,27 – 0,28 | **0,38 – 0,40** |
+| Mots existant dans la section | 0,83 | 0,78 – 0,79 | **0,82 – 0,84** |
+| Effet de début de ligne | 0,218 | 0,186 – 0,212 | 0,053 – 0,066 |
+| Part de formes uniques | 0,678 | 0,548 – 0,566 | 0,539 – 0,564 |
+| Formes différentes par mot | 0,207 | 0,181 – 0,187 | 0,187 – 0,195 |
+| Longueur moyenne des mots | 5,09 | 4,93 – 4,99 | 4,99 – 5,06 |
+| Prévisibilité du signe suivant | 2,18 | 2,22 – 2,25 | 2,22 – 2,24 |
+| Ressemblance entre voisins | 0,012 | 0,003 – 0,008 | 0,004 – 0,008 |
+| Effet de fin de ligne | 0,096 | 0,101 – 0,123 | 0,071 – 0,084 |
+
+Les quatre mesures d'ordre des mots restent dans le bruit. [Détail](EVALUATION3_bruit.json)
+
+- **Les formes des mots sont maintenant justes** : 0,39 de formes existantes pour 0,40 dans le manuscrit. La recherche y est arrivée en recopiant plus souvent tel quel (81 % au lieu de 37 %) et en partant de 1 445 mots au lieu de 420.
+- **Mais l'effet de début de ligne s'est effondré** : 0,06 pour 0,22. La recherche a réduit la marque de début de ligne de 95 % à 50 % des lignes, parce que cette marque fabrique des formes absentes du manuscrit. Dans le Voynich, les mots de début de ligne sont à la fois différents des autres et bien formés ; dans mon procédé, c'est l'un ou l'autre.
+- **La part de formes uniques ne bouge pas** : 0,55 pour 0,68, quels que soient les réglages. C'est l'écart le plus constant depuis la première version.
+- **La ressemblance entre voisins reste deux fois trop faible.**
+
+**Ce que le procédé ne sait pas faire**, au terme de quatre séries de réglages :
+
+1. produire autant de formes uniques que le manuscrit sans inventer de formes mal construites ;
+2. marquer le début des lignes avec des mots qui existent ailleurs ;
+3. rapprocher les mots voisins autant que le manuscrit sans les répéter davantage.
+
 ## Ce que cela dit, et ne dit pas
 
 - Six gestes simples, sans message, suffisent à produire à la fois la répétition des mots, la ressemblance entre voisins, les effets de début et de fin de ligne, l'ordre privilégié de certains mots et les statistiques de vocabulaire des pages B.
@@ -246,8 +277,8 @@ Les deux mesures de formes comparent le texte fabriqué au vocabulaire entier de
 ## Suites possibles
 
 - Trouver des règles de formation plus fines que la grille en douze cases : elles doivent produire beaucoup de formes rares qui restent bien formées.
-- Régler le procédé pour coller aux valeurs du manuscrit, en jugeant chaque essai sur le bruit mesuré et non sur des intervalles fixes.
-- Enrichir le vocabulaire : le texte fabriqué a trop peu de formes uniques.
+- Étudier comment sont faits les mots de début de ligne du manuscrit : ils sont différents des autres et pourtant bien formés.
+- Chercher ce qui donne au manuscrit autant de formes uniques : une réserve de départ bien plus large, ou une règle de formation que le procédé n'a pas.
 - Ajouter à la batterie la mesure sur les formes, et une mesure de la répartition des mots d'une page à l'autre.
 
 ## Reproduction
@@ -260,6 +291,7 @@ python3 fabriquer3.py evaluer REGLAGES3.json EVALUATION3.json
 python3 fabriquer3.py evaluer REGLAGES3_A.json EVALUATION3_reglagesA.json A
 python3 fabriquer3.py evaluer REGLAGES3.json EVALUATION3_reglagesB.json B
 python3 bruit.py BRUIT.json
+python3 regler_bruit.py evaluer REGLAGES3_bruit.json EVALUATION3_bruit.json
 ```
 
 Environ dix minutes. La recherche des réglages se relance avec `python3 fabriquer.py chercher 30 essais.json` ; ses journaux n'ont pas été conservés dans le dépôt.
