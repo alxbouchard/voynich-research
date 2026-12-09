@@ -73,3 +73,17 @@ Rédigé et commité avant le calcul.
 **Contrôle croisé.** Les réglages de A sont appliqués aux pages B, et inversement. Si chaque jeu de réglages ne convient qu'à son groupe, les deux groupes se distinguent bien par leurs habitudes et non par le hasard des tirages.
 
 **Limite.** Régler sur A puis évaluer sur A est un ajustement, pas une validation. Seul le contrôle croisé y échappe.
+
+## Addendum du 24 décembre : mesurer le bruit
+
+Rédigé et commité avant le calcul.
+
+**Défaut à corriger.** Les intervalles acceptés (0,8 à 1,2 fois la valeur du Voynich) ont été posés sans savoir combien chaque mesure varie d'un tirage à l'autre. Sur les pages A, la même fabrication donne des suites répétées de 1,7 à 7,2 selon la graine. On ne peut donc pas dire si une mesure manquée est un vrai écart.
+
+**Essai.** Pour chaque groupe de pages, 30 textes sont fabriqués avec ses propres réglages (version 3, graines 101 à 130), sans rien changer d'autre. Pour chaque mesure, on relève la plus petite et la plus grande des 30 valeurs.
+
+**Règle.** Une mesure est un **vrai écart** si la valeur du Voynich (transcription ZL) tombe hors de l'étendue des 30 tirages. Sinon elle est **dans le bruit du procédé**. La transcription IT est rapportée à côté.
+
+Pour les deux mesures de formes des mots, la valeur de référence reste celle d'une moitié du Voynich comparée à l'autre, qui n'est pas construite exactement comme celle du texte fabriqué ; elles sont rapportées à part.
+
+**Lecture.** Le compte des vrais écarts remplace le compte des mesures « dans l'intervalle » comme bilan du procédé.
