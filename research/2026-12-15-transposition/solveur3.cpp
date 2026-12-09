@@ -30,7 +30,7 @@ int main(int argc,char**argv){
   if(!h||fread(uni,sizeof(float),B,h)!=(size_t)B||fread(lp.data(),sizeof(float),NL,h)!=NL){fprintf(stderr,"lm\n");return 1;} fclose(h);
   vector<int> c=lire(argv[2]), te=lire(argv[3]);
   unsigned seed=atoi(argv[4]); int sweeps=atoi(argv[5]); double lambda=atof(argv[6]), T0=atof(argv[7]), T1=atof(argv[8]);
-  int ns=0; for(int x:c) ns=max(ns,x+1);
+  int ns=0; for(int x:c) if(x<100000) ns=max(ns,x+1);   // un numéro >= 100000 désigne un signe écarté (rare)
   mt19937 rng(seed); discrete_distribution<int> du(uni,uni+A); uniform_real_distribution<double> U(0,1);
   vector<int> key(ns); for(int s=0;s<ns;s++) key[s]=du(rng);
   vector<int> ord(ns); for(int s=0;s<ns;s++) ord[s]=s;

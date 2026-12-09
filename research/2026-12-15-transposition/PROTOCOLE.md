@@ -41,3 +41,9 @@ Les réglages du solveur sont fixés sur le témoin B latin ; les trois autres s
 - La partie 2 suppose que les espaces du Voynich séparent de vrais mots.
 - Dans la partie 2, un texte très régulier peut gagner un peu sur son mélange sans porter de message ; c'est pourquoi le critère exige aussi des bits proches du témoin.
 - Latin classique et italien surtout moderne.
+
+## Addendum avant les calculs sur le Voynich
+
+Le solveur d'anagrammes a été réglé sur le témoin B latin. Avec 240 balayages il restait bloqué à 3,2 bits alors que la clé vraie donne 2,60 ; avec 800 balayages et un recuit de 1 000 à 20, une graine atteint 2,55 bits. Ce réglage est figé, avec quatre graines.
+
+Chaque calcul prend alors environ cinq minutes. Pour tenir dans le temps disponible, la partie 2 est allégée par rapport au plan : pour ZL, le texte réel et **une** redistribution au lieu de trois ; pour IT, le texte réel seul. Un défaut du solveur (les signes rares gonflaient le nombre de symboles) a été corrigé avant tout résultat.
