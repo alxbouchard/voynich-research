@@ -2,7 +2,7 @@
 
 30 décembre 2026. **Aucun déchiffrement. Aucune traduction.**
 
-**Résultat.** Le geste essayé, inventer parfois un mot neuf, ne ferme pas l'écart : la part de formes uniques passe de 0,55 à 0,57 sur les pages A, pour 0,69 dans le manuscrit, et la vérification sur les pages B échoue (10 écarts sur 13). L'étude donne en revanche un diagnostic précis. Le manuscrit oppose un petit noyau de mots très fréquents à un grand nombre de mots écrits une seule fois ; le procédé fabrique à la place trop de mots de fréquence moyenne.
+**Résultat.** Le premier geste essayé, inventer parfois un mot neuf, ne ferme pas l'écart : la part de formes uniques passe de 0,55 à 0,57 sur les pages A, pour 0,69 dans le manuscrit, et la vérification sur les pages B échoue (10 écarts sur 13). L'étude donne en revanche un diagnostic précis. Le manuscrit oppose un petit noyau de mots très fréquents à un grand nombre de mots écrits une seule fois ; le procédé fabrique à la place trop de mots de fréquence moyenne. Un second changement, ne plus recopier les variantes, est retenu : il porte la part de formes uniques à 0,64–0,65 dans les deux groupes de pages, sans fermer l'écart ni réduire le nombre total d'écarts.
 
 Tout a été mis au point sur les pages A ; les pages B n'ont été regardées qu'une fois, à la fin, sans retouche. [Protocole](PROTOCOLE.md) commité avant le calcul (commit `d538ee1`), addendum et geste avant la mise au point (commit `468a339`), réglages avant les évaluations (commit `b891af6`).
 
@@ -65,16 +65,52 @@ Mesure ajoutée après les évaluations, hors protocole. Part des mots du texte 
 
 Dans les pages A du manuscrit, près de la moitié du texte tient en moins d'une centaine de formes très fréquentes, et un mot sur cinq est une forme vue une seule fois. Le texte fabriqué a une classe moyenne trop nombreuse : un tiers de ses mots ont une forme vue 6 à 20 fois, contre moins d'un cinquième dans le manuscrit. Cela se comprend : dans le procédé, une variante une fois écrite peut être recopiée à son tour, et devient un mot de fréquence moyenne. Dans le manuscrit, les variantes restent sans lendemain. [Détail](SPECTRE.json)
 
+## Version 6 : les variantes ne sont pas recopiées
+
+Ajout du 31 décembre. Code et addendum commités avant la mise au point (commit `5f7d1a5`), réglages avant les évaluations (commit `f25d760`).
+
+**Résultat.** Le changement est retenu : la part de formes uniques monte à 0,64 sur les pages A et 0,65 sur les pages B, pour 0,69 et 0,68 dans le manuscrit. C'est le premier geste qui réduit nettement cet écart, et il le réduit autant sur les pages B, non retouchées, que sur les pages A. Mais il ne le ferme pas tout à fait, il dérègle d'autres mesures, et le nombre total d'écarts ne baisse pas : 9 sur 13 pour A, 10 pour B.
+
+**Ce qui a changé.** Seuls les mots recopiés tels quels peuvent servir de modèles. Un mot retouché, inventé, marqué, accordé ou coupé n'est plus recopié ailleurs sur la page.
+
+| 30 tirages | Manuscrit A | Version 5 | Version 6 | Manuscrit B | Version 5, sans retouche | Version 6, sans retouche |
+|---|---:|---:|---:|---:|---:|---:|
+| Part de formes uniques | 0,688 | 0,563 – 0,583 | **0,620 – 0,656** | 0,678 | 0,546 – 0,577 | **0,631 – 0,655** |
+| Formes différentes par mot | 0,286 | 0,233 – 0,246 | **0,285 – 0,302** ✓ | 0,207 | 0,172 – 0,180 | 0,221 – 0,234 |
+| Mots existant dans la section | 0,76 | 0,774 – 0,789 | **0,748 – 0,773** ✓ | 0,827 | 0,801 – 0,815 | 0,779 – 0,794 |
+| Formes existant dans la section | 0,393 | 0,339 – 0,356 | 0,326 – 0,356 | 0,399 | 0,297 – 0,315 | 0,290 – 0,311 |
+| Ressemblance entre voisins | 0,018 | 0,016 – 0,022 ✓ | 0,024 – 0,032 | 0,012 | 0,014 – 0,020 | 0,023 – 0,029 |
+| Écarts sur 13 | | 9 | 9 | | 10 | 10 |
+
+✓ : la valeur du manuscrit est dans l'étendue des 30 tirages.
+
+- **Gagné sur A :** les formes uniques s'approchent, les formes différentes par mot et les mots existants rentrent dans le bruit.
+- **Perdu :** la ressemblance entre voisins devient trop forte, dans les deux groupes. La mise au point a porté à 27 % la part des mots écrits comme variante du voisin.
+- **Inchangé :** les formes existantes, toujours trop basses, surtout pour B (0,30 pour 0,40).
+- **Sur B,** les formes différentes par mot dépassent maintenant le manuscrit (0,23 pour 0,21) : les réglages de A donnent trop de formes pour B.
+
+La règle fixée demandait une réduction de l'écart sur les formes uniques pour A et pour B, sans plus d'écarts sur B que la version 5 non retouchée. Elle est remplie. [Pages A](../2026-12-19-fabrication/EVALUATION6_A.json) · [pages B](../2026-12-19-fabrication/EVALUATION6_B_sans_retouche.json)
+
+**Le diagnostic, refait sur cinq tirages par groupe.** Part des mots selon le nombre de fois où leur forme apparaît :
+
+| Forme vue… | Manuscrit A | Version 6, A | Manuscrit B | Version 6, B |
+|---|---:|---:|---:|---:|
+| 1 fois | 19,6 % | **18,9 %** | 14,0 % | **14,7 %** |
+| 6 à 20 fois | 18,5 % | 32,6 % | 14,3 % | 23,3 % |
+| plus de 20 fois | 44,5 % | 29,8 % | 59,3 % | 48,0 % |
+
+Les mots écrits une seule fois ont maintenant la bonne part. La classe moyenne reste trop nombreuse, et le noyau de mots très fréquents trop maigre. Ne plus recopier les variantes règle donc la moitié du diagnostic : le nuage de formes jetables, pas le noyau. [Détail](SPECTRE_version6.json)
+
 ## Ce que cela dit, et ne dit pas
 
 - L'écart de vocabulaire ne vient pas d'un manque d'invention : inventer davantage ne le ferme pas.
 - Il vient de la forme de la répartition : un noyau très répété, un nuage de formes jetables, peu de choses entre les deux. C'est le profil qu'on trouve dans les langues, et aussi dans tout procédé où seuls quelques mots servent de modèles.
 - Ce diagnostic a été fait après coup, sur un seul tirage par groupe de pages.
-- Cinq versions du procédé, mises au point sur l'un ou l'autre groupe, laissent le même écart. Un procédé de copie où chaque mot écrit devient un modèle possible ne produit pas le vocabulaire du Voynich.
+- Un procédé de copie où chaque mot écrit devient un modèle possible ne produit pas le vocabulaire du Voynich. Réserver le rôle de modèle aux mots habituels corrige la part de formes uniques, pas la concentration du texte sur quelques mots très fréquents.
 
 ## Suite possible
 
-Un seul changement découle du diagnostic : les variantes ne sont pas recopiées. Le scribe ne prendrait pour modèles que ses mots habituels, et chaque variante resterait unique. À essayer avec la même discipline : mise au point sur A, une seule vérification sur B.
+Le noyau reste à corriger : dans le manuscrit, moins d'une centaine de formes font près de la moitié du texte des pages A. Il faudrait que le scribe revienne beaucoup plus souvent à ses quelques mots favoris. Et la ressemblance entre voisins est à ramener à sa valeur, sans reperdre les formes uniques.
 
 ## Reproduction
 
@@ -83,4 +119,6 @@ python3 uniques.py ETAPE1_A.json A
 cd ../2026-12-19-fabrication
 SECTION=A GRAINE0=801 python3 fabriquer4.py evaluer REGLAGES5_A.json EVALUATION5_A.json
 SECTION=B GRAINE0=901 python3 fabriquer4.py evaluer REGLAGES5_A.json EVALUATION5_B_sans_retouche.json
+SECTION=A GRAINE0=1001 python3 fabriquer4.py evaluer REGLAGES6_A.json EVALUATION6_A.json
+SECTION=B GRAINE0=1101 python3 fabriquer4.py evaluer REGLAGES6_A.json EVALUATION6_B_sans_retouche.json
 ```
