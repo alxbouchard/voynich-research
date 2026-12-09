@@ -15,6 +15,7 @@ Ce dépôt réunit les 51 phases et 82 études thématiques d'une étude explora
 - [Reproduire les calculs](docs/REPRODUCTION.md) : installation, restauration des fichiers compressés et dépendances externes.
 - [Sources et ressources](docs/SOURCES.md) : transcriptions, images Yale, imagerie multispectrale et travaux étudiés.
 - [Journal et corrections](docs/JOURNAL.md) : évolution des hypothèses et traçabilité de cette migration.
+- [Veille de décembre 2026](docs/VEILLE_2026-12.md) : travaux récents des autres équipes, non reproduits ici.
 - [Pistes ouvertes](docs/PISTES.md) : tests possibles et critères de réussite.
 - [Découvertes et études thématiques](DECOUVERTES.md) : les 82 études menées après les phases numérotées.
 
