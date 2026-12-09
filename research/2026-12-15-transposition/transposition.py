@@ -146,6 +146,14 @@ def main():
     seul = os.environ.get("SEULEMENT", "")
     def sauver(k, o):
         res[k] = o; json.dump(res, open(SORTIE, "w"), ensure_ascii=False, indent=1); print(k, o, flush=True)
+    if PARTIE == "generateur":
+        # Texte sans message de Timm et Schinner, même solveur d'anagrammes : réel et signes redistribués.
+        for lg in ("latin", "italien"):
+            b0 = S["timm"][0]
+            for etq, bb in (("reel", b0), ("redistribue1", redistribuer(b0, 1))):
+                kk = f"anagrammes|timm|{lg}|{etq}"
+                if kk not in res: sauver(kk, essai_ana(bb, lg))
+        return
     for sec in "BA":
         for lg in ("latin", "italien"):
             if seul and seul not in f"{sec}|{lg}": continue

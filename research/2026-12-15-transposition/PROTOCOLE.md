@@ -47,3 +47,11 @@ Les réglages du solveur sont fixés sur le témoin B latin ; les trois autres s
 Le solveur d'anagrammes a été réglé sur le témoin B latin. Avec 240 balayages il restait bloqué à 3,2 bits alors que la clé vraie donne 2,60 ; avec 800 balayages et un recuit de 1 000 à 20, une graine atteint 2,55 bits. Ce réglage est figé, avec quatre graines.
 
 Chaque calcul prend alors environ cinq minutes. Pour tenir dans le temps disponible, la partie 2 est allégée par rapport au plan : pour ZL, le texte réel et **une** redistribution au lieu de trois ; pour IT, le texte réel seul. Un défaut du solveur (les signes rares gonflaient le nombre de symboles) a été corrigé avant tout résultat.
+
+## Second addendum, pendant la partie 2
+
+Écrit après les résultats des pages B et avant tout calcul sur le générateur.
+
+Sur les pages B, le Voynich gagne environ 1,1 bit sur sa version aux signes redistribués, autant que le témoin, tout en restant à 3,4 bits contre 2,6 pour le témoin. Le critère à deux conditions le déclare non compatible. Reste à savoir d'où vient ce gain.
+
+**Contrôle ajouté.** Le texte du générateur de Timm et Schinner, qui ne porte aucun message, passe par le même solveur d'anagrammes : texte réel et une redistribution, en latin et en italien. S'il gagne autant sur sa redistribution, le gain du Voynich s'explique par la régularité de composition de ses mots et ne dit rien d'un message.
