@@ -57,3 +57,19 @@ Une retouche consiste à changer le contenu d'une case, à la vider ou à la rem
 - part des formes fabriquées qui existent dans la section ; même règle.
 
 **Évaluation.** Comme avant : mise au point sur B, puis trois textes pour B, puis les pages A sans rien retoucher. Ajout : un second essai sur A où seuls trois réglages sont repris (marque de début de ligne, copie de suites, copie telle quelle), pour voir si cela suffit à passer de B à A.
+
+## Addendum du 23 décembre : régler les pages A à part
+
+Rédigé et commité avant le calcul.
+
+**Question.** La troisième version, réglée sur les pages B, passe 12 mesures sur 13 pour B mais seulement 7 à 10 pour A. Les deux groupes de pages relèvent-ils du même procédé avec des habitudes différentes ?
+
+**Essai.** Le procédé de la troisième version est repris sans changer une seule règle. Ses onze réglages sont cherchés à nouveau, cette fois sur les pages A (réserve et mise en page de A), en partant des réglages de B. Puis évaluation sur trois textes fabriqués avec trois graines neuves.
+
+**Lecture.**
+- Si les pages A atteignent au moins 12 mesures sur 13 sur les trois textes, le même procédé décrit les deux groupes, et la comparaison des deux jeux de réglages dit en quoi les habitudes diffèrent.
+- Sinon, les mesures manquées désignent ce que le procédé ne sait pas faire pour A.
+
+**Contrôle croisé.** Les réglages de A sont appliqués aux pages B, et inversement. Si chaque jeu de réglages ne convient qu'à son groupe, les deux groupes se distinguent bien par leurs habitudes et non par le hasard des tirages.
+
+**Limite.** Régler sur A puis évaluer sur A est un ajustement, pas une validation. Seul le contrôle croisé y échappe.

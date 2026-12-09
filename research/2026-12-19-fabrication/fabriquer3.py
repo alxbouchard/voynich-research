@@ -52,15 +52,17 @@ def main():
     INT = json.load(open(os.path.join(ICI, "INTERVALLES2.json")))
     if sys.argv[1] == "chercher":
         n = int(sys.argv[2]); base = json.load(open(sys.argv[4])); r = random.Random(20261222); B.N_MEL = 8; essais = []
+        SEC = sys.argv[5] if len(sys.argv) > 5 else "B"
         for t in range(n):
             R = dict(base) if t == 0 else F2.varier(base, r)
-            m = mesurer("B", R, 1); hors, d = F2.note(m, INT["B"])
+            m = mesurer(SEC, R, 1); hors, d = F2.note(m, INT[SEC])
             essais.append(dict(reglages=R, hors=hors, distance=round(d, 3), mesures=m)); essais.sort(key=lambda e: (len(e["hors"]), e["distance"]))
             json.dump(essais, open(sys.argv[3], "w"), ensure_ascii=False, indent=1); print(t, len(hors), round(d, 2), hors, flush=True)
     else:
         R = json.load(open(sys.argv[2])); out = {}
-        for nom, L in (("B", "B"), ("A_sans_retouche", "A")):
-            for g in (11, 12, 13):
+        plan = (("B", "B"), ("A_sans_retouche", "A")) if len(sys.argv) < 5 else tuple((f"{L}_reglages_{sys.argv[4]}", L) for L in "AB")
+        for nom, L in plan:
+            for g in ((11, 12, 13) if len(sys.argv) < 5 else (21, 22, 23)):
                 m = mesurer(L, R, g); hors, d = F2.note(m, INT[L]); out[f"{nom}_graine{g}"] = dict(mesures=m, hors=hors)
                 print(nom, g, len(INT[L]) - len(hors), "/", len(INT[L]), hors, flush=True)
         json.dump(out, open(sys.argv[3], "w"), ensure_ascii=False, indent=1)
