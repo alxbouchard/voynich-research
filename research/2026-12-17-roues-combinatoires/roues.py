@@ -25,8 +25,10 @@ def analyser(pages, graine=1):
         nul.append(un_seul(paires(mp)))
     out = dict(mots=sum(compte.values()), paires=len(P), un_seul_morceau_change=round(obs, 4), hasard=round(sum(nul) / len(nul), 4),
                rapport=round(obs / (sum(nul) / len(nul)), 3))
-    for nom, fixe, mobile in (("fins", 0, 1), ("debuts", 1, 0)):
-        c = collections.Counter((a[mobile], b[mobile]) for a, b in P if a[fixe] == b[fixe] and a[mobile] != b[mobile])
+    # "mots_entiers" et "debuts_seuls" séparent, après coup, les deux cas que "debuts" mélangeait (voir RAPPORT).
+    for nom, fixe, mobile, filtre in (("fins", 0, 1, None), ("debuts", 1, 0, None), ("mots_entiers", 1, 0, True), ("debuts_seuls", 1, 0, False)):
+        c = collections.Counter((a[mobile], b[mobile]) for a, b in P if a[fixe] == b[fixe] and a[mobile] != b[mobile]
+                                and (filtre is None or (a[fixe] == "") == filtre))
         couples = {tuple(sorted(k)) for k in c}; gardes = [k for k in couples if c[k] + c[(k[1], k[0])] >= 5]
         tot = sum(c[k] + c[(k[1], k[0])] for k in gardes)
         if not tot: out["sens_" + nom] = None; continue
