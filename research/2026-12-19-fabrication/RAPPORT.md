@@ -2,7 +2,7 @@
 
 19 décembre 2026. **Aucun déchiffrement. Aucune traduction.** Le texte fabriqué ici n'a aucun sens par construction.
 
-**Bilan au 24 décembre.** Un procédé de copiste en six gestes, sans message, reproduit l'ordre des mots du Voynich et s'approche de ses autres propriétés à 3–20 % près. Jugé sur son propre bruit, il reste distinct du manuscrit sur 9 mesures sur 13 pour les pages B et 7 pour les pages A, surtout pour le vocabulaire. Le détail des versions successives suit.
+**Bilan au 24 décembre.** Un procédé de copiste en six gestes, sans message, reproduit l'ordre des mots du Voynich et s'approche de la plupart de ses autres propriétés à 3–20 % près. Jugé sur son propre bruit, il reste distinct du manuscrit sur 9 mesures sur 13 pour les pages B et 7 pour les pages A, surtout pour le vocabulaire. Le détail des versions successives suit.
 
 **Résultat de la première version.** Un procédé de copiste en six gestes, sans aucun message, reproduit les onze propriétés mesurées des pages B : 32 valeurs sur 33 tombent dans l'intervalle fixé, sur trois textes fabriqués. Le critère strict, les trois textes à 11 sur 11, est manqué d'une valeur. Appliqué aux pages A sans rien retoucher, le même procédé n'en reproduit que 7 à 8 sur 11. Et il fabrique trop de formes de mots qui n'existent pas dans le manuscrit. Un tel procédé **suffit presque** à expliquer la structure du texte ; cela ne prouve pas que le manuscrit a été fait ainsi. Une seconde version, avec une grille de formation des mots, ne corrige pas le défaut des formes ; une troisième, fondée sur l'enchaînement habituel des signes, atteint 12 mesures sur 13 (voir plus bas).
 
@@ -184,7 +184,7 @@ Deux des trois écarts tiennent donc en partie au bruit des mesures sur une peti
 
 Ajout du 24 décembre. Addendum commité avant le calcul (commit `3ce956b`).
 
-**Résultat.** Jugé sur son propre bruit, le procédé s'écarte du Voynich sur 9 mesures sur 13 pour les pages B et 7 sur 13 pour les pages A. Les écarts sont petits, de l'ordre de 3 à 20 %, mais ils sont réels : la valeur du manuscrit tombe hors de l'étendue de 30 tirages. Les intervalles de 0,8 à 1,2 fois utilisés jusqu'ici étaient trop larges pour les mesures stables et masquaient ces écarts.
+**Résultat.** Jugé sur son propre bruit, le procédé s'écarte du Voynich sur 9 mesures sur 13 pour les pages B et 7 sur 13 pour les pages A. La plupart des écarts sont petits, de 3 à 20 %, mais deux sont plus grands (la ressemblance entre voisins, plus de deux fois trop faible pour B, et la part de formes existantes, un tiers trop basse), et tous sont réels : la valeur du manuscrit tombe hors de l'étendue de 30 tirages. Les intervalles de 0,8 à 1,2 fois utilisés jusqu'ici étaient trop larges pour les mesures stables et masquaient ces écarts.
 
 Trente textes ont été fabriqués pour chaque groupe de pages avec ses propres réglages. Une mesure est un vrai écart si la valeur du Voynich est hors de l'étendue des 30 tirages.
 
