@@ -134,6 +134,50 @@ Les sept autres mesures sont dans leur intervalle pour les trois textes. [Détai
 
 La première version n'avait pas été notée sur les deux mesures de formes ; elle y échouait (0,62 et 0,18).
 
+## Les pages A réglées à part
+
+Ajout du 23 décembre. Addendum commité avant le calcul (commit `a47a70e`), réglages avant l'évaluation (commit `6b25c4f`).
+
+**Résultat.** Avec ses propres réglages, le procédé atteint 10, 10 et 11 mesures sur 13 pour les pages A. C'est mieux qu'avec les réglages de B (7 sur 13), mais en dessous du seuil de 12 fixé d'avance. Le même procédé décrit donc les deux groupes de pages avec des habitudes différentes, et il décrit moins bien les pages A.
+
+Aucune règle n'a été changée. Les onze réglages ont été cherchés à nouveau sur les pages A, en 56 essais, puis les deux jeux de réglages ont été évalués sur les deux groupes avec trois graines neuves.
+
+| Réglages | Sur les pages A | Sur les pages B |
+|---|---:|---:|
+| Ceux de A | **10 · 10 · 11** | 10 · 8 · 11 |
+| Ceux de B | 7 · 7 · 7 | **10 · 12 · 12** |
+
+Chaque jeu de réglages convient mieux à son groupe qu'à l'autre. L'écart est net pour A (10–11 contre 7), plus faible pour B.
+
+**En quoi les habitudes diffèrent**, d'après les deux jeux de réglages :
+
+| Geste | Pages B | Pages A |
+|---|---:|---:|
+| Marquer le début de la ligne | 95 % des lignes | 78 % |
+| Marquer la fin de la ligne | 27 % | 19 % |
+| Accorder le début du mot avec la fin du précédent | 53 % | 40 % |
+| Couper un mot en deux | 6 % | 4,5 % |
+| Écrire une variante du mot voisin | 6 % | 8 % |
+| Mots de départ | 420 | 570 |
+
+Le scribe des pages A marque moins ses lignes, accorde moins ses mots et part d'une réserve plus large. Ces chiffres viennent d'un ajustement et non d'une mesure directe ; ils donnent un sens de variation, pas des valeurs sûres.
+
+**Ce qui résiste pour A.**
+
+| Mesure | Cible, pages A | Trois textes fabriqués |
+|---|---:|---:|
+| Suites de trois mots répétées | 1,31 – 2,84 | 3,81 · 7,00 · 7,20 |
+| Effet de début de ligne | 0,103 – 0,155 | 0,106 · 0,100 · 0,101 |
+| Sens dans l'ordre des mots | 0,139 – 0,217 | 0,001 · 0,250 · 0,193 |
+
+- Les **suites répétées** sont trop nombreuses dans les trois textes. Pendant la recherche, avec une autre graine, les mêmes réglages donnaient 1,7 : cette mesure varie beaucoup d'un tirage à l'autre sur une section de 11 000 mots.
+- Le **sens dans l'ordre des mots** varie de 0,00 à 0,25 selon la graine, pour la même raison.
+- L'**effet de début de ligne** est juste au bord de l'intervalle.
+
+Deux des trois écarts tiennent donc en partie au bruit des mesures sur une petite section, pas seulement au procédé.
+
+**Une réserve sur les pages B.** Avec trois graines neuves, les réglages de B donnent 10, 12 et 12 mesures sur 13, et non plus 12 partout comme à la première évaluation. Le procédé n'atteint pas 12 sur 13 à tout coup. [Détail](EVALUATION3_reglagesA.json) · [réglages de B](EVALUATION3_reglagesB.json)
+
 ## Ce que cela dit, et ne dit pas
 
 - Six gestes simples, sans message, suffisent à produire à la fois la répétition des mots, la ressemblance entre voisins, les effets de début et de fin de ligne, l'ordre privilégié de certains mots et les statistiques de vocabulaire des pages B.
@@ -145,7 +189,7 @@ La première version n'avait pas été notée sur les deux mesures de formes ; e
 ## Suites possibles
 
 - Trouver des règles de formation plus fines que la grille en douze cases : elles doivent produire beaucoup de formes rares qui restent bien formées.
-- Régler entièrement à part les pages A ; trois réglages ne suffisent pas.
+- Mesurer le bruit de chaque mesure d'un tirage à l'autre, et l'intégrer aux intervalles, surtout pour les pages A.
 - Ajouter à la batterie la mesure sur les formes, et une mesure de la répartition des mots d'une page à l'autre.
 
 ## Reproduction
@@ -155,6 +199,8 @@ python3 batterie.py REFERENCES.json
 python3 fabriquer.py evaluer REGLAGES.json EVALUATION.json
 python3 fabriquer2.py evaluer REGLAGES2.json EVALUATION2.json REGLAGES2_A.json
 python3 fabriquer3.py evaluer REGLAGES3.json EVALUATION3.json
+python3 fabriquer3.py evaluer REGLAGES3_A.json EVALUATION3_reglagesA.json A
+python3 fabriquer3.py evaluer REGLAGES3.json EVALUATION3_reglagesB.json B
 ```
 
 Environ dix minutes. La recherche des réglages se relance avec `python3 fabriquer.py chercher 30 essais.json` ; ses journaux n'ont pas été conservés dans le dépôt.
