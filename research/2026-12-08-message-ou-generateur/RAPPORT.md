@@ -80,6 +80,8 @@ Mesures sur environ 9 000 mots par texte, comparées au même texte mélangé pa
 
 Les langues et leurs versions chiffrées évitent de répéter un mot deux fois de suite. Le Voynich et le générateur le répètent aussi souvent que le hasard. Le premier mot d'une ligne du Voynich commence par des signes différents des autres mots, ce qu'un texte simplement réparti en lignes ne fait pas. Ces mesures ne prouvent pas l'absence de sens. Elles disent que si un message existe, la ligne et le mot n'y jouent pas le rôle qu'ils ont dans un texte suivi.
 
+**Réserve ajoutée le 2 janvier 2027.** La mesure d'ordre des mots de `mesures.py` (information mutuelle entre mots voisins, moins la même sur un texte mélangé) s'est révélée peu fiable sur des textes courts : voir l'[étude des signes interchangeables](../2027-01-02-signes-interchangeables/RAPPORT.md). Les deux autres mesures de cette section ne sont pas concernées.
+
 ## Ce que cet essai n'établit pas
 
 - Un seul découpage automatique a été essayé. Il donne trois à quatre fois plus de symboles que Naibbe, signe que le Voynich n'a pas la structure de ce chiffre.
