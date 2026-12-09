@@ -42,3 +42,15 @@ Si la condition 2 manque, la hausse tient à la simple réduction du vocabulaire
 - La mesure n'est pas forcément la leur.
 - La version 6 du procédé de ce dépôt n'est pas leur générateur.
 - Une hausse confirmée montrerait une régularité de plus, pas un sens.
+
+## Addendum : la mesure fixée était défectueuse
+
+Écrit après le premier calcul et avant le second.
+
+**Constat.** La mesure fixée donne une dépendance négative pour tous les textes, y compris le latin de Pline (−0,10). Un texte latin où le mot précédent n'aiderait en rien à prévoir le suivant n'existe pas : c'est la mesure qui est fausse. Elle compte les couples de mots observés ; or dans un texte court, presque tous les couples sont uniques, et le mélange en produit encore plus, ce qui gonfle la valeur de référence. Ces résultats sont conservés dans `RESULTATS_mesure_defectueuse.json` et ne sont pas interprétés.
+
+**Mesure de remplacement.** Les pages sont séparées en deux moitiés. Sur l'une, on apprend à prédire un mot à partir du précédent (fréquences des couples, complétées par la fréquence simple des mots selon la règle de Witten et Bell). Sur l'autre, on mesure le **gain** : combien de bits par mot on économise par rapport à une prédiction qui ignore le mot précédent. Les deux sens sont moyennés. On retranche le même gain calculé sur des mots mélangés dans chaque page (5 mélanges). Un gain nul veut dire que le mot précédent n'apprend rien.
+
+**Règle.** Inchangée, appliquée à cette mesure : hausse d'au moins 1,5 fois, au-dessus de 95 % des 200 fusions au hasard, et pas de hausse équivalente dans les textes fabriqués.
+
+Ce changement est fait après avoir vu un résultat. Il porte sur un défaut visible sur le texte latin de contrôle, pas sur le résultat du Voynich.

@@ -7,7 +7,7 @@ import batterie as B
 import fabriquer4 as F4
 import fabriquer3 as F3
 sys.argv = _a
-SIGNES = F3.SIGNES; N_MEL = 20; N_HASARD = 200
+SIGNES = F3.SIGNES; N_MEL = 5; N_HASARD = 200
 FINS = ["iin", "in", "ir", "r", "l"]; GROUPES = [["ch", "sh", "cth", "ckh"], ["k", "t"], ["d", "s"]]
 
 
@@ -22,20 +22,34 @@ def fusionner(pages, fins, groupes):
     return [[[f(w) for w in l if w] for l in p] for p in pages]
 
 
-def im(paires):
-    n = len(paires); ab = collections.Counter(paires); a = collections.Counter(x for x, _ in paires); b = collections.Counter(y for _, y in paires)
-    return sum(c / n * math.log2(c * n / (a[x] * b[y])) for (x, y), c in ab.items())
+def gain_predictif(train, test):
+    """Bits par mot économisés en connaissant le mot précédent, sur des pages non vues (lissage de Witten-Bell)."""
+    uni = collections.Counter(w for p in train for l in p for w in l); n = sum(uni.values()); V = len(uni) + 1
+    suiv = collections.defaultdict(collections.Counter)
+    for p in train:
+        for l in p:
+            for a, b in zip(l, l[1:]): suiv[a][b] += 1
+    g = 0.0; k = 0
+    for p in test:
+        for l in p:
+            for a, b in zip(l, l[1:]):
+                pu = (uni.get(b, 0) + 1) / (n + V); c = suiv.get(a)
+                if c:
+                    tot = sum(c.values()); lam = tot / (tot + len(c)); pb = lam * c.get(b, 0) / tot + (1 - lam) * pu
+                else: pb = pu
+                g += math.log2(pb / pu); k += 1
+    return g / k
 
 
 def dependance(pages, r):
     pages = [[[w for w in l if w] for l in p] for p in pages]
-    P = lambda pp: [(l[i], l[i + 1]) for p in pp for l in p for i in range(len(l) - 1)]
-    obs = im(P(pages)); nul = 0
+    def deux_sens(pp): return (gain_predictif(pp[0::2], pp[1::2]) + gain_predictif(pp[1::2], pp[0::2])) / 2
+    obs = deux_sens(pages); nul = 0
     for _ in range(N_MEL):
         mp = []
         for p in pages:
             mots = [w for l in p for w in l]; r.shuffle(mots); it = iter(mots); mp.append([[next(it) for _ in l] for l in p])
-        nul += im(P(mp)) / N_MEL
+        nul += deux_sens(mp) / N_MEL
     return obs - nul
 
 
