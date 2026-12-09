@@ -2,7 +2,7 @@
 
 ## État au 8 décembre 2026
 
-Les clés selon la position (phase 18) ont été testées. Le signal obtenu en finale se retrouve dans des textes produits sans message (phase 19). Les phases 20 à 51 et les 79 études thématiques n'ont validé aucune lecture ; voir le [bilan](BILAN.md) et les [découvertes](../DECOUVERTES.md).
+Les clés selon la position (phase 18) ont été testées. Le signal obtenu en finale se retrouve dans des textes produits sans message (phase 19). Les phases 20 à 51 et les 80 études thématiques n'ont validé aucune lecture ; voir le [bilan](BILAN.md) et les [découvertes](../DECOUVERTES.md).
 
 ## Dernier test : un mot pour une ou deux lettres
 
@@ -29,7 +29,7 @@ L'étude du [zodiaque](../research/2026-12-11-zodiaque-anneaux/RAPPORT.md) ne tr
 
 ## Procédé de fabrication
 
-L'étude [fabrication](../research/2026-12-19-fabrication/RAPPORT.md) reproduit presque toutes les mesures des pages B avec un procédé sans message. Une grille de formation en douze cases a été essayée sans succès. Suites : des règles de formation plus fines, qui donnent beaucoup de formes rares bien formées ; un réglage entièrement propre aux pages A.
+L'étude [fabrication](../research/2026-12-19-fabrication/RAPPORT.md) reproduit presque toutes les mesures des pages B avec un procédé sans message. La troisième version, fondée sur l'[enchaînement des signes](../research/2026-12-21-formation-des-mots/RAPPORT.md), atteint 12 mesures sur 13 pour B. Suites : relever la part de formes existantes ; un réglage entièrement propre aux pages A ; d'autres mesures que celles de la batterie.
 
 ## Autres pistes non épuisées
 

@@ -2,7 +2,7 @@
 
 19 décembre 2026. **Aucun déchiffrement. Aucune traduction.** Le texte fabriqué ici n'a aucun sens par construction.
 
-**Résultat de la première version.** Un procédé de copiste en six gestes, sans aucun message, reproduit les onze propriétés mesurées des pages B : 32 valeurs sur 33 tombent dans l'intervalle fixé, sur trois textes fabriqués. Le critère strict, les trois textes à 11 sur 11, est manqué d'une valeur. Appliqué aux pages A sans rien retoucher, le même procédé n'en reproduit que 7 à 8 sur 11. Et il fabrique trop de formes de mots qui n'existent pas dans le manuscrit. Un tel procédé **suffit presque** à expliquer la structure du texte ; cela ne prouve pas que le manuscrit a été fait ainsi. Une seconde version, avec une grille de formation des mots, ne corrige pas le défaut des formes (voir plus bas).
+**Résultat de la première version.** Un procédé de copiste en six gestes, sans aucun message, reproduit les onze propriétés mesurées des pages B : 32 valeurs sur 33 tombent dans l'intervalle fixé, sur trois textes fabriqués. Le critère strict, les trois textes à 11 sur 11, est manqué d'une valeur. Appliqué aux pages A sans rien retoucher, le même procédé n'en reproduit que 7 à 8 sur 11. Et il fabrique trop de formes de mots qui n'existent pas dans le manuscrit. Un tel procédé **suffit presque** à expliquer la structure du texte ; cela ne prouve pas que le manuscrit a été fait ainsi. Une seconde version, avec une grille de formation des mots, ne corrige pas le défaut des formes ; une troisième, fondée sur l'enchaînement habituel des signes, atteint 12 mesures sur 13 (voir plus bas).
 
 Le [protocole](PROTOCOLE.md), la batterie et les intervalles ont été commités avant la construction du procédé (commit `a2cd70f`), les réglages avant l'évaluation (commit `cef7114`).
 
@@ -103,7 +103,36 @@ Trois étapes de mise au point, 96 essais :
 
 Reprendre trois réglages pour les pages A (marque de début de ligne, copie de suites, copie telle quelle) ne suffit pas : 7 à 9 mesures sur 13. Les suites répétées restent 6 à 15 fois au-dessus du hasard, pour une cible de 1,3 à 2,8. [Détail](EVALUATION2.json)
 
-**Bilan des deux versions.** La première reproduit la structure du texte (ordre, lignes, répétitions) mais invente des mots mal formés. La seconde forme mieux les mots mais perd une partie de la structure. La fabrication des mots est donc la partie du manuscrit que ce procédé n'explique pas.
+**Bilan de ces deux premières versions.** La première reproduit la structure du texte (ordre, lignes, répétitions) mais invente des mots mal formés. La seconde forme mieux les mots mais perd une partie de la structure.
+
+## Troisième version : finir le mot « à son habitude »
+
+Ajout du 22 décembre, après l'[étude de la formation des mots](../2026-12-21-formation-des-mots/RAPPORT.md). Réglages commités avant l'évaluation (commit `b33f663`).
+
+**Résultat.** C'est la meilleure des trois versions : 12 mesures sur 13 pour les pages B, sur chacun des trois textes. La seule manquée est la part de formes existantes, 0,27 pour un minimum de 0,32.
+
+**Ce qui a changé.** L'étude de la formation des mots a montré que les formes nouvelles du Voynich suivent un enchaînement où chaque signe dépend des deux précédents. La retouche devient donc : garder le début du mot recopié jusqu'à un point pris au hasard, puis le terminer selon cet enchaînement, appris sur 420 mots de départ. Les cinq autres gestes sont ceux de la première version. Mise au point : 44 essais.
+
+| Mesure | Cible, pages B | Trois textes fabriqués |
+|---|---:|---:|
+| Mots fabriqués existant dans la section | 0,66 – 0,99 | 0,78 · 0,79 · 0,78 |
+| Formes fabriquées existant dans la section | 0,32 – 0,48 | **0,27 · 0,28 · 0,26** |
+| Part de formes uniques | 0,54 – 0,81 | 0,55 · 0,56 · 0,56 |
+| Suites de trois mots répétées | 2,86 – 4,62 | 2,92 · 3,11 · 3,46 |
+| Effet de début de ligne | 0,174 – 0,264 | 0,191 · 0,204 · 0,192 |
+| Répétition immédiate | 1,08 – 1,62 | 1,19 · 1,47 · 1,40 |
+
+Les sept autres mesures sont dans leur intervalle pour les trois textes. [Détail](EVALUATION3.json)
+
+**Pages A, sans rien retoucher :** 7, 10 et 8 mesures sur 13. Les effets de début et de fin de ligne sont manqués chaque fois : les pages A marquent moins leurs lignes que les pages B.
+
+| Version | Pages B | Pages A sans retouche |
+|---|---:|---:|
+| 1. Liste de 43 retouches (11 mesures) | 11 · 10 · 11 sur 11 | 8 · 7 · 8 sur 11 |
+| 2. Grille en douze cases (13 mesures) | 8 · 8 · 8 sur 13 | 5 · 6 · 4 sur 13 |
+| 3. Enchaînement habituel des signes (13 mesures) | 12 · 12 · 12 sur 13 | 7 · 10 · 8 sur 13 |
+
+La première version n'avait pas été notée sur les deux mesures de formes ; elle y échouait (0,62 et 0,18).
 
 ## Ce que cela dit, et ne dit pas
 
@@ -125,6 +154,7 @@ Reprendre trois réglages pour les pages A (marque de début de ligne, copie de 
 python3 batterie.py REFERENCES.json
 python3 fabriquer.py evaluer REGLAGES.json EVALUATION.json
 python3 fabriquer2.py evaluer REGLAGES2.json EVALUATION2.json REGLAGES2_A.json
+python3 fabriquer3.py evaluer REGLAGES3.json EVALUATION3.json
 ```
 
 Environ dix minutes. La recherche des réglages se relance avec `python3 fabriquer.py chercher 30 essais.json` ; ses journaux n'ont pas été conservés dans le dépôt.
