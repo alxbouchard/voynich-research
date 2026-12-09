@@ -63,7 +63,7 @@ Mesure ajoutée après les évaluations, hors protocole. Part des mots du texte 
 | 6 à 20 fois | 18,5 % | **31,6 %** | 14,3 % | 16,9 % |
 | plus de 20 fois | 44,5 % | 36,3 % | 59,3 % | 59,8 % |
 
-Dans les pages A du manuscrit, près de la moitié du texte tient en quelques dizaines de formes très fréquentes, et un mot sur cinq est une forme vue une seule fois. Le texte fabriqué a une classe moyenne trop nombreuse : un tiers de ses mots ont une forme vue 6 à 20 fois, contre moins d'un cinquième dans le manuscrit. Cela se comprend : dans le procédé, une variante une fois écrite peut être recopiée à son tour, et devient un mot de fréquence moyenne. Dans le manuscrit, les variantes restent sans lendemain. [Détail](SPECTRE.json)
+Dans les pages A du manuscrit, près de la moitié du texte tient en moins d'une centaine de formes très fréquentes, et un mot sur cinq est une forme vue une seule fois. Le texte fabriqué a une classe moyenne trop nombreuse : un tiers de ses mots ont une forme vue 6 à 20 fois, contre moins d'un cinquième dans le manuscrit. Cela se comprend : dans le procédé, une variante une fois écrite peut être recopiée à son tour, et devient un mot de fréquence moyenne. Dans le manuscrit, les variantes restent sans lendemain. [Détail](SPECTRE.json)
 
 ## Ce que cela dit, et ne dit pas
 
