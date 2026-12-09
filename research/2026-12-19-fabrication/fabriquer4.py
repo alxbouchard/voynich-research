@@ -25,6 +25,17 @@ def section(L, n_reserve):
     return mep, c.most_common(n_reserve), set(c), marques
 
 
+def mot_neuf(r):
+    out = []; ctx = ["^", "^"]
+    while len(out) < 10:
+        c = F3.CHAINE.get(tuple(ctx))
+        if not c: break
+        x = r.choices(list(c), list(c.values()))[0]
+        if x == "$": break
+        out.append(x); ctx = [ctx[1], x]
+    return "".join(out)
+
+
 def fabriquer(mep, reserve, R, marques, graine):
     r = random.Random(graine); mots_r = [w for w, _ in reserve]; poids = [n for _, n in reserve]; pages = []
     par_signe = collections.defaultdict(list)
@@ -47,7 +58,9 @@ def fabriquer(mep, reserve, R, marques, graine):
                     fil = r.randrange(len(ecrits)); src = ecrits[fil]
                 if src is None: src = r.choices(mots_r, poids)[0]
                 w = src
-                if variante or r.random() > R["tel_quel"]:
+                if r.random() < R.get("neuf", 0.0):          # version 5 : inventer un mot neuf selon l'enchaînement habituel des signes
+                    w = mot_neuf(r) or w
+                elif variante or r.random() > R["tel_quel"]:
                     w = F3.retoucher(w, r)
                     if r.random() < R["deux_retouches"]: w = F3.retoucher(w, r)
                 if ligne and r.random() < R["accord"]:
@@ -97,6 +110,7 @@ if __name__ == "__main__":
     if sys.argv[1] == "chercher":
         n = int(sys.argv[2]); r = random.Random(20261227); B.N_MEL = 8
         best = json.load(open(os.path.join(ICI, os.environ.get("DEPART", "REGLAGES3.json")))); best.setdefault("marque_paragraphe", 0.9)
+        if os.environ.get("NEUF"): best["neuf"] = float(os.environ["NEUF"])
         cb = cout(mesurer(SEC, best, 1)); print(0, round(cb, 1), flush=True); c0 = cb
         for t in range(1, n):
             R = F2.varier(best, r); c = cout(mesurer(SEC, R, 1))

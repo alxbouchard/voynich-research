@@ -52,7 +52,9 @@ if __name__ == "__main__":
     res["fabrique_version_4"], _ = classer(F4.fabriquer(mep, reserve, R, marques, 701))
     # formes de hasard : enchaînement à mémoire 2 appris sur tout le vocabulaire, mêmes longueurs que les formes uniques
     ch = F3.apprendre([(w, 1) for w in c]); r = random.Random(7); longs = [len(SIGNES.findall(w)) for w, n in c.items() if n == 1]; hasard = []
-    while len(hasard) < len(longs):
+    # réservoir de formes tirées au hasard, rangées par longueur ; une longueur introuvable est remplacée par la plus proche
+    reservoir = collections.defaultdict(list)
+    for _ in range(200000):
         s = []; ctx = ["^", "^"]
         while len(s) < 12:
             k = ch.get(tuple(ctx))
@@ -61,7 +63,9 @@ if __name__ == "__main__":
             if x == "$": break
             s.append(x); ctx = [ctx[1], x]
         w = "".join(s)
-        if w and w not in c and len(s) == longs[len(hasard)]: hasard.append(w)
+        if w and w not in c: reservoir[len(s)].append(w)
+    for n in longs:
+        k = min(reservoir, key=lambda x: (abs(x - n), x)); hasard.append(r.choice(reservoir[k]))
     res["formes_de_hasard"], _ = classer(vrai, extra=hasard)
     json.dump(res, open(sys.argv[1], "w"), ensure_ascii=False, indent=1)
     for k, v in res.items(): print(k, v)

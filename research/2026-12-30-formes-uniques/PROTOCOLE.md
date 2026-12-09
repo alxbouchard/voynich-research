@@ -31,3 +31,11 @@ Les réglages trouvés sur A sont appliqués aux pages B sans retouche, 30 tirag
 ## Lecture
 
 Le geste est retenu s'il réduit l'écart sur les formes uniques pour A **et** pour B, sans augmenter le nombre total d'écarts sur B.
+
+## Addendum après l'étape 1, avant l'étape 2
+
+**Constat sur les pages A.** Les formes uniques du manuscrit ne sont pas plus souvent des soudures ou des voisines de mots connus que des formes tirées au hasard de l'enchaînement des signes (71 % et 70 % contre 65 % et 60 %). Celles du texte fabriqué le sont beaucoup plus (90 % et 77 %) : le procédé dérive trop ses mots rares de mots existants. Il en place aussi trop peu au milieu des lignes (8,5 % des mots contre 16 %) et en fin de ligne (17 % contre 29 %).
+
+**Geste ajouté (version 5).** Avec une certaine probabilité, le scribe n'utilise pas de mot source : il écrit un mot neuf, signe après signe, selon son enchaînement habituel. Le geste « soudure » envisagé au départ n'est pas retenu, puisque le texte fabriqué a déjà trop de soudures.
+
+Le reste du protocole est inchangé : 60 essais sur A en partant des réglages de la version 4 pour A avec 5 % de mots neufs, 30 tirages sur A (graines 801 à 830), puis 30 tirages sur B sans retouche (graines 901 à 930).
