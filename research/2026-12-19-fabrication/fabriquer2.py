@@ -132,6 +132,7 @@ def varier(base, r, cles=None):
     R = dict(base)
     for k, v in base.items():
         if cles and k not in cles: continue
+        if k == "variantes_jetables": continue
         if k == "reserve": R[k] = max(20, int(v * r.uniform(0.7, 1.4)))
         else: R[k] = min(0.98, max(0.0, v * r.uniform(0.7, 1.35)))
     return R

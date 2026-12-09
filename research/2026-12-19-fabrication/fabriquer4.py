@@ -43,19 +43,20 @@ def fabriquer(mep, reserve, R, marques, graine):
     def tirer_marque(role):
         m = marques[role]; return r.choices(list(m), list(m.values()))[0]
     for lignes in mep:
-        page = []; ecrits = []; fil = None
+        page = []; ecrits = []; fil = None; modele = []; idx_modeles = []; jetables = R.get("variantes_jetables", 0)
         for n, para in lignes:
             ligne = []
             while len(ligne) < n:
                 j = len(ligne); u = r.random(); src = None; variante = False
-                if fil is not None and fil + 1 < len(ecrits) - 1 and r.random() < R["suite"]:
+                src_modele = True
+                if fil is not None and fil + 1 < len(ecrits) - 1 and (not jetables or modele[fil + 1]) and r.random() < R["suite"]:
                     fil += 1; src = ecrits[fil]
                 elif page and u < R["haut"]:
                     h = page[-1]; src = h[min(len(h) - 1, max(0, j + r.choice((-1, 0, 0, 1))))]
                 elif ligne and u < R["haut"] + R["gauche"]:
                     src = ligne[-r.choice((1, 1, 2, 3)) if len(ligne) >= 3 else -1]; variante = True
-                elif ecrits and u < R["haut"] + R["gauche"] + R["page"]:
-                    fil = r.randrange(len(ecrits)); src = ecrits[fil]
+                elif ecrits and u < R["haut"] + R["gauche"] + R["page"] and (not jetables or idx_modeles):
+                    fil = r.choice(idx_modeles) if jetables else r.randrange(len(ecrits)); src = ecrits[fil]   # version 6 : seuls les mots habituels servent de modèles
                 if src is None: src = r.choices(mots_r, poids)[0]
                 w = src
                 if r.random() < R.get("neuf", 0.0):          # version 5 : inventer un mot neuf selon l'enchaînement habituel des signes
@@ -85,8 +86,9 @@ def fabriquer(mep, reserve, R, marques, graine):
                 if j < n - 1 and len(w) >= 4 and r.random() < R["coupure"]:
                     for g in r.sample(F1.COUPES, len(F1.COUPES)):
                         k = w.rfind(g)
-                        if k >= 2 and k + len(g) == len(w): ligne.append(w[:k]); ecrits.append(w[:k]); w = g; break
-                ligne.append(w); ecrits.append(w)
+                        if k >= 2 and k + len(g) == len(w): ligne.append(w[:k]); ecrits.append(w[:k]); modele.append(False); w = g; src = None; break
+                ligne.append(w); ecrits.append(w); modele.append(w == src and not variante)
+                if modele[-1]: idx_modeles.append(len(ecrits) - 1)
             page.append(ligne)
         pages.append(page)
     return pages
@@ -111,6 +113,7 @@ if __name__ == "__main__":
         n = int(sys.argv[2]); r = random.Random(20261227); B.N_MEL = 8
         best = json.load(open(os.path.join(ICI, os.environ.get("DEPART", "REGLAGES3.json")))); best.setdefault("marque_paragraphe", 0.9)
         if os.environ.get("NEUF"): best["neuf"] = float(os.environ["NEUF"])
+        if os.environ.get("JETABLES"): best["variantes_jetables"] = 1
         cb = cout(mesurer(SEC, best, 1)); print(0, round(cb, 1), flush=True); c0 = cb
         for t in range(1, n):
             R = F2.varier(best, r); c = cout(mesurer(SEC, R, 1))

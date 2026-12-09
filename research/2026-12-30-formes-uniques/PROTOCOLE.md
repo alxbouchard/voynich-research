@@ -39,3 +39,13 @@ Le geste est retenu s'il réduit l'écart sur les formes uniques pour A **et** p
 **Geste ajouté (version 5).** Avec une certaine probabilité, le scribe n'utilise pas de mot source : il écrit un mot neuf, signe après signe, selon son enchaînement habituel. Le geste « soudure » envisagé au départ n'est pas retenu, puisque le texte fabriqué a déjà trop de soudures.
 
 Le reste du protocole est inchangé : 60 essais sur A en partant des réglages de la version 4 pour A avec 5 % de mots neufs, 30 tirages sur A (graines 801 à 830), puis 30 tirages sur B sans retouche (graines 901 à 930).
+
+## Addendum du 31 décembre : les variantes ne sont pas recopiées (version 6)
+
+Rédigé et commité avant le calcul.
+
+**Changement.** Un mot écrit ne peut servir de modèle que s'il a été recopié tel quel d'un mot habituel (mot de départ, ou mot déjà recopié tel quel). Un mot retouché, inventé, marqué en début ou fin de ligne, accordé ou coupé reste sans lendemain : il n'est plus recopié ailleurs sur la page, et une copie de suite s'arrête devant lui. La variante du mot voisin et la copie du mot du dessus ne changent pas.
+
+**Même discipline.** 60 essais sur les pages A en partant des réglages de la version 5, puis 30 tirages sur A (graines 1001 à 1030) et 30 tirages sur B sans retouche (graines 1101 à 1130).
+
+**Lecture.** Le changement est retenu s'il réduit l'écart sur les formes uniques pour A et pour B, sans augmenter le nombre d'écarts sur B par rapport à la version 5 non retouchée (10 sur 13). On rapporte aussi la part des mots dont la forme apparaît 6 à 20 fois, cible du diagnostic.
