@@ -2,6 +2,8 @@
 
 19 décembre 2026. **Aucun déchiffrement. Aucune traduction.** Le texte fabriqué ici n'a aucun sens par construction.
 
+**Bilan au 24 décembre.** Un procédé de copiste en six gestes, sans message, reproduit l'ordre des mots du Voynich et s'approche de ses autres propriétés à 3–20 % près. Jugé sur son propre bruit, il reste distinct du manuscrit sur 9 mesures sur 13 pour les pages B et 7 pour les pages A, surtout pour le vocabulaire. Le détail des versions successives suit.
+
 **Résultat de la première version.** Un procédé de copiste en six gestes, sans aucun message, reproduit les onze propriétés mesurées des pages B : 32 valeurs sur 33 tombent dans l'intervalle fixé, sur trois textes fabriqués. Le critère strict, les trois textes à 11 sur 11, est manqué d'une valeur. Appliqué aux pages A sans rien retoucher, le même procédé n'en reproduit que 7 à 8 sur 11. Et il fabrique trop de formes de mots qui n'existent pas dans le manuscrit. Un tel procédé **suffit presque** à expliquer la structure du texte ; cela ne prouve pas que le manuscrit a été fait ainsi. Une seconde version, avec une grille de formation des mots, ne corrige pas le défaut des formes ; une troisième, fondée sur l'enchaînement habituel des signes, atteint 12 mesures sur 13 (voir plus bas).
 
 Le [protocole](PROTOCOLE.md), la batterie et les intervalles ont été commités avant la construction du procédé (commit `a2cd70f`), les réglages avant l'évaluation (commit `cef7114`).
@@ -178,6 +180,61 @@ Deux des trois écarts tiennent donc en partie au bruit des mesures sur une peti
 
 **Une réserve sur les pages B.** Avec trois graines neuves, les réglages de B donnent 10, 12 et 12 mesures sur 13, et non plus 12 partout comme à la première évaluation. Le procédé n'atteint pas 12 sur 13 à tout coup. [Détail](EVALUATION3_reglagesA.json) · [réglages de B](EVALUATION3_reglagesB.json)
 
+## Le bruit mesuré : le procédé est proche, pas indiscernable
+
+Ajout du 24 décembre. Addendum commité avant le calcul (commit `3ce956b`).
+
+**Résultat.** Jugé sur son propre bruit, le procédé s'écarte du Voynich sur 9 mesures sur 13 pour les pages B et 7 sur 13 pour les pages A. Les écarts sont petits, de l'ordre de 3 à 20 %, mais ils sont réels : la valeur du manuscrit tombe hors de l'étendue de 30 tirages. Les intervalles de 0,8 à 1,2 fois utilisés jusqu'ici étaient trop larges pour les mesures stables et masquaient ces écarts.
+
+Trente textes ont été fabriqués pour chaque groupe de pages avec ses propres réglages. Une mesure est un vrai écart si la valeur du Voynich est hors de l'étendue des 30 tirages.
+
+### Pages B
+
+| Mesure | Voynich (ZL) | 30 tirages : min – médiane – max | Verdict |
+|---|---:|---:|---|
+| Répétition immédiate | 1,35 | 1,02 – 1,32 – 1,55 | dans le bruit |
+| Ressemblance entre voisins | 0,012 | 0,003 – 0,005 – 0,008 | **écart** |
+| Effet de début de ligne | 0,218 | 0,186 – 0,198 – 0,212 | **écart** |
+| Effet de fin de ligne | 0,096 | 0,101 – 0,109 – 0,123 | **écart** |
+| Alignement vertical | 1,67 | 1,17 – 1,52 – 1,96 | dans le bruit |
+| Suites de trois mots répétées | 3,85 | 1,96 – 3,07 – 3,86 | dans le bruit |
+| Sens dans l'ordre des mots | 0,203 | 0,177 – 0,213 – 0,278 | dans le bruit |
+| Formes différentes par mot | 0,207 | 0,181 – 0,184 – 0,187 | **écart** |
+| Part de formes uniques | 0,678 | 0,548 – 0,558 – 0,566 | **écart** |
+| Longueur moyenne des mots | 5,09 | 4,92 – 4,95 – 4,99 | **écart** |
+| Prévisibilité du signe suivant | 2,18 | 2,22 – 2,24 – 2,25 | **écart** |
+| Mots existant dans la section | 0,827 | 0,778 – 0,784 – 0,788 | **écart** |
+| Formes existant dans la section | 0,399 | 0,268 – 0,274 – 0,281 | **écart** |
+
+### Pages A
+
+| Mesure | Voynich (ZL) | 30 tirages : min – médiane – max | Verdict |
+|---|---:|---:|---|
+| Répétition immédiate | 1,22 | 1,15 – 1,44 – 1,64 | dans le bruit |
+| Ressemblance entre voisins | 0,018 | 0,006 – 0,011 – 0,015 | **écart** |
+| Effet de début de ligne | 0,129 | 0,096 – 0,107 – 0,121 | **écart** |
+| Effet de fin de ligne | 0,086 | 0,064 – 0,072 – 0,081 | **écart** |
+| Alignement vertical | 1,05 | 1,03 – 1,46 – 1,67 | dans le bruit |
+| Suites de trois mots répétées | 2,37 | 1,67 – 4,83 – 15,00 | dans le bruit |
+| Sens dans l'ordre des mots | 0,173 | -0,005 – 0,168 – 0,389 | dans le bruit |
+| Formes différentes par mot | 0,286 | 0,249 – 0,260 – 0,266 | **écart** |
+| Part de formes uniques | 0,688 | 0,568 – 0,587 – 0,598 | **écart** |
+| Longueur moyenne des mots | 4,79 | 4,76 – 4,82 – 4,87 | dans le bruit |
+| Prévisibilité du signe suivant | 2,32 | 2,33 – 2,35 – 2,36 | **écart** |
+| Mots existant dans la section | 0,760 | 0,751 – 0,763 – 0,769 | dans le bruit |
+| Formes existant dans la section | 0,393 | 0,327 – 0,333 – 0,353 | **écart** |
+
+### Lecture
+
+- **Les mesures d'ordre des mots passent** : répétition immédiate, alignement vertical, suites répétées, sens dans l'ordre des mots. Ce sont aussi les plus bruitées, donc les moins exigeantes. Sur les pages A, les suites répétées vont de 1,7 à 15 selon le tirage : cette mesure ne tranche rien sur une petite section.
+- **Les mesures de vocabulaire ne passent pas.** Le Voynich a plus de formes différentes et plus de formes uniques que le texte fabriqué (0,68 de formes uniques contre 0,56 pour B), et ses formes rares existent plus souvent ailleurs dans le manuscrit (0,40 contre 0,27).
+- **Les effets de ligne sont proches mais décalés** : le début de ligne est un peu trop faible dans le texte fabriqué, la fin un peu trop forte pour B et trop faible pour A.
+- **La ressemblance entre voisins est trop faible** dans le texte fabriqué, dans les deux groupes.
+
+Ces écarts ne sont pas forcément hors de portée du procédé : les réglages ont été cherchés pour entrer dans les anciens intervalles, pas pour coller aux valeurs du manuscrit. Mais en l'état, on ne peut pas dire que le procédé reproduit le Voynich. Il reproduit l'ordre de ses mots et s'approche du reste.
+
+Les deux mesures de formes comparent le texte fabriqué au vocabulaire entier de la section, et le Voynich à lui-même par moitiés ; ces deux constructions ne sont pas strictement équivalentes. [Détail des 30 tirages](BRUIT.json)
+
 ## Ce que cela dit, et ne dit pas
 
 - Six gestes simples, sans message, suffisent à produire à la fois la répétition des mots, la ressemblance entre voisins, les effets de début et de fin de ligne, l'ordre privilégié de certains mots et les statistiques de vocabulaire des pages B.
@@ -189,7 +246,8 @@ Deux des trois écarts tiennent donc en partie au bruit des mesures sur une peti
 ## Suites possibles
 
 - Trouver des règles de formation plus fines que la grille en douze cases : elles doivent produire beaucoup de formes rares qui restent bien formées.
-- Mesurer le bruit de chaque mesure d'un tirage à l'autre, et l'intégrer aux intervalles, surtout pour les pages A.
+- Régler le procédé pour coller aux valeurs du manuscrit, en jugeant chaque essai sur le bruit mesuré et non sur des intervalles fixes.
+- Enrichir le vocabulaire : le texte fabriqué a trop peu de formes uniques.
 - Ajouter à la batterie la mesure sur les formes, et une mesure de la répartition des mots d'une page à l'autre.
 
 ## Reproduction
@@ -201,6 +259,7 @@ python3 fabriquer2.py evaluer REGLAGES2.json EVALUATION2.json REGLAGES2_A.json
 python3 fabriquer3.py evaluer REGLAGES3.json EVALUATION3.json
 python3 fabriquer3.py evaluer REGLAGES3_A.json EVALUATION3_reglagesA.json A
 python3 fabriquer3.py evaluer REGLAGES3.json EVALUATION3_reglagesB.json B
+python3 bruit.py BRUIT.json
 ```
 
 Environ dix minutes. La recherche des réglages se relance avec `python3 fabriquer.py chercher 30 essais.json` ; ses journaux n'ont pas été conservés dans le dépôt.
