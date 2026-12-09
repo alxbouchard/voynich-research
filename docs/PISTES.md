@@ -2,7 +2,7 @@
 
 ## État au 8 décembre 2026
 
-Les clés selon la position (phase 18) ont été testées. Le signal obtenu en finale se retrouve dans des textes produits sans message (phase 19). Les phases 20 à 51 et les 80 études thématiques n'ont validé aucune lecture ; voir le [bilan](BILAN.md) et les [découvertes](../DECOUVERTES.md).
+Les clés selon la position (phase 18) ont été testées. Le signal obtenu en finale se retrouve dans des textes produits sans message (phase 19). Les phases 20 à 51 et les 81 études thématiques n'ont validé aucune lecture ; voir le [bilan](BILAN.md) et les [découvertes](../DECOUVERTES.md).
 
 ## Dernier test : un mot pour une ou deux lettres
 
@@ -29,7 +29,7 @@ L'étude du [zodiaque](../research/2026-12-11-zodiaque-anneaux/RAPPORT.md) ne tr
 
 ## Procédé de fabrication
 
-L'étude [fabrication](../research/2026-12-19-fabrication/RAPPORT.md) reproduit presque toutes les mesures des pages B avec un procédé sans message. La troisième version, fondée sur l'[enchaînement des signes](../research/2026-12-21-formation-des-mots/RAPPORT.md), atteint 12 mesures sur 13 pour B. Réglé à part, il atteint 10 à 11 mesures sur 13 pour A. Jugé sur le bruit de 30 tirages, il reste distinct du manuscrit sur 9 mesures sur 13 pour B. Réglé sur ce bruit, il garde 8 écarts : fermer un écart en ouvre un autre. Suites : étudier les mots de début de ligne, différents des autres et pourtant bien formés ; chercher d'où vient l'abondance de formes uniques.
+L'étude [fabrication](../research/2026-12-19-fabrication/RAPPORT.md) reproduit presque toutes les mesures des pages B avec un procédé sans message. La troisième version, fondée sur l'[enchaînement des signes](../research/2026-12-21-formation-des-mots/RAPPORT.md), atteint 12 mesures sur 13 pour B. Réglé à part, il atteint 10 à 11 mesures sur 13 pour A. Jugé sur le bruit de 30 tirages, il reste distinct du manuscrit sur 9 mesures sur 13 pour B. Réglé sur ce bruit, il garde 8 écarts : fermer un écart en ouvre un autre. Les [mots de début de ligne](../research/2026-12-26-debuts-de-ligne/RAPPORT.md) mêlent signe ajouté et mot choisi. Suites : intégrer ces trois corrections au procédé ; chercher d'où vient l'abondance de formes uniques.
 
 ## Autres pistes non épuisées
 
