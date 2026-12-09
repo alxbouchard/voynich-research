@@ -86,7 +86,8 @@ def mesurer(L, R, graine):
     return m
 
 
-bruit = json.load(open(os.path.join(ICI, "BRUIT.json")))["B"]
+SEC = os.environ.get("SECTION", "B")
+bruit = json.load(open(os.path.join(ICI, "BRUIT.json")))[SEC]
 CIBLE = {m: b["voynich_ZL"] for m, b in bruit["bilan"].items()}
 SD = {m: max(1e-6, statistics.pstdev(t[m] for t in bruit["tirages"])) for m in CIBLE}
 PLANCHER = float(os.environ.get("PLANCHER", "0"))   # part de la valeur cible servant de plancher à l'écart-type
@@ -96,13 +97,13 @@ if __name__ == "__main__":
     if sys.argv[1] == "chercher":
         n = int(sys.argv[2]); r = random.Random(20261227); B.N_MEL = 8
         best = json.load(open(os.path.join(ICI, os.environ.get("DEPART", "REGLAGES3.json")))); best.setdefault("marque_paragraphe", 0.9)
-        cb = cout(mesurer("B", best, 1)); print(0, round(cb, 1), flush=True); c0 = cb
+        cb = cout(mesurer(SEC, best, 1)); print(0, round(cb, 1), flush=True); c0 = cb
         for t in range(1, n):
-            R = F2.varier(best, r); c = cout(mesurer("B", R, 1))
+            R = F2.varier(best, r); c = cout(mesurer(SEC, R, 1))
             if c < cb: best, cb = R, c
             json.dump(dict(meilleur=best, cout_depart=round(c0, 1), cout=round(cb, 1), essais=t + 1), open(sys.argv[3], "w"), indent=1); print(t, round(c, 1), "meilleur", round(cb, 1), flush=True)
     else:
-        R = json.load(open(sys.argv[2])); B.N_MEL = 15; g0 = int(os.environ.get("GRAINE0", "301")); tir = [mesurer("B", R, g) for g in range(g0, g0 + 30)]; bilan = {}
+        R = json.load(open(sys.argv[2])); B.N_MEL = 15; g0 = int(os.environ.get("GRAINE0", "301")); tir = [mesurer(SEC, R, g) for g in range(g0, g0 + 30)]; bilan = {}
         for k in CIBLE:
             v = sorted(t[k] for t in tir); bilan[k] = dict(min=v[0], mediane=v[15], max=v[-1], voynich_ZL=CIBLE[k], ecart=not v[0] <= CIBLE[k] <= v[-1])
             print(k.ljust(32), v[0], v[15], v[-1], "| ZL", CIBLE[k], "| ÉCART" if bilan[k]["ecart"] else "")

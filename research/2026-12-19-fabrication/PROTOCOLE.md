@@ -129,3 +129,16 @@ Les signes de début de ligne et de paragraphe, et leurs poids, sont relevés da
 **Correction.** L'écart de chaque mesure est divisé par le plus grand de deux nombres : son écart-type sur 30 tirages, ou 5 % de la valeur du Voynich. Rien d'autre ne change : mêmes règles, 60 essais en partant des réglages de la quatrième version, puis 30 tirages neufs (graines 401 à 430) et la même règle d'écart.
 
 Cette correction est faite après avoir vu un résultat décevant. Les deux évaluations sont rapportées.
+
+## Addendum du 29 décembre : la quatrième version sur les pages A
+
+Rédigé et commité avant le calcul.
+
+**Deux essais**, jugés comme pour B : une mesure est un vrai écart si la valeur du Voynich A (ZL) est hors de l'étendue de 30 tirages.
+
+1. **Sans rien retoucher.** Les réglages de B (notation corrigée) sont appliqués aux pages A : réserve, mise en page, paragraphes et signes de début de ligne viennent de A. Graines 501 à 530. C'est la seule vraie validation.
+2. **Réglée à part.** 60 essais sur les pages A avec la notation corrigée (écart-type des 30 tirages A du 24 décembre, borné par 5 % de la valeur), en partant des réglages de B. Puis 30 tirages neufs, graines 601 à 630.
+
+**Repères.** Version 3 : 7 écarts sur 13 pour A avec ses propres réglages. Version 4 sur B : 7 écarts.
+
+**Lecture.** Si l'essai 1 fait aussi bien que l'essai 2, les deux groupes de pages relèvent du même procédé et des mêmes habitudes, une fois les signes de début de ligne relevés dans chaque groupe. Sinon, l'écart entre les deux mesure ce qui dépend des habitudes.
