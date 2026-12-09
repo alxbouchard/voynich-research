@@ -1,0 +1,75 @@
+# Listes et nombres
+
+18 décembre 2026. **Aucun déchiffrement. Aucune traduction.**
+
+**Résultat.** Le Voynich ne se comporte ni comme une table en colonnes, ni comme une énumération, ni comme une liste à formules. Sur les trois mesures, il reste près du générateur sans message et loin des repères. La seule variante qui subsiste, des quantités écrites sans aucun ordre, ne peut pas être distinguée d'un texte sans message.
+
+Le [protocole](PROTOCOLE.md) a été commité avant le calcul (commit `b862378`). Aucune mesure ne suppose une valeur pour un signe : toutes ne regardent que l'identité des mots et leur place.
+
+## Table en colonnes : écartée
+
+Dans une table, un mot ressemble à celui qui est juste au-dessus. La mesure compte les mots identiques à celui de même rang dans la ligne suivante, pour les cinq premières places, par rapport au hasard dans la page.
+
+| Texte | Rapport au hasard | Probabilité |
+|---|---:|---:|
+| **Table fabriquée** (calendrier en chiffres romains) | **4,51** | 0,002 |
+| Liste réelle, Caton | 1,60 | 0,004 |
+| Prose, Pline 16 | 1,41 | 0,052 |
+| Générateur sans message | 1,61 | 0,002 |
+| Voynich A, ZL / IT | 1,00 / 1,34 | 0,54 / 0,014 |
+| Voynich B, ZL / IT | 1,68 / 1,70 | 0,002 / 0,002 |
+
+La règle demandait un rapport d'au moins 2 et d'au moins la moitié de celui de la table (2,25). Le Voynich n'y arrive dans aucun cas. Les pages B montrent un léger excès vertical, égal à celui du générateur.
+
+## Liste à formules : écartée
+
+Dans des recettes ou des inventaires, les mêmes suites de trois mots reviennent. La mesure est la part des mots pris dans une suite de trois mots répétée, par rapport au même texte mélangé page par page.
+
+| Texte | Part des mots dans une suite répétée | Rapport au hasard |
+|---|---:|---:|
+| **Liste réelle, Caton** | 8,6 % | **41** |
+| Liste réelle, Columelle 12 | 5,3 % | 21 |
+| Prose, Pline 16 | 1,3 % | 9,6 |
+| Générateur sans message | 2,1 % | 1,7 |
+| Voynich A, ZL / IT | 1,4 % / 1,1 % | 2,2 / 1,9 |
+| Voynich B, ZL / IT | 3,0 % / 2,5 % | 3,9 / 3,4 |
+
+Le Voynich répète deux à quatre fois plus de suites que le hasard. Une liste réelle en répète 20 à 40 fois plus, et même une prose ordinaire dix fois plus. Le Voynich est du côté du générateur.
+
+## Énumération en tête de ligne : non soutenue, test peu sensible
+
+Si les lignes commençaient par 1, 2, 3…, le premier mot d'une ligne annoncerait celui de la suivante.
+
+| Texte | Paires de débuts de ligne répétées | Après mélange des lignes | Rapport | Probabilité |
+|---|---:|---:|---:|---:|
+| Table fabriquée | 100 % | 79 % | 1,26 | 0,002 |
+| Générateur sans message | — | — | 1,37 | 0,086 |
+| Voynich A, ZL / IT | — | — | 1,20 / 1,26 | 0,24 / 0,18 |
+| Voynich B, ZL / IT | — | — | 1,15 / 1,22 | 0,09 / 0,05 |
+
+Le Voynich ne dépasse pas le hasard de façon significative. Mais cette mesure est mal conçue : même la table fabriquée n'atteint qu'un rapport de 1,26, parce qu'un calendrier contient les mêmes nombres sur chaque page et que le mélange en conserve beaucoup. Elle ne permet donc pas d'écarter franchement cette variante. Deux autres éléments vont dans le même sens : l'étude [Chiffres marginaux et trente figures du zodiaque](../2026-11-18-nombres-et-reperes/RAPPORT.md) n'avait trouvé aucune numérotation des trente figures, et l'alignement vertical ci-dessus aurait vu une colonne de numéros.
+
+## Ce qui reste
+
+| Contenu supposé | Verdict |
+|---|---|
+| Table en colonnes | écartée |
+| Liste à formules (recettes, inventaires, litanies) | écartée |
+| Énumération en tête de ligne | non soutenue |
+| Quantités ou mots tirés sans aucun ordre | indiscernable d'un texte sans message |
+
+Un argument simple s'ajoute aux mesures : les pages du Voynich sont mises en page comme des paragraphes qui contournent les dessins, pas comme des tableaux. Un copiste du XVe siècle qui recopie des nombres les range en colonnes.
+
+## Limites
+
+- La table de référence est fabriquée ; une table médiévale réelle peut être moins régulière.
+- Les listes de référence sont en latin et ne sont que deux.
+- Les pages A de la transcription ZL ne montrent aucun excès vertical (1,00), celles de IT un excès faible (1,34) : l'écart entre transcriptions n'est pas expliqué.
+
+## Reproduction
+
+```sh
+python3 listes.py "$T" RESULTATS.json
+```
+
+Environ trois minutes. `$T` contient les textes latins téléchargés comme dans les études précédentes.
