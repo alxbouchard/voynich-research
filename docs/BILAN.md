@@ -2,6 +2,8 @@
 
 **Aucune traduction validée.** Ce tableau résume les rapports archivés. Il ne constitue pas une nouvelle réplication des expériences.
 
+**15 décembre 2026 · [Étude 150](../research/2026-12-15-les-deux-moities/RAPPORT.md).** Un [bassin au pli](../research/2026-12-15-les-deux-moities/RAPPORT.md) donne un indice de composition sur la feuille déployée. Les deux ordres publiés divergent sur quatre contacts chacun entre feuilles différentes.
+
 **15 décembre 2026 · [Étude 149](../research/2026-12-15-au-bord-du-cahier/RAPPORT.md).** Le [raccord du 24v et du 23v](../research/2026-12-15-au-bord-du-cahier/RAPPORT.md) passe dans les deux séries de photos. La sélection du numéro dépend de quelques pixels. Les traits n’établissent aucune date de reliure.
 
 **15 décembre 2026 · [Étude 148](../research/2026-12-15-reclames/RAPPORT.md).** Deux annonces de fin de page reconnues dans le livre médical de Munich, aucune établie dans les marges inférieures du Voynich. Les [deux vues de `lchedy.loty`](../research/2026-12-15-reclames/RAPPORT.md) montrent le même passage du 103r.
@@ -128,7 +130,7 @@ Le [bilan des deux premières études des 12 et 13 décembre](../research/2026-1
 | 50 | Moteur phonétique de Luo retrouvé et exécuté. | `ExtractModelV2` tourne sur CPU ; trois apprentissages courts sur mots artificiels. | Capacité d'exécution, pas reproduction de l'expérience publiée. |
 | 51 | Calibration du moteur de Luo sur langues connues. | Deux des cinq essais atteignent 3 000 étapes après relance à budget accru. | Critère à cinq essais indéterminé ; le Voynich n'entre pas dans l'essai. |
 
-Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 149 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
+Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 150 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
 
 Les pourcentages de contrôles ne décrivent jamais le pourcentage de Voynich décodé.
 

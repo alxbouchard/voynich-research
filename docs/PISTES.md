@@ -2,7 +2,9 @@
 
 ## État au 15 décembre 2026
 
-Les 51 phases et 149 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 150 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 150.** Les [huit rapprochements qui distinguent les deux ordres](../research/2026-12-15-les-deux-moities/RAPPORT.md) demandent des indices de contact entre feuilles. Avant d’examiner ces empreintes éventuelles, vérifier sur d’autres cahiers qu’on sait retrouver des formes déjà signalées.
 
 **Après l’étude 149.** Les [marques au bord](../research/2026-12-15-au-bord-du-cahier/RAPPORT.md) renseigneraient sur l’empilement au moment de la numérotation. Un dessin qui traverse le pli du parchemin pose une autre question, celle des pages que l’artisan a pu travailler côte à côte.
 

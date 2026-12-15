@@ -199,3 +199,7 @@ Contrôles de [dictée](../research/2026-12-15-dictee-des-blancs/resultats/dicte
 ## 15 décembre 2026 UTC · Étude 149
 
 [Pointages de deux séries](../research/2026-12-15-au-bord-du-cahier/points.csv) au 8v et au 24v. Cinq contrôles sur des éléments revus, sept numéros en concurrence. [Projection secondaire](../research/2026-12-15-au-bord-du-cahier/APRES.md) sensible à l’ombre et à l’encre des autres traits.
+
+## 15 décembre 2026 UTC · Étude 150
+
+[Vingt marges du cahier 13](../research/2026-12-15-les-deux-moities/resultats/PHOTOS.md), vingt-cinq détails et deux séries de photos pour quatre vues. Les [120 séquences](../research/2026-12-15-les-deux-moities/resultats/orders.csv) et les 120 ordres emboîtés séparent les dessins sur la même feuille des contacts entre feuilles.

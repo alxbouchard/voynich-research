@@ -230,3 +230,7 @@ Depuis la racine, `python3 -B research/2026-12-15-reclames/verify148.py` vérifi
 ## Étude 149 du 15 décembre 2026
 
 Depuis la racine, `python3 -B research/2026-12-15-au-bord-du-cahier/verify149.py` vérifie les [résultats](../research/2026-12-15-au-bord-du-cahier/RESULTATS.csv). [Reproduction](../research/2026-12-15-au-bord-du-cahier/METHODS.md). Les neuf fichiers ont été reproduits à l’identique avec les clichés et les coordonnées enregistrées.
+
+## Étude 150 du 15 décembre 2026
+
+Depuis la racine, `python3 -B research/2026-12-15-les-deux-moities/verify150.py` vérifie les [résultats](../research/2026-12-15-les-deux-moities/RESULTATS.csv). [Reproduction](../research/2026-12-15-les-deux-moities/METHODS.md). Les huit fichiers sont reproduits à l’identique avec les photos, les transcriptions, les tuiles, les coordonnées et les observations fixées.

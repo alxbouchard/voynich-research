@@ -91,3 +91,5 @@ L’[étude 145](research/2026-12-15-lettres-abregees/METHODS.md) crédite Micha
 [Étude 148](research/2026-12-15-reclames/METHODS.md). Observations et coordonnées sur les photographies du MS 408, Beinecke Rare Book and Manuscript Library, Yale University, et du Cgm 730 de la Bayerische Staatsbibliothek. Extraits des transcriptions [ZL3b et IT2a](voynich_phase15/data/).
 
 [Étude 149](research/2026-12-15-au-bord-du-cahier/METHODS.md). Mesures et schéma des marques du MS 408 de la Beinecke Rare Book and Manuscript Library, Yale University. Photos de Yale et vues de [Jason Davies](https://www.jasondavies.com/voynich/).
+
+[Étude 150](research/2026-12-15-les-deux-moities/METHODS.md). Les liens renvoient à la Beinecke Rare Book and Manuscript Library, Yale University, MS 408, et aux vues de Jason Davies. Extrait filtré des relevés de [Ryan Allen et collaborateurs](https://ryanallen.com/voynich/glyph-map.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Lectures Zandbergen–Landini et Takahashi conservées avec leurs variantes.
