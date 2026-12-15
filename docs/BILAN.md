@@ -2,6 +2,8 @@
 
 **Aucune traduction validée.** Ce tableau résume les rapports archivés. Il ne constitue pas une nouvelle réplication des expériences.
 
+**15 décembre 2026 · [Étude 145](../research/2026-12-15-lettres-abregees/RAPPORT.md).** Le programme retrouve les marques déterminées dans les quatre témoins artificiels. Il reste 13 graphies latines admissibles. Le choix entre les développements de Davis et les propositions concurrentes est suspendu. Les seize détails donnent accès aux lectures et aux désaccords.
+
 **15 décembre 2026 · [Étude 144](../research/2026-12-15-main-et-encre/RAPPORT.md).** La baisse du contraste sur f115r se mesure aussi à voisins constants. Le classement des écritures manque les seuils sur les contrôles de cahiers. Le partage après la ligne 18 peut aussi être produit par une horizontale.
 
 **15 décembre 2026 · [Étude 143](../research/2026-12-15-astres-et-humeurs/RAPPORT.md).** Sur les dix signes communs, la série de planètes illustrée à Penn diffère à six endroits de celle des fins de notice. La table de prose et des tempéraments admet 46 solutions dans les deux transcriptions. Le seul mot imposé ne permet pas une traduction.
@@ -118,7 +120,7 @@ Le [bilan des deux premières études des 12 et 13 décembre](../research/2026-1
 | 50 | Moteur phonétique de Luo retrouvé et exécuté. | `ExtractModelV2` tourne sur CPU ; trois apprentissages courts sur mots artificiels. | Capacité d'exécution, pas reproduction de l'expérience publiée. |
 | 51 | Calibration du moteur de Luo sur langues connues. | Deux des cinq essais atteignent 3 000 étapes après relance à budget accru. | Critère à cinq essais indéterminé ; le Voynich n'entre pas dans l'essai. |
 
-Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 144 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
+Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 145 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
 
 Les pourcentages de contrôles ne décrivent jamais le pourcentage de Voynich décodé.
 

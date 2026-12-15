@@ -2,7 +2,9 @@
 
 ## État au 15 décembre 2026
 
-Les 51 phases et 144 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 145 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 145.** Ne pas réutiliser les mêmes formes pour ajuster le [contrôle des abréviations](../research/2026-12-15-lettres-abregees/RAPPORT.md). L’espace disponible au-dessus d’une première ligne varie avec l’endroit où finit le paragraphe précédent. C’est une autre prédiction possible sur le geste du copiste.
 
 **Après l’étude 144.** Respecter l’[abstention sur f115r](../research/2026-12-15-main-et-encre/RAPPORT.md). L’article de Davis propose aussi deux expansions de signes, qui demandent une prédiction hors de leur voisinage immédiat.
 

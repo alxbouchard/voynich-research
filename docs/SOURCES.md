@@ -187,3 +187,7 @@ Les poids reportés dans le [tableau](../research/2026-12-15-poudres-et-mesures/
 ## Étude 144 du 15 décembre 2026
 
 [Détails des images](../research/2026-12-15-main-et-encre/PHOTOS.md) · [Sources et crédits](../research/2026-12-15-main-et-encre/METHODS.md) · [Lisa Fagin Davis, conférence de 2022](https://ceur-ws.org/Vol-3313/keynote2.pdf).
+
+## Étude 145 du 15 décembre 2026
+
+[Crédits et sources](../research/2026-12-15-lettres-abregees/METHODS.md) · [BDD sur Zenodo](https://zenodo.org/records/16735498) · [Davis, section 5.1](https://ceur-ws.org/Vol-3313/keynote2.pdf#page=7) · [Scans et lignes](../research/2026-12-15-lettres-abregees/PHOTOS.md).
