@@ -190,3 +190,11 @@ Depuis la racine, `python3 -B research/2026-12-15-feuilles-et-ombelles/verify138
 ## Étude 139 du 15 décembre 2026
 
 Depuis la racine, `python3 -B research/2026-12-15-atelier-de-copie/verify139.py` vérifie les [résultats](../research/2026-12-15-atelier-de-copie/RESULTATS.csv). [Reproduction](../research/2026-12-15-atelier-de-copie/METHODS.md). Rejoué hors ligne avec Python et NumPy. Les 18 fichiers correspondent octet pour octet.
+
+## Étude 140 du 15 décembre 2026
+
+Depuis la racine, `python3 -B research/2026-12-15-dictee-des-blancs/verify140.py` vérifie les [résultats](../research/2026-12-15-dictee-des-blancs/RESULTATS.csv). [Reproduction](../research/2026-12-15-dictee-des-blancs/METHODS.md). Les contrôles et les constructions locales ont été recalculés dans une extraction séparée. Les certificats des 342 problèmes ont été vérifiés en sens inverse en arithmétique entière, y compris les dix calculs communs. Les fichiers des dix recherches longues ont été contrôlés avec leurs témoins conservés.
+
+## Étude 141 du 15 décembre 2026
+
+Depuis la racine, `python3 -B research/2026-12-15-fin-des-recettes/verify141.py` vérifie les [résultats](../research/2026-12-15-fin-des-recettes/RESULTATS.csv). [Reproduction](../research/2026-12-15-fin-des-recettes/METHODS.md). Tous les fichiers ont été recalculés à partir des deux transcriptions en Python standard.

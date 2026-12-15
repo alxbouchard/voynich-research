@@ -159,3 +159,11 @@ Le programme de 2016 a été exécuté d’abord avec SeedLing puis avec une arc
 ## 15 décembre 2026 UTC · Étude 139
 
 [Quatre recettes](../research/2026-12-15-atelier-de-copie/GESTES.md) sur quatre extraits, quatre bifeuillets exclus. Le calcul scalaire vérifie les 16 contrastes. L’énumération retrouve le zéro dans les deux sens d'assemblage pour le geste entre deux lignes.
+
+## 15 décembre 2026 UTC · Étude 140
+
+Contrôles de [dictée](../research/2026-12-15-dictee-des-blancs/resultats/dictees.csv), preuves de prix et coupes. Les 24 cas locaux d’abord indécis sur le minimum ont ensuite été résolus par séparation de cas.
+
+## 15 décembre 2026 UTC · Étude 141
+
+[Étalonnage](../research/2026-12-15-fin-des-recettes/resultats/etalonnage.csv) puis choix de la terminaison. Sur les deux bifeuillets de transfert, `y` termine 39 dernières lignes et 39 pénultièmes dans IT. Aucune conclusion sur le métier des lecteurs.

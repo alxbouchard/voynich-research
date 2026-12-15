@@ -167,3 +167,11 @@ Les fichiers source volumineux restent dans les dossiers et archives de ressourc
 ## Étude 139 du 15 décembre 2026
 
 [Extraits d’invention](../research/2026-12-15-atelier-de-copie/resultats/extraits.csv) de la transcription IT, [registre des faces](../research/2026-12-15-atelier-de-copie/resultats/faces.csv), [transcriptions IT et ZL](../voynich_20261028/data), [partition antérieure](../research/2026-12-12-initiales-masquees/resultats/01-inventaire/split.json).
+
+## Étude 140 du 15 décembre 2026
+
+[Deux lectures](../voynich_20261028/data) et [texte de contrôle de Pline](../voynich_20261028/controls/input/nathist_book16.txt), [portée des segments](../research/2026-12-15-dictee-des-blancs/resultats/segments.csv).
+
+## Étude 141 du 15 décembre 2026
+
+[Inventaire des 261 unités](../research/2026-11-18-paires-ingredients/notices/NOTE.md). Le [rapport](../research/2026-12-15-fin-des-recettes/RAPPORT.md) sépare les exemples historiques de Durham et Cambridge de l’exemple d’Oxford non identifié.

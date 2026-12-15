@@ -2,7 +2,11 @@
 
 ## État au 15 décembre 2026
 
-Les 51 phases et 139 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 141 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 141.** La [clôture des notices](../research/2026-12-15-fin-des-recettes/RAPPORT.md) ne donne pas de nom ou de formule traduite. Une dose répétée plusieurs fois dans une seule préparation offrirait une prédiction moins dépendante de l’emplacement du dernier mot.
+
+**Après l’étude 140.** Les [modèles qui incluent un blanc](../research/2026-12-15-dictee-des-blancs/RAPPORT.md) ont un coût démontré même si chaque groupe se coupe librement. La recette perd de l’information par construction. Déduire une table de fragments ne restitue pas un texte clair.
 
 **Après l’étude 139.** L’[imitation libre](../research/2026-12-15-atelier-de-copie/RAPPORT.md) fournit un contrôle des gestes proposés. À f56r, on peut faire fonctionner trois raccords isolés, mais leurs coupures se contredisent. Une cinquième idée place chaque blanc au centre d’une unité. Il faut alors contrôler la compatibilité de toutes les coupures, en comptant chaque signe une fois.
 

@@ -71,3 +71,7 @@ L’[étude 137](research/2026-12-15-concept-et-rangee/METHODS.md) confronte le 
 L’[étude 138](research/2026-12-15-feuilles-et-ombelles/METHODS.md) compare des détails des reproductions indexées par Purdue et des images de Beinecke MS 408, Yale University. Masquage à partir des coordonnées du *Voynich glyph map* de Ryan Allen et de ses contributeurs, CC BY 4.0. Les grilles de lecture ne sont pas redistribuées.
 
 L’[étude 139](research/2026-12-15-atelier-de-copie/METHODS.md) utilise les transcriptions de Takeshi Takahashi et Zandbergen–Landini du dépôt. Les gestes sont des inventions pour les tests, sans attribution historique.
+
+Les modèles de l’[étude 140](research/2026-12-15-dictee-des-blancs/RAPPORT.md) sont inventés. Les exemples suivent les deux transcriptions du dépôt. Le contrôle latin ne fournit aucune clé pour le manuscrit.
+
+L’[étude 141](research/2026-12-15-fin-des-recettes/RAPPORT.md) réemploie les transcriptions et le découpage en paragraphes du projet. Les mentions historiques ne constituent pas un lexique de correspondances.

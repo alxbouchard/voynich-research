@@ -2,6 +2,10 @@
 
 **Aucune traduction validée.** Ce tableau résume les rapports archivés. Il ne constitue pas une nouvelle réplication des expériences.
 
+**15 décembre 2026 · [Étude 141](../research/2026-12-15-fin-des-recettes/RAPPORT.md).** Sept `chedy` finaux dans chaque édition. Le zéro des paires répétées est fréquent sous permutation. L’identité exacte des marques simulées échoue au seuil fixé. Le diagnostic reste descriptif.
+
+**15 décembre 2026 · [Étude 140](../research/2026-12-15-dictee-des-blancs/RAPPORT.md).** Dans la cinquième imitation, les morceaux de part et d’autre du blanc sont indissociables. Dix modèles ne suffisent pas sur 120 des 167 faces. Tous les minimums par face ont une construction et une preuve entière. Le répertoire commun demeure compris entre 1 137 et 1 556 entrées.
+
 **15 décembre 2026 · [Étude 139](../research/2026-12-15-atelier-de-copie/RAPPORT.md).** Le décalage de trois positions revient dans les imitations, sans atteindre les seuils attendus sur le manuscrit. En copiant les morceaux de part et d’autre de chaque blanc du dessus, on devrait reconstituer trois groupes consécutifs à partir de quatre en bas. Aucun cas intact, même en essayant toutes les coupures intérieures.
 
 **15 décembre 2026 · [Étude 138](../research/2026-12-15-feuilles-et-ombelles/RAPPORT.md).** Sur l’exemple de f9v, les stipules d’une pensée pourraient expliquer deux genres de verdure. Les lecteurs IA retrouvent une association entre deux traits dans les copies de Dioscoride. Parmi les 62 faces principales du Voynich, les 30 cas lisibles aux deux endroits ont tous la même classe de feuille. La part d’invention reste inconnue.
@@ -108,7 +112,7 @@ Le [bilan des deux premières études des 12 et 13 décembre](../research/2026-1
 | 50 | Moteur phonétique de Luo retrouvé et exécuté. | `ExtractModelV2` tourne sur CPU ; trois apprentissages courts sur mots artificiels. | Capacité d'exécution, pas reproduction de l'expérience publiée. |
 | 51 | Calibration du moteur de Luo sur langues connues. | Deux des cinq essais atteignent 3 000 étapes après relance à budget accru. | Critère à cinq essais indéterminé ; le Voynich n'entre pas dans l'essai. |
 
-Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 139 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
+Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 141 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
 
 Les pourcentages de contrôles ne décrivent jamais le pourcentage de Voynich décodé.
 
