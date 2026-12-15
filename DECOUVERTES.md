@@ -2,6 +2,8 @@
 
 Les rapports distinguent les lectures des signes, les ressemblances visuelles et les essais où une règle devait prédire un élément tenu à l’écart. Aucun passage du manuscrit ne dispose encore d’une traduction vérifiée. Les identifiants en caractères latins, tels que `okol`, désignent la forme des signes dans une translittération.
 
+[Étude 136 · Une double lecture de la table ?](research/2026-12-15-deux-lectures/RAPPORT.md) · [Les 1 690 prédictions](research/2026-12-15-deux-lectures/resultats/predictions.csv) · [Photographies et lectures](research/2026-12-15-deux-lectures/RAPPORT.md#et-si-tous-les-espaces-étaient-mal-placés) · [Lignes sans aucun espace](research/2026-12-15-deux-lectures/resultats/sans_espaces.csv)
+
 [Étude 135 · Le manque de place suffit-il en fin de ligne ?](research/2026-12-15-place-restante/RAPPORT.md) · [Restitutions possibles](research/2026-12-15-place-restante/resultats/summary.csv) · [Les emplacements](research/2026-12-15-place-restante/resultats/positions.csv) · [Vérification exacte](research/2026-12-15-place-restante/verify135.py)
 
 [Étude 134 · Un retour de plume remplace-t-il un trait ?](research/2026-12-15-retour-de-plume/RAPPORT.md) · [160 paires](research/2026-12-15-retour-de-plume/resultats/paired.csv) · [51 tracés de référence](research/2026-12-15-retour-de-plume/resultats/photographs.csv) · [Une mesure au mauvais endroit](research/2026-12-15-retour-de-plume/resultats/alignment.csv)
@@ -59,10 +61,11 @@ Les rapports distinguent les lectures des signes, les ressemblances visuelles et
 
 ## Études thématiques
 
-**Note sur les dates.** Les cinquante-deux études en tête ont été conduites du 12 au 15 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
+**Note sur les dates.** Les cinquante-trois études en tête ont été conduites du 12 au 15 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
 
 | Étude | Observation ou état |
 |---|---|
+| [136 · Deux lectures, un seul groupe](research/2026-12-15-deux-lectures/RAPPORT.md) | Le générateur retrouve 9 610 jonctions sur 10 000 construites. Sur les 36 cas ambigus de deux éditions, 15 séparations retrouvées contre 14 en prenant le centre. Même sans espaces, 112 lignes sur 2 016 sont impossibles. |
 | [135 · Les fins et le double e](research/2026-12-15-place-restante/RAPPORT.md) | Sur 1 126 formes concordantes, le meilleur rétablissement des doubles `e` en fin de segment comble au plus 24,4 % de l’écart. La règle élargie aux deux dernières places ne passe pas le seuil fixé. |
 | [134 · Le retour de plume](research/2026-12-15-retour-de-plume/RAPPORT.md) | Le contexte distingue 59 paires sur 160 avec 5 égalités. Le lecteur d’encre fournit 34 réponses sur 51. Les deux conditions échouent. Aucun sens attribué au trait. |
 | [133 · Une trace orientée du collage](research/2026-12-15-sens-de-copie/RAPPORT.md) | Une injection orientée est retrouvée dans 50 essais sur 50, le programme complet de Timm seulement dans 2 sur 50. En B, l’excès observé vaut 0,37 à 0,62 pour mille, loin du collage fréquent simulé. |

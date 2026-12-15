@@ -174,3 +174,7 @@ Depuis la racine, `python3 -B research/2026-12-15-retour-de-plume/verify134.py` 
 ## Étude 135 du 15 décembre 2026
 
 Depuis la racine, `python3 -B research/2026-12-15-place-restante/registry135.py` vérifie les [résultats](../research/2026-12-15-place-restante/RESULTATS.csv). [Reproduction](../research/2026-12-15-place-restante/METHODS.md). Bibliothèque standard de Python et fichiers déjà déposés. Le rejeu reproduit les neuf sorties à l’identique. Le programme `registry135.py` vérifie les empreintes, `verify135.py` contrôle séparément les calculs.
+
+## Étude 136 du 15 décembre 2026
+
+Depuis la racine, `python3 -B research/2026-12-15-deux-lectures/verify136.py` vérifie les [résultats](../research/2026-12-15-deux-lectures/RESULTATS.csv). [Reproduction](../research/2026-12-15-deux-lectures/METHODS.md). La copie de la source externe de l’étude 132 est requise avec NumPy, et trois relevés IVTFF pour l’exemple multialphabétique. La reproduction en copie propre retrouve 19 fichiers identiques.

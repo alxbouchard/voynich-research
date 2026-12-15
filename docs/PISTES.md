@@ -2,7 +2,9 @@
 
 ## État au 15 décembre 2026
 
-Les 51 phases et 135 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 136 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 136.** [Le test de la jonction](../research/2026-12-15-deux-lectures/RAPPORT.md) circonscrit les exceptions même à nombre de lectures illimité. Une telle table peut laisser plusieurs rangées candidates pour une même forme. Attribuer un concept à une rangée demanderait de vérifier sa reprise là où la même chose est désignée.
 
 **Après l’étude 135.** [Le raccourcissement en dernière position](../research/2026-12-15-place-restante/RAPPORT.md) ne suffit pas dans le modèle étudié. Une anticipation plus précoce reste possible. Cette borne laisse intacte la question d’une valeur de lecture.
 

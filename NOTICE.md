@@ -63,3 +63,5 @@ L’[étude 133](research/2026-12-15-sens-de-copie/METHODS.md) utilise séparém
 Les mesures de l’[étude 134](research/2026-12-15-retour-de-plume/METHODS.md) adaptent la carte de Ryan Allen, *Voynich glyph map*, ryanallen.com/voynich, CC BY 4.0, les tracés des contributeurs crédités dans l’archive et les photos de Yale, Beinecke MS 408. Les comparaisons utilisent des extraits du corpus de Gaskell et Bowern.
 
 L’[étude 135](research/2026-12-15-place-restante/METHODS.md) reprend la transcription IT de Takeshi Takahashi et celle de René Zandbergen et Gabriel Landini, via les archives IVTFF du dépôt, et vérifie l’inventaire dérivé de l’étude 132.
+
+L’[étude 136](research/2026-12-15-deux-lectures/METHODS.md) prolonge la comparaison académique avec [Showerhead](https://github.com/dapmeupfam/voynich-lossy-generator/tree/b07cd8d53b0ff0d60c830cd00723dfcbdd48620b). Les positions des détails sélectionnés dans MS 408, Beinecke Library, Yale, sont adaptées de la carte de Ryan Allen, *Voynich glyph map*, ryanallen.com/voynich, CC BY 4.0, et de ses contributeurs. Les lectures proviennent des éditions IVTFF référencées.

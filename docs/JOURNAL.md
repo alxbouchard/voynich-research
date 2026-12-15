@@ -143,3 +143,7 @@ Le programme de 2016 a été exécuté d’abord avec SeedLing puis avec une arc
 ## 15 décembre 2026 UTC · Étude 135
 
 [Borne en fin de segment](../research/2026-12-15-place-restante/RAPPORT.md), étude décidée après 132. Contrôle exhaustif des petits cas, puis 3 000 séries de simulation. Un second calcul vérifie les marges, les retraits et la loi exacte. [Résumé](../research/2026-12-15-place-restante/resultats/summary.csv).
+
+## 15 décembre 2026 UTC · Étude 136
+
+[Deux lectures de la table](../research/2026-12-15-deux-lectures/RAPPORT.md). Contrôle, dépôt des prédictions IT, comparaison avec ZL, puis vérification des lignes sans espaces décidée après les premiers résultats. Cent lignes propres et cent lignes endommagées reconnues. [Photographies de Yale](../research/2026-12-15-deux-lectures/photos.csv).

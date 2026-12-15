@@ -151,3 +151,7 @@ Les fichiers source volumineux restent dans les dossiers et archives de ressourc
 ## Étude 135 du 15 décembre 2026
 
 [Données de départ de l’étude 132](../research/2026-12-15-racines-et-table/resultats/middle_strata.csv), [critère choisi après observation](../research/2026-12-15-place-restante/PROTOCOLE.md) et [borne par permutation commune](../research/2026-12-15-place-restante/METHODS.md).
+
+## Étude 136 du 15 décembre 2026
+
+[Proposition originale](https://github.com/dapmeupfam/voynich-lossy-generator/blob/b07cd8d53b0ff0d60c830cd00723dfcbdd48620b/paper/voynich_lossy_generator.tex#L419-L440), [lectures CD, FG et GC](../research/2026-12-14-alphabet-de-ligne/SOURCES.csv), [détails Yale](../research/2026-12-15-deux-lectures/photos.csv) et [conventions](https://www.voynich.nu/extra/sp_transcr.html).
