@@ -2,7 +2,9 @@
 
 ## État au 15 décembre 2026
 
-Les 51 phases et 153 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 154 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 154.** **Arrêt du déchiffrement sur les preuves actuelles.** Le [compte des lignes](../research/2026-12-15-le-compte-des-lignes/RAPPORT.md) ne fournit pas de clé. Le [bilan final](../research/2026-12-15-le-compte-des-lignes/BILAN_FINAL.md) précise ce qui justifierait de reprendre, par exemple une glose à l’alignement démontré ou un témoin qui prédit des éléments masqués sans changer les règles après chaque essai.
 
 **Après l’étude 153.** Le [renvoi par légende](../research/2026-12-15-dix-figures/RAPPORT.md) échoue pour les deux conventions testées. Les [longueurs des blocs](../research/2026-12-15-dix-figures/resultats/blocks.csv) ont attiré l’attention après coup. Quatre groupes de trois lignes ont 187 caractères EVA. Quelle part de cette régularité survit au choix des coupures et des unités ?
 

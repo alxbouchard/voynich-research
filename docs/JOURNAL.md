@@ -215,3 +215,7 @@ La [lecture des 32 photographies](../research/2026-12-15-entre-les-lignes/lectur
 ## 15 décembre 2026 UTC · Étude 153
 
 La [prédiction](../research/2026-12-15-dix-figures/resultats/predictions.csv) échoue dès les huit rangs d’apprentissage. Deux calculs retrouvent les [mêmes maxima](../research/2026-12-15-dix-figures/resultats/verification.csv). Le [dossier historique](../research/2026-12-15-astres-et-humeurs/HISTOIRE.md) distingue les bibliothèques déclarées à Florence en 1427 et le coût contractuel d’une commande à Vitré en 1420.
+
+## 15 décembre 2026 UTC · Étude 154
+
+Le [motif remarqué sur 76r](../research/2026-12-15-le-compte-des-lignes/RAPPORT.md) est local. Seize dispositions sur 1 512 font au moins aussi bien après prise en compte des 36 mesures. Le [bilan final](../research/2026-12-15-le-compte-des-lignes/BILAN_FINAL.md) distingue les contrôles positifs, les échecs et les mesures du geste. Le [film en anglais](../research/2026-12-15-le-compte-des-lignes/film/Transcript.en.md) illustre les comparaisons ajoutées après l’étude principale des espaces.

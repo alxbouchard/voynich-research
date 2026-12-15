@@ -246,3 +246,7 @@ Depuis la racine, `python3 -B research/2026-12-15-entre-les-lignes/verify152.py`
 ## Étude 153 du 15 décembre 2026
 
 Depuis la racine, `python3 -B research/2026-12-15-dix-figures/verify153.py` vérifie les [résultats](../research/2026-12-15-dix-figures/RESULTATS.csv). [Reproduction](../research/2026-12-15-dix-figures/METHODS.md). Les quatorze fichiers ont été reproduits à l’identique dans une extraction séparée. 400 témoins positifs et 160 petits problèmes vérifiés par énumération complète.
+
+## Étude 154 du 15 décembre 2026
+
+Depuis la racine, `python3 -B research/2026-12-15-le-compte-des-lignes/verify154.py` vérifie les [résultats](../research/2026-12-15-le-compte-des-lignes/RESULTATS.csv). [Reproduction](../research/2026-12-15-le-compte-des-lignes/METHODS.md). Les 23 sorties ont été reproduites dans une extraction distincte. [Sources et construction de l’animation de l’étude 146](../research/2026-12-15-le-compte-des-lignes/film/README.md).

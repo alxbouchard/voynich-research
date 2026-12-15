@@ -223,3 +223,7 @@ Les poids reportés dans le [tableau](../research/2026-12-15-poudres-et-mesures/
 ## Étude 153 du 15 décembre 2026
 
 [Deux transcriptions, rapprochements antérieurs, exemple de renvoi à Leyde et clichés des deux pages](../research/2026-12-15-dix-figures/METHODS.md) · [Macer latin et attribution](../research/2026-11-18-opcheor-paralleles/latin/SOURCE.md) · [Coûts et fiscalité, Booton et Park](../research/2026-12-15-astres-et-humeurs/HISTOIRE.md).
+
+## Étude 154 du 15 décembre 2026
+
+[Éditions, clichés, repérage spatial et figure XX de Raban Maur](../research/2026-12-15-le-compte-des-lignes/METHODS.md) · [Reg. lat. 124, f. 27v](https://digi.vatlib.it/view/MSS_Reg.lat.124/0062) · [Folio 28r](https://digi.vatlib.it/view/MSS_Reg.lat.124/0063) · [Sources de l’animation](../research/2026-12-15-le-compte-des-lignes/film/README.md).
