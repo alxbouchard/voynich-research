@@ -26,6 +26,8 @@ def axes(rows,wild):
         nd[d[x]].append(x)
     ids=[x for a in nd.values() for x in a[:4]]
     assert len(ids)>=4
+    if g:
+        return conditional(d,ids,g,h)
     options=[]
     for x,y in itertools.combinations(ids,2):
         u=d[x]|d[y]
@@ -50,6 +52,51 @@ def axes(rows,wild):
                 selected=covered
     assert best>=0 and checks
     return best,witness,selected,checks,len(options),options[0][0]
+
+
+def conditional(d,ids,g,h):
+    """Fix one side first. Only the unsatisfied one-gap and reachable zero-gap rows remain."""
+    any_one=g&~h
+    best=-1
+    checks=0
+    total=math.comb(len(ids),2)
+    maximum=0
+    sides=[]
+    for x,y in itertools.combinations(ids,2):
+        a=d[x]|d[y]
+        bound=(a|g).bit_count()
+        maximum=max(maximum,bound)
+        base=(a&any_one)|h
+        live=(a&~g)|(any_one&~a)
+        assert not base&live and bound==base.bit_count()+live.bit_count()
+        sides.append((base.bit_count(),bound,base,live,x,y))
+    sides.sort(reverse=True)
+    peak=max((d[w]&~h).bit_count() for w in ids)
+    for fixed,bound,base,live,x,y in sides:
+        if fixed+2*peak<=best:
+            break
+        if bound<=best:
+            continue
+        eligible=[((d[u]&live).bit_count(),d[u]&live,u) for u in ids if u!=x and u!=y]
+        first=max(eligible)[0]
+        if fixed+2*first<=best:
+            continue
+        eligible.sort(reverse=True)
+        for i,(n,a,u) in enumerate(eligible):
+            if fixed+2*n<=best:
+                break
+            for j in range(i+1,len(eligible)):
+                m,b,v=eligible[j]
+                if fixed+n+m<=best:
+                    break
+                checks+=1
+                value=fixed+(a|b).bit_count()
+                if value>best:
+                    best=value
+                    winner=x,y,u,v
+                    bits=base|a|b
+    assert best>=0 and checks and best==bits.bit_count()
+    return best,winner,bits,checks,total,maximum
 
 
 def simple(rows,choice,wild):
