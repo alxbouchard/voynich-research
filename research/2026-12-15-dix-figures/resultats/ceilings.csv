@@ -1,0 +1,33 @@
+edition,model,units,order,letters,capacity,first_impossible_size,contradiction,example_table,example_ranks,n_forced
+ZL3b,stream,eva,LR,straight,8,3,1 2 3,a=y c=o d=h e=c h=k k=d l=q o=e q=e r=e s=o t=y y=e,1 2 4 5 6 7 8 9,0
+ZL3b,stream,eva,LR,reverse,7,2,2 3,a=d c=h d=y e=q h=s k=y l=e o=q q=o r=l s=h t=o y=t,3 4 5 6 7 8 9,0
+ZL3b,stream,eva,RL,straight,7,3,3 4 10,a=c d=y e=d h=d k=k l=h o=o q=n r=o s=e t=l y=l,2 3 5 6 7 8 9,0
+ZL3b,stream,eva,RL,reverse,8,3,1 2 3,a=s d=o e=k h=y k=h l=y o=e q=d r=e s=c t=e y=e,1 2 4 5 6 7 8 9,0
+ZL3b,stream,groups,LR,straight,7,2,2 3,C=C S=d a=S d=y e=d k=y l=e o=C q=y r=K t=e y=e,3 5 6 7 8 9 10,0
+ZL3b,stream,groups,LR,reverse,7,3,1 2 3,C=e S=S a=d d=y e=C k=y l=e o=o q=l r=S t=e y=C,3 4 5 6 7 8 9,0
+ZL3b,stream,groups,RL,straight,7,4,1 2 3 7,C=k S=C a=S d=d e=C k=l l=e o=a q=d r=r y=a,1 2 4 5 6 7 9,0
+ZL3b,stream,groups,RL,reverse,7,3,1 3 10,C=l S=C a=e d=o e=t k=e l=k o=y q=l r=d t=C y=l,1 4 5 6 7 8 9,0
+ZL3b,word,eva,LR,straight,5,1,3,a=o d=l k=ke l=r o=o q=q r=ke s=q t=ke y=ey,1 4 5 6 7,0
+ZL3b,word,eva,LR,reverse,5,1,3,a=ke d=y h=k k=e l=qo o=d q=y r=ke s=e y=qo,1 2 4 5 7,0
+ZL3b,word,eva,RL,straight,5,2,1 10,a=a c=k d=d e=e h=a k=l l=l o=o q=q r=la t=k y=in,4 5 6 7 8,0
+ZL3b,word,eva,RL,reverse,4,2,1 3,a=e d=dy k=e l=sh o=d q=y r=y t=ee y=ok,4 6 7 9,0
+ZL3b,word,groups,LR,straight,5,1,3,S=d a=e d=q k=e l=dy o=ok q=q r=ee t=ee y=y,1 2 4 5 6,0
+ZL3b,word,groups,LR,reverse,5,1,3,S=ke a=ke d=y k=e l=qo o=d q=y r=ke y=qo,1 2 4 5 7,0
+ZL3b,word,groups,RL,straight,5,2,1 10,S=e a=k d=y e=e k=t l=al o=o q=q r=ke t=ke y=ey,1 5 6 7 8,0
+ZL3b,word,groups,RL,reverse,4,2,1 8,S=o a=o d=ol k=k l=q o=al q=dy r=al y=q,1 4 7 9,0
+IT2a,stream,eva,LR,straight,8,3,1 2 3,a=y c=o d=h e=c h=k k=d l=q o=e q=e r=e s=o t=y y=e,1 2 4 5 6 7 8 9,0
+IT2a,stream,eva,LR,reverse,7,2,2 3,a=d c=h d=y e=q h=s k=y l=e o=q q=o r=l s=h t=o y=t,3 4 5 6 7 8 9,0
+IT2a,stream,eva,RL,straight,7,4,1 2 3 5,a=c d=y e=d h=d k=k l=h o=o q=n r=o s=e t=l y=l,2 3 5 6 7 8 9,0
+IT2a,stream,eva,RL,reverse,8,3,1 2 3,a=s d=o e=k h=y k=h l=y o=e q=d r=e s=c t=e y=e,1 2 4 5 6 7 8 9,0
+IT2a,stream,groups,LR,straight,7,3,1 2 3,C=C S=d a=S d=y e=d k=y l=e o=C q=y r=K t=e y=e,3 5 6 7 8 9 10,0
+IT2a,stream,groups,LR,reverse,7,3,1 2 3,C=e S=S a=d d=y e=C k=y l=e o=o q=l r=S t=e y=C,3 4 5 6 7 8 9,0
+IT2a,stream,groups,RL,straight,8,4,1 2 3 7,C=y S=y a=e d=S k=C l=d o=y q=d r=l t=s y=S,2 3 4 5 6 7 9 10,0
+IT2a,stream,groups,RL,reverse,7,3,1 3 10,S=l a=n d=d e=y k=C l=i o=e q=d r=C t=S y=y,1 2 4 5 6 7 8,0
+IT2a,word,eva,LR,straight,5,1,3,a=o d=l k=ke l=r o=o q=q r=ke s=q t=ke y=ey,1 4 5 6 7,0
+IT2a,word,eva,LR,reverse,5,1,3,a=ke d=y h=k k=e l=qo o=d q=y r=ke s=e y=qo,1 2 4 5 7,0
+IT2a,word,eva,RL,straight,5,2,1 3,a=a c=k d=d e=e h=a k=l l=l o=o q=q r=la t=k y=in,4 5 6 7 8,0
+IT2a,word,eva,RL,reverse,4,1,3,a=ct c=c d=hy h=h k=f l=h o=dy r=he t=he y=c,5 6 7 10,0
+IT2a,word,groups,LR,straight,5,1,3,S=d a=e d=q k=e l=dy o=ok q=q r=ee t=ee y=y,1 2 4 5 6,0
+IT2a,word,groups,LR,reverse,5,1,3,S=ke a=ke d=y k=e l=qo o=d q=y r=ke y=qo,1 2 4 5 7,0
+IT2a,word,groups,RL,straight,5,2,1 10,S=e a=k d=y e=e k=t l=al o=o q=q r=ke t=ke y=ey,1 5 6 7 8,0
+IT2a,word,groups,RL,reverse,4,1,3,S=o a=o d=ol k=k l=q o=al q=dy r=Cy y=q,1 4 7 9,0
