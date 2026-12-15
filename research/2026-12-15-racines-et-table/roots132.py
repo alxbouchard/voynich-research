@@ -58,9 +58,6 @@ def contrast(ds,feat,tag,modes=('block',),limit=49999):
         all_scores=C@np.stack(list(vals.values())).T
         bins=sorted(set(sheet))
         M=rng.choice([-1.,1.],size=(limit,len(bins)))
-        center=np.empty(n)
-        for z in set(group):
-            center[group==z]=idx[group==z].mean()
         for col,((tr,meth),y) in enumerate(vals.items()):
             adj=y.copy()
             for z in set(group):
@@ -79,7 +76,7 @@ def contrast(ds,feat,tag,modes=('block',),limit=49999):
                        yes_used=int(np.sum((idx==1)&(C[0]!=0))),no_used=int(np.sum((idx==0)&(C[0]!=0))),
                        mean_yes=rnd(y[idx==1].mean()),mean_no=rnd(y[idx==0].mean()),estimate=rnd(score),
                        shuffles=limit,p_two=rnd(p),bonf15_full=rnd(min(1,p*15)) if tag=='full' else '',
-                       blocks=len(bins),negative_p_sheet=rnd(signs),
+                       blocks=len(bins),undefined_omissions=len(bins)-len(omit),negative_p_sheet=rnd(signs),
                        omit_low=rnd(min(omit)),omit_high=rnd(max(omit)))
         del C,M
 def main():
@@ -111,6 +108,12 @@ def main():
                      ('extra_A1',[d for d in new if d['stratum']=='1A'])]:
         for f in keys:
             effects.extend(contrast(sub,f,name))
+    for tag,subset in [('visible',[d for d in ds if d['root_visible']==1]),
+                        ('visible_extra',[d for d in new if d['root_visible']==1]),
+                        ('same97',[d for d in ds if d['both']!=None]),
+                        ('visible_same',[d for d in ds if d['root_visible']==1 and d['both']!=None])]:
+        for f in ('root_bulbous','both'):
+            effects.extend(contrast(subset,f,tag))
     iv.write_csv(OUT/'tests.csv',effects)
     key=[e for e in effects if e['trait'] in keys+['both','i','j'] and e['edition']=='IT' and e['count']=='slots']
     iv.write_csv(OUT/'priority.csv',key)
