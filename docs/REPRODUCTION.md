@@ -182,3 +182,7 @@ Depuis la racine, `python3 -B research/2026-12-15-deux-lectures/verify136.py` v�
 ## Étude 137 du 15 décembre 2026
 
 Depuis la racine, `python3 -B research/2026-12-15-concept-et-rangee/verify137.py` vérifie les [résultats](../research/2026-12-15-concept-et-rangee/RESULTATS.csv). [Reproduction](../research/2026-12-15-concept-et-rangee/METHODS.md). La révision de Showerhead de l’étude 132 avec `analysis/row_clusters.json` est requise. Les 14 fichiers de résultats sont identiques après exécution en copie propre.
+
+## Étude 138 du 15 décembre 2026
+
+Depuis la racine, `python3 -B research/2026-12-15-feuilles-et-ombelles/verify138.py` vérifie les [résultats](../research/2026-12-15-feuilles-et-ombelles/RESULTATS.csv). [Reproduction](../research/2026-12-15-feuilles-et-ombelles/METHODS.md). Les relevés de votes seuls permettent de rejouer les calculs. Pour refaire les planches, prévoir les trois catalogues Purdue, 192 dessins, 120 photos de Yale et libjpeg-turbo.

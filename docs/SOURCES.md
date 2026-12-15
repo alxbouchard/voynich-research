@@ -159,3 +159,7 @@ Les fichiers source volumineux restent dans les dossiers et archives de ressourc
 ## Étude 137 du 15 décembre 2026
 
 [Hypothèse de l’auteur](https://github.com/dapmeupfam/voynich-lossy-generator/blob/b07cd8d53b0ff0d60c830cd00723dfcbdd48620b/paper/voynich_lossy_generator.tex#L460-L472), [registre des propositions](../research/2026-11-18-noms-dans-les-notices/registre/GUIDE.md), [15 détails et vues de Yale](../research/2026-12-15-concept-et-rangee/photos.csv), [f9v selon Zandbergen](https://www.voynich.nu/q02/index.html) et [morphologie de la pensée sauvage](https://abiris.snv.jussieu.fr/herbier/Pensee_sauvage.html).
+
+## Étude 138 du 15 décembre 2026
+
+[Catalogue Purdue](https://tulip.hort.purdue.edu/herbalimages/index.php), [192 références illustrées](../research/2026-12-15-feuilles-et-ombelles/resultats/sources.csv), [Yale](../research/2026-12-15-feuilles-et-ombelles/resultats/yale.csv), [morphologie des stipules](https://plants.ces.ncsu.edu/plants/viola-tricolor/), [mandragore et légende](https://wellcomecollection.org/works/z4gfpapq).

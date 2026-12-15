@@ -151,3 +151,7 @@ Le programme de 2016 a été exécuté d’abord avec SeedLing puis avec une arc
 ## 15 décembre 2026 UTC · Étude 137
 
 [Rangées et plantes](../research/2026-12-15-concept-et-rangee/RAPPORT.md). Contrôle exact du dictionnaire, calibration sur Macer recodé, puis rapprochements documentés. Vérification descriptive des 445 étiquettes après les résultats. Le chapeau de l’étude 136 précise désormais que la référence pour la séparation vient de l’autre édition.
+
+## 15 décembre 2026 UTC · Étude 138
+
+[Comparaison des feuilles et des bouquets](../research/2026-12-15-feuilles-et-ombelles/RAPPORT.md). Quatre lectures séparées sur des dessins historiques et quatre sur les vues de Yale. Conservation des abstentions et arrêt pour contraste insuffisant. Les 88 planches ont été reproduites à l’identique.

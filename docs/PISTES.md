@@ -2,7 +2,9 @@
 
 ## État au 15 décembre 2026
 
-Les 51 phases et 137 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 138 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 138.** Dans le [test des bouquets](../research/2026-12-15-feuilles-et-ombelles/RAPPORT.md), l’épreuve sur des copies de Dioscoride a réussi. Il manque des cas comparables dans le Voynich. Garder f41v en suspens. La possibilité d’un vocabulaire associé aux figures demeure, même pour des figures imaginées.
 
 **Après l’étude 137.** [Une adresse pour un concept](../research/2026-12-15-concept-et-rangee/RAPPORT.md) atteint une limite de couverture. La table peut restituer le numéro d’une rangée tirée en simulation sans donner sa signification. Une dépendance entre deux colonnes ne suffit pas non plus à établir qu’une des cases servait de remplissage.
 
