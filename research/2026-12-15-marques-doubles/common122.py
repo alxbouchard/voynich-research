@@ -110,7 +110,7 @@ def apply_rules(seq,g,seed):
 def controls():
     for r in tables()['results']:
         tag=BOOKS[r['text']]
-        for offset in (80000,160000,240000):
+        for offset in ((80000,160000,176000,240000) if tag=='hebwlc' else (80000,160000,240000)):
             sample=words(tag)[offset:offset+8000]
             assert len(sample)==8000
             salt=f'122-{r["seed"]}-{offset}'
