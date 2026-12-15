@@ -1,0 +1,46 @@
+{
+  "exhaustive": [
+    {
+      "candidate_tables_checked": 3002,
+      "max_n_each": 6,
+      "observed_and_editable": 923,
+      "strata": 1
+    },
+    {
+      "candidate_tables_checked": 26896,
+      "max_n_each": 3,
+      "observed_and_editable": 6889,
+      "strata": 2
+    }
+  ],
+  "passed": true,
+  "simulations": [
+    {
+      "experiments": 1000,
+      "passed": true,
+      "rejections_bound": 0,
+      "rejections_planned": 9,
+      "rejections_written": 9,
+      "scenario": "independent",
+      "seed": 20261215135
+    },
+    {
+      "experiments": 1000,
+      "passed": true,
+      "rejections_bound": 5,
+      "rejections_planned": 5,
+      "rejections_written": 995,
+      "scenario": "edge_only",
+      "seed": 20261215136
+    },
+    {
+      "experiments": 1000,
+      "passed": true,
+      "rejections_bound": 1000,
+      "rejections_planned": 1000,
+      "rejections_written": 1000,
+      "scenario": "persistent",
+      "seed": 20261215137
+    }
+  ]
+}
