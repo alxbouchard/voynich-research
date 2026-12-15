@@ -120,7 +120,7 @@ def extract(part):
         inventory=[]
         for p in wanted:
             sheet,h=sheets[p]
-            masks=load_masks(z,p)
+            masks=None if part=='target' else load_masks(z,p)
             samples=[]
             cnt=Counter()
             for row in lets[p]:
@@ -137,7 +137,7 @@ def extract(part):
                 bounds=tuple(int(row[t]) for t in ('x0','y0','x1','y1'))
                 x0,y0,x1,y1=bounds
                 x=y=None
-                ink=None
+                ink=bg=dark=None
                 if min(x1-x0,y1-y0)<10 or max(x1-x0,y1-y0)>100:
                     cnt['size']+=1
                 else:
@@ -145,23 +145,32 @@ def extract(part):
                     patch=frame[y0:y1,x0:x1]
                     assert patch.shape==(y1-y0,x1-x0)
                     ink=contrast(patch)
-                    x=shape(patch)
-                    y=shape(masks(tag,idx,bounds,int(row['pixels'])))
-                    samples.append(Item(name,(prev,post),rank,ink,x,y))
+                    v=np.sort(patch.ravel())
+                    bg,dark=int(v[len(v)*9//10]),int(v[len(v)//10])
+                    assert bg-dark==ink
+                    if part!='target':
+                        x=shape(patch)
+                        y=shape(masks(tag,idx,bounds,int(row['pixels'])))
+                        samples.append(Item(name,(prev,post),rank,ink,x,y))
                 cnt['all']+=1
                 cnt['box']+=x is not None
                 cnt['mask']+=y is not None
-                log.append(dict(page=p,rank=rank,zl_line=line,start=int(start),word=tag,letter=idx+1,
+                rec=dict(page=p,rank=rank,zl_line=line,start=int(start),word=tag,letter=idx+1,
                        case=name,prev=prev,following=post,trust=row['trust'],oid=r['oid'],
-                       x0=x0,y0=y0,x1=x1,y1=y1,contrast='' if ink is None else int(ink),
-                       box=int(x is not None),mask=int(y is not None)))
+                       x0=x0,y0=y0,x1=x1,y1=y1,contrast='' if ink is None else int(ink))
+                if part=='target':
+                    rec.update(light='' if bg is None else bg,dark='' if dark is None else dark)
+                else:
+                    rec.update(box=int(x is not None),mask=int(y is not None))
+                log.append(rec)
             result[p]=samples
             inventory.append(dict(page=p,sheet=sheet,hand=h,lines=len(loc[p]),eligible=cnt['all'],
-                              size=cnt['size'],box=cnt['box'],mask=cnt['mask']))
+                              size=cnt['size'],box=cnt['box'] if part!='target' else '',mask=cnt['mask'] if part!='target' else ''))
             del masks
         write(part+'_boxes',log)
         write(part+'_pages',inventory)
         page.cache_clear()
+    if part=='target':assert all(not a for a in result.values())
     return result
 
 def byclass(items,mode,low=0,high=1000):
