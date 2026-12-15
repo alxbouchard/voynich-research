@@ -1,8 +1,10 @@
 # Voynich : carnet de recherche et expériences
 
-**Mise à jour du 15 décembre 2026.** 51 phases et 150 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
+**Mise à jour du 15 décembre 2026.** 51 phases et 151 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
 
-**Aucun passage déchiffré.** [Le dessin passe-t-il sur la page voisine ?](research/2026-12-15-les-deux-moities/RAPPORT.md) · [Les marges et les détails de Yale](research/2026-12-15-les-deux-moities/resultats/PHOTOS.md) · [Les contacts](research/2026-12-15-les-deux-moities/resultats/contacts.csv)
+**Aucun passage déchiffré.** [La page qui a touché le pétale](research/2026-12-15-empreintes-en-miroir/RAPPORT.md) · [Les six marques](research/2026-12-15-empreintes-en-miroir/resultats/projection.csv) · [Le classement](research/2026-12-15-empreintes-en-miroir/resultats/retrieval.csv)
+
+[Le dessin passe-t-il sur la page voisine ?](research/2026-12-15-les-deux-moities/RAPPORT.md) · [Les marges et les détails de Yale](research/2026-12-15-les-deux-moities/resultats/PHOTOS.md) · [Les contacts](research/2026-12-15-les-deux-moities/resultats/contacts.csv)
 
 [Le trait d’encre qui dépasse du cahier](research/2026-12-15-au-bord-du-cahier/RAPPORT.md) · [Le raccord prédit](research/2026-12-15-au-bord-du-cahier/resultats/jonction.svg) · [Sept numéros comparés](research/2026-12-15-au-bord-du-cahier/resultats/pairs.csv)
 
@@ -74,7 +76,7 @@
 
 **Documentation sur Google Drive : [ouvrir le dossier partagé](https://drive.google.com/drive/folders/1bHdug2Ng5kM1uNuCQiDq9LqFK9kDE2hm?usp=sharing).** Ce dossier a été fourni par Alex pour centraliser la documentation de recherche. Ses autorisations de partage sont gérées dans Google Drive.
 
-Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les soixante-sept études du 12 au 15 décembre de celle de Codex. Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
+Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les soixante-huit études du 12 au 15 décembre de celle de Codex. Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
 
 ## Commencer
 
@@ -85,7 +87,7 @@ Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, 
 - [Journal et corrections](docs/JOURNAL.md) : évolution des hypothèses et traçabilité de cette migration.
 - [Veille de décembre 2026](docs/VEILLE_2026-12.md) : travaux récents des autres équipes, non reproduits ici.
 - [Pistes ouvertes](docs/PISTES.md) : tests possibles et critères de réussite.
-- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 150 études qui prolongent les phases numérotées.
+- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 151 études qui prolongent les phases numérotées.
 
 ## Ce que nous avons établi
 

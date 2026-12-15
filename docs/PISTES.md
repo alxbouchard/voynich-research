@@ -2,7 +2,9 @@
 
 ## État au 15 décembre 2026
 
-Les 51 phases et 150 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 151 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 151.** La [méthode en miroir](../research/2026-12-15-empreintes-en-miroir/RAPPORT.md) s’arrête au contrôle. Une observation de Zandbergen en 78v.26 conduit à une autre question. Dans le corps d’un paragraphe, peut-on prédire où le scribe s’est ménagé une place avec les intervalles exacts de la ligne du dessus ?
 
 **Après l’étude 150.** Les [huit rapprochements qui distinguent les deux ordres](../research/2026-12-15-les-deux-moities/RAPPORT.md) demandent des indices de contact entre feuilles. Avant d’examiner ces empreintes éventuelles, vérifier sur d’autres cahiers qu’on sait retrouver des formes déjà signalées.
 

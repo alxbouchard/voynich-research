@@ -2,6 +2,8 @@
 
 Les rapports distinguent les lectures des signes, les ressemblances visuelles et les essais où une règle devait prédire un élément tenu à l’écart. Aucun passage du manuscrit ne dispose encore d’une traduction vérifiée. Les identifiants en caractères latins, tels que `okol`, désignent la forme des signes dans une translittération.
 
+[Étude 151 · La page qui a touché le pétale](research/2026-12-15-empreintes-en-miroir/RAPPORT.md) · [Les six marques](research/2026-12-15-empreintes-en-miroir/resultats/projection.csv) · [Le classement](research/2026-12-15-empreintes-en-miroir/resultats/retrieval.csv)
+
 [Étude 150 · Le dessin passe-t-il sur la page voisine ?](research/2026-12-15-les-deux-moities/RAPPORT.md) · [Les marges et les détails de Yale](research/2026-12-15-les-deux-moities/resultats/PHOTOS.md) · [Les contacts](research/2026-12-15-les-deux-moities/resultats/contacts.csv)
 
 [Étude 149 · Le trait d’encre qui dépasse du cahier](research/2026-12-15-au-bord-du-cahier/RAPPORT.md) · [Le raccord prédit](research/2026-12-15-au-bord-du-cahier/resultats/jonction.svg) · [Sept numéros comparés](research/2026-12-15-au-bord-du-cahier/resultats/pairs.csv)
@@ -89,10 +91,11 @@ Les rapports distinguent les lectures des signes, les ressemblances visuelles et
 
 ## Études thématiques
 
-**Note sur les dates.** Les soixante-sept études en tête ont été conduites du 12 au 15 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
+**Note sur les dates.** Les soixante-huit études en tête ont été conduites du 12 au 15 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
 
 | Étude | Observation ou état |
 |---|---|
+| [151 · Six taches et un pétale](research/2026-12-15-empreintes-en-miroir/RAPPORT.md) | Six taches prédisent une empreinte à 12 pixels près sur 41r. Le détecteur rate les trois directions de contrôle sur deux autres ouvertures. |
 | [150 · Les deux moitiés d’un bain](research/2026-12-15-les-deux-moities/RAPPORT.md) | Les deux conduits du 78v et du 81r distinguent cette paire de marges. Tous les ordres par feuilles successives la conservent. Les pointillés du 76v restent incertains. |
 | [149 · Deux traces sur la feuille du dessous](research/2026-12-15-au-bord-du-cahier/RAPPORT.md) | Deux points du 23v concordent avec le numéro du 24v après translation. Le 32v s’en approche. Au 8v, le dernier filet est trop incertain pour conclure. |
 | [148 · Où commence le cahier suivant ?](research/2026-12-15-reclames/RAPPORT.md) | À Munich les deux annonces mènent à la bonne page parmi huit. À Yale les 17 marques attendues sont visibles. Aucune répétition du début du cahier suivant n’est établie. Deux groupes sous une découpe appartiennent au 103r. |

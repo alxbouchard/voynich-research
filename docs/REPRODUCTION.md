@@ -234,3 +234,7 @@ Depuis la racine, `python3 -B research/2026-12-15-au-bord-du-cahier/verify149.py
 ## Étude 150 du 15 décembre 2026
 
 Depuis la racine, `python3 -B research/2026-12-15-les-deux-moities/verify150.py` vérifie les [résultats](../research/2026-12-15-les-deux-moities/RESULTATS.csv). [Reproduction](../research/2026-12-15-les-deux-moities/METHODS.md). Les huit fichiers sont reproduits à l’identique avec les photos, les transcriptions, les tuiles, les coordonnées et les observations fixées.
+
+## Étude 151 du 15 décembre 2026
+
+Depuis la racine, `python3 -B research/2026-12-15-empreintes-en-miroir/verify151.py` vérifie les [résultats](../research/2026-12-15-empreintes-en-miroir/RESULTATS.csv). [Reproduction](../research/2026-12-15-empreintes-en-miroir/METHODS.md). Les dix fichiers ont été reproduits à l’identique avec les 111 clichés et les coordonnées enregistrées.

@@ -211,3 +211,7 @@ Les poids reportés dans le [tableau](../research/2026-12-15-poudres-et-mesures/
 ## Étude 150 du 15 décembre 2026
 
 [Zandbergen](https://www.voynich.nu/q13/index.html) · [Pelling](https://ciphermysteries.com/2009/06/18/q13-and-voynich-balneology-sources) · [Layfield et Davis](https://doi.org/10.4000/16k0a) · [Photos, relevés, lectures et sources](../research/2026-12-15-les-deux-moities/METHODS.md).
+
+## Étude 151 du 15 décembre 2026
+
+[Jorge Stolfi, observation publiée en 2025](https://www.voynich.ninja/showthread.php?mode=threaded&pid=71368&tid=4955) · [111 clichés de Yale](../research/2026-12-15-empreintes-en-miroir/resultats/sources.csv) · [Procédure et seuils](../research/2026-12-15-empreintes-en-miroir/METHODS.md).

@@ -203,3 +203,7 @@ Contrôles de [dictée](../research/2026-12-15-dictee-des-blancs/resultats/dicte
 ## 15 décembre 2026 UTC · Étude 150
 
 [Vingt marges du cahier 13](../research/2026-12-15-les-deux-moities/resultats/PHOTOS.md), vingt-cinq détails et deux séries de photos pour quatre vues. Les [120 séquences](../research/2026-12-15-les-deux-moities/resultats/orders.csv) et les 120 ordres emboîtés séparent les dessins sur la même feuille des contacts entre feuilles.
+
+## 15 décembre 2026 UTC · Étude 151
+
+[Six taches brunes](../research/2026-12-15-empreintes-en-miroir/drops.csv) et une empreinte dans la même ouverture. Sur deux autres ouvertures, les trois [positions attendues](../research/2026-12-15-empreintes-en-miroir/REPERES.md) n’ont donné aucun succès. Les huit contacts entre bifeuillets du cahier 13 n’ont pas été classés.
