@@ -2,6 +2,8 @@
 
 Les rapports distinguent les lectures des signes, les ressemblances visuelles et les essais où une règle devait prédire un élément tenu à l’écart. Aucun passage du manuscrit ne dispose encore d’une traduction vérifiée. Les identifiants en caractères latins, tels que `okol`, désignent la forme des signes dans une translittération.
 
+[Études 123 et 124 et vérification des 29 résultats](research/2026-12-15-lettres-repetees/BILAN.md) · [Confronter les deux transcriptions](research/2026-12-15-lettres-repetees/DOSSIER.md)
+
 [Études 121 et 122 et vérification des 31 résultats](research/2026-12-15-marques-doubles/BILAN.md) · [Fins de lignes et de mots sur les scans](research/2026-12-15-marques-doubles/PHOTOS.md)
 
 [Études 119 et 120 et vérification des 34 résultats](research/2026-12-14-ordre-des-signes/BILAN.md) · [Quinze détails de Yale](research/2026-12-14-ordre-des-signes/PHOTOS.md)
@@ -35,10 +37,12 @@ Les rapports distinguent les lectures des signes, les ressemblances visuelles et
 
 ## Études thématiques
 
-**Note sur les dates.** Les trente-neuf études en tête ont été conduites du 12 au 15 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
+**Note sur les dates.** Les quarante et une études en tête ont été conduites du 12 au 15 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
 
 | Étude | Observation ou état |
 |---|---|
+| [124 · La transcription retrouvée](research/2026-12-15-lettres-repetees/RAPPORT.md) | Les 49 caractères manquants sont 44 séparateurs et cinq marques de lacune sur f103r. Les lectures de f1r divergent au septième groupe. |
+| [123 · Retirer et replacer `daiin`](research/2026-12-15-place-de-daiin/RAPPORT.md) | 109 places sur 190 en ZL, 168 sur 285 en IT. Le choix uniforme échoue. Les seules formes font aussi bien que le modèle enrichi du lexique. |
 | [122 · Les marques du scribe simulé](research/2026-12-15-marques-doubles/RAPPORT.md) | Les 250 mesures et distances se reproduisent. Sur f81v, trois suites de huit mots ne partagent aucune finale. Le nombre de signes dédoublés sous les règles simulées est trop élevé pour les groupes intérieurs étudiés. |
 | [121 · Placer cinq mots hébreux](research/2026-12-15-cinq-mots/RAPPORT.md) | Sur une entrée possible de 241 signes, 35 placements sans position imposée. Le signe `9` y prend une valeur incompatible avec la ligne de 2018 si l’astérisque est un signe. |
 | [120 · Les lettres rangées en un tour](research/2026-12-14-ordre-des-signes/RAPPORT.md) | Sous les deux plafonds de 20 %, même avec un ordre libre par groupe, il faut écarter au moins 244 groupes en A et 334 en B dans CD. |

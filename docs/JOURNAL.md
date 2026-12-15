@@ -95,3 +95,7 @@ Conserver les hypothèses abandonnées, expliquer chaque changement de protocole
 ## 15 décembre 2026 UTC · Études 121 et 122
 
 Les [cinq mots de Hauer et Kondrak](../research/2026-12-15-cinq-mots/RAPPORT.md) sont compatibles avec plusieurs placements et restent invérifiables. Contrôle sur Maïmonide et la Genèse. À la suite du dépôt signalé par Alex, [audit de la comparaison biblique](../research/2026-12-15-marques-doubles/RAPPORT.md), récupération des 250 valeurs de simulation, examen des marques sur les pages de Yale et [deux limites de l’épreuve botanique](../research/2026-12-15-marques-doubles/PLANTES.md).
+
+## 15 décembre 2026 UTC · Études 123 et 124
+
+À partir de la question du remplissage chez Knapp et Zora, [prédiction de la place de `daiin`](../research/2026-12-15-place-de-daiin/RAPPORT.md) et vérification sur des lignes latines et artificielles. Puis [reconstitution de la source des 43 pages](../research/2026-12-15-lettres-repetees/DOSSIER.md) d’après la figure de 2011. Les quatre fichiers retrouvés dans le dépôt de l’autrice ont permis une [comparaison par page](../research/2026-12-15-lettres-repetees/RAPPORT.md) et une correction explicite du compte des caractères.

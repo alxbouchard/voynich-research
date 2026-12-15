@@ -2,6 +2,8 @@
 
 **Aucune traduction validée.** Ce tableau résume les rapports archivés. Il ne constitue pas une nouvelle réplication des expériences.
 
+**15 décembre 2026 · [Études 123 et 124](../research/2026-12-15-lettres-repetees/BILAN.md).** La place d’un `daiin` intérieur isolé se prédit mieux que par un choix uniforme, y compris avec les seuls indices de forme. Dans les fichiers publiés par Reddy, le corpus des 43 faces est établi à l’octet près. La provenance exacte de l’extrait botanique de 2016 demeure incertaine.
+
 **15 décembre 2026 · [Études 121 et 122](../research/2026-12-15-marques-doubles/BILAN.md).** Même sur des textes connus, 131 listes sur 140 comportant un faux mot restent compatibles. Les simulations bibliques de Knapp et Zora reproduisent des moyennes, mais leurs marques fixes se heurtent aux lignes de f81v. Aucun nom de plante ne peut être validé à partir de ces listes.
 
 **15 décembre 2026 · [Études 119 et 120](../research/2026-12-14-ordre-des-signes/BILAN.md).** La force de la traverse ne permet pas de généraliser une distinction m/n à d’autres groupes identiques. Pour réunir les occurrences de chaque lettre en un bloc circulaire par mot, même avec 20 % de signes muets et jusqu’à 20 % pour une même lettre, il faut écarter plus de 3,5 % des groupes de chacun des ensembles A et B en Currier CD.
@@ -76,7 +78,7 @@ Le [bilan des deux premières études des 12 et 13 décembre](../research/2026-1
 | 50 | Moteur phonétique de Luo retrouvé et exécuté. | `ExtractModelV2` tourne sur CPU ; trois apprentissages courts sur mots artificiels. | Capacité d'exécution, pas reproduction de l'expérience publiée. |
 | 51 | Calibration du moteur de Luo sur langues connues. | Deux des cinq essais atteignent 3 000 étapes après relance à budget accru. | Critère à cinq essais indéterminé ; le Voynich n'entre pas dans l'essai. |
 
-Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 122 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
+Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 124 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
 
 Les pourcentages de contrôles ne décrivent jamais le pourcentage de Voynich décodé.
 

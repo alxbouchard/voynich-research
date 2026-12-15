@@ -1,8 +1,10 @@
 # Voynich : carnet de recherche et expériences
 
-**Mise à jour du 15 décembre 2026.** 51 phases et 122 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
+**Mise à jour du 15 décembre 2026.** 51 phases et 124 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
 
-**Aucun passage déchiffré.** [Deux tests sur les mots et les signes](research/2026-12-15-marques-doubles/BILAN.md) · [Cinq mots à placer](research/2026-12-15-cinq-mots/RAPPORT.md) · [Trois lignes de f81v](research/2026-12-15-marques-doubles/RAPPORT.md) · [*Viola* et l’ellébore](research/2026-12-15-marques-doubles/PLANTES.md)
+**Aucun passage déchiffré.** [Ce qu’on sait prédire](research/2026-12-15-lettres-repetees/BILAN.md) · [Retrouver la place de `daiin`](research/2026-12-15-place-de-daiin/RAPPORT.md) · [D’où viennent les 95 465 caractères ?](research/2026-12-15-lettres-repetees/RAPPORT.md)
+
+[Deux tests sur les mots et les signes](research/2026-12-15-marques-doubles/BILAN.md) · [Cinq mots à placer](research/2026-12-15-cinq-mots/RAPPORT.md) · [Trois lignes de f81v](research/2026-12-15-marques-doubles/RAPPORT.md) · [*Viola* et l’ellébore](research/2026-12-15-marques-doubles/PLANTES.md)
 
 [Deux vérifications sur le parchemin](research/2026-12-14-ordre-des-signes/BILAN.md) · [Une barre d’encre](research/2026-12-14-barre-du-scribe/RAPPORT.md) · [Le scribe rangeait-il les signes ?](research/2026-12-14-ordre-des-signes/RAPPORT.md)
 
@@ -20,7 +22,7 @@
 
 **Documentation sur Google Drive : [ouvrir le dossier partagé](https://drive.google.com/drive/folders/1bHdug2Ng5kM1uNuCQiDq9LqFK9kDE2hm?usp=sharing).** Ce dossier a été fourni par Alex pour centraliser la documentation de recherche. Ses autorisations de partage sont gérées dans Google Drive.
 
-Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les trente-neuf études du 12 au 15 décembre de celle de Codex. Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
+Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les quarante et une études du 12 au 15 décembre de celle de Codex. Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
 
 ## Commencer
 
@@ -31,7 +33,7 @@ Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, 
 - [Journal et corrections](docs/JOURNAL.md) : évolution des hypothèses et traçabilité de cette migration.
 - [Veille de décembre 2026](docs/VEILLE_2026-12.md) : travaux récents des autres équipes, non reproduits ici.
 - [Pistes ouvertes](docs/PISTES.md) : tests possibles et critères de réussite.
-- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 122 études qui prolongent les phases numérotées.
+- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 124 études qui prolongent les phases numérotées.
 
 ## Ce que nous avons établi
 

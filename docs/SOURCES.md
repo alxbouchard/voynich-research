@@ -103,3 +103,7 @@ Les fichiers source volumineux restent dans les dossiers et archives de ressourc
 
 - [Hauer et Kondrak, p. 84](https://aclanthology.org/Q16-1006.pdf#page=10), Open Scriptures, Sefaria et éditions du manuscrit. [Fichiers et empreintes](../research/2026-12-15-cinq-mots/sources.csv).
 - Skylar Knapp et Zora, [Voynich vs. scripture](https://github.com/sknapp1991/voynich-vs-scripture/tree/3400038e63a4ce1f84e470e0969b9e9b8abfcdeb). Résultats et notes sous CC BY 4.0 selon les conditions du dépôt. Les simulations sont rejouées par une implémentation indépendante. Versions eBible, transcriptions IVTFF et scans de Yale. [Sources et empreintes](../research/2026-12-15-marques-doubles/sources.csv).
+
+## Études 123 et 124 du 15 décembre 2026
+
+[Knapp et Zora, tour 20](https://github.com/sknapp1991/voynich-vs-scripture/blob/3400038e63a4ce1f84e470e0969b9e9b8abfcdeb/NOTES.md#L235-L240). [Provenance et liens des contrôles](../research/2026-12-15-place-de-daiin/METHODS.md) de Celse, du Liber de coquina, de la Vulgate et du texte simulé. [Reddy et Knight, 2011](https://aclanthology.org/W11-1511/) et [Hauer et Kondrak, 2016](https://aclanthology.org/Q16-1006/). [Archive de Sravana Reddy](https://github.com/sravanareddy/deciphervoynich/tree/643b881b2937bae8193814d8ff5d6e99a48bf7c5), [empreintes des quatre fichiers](../research/2026-12-15-lettres-repetees/resultats/author_sources.csv), [transcriptions et détails des photos de Yale](../research/2026-12-15-lettres-repetees/METHODS.md).
