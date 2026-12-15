@@ -1,6 +1,6 @@
 # Étude 136 · Deux lectures de la table font-elles un mot ?
 
-**La table sait fabriquer beaucoup de ces mots en deux fois. Elle ne sait pas indiquer de façon convaincante où le scribe aurait repris sa lecture.** Sur 36 formes offrant plusieurs coupures et une indication d’espace dans l’autre édition, le calcul en place correctement 15. Couper au plus près du milieu en place 14. Sur les données fabriquées par la table elle-même, le même choix retrouve 6 496 jonctions sur 6 886 cas ambigus.
+**La table sait fabriquer beaucoup de ces mots en deux fois. Avec deux tirages indépendants, elle prédit à peine mieux que le centre les séparations indiquées par l’autre transcription.** Sur 36 formes offrant plusieurs coupures et une indication d’espace dans l’autre édition, le calcul en place correctement 15. Couper au plus près du milieu en place 14. Sur les données fabriquées par la table elle-même, le même choix retrouve 6 496 jonctions sur 6 886 cas ambigus.
 
 ## Une distinction visible sur le parchemin
 
