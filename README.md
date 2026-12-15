@@ -2,7 +2,9 @@
 
 **Mise à jour du 15 décembre 2026.** 51 phases et 157 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
 
-**Aucun passage déchiffré.** [Le livre et l’homme qui, disait-on, pouvait seul le lire](research/2026-12-15-deux-couronnes/LIVRE_ET_INTERPRETE.md) · [Phrase de la lettre de Marci, à Yale](https://collections.library.yale.edu/iiif/2/1170955/893,1526,2100,236/1680,/0/default.jpg) · [Les trois questions avant de reprendre](research/2026-12-15-deux-couronnes/DECISIONS.md)
+**Aucun passage déchiffré.** [Les lignes que Baresch dit avoir jointes en 1639](research/2026-12-15-prague-rome/RAPPORT.md) · [Que voulait-on cacher ? Deux lectures du latin](research/2026-12-15-prague-rome/LECTURE_353V.md) · [Archive audit in English](research/2026-12-15-prague-rome/METHODS.md)
+
+[Le livre et l’homme qui, disait-on, pouvait seul le lire](research/2026-12-15-deux-couronnes/LIVRE_ET_INTERPRETE.md) · [Phrase de la lettre de Marci, à Yale](https://collections.library.yale.edu/iiif/2/1170955/893,1526,2100,236/1680,/0/default.jpg) · [Les trois questions avant de reprendre](research/2026-12-15-deux-couronnes/DECISIONS.md)
 
 [Étude 157 · Copier la légende d’en face](research/2026-12-15-deux-couronnes/RAPPORT.md) · [Étude 156 · Les formes rares près des dessins](research/2026-12-15-formes-et-legendes/RAPPORT.md) · [Vérifier les résultats](tools/verify_156_157.py)
 
