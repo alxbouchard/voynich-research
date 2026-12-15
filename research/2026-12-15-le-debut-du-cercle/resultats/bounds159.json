@@ -1,0 +1,219 @@
+{
+  "small_example": {
+    "IT_joined": {
+      "checked": 120,
+      "matched_lengths": 6,
+      "slots": [
+        3,
+        10,
+        21,
+        22,
+        7
+      ],
+      "words": [
+        "chokeody",
+        "choteedy",
+        "choteoky",
+        "chockhy",
+        "choikhedy"
+      ]
+    },
+    "IT_split": {
+      "checked": 120,
+      "matched_lengths": 6,
+      "slots": [
+        3,
+        10,
+        21,
+        22,
+        7
+      ],
+      "words": [
+        "chokeody",
+        "choteedy",
+        "choteoky",
+        "chockhy",
+        "choikhedy"
+      ]
+    },
+    "ZL_joined": {
+      "checked": 120,
+      "matched_lengths": 6,
+      "slots": [
+        3,
+        10,
+        23,
+        24,
+        7
+      ],
+      "words": [
+        "chokeody",
+        "choteedy",
+        "choteoky",
+        "chockhy",
+        "choikhedy"
+      ]
+    },
+    "ZL_split": {
+      "checked": 120,
+      "matched_lengths": 6,
+      "slots": [
+        3,
+        10,
+        23,
+        24,
+        7
+      ],
+      "words": [
+        "chokeody",
+        "choteedy",
+        "choteoky",
+        "chockhy",
+        "choikhedy"
+      ]
+    }
+  },
+  "tested": {
+    "tests": [
+      {
+        "classes": 4,
+        "multiple_assignments_or_paths": 0,
+        "multiple_paths": 0,
+        "n": 1,
+        "sequences": 4,
+        "unique": 4
+      },
+      {
+        "classes": 16,
+        "multiple_assignments_or_paths": 0,
+        "multiple_paths": 0,
+        "n": 2,
+        "sequences": 16,
+        "unique": 16
+      },
+      {
+        "classes": 64,
+        "multiple_assignments_or_paths": 0,
+        "multiple_paths": 0,
+        "n": 3,
+        "sequences": 64,
+        "unique": 64
+      },
+      {
+        "classes": 218,
+        "multiple_assignments_or_paths": 38,
+        "multiple_paths": 22,
+        "n": 4,
+        "sequences": 256,
+        "unique": 180
+      },
+      {
+        "classes": 640,
+        "multiple_assignments_or_paths": 262,
+        "multiple_paths": 194,
+        "n": 5,
+        "sequences": 1024,
+        "unique": 378
+      },
+      {
+        "classes": 1650,
+        "multiple_assignments_or_paths": 1054,
+        "multiple_paths": 868,
+        "n": 6,
+        "sequences": 4096,
+        "unique": 596
+      },
+      {
+        "classes": 3818,
+        "multiple_assignments_or_paths": 3008,
+        "multiple_paths": 2640,
+        "n": 7,
+        "sequences": 16384,
+        "unique": 810
+      },
+      {
+        "classes": 8068,
+        "multiple_assignments_or_paths": 7040,
+        "multiple_paths": 6404,
+        "n": 8,
+        "sequences": 65536,
+        "unique": 1028
+      }
+    ],
+    "total": 87380
+  },
+  "variants": {
+    "IT_joined": {
+      "all": {
+        "bound_above_one": 41,
+        "explicit": 41,
+        "maximum": 104853341271490560000,
+        "median": 6912000,
+        "n": 41,
+        "no_example": []
+      },
+      "unanimous_forward": {
+        "bound_above_one": 31,
+        "explicit": 31,
+        "maximum": 153383070597120000,
+        "median": 2073600,
+        "n": 31,
+        "no_example": []
+      }
+    },
+    "IT_split": {
+      "all": {
+        "bound_above_one": 41,
+        "explicit": 41,
+        "maximum": 104853341271490560000,
+        "median": 6912000,
+        "n": 41,
+        "no_example": []
+      },
+      "unanimous_forward": {
+        "bound_above_one": 31,
+        "explicit": 31,
+        "maximum": 153383070597120000,
+        "median": 2073600,
+        "n": 31,
+        "no_example": []
+      }
+    },
+    "ZL_joined": {
+      "all": {
+        "bound_above_one": 41,
+        "explicit": 41,
+        "maximum": 15296168853504000,
+        "median": 10368,
+        "n": 41,
+        "no_example": []
+      },
+      "unanimous_forward": {
+        "bound_above_one": 31,
+        "explicit": 31,
+        "maximum": 226934784000,
+        "median": 5760,
+        "n": 31,
+        "no_example": []
+      }
+    },
+    "ZL_split": {
+      "all": {
+        "bound_above_one": 41,
+        "explicit": 41,
+        "maximum": 23176013414400000,
+        "median": 55296,
+        "n": 41,
+        "no_example": []
+      },
+      "unanimous_forward": {
+        "bound_above_one": 31,
+        "explicit": 31,
+        "maximum": 4013162496000,
+        "median": 55296,
+        "n": 31,
+        "no_example": []
+      }
+    }
+  }
+}
