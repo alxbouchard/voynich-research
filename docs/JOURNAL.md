@@ -103,3 +103,7 @@ Les [cinq mots de Hauer et Kondrak](../research/2026-12-15-cinq-mots/RAPPORT.md)
 ## 15 décembre 2026 UTC · Étude 125
 
 Le programme de 2016 a été exécuté d’abord avec SeedLing puis avec une archive de Dorabella de 2021 contenant 380 partitions du laboratoire. Les deux valeurs et huit rangs publiés sont [retrouvés](../research/2026-12-15-profils-de-repetition/resultats/fingerprints.csv). Les [textes témoins](../research/2026-12-15-profils-de-repetition/RAPPORT.md) montrent les limites du classement. Aucune clé n’en résulte.
+
+## 15 décembre 2026 UTC · Étude 126
+
+[Le plafond de répétition](../research/2026-12-15-la-lettre-double/PORTEE.md) échoue avant application au manuscrit. L’inégalité exacte est vérifiée pour les 408 textes chiffrés de contrôle. La [lecture de f81v et f108v](../research/2026-12-15-la-lettre-double/RAPPORT.md) conduit à un diagnostic supplémentaire sur les unités graphiques.

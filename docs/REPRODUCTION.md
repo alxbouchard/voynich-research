@@ -134,3 +134,7 @@ Depuis la racine, `python3 -B research/2026-12-15-lettres-repetees/verify124.py`
 ## Étude 125 du 15 décembre 2026
 
 Depuis la racine, `python3 -B research/2026-12-15-profils-de-repetition/verify125.py` vérifie [24 résultats](../research/2026-12-15-profils-de-repetition/RESULTATS.csv). La [méthode](../research/2026-12-15-profils-de-repetition/METHODS.md) fournit les archives, les six commandes et les contrôles sur 3 800 distances. Le recalcul dans une autre copie redonne les 24 fichiers à l’octet près.
+
+## Étude 126 du 15 décembre 2026
+
+Depuis la racine, `python3 -B research/2026-12-15-la-lettre-double/verify126.py` vérifie les [14 fichiers de résultats](../research/2026-12-15-la-lettre-double/RESULTATS.csv). Les [quatre commandes](../research/2026-12-15-la-lettre-double/METHODS.md) les ont reproduits à l’octet près dans une autre copie.

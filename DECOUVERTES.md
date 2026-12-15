@@ -2,6 +2,8 @@
 
 Les rapports distinguent les lectures des signes, les ressemblances visuelles et les essais où une règle devait prédire un élément tenu à l’écart. Aucun passage du manuscrit ne dispose encore d’une traduction vérifiée. Les identifiants en caractères latins, tels que `okol`, désignent la forme des signes dans une translittération.
 
+[Étude 126 · L’obligation d’une clé fixe](research/2026-12-15-la-lettre-double/RAPPORT.md) · [Les six faux rejets et leurs conséquences](research/2026-12-15-la-lettre-double/PORTEE.md)
+
 [Étude 125 · L’épreuve de l’hébreu](research/2026-12-15-profils-de-repetition/RAPPORT.md) · [Sources et calculs](research/2026-12-15-profils-de-repetition/METHODS.md)
 
 [Études 123 et 124 et vérification des 29 résultats](research/2026-12-15-lettres-repetees/BILAN.md) · [Confronter les deux transcriptions](research/2026-12-15-lettres-repetees/DOSSIER.md)
@@ -39,10 +41,11 @@ Les rapports distinguent les lectures des signes, les ressemblances visuelles et
 
 ## Études thématiques
 
-**Note sur les dates.** Les quarante-deux études en tête ont été conduites du 12 au 15 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
+**Note sur les dates.** Les quarante-trois études en tête ont été conduites du 12 au 15 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
 
 | Étude | Observation ou état |
 |---|---|
+| [126 · La lettre double](research/2026-12-15-la-lettre-double/RAPPORT.md) | Une lettre fixe devrait se répéter dans au moins 3 095 groupes précis sur 17 597. Avec des courbes groupées, la contrainte change. Le plafond d’hébreu rejette six passages authentiques sur 102. |
 | [125 · Le classement de 2016 reproduit](research/2026-12-15-profils-de-repetition/RAPPORT.md) | Les deux distances imprimées et huit rangs se retrouvent avec les fichiers de 2021. Les 30 simulations qui réemploient des formes du manuscrit donnent aussi l’hébreu en tête en Currier. |
 | [124 · La transcription retrouvée](research/2026-12-15-lettres-repetees/RAPPORT.md) | Les 49 caractères manquants sont 44 séparateurs et cinq marques de lacune sur f103r. Les lectures de f1r divergent au septième groupe. |
 | [123 · Retirer et replacer `daiin`](research/2026-12-15-place-de-daiin/RAPPORT.md) | 109 places sur 190 en ZL, 168 sur 285 en IT. Le choix uniforme échoue. Les seules formes font aussi bien que le modèle enrichi du lexique. |

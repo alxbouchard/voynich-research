@@ -2,7 +2,9 @@
 
 ## État au 15 décembre 2026
 
-Les 51 phases et 125 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 126 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 126.** La [liste des 3 095 positions](../research/2026-12-15-la-lettre-double/resultats/positions.csv) permet de vérifier une lecture proposée sous les hypothèses de l’étude. Il faudrait aussi retrouver des lettres de valeur connue à partir de textes non parallèles, puis les vérifier sur une suite sans régler la clé sur cette suite.
 
 **Après l’étude 125.** [Compter combien de fois les signes se répètent](../research/2026-12-15-profils-de-repetition/RAPPORT.md) ne suffit pas à reconnaître une clé. Quel signe se répète et conserve-t-il une même valeur sur des mots différents ? Un essai doit prévoir des contrôles en hébreu et des homophones.
 

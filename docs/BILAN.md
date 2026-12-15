@@ -2,6 +2,8 @@
 
 **Aucune traduction validée.** Ce tableau résume les rapports archivés. Il ne constitue pas une nouvelle réplication des expériences.
 
+**15 décembre 2026 · [Étude 126](../research/2026-12-15-la-lettre-double/RAPPORT.md).** Pour une lettre par signe de Reddy avec valeur fixe et ordre interne libre, une même lettre devrait se répéter dans 17,59 % des mots. Les contrôles de transfert ne permettent aucune exclusion de l’hébreu.
+
 **15 décembre 2026 · [Étude 125](../research/2026-12-15-profils-de-repetition/RAPPORT.md).** Les distances de 0,020 et 0,048 publiées par Hauer et Kondrak sont reproduites sur les 43 pages. Le rapprochement avec l’hébreu demeure à longueur égale. Il s’observe aussi sur du judéo-arabe et 30 simulations sans nouveau message.
 
 **15 décembre 2026 · [Études 123 et 124](../research/2026-12-15-lettres-repetees/BILAN.md).** La place d’un `daiin` intérieur isolé se prédit mieux que par un choix uniforme, y compris avec les seuls indices de forme. Dans les fichiers publiés par Reddy, le corpus des 43 faces est établi à l’octet près. La provenance exacte de l’extrait botanique de 2016 demeure incertaine.
@@ -80,7 +82,7 @@ Le [bilan des deux premières études des 12 et 13 décembre](../research/2026-1
 | 50 | Moteur phonétique de Luo retrouvé et exécuté. | `ExtractModelV2` tourne sur CPU ; trois apprentissages courts sur mots artificiels. | Capacité d'exécution, pas reproduction de l'expérience publiée. |
 | 51 | Calibration du moteur de Luo sur langues connues. | Deux des cinq essais atteignent 3 000 étapes après relance à budget accru. | Critère à cinq essais indéterminé ; le Voynich n'entre pas dans l'essai. |
 
-Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 125 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
+Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 126 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
 
 Les pourcentages de contrôles ne décrivent jamais le pourcentage de Voynich décodé.
 
