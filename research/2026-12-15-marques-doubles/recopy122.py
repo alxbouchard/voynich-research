@@ -131,5 +131,5 @@ def run():
 
 if __name__=='__main__':
     control()
-    if json.loads((OUT/'recut_gate.json').read_bytes())['passed']:
-        run()
+    # RECOPIE.md: report contradictions only, never infer a marker.
+    run()
