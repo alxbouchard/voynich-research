@@ -2,7 +2,9 @@
 
 ## État au 15 décembre 2026
 
-Les 51 phases et 145 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 146 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 146.** La [limite variable du paragraphe précédent](../research/2026-12-15-blanc-au-dessus/RAPPORT.md) prédit le choix des formes. Une substitution facultative entre deux graphies devrait aussi laisser une perte précise dans la graphie qu’elle remplace. Il faudrait vérifier que l’espace permet d’identifier la bonne contrepartie parmi des concurrents sur des témoins connus.
 
 **Après l’étude 145.** Ne pas réutiliser les mêmes formes pour ajuster le [contrôle des abréviations](../research/2026-12-15-lettres-abregees/RAPPORT.md). L’espace disponible au-dessus d’une première ligne varie avec l’endroit où finit le paragraphe précédent. C’est une autre prédiction possible sur le geste du copiste.
 

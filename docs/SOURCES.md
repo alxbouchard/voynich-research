@@ -191,3 +191,7 @@ Les poids reportés dans le [tableau](../research/2026-12-15-poudres-et-mesures/
 ## Étude 145 du 15 décembre 2026
 
 [Crédits et sources](../research/2026-12-15-lettres-abregees/METHODS.md) · [BDD sur Zenodo](https://zenodo.org/records/16735498) · [Davis, section 5.1](https://ceur-ws.org/Vol-3313/keynote2.pdf#page=7) · [Scans et lignes](../research/2026-12-15-lettres-abregees/PHOTOS.md).
+
+## Étude 146 du 15 décembre 2026
+
+[Sources et accès](../research/2026-12-15-blanc-au-dessus/METHODS.md) · [Yale MS 408, 21 pages](../research/2026-12-15-blanc-au-dessus/resultats/pages.csv) · [Carte de Ryan Allen](https://ryanallen.com/voynich/glyph-map.html) · [Discussion Pelling et Hungerink](https://ciphermysteries.com/2020/08/29/the-mystery-of-the-single-leg-gallows) · [Davis, section 5.1](https://ceur-ws.org/Vol-3313/keynote2.pdf#page=7).

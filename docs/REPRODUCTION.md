@@ -214,3 +214,7 @@ Depuis la racine, `python3 -B research/2026-12-15-main-et-encre/verify144.py` v�
 ## Étude 145 du 15 décembre 2026
 
 Depuis la racine, `python3 -B research/2026-12-15-lettres-abregees/verify145.py` vérifie les [résultats](../research/2026-12-15-lettres-abregees/RESULTATS.csv). [Reproduction](../research/2026-12-15-lettres-abregees/METHODS.md). Les neuf fichiers ont été reproduits à l’identique avec la table latine, les deux transcriptions et le contrôle des empreintes des douze scans.
+
+## Étude 146 du 15 décembre 2026
+
+Depuis la racine, `python3 -B research/2026-12-15-blanc-au-dessus/verify146.py` vérifie les [résultats](../research/2026-12-15-blanc-au-dessus/RESULTATS.csv). [Reproduction](../research/2026-12-15-blanc-au-dessus/METHODS.md). Les 27 fichiers ont été reproduits à l’identique. Les lectures visuelles sont des entrées conservées. Le programme reconstruit les planches à partir des 21 photographies.

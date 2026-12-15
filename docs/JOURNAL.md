@@ -183,3 +183,7 @@ Contrôles de [dictée](../research/2026-12-15-dictee-des-blancs/resultats/dicte
 ## 15 décembre 2026 UTC · Étude 145
 
 [Deux signes abrégés ?](../research/2026-12-15-lettres-abregees/RAPPORT.md). Le [plan](../research/2026-12-15-lettres-abregees/PROTOCOLE.md) ferme l’application au Voynich dès l’échec du témoin médiéval. Un [contrôle descriptif ultérieur](../research/2026-12-15-lettres-abregees/EXCEPTIONS.md) compare les deux écritures éditoriales sur les images. Les alternatives entre crochets ont été examinées séparément.
+
+## 15 décembre 2026 UTC · Étude 146
+
+[La ligne du dessus](../research/2026-12-15-blanc-au-dessus/RAPPORT.md). Le [plan](../research/2026-12-15-blanc-au-dessus/PROTOCOLE.md) fixait deux mesures. Les deux passent les contrôles. Un [diagnostic ultérieur](../research/2026-12-15-blanc-au-dessus/APRES.md) mesure la traverse directement sur les photos sans recourir aux hauteurs des grandes lettres de la carte. Des boîtes fragiles restent dans le résultat principal.
