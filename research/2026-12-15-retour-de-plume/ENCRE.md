@@ -1,0 +1,9 @@
+# Audit de l’encre avant les mesures
+
+La condition de contexte a échoué. Aucune longueur estimée ne sera rapprochée d’un contexte de mot. La seconde épreuve est un audit autonome de mesure. La photo 1006203 du dépliant, absente de l’inventaire en cache, a été chargée de Yale et son empreinte vérifiée. Cela complète les 51 mots humains de référence, sans modifier les paires de texte.
+
+Dans le masque du dernier signe, conserver l’axe vertical entre les centiles 1 et 99. Dans le tiers inférieur, l’abscisse médiane représente le pied. Dans les 35 % supérieurs, le cinquième centile horizontal représente le bord gauche. Leur différence signée en pixels mesure la portée. Elle peut être négative si le trait va vers la droite. N’utiliser aucun pixel des masques pour choisir le composant photographique. L’emplacement du rectangle d’encre du mot est fourni, sans indication de frontière interne.
+
+Essai d’extraction sur trois seuils de contraste du cliché en niveaux de gris adouci. Pour chaque seuil, retenir la composante assez haute la plus proche du bord droit, avec pénalité si trop loin du bas. Exiger une estimation sur au moins deux seuils et ne rien annoncer en cas d’écart de plus de 12 pixels entre les extrêmes. Le seuil de précision de 8 pixels, la couverture et la corrélation sont ceux du [plan](PROTOCOLE.md). Vérifier avant ouverture de la comparaison réelle sur 500 tracés paramétriques avec fond bruité, autres jambages, gabarits et contrastes variables. Un autre contour proche peut se confondre avec la finale. Les cas réels non résolus restent au dénominateur de couverture.
+
+Ce protocole utilise la portée dans l’image, pas l’ordre des coups de plume. La lecture du masque par la même définition constitue un contrôle de segmentation par rapport aux limites annotées à la main. La visualisation à l’aveugle de l’inscription entière et une seconde expertise des traits restent distinctes.
