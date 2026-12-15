@@ -186,3 +186,7 @@ Depuis la racine, `python3 -B research/2026-12-15-concept-et-rangee/verify137.py
 ## Étude 138 du 15 décembre 2026
 
 Depuis la racine, `python3 -B research/2026-12-15-feuilles-et-ombelles/verify138.py` vérifie les [résultats](../research/2026-12-15-feuilles-et-ombelles/RESULTATS.csv). [Reproduction](../research/2026-12-15-feuilles-et-ombelles/METHODS.md). Les relevés de votes seuls permettent de rejouer les calculs. Pour refaire les planches, prévoir les trois catalogues Purdue, 192 dessins, 120 photos de Yale et libjpeg-turbo.
+
+## Étude 139 du 15 décembre 2026
+
+Depuis la racine, `python3 -B research/2026-12-15-atelier-de-copie/verify139.py` vérifie les [résultats](../research/2026-12-15-atelier-de-copie/RESULTATS.csv). [Reproduction](../research/2026-12-15-atelier-de-copie/METHODS.md). Rejoué hors ligne avec Python et NumPy. Les 18 fichiers correspondent octet pour octet.

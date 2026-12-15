@@ -69,3 +69,5 @@ L’[étude 136](research/2026-12-15-deux-lectures/METHODS.md) prolonge la compa
 L’[étude 137](research/2026-12-15-concept-et-rangee/METHODS.md) confronte le dictionnaire de [Showerhead](https://github.com/dapmeupfam/voynich-lossy-generator/tree/b07cd8d53b0ff0d60c830cd00723dfcbdd48620b) aux éditions et aux rapprochements documentés. Les positions de détails de première ligne des scans de Yale, Beinecke Library, MS 408, s’appuient sur Ryan Allen, *Voynich glyph map*, ryanallen.com/voynich, CC BY 4.0, et ses contributeurs.
 
 L’[étude 138](research/2026-12-15-feuilles-et-ombelles/METHODS.md) compare des détails des reproductions indexées par Purdue et des images de Beinecke MS 408, Yale University. Masquage à partir des coordonnées du *Voynich glyph map* de Ryan Allen et de ses contributeurs, CC BY 4.0. Les grilles de lecture ne sont pas redistribuées.
+
+L’[étude 139](research/2026-12-15-atelier-de-copie/METHODS.md) utilise les transcriptions de Takeshi Takahashi et Zandbergen–Landini du dépôt. Les gestes sont des inventions pour les tests, sans attribution historique.

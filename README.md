@@ -1,8 +1,10 @@
 # Voynich : carnet de recherche et expériences
 
-**Mise à jour du 15 décembre 2026.** 51 phases et 138 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
+**Mise à jour du 15 décembre 2026.** 51 phases et 139 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
 
-**Aucun passage déchiffré.** [Les plantes sont-elles inventées ?](research/2026-12-15-feuilles-et-ombelles/RAPPORT.md) · [Deux copies d’une plante](research/2026-12-15-feuilles-et-ombelles/RAPPORT.md#là-où-le-test-fonctionne) · [Les 120 pages du Voynich](research/2026-12-15-feuilles-et-ombelles/resultats/yale_lectures.csv)
+**Aucun passage déchiffré.** [Quatre façons d’imiter le Voynich à la main](research/2026-12-15-atelier-de-copie/RAPPORT.md) · [Le faux raccord de f56r](research/2026-12-15-atelier-de-copie/RAPPORT.md#un-faux-succès-que-lon-peut-vérifier-soi-même) · [Les coupures possibles](research/2026-12-15-atelier-de-copie/resultats/enumeration.csv) · [Les effets de rythme](research/2026-12-15-atelier-de-copie/resultats/bilans.csv)
+
+[Les plantes sont-elles inventées ?](research/2026-12-15-feuilles-et-ombelles/RAPPORT.md) · [Deux copies d’une plante](research/2026-12-15-feuilles-et-ombelles/RAPPORT.md#là-où-le-test-fonctionne) · [Les 120 pages du Voynich](research/2026-12-15-feuilles-et-ombelles/resultats/yale_lectures.csv)
 
 [Quel nom donner à une plante, même imaginaire ?](research/2026-12-15-concept-et-rangee/RAPPORT.md) · [Trois dessins et leurs légendes](research/2026-12-15-concept-et-rangee/RAPPORT.md#trois-autres-vérifications-sur-les-scans) · [Les 19 rapprochements](research/2026-12-15-concept-et-rangee/resultats/paires.csv) · [445 légendes](research/2026-12-15-concept-et-rangee/resultats/etiquettes.csv)
 
@@ -50,7 +52,7 @@
 
 **Documentation sur Google Drive : [ouvrir le dossier partagé](https://drive.google.com/drive/folders/1bHdug2Ng5kM1uNuCQiDq9LqFK9kDE2hm?usp=sharing).** Ce dossier a été fourni par Alex pour centraliser la documentation de recherche. Ses autorisations de partage sont gérées dans Google Drive.
 
-Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les cinquante-cinq études du 12 au 15 décembre de celle de Codex. Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
+Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les cinquante-six études du 12 au 15 décembre de celle de Codex. Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
 
 ## Commencer
 
@@ -61,7 +63,7 @@ Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, 
 - [Journal et corrections](docs/JOURNAL.md) : évolution des hypothèses et traçabilité de cette migration.
 - [Veille de décembre 2026](docs/VEILLE_2026-12.md) : travaux récents des autres équipes, non reproduits ici.
 - [Pistes ouvertes](docs/PISTES.md) : tests possibles et critères de réussite.
-- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 138 études qui prolongent les phases numérotées.
+- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 139 études qui prolongent les phases numérotées.
 
 ## Ce que nous avons établi
 

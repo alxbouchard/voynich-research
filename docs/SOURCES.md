@@ -163,3 +163,7 @@ Les fichiers source volumineux restent dans les dossiers et archives de ressourc
 ## Étude 138 du 15 décembre 2026
 
 [Catalogue Purdue](https://tulip.hort.purdue.edu/herbalimages/index.php), [192 références illustrées](../research/2026-12-15-feuilles-et-ombelles/resultats/sources.csv), [Yale](../research/2026-12-15-feuilles-et-ombelles/resultats/yale.csv), [morphologie des stipules](https://plants.ces.ncsu.edu/plants/viola-tricolor/), [mandragore et légende](https://wellcomecollection.org/works/z4gfpapq).
+
+## Étude 139 du 15 décembre 2026
+
+[Extraits d’invention](../research/2026-12-15-atelier-de-copie/resultats/extraits.csv) de la transcription IT, [registre des faces](../research/2026-12-15-atelier-de-copie/resultats/faces.csv), [transcriptions IT et ZL](../voynich_20261028/data), [partition antérieure](../research/2026-12-12-initiales-masquees/resultats/01-inventaire/split.json).

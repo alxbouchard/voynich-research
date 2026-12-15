@@ -2,7 +2,9 @@
 
 ## État au 15 décembre 2026
 
-Les 51 phases et 138 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 139 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 139.** L’[imitation libre](../research/2026-12-15-atelier-de-copie/RAPPORT.md) fournit un contrôle des gestes proposés. À f56r, on peut faire fonctionner trois raccords isolés, mais leurs coupures se contredisent. Une cinquième idée place chaque blanc au centre d’une unité. Il faut alors contrôler la compatibilité de toutes les coupures, en comptant chaque signe une fois.
 
 **Après l’étude 138.** Dans le [test des bouquets](../research/2026-12-15-feuilles-et-ombelles/RAPPORT.md), l’épreuve sur des copies de Dioscoride a réussi. Il manque des cas comparables dans le Voynich. Garder f41v en suspens. La possibilité d’un vocabulaire associé aux figures demeure, même pour des figures imaginées.
 

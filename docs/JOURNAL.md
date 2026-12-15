@@ -155,3 +155,7 @@ Le programme de 2016 a été exécuté d’abord avec SeedLing puis avec une arc
 ## 15 décembre 2026 UTC · Étude 138
 
 [Comparaison des feuilles et des bouquets](../research/2026-12-15-feuilles-et-ombelles/RAPPORT.md). Quatre lectures séparées sur des dessins historiques et quatre sur les vues de Yale. Conservation des abstentions et arrêt pour contraste insuffisant. Les 88 planches ont été reproduites à l’identique.
+
+## 15 décembre 2026 UTC · Étude 139
+
+[Quatre recettes](../research/2026-12-15-atelier-de-copie/GESTES.md) sur quatre extraits, quatre bifeuillets exclus. Le calcul scalaire vérifie les 16 contrastes. L’énumération retrouve le zéro dans les deux sens d'assemblage pour le geste entre deux lignes.
