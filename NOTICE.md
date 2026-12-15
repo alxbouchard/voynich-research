@@ -75,3 +75,5 @@ L’[étude 139](research/2026-12-15-atelier-de-copie/METHODS.md) utilise les tr
 Les modèles de l’[étude 140](research/2026-12-15-dictee-des-blancs/RAPPORT.md) sont inventés. Les exemples suivent les deux transcriptions du dépôt. Le contrôle latin ne fournit aucune clé pour le manuscrit.
 
 L’[étude 141](research/2026-12-15-fin-des-recettes/RAPPORT.md) réemploie les transcriptions et le découpage en paragraphes du projet. Les mentions historiques ne constituent pas un lexique de correspondances.
+
+L’[étude 142](research/2026-12-15-poudres-et-mesures/RAPPORT.md) décrit des détails de LJS 463, Cod. Pal. germ. 291 et Beinecke MS 408. Les scans sont liés chez les institutions détentrices. Les quantités normalisées sont des observations provisoires.

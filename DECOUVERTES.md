@@ -2,6 +2,8 @@
 
 Les rapports distinguent les lectures des signes, les ressemblances visuelles et les essais où une règle devait prédire un élément tenu à l’écart. Aucun passage du manuscrit ne dispose encore d’une traduction vérifiée. Les identifiants en caractères latins, tels que `okol`, désignent la forme des signes dans une translittération.
 
+[Étude 142 · Une unité de poids serait-elle reconnaissable ?](research/2026-12-15-poudres-et-mesures/RAPPORT.md) · [Deux copies](research/2026-12-15-poudres-et-mesures/poids.csv) · [Contrôle des espaces](research/2026-12-15-poudres-et-mesures/resultats/bords_resume.csv)
+
 [Étude 141 · Que signifie l’absence de paires finales répétées ?](research/2026-12-15-fin-des-recettes/RAPPORT.md) · [Les 261 paragraphes](research/2026-12-15-fin-des-recettes/resultats/positions.csv) · [Le taux de zéros](research/2026-12-15-fin-des-recettes/resultats/redistributions.csv)
 
 [Étude 140 · Une dictée où chaque modèle contient un blanc](research/2026-12-15-dictee-des-blancs/RAPPORT.md) · [Une preuve en onze espaces](research/2026-12-15-dictee-des-blancs/resultats/a_la_main.csv) · [Chaque face](research/2026-12-15-dictee-des-blancs/resultats/faces_controlees.csv)
@@ -71,10 +73,11 @@ Les rapports distinguent les lectures des signes, les ressemblances visuelles et
 
 ## Études thématiques
 
-**Note sur les dates.** Les cinquante-huit études en tête ont été conduites du 12 au 15 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
+**Note sur les dates.** Les cinquante-neuf études en tête ont été conduites du 12 au 15 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
 
 | Étude | Observation ou état |
 |---|---|
+| [142 · Les huit poids](research/2026-12-15-poudres-et-mesures/RAPPORT.md) | Aucune des 261 notices n’a les huit paires lisibles attendues. Sans les espaces, 13 semblent régulières. Si on préserve les deux extrémités de chaque groupe, 444 mélanges sur 499 en IT et 420 en ZL en donnent autant ou plus. |
 | [141 · Les fins de recette](research/2026-12-15-fin-des-recettes/RAPPORT.md) | Le mot final le plus courant est `chedy` avec sept occurrences. Aucune paire finale répétée. En redistribuant les derniers mots au sein de chaque face, 60,91 % des tirages IT donnent déjà zéro. |
 | [140 · La dictée des blancs](research/2026-12-15-dictee-des-blancs/RAPPORT.md) | Il faut exactement 87 modèles sur f114v. Le seuil de dix échoue sur 120 des 167 faces. Pour une seule table commune à tout le corpus retenu, au moins 1 137. |
 | [139 · L’atelier d’imitation](research/2026-12-15-atelier-de-copie/RAPPORT.md) | Trois recettes font revenir des débuts de mots à trois positions. Ce pic manque dans les deux éditions. Pour une quatrième, aucun raccord complet sur 13 358 suites IT et 8 633 ZL à la ligne suivante. |

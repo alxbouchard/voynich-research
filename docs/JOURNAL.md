@@ -167,3 +167,7 @@ Contrôles de [dictée](../research/2026-12-15-dictee-des-blancs/resultats/dicte
 ## 15 décembre 2026 UTC · Étude 141
 
 [Étalonnage](../research/2026-12-15-fin-des-recettes/resultats/etalonnage.csv) puis choix de la terminaison. Sur les deux bifeuillets de transfert, `y` termine 39 dernières lignes et 39 pénultièmes dans IT. Aucune conclusion sur le métier des lecteurs.
+
+## 15 décembre 2026 UTC · Étude 142
+
+[Doses et unités](../research/2026-12-15-poudres-et-mesures/RAPPORT.md). Dans 200 recodages de contrôle, l’unité reste seule avec son orientation dans 200 cas avec les groupes et dans huit sans les blancs. Le contrôle des frontières a été ajouté après observation. Les deux éditions portent sur le même manuscrit.

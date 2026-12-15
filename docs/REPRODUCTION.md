@@ -198,3 +198,7 @@ Depuis la racine, `python3 -B research/2026-12-15-dictee-des-blancs/verify140.py
 ## Étude 141 du 15 décembre 2026
 
 Depuis la racine, `python3 -B research/2026-12-15-fin-des-recettes/verify141.py` vérifie les [résultats](../research/2026-12-15-fin-des-recettes/RESULTATS.csv). [Reproduction](../research/2026-12-15-fin-des-recettes/METHODS.md). Tous les fichiers ont été recalculés à partir des deux transcriptions en Python standard.
+
+## Étude 142 du 15 décembre 2026
+
+Depuis la racine, `python3 -B research/2026-12-15-poudres-et-mesures/verify142.py` vérifie les [résultats](../research/2026-12-15-poudres-et-mesures/RESULTATS.csv). [Reproduction](../research/2026-12-15-poudres-et-mesures/METHODS.md). Le recalcul des 12 fichiers a donné les mêmes empreintes. Les nombres relevés sur les fac-similés restent des entrées manuelles.

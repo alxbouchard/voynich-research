@@ -175,3 +175,7 @@ Les fichiers source volumineux restent dans les dossiers et archives de ressourc
 ## Étude 141 du 15 décembre 2026
 
 [Inventaire des 261 unités](../research/2026-11-18-paires-ingredients/notices/NOTE.md). Le [rapport](../research/2026-12-15-fin-des-recettes/RAPPORT.md) sépare les exemples historiques de Durham et Cambridge de l’exemple d’Oxford non identifié.
+
+## Étude 142 du 15 décembre 2026
+
+Les poids reportés dans le [tableau](../research/2026-12-15-poudres-et-mesures/poids.csv) proviennent des clichés des bibliothèques de l’Université de Pennsylvanie et de l’Université de Heidelberg. Les [méthodes](../research/2026-12-15-poudres-et-mesures/METHODS.md) décrivent les limites de cette lecture et le contrôle du folio de Yale.

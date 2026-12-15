@@ -2,7 +2,9 @@
 
 ## État au 15 décembre 2026
 
-Les 51 phases et 141 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 142 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 142.** Les [huit poids](../research/2026-12-15-poudres-et-mesures/RAPPORT.md) répétés d’une préparation donnent une contrainte contrôlable. Les débuts `qoka` ne permettent pas d’en lire un seul. Un autre lien explicite dans le même manuel peut guider la comparaison entre les notices des signes du zodiaque.
 
 **Après l’étude 141.** La [clôture des notices](../research/2026-12-15-fin-des-recettes/RAPPORT.md) ne donne pas de nom ou de formule traduite. Une dose répétée plusieurs fois dans une seule préparation offrirait une prédiction moins dépendante de l’emplacement du dernier mot.
 

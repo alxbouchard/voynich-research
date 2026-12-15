@@ -2,6 +2,8 @@
 
 **Aucune traduction validée.** Ce tableau résume les rapports archivés. Il ne constitue pas une nouvelle réplication des expériences.
 
+**15 décembre 2026 · [Étude 142](../research/2026-12-15-poudres-et-mesures/RAPPORT.md).** La même préparation dans deux manuscrits suggère un gabarit de quantités. Il manque sous sa forme séparée. Après effacement des blancs, les 13 exemples apparents se reproduisent quand on conserve les bords des groupes. Aucun poids identifié.
+
 **15 décembre 2026 · [Étude 141](../research/2026-12-15-fin-des-recettes/RAPPORT.md).** Sept `chedy` finaux dans chaque édition. Le zéro des paires répétées est fréquent sous permutation. L’identité exacte des marques simulées échoue au seuil fixé. Le diagnostic reste descriptif.
 
 **15 décembre 2026 · [Étude 140](../research/2026-12-15-dictee-des-blancs/RAPPORT.md).** Dans la cinquième imitation, les morceaux de part et d’autre du blanc sont indissociables. Dix modèles ne suffisent pas sur 120 des 167 faces. Tous les minimums par face ont une construction et une preuve entière. Le répertoire commun demeure compris entre 1 137 et 1 556 entrées.
@@ -112,7 +114,7 @@ Le [bilan des deux premières études des 12 et 13 décembre](../research/2026-1
 | 50 | Moteur phonétique de Luo retrouvé et exécuté. | `ExtractModelV2` tourne sur CPU ; trois apprentissages courts sur mots artificiels. | Capacité d'exécution, pas reproduction de l'expérience publiée. |
 | 51 | Calibration du moteur de Luo sur langues connues. | Deux des cinq essais atteignent 3 000 étapes après relance à budget accru. | Critère à cinq essais indéterminé ; le Voynich n'entre pas dans l'essai. |
 
-Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 141 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
+Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 142 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
 
 Les pourcentages de contrôles ne décrivent jamais le pourcentage de Voynich décodé.
 
