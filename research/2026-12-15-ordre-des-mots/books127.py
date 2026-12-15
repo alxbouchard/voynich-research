@@ -151,13 +151,16 @@ def conceal(ws,tag,mode='equal',letters=ALPHA):
     rng.shuffle(chars)
     key=dict(zip(BASE,chars))
     alph={a:[s for s in key if key[s]==a] for a in letters}
+    chars_late=[a for a in letters if len(alph[a])==2][:3]
     ct=[]
-    for w in ws:
+    for i,w in enumerate(ws):
         ready=[]
         for a in w:
             poss=alph[a]
             if len(poss)==1:
                 s=poss[0]
+            elif mode=='late' and a in chars_late:
+                s=poss[1] if i>=FIT and rng.random()<.014 else poss[0]
             elif mode=='unequal':
                 s=poss[0] if rng.random()<.8 else poss[1]
             else:
