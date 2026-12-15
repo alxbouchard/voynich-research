@@ -107,3 +107,7 @@ Les fichiers source volumineux restent dans les dossiers et archives de ressourc
 ## Études 123 et 124 du 15 décembre 2026
 
 [Knapp et Zora, tour 20](https://github.com/sknapp1991/voynich-vs-scripture/blob/3400038e63a4ce1f84e470e0969b9e9b8abfcdeb/NOTES.md#L235-L240). [Provenance et liens des contrôles](../research/2026-12-15-place-de-daiin/METHODS.md) de Celse, du Liber de coquina, de la Vulgate et du texte simulé. [Reddy et Knight, 2011](https://aclanthology.org/W11-1511/) et [Hauer et Kondrak, 2016](https://aclanthology.org/Q16-1006/). [Archive de Sravana Reddy](https://github.com/sravanareddy/deciphervoynich/tree/643b881b2937bae8193814d8ff5d6e99a48bf7c5), [empreintes des quatre fichiers](../research/2026-12-15-lettres-repetees/resultats/author_sources.csv), [transcriptions et détails des photos de Yale](../research/2026-12-15-lettres-repetees/METHODS.md).
+
+## Étude 125 du 15 décembre 2026
+
+[Code de Hauer et Kondrak, 2016](https://github.com/bmhauer/hk-langid/tree/e86ef47f79fef9a68438260436050a37e29d4c45), [SeedLing, Emerson et al., 2014](https://aclanthology.org/W14-2211/), [archive de Hauer et al., 2021](https://doi.org/10.5281/zenodo.4819086). Les [sources techniques](../research/2026-12-15-profils-de-repetition/METHODS.md) donnent les liens vers les archives et les empreintes. Les [éditions historiques](../research/2026-12-15-profils-de-repetition/resultats/books.csv) proviennent de Sefaria. Voir aussi la [question soulevée par René Zandbergen](https://voynich.nu/misc/misc_01.html).

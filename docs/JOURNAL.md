@@ -99,3 +99,7 @@ Les [cinq mots de Hauer et Kondrak](../research/2026-12-15-cinq-mots/RAPPORT.md)
 ## 15 décembre 2026 UTC · Études 123 et 124
 
 À partir de la question du remplissage chez Knapp et Zora, [prédiction de la place de `daiin`](../research/2026-12-15-place-de-daiin/RAPPORT.md) et vérification sur des lignes latines et artificielles. Puis [reconstitution de la source des 43 pages](../research/2026-12-15-lettres-repetees/DOSSIER.md) d’après la figure de 2011. Les quatre fichiers retrouvés dans le dépôt de l’autrice ont permis une [comparaison par page](../research/2026-12-15-lettres-repetees/RAPPORT.md) et une correction explicite du compte des caractères.
+
+## 15 décembre 2026 UTC · Étude 125
+
+Le programme de 2016 a été exécuté d’abord avec SeedLing puis avec une archive de Dorabella de 2021 contenant 380 partitions du laboratoire. Les deux valeurs et huit rangs publiés sont [retrouvés](../research/2026-12-15-profils-de-repetition/resultats/fingerprints.csv). Les [textes témoins](../research/2026-12-15-profils-de-repetition/RAPPORT.md) montrent les limites du classement. Aucune clé n’en résulte.

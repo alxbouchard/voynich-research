@@ -130,3 +130,7 @@ Vérification hors ligne depuis la racine avec `python3 -B research/2026-12-15-m
 ## Études 123 et 124 du 15 décembre 2026
 
 Depuis la racine, `python3 -B research/2026-12-15-lettres-repetees/verify124.py` vérifie [29 fichiers](../research/2026-12-15-lettres-repetees/RESULTATS.csv). Pour recalculer, voir les étapes et sources de la [prédiction locale](../research/2026-12-15-place-de-daiin/METHODS.md) et de la [comparaison des éditions](../research/2026-12-15-lettres-repetees/METHODS.md). Le recalcul dans une copie distincte a redonné les 29 fichiers à l’octet près.
+
+## Étude 125 du 15 décembre 2026
+
+Depuis la racine, `python3 -B research/2026-12-15-profils-de-repetition/verify125.py` vérifie [24 résultats](../research/2026-12-15-profils-de-repetition/RESULTATS.csv). La [méthode](../research/2026-12-15-profils-de-repetition/METHODS.md) fournit les archives, les six commandes et les contrôles sur 3 800 distances. Le recalcul dans une autre copie redonne les 24 fichiers à l’octet près.

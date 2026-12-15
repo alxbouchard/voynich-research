@@ -2,7 +2,9 @@
 
 ## État au 15 décembre 2026
 
-Les 51 phases et 124 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 125 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 125.** [Compter combien de fois les signes se répètent](../research/2026-12-15-profils-de-repetition/RAPPORT.md) ne suffit pas à reconnaître une clé. Quel signe se répète et conserve-t-il une même valeur sur des mots différents ? Un essai doit prévoir des contrôles en hébreu et des homophones.
 
 **Après l’étude 124.** Les [43 pages publiées](../research/2026-12-15-lettres-repetees/RAPPORT.md) rendent possible une vérification distincte de la proximité des langues. Séparer l’effet de longueur de celui de la répétition des signes et mesurer ce qui subsiste selon la transcription. La [place de `daiin`](../research/2026-12-15-place-de-daiin/RAPPORT.md) ne donne aucun équivalent en clair.
 
