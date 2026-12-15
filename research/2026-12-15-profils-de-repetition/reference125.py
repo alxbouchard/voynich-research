@@ -2,9 +2,9 @@
 from measure125 import *
 
 
-def perl_run(root,method,opts):
+def perl_run(root,method,opts,ext='.txt'):
     flags=['-'+c for c in opts]
-    result=subprocess.run(['perl','-I.','langid_probdist.pl','-c','voy.b.paged.wds','-p','udhr-*.txt',
+    result=subprocess.run(['perl','-I.','langid_probdist.pl','-c','voy.b.paged.wds','-p','udhr-*'+ext,
                            '-d',method,*flags],cwd=root,capture_output=True,text=True,check=True)
     pairs=re.findall(r'^\s*RANK \d+:\t([^\t]+)\t(\S+)$',result.stdout,re.M)
     dist={name:float(x) for name,x in pairs}

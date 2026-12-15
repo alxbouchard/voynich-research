@@ -101,11 +101,11 @@ def sources():
     h.write(OUT/'books.csv',rows)
 
 
-def main():
-    sources()
+def transfer(refs,N,prefix=''):
+    if not prefix:
+        sources()
     queries=[]
     rows=[]
-    refs=refset()
     names=[r.name for r in refs]
     j=names.index('heb')
     assert refs[j].n==N
@@ -114,7 +114,7 @@ def main():
     closest=min(candidates,key=lambda t:t[1])
     threshold=closest[1]
     print('nearest to heb',closest,flush=True)
-    h.write(OUT/'neighbours.csv',[dict(id=k,distance=show(x)) for k,x in sorted(candidates,key=lambda t:t[1])])
+    h.write(OUT/(prefix+'neighbours.csv'),[dict(id=k,distance=show(x)) for k,x in sorted(candidates,key=lambda t:t[1])])
     def add(k,kind,unit,index,ws):
         q=info(k,ws)
         queries.append(q)
@@ -137,7 +137,7 @@ def main():
                         name+'_first':' '.join(names[x] for x in top)})
         row['under']=int(d['pattern'][i,j]<threshold)
         row['both']=int(row['under'] and row['pattern_first']=='heb')
-    h.write(OUT/'transfer.csv',rows)
+    h.write(OUT/(prefix+'transfer.csv'),rows)
     agg=defaultdict(list)
     for r in rows:
         agg[('copies' if r['work'].startswith('copy') else r['work'],r['reading'],r['unit'])].append(r)
@@ -156,8 +156,8 @@ def main():
         if b!='block':
             print(k,a,b,out['n'],round(out['distance_median'],5),out['rank_best'],out['rank_worst'],
                   out['top'],out['under'],out['both'])
-    h.write(OUT/'transfer_totals.csv',totals)
+    h.write(OUT/(prefix+'transfer_totals.csv'),totals)
 
 
 if __name__=='__main__':
-    main()
+    transfer(refset(),N)
