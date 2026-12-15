@@ -107,7 +107,7 @@ def apply_rules(seq,g,seed):
     return out
 
 
-def controls():
+def controls(with_rows=False):
     for r in tables()['results']:
         tag=BOOKS[r['text']]
         for offset in ((80000,160000,176000,240000) if tag=='hebwlc' else (80000,160000,240000)):
@@ -125,4 +125,8 @@ def controls():
             assert len(edges)<=9 and len({b for b,m in edges})==len(edges)
             tails=[row[-1][-1] for row in obfuscated]
             assert set(tails)=={sub[r['genome']['end']]}
-            yield dict(book=tag,seed=r['seed'],offset=offset),interior,marks,edges,tails,rng
+            label=dict(book=tag,seed=r['seed'],offset=offset)
+            if with_rows:
+                yield label,obfuscated,tails[0],rng
+            else:
+                yield label,interior,marks,edges,tails,rng
