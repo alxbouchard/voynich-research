@@ -31,7 +31,7 @@ Le dessin dirige le regard d'une moitié à l'autre. Pour soutenir qu'une phrase
 
 ## Ce qu'une trace entre deux feuilles apporterait
 
-Chaque feuille pliée donne quatre pages. Pour cinq feuilles pliées et mises bout à bout, cinq ouvertures se trouvent au milieu d'une même feuille et quatre entre des feuilles différentes. La reliure actuelle les emboîte, avec 79v et 80r au centre. [Layfield et Davis, ` 50–54, tableaux 14 et 15](https://doi.org/10.4000/16k0a), publient deux séquences intéressantes. Voici les prédictions qui les distinguent, dans l'orientation qu'ils retiennent.
+Chaque feuille pliée donne quatre pages. Pour cinq feuilles pliées et mises bout à bout, cinq ouvertures se trouvent au milieu d'une même feuille et quatre entre des feuilles différentes. La reliure actuelle les emboîte, avec 79v et 80r au centre. [Layfield et Davis, paragraphes 50–54, tableaux 14 et 15](https://doi.org/10.4000/16k0a), publient deux séquences intéressantes. Voici les prédictions qui les distinguent, dans l'orientation qu'ils retiennent.
 
 | Ordre | Premier feuillet de chaque feuille | Les quatre passages d'une feuille à l'autre |
 |---|---|---|
