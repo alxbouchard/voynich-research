@@ -35,3 +35,7 @@ bash check.sh | tee quality.txt
 ```
 
 The checks decode all 960 frames, report loudness and verify the MP4 atom order. `quality.json` and `quality.txt` describe your render. The [original checksums](delivered.sha256) refer to the delivered film and three source files. `bash build.sh frame 348` produces a full-resolution still. `bash build.sh sheet` produces a 12-frame proof. The AAC track has no spoken narration.
+
+## Repeat render
+
+A second build in an empty directory matched all nine source checksums, the compiled program and the AAC stream. The two compressed movies differed in size by 1,619 bytes. Of 960 decoded frames, 794 matched byte for byte, six differed during the opening and 160 from the transition to the end card onward. FFmpeg's SSIM comparison averaged 0.999347, with a minimum of 0.993378. The measurement displays and all dot counts matched exactly. The MP4 checksum identifies the delivered copy. The build does not guarantee identical encoded video bytes.
