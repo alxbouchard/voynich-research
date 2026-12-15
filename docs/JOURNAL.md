@@ -207,3 +207,7 @@ Contrôles de [dictée](../research/2026-12-15-dictee-des-blancs/resultats/dicte
 ## 15 décembre 2026 UTC · Étude 151
 
 [Six taches brunes](../research/2026-12-15-empreintes-en-miroir/drops.csv) et une empreinte dans la même ouverture. Sur deux autres ouvertures, les trois [positions attendues](../research/2026-12-15-empreintes-en-miroir/REPERES.md) n’ont donné aucun succès. Les huit contacts entre bifeuillets du cahier 13 n’ont pas été classés.
+
+## 15 décembre 2026 UTC · Étude 152
+
+La [lecture des 32 photographies](../research/2026-12-15-entre-les-lignes/lecture.csv) a été fixée avant le rapprochement avec les prédictions. Le [contrôle](../research/2026-12-15-entre-les-lignes/resultats/controls.csv) échoue pour la sensibilité (663/1 000). Aucun contraste de direction annoncé sur le livre.

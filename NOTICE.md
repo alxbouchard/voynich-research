@@ -95,3 +95,5 @@ L’[étude 145](research/2026-12-15-lettres-abregees/METHODS.md) crédite Micha
 [Étude 150](research/2026-12-15-les-deux-moities/METHODS.md). Les liens renvoient à la Beinecke Rare Book and Manuscript Library, Yale University, MS 408, et aux vues de Jason Davies. Extrait filtré des relevés de [Ryan Allen et collaborateurs](https://ryanallen.com/voynich/glyph-map.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Lectures Zandbergen–Landini et Takahashi conservées avec leurs variantes.
 
 [Étude 151](research/2026-12-15-empreintes-en-miroir/METHODS.md). Liens vers les détails et mesures des photographies du MS 408 de la Beinecke Rare Book and Manuscript Library, Yale University. Observations antérieures de Jorge Stolfi citées dans le dossier.
+
+[Étude 152](research/2026-12-15-entre-les-lignes/METHODS.md). Coordonnées et intervalles dérivés de [Ryan Allen, Voynich glyph map](https://ryanallen.com/voynich/glyph-map.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Liens vers le MS 408 de la Beinecke Rare Book and Manuscript Library, Yale University. Transcriptions Zandbergen–Landini et Takahashi.

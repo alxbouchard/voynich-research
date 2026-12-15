@@ -215,3 +215,7 @@ Les poids reportés dans le [tableau](../research/2026-12-15-poudres-et-mesures/
 ## Étude 151 du 15 décembre 2026
 
 [Jorge Stolfi, observation publiée en 2025](https://www.voynich.ninja/showthread.php?mode=threaded&pid=71368&tid=4955) · [111 clichés de Yale](../research/2026-12-15-empreintes-en-miroir/resultats/sources.csv) · [Procédure et seuils](../research/2026-12-15-empreintes-en-miroir/METHODS.md).
+
+## Étude 152 du 15 décembre 2026
+
+[René Zandbergen, description du 78v](https://www.voynich.nu/q13/index.html#f78v) · [Scans](../research/2026-12-15-entre-les-lignes/resultats/pages.csv) · [Éditions et carte](../research/2026-12-15-entre-les-lignes/METHODS.md).
