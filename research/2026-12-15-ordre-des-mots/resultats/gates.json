@@ -1,0 +1,60 @@
+{
+  "allowed": true,
+  "discrimination": true,
+  "modes": {
+    "equal": {
+      "better": 0.81828252,
+      "coverage": 0.99107337,
+      "decided": 295658,
+      "lost": 7,
+      "precision": 1.0,
+      "sensitivity": 7,
+      "stable_right": 295658,
+      "success": 7,
+      "total": 298321
+    },
+    "late": {
+      "better": 0.74306541,
+      "coverage": 0.99380198,
+      "decided": 296472,
+      "lost": 7,
+      "precision": 1.0,
+      "sensitivity": 7,
+      "stable_right": 296472,
+      "success": 7,
+      "total": 298321
+    },
+    "once": {
+      "better": 0.53433317,
+      "coverage": 0.99670824,
+      "decided": 297339,
+      "lost": 7,
+      "precision": 1.0,
+      "sensitivity": 7,
+      "stable_right": 297339,
+      "success": 7,
+      "total": 298321
+    },
+    "unequal": {
+      "better": 0.78433065,
+      "coverage": 0.98781514,
+      "decided": 294686,
+      "lost": 7,
+      "precision": 1.0,
+      "sensitivity": 7,
+      "stable_right": 294686,
+      "success": 7,
+      "total": 298321
+    }
+  },
+  "negative_accepts": {
+    "change": 0,
+    "copy": 0,
+    "frequency": 0,
+    "jrb": 0,
+    "latin": 0,
+    "shuffled": 0
+  },
+  "recovery": true,
+  "stability": true
+}
