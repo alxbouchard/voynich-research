@@ -2,6 +2,8 @@
 
 Les rapports distinguent les lectures des signes, les ressemblances visuelles et les essais où une règle devait prédire un élément tenu à l’écart. Aucun passage du manuscrit ne dispose encore d’une traduction vérifiée. Les identifiants en caractères latins, tels que `okol`, désignent la forme des signes dans une translittération.
 
+[Étude 147 · Que remplace la grande lettre ?](research/2026-12-15-contrepartie/RAPPORT.md) · [Quatorze détails de Yale](research/2026-12-15-contrepartie/PHOTOS.md) · [Identification sur témoins](research/2026-12-15-contrepartie/resultats/choice.csv)
+
 [Étude 146 · Là où la ligne du dessus s’arrête](research/2026-12-15-blanc-au-dessus/RAPPORT.md) · [Graphique](research/2026-12-15-blanc-au-dessus/resultats/blanc.svg) · [Quatre lignes et treize mesures fragiles](research/2026-12-15-blanc-au-dessus/PHOTOS.md)
 
 [Étude 145 · Deux signes abrégés ?](research/2026-12-15-lettres-abregees/RAPPORT.md) · [Seize détails de Yale](research/2026-12-15-lettres-abregees/PHOTOS.md) · [Le contrôle latin](research/2026-12-15-lettres-abregees/resultats/latin_summary.csv)
@@ -81,10 +83,11 @@ Les rapports distinguent les lectures des signes, les ressemblances visuelles et
 
 ## Études thématiques
 
-**Note sur les dates.** Les soixante-trois études en tête ont été conduites du 12 au 15 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
+**Note sur les dates.** Les soixante-quatre études en tête ont été conduites du 12 au 15 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
 
 | Étude | Observation ou état |
 |---|---|
+| [147 · Que remplace la grande lettre ?](research/2026-12-15-contrepartie/RAPPORT.md) | Le test reconnaît 463 substitutions sur 1 000 simulations et propose 42 réponses sur 1 000 quand aucune ne convient. Aucune règle choisie. Les deux transcriptions s’accordent sur les dix groupes rares inspectés. |
 | [146 · Le blanc au-dessus](research/2026-12-15-blanc-au-dessus/RAPPORT.md) | Parmi quatre formes hautes, `p f` passent de 71/519 sous la ligne à 114/369 après sa fin. À signe et ligne identiques, la traverse monte dans 61/72 comparaisons pour `k` et 27/38 pour `t`. |
 | [145 · Retrouver la marque cachée](research/2026-12-15-lettres-abregees/RAPPORT.md) | Six annonces correctes et sept abstentions sur treize formes latines nouvelles. Effectif insuffisant. Sur dix lignes ordinaires signalées par l’une ou l’autre édition, une seule donne la même suite littérale `pe` ou `fe` dans les deux. |
 | [144 · Lignes 13 à 18 de f115r](research/2026-12-15-main-et-encre/RAPPORT.md) | À chaque emplacement imposé, 42 assemblages sur 62 sont reconnus. Il en fallait 44. La main reste indéterminée. Les lignes 13 à 18 ont un contraste plus proche du début dans les neuf classes. |

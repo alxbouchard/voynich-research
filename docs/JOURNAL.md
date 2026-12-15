@@ -187,3 +187,7 @@ Contrôles de [dictée](../research/2026-12-15-dictee-des-blancs/resultats/dicte
 ## 15 décembre 2026 UTC · Étude 146
 
 [La ligne du dessus](../research/2026-12-15-blanc-au-dessus/RAPPORT.md). Le [plan](../research/2026-12-15-blanc-au-dessus/PROTOCOLE.md) fixait deux mesures. Les deux passent les contrôles. Un [diagnostic ultérieur](../research/2026-12-15-blanc-au-dessus/APRES.md) mesure la traverse directement sur les photos sans recourir aux hauteurs des grandes lettres de la carte. Des boîtes fragiles restent dans le résultat principal.
+
+## 15 décembre 2026 UTC · Étude 147
+
+[Plan](../research/2026-12-15-contrepartie/PROTOCOLE.md) et [témoins](../research/2026-12-15-contrepartie/resultats/joint.csv). Le résultat insuffisant sur une substitution pure et les faux choix excluent l’application aux lectures du livre. Un [dossier séparé](../research/2026-12-15-contrepartie/PHOTOS.md) donne les dix exemples de la forme rare et quatre comparaisons, avec les incertitudes graphiques.

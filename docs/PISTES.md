@@ -2,7 +2,9 @@
 
 ## État au 15 décembre 2026
 
-Les 51 phases et 146 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 147 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 147.** La [recherche de compensation](../research/2026-12-15-contrepartie/RAPPORT.md) manque la substitution imposée dans plus de la moitié des essais. Une répétition imposée par la fabrication matérielle du livre, par exemple une réclame, donnerait deux écritures d’un même passage choisies sans leur ressemblance.
 
 **Après l’étude 146.** La [limite variable du paragraphe précédent](../research/2026-12-15-blanc-au-dessus/RAPPORT.md) prédit le choix des formes. Une substitution facultative entre deux graphies devrait aussi laisser une perte précise dans la graphie qu’elle remplace. Il faudrait vérifier que l’espace permet d’identifier la bonne contrepartie parmi des concurrents sur des témoins connus.
 

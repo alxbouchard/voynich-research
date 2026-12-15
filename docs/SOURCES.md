@@ -195,3 +195,7 @@ Les poids reportés dans le [tableau](../research/2026-12-15-poudres-et-mesures/
 ## Étude 146 du 15 décembre 2026
 
 [Sources et accès](../research/2026-12-15-blanc-au-dessus/METHODS.md) · [Yale MS 408, 21 pages](../research/2026-12-15-blanc-au-dessus/resultats/pages.csv) · [Carte de Ryan Allen](https://ryanallen.com/voynich/glyph-map.html) · [Discussion Pelling et Hungerink](https://ciphermysteries.com/2020/08/29/the-mystery-of-the-single-leg-gallows) · [Davis, section 5.1](https://ceur-ws.org/Vol-3313/keynote2.pdf#page=7).
+
+## Étude 147 du 15 décembre 2026
+
+[Sources et accès](../research/2026-12-15-contrepartie/METHODS.md) · [Photographies de Yale](../research/2026-12-15-contrepartie/resultats/photographs.csv) · [Carte de Ryan Allen](https://ryanallen.com/voynich/glyph-map.html) · [Davis, section 5.1](https://ceur-ws.org/Vol-3313/keynote2.pdf#page=7) · [Pelling sur la suite ech](https://ciphermysteries.com/2026/12/02/the-voynich-manuscript-and-avoiding-eva-ech).
