@@ -150,3 +150,15 @@ Depuis la racine, `python3 -B research/2026-12-15-signes-au-choix/verify128.py` 
 ## Étude 129 du 15 décembre 2026
 
 Depuis la racine, `python3 -B research/2026-12-15-formule-des-simples/verify129.py` vérifie les [résultats](../research/2026-12-15-formule-des-simples/RESULTATS.csv). [Reproduction](../research/2026-12-15-formule-des-simples/METHODS.md). Python standard et deux sources de texte externes. Les 17 fichiers ont été régénérés à l’octet près, y compris avec un second téléchargement du *Tacuinum*.
+
+## Étude 130 du 15 décembre 2026
+
+Depuis la racine, `python3 -B research/2026-12-15-lecture-orak/verify130.py` vérifie les [résultats](../research/2026-12-15-lecture-orak/RESULTATS.csv). [Reproduction](../research/2026-12-15-lecture-orak/METHODS.md). Préciser les répertoires des scans de Yale et des quatre PDF historiques. L’extraction et les cinq contrôles sur données réelles s’ajoutent à six tests de construction. Les onze sorties ont été régénérées à l’identique.
+
+## Étude 131 du 15 décembre 2026
+
+Depuis la racine, `python3 -B research/2026-12-15-encre-seule/verify131.py` vérifie les [résultats](../research/2026-12-15-encre-seule/RESULTATS.csv). [Reproduction](../research/2026-12-15-encre-seule/METHODS.md). Le transfert à partir des 180 JPEG, pilote compris, exige NumPy et OpenCV. Les témoins utilisent les trajectoires Omniglot. Une seconde exécution séparée retrouve les prédictions à l’octet près.
+
+## Étude 132 du 15 décembre 2026
+
+Depuis la racine, `python3 -B research/2026-12-15-racines-et-table/verify132.py` vérifie les [résultats](../research/2026-12-15-racines-et-table/RESULTATS.csv). [Reproduction](../research/2026-12-15-racines-et-table/METHODS.md). Une révision externe de *Voynich Lossy Generator* et NumPy sont nécessaires. Le rejeu dans une copie propre régénère les 23 fichiers à l’identique. La préparation facultative des planches dépend des scans de Yale et de libjpeg.

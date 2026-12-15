@@ -127,3 +127,15 @@ Les fichiers source volumineux restent dans les dossiers et archives de ressourc
 ## Étude 129 du 15 décembre 2026
 
 [*Tacuinum sanitatis*](https://medimanus.chs.harvard.edu/app/en/pharmantica/tacuinum_sanitatis), [Dorveaux chez Wellcome](https://wellcomecollection.org/works/qbfergkx), [Satyrion de l’imprimé latin](https://archive.org/download/BIUSante_pharma_res011020/page/n439_w1000.jpg), [*Macer*](../research/2026-11-18-opcheor-paralleles/latin/SOURCE.md), IT et ZL. [Sources, fenêtres et empreintes](../research/2026-12-15-formule-des-simples/METHODS.md).
+
+## Étude 130 du 15 décembre 2026
+
+[Lectures ATA et dossier des trois lieux](../research/2026-12-15-lecture-orak/RAPPORT.md), [éditions d’Okun, Tosun et Şimşek](../research/2026-12-15-lecture-orak/README130.md), [Özcan 2023](https://doi.org/10.32925/tday.2023.99), scans de Yale MS 408, carte de Ryan Allen, IT et ZL.
+
+## Étude 131 du 15 décembre 2026
+
+[Registre des photographies](../research/2026-12-15-encre-seule/inventory.csv), [source Allen](../research/2026-12-12-unites-de-lecture/references/allen-2026-11-22/README.md), [Omniglot](https://github.com/brendenlake/omniglot/tree/057f034baf2ecb8530bc5710e5a23584d2a519cc), [détails et observations antérieures](../research/2026-12-15-encre-seule/RAPPORT.md).
+
+## Étude 132 du 15 décembre 2026
+
+[Showerhead, dépôt figé](https://github.com/dapmeupfam/voynich-lossy-generator/tree/b07cd8d53b0ff0d60c830cd00723dfcbdd48620b), [versions et opérations réalisées](../research/2026-12-15-racines-et-table/METHODS.md), [scans de Yale](../research/2026-12-15-encre-seule/inventory.csv), [correction des probabilités simulées](https://doi.org/10.2202/1544-6115.1585).

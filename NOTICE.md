@@ -51,3 +51,9 @@ L’[étude 127](research/2026-12-15-ordre-des-mots/METHODS.md) est un calcul di
 L’[étude 128](research/2026-12-15-signes-au-choix/METHODS.md) reprend les transcriptions et sources des études 124 à 127. Le détail de la première ligne de f108v est servi directement par la Beinecke Library, Yale University, MS 408, vue 1006265. Les calculs de compatibilité des variantes ont été écrits pour ce dépôt.
 
 L’[étude 129](research/2026-12-15-formule-des-simples/METHODS.md) cite la transcription MediManus du *Tacuinum sanitatis*, BnF latin 9333, et l’édition de Dorveaux numérisée par Wellcome Collection. Le dépôt fournit les positions, le relevé des rubriques et des décomptes dérivés. Le détail de f38v est servi par Yale, Beinecke MS 408, vue 1006149.
+
+L’[étude 130](research/2026-12-15-lecture-orak/METHODS.md) cite les lectures ATA, trois thèses et un poème édité par Betül Özcan. Coordonnées dérivées de Ryan Allen, *Voynich glyph map*, ryanallen.com/voynich, CC BY 4.0. Les scans de la Beinecke Library de Yale et les PDF d’origine sont consultés séparément.
+
+L’[étude 131](research/2026-12-15-encre-seule/METHODS.md) compare nos rectangles aux boîtes issues de Ryan Allen, *Voynich glyph map*, ryanallen.com/voynich, CC BY 4.0, et à deux transcriptions. Scans de Yale, Beinecke MS 408. Les témoins dérivent de tracés Omniglot, copyright 2015 Brenden Lake, licence MIT, chargés séparément.
+
+L’[étude 132](research/2026-12-15-racines-et-table/METHODS.md) étudie le [générateur de Showerhead](https://github.com/dapmeupfam/voynich-lossy-generator/tree/b07cd8d53b0ff0d60c830cd00723dfcbdd48620b) selon son usage académique. Charger séparément ses scripts et annotations. Nos lectures et décomptes sont dérivés de la Beinecke Library, Yale MS 408, et de la carte de Ryan Allen, *Voynich glyph map*, ryanallen.com/voynich, CC BY 4.0, adaptée pour masquer les mots.

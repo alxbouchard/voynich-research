@@ -2,7 +2,13 @@
 
 ## État au 15 décembre 2026
 
-Les 51 phases et 129 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 132 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 132.** [Les 16 formes à construction unique](../research/2026-12-15-racines-et-table/resultats/middle_paths.csv) imposent d’expliquer pourquoi `ee` et `dy` vont moins souvent ensemble que prévu à page et début fixés. L’explication doit intégrer la place disponible, la longueur et les habitudes de la main avant toute hypothèse de valeur.
+
+**Après l’étude 131.** [Le repérage sans EVA](../research/2026-12-15-encre-seule/RAPPORT.md) demande un véritable contrôle de l’absence de doublon et une annotation indépendante des limites. Les désaccords de la carte n’autorisent pas à inventer des variantes.
+
+**Après l’étude 130.** [L’exemple de juillet](../research/2026-12-15-lecture-orak/RAPPORT.md) demande une règle qui traite les fins de ligne et prédit ailleurs la lecture des signes ambigus. Une rime interne et un dernier mot ne constituent pas une clé.
 
 **Après l’étude 129.** [Les débuts de notices](../research/2026-12-15-formule-des-simples/RAPPORT.md) bornent une convention de quatre mots stables. Une lecture qui suppose des flexions doit fournir une règle de regroupement vérifiable indépendamment avant d’interpréter ces mots.
 

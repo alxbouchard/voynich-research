@@ -2,6 +2,12 @@
 
 Les rapports distinguent les lectures des signes, les ressemblances visuelles et les essais où une règle devait prédire un élément tenu à l’écart. Aucun passage du manuscrit ne dispose encore d’une traduction vérifiée. Les identifiants en caractères latins, tels que `okol`, désignent la forme des signes dans une translittération.
 
+[Étude 132 · Audit du générateur à 879 rangées](research/2026-12-15-racines-et-table/RAPPORT.md) · [Les 97 familles corrigées](research/2026-12-15-racines-et-table/resultats/summary_series.csv) · [Les dessins et les désaccords](research/2026-12-15-racines-et-table/resultats/pages.csv) · [La fin masquée](research/2026-12-15-racines-et-table/resultats/held.csv)
+
+[Étude 131 · Retrouver une répétition sans alphabet](research/2026-12-15-encre-seule/RAPPORT.md) · [179 vues d’épreuve et le pilote](research/2026-12-15-encre-seule/resultats/cases.csv) · [Rectangles et transcriptions](research/2026-12-15-encre-seule/resultats/alignment.csv)
+
+[Étude 130 · Le nom proposé pour juillet à l’épreuve des lignes](research/2026-12-15-lecture-orak/RAPPORT.md) · [Les trois signes](research/2026-12-15-lecture-orak/resultats/calls.csv) · [4 547 lignes de prose historique](research/2026-12-15-lecture-orak/resultats/endpoints.csv)
+
 [Étude 129 · Deux qualités au début d’une notice de plante ?](research/2026-12-15-formule-des-simples/RAPPORT.md) · [Les quatre graphies et la limite de 20 faces](research/2026-12-15-formule-des-simples/resultats/audit.json) · [Les témoins médiévaux](research/2026-12-15-formule-des-simples/resultats/historical.csv)
 
 [Étude 128 · Deux signes pour la même lettre ?](research/2026-12-15-signes-au-choix/RAPPORT.md) · [Les 4 682 paires](research/2026-12-15-signes-au-choix/resultats/pairs.csv) · [Un exemple sur 43 faces](research/2026-12-15-signes-au-choix/resultats/contrast.csv)
@@ -47,10 +53,13 @@ Les rapports distinguent les lectures des signes, les ressemblances visuelles et
 
 ## Études thématiques
 
-**Note sur les dates.** Les quarante-six études en tête ont été conduites du 12 au 15 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
+**Note sur les dates.** Les quarante-neuf études en tête ont été conduites du 12 au 15 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
 
 | Étude | Observation ou état |
 |---|---|
+| [132 · Une table de signes et les racines](research/2026-12-15-racines-et-table/RAPPORT.md) | Le début aide à prévoir la fin. Le générateur couvre 29 420/37 886 occurrences et échoue sur le milieu. Sur les 97 familles en e, 72 résultats nominaux deviennent 30 à tirages identiques puis 12 sous contrôle de section, main et variété. |
+| [131 · Une paire sans EVA](research/2026-12-15-encre-seule/RAPPORT.md) | 24 des 179 premières propositions sont confirmées dans les deux éditions, contre trois avec les seules dimensions et l’aire. La règle propose aussi une paire sur les vingt témoins sans doublon. |
+| [130 · Le mois et le bord de ligne](research/2026-12-15-lecture-orak/RAPPORT.md) | À lecture constante de la finale, il faudrait au minimum 207 fins en ak ou ek sur 2 343 lignes concordantes. Le témoin médical en a 104 sur 3 840. Contrôle de la roue incomplet. |
 | [129 · La formule des simples](research/2026-12-15-formule-des-simples/RAPPORT.md) | La formule latine des qualités se retrouve dans 46 des 87 notices suivantes. En IT, même le meilleur choix de quatre mots stables sans ordre plafonne à 20/95, contre 48 nécessaires. |
 | [128 · Deux signes pour une lettre](research/2026-12-15-signes-au-choix/RAPPORT.md) | Avec au plus deux signes équiprobables par valeur, les 34 signes de Reddy B exigent au moins 26 valeurs. Avec préférence libre par face et tirages indépendants, les représentants secondaires occupent au plus 1,72 % des positions. |
 | [127 · Retrouver des lettres dans le désordre](research/2026-12-15-ordre-des-mots/RAPPORT.md) | Sur sept livres, 235 correspondances retrouvées sur 238. Sur 23 autres pages du Voynich après ajustement sur 20, le programme échoue aux trois critères. |

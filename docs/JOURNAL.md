@@ -119,3 +119,15 @@ Le programme de 2016 a été exécuté d’abord avec SeedLing puis avec une arc
 ## 15 décembre 2026 UTC · Étude 129
 
 [Formules médicales](../research/2026-12-15-formule-des-simples/RAPPORT.md). Le cas du jaune et du blanc d’œuf donne 47 occurrences sur 46 notices. Le [recomptage indépendant](../research/2026-12-15-formule-des-simples/audit129.py) vérifie 719 457 choix possibles au voisinage du maximum IT.
+
+## 15 décembre 2026 UTC · Étude 130
+
+[La roue f67r1](../research/2026-12-15-lecture-orak/RAPPORT.md). Deux lecteurs IA donnent 43 choix identiques sur 45. L’un réussit seulement 4/6 contrôles locaux. La [comparaison des finales](../research/2026-12-15-lecture-orak/resultats/conditional.csv) exclut les feuillets qui ont motivé la question.
+
+## 15 décembre 2026 UTC · Étude 131
+
+[La répétition sans alphabet](../research/2026-12-15-encre-seule/RAPPORT.md). Les paires [enregistrées avant vérification](../research/2026-12-15-encre-seule/resultats/predictions.jsonl) marquent où regarder. L’extension autour de f38v confond aussi `dain` et `daiin`.
+
+## 15 décembre 2026 UTC · Étude 132
+
+[Audit du générateur](../research/2026-12-15-racines-et-table/RAPPORT.md). Reproduction des tableaux de la source, puis contraste sur les 80 ajouts, relectures masquées, exclusion de bifeuillets, décompte du support et correction de la sélection des pages. Sur 1 000 jeux sans liaison, le filtre donne 448 alertes et le comptage symétrique 26. [Contrôles](../research/2026-12-15-racines-et-table/resultats/series_power.csv).
