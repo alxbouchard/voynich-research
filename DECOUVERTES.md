@@ -4,6 +4,10 @@ Les rapports distinguent les lectures des signes, les ressemblances visuelles et
 
 [Bilan final des études 102 à 154](research/2026-12-15-le-compte-des-lignes/BILAN_FINAL.md) · [Findings in English](research/2026-12-15-le-compte-des-lignes/FINDINGS.md) · [Animation, code et texte](research/2026-12-15-le-compte-des-lignes/film/README.md)
 
+[Étude 157 · Les deux couronnes du Lion](research/2026-12-15-deux-couronnes/RAPPORT.md) · [Le livre et l’interprète](research/2026-12-15-deux-couronnes/LIVRE_ET_INTERPRETE.md) · [Conditions de reprise](research/2026-12-15-deux-couronnes/DECISIONS.md)
+
+[Étude 156 · Les formes isolées des légendes](research/2026-12-15-formes-et-legendes/RAPPORT.md) · [Annexe E.3 de Project Voynich, vérification](research/2026-12-15-formes-et-legendes/METHODS.md)
+
 [Étude 155 · Peut-on remettre les lignes dans l’ordre ?](research/2026-12-15-fins-de-ligne/RAPPORT.md) · [Les tirages](research/2026-12-15-fins-de-ligne/resultats/ordre.svg) · [Vérification de la PR 7](research/2026-12-15-fins-de-ligne/METHODS.md)
 
 [Étude 154 · Le scribe comptait-il ses signes ?](research/2026-12-15-le-compte-des-lignes/RAPPORT.md) · [Les deux découpages](research/2026-12-15-le-compte-des-lignes/resultats/deux.svg) · [Les 32 autres paragraphes](research/2026-12-15-le-compte-des-lignes/resultats/other.csv)
@@ -101,10 +105,12 @@ Les rapports distinguent les lectures des signes, les ressemblances visuelles et
 
 ## Études thématiques
 
-**Note sur les dates.** Les soixante-douze études en tête ont été conduites du 12 au 15 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
+**Note sur les dates.** Les soixante-quatorze études en tête ont été conduites du 12 au 15 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
 
 | Étude | Observation ou état |
 |---|---|
+| [157 · Les deux couronnes](research/2026-12-15-deux-couronnes/RAPPORT.md) | Une paire à une modification près, `okaly` et `otaly`, sur 76 positions intérieures. En accordant toutes les lacunes, au plus 16 cas dans les deux éditions. Si tout désaccord suspend le jugement, le plafond monte à 44. |
+| [156 · Les formes isolées](research/2026-12-15-formes-et-legendes/RAPPORT.md) | Les 1 328 lignes du catalogue se retrouvent. À panneau et longueur identiques, le score par paire est de 55,42 % dans ZL et 57,96 % dans IT en comptant les égalités pour moitié. Aucun mot identifié. |
 | [155 · L’ordre des lignes](research/2026-12-15-fins-de-ligne/RAPPORT.md) | Les finales communes signalées par la PR 7 se retrouvent. En choisissant l’ordre de deux lignes intérieures, on compte 52 réussites pour 46 erreurs dans ZL, 59 pour 51 dans IT et plus de 70 % d’abstentions. |
 | [154 · Le compte des lignes](research/2026-12-15-le-compte-des-lignes/RAPPORT.md) | Sur 76r, quatre groupes de trois lignes ont 187 caractères EVA. Deux découpages sur 1 512 minimisent les écarts. L’effet dépend de la transcription et la règle régulière échoue ailleurs. |
 | [153 · Dix figures](research/2026-12-15-dix-figures/RAPPORT.md) | Sur 75v–76r, aucun des dix blocs ne reprend une ligne de légende comme mot au rang attendu. La même table signe par signe sans blancs en couvre au plus huit. |

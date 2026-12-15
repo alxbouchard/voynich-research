@@ -231,3 +231,9 @@ Les poids reportés dans le [tableau](../research/2026-12-15-poudres-et-mesures/
 ## Étude 155 du 15 décembre 2026
 
 [PR 7, marceloadryao](https://github.com/alxbouchard/voynich-research/pull/7) · [Version lue](https://github.com/marceloadryao/voynich-research/tree/5b9e144456b4824b73abcdbbaae1c030723c4e9e/research/2026-12-14-distributional-grammar-audit) · [Données et méthode](../research/2026-12-15-fins-de-ligne/METHODS.md).
+
+## Études 156 et 157 du 15 décembre 2026
+
+[Project Voynich, état étudié](https://github.com/MisterQokedy/project-voynich/tree/43e5e04d2db3498185b21b2667a50c82856d7b90) · [Comparaison E.3](https://github.com/MisterQokedy/project-voynich/blob/43e5e04d2db3498185b21b2667a50c82856d7b90/paper/src/appendix.md#L757-L767) · [Périmètre de la réplication](../research/2026-12-15-formes-et-legendes/METHODS.md) · [Géométrie des figures](../research/2026-12-14-degres-et-astres/resultats/01-tables/blocks.csv) · [Lectures](../research/2026-12-14-calendrier-syllabique/resultats/04-lectures/align.csv) · [Détail de f72v3, Yale](https://collections.library.yale.edu/iiif/2/1006204/1080,1260,960,1130/full/90/default.jpg).
+
+[Marci à Kircher, MS 408A, recto](https://collections.library.yale.edu/iiif/2/1170955/full/1500,/0/default.jpg) · [Catalogue de Yale, supplément A](https://pre1600ms.beinecke.library.yale.edu/docs/pre1600.ms408.HTM) · [Correspondance](https://www.voynich.nu/letters.html) · [Wiegers sur les livres de plomb](https://doi.org/10.1111/1467-9809.12908) · [Pièces et limites des rapprochements](../research/2026-12-15-deux-couronnes/LIVRE_ET_INTERPRETE.md).

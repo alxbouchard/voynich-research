@@ -2,6 +2,10 @@
 
 **Aucune traduction validée.** Ce tableau résume les rapports archivés. Il ne constitue pas une nouvelle réplication des expériences.
 
+**15 décembre 2026 · [Étude 157](../research/2026-12-15-deux-couronnes/RAPPORT.md).** Sur 76 positions intérieures du zodiaque, `okaly` et `otaly` donnent la seule proximité à une modification. Les rotations en donnent souvent autant. Même en créditant les lacunes, les deux éditions permettent au plus 16 reprises ainsi définies, en dessous des 26 requises. L’exigence d’un accord strict laisse 43 cas en suspens. La [lettre de Marci](../research/2026-12-15-deux-couronnes/LIVRE_ET_INTERPRETE.md) atteste une attente de lecture au XVIIᵉ siècle. Le projet initial des fabricants demeure inconnu.
+
+**15 décembre 2026 · [Étude 156](../research/2026-12-15-formes-et-legendes/RAPPORT.md).** Le catalogue externe des 1 328 formes uniques dites isolées se reproduit. Remplacer les quarante mots précédents par les suivants conserve le total ZL et modifie 108 statuts. Sans ordre et à longueur et panneau égaux, l’écart entre légendes et paragraphes persiste. Les paires à égalité restent majoritaires.
+
 **15 décembre 2026 · [Étude 155](../research/2026-12-15-fins-de-ligne/RAPPORT.md).** La mesure [Suf2 de la PR 7](https://github.com/alxbouchard/voynich-research/pull/7) se reproduit. L’excès marginal persiste après correction des limites de paragraphe. Quand on déplace des lignes entières à l’intérieur de chacun, 40,1 % des ordres simulés en ZL et 32,4 % en IT atteignent ou dépassent le score réel. Aucune règle fiable de placement.
 
 **15 décembre 2026 · [Étude 154](../research/2026-12-15-le-compte-des-lignes/RAPPORT.md).** Sur le 76r, deux découpages sur 1 512 minimisent l’écart entre les totaux des blocs de même taille en EVA. La régularité dépend de l’édition. Une règle forte de comptage par trois lignes échoue ailleurs. Le [bilan des études 102 à 154](../research/2026-12-15-le-compte-des-lignes/BILAN_FINAL.md) explique l’arrêt de la recherche. Les mesures des formes à l’[étude 146](../research/2026-12-15-blanc-au-dessus/RAPPORT.md) renseignent sur le geste du scribe. Aucun passage n’est déchiffré.
@@ -140,7 +144,7 @@ Le [bilan des deux premières études des 12 et 13 décembre](../research/2026-1
 | 50 | Moteur phonétique de Luo retrouvé et exécuté. | `ExtractModelV2` tourne sur CPU ; trois apprentissages courts sur mots artificiels. | Capacité d'exécution, pas reproduction de l'expérience publiée. |
 | 51 | Calibration du moteur de Luo sur langues connues. | Deux des cinq essais atteignent 3 000 étapes après relance à budget accru. | Critère à cinq essais indéterminé ; le Voynich n'entre pas dans l'essai. |
 
-Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 155 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
+Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 157 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
 
 Les pourcentages de contrôles ne décrivent jamais le pourcentage de Voynich décodé.
 

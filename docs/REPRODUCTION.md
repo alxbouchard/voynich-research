@@ -256,3 +256,12 @@ Depuis la racine, `python3 -B research/2026-12-15-le-compte-des-lignes/verify154
 ## Étude 155 du 15 décembre 2026
 
 Depuis la racine, `python3 -B research/2026-12-15-fins-de-ligne/verify155.py` vérifie les [résultats](../research/2026-12-15-fins-de-ligne/RESULTATS.csv). [Reproduction](../research/2026-12-15-fins-de-ligne/METHODS.md). Quatorze fichiers régénérés à l’identique dans une extraction distincte. [Audit des décisions](../research/2026-12-15-fins-de-ligne/audit155.py) en Python standard.
+
+## Études 156 et 157 du 15 décembre 2026
+
+Depuis la racine, `python3 -B tools/verify_156_157.py` vérifie hors ligne les quatre entrées et les [neuf fichiers de l’étude 156](../research/2026-12-15-formes-et-legendes/RESULTATS.csv) et [six de l’étude 157](../research/2026-12-15-deux-couronnes/RESULTATS.csv). Les arguments facultatifs `156` ou `157` limitent le contrôle à une étude. Les empreintes certifient la stabilité des fichiers.
+
+- [156, méthode et reproduction](../research/2026-12-15-formes-et-legendes/METHODS.md). Les calculs principaux utilisent la bibliothèque standard. NumPy 2.4.6 sert au contrôle des permutations de l’article. Le catalogue tiers est optionnel, son empreinte est exigée pour l’option `--catalogue`.
+- [157, méthode et reproduction](../research/2026-12-15-deux-couronnes/METHODS.md). Les exemples, les simulations et la confrontation se rejouent séparément en Python standard. Les deux tables de départ sont dans le dépôt.
+
+Sous CPython 3.14.6, une copie construite à partir de l’index Git, dépourvue des quinze sorties initiales, a produit les quinze fichiers à l’octet près. Le contrôle a également détecté l’altération volontaire d’une copie temporaire de `shifts.csv`. C’est une répétition technique sur les mêmes données.

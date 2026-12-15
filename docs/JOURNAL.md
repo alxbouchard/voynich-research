@@ -227,3 +227,13 @@ Le [motif remarqué sur 76r](../research/2026-12-15-le-compte-des-lignes/RAPPORT
 ## 15 décembre 2026 UTC · Étude 155
 
 [Test de placement](../research/2026-12-15-fins-de-ligne/PROTOCOLE.md) proposé à partir du diagnostic de marceloadryao, qui signe stolenangel. [Contrôles](../research/2026-12-15-fins-de-ligne/resultats/calibration.csv) avant mesure. Le [décompte initial](../research/2026-12-15-fins-de-ligne/resultats/replication.csv) est retrouvé. Une seconde implémentation vérifie 3 577 lignes des deux transcriptions et les décisions. [Bilan](../research/2026-12-15-fins-de-ligne/RAPPORT.md).
+
+## 15 décembre 2026 UTC · Vérification des phases 37 à 51
+
+[Correction documentaire et restauration des programmes](REPRODUCTION_37_51.md) après le signalement des 46 chemins absents en phases 37 à 50, auxquels s’ajoutent quatre en phase 51. Le [guide](../reproduction/README.md) distingue intégrité des entrées, reproduction complète ou partielle et absence de nouvel entraînement de phase 51.
+
+## 15 décembre 2026 UTC · Études 156 et 157
+
+- [156](../research/2026-12-15-formes-et-legendes/RAPPORT.md). Reproduction ciblée de l’annexe E.3 de Stark et Claude Opus 5.5. Les 1 328 lignes du catalogue concordent. [Correction du bloc de retrait du dépliant](../research/2026-12-15-formes-et-legendes/LECTURE.md) avant d’achever l’épreuve sans ordre. La différence de fréquence est mesurable, les égalités dominent.
+- [157](../research/2026-12-15-deux-couronnes/RAPPORT.md). Contrôles avant comparaison des deux couronnes, un seul voisin proche, aucun excès. Le plafond pour les deux lectures est distinct du plafond en cas de refus de tout désaccord. L’image du Lion a été consultée après le décompte.
+- [Lettre MS 408A et comparaisons historiques](../research/2026-12-15-deux-couronnes/LIVRE_ET_INTERPRETE.md). La conviction de Marci en 1665 porte sur la capacité de Kircher. L’intention des fabricants demeure hors d’atteinte. Les [trois questions de décision](../research/2026-12-15-deux-couronnes/DECISIONS.md) sont ajoutées après les deux calculs pour encadrer toute éventuelle reprise.
