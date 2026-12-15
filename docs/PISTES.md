@@ -2,7 +2,9 @@
 
 ## État au 15 décembre 2026
 
-Les 51 phases et 136 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 137 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 137.** [Une adresse pour un concept](../research/2026-12-15-concept-et-rangee/RAPPORT.md) atteint une limite de couverture. La table peut restituer le numéro d’une rangée tirée en simulation sans donner sa signification. Une dépendance entre deux colonnes ne suffit pas non plus à établir qu’une des cases servait de remplissage.
 
 **Après l’étude 136.** [Le test de la jonction](../research/2026-12-15-deux-lectures/RAPPORT.md) circonscrit les exceptions même à nombre de lectures illimité. Une telle table peut laisser plusieurs rangées candidates pour une même forme. Attribuer un concept à une rangée demanderait de vérifier sa reprise là où la même chose est désignée.
 

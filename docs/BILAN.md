@@ -2,6 +2,8 @@
 
 **Aucune traduction validée.** Ce tableau résume les rapports archivés. Il ne constitue pas une nouvelle réplication des expériences.
 
+**15 décembre 2026 · [Étude 137](../research/2026-12-15-concept-et-rangee/RAPPORT.md).** Une même rangée pourrait-elle désigner une plante en produisant des mots différents ? Pour les deux étiquettes compatibles, `okam` et `opchor`, aucune sortie de leur rangée dans les groupes lisibles des deux notices proposées. Les 17 autres ne sortent pas de la table en un tirage. Les noms, la réalité des espèces et les liens entre dessins restent incertains.
+
 **15 décembre 2026 · [Étude 136](../research/2026-12-15-deux-lectures/RAPPORT.md).** Le premier découpage assoupli vise 1 690 formes rares. Deux lectures du générateur de Showerhead en produisent 1 626 et offrent souvent plusieurs coupures. Les prévisions ne se transfèrent pas de façon convaincante aux espaces de l’autre édition. Le groupe `qekchdy`, trois fois repéré, suffit à contredire la table littérale, quel que soit le découpage.
 
 **15 décembre 2026 · [Étude 135](../research/2026-12-15-place-restante/RAPPORT.md).** Les fins de ligne et interruptions seules ne peuvent effacer l’écart constaté en 132 entre `ee` devant `y` et devant `dy`. Sur les 1 126 accords, 22 corrections finales ont un effet, contre un minimum de 47 corrections sans limite de position. La comparaison statistique devient incertaine si le scribe peut agir dès l’avant-dernière place.
@@ -102,7 +104,7 @@ Le [bilan des deux premières études des 12 et 13 décembre](../research/2026-1
 | 50 | Moteur phonétique de Luo retrouvé et exécuté. | `ExtractModelV2` tourne sur CPU ; trois apprentissages courts sur mots artificiels. | Capacité d'exécution, pas reproduction de l'expérience publiée. |
 | 51 | Calibration du moteur de Luo sur langues connues. | Deux des cinq essais atteignent 3 000 étapes après relance à budget accru. | Critère à cinq essais indéterminé ; le Voynich n'entre pas dans l'essai. |
 
-Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 136 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
+Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 137 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
 
 Les pourcentages de contrôles ne décrivent jamais le pourcentage de Voynich décodé.
 

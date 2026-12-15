@@ -147,3 +147,7 @@ Le programme de 2016 a été exécuté d’abord avec SeedLing puis avec une arc
 ## 15 décembre 2026 UTC · Étude 136
 
 [Deux lectures de la table](../research/2026-12-15-deux-lectures/RAPPORT.md). Contrôle, dépôt des prédictions IT, comparaison avec ZL, puis vérification des lignes sans espaces décidée après les premiers résultats. Cent lignes propres et cent lignes endommagées reconnues. [Photographies de Yale](../research/2026-12-15-deux-lectures/photos.csv).
+
+## 15 décembre 2026 UTC · Étude 137
+
+[Rangées et plantes](../research/2026-12-15-concept-et-rangee/RAPPORT.md). Contrôle exact du dictionnaire, calibration sur Macer recodé, puis rapprochements documentés. Vérification descriptive des 445 étiquettes après les résultats. Le chapeau de l’étude 136 précise désormais que la référence pour la séparation vient de l’autre édition.

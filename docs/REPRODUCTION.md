@@ -178,3 +178,7 @@ Depuis la racine, `python3 -B research/2026-12-15-place-restante/registry135.py`
 ## Étude 136 du 15 décembre 2026
 
 Depuis la racine, `python3 -B research/2026-12-15-deux-lectures/verify136.py` vérifie les [résultats](../research/2026-12-15-deux-lectures/RESULTATS.csv). [Reproduction](../research/2026-12-15-deux-lectures/METHODS.md). La copie de la source externe de l’étude 132 est requise avec NumPy, et trois relevés IVTFF pour l’exemple multialphabétique. La reproduction en copie propre retrouve 19 fichiers identiques.
+
+## Étude 137 du 15 décembre 2026
+
+Depuis la racine, `python3 -B research/2026-12-15-concept-et-rangee/verify137.py` vérifie les [résultats](../research/2026-12-15-concept-et-rangee/RESULTATS.csv). [Reproduction](../research/2026-12-15-concept-et-rangee/METHODS.md). La révision de Showerhead de l’étude 132 avec `analysis/row_clusters.json` est requise. Les 14 fichiers de résultats sont identiques après exécution en copie propre.
