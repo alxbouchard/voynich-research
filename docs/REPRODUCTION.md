@@ -138,3 +138,7 @@ Depuis la racine, `python3 -B research/2026-12-15-profils-de-repetition/verify12
 ## Étude 126 du 15 décembre 2026
 
 Depuis la racine, `python3 -B research/2026-12-15-la-lettre-double/verify126.py` vérifie les [14 fichiers de résultats](../research/2026-12-15-la-lettre-double/RESULTATS.csv). Les [quatre commandes](../research/2026-12-15-la-lettre-double/METHODS.md) les ont reproduits à l’octet près dans une autre copie.
+
+## Étude 127 du 15 décembre 2026
+
+Depuis la racine, `python3 -B research/2026-12-15-ordre-des-mots/verify127.py` vérifie les [23 fichiers de résultats](../research/2026-12-15-ordre-des-mots/RESULTATS.csv). La [procédure](../research/2026-12-15-ordre-des-mots/METHODS.md) inclut le solveur C++17, les quatre conditions sur neuf textes, la suite et le décompte indépendant. Les sorties ont été reproduites à l’octet près dans une autre copie.

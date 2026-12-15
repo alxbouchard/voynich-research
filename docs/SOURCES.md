@@ -115,3 +115,7 @@ Les fichiers source volumineux restent dans les dossiers et archives de ressourc
 ## Étude 126 du 15 décembre 2026
 
 [Neuf éditions supplémentaires de Sefaria](../research/2026-12-15-la-lettre-double/resultats/sources.csv), [transcriptions de Reddy et Knight](../research/2026-12-15-lettres-repetees/resultats/author_sources.csv), [table de Claston](https://www.voynich.nu/img/extra/v101a.jpg), [scans de Yale et références IVTFF](../research/2026-12-15-la-lettre-double/RAPPORT.md).
+
+## Étude 127 du 15 décembre 2026
+
+[Dix éditions de Sefaria](../research/2026-12-15-ordre-des-mots/editions.csv) dont neuf retenues, [quatorze références filtrées](../research/2026-12-15-ordre-des-mots/resultats/reference.csv), [transcription de Reddy et Knight](../research/2026-12-15-lettres-repetees/resultats/author_sources.csv). La [méthode](../research/2026-12-15-ordre-des-mots/METHODS.md) précise les différences avec la recherche de clé de 2016.

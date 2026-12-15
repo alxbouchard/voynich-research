@@ -107,3 +107,7 @@ Le programme de 2016 a été exécuté d’abord avec SeedLing puis avec une arc
 ## 15 décembre 2026 UTC · Étude 126
 
 [Le plafond de répétition](../research/2026-12-15-la-lettre-double/PORTEE.md) échoue avant application au manuscrit. L’inégalité exacte est vérifiée pour les 408 textes chiffrés de contrôle. La [lecture de f81v et f108v](../research/2026-12-15-la-lettre-double/RAPPORT.md) conduit à un diagnostic supplémentaire sur les unités graphiques.
+
+## 15 décembre 2026 UTC · Étude 127
+
+[Épreuve de lecture](../research/2026-12-15-ordre-des-mots/RAPPORT.md) sur sept livres après deux pilotes. Le solveur retrouve les lettres de 23 147 occurrences inédites sur 23 571, avant remise en ordre interne. Sur le Voynich il ne valide aucune clé. La [seconde vérification](../research/2026-12-15-ordre-des-mots/audit127.py) contrôle le vrai mélange sur les sept clés et recalcule le décompte des paires.
