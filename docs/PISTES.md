@@ -2,7 +2,9 @@
 
 ## État au 15 décembre 2026
 
-Les 51 phases et 128 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 129 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 129.** [Les débuts de notices](../research/2026-12-15-formule-des-simples/RAPPORT.md) bornent une convention de quatre mots stables. Une lecture qui suppose des flexions doit fournir une règle de regroupement vérifiable indépendamment avant d’interpréter ces mots.
 
 **Après l’étude 128.** [Les choix indépendants de graphies](../research/2026-12-15-signes-au-choix/RAPPORT.md) limitent fortement les signes secondaires dans les lectures étudiées. Un choix dicté par la valeur voisine, la position ou une convention d’abréviation échappe à cette preuve. Le regroupement des traits doit être justifié indépendamment.
 

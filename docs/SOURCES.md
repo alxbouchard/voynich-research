@@ -123,3 +123,7 @@ Les fichiers source volumineux restent dans les dossiers et archives de ressourc
 ## Étude 128 du 15 décembre 2026
 
 [Exemple de f108v à Yale](https://collections.library.yale.edu/iiif/2/1006265/535,123,1966,326/full/0/default.jpg), [quatre fichiers Reddy et Knight](../research/2026-12-15-lettres-repetees/resultats/author_sources.csv), IT et ZL. [Les dix lectures et les témoins chiffrés](../research/2026-12-15-signes-au-choix/METHODS.md) détaillent les recouvrements et la provenance des textes.
+
+## Étude 129 du 15 décembre 2026
+
+[*Tacuinum sanitatis*](https://medimanus.chs.harvard.edu/app/en/pharmantica/tacuinum_sanitatis), [Dorveaux chez Wellcome](https://wellcomecollection.org/works/qbfergkx), [Satyrion de l’imprimé latin](https://archive.org/download/BIUSante_pharma_res011020/page/n439_w1000.jpg), [*Macer*](../research/2026-11-18-opcheor-paralleles/latin/SOURCE.md), IT et ZL. [Sources, fenêtres et empreintes](../research/2026-12-15-formule-des-simples/METHODS.md).

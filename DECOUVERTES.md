@@ -2,6 +2,8 @@
 
 Les rapports distinguent les lectures des signes, les ressemblances visuelles et les essais où une règle devait prédire un élément tenu à l’écart. Aucun passage du manuscrit ne dispose encore d’une traduction vérifiée. Les identifiants en caractères latins, tels que `okol`, désignent la forme des signes dans une translittération.
 
+[Étude 129 · Deux qualités au début d’une notice de plante ?](research/2026-12-15-formule-des-simples/RAPPORT.md) · [Les quatre graphies et la limite de 20 faces](research/2026-12-15-formule-des-simples/resultats/audit.json) · [Les témoins médiévaux](research/2026-12-15-formule-des-simples/resultats/historical.csv)
+
 [Étude 128 · Deux signes pour la même lettre ?](research/2026-12-15-signes-au-choix/RAPPORT.md) · [Les 4 682 paires](research/2026-12-15-signes-au-choix/resultats/pairs.csv) · [Un exemple sur 43 faces](research/2026-12-15-signes-au-choix/resultats/contrast.csv)
 
 [Étude 127 · Retrouver la clé sans l’ordre des mots](research/2026-12-15-ordre-des-mots/RAPPORT.md) · [Les sept livres](research/2026-12-15-ordre-des-mots/resultats/held_books.csv) · [Les 1 064 choix du Voynich](research/2026-12-15-ordre-des-mots/resultats/pairs.csv)
@@ -45,10 +47,11 @@ Les rapports distinguent les lectures des signes, les ressemblances visuelles et
 
 ## Études thématiques
 
-**Note sur les dates.** Les quarante-cinq études en tête ont été conduites du 12 au 15 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
+**Note sur les dates.** Les quarante-six études en tête ont été conduites du 12 au 15 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
 
 | Étude | Observation ou état |
 |---|---|
+| [129 · La formule des simples](research/2026-12-15-formule-des-simples/RAPPORT.md) | La formule latine des qualités se retrouve dans 46 des 87 notices suivantes. En IT, même le meilleur choix de quatre mots stables sans ordre plafonne à 20/95, contre 48 nécessaires. |
 | [128 · Deux signes pour une lettre](research/2026-12-15-signes-au-choix/RAPPORT.md) | Avec au plus deux signes équiprobables par valeur, les 34 signes de Reddy B exigent au moins 26 valeurs. Avec préférence libre par face et tirages indépendants, les représentants secondaires occupent au plus 1,72 % des positions. |
 | [127 · Retrouver des lettres dans le désordre](research/2026-12-15-ordre-des-mots/RAPPORT.md) | Sur sept livres, 235 correspondances retrouvées sur 238. Sur 23 autres pages du Voynich après ajustement sur 20, le programme échoue aux trois critères. |
 | [126 · La lettre double](research/2026-12-15-la-lettre-double/RAPPORT.md) | Une lettre fixe devrait se répéter dans au moins 3 095 groupes précis sur 17 597. Avec des courbes groupées, la contrainte change. Le plafond d’hébreu rejette six passages authentiques sur 102. |

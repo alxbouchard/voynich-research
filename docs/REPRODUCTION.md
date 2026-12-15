@@ -146,3 +146,7 @@ Depuis la racine, `python3 -B research/2026-12-15-ordre-des-mots/verify127.py` v
 ## Étude 128 du 15 décembre 2026
 
 Depuis la racine, `python3 -B research/2026-12-15-signes-au-choix/verify128.py` vérifie les [huit fichiers](../research/2026-12-15-signes-au-choix/RESULTATS.csv). [Reproduction](../research/2026-12-15-signes-au-choix/METHODS.md) avec Python et NumPy à partir des lectures et livres déjà référencés. Seconde exécution identique à l’octet près.
+
+## Étude 129 du 15 décembre 2026
+
+Depuis la racine, `python3 -B research/2026-12-15-formule-des-simples/verify129.py` vérifie les [résultats](../research/2026-12-15-formule-des-simples/RESULTATS.csv). [Reproduction](../research/2026-12-15-formule-des-simples/METHODS.md). Python standard et deux sources de texte externes. Les 17 fichiers ont été régénérés à l’octet près, y compris avec un second téléchargement du *Tacuinum*.

@@ -115,3 +115,7 @@ Le programme de 2016 a été exécuté d’abord avec SeedLing puis avec une arc
 ## 15 décembre 2026 UTC · Étude 128
 
 [Contraintes sur toutes les tables de variantes](../research/2026-12-15-signes-au-choix/RAPPORT.md). Aucune fausse séparation sur 430 paires présentes dans les 36 tables conformes. Pour les mots triés après le choix, l’usage indu des positions aurait écarté 127 des 143 paires. Le [second décompte](../research/2026-12-15-signes-au-choix/audit128.py) vérifie aussi les certificats des graphes.
+
+## 15 décembre 2026 UTC · Étude 129
+
+[Formules médicales](../research/2026-12-15-formule-des-simples/RAPPORT.md). Le cas du jaune et du blanc d’œuf donne 47 occurrences sur 46 notices. Le [recomptage indépendant](../research/2026-12-15-formule-des-simples/audit129.py) vérifie 719 457 choix possibles au voisinage du maximum IT.

@@ -49,3 +49,5 @@ L’[étude 126](research/2026-12-15-la-lettre-double/METHODS.md) réutilise les
 L’[étude 127](research/2026-12-15-ordre-des-mots/METHODS.md) est un calcul distinct à partir des éditions de référence de l’étude 126 et des [sources de contrôle](research/2026-12-15-ordre-des-mots/editions.csv) supplémentaires. Les exemples expérimentaux ne confèrent aucun droit sur ces éditions. Les fichiers de travail contenant le texte des ouvrages restent externes au dépôt.
 
 L’[étude 128](research/2026-12-15-signes-au-choix/METHODS.md) reprend les transcriptions et sources des études 124 à 127. Le détail de la première ligne de f108v est servi directement par la Beinecke Library, Yale University, MS 408, vue 1006265. Les calculs de compatibilité des variantes ont été écrits pour ce dépôt.
+
+L’[étude 129](research/2026-12-15-formule-des-simples/METHODS.md) cite la transcription MediManus du *Tacuinum sanitatis*, BnF latin 9333, et l’édition de Dorveaux numérisée par Wellcome Collection. Le dépôt fournit les positions, le relevé des rubriques et des décomptes dérivés. Le détail de f38v est servi par Yale, Beinecke MS 408, vue 1006149.
