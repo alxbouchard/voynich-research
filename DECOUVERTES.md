@@ -2,6 +2,12 @@
 
 Les rapports distinguent les lectures des signes, les ressemblances visuelles et les essais où une règle devait prédire un élément tenu à l’écart. Aucun passage du manuscrit ne dispose encore d’une traduction vérifiée. Les identifiants en caractères latins, tels que `okol`, désignent la forme des signes dans une translittération.
 
+[Étude 135 · Le manque de place suffit-il en fin de ligne ?](research/2026-12-15-place-restante/RAPPORT.md) · [Restitutions possibles](research/2026-12-15-place-restante/resultats/summary.csv) · [Les emplacements](research/2026-12-15-place-restante/resultats/positions.csv) · [Vérification exacte](research/2026-12-15-place-restante/verify135.py)
+
+[Étude 134 · Un retour de plume remplace-t-il un trait ?](research/2026-12-15-retour-de-plume/RAPPORT.md) · [160 paires](research/2026-12-15-retour-de-plume/resultats/paired.csv) · [51 tracés de référence](research/2026-12-15-retour-de-plume/resultats/photographs.csv) · [Une mesure au mauvais endroit](research/2026-12-15-retour-de-plume/resultats/alignment.csv)
+
+[Étude 133 · Le sens de la copie de deux fragments](research/2026-12-15-sens-de-copie/RAPPORT.md) · [Le code mis à l’épreuve](research/2026-12-15-sens-de-copie/resultats/gates.json) · [Les 195 faces](research/2026-12-15-sens-de-copie/resultats/observed.csv) · [35 textes inventés](research/2026-12-15-sens-de-copie/resultats/samples.json)
+
 [Étude 132 · Audit du générateur à 879 rangées](research/2026-12-15-racines-et-table/RAPPORT.md) · [Les 97 familles corrigées](research/2026-12-15-racines-et-table/resultats/summary_series.csv) · [Les dessins et les désaccords](research/2026-12-15-racines-et-table/resultats/pages.csv) · [La fin masquée](research/2026-12-15-racines-et-table/resultats/held.csv)
 
 [Étude 131 · Retrouver une répétition sans alphabet](research/2026-12-15-encre-seule/RAPPORT.md) · [179 vues d’épreuve et le pilote](research/2026-12-15-encre-seule/resultats/cases.csv) · [Rectangles et transcriptions](research/2026-12-15-encre-seule/resultats/alignment.csv)
@@ -53,10 +59,13 @@ Les rapports distinguent les lectures des signes, les ressemblances visuelles et
 
 ## Études thématiques
 
-**Note sur les dates.** Les quarante-neuf études en tête ont été conduites du 12 au 15 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
+**Note sur les dates.** Les cinquante-deux études en tête ont été conduites du 12 au 15 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
 
 | Étude | Observation ou état |
 |---|---|
+| [135 · Les fins et le double e](research/2026-12-15-place-restante/RAPPORT.md) | Sur 1 126 formes concordantes, le meilleur rétablissement des doubles `e` en fin de segment comble au plus 24,4 % de l’écart. La règle élargie aux deux dernières places ne passe pas le seuil fixé. |
+| [134 · Le retour de plume](research/2026-12-15-retour-de-plume/RAPPORT.md) | Le contexte distingue 59 paires sur 160 avec 5 égalités. Le lecteur d’encre fournit 34 réponses sur 51. Les deux conditions échouent. Aucun sens attribué au trait. |
+| [133 · Une trace orientée du collage](research/2026-12-15-sens-de-copie/RAPPORT.md) | Une injection orientée est retrouvée dans 50 essais sur 50, le programme complet de Timm seulement dans 2 sur 50. En B, l’excès observé vaut 0,37 à 0,62 pour mille, loin du collage fréquent simulé. |
 | [132 · Une table de signes et les racines](research/2026-12-15-racines-et-table/RAPPORT.md) | Le début aide à prévoir la fin. Le générateur couvre 29 420/37 886 occurrences et échoue sur le milieu. Sur les 97 familles en e, 72 résultats nominaux deviennent 30 à tirages identiques puis 12 sous contrôle de section, main et variété. |
 | [131 · Une paire sans EVA](research/2026-12-15-encre-seule/RAPPORT.md) | 24 des 179 premières propositions sont confirmées dans les deux éditions, contre trois avec les seules dimensions et l’aire. La règle propose aussi une paire sur les vingt témoins sans doublon. |
 | [130 · Le mois et le bord de ligne](research/2026-12-15-lecture-orak/RAPPORT.md) | À lecture constante de la finale, il faudrait au minimum 207 fins en ak ou ek sur 2 343 lignes concordantes. Le témoin médical en a 104 sur 3 840. Contrôle de la roue incomplet. |

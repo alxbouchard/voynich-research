@@ -162,3 +162,15 @@ Depuis la racine, `python3 -B research/2026-12-15-encre-seule/verify131.py` vér
 ## Étude 132 du 15 décembre 2026
 
 Depuis la racine, `python3 -B research/2026-12-15-racines-et-table/verify132.py` vérifie les [résultats](../research/2026-12-15-racines-et-table/RESULTATS.csv). [Reproduction](../research/2026-12-15-racines-et-table/METHODS.md). Une révision externe de *Voynich Lossy Generator* et NumPy sont nécessaires. Le rejeu dans une copie propre régénère les 23 fichiers à l’identique. La préparation facultative des planches dépend des scans de Yale et de libjpeg.
+
+## Étude 133 du 15 décembre 2026
+
+Depuis la racine, `python3 -B research/2026-12-15-sens-de-copie/verify133.py` vérifie les [résultats](../research/2026-12-15-sens-de-copie/RESULTATS.csv). [Reproduction](../research/2026-12-15-sens-de-copie/METHODS.md). JDK 21, Python, code externe de Timm, archives et métadonnées de Gaskell et Bowern. Les dix fichiers de résultats sont identiques dans une copie propre.
+
+## Étude 134 du 15 décembre 2026
+
+Depuis la racine, `python3 -B research/2026-12-15-retour-de-plume/verify134.py` vérifie les [résultats](../research/2026-12-15-retour-de-plume/RESULTATS.csv). [Reproduction](../research/2026-12-15-retour-de-plume/METHODS.md). Python, NumPy, OpenCV, comparaisons de Gaskell et Bowern et 32 photographies Yale. Le rejeu reproduit les dix fichiers de résultats.
+
+## Étude 135 du 15 décembre 2026
+
+Depuis la racine, `python3 -B research/2026-12-15-place-restante/registry135.py` vérifie les [résultats](../research/2026-12-15-place-restante/RESULTATS.csv). [Reproduction](../research/2026-12-15-place-restante/METHODS.md). Bibliothèque standard de Python et fichiers déjà déposés. Le rejeu reproduit les neuf sorties à l’identique. Le programme `registry135.py` vérifie les empreintes, `verify135.py` contrôle séparément les calculs.

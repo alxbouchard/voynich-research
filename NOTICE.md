@@ -57,3 +57,9 @@ L’[étude 130](research/2026-12-15-lecture-orak/METHODS.md) cite les lectures 
 L’[étude 131](research/2026-12-15-encre-seule/METHODS.md) compare nos rectangles aux boîtes issues de Ryan Allen, *Voynich glyph map*, ryanallen.com/voynich, CC BY 4.0, et à deux transcriptions. Scans de Yale, Beinecke MS 408. Les témoins dérivent de tracés Omniglot, copyright 2015 Brenden Lake, licence MIT, chargés séparément.
 
 L’[étude 132](research/2026-12-15-racines-et-table/METHODS.md) étudie le [générateur de Showerhead](https://github.com/dapmeupfam/voynich-lossy-generator/tree/b07cd8d53b0ff0d60c830cd00723dfcbdd48620b) selon son usage académique. Charger séparément ses scripts et annotations. Nos lectures et décomptes sont dérivés de la Beinecke Library, Yale MS 408, et de la carte de Ryan Allen, *Voynich glyph map*, ryanallen.com/voynich, CC BY 4.0, adaptée pour masquer les mots.
+
+L’[étude 133](research/2026-12-15-sens-de-copie/METHODS.md) utilise séparément le générateur de Torsten Timm (MIT), le témoin Naibbe de M. A. Greshko et les archives de D. E. Gaskell et C. L. Bowern. Les analyses dérivées et le code de comparaison sont déposés. Les archives de volontaires et le générateur Java sont à obtenir chez leurs auteurs.
+
+Les mesures de l’[étude 134](research/2026-12-15-retour-de-plume/METHODS.md) adaptent la carte de Ryan Allen, *Voynich glyph map*, ryanallen.com/voynich, CC BY 4.0, les tracés des contributeurs crédités dans l’archive et les photos de Yale, Beinecke MS 408. Les comparaisons utilisent des extraits du corpus de Gaskell et Bowern.
+
+L’[étude 135](research/2026-12-15-place-restante/METHODS.md) reprend la transcription IT de Takeshi Takahashi et celle de René Zandbergen et Gabriel Landini, via les archives IVTFF du dépôt, et vérifie l’inventaire dérivé de l’étude 132.

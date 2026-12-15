@@ -1,8 +1,14 @@
 # Voynich : carnet de recherche et expériences
 
-**Mise à jour du 15 décembre 2026.** 51 phases et 132 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
+**Mise à jour du 15 décembre 2026.** 51 phases et 135 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
 
-**Aucun passage déchiffré.** [Audit du générateur à 879 rangées](research/2026-12-15-racines-et-table/RAPPORT.md) · [Les 97 familles corrigées](research/2026-12-15-racines-et-table/resultats/summary_series.csv) · [Les dessins et les désaccords](research/2026-12-15-racines-et-table/resultats/pages.csv) · [La fin masquée](research/2026-12-15-racines-et-table/resultats/held.csv)
+**Aucun passage déchiffré.** [Le manque de place suffit-il en fin de ligne ?](research/2026-12-15-place-restante/RAPPORT.md) · [Restitutions possibles](research/2026-12-15-place-restante/resultats/summary.csv) · [Les emplacements](research/2026-12-15-place-restante/resultats/positions.csv) · [Vérification exacte](research/2026-12-15-place-restante/verify135.py)
+
+[Un retour de plume remplace-t-il un trait ?](research/2026-12-15-retour-de-plume/RAPPORT.md) · [160 paires](research/2026-12-15-retour-de-plume/resultats/paired.csv) · [51 tracés de référence](research/2026-12-15-retour-de-plume/resultats/photographs.csv) · [Une mesure au mauvais endroit](research/2026-12-15-retour-de-plume/resultats/alignment.csv)
+
+[Le sens de la copie de deux fragments](research/2026-12-15-sens-de-copie/RAPPORT.md) · [Le code mis à l’épreuve](research/2026-12-15-sens-de-copie/resultats/gates.json) · [Les 195 faces](research/2026-12-15-sens-de-copie/resultats/observed.csv) · [35 textes inventés](research/2026-12-15-sens-de-copie/resultats/samples.json)
+
+[Audit du générateur à 879 rangées](research/2026-12-15-racines-et-table/RAPPORT.md) · [Les 97 familles corrigées](research/2026-12-15-racines-et-table/resultats/summary_series.csv) · [Les dessins et les désaccords](research/2026-12-15-racines-et-table/resultats/pages.csv) · [La fin masquée](research/2026-12-15-racines-et-table/resultats/held.csv)
 
 [Retrouver une répétition sans alphabet](research/2026-12-15-encre-seule/RAPPORT.md) · [179 vues d’épreuve et le pilote](research/2026-12-15-encre-seule/resultats/cases.csv) · [Rectangles et transcriptions](research/2026-12-15-encre-seule/resultats/alignment.csv)
 
@@ -38,7 +44,7 @@
 
 **Documentation sur Google Drive : [ouvrir le dossier partagé](https://drive.google.com/drive/folders/1bHdug2Ng5kM1uNuCQiDq9LqFK9kDE2hm?usp=sharing).** Ce dossier a été fourni par Alex pour centraliser la documentation de recherche. Ses autorisations de partage sont gérées dans Google Drive.
 
-Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les quarante-neuf études du 12 au 15 décembre de celle de Codex. Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
+Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les cinquante-deux études du 12 au 15 décembre de celle de Codex. Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
 
 ## Commencer
 
@@ -49,7 +55,7 @@ Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, 
 - [Journal et corrections](docs/JOURNAL.md) : évolution des hypothèses et traçabilité de cette migration.
 - [Veille de décembre 2026](docs/VEILLE_2026-12.md) : travaux récents des autres équipes, non reproduits ici.
 - [Pistes ouvertes](docs/PISTES.md) : tests possibles et critères de réussite.
-- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 132 études qui prolongent les phases numérotées.
+- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 135 études qui prolongent les phases numérotées.
 
 ## Ce que nous avons établi
 

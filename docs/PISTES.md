@@ -2,7 +2,13 @@
 
 ## État au 15 décembre 2026
 
-Les 51 phases et 132 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 135 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 135.** [Le raccourcissement en dernière position](../research/2026-12-15-place-restante/RAPPORT.md) ne suffit pas dans le modèle étudié. Une anticipation plus précoce reste possible. Cette borne laisse intacte la question d’une valeur de lecture.
+
+**Après l’étude 134.** [Les contrôles des jambages](../research/2026-12-15-retour-de-plume/RAPPORT.md) exigeraient des repères manuels indépendants, tenant compte de l’orientation de chaque légende. Retourner le signe de la prévision après observation n’est pas une validation.
+
+**Après l’étude 133.** [Le collage fréquent de deux voisins](../research/2026-12-15-sens-de-copie/RAPPORT.md) est mis en difficulté. Le test ne suffit pas à évaluer les programmes plus complexes. Un programme témoin ne vaut que si la méthode le reconnaît.
 
 **Après l’étude 132.** [Les 16 formes à construction unique](../research/2026-12-15-racines-et-table/resultats/middle_paths.csv) imposent d’expliquer pourquoi `ee` et `dy` vont moins souvent ensemble que prévu à page et début fixés. L’explication doit intégrer la place disponible, la longueur et les habitudes de la main avant toute hypothèse de valeur.
 

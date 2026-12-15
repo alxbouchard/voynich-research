@@ -139,3 +139,15 @@ Les fichiers source volumineux restent dans les dossiers et archives de ressourc
 ## Étude 132 du 15 décembre 2026
 
 [Showerhead, dépôt figé](https://github.com/dapmeupfam/voynich-lossy-generator/tree/b07cd8d53b0ff0d60c830cd00723dfcbdd48620b), [versions et opérations réalisées](../research/2026-12-15-racines-et-table/METHODS.md), [scans de Yale](../research/2026-12-15-encre-seule/inventory.csv), [correction des probabilités simulées](https://doi.org/10.2202/1544-6115.1585).
+
+## Étude 133 du 15 décembre 2026
+
+[Torsten Timm, sources du générateur](https://github.com/TorstenTimm/SelfCitationTextgenerator/tree/a6ede2202dd7ad6285ce2c007bf22c2a0e7709b7), [Gaskell et Bowern](https://ceur-ws.org/Vol-3313/paper4.pdf), [jeu de données](https://github.com/danielgaskell/voynich/tree/d076a7d081f35098fa405928239595afd2e75927), [versions et comparaisons](../research/2026-12-15-sens-de-copie/METHODS.md).
+
+## Étude 134 du 15 décembre 2026
+
+[J. K. Petersen, 2019](https://voynichportal.com/2019/04/19/maximizing-the-minims/), [Ryan Allen](https://ryanallen.com/voynich/glyph-map.html), [photos de Yale et empreintes](../research/2026-12-15-encre-seule/inventory.csv), [mesures](../research/2026-12-15-retour-de-plume/METHODS.md).
+
+## Étude 135 du 15 décembre 2026
+
+[Données de départ de l’étude 132](../research/2026-12-15-racines-et-table/resultats/middle_strata.csv), [critère choisi après observation](../research/2026-12-15-place-restante/PROTOCOLE.md) et [borne par permutation commune](../research/2026-12-15-place-restante/METHODS.md).

@@ -2,6 +2,12 @@
 
 **Aucune traduction validée.** Ce tableau résume les rapports archivés. Il ne constitue pas une nouvelle réplication des expériences.
 
+**15 décembre 2026 · [Étude 135](../research/2026-12-15-place-restante/RAPPORT.md).** Les fins de ligne et interruptions seules ne peuvent effacer l’écart constaté en 132 entre `ee` devant `y` et devant `dy`. Sur les 1 126 accords, 22 corrections finales ont un effet, contre un minimum de 47 corrections sans limite de position. La comparaison statistique devient incertaine si le scribe peut agir dès l’avant-dernière place.
+
+**15 décembre 2026 · [Étude 134](../research/2026-12-15-retour-de-plume/RAPPORT.md).** La suggestion de mesurer le retour sur les jambages mène à deux contrôles manqués. Sur 160 paires de même face et de même début, 96 erreurs et 5 égalités. Le lecteur de traits répond sur deux tiers des photographies de mots. Un bon score provient de l’autre bout du mot sur f72r1.9. Aucune association entre longueur et contexte n’a été testée.
+
+**15 décembre 2026 · [Étude 133](../research/2026-12-15-sens-de-copie/RAPPORT.md).** Un collage littéral de deux voisins essayé une fois sur dix donnerait une trace directionnelle bien plus forte. Le test reconnaît rarement le programme de copie transformée de Timm. Même les textes inventés à la main ne donnent pas de direction commune fiable. La fabrication sans message reste possible.
+
 **15 décembre 2026 · [Étude 132](../research/2026-12-15-racines-et-table/RAPPORT.md).** L’audit de *Voynich Lossy Generator* retrouve les chiffres publiés et une dépendance prédictive entre début et fin. Il établit une limite du générateur sur seize sorties à construction unique. La classe du dessin change fortement le lien apparent avec `ch`. La cooccurrence des variantes en `e` est surestimée par une sélection des pages. Aucune identification d’un dosage ou d’un dispositif.
 
 **15 décembre 2026 · [Étude 131](../research/2026-12-15-encre-seule/RAPPORT.md).** Une comparaison d’encre sans modèle de lettre retrouve 17 graphies distinctes en répétition sur 24 vues. Le trio de f38v a servi au développement. La carte manque ou s’ajuste mal dans 94 cas. La ressemblance seule n’identifie ni un mot ni un son.
@@ -94,7 +100,7 @@ Le [bilan des deux premières études des 12 et 13 décembre](../research/2026-1
 | 50 | Moteur phonétique de Luo retrouvé et exécuté. | `ExtractModelV2` tourne sur CPU ; trois apprentissages courts sur mots artificiels. | Capacité d'exécution, pas reproduction de l'expérience publiée. |
 | 51 | Calibration du moteur de Luo sur langues connues. | Deux des cinq essais atteignent 3 000 étapes après relance à budget accru. | Critère à cinq essais indéterminé ; le Voynich n'entre pas dans l'essai. |
 
-Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 132 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
+Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 135 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
 
 Les pourcentages de contrôles ne décrivent jamais le pourcentage de Voynich décodé.
 

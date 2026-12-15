@@ -131,3 +131,15 @@ Le programme de 2016 a été exécuté d’abord avec SeedLing puis avec une arc
 ## 15 décembre 2026 UTC · Étude 132
 
 [Audit du générateur](../research/2026-12-15-racines-et-table/RAPPORT.md). Reproduction des tableaux de la source, puis contraste sur les 80 ajouts, relectures masquées, exclusion de bifeuillets, décompte du support et correction de la sélection des pages. Sur 1 000 jeux sans liaison, le filtre donne 448 alertes et le comptage symétrique 26. [Contrôles](../research/2026-12-15-racines-et-table/resultats/series_power.csv).
+
+## 15 décembre 2026 UTC · Étude 133
+
+[Sens de la copie](../research/2026-12-15-sens-de-copie/RAPPORT.md). Recompilation de 35 sources Java. Les 1 200 lignes de la graine 19 sont identiques hors commentaires et blancs. Sur 50 autres graines et deux interventions, seuls deux originaux sont détectés. [Contrôles](../research/2026-12-15-sens-de-copie/resultats/controls.csv).
+
+## 15 décembre 2026 UTC · Étude 134
+
+[Retour de plume](../research/2026-12-15-retour-de-plume/RAPPORT.md). Trois témoins lisibles dépassent 82 %. Le contexte échoue sur 28 bifeuillets. Les 51 masques humains disposent des 32 scans vérifiés. Inscription à l’envers signalée sur [f72r1.9](https://collections.library.yale.edu/iiif/2/1006203/2930,1680,890,752/650,/0/default.jpg).
+
+## 15 décembre 2026 UTC · Étude 135
+
+[Borne en fin de segment](../research/2026-12-15-place-restante/RAPPORT.md), étude décidée après 132. Contrôle exhaustif des petits cas, puis 3 000 séries de simulation. Un second calcul vérifie les marges, les retraits et la loi exacte. [Résumé](../research/2026-12-15-place-restante/resultats/summary.csv).
