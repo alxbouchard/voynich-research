@@ -122,3 +122,7 @@ Depuis la racine, `python3 -B research/2026-12-14-cle-hebraique/verify118.py` co
 ## Études 119 et 120 des 14 et 15 décembre 2026
 
 Depuis la racine, `python3 -B research/2026-12-14-ordre-des-signes/verify120.py` compare les [34 fichiers de sortie](../research/2026-12-14-ordre-des-signes/RESULTATS.csv) aux tailles et empreintes attendues. Les [mesures photographiques](../research/2026-12-14-barre-du-scribe/METHODS.md) et les [contraintes sur l’ordre des signes](../research/2026-12-14-ordre-des-signes/METHODS.md) ont chacune leurs sources et instructions de recalcul. Les jugements masqués sont les entrées enregistrées.
+
+## Études 121 et 122 du 15 décembre 2026
+
+Vérification hors ligne depuis la racine avec `python3 -B research/2026-12-15-marques-doubles/verify122.py`. [31 empreintes](../research/2026-12-15-marques-doubles/RESULTATS.csv) · [Méthode pour les cinq mots](../research/2026-12-15-cinq-mots/METHODS.md) · [Règles bibliques et borne sur les marques](../research/2026-12-15-marques-doubles/METHODS.md). Les extraits de Yale servent au contrôle visuel distinct du recalcul.

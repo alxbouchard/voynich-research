@@ -2,7 +2,9 @@
 
 ## État au 15 décembre 2026
 
-Les 51 phases et 120 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 122 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 122.** Le [test des cinq indices sans emplacement](../research/2026-12-15-cinq-mots/RAPPORT.md) montre l’importance d’une localisation indépendante. Pour les [simulations de Knapp et Zora](../research/2026-12-15-marques-doubles/RAPPORT.md), toute autre proposition de marque doit montrer sa trace sur les lignes et restituer des éléments réservés. La seule ressemblance des fréquences ne suffit pas.
 
 **Après l’étude 120.** La [force d’un trait](../research/2026-12-14-barre-du-scribe/RAPPORT.md) est mesurable sans attribuer de valeur à la lettre. Le [rangement circulaire](../research/2026-12-14-ordre-des-signes/RAPPORT.md) rencontre des contradictions même avec une liberté considérable sur l’ordre. Une vraie lecture sous réarrangement libre doit prédire les correspondances entre mots sans utiliser leur ordre interne ni choisir le sens après coup.
 

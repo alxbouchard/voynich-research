@@ -91,3 +91,7 @@ Conserver les hypothèses abandonnées, expliquer chaque changement de protocole
 ## 14–15 décembre 2026 UTC · Études 119 et 120
 
 [Deux vérifications sur les photographies](../research/2026-12-14-ordre-des-signes/BILAN.md). Trois lectures masquées et un calcul de la force apparente de la barre. Sur l’ordre des signes, les calculs complémentaires ont été décidés après les premiers plafonds. Le contrôle commun des retraits renforce la première borne de 241 à 244 groupes pour CD A avec 20 % de signes muets. En CD B, elle reste à 334. Les quinze photos font aussi apparaître des désaccords sur les unités.
+
+## 15 décembre 2026 UTC · Études 121 et 122
+
+Les [cinq mots de Hauer et Kondrak](../research/2026-12-15-cinq-mots/RAPPORT.md) sont compatibles avec plusieurs placements et restent invérifiables. Contrôle sur Maïmonide et la Genèse. À la suite du dépôt signalé par Alex, [audit de la comparaison biblique](../research/2026-12-15-marques-doubles/RAPPORT.md), récupération des 250 valeurs de simulation, examen des marques sur les pages de Yale et [deux limites de l’épreuve botanique](../research/2026-12-15-marques-doubles/PLANTES.md).

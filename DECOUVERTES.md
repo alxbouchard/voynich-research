@@ -2,6 +2,8 @@
 
 Les rapports distinguent les lectures des signes, les ressemblances visuelles et les essais où une règle devait prédire un élément tenu à l’écart. Aucun passage du manuscrit ne dispose encore d’une traduction vérifiée. Les identifiants en caractères latins, tels que `okol`, désignent la forme des signes dans une translittération.
 
+[Études 121 et 122 et vérification des 31 résultats](research/2026-12-15-marques-doubles/BILAN.md) · [Fins de lignes et de mots sur les scans](research/2026-12-15-marques-doubles/PHOTOS.md)
+
 [Études 119 et 120 et vérification des 34 résultats](research/2026-12-14-ordre-des-signes/BILAN.md) · [Quinze détails de Yale](research/2026-12-14-ordre-des-signes/PHOTOS.md)
 
 [Études 116 à 118 et vérification des 50 résultats](research/2026-12-14-cle-hebraique/BILAN.md) · [Études 113 à 115 et vérification des 46 résultats](research/2026-12-14-herbier-en-vers/BILAN.md) · [Études 109 à 112 et vérification des 89 résultats](research/2026-12-14-deux-voix/BILAN.md) · [Études 102 à 108](research/2026-12-14-blancs-au-hasard/BILAN.md) · [Reproduction et intégrité](research/2026-12-14-blancs-au-hasard/REPRODUCTION.md)
@@ -33,10 +35,12 @@ Les rapports distinguent les lectures des signes, les ressemblances visuelles et
 
 ## Études thématiques
 
-**Note sur les dates.** Les trente-sept études en tête ont été conduites du 12 au 15 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
+**Note sur les dates.** Les trente-neuf études en tête ont été conduites du 12 au 15 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
 
 | Étude | Observation ou état |
 |---|---|
+| [122 · Les marques du scribe simulé](research/2026-12-15-marques-doubles/RAPPORT.md) | Les 250 mesures et distances se reproduisent. Sur f81v, trois suites de huit mots ne partagent aucune finale. Le nombre de signes dédoublés sous les règles simulées est trop élevé pour les groupes intérieurs étudiés. |
+| [121 · Placer cinq mots hébreux](research/2026-12-15-cinq-mots/RAPPORT.md) | Sur une entrée possible de 241 signes, 35 placements sans position imposée. Le signe `9` y prend une valeur incompatible avec la ligne de 2018 si l’astérisque est un signe. |
 | [120 · Les lettres rangées en un tour](research/2026-12-14-ordre-des-signes/RAPPORT.md) | Sous les deux plafonds de 20 %, même avec un ordre libre par groupe, il faut écarter au moins 244 groupes en A et 334 en B dans CD. |
 | [119 · La barre du scribe](research/2026-12-14-barre-du-scribe/RAPPORT.md) | L'indice de force proposé pour n l'emporte 9 fois sur 13 dans les exemples puis 7 fois sur 26 dans les autres herbiers. Deux égalités dans cette seconde série. |
 | [118 · Une lettre dans une clé hébraïque](research/2026-12-14-cle-hebraique/RAPPORT.md) | La version imprimée échoue sur les mots 1 et 7. Une autre graphie donne quatre clés sans prédiction validée sur la suite de f1r. |

@@ -98,3 +98,8 @@ Les fichiers source volumineux restent dans les dossiers et archives de ressourc
 
 - [Rainer Hannig, Voynich-Hebräisch](https://www.rainer-hannig.com/voynich/), pp. 17–18 et 55. [Crédits et données de positionnement](../research/2026-12-14-barre-du-scribe/CREDITS.md), 83 fichiers de Yale et carte de Ryan Allen sous CC BY 4.0.
 - [Hauer et Kondrak, section 5.3](https://aclanthology.org/Q16-1006.pdf#page=9), éditions IVTFF et textes hébreux de contrôle. [Références de l’étude 120](../research/2026-12-14-ordre-des-signes/SOURCES.md) et [quinze photographies de détail](../research/2026-12-14-ordre-des-signes/photos.csv).
+
+## Études 121 et 122 du 15 décembre 2026
+
+- [Hauer et Kondrak, p. 84](https://aclanthology.org/Q16-1006.pdf#page=10), Open Scriptures, Sefaria et éditions du manuscrit. [Fichiers et empreintes](../research/2026-12-15-cinq-mots/sources.csv).
+- Skylar Knapp et Zora, [Voynich vs. scripture](https://github.com/sknapp1991/voynich-vs-scripture/tree/3400038e63a4ce1f84e470e0969b9e9b8abfcdeb). Résultats et notes sous CC BY 4.0 selon les conditions du dépôt. Les simulations sont rejouées par une implémentation indépendante. Versions eBible, transcriptions IVTFF et scans de Yale. [Sources et empreintes](../research/2026-12-15-marques-doubles/sources.csv).
