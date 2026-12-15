@@ -1,0 +1,20 @@
+# 123 · À quel endroit insérer un mot retiré ?
+
+Document écrit avant de calculer les prédictions. Le [tour 20](https://github.com/sknapp1991/voynich-vs-scripture/blob/3400038e63a4ce1f84e470e0969b9e9b8abfcdeb/NOTES.md#L235-L240) de Knapp et Zora signale un problème d’effectifs. Sa comparaison des entropies du voisin suivant ne suffit pas. Ici, on donne au modèle l’identité du mot absent et le tiers où il se trouvait. Peut-il dire **où** dans ce tiers ? Les anciens tests portaient sur [le retour du même voisin](../2026-11-18-renvois-entre-plantes/phrase/RAPPORT.md) et sur [le décodage d’énumérations](../2026-11-18-noms-dans-une-phrase/enumeration/alignement/RAPPORT.md).
+
+## Ce qui est déjà connu
+
+Les lignes du manuscrit ont déjà servi à de nombreuses études. La séparation par bifeuillet porte sur l’apprentissage du modèle. Avant de choisir cette épreuve, nous avons compté les cas disponibles sans mesurer de prédictions. ZL donne 190 choix, IT 285, avec 65 lignes intégralement concordantes pour le découpage et la suite des champs. Les témoins de faisabilité donnent 341 cas pour `et` dans les 36 000 premiers mots de Celse, 293 dans le Liber de coquina et 153 pour `daiin` dans la simulation de Timm. Nous utiliserons les lignes entières, donc l’effectif peut varier à la marge.
+
+## Prédiction et concurrent
+
+1. Prose P0 d’attribution A ou B et main renseignée, analyse stricte de l’étude des initiales. Un seul `daiin` lisible dans la ligne, entre deux mots lisibles, sans saut de dessin. Retirer ce mot, garder tous les autres dans l’ordre. Replacer entre deux mots du même tronçon lisible continu, sans changer le tiers de l’indice du mot (`floor(3i/n)`, indice à partir de zéro, taille originale en champs). Garder au moins deux choix. Compter bords, répétitions et exclusions.
+2. Hypothèse nulle étroite. Chaque insertion est uniforme et indépendante parmi ces emplacements, conditionnellement à la ligne réduite, au tronçon et au tiers. Le modèle familial de remplissage qui dépend des signes voisins reste possible même si cette hypothèse échoue.
+3. Cinq plis déterministes par bifeuillet. Deux modèles linéaires régularisés prédisent la position hors pli. Le premier utilise rang, bords, longueurs et ressemblance de copie. Le second ajoute l’identité des voisins et des fréquences de mots et de paires sur les lignes hors pli qui ne font pas l’objet d’un choix. Aucun lexique clair fourni. Score primaire unique du second modèle contre l’uniforme en bits par choix. Précision au premier rang et gain par rapport au premier modèle rapportés séparément. Geler le code avant mesure.
+4. Remplacer 4 999 fois toutes les réponses par des choix uniformes locaux, réapprendre à chaque tirage. Rejeter seulement si gain ≥ 0,02 bit avec p unilatéral ≤ 0,01 sur **les deux** transcriptions, gain strictement positif en A et en B et sur les lignes concordantes pour chacune. Aucune combinaison de p entre transcriptions. Comparer aussi la contribution du lexique, sans en faire une autre chance de succès. Une asymétrie qui ne passe pas cette règle reste descriptive.
+
+## Témoins et arrêt
+
+- Tester d’abord une implantation à règle de voisinage forte et un choix uniforme fictif dans les mêmes listes de candidats ZL. Il faut détecter la première et ne pas rejeter le second.
+- Composer des lignes de mêmes longueurs à partir des textes suivis de Celse, du Liber de coquina et de la Vulgate, sans enseigner la ponctuation. Retenir 190 cas par texte par tirage déterministe. Exiger le même seuil de bits et de p dans au moins deux des trois pour considérer le test sensible à un vrai `et` dans ce cadre. Mesurer aussi l’effet dans le texte sans message de Timm. S’il passe, le résultat ne sépare même pas ce procédé d’un texte signifiant.
+- Une calibration insuffisante interdit de conclure par absence d’effet. Si la place est prévisible, cela ne détermine ni la langue, ni la catégorie grammaticale, ni une traduction. Même une préférence pour un voisin précis peut être produite par copie. Aucun autre mot Voynich ni ajustement après résultat.
