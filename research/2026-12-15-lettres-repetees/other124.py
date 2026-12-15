@@ -3,8 +3,8 @@ from recover124 import *
 from fractions import Fraction
 
 
-def adjacent(pages):
-    vec={p:Counter(corpus([p])) for p in pages}
+def adjacent(pages,index=None):
+    vec={p:Counter(corpus([p]) if index is None else index[p]) for p in pages}
     norm={p:sum(n*n for n in v.values()) for p,v in vec.items()}
     hits=ties=zeroties=0
     out=[]

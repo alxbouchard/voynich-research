@@ -1,0 +1,86 @@
+{
+  "B": {
+    "alphabet": "*12345689ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+    "letters": 77825,
+    "sha256": "01e4db7e8ef2121047346475a5f8c6555a5f8035143374ecd59ee1979c1e424a",
+    "symbols": 35,
+    "types": 3920,
+    "unclear": 116,
+    "unclear_types": 87,
+    "with_spaces": 95421,
+    "words": 17597
+  },
+  "B_bytes": 95465,
+  "B_entropy": 9.6657192724,
+  "B_extra_stars": 5,
+  "B_newline": 43,
+  "B_nonempty_records": 1999,
+  "B_space": 17597,
+  "all": {
+    "alphabet": "*012345689ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+    "letters": 160602,
+    "sha256": "34dac0faf70c649e582df72fb75aac21126dd08ede168115e1dca061522e98a7",
+    "symbols": 36,
+    "types": 8114,
+    "unclear": 524,
+    "unclear_types": 292,
+    "with_spaces": 198520,
+    "words": 37919
+  },
+  "all_nonempty_records": 5213,
+  "comparison_B": {
+    "changed_counts": 1,
+    "closest": {
+      "hits": 14,
+      "n": 43,
+      "no_overlap": 0,
+      "pct": 32.55814,
+      "ties": 0
+    },
+    "different_positions": 1413,
+    "eligible_prefixes_241": [],
+    "n": 43,
+    "n_distinct_order": 8,
+    "pages_ge72": 43
+  },
+  "comparison_all": {
+    "changed_counts": 8,
+    "closest": {
+      "hits": 35,
+      "n": 225,
+      "no_overlap": 0,
+      "pct": 15.555556,
+      "ties": 0
+    },
+    "different_positions": 3587,
+    "eligible_prefixes_241": [],
+    "n": 225,
+    "n_distinct_order": 42,
+    "pages_ge72": 188
+  },
+  "first10_sum": 3726,
+  "first72_f1r": {
+    "alphabet": "*289ACDEFIMNOPQRSTUVWXYZ",
+    "letters": 243,
+    "sha256": "3661386be13dea9ec858f7068af536805daf8a82b8ab937025e06382a7239bc5",
+    "symbols": 24,
+    "types": 62,
+    "unclear": 2,
+    "unclear_types": 2,
+    "with_spaces": 314,
+    "words": 72
+  },
+  "lengths_first10": [
+    422,
+    358,
+    556,
+    400,
+    325,
+    335,
+    294,
+    292,
+    389,
+    355
+  ],
+  "separator_diff": 44
+}
