@@ -70,9 +70,12 @@ def tables():
 
 
 @lru_cache(None)
-def words(tag):
+def words(tag,start=None):
     with zipfile.ZipFile(source(tag)) as z:
         text=z.read(tag+'_vpl.txt').decode('utf-8-sig')
+    if start:
+        j=text.index('\n'+start+' 1:1 ')
+        text=text[j+1:]
     text=re.sub(r'^\S+ \d+:\d+\s*','',text,flags=re.M)
     text=''.join(ch for ch in unicodedata.normalize('NFD',text)
                  if unicodedata.category(ch)!='Mn').lower()

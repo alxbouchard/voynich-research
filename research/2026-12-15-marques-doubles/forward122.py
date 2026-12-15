@@ -56,11 +56,11 @@ def knapp_zl():
     return pages
 
 
-def run():
+def run(diagnostic=False):
     obj=tables()
     pages=list(knapp_zl().values())
     compare=[]
-    for i,target in enumerate(['targetA','targetB']):
+    for i,target in enumerate([] if diagnostic else ['targetA','targetB']):
         rows=[row for p in pages[i::2] for row in p]
         test=measure(rows)
         for name,v in test.items():
@@ -69,7 +69,11 @@ def run():
     exact=[]
     for r in obj['results']:
         tag=BOOKS[r['text']]
-        ws=words(tag)[:8000]
+        if diagnostic and tag=='ces1613':
+            continue
+        ws=words(tag,'1CH' if diagnostic else None)[:8000]
+        offset=len(words(tag))-len(words(tag,'1CH')) if diagnostic else 0
+        assert ws==words(tag)[offset:offset+8000]
         rows=apply_rules(ws,r['genome'],0)
         metrics=measure(rows)
         steps={'h2':.3,'mean_len':.8,'top10':.07,'near':.6,'sib':15,'mid':12,'lf':3,'ll':3}
@@ -84,13 +88,13 @@ def run():
         split={x for x in act if act[x]=='split'}
         merged={r['genome']['merge'][x] for x in act if act[x]=='merge'}
         vars0={r['genome']['split'][x] for x in split}
-        exact.append(dict(text=tag,seed=r['seed'],bases=len(split),markers=len(vars0),
+        exact.append(dict(text=tag,first=offset,seed=r['seed'],bases=len(split),markers=len(vars0),
                           optional=len(split&merged),start=r['genome']['start'] or '',
                           end=r['genome']['end'],unseen=''.join(sorted(set(''.join(ws))-set(act))),
                           empty=sum(not w for row in rows for w in row),lines=len(rows),
                           exact=sum(x['same'] for x in compare[-10:])))
-    write('published.csv',compare)
-    write('tables.csv',exact)
+    write('chronicles.csv' if diagnostic else 'published.csv',compare)
+    write('alternate.csv' if diagnostic else 'tables.csv',exact)
     for tag in ['ZL']+list(BOOKS.values()):
         rows=[c['same'] for c in compare if c['text']==tag]
         print(tag,sum(rows),len(rows))
@@ -98,3 +102,4 @@ def run():
 
 if __name__=='__main__':
     run()
+    run(True)
