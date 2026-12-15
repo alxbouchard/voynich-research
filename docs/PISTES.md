@@ -2,7 +2,9 @@
 
 ## État au 15 décembre 2026
 
-Les 51 phases et 148 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 149 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 149.** Les [marques au bord](../research/2026-12-15-au-bord-du-cahier/RAPPORT.md) renseigneraient sur l’empilement au moment de la numérotation. Un dessin qui traverse le pli du parchemin pose une autre question, celle des pages que l’artisan a pu travailler côte à côte.
 
 **Après l’étude 148.** La [revue des bas de page](../research/2026-12-15-reclames/RAPPORT.md) distingue la reprise d’un texte et une simple superposition des feuilles. De petits traits sous les marques des cahiers 1 et 3 demandent un contrôle géométrique séparé avant toute hypothèse d’ordre.
 

@@ -203,3 +203,7 @@ Les poids reportés dans le [tableau](../research/2026-12-15-poudres-et-mesures/
 ## Étude 148 du 15 décembre 2026
 
 [Accès aux clichés](../research/2026-12-15-reclames/METHODS.md) · [IRHT](https://lemo.irht.cnrs.fr/45/enjeux-scientifiques.htm) · [Munich, Cgm 730](https://kdih.badw.de/datenbank/handschrift/87/1/8) · [Yale, MS 408](../research/2026-12-15-reclames/resultats/yale.csv) · [Zandbergen](https://www.voynich.nu/descr.html) · [Davis](https://manuscriptroadtrip.wordpress.com/2025/01/19/voynich-codicology/).
+
+## Étude 149 du 15 décembre 2026
+
+[Stolfi sur 8v](https://ic.unicamp.br/~stolfi/voynich/Notes/040/html/f8v.htm) · [Notice sur 24v](https://simoneresearch.com/research/voynich/explorer/f24v/?w=f24v.3.w3) · [Discussion sur le 46v](https://ciphermysteries.com/2009/03/23/glen-claston-on-binding) · [Photographies et empreintes](../research/2026-12-15-au-bord-du-cahier/resultats/sources.csv).

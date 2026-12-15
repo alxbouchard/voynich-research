@@ -195,3 +195,7 @@ Contrôles de [dictée](../research/2026-12-15-dictee-des-blancs/resultats/dicte
 ## 15 décembre 2026 UTC · Étude 148
 
 [Notes visuelles](../research/2026-12-15-reclames/versos.csv) sur 111 bandes puis 44 détails et 20 débuts. [Calage](../research/2026-12-15-reclames/resultats/registration.csv) sur la partie gauche d’une inscription puis vérification de la partie droite sans la déplacer.
+
+## 15 décembre 2026 UTC · Étude 149
+
+[Pointages de deux séries](../research/2026-12-15-au-bord-du-cahier/points.csv) au 8v et au 24v. Cinq contrôles sur des éléments revus, sept numéros en concurrence. [Projection secondaire](../research/2026-12-15-au-bord-du-cahier/APRES.md) sensible à l’ombre et à l’encre des autres traits.

@@ -89,3 +89,5 @@ L’[étude 145](research/2026-12-15-lettres-abregees/METHODS.md) crédite Micha
 [Étude 147](research/2026-12-15-contrepartie/METHODS.md). **Ryan Allen, Voynich glyph map, [ryanallen.com/voynich](https://ryanallen.com/voynich/glyph-map.html)**, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Les positions, mesures et coordonnées des recadrages ont été filtrées, combinées ou transformées à partir de la carte et des photographies du MS 408 de la Beinecke Rare Book and Manuscript Library, Yale University. [Édition et crédits des contributeurs](research/2026-12-12-unites-de-lecture/references/allen-2026-11-22/README.md).
 
 [Étude 148](research/2026-12-15-reclames/METHODS.md). Observations et coordonnées sur les photographies du MS 408, Beinecke Rare Book and Manuscript Library, Yale University, et du Cgm 730 de la Bayerische Staatsbibliothek. Extraits des transcriptions [ZL3b et IT2a](voynich_phase15/data/).
+
+[Étude 149](research/2026-12-15-au-bord-du-cahier/METHODS.md). Mesures et schéma des marques du MS 408 de la Beinecke Rare Book and Manuscript Library, Yale University. Photos de Yale et vues de [Jason Davies](https://www.jasondavies.com/voynich/).
