@@ -2,9 +2,11 @@
 
 **Il existe au moins deux façons très différentes de placer les cinq mots proposés par Hauer et Kondrak. Aucune des cinq positions ne s’impose.** En prenant l’une des préparations possibles de la page, on peut toutefois isoler une contrainte de clé. Cette contrainte contredit celle de la première ligne publiée en 2018. Les essais des auteurs sont distincts. Je compare ce qu’il faudrait pour en faire **une seule** lecture du manuscrit.
 
+**Complément de l’[étude 124](../2026-12-15-lettres-repetees/RAPPORT.md).** Le fichier publié par Reddy donne une autre version de f1r. Ses 72 premiers groupes comptent 243 positions, dont deux astérisques. Les résultats ci-dessous restent propres aux préparations de `voynich.now` annoncées ici.
+
 ## Une lettre supplémentaire
 
-Dans [la publication de 2016, p. 84, `5.4](https://aclanthology.org/Q16-1006.pdf#page=10), les auteurs signalent cinq exemples après inspection d’une sortie de programme. Ils n’indiquent pas leur emplacement. Le tableau donne deux possibilités trouvées ici avec les seuls groupes sans astérisque. Les positions sont des rangs à partir de 1, dans les 72 premiers groupes de f1r. Les gloses viennent des auteurs et ne désignent aucun dessin identifié.
+Dans [la publication de 2016, p. 84, section 5.4](https://aclanthology.org/Q16-1006.pdf#page=10), les auteurs signalent cinq exemples après inspection d’une sortie de programme. Ils n’indiquent pas leur emplacement. Le tableau donne deux possibilités trouvées ici avec les seuls groupes sans astérisque. Les positions sont des rangs à partir de 1, dans les 72 premiers groupes de f1r. Les gloses viennent des auteurs et ne désignent aucun dessin identifié.
 
 | Forme donnée | Glose proposée | Possibilité A | Possibilité B |
 |---|---|---|---|

@@ -1,6 +1,6 @@
 # 121 · Cinq mots dont on ignore l’emplacement
 
-15 décembre 2026. [Hauer et Kondrak, p. 84, `5.4](https://aclanthology.org/Q16-1006.pdf#page=10) citent cinq sorties choisies après examen d’un essai par unigrammes. Elles appartiendraient aux 72 premiers mots de la partie botanique (241 caractères). La publication ne fournit ni les positions ni l’entrée complète. Après vérification du PDF à fort grossissement, en supprimant le point du shin, je lis dans l’ordre imprimé **הצר, איכר, אור, אויר, אש**. Retenir exclusivement ces graphies. Les cinq mots sont suggérés par un calcul. Aucun n’est une traduction garantie.
+15 décembre 2026. [Hauer et Kondrak, p. 84, section 5.4](https://aclanthology.org/Q16-1006.pdf#page=10) citent cinq sorties choisies après examen d’un essai par unigrammes. Elles appartiendraient aux 72 premiers mots de la partie botanique (241 caractères). La publication ne fournit ni les positions ni l’entrée complète. Après vérification du PDF à fort grossissement, en supprimant le point du shin, je lis dans l’ordre imprimé **הצר, איכר, אור, אויר, אש**. Retenir exclusivement ces graphies. Les cinq mots sont suggérés par un calcul. Aucun n’est une traduction garantie.
 
 ## L’inconnue porte sur les emplacements
 
