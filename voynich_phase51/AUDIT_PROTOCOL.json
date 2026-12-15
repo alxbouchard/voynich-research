@@ -1,0 +1,93 @@
+{
+  "phase": 51,
+  "status": "PASS_STATIC_AND_INPUT_RECONSTRUCTION_NO_TRAINING_EXECUTED",
+  "author_role": "Independent audit agent /root/phase43_anchor_audit",
+  "scope": "Read-only review of protocol, wrapper and native dependency path; independent standard-library reconstruction from primary IE-CoR tables. This is not dynamic optimizer validation or semantic validation.",
+  "snapshot_sha256": {
+    "PROTOCOL.json": "337974bc6a85c8729aaeb1c60a90ffe35aa25fd8b21c9c416a0684ee4c33b72b",
+    "prepare.py": "e205a80a19462be3555e3135c308430c3fcb4c40f71c938a0198379255076a78",
+    "run.py": "370ae40ee4ceccab691e89bbd7fae885987f72e0763c818a96525237c1bb4bae",
+    "worker.py": "9e7aec7ce3f9008492a923f2403323c35fc6b0f0048accecc8831c10b1a2a94f",
+    "evaluator.py": "25fd0cbe168db3daec10cd1f3b32f1b020d05d9f99067d9b5dd8b248a92cab8c",
+    "data/train.tsv": "639578bad460b75d0a846b50c81a9a016d4c7fdf34481618d9dc02f09fc88670",
+    "data/test.tsv": "0f0d7acf697d79f925254594fced1db680f6fd4650caa966b1226aa079ee3bba",
+    "data/vocab.words": "c1a18b20913e4cae2ac516872113f2dcea8d70218ef2e95bcd45fa3b5f86c02d",
+    "data/GOLD.json": "ba4c37a31369ae301070ffb1092e1663bdd3cd0ede035401220b7d48541377a3",
+    "data/INPUTS.json": "2ed36f5d880bf3c3b435bccadf1ff85da1551420d015c2cf45774b6275510e44"
+  },
+  "data_verification": {
+    "primary_source_commit": "dd1ebc997bc38c824fb18a1ef234bbf2c229420b",
+    "primary_files_verified_by_git_blob_size_and_sha256": 15,
+    "independently_rebuilt": [
+      "170 known forms after documented length removal and u+032F -> w canonicalization",
+      "166 unique normalized known candidates",
+      "All acceptable targets from expert non-doubtful Cognateset_ID memberships",
+      "92/31 SHA256-based split",
+      "Independent shuffle seeds51101 and51102",
+      "All62 artificial sequence strings and all123 inclusive source offsets",
+      "Latest train.tsv and test.tsv with opaque lang unk, byte-identical",
+      "vocab.words byte-identical"
+    ],
+    "counts": {
+      "train": {
+        "forms": 92,
+        "sequences": 46,
+        "characters": 511,
+        "alphabet": 24,
+        "with_cognate": 63
+      },
+      "test": {
+        "forms": 31,
+        "sequences": 16,
+        "characters": 162,
+        "alphabet": 23,
+        "with_cognate": 19
+      }
+    },
+    "known_vocabulary_size": 166,
+    "native_signs": 24,
+    "reserved_signs": 23,
+    "reserved_signs_all_seen_in_training": true,
+    "source_form_overlap_between_fit_and_reserve": false,
+    "normalization_limit": "Target scoring recognizes canonical IPA equivalence classes. Source length contrasts are removed and one additional collision results; this is not unique lexical meaning recovery.",
+    "final_tsv_reconstruction_note": "The later got-to-unk serialization change was separately rebuilt from primary forms and the frozen split/shuffle constants; latest hashes above supersede the initial reconstruction snapshot."
+  },
+  "static_dependency_review": {
+    "optimizer_source": "unchanged upstream ExtractTrainer/ExtractModelV2 via the four previously documented compatibility edits",
+    "unknown_model_input": "native Gothic code-point IDs only through AlignedTextBatch input_format=text",
+    "no_internal_true_word_objects": "prepare.py emits one serialized Word per concatenated sequence, word_idx0; only whole-sequence start/end remain observable",
+    "unknown_ipa": "syntactic placeholder a repeated by source code-point length; real Gothic Phonemic/Segments columns are not used in TSV construction",
+    "known_annotations": "same constant known target in every row; native evaluator scores are discarded",
+    "source_ids_concepts_and_cognates": "kept in GOLD.json, not TSV or optimizer arguments",
+    "reserved_source_data": "train manager initializes only data/train.tsv; reserve is directly constructed for inference after strict checkpoint load, never optimizer fitting",
+    "character_index_stability": "manager constructs fit alphabet first; explicit identity and order assertions require reuse for both inference partitions",
+    "vocabulary_stability": "BaseAlignedBatch.known_vocab content and character order explicitly checked against model.vocab",
+    "length_bounds": "driver min_word_length1, min_segment_length1, max_word_length9, max_segment_length18; observed maximum artificial sequence14, all source/candidate lengths fit",
+    "oracles_and_warm_start": "all three oracles, stems, supplied segmentation, downsampling and freq_hack disabled; no saved model initializes training",
+    "initial_final_comparability": "both load only model weights from own local checkpoints, then identically set insertion/deletion3.5, temperature0.2, context0, baseline1e-8, bij0, ent0, er0.5; setters are upstream global_property",
+    "result_selection": "all five named seeds; fixed3000 steps; fixed initial and final checkpoints, no best-seed choice",
+    "startup_checks": "Python AST parsing passed for prepare.py, run.py, worker.py, evaluator.py; no optimizer was executed by this auditor",
+    "fixes_confirmed": [
+      "replaced vacuous dl.known_vocab assertion by BaseAlignedBatch assertions",
+      "expanded candidate/span minimum to1, covering short known words",
+      "opaque unknown language name unk in prepared TSV"
+    ]
+  },
+  "protocol_review": {
+    "no_blocking_static_bug_found": true,
+    "strict_metric_scope": "whole original source span plus an acceptable canonical cognate target; denominator19 reserve forms with targets, not all31 forms",
+    "comparison_scope": "new artificial lexical calibration, not Luo2021 replication or historical continuous-text translation",
+    "parameter_selection": "fixed before outcome; no tuning after results allowed by protocol",
+    "randomization_scope": "conditional label-association reference as declared, not a general language-detection false-positive probability",
+    "no_run_outputs_present_at_audit": true
+  },
+  "limitations": [
+    "Static code and input reconstruction do not establish that all3000 optimizer steps, gradient updates, checkpoint writing or inference will succeed.",
+    "GOLD remains physically accessible; this audit checks explicit dependency paths, not an operating-system access sandbox.",
+    "The known lexicon is supplied from the same170-concept source list and contains possible reserve targets; only unknown source forms are held out.",
+    "The two-consecutive-lexeme construction preserves sequence ends and includes one singleton; it is not an unsegmented historical document.",
+    "The driver declares two-job concurrency in protocol but run.py executes one seed; the external orchestrator must enforce the concurrent-job limit.",
+    "The independent metric implementation is separately audited by the mathematics agent; this report does not certify its executable statistical tests.",
+    "FREEZE.json is to be created after this audit; this audit does not assert a not-yet-present freeze manifest was checked."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "inherited_source_record": {
+    "path": "voynich_phase10/data/source_inputs.json",
+    "bytes": 8736473,
+    "sha256": "b952a4cbfffa12330b0db72d5600b4fe62f0ab57d483b88adaa1bc83f1a31d28",
+    "source_archive_phase": 10,
+    "source_member": "voynich_phase10/data/source_inputs.json",
+    "storage": "gzip",
+    "stored_path": "artifacts/compressed/b952a4cbfffa12330b0db72d5600b4fe62f0ab57d483b88adaa1bc83f1a31d28.gz",
+    "stored_bytes": 575373
+  },
+  "targets": {
+    "latin": {
+      "phase10_case": "Latin_Pliny",
+      "source_words_sha256": "f2b175dc3537a78a08dcaf5a5fe9bf3e4b2356d6ded405342ce7415704da2ae8",
+      "words": 8954,
+      "normalized_characters": 51668,
+      "analyst_prior_exposure": true
+    },
+    "italian": {
+      "phase10_case": "Italian_Paradiso",
+      "source_words_sha256": "f6fbe09fe66045e56a70b718cb27f7a5f1ddba1087381a36fac291971365097b",
+      "words": 32824,
+      "normalized_characters": 127938,
+      "analyst_prior_exposure": true
+    }
+  }
+}

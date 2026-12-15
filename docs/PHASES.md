@@ -1,5 +1,7 @@
 # Index des phases
 
+[Reproduction des phases 37 à 51](REPRODUCTION_37_51.md) · [Inventaires et programmes](../reproduction/README.md) · [Portée des contrôles par phase](../reproduction/replay_2026-12-15.json)
+
 Les rapports sont conservés intégralement. Les extractions texte facilitent la recherche, mais ne remplacent pas les images et tableaux du PDF.
 
 | Phase | Rapport | Texte intégral | Notice et fichiers |

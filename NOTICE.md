@@ -12,6 +12,16 @@ Le texte latin César et ses dérivés normalisés restent sous CC BY-SA 4.0 sel
 
 Les sources intégrales non autorisées à la redistribution de certains décodeurs ne sont pas ajoutées. Les scripts d'acquisition conservent leurs versions et empreintes. Les traductions revendiquées par des projets tiers ne sont pas redistribuées comme résultats de ce projet.
 
+### Matériaux des phases 37 à 51
+
+Les [témoins littéraires de phase 37](voynich_phase37/SOURCES.json) sont les fichiers intégraux de Project Gutenberg, avec leurs mentions et leurs conditions originales. [Arthur Conan Doyle, *The Adventures of Sherlock Holmes*](voynich_phase37/sources/doyle.txt) · [Miguel de Cervantes, *Don Quijote*](voynich_phase37/sources/cervantes.txt) · [Jules Verne, *Le tour du monde en quatre-vingts jours*](voynich_phase37/sources/verne.txt).
+
+> This eBook is for the use of anyone anywhere in the United States and most other parts of the world at no cost and with almost no restrictions whatsoever. You may copy it, give it away or re-use it under the terms of the [Project Gutenberg™ License](https://www.gutenberg.org/policy/license.html) included with this eBook or online at www.gutenberg.org. If you are not located in the United States, you will have to check the laws of the country where you are located before using this eBook.
+
+Les fichiers Timm gardent leur [licence MIT](voynich_phase38/sources/timm/LICENSE). Voir les notices du [corpus PEN de Thibault Clérice et collaborateurs](voynich_phase39/NOTICE.md) et de la [base IE-CoR de Paul Heggarty, Cormac Anderson et Matthew Scarborough](voynich_phase51/NOTICE.md), sous [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), pour les versions et les transformations. Le [texte de la licence IE-CoR](voynich_phase51/sources/iecor/LICENSE) est fourni. Les fichiers de contrôle Naibbe conservent la [licence de Michael Greshko](voynich_20261028/controls/LICENSE_GRESHKO). Le [dossier CTTS de George Lasry et de l’équipe CrypTool 2](voynich_phase49/NOTICE.md) distingue les sources acquises sous Apache 2.0, les textes de comparaison et le programme de mesure du projet. Les [inventaires de restauration](reproduction/README.md) conservent les empreintes des fichiers tiers et la distinction entre sources fournies et acquisitions séparées.
+
+### Portée
+
 Aucune licence globale n'est déclarée pour le dépôt à ce stade. Les droits des documents et programmes originaux du projet ne doivent pas être interprétés comme modifiant les droits des tiers.
 
 Les [adaptations de la carte des signes](research/2026-12-12-unites-de-lecture/references/allen-2026-11-22/README.md) sont créditées à Ryan Allen et aux contributeurs nommés dans la notice, sous [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Les coordonnées réemploient également les repérages du Voynichese Project et les fichiers cités dans les [sources des images](research/2026-12-12-unites-de-lecture/images/SOURCES.json). Les détails photographiques liés depuis les rapports sont servis par la Beinecke Rare Book and Manuscript Library, Yale University, MS 408.

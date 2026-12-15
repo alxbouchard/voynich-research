@@ -1,0 +1,37 @@
+{
+  "dataset": "https://huggingface.co/datasets/comma-project/pen-alignment-pairs",
+  "revision": "c55a9f21e1aea6d8e8d84fac4417a6683596a5e1",
+  "paper": "https://arxiv.org/html/2602.13905v1",
+  "license": "CC BY 4.0",
+  "downloaded_utc": "2026-11-17T16:30:52.895468+00:00",
+  "used": "test Parquet only; public validation downloaded for inventory, not used for training or selection",
+  "files": {
+    "validation-00000-of-00001.parquet": "93ffea0bad0f1068cbeb7241fa6e3474e001f0a443ea0885a1aaa89204b502c9",
+    "metadata.json": "b9fc4e6e4352ffb3a42ad739b9d7470b82f1c4f405fc0ccd0e01b583420c9bf1",
+    "README.md": "b714a2d7b6f617dfa0d8106328d900b8faea7a4bc1e1fae1daf45c0ab023d2c7",
+    "test-00000-of-00001.parquet": "97e799b0973cd79418ad82d35af3d321a33cc047f27d3b2b4b783fa8248d7cd0",
+    "records.json": "90cb750966784198ed98a5ac1a5cad0ace2091b2746695ff5c97452d3f1772d8"
+  },
+  "other_consulted": [
+    {
+      "url": "https://huggingface.co/datasets/comma-project/comma-jsonl",
+      "decision": "Automatic transcription, not independent expansion ground truth."
+    },
+    {
+      "url": "https://github.com/HTRomance-Project/medieval-italian",
+      "decision": "Manually transcribed Italian, no paired expansion source established in this turn."
+    },
+    {
+      "url": "https://huggingface.co/datasets/mschonhardt/bdd-abbreviations-augmented",
+      "decision": "Parallel Latin data with duplicated sliding windows; not used for this experiment."
+    },
+    {
+      "url": "https://arxiv.org/html/2607.09291",
+      "decision": "Banded expansion approach inspected; not replicated."
+    },
+    {
+      "url": "https://www.litterae.eu/cappelli/en.php",
+      "decision": "Public demo restricted to G/Z; full paid service not accessed."
+    }
+  ]
+}

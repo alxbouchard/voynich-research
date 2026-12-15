@@ -22,7 +22,7 @@ Le contrôle Yoshida compare des parseurs sur le même interlinéaire, sans four
 
 ## 2. Yoshida : témoin de traitement, pas témoin sémantique
 
-Source primaire : [seeton/Voynich-public](https://github.com/seeton/Voynich-public/tree/8920f2e506fce4c2c5a1245fb21a312f25655f1b), commit **`8920f2e506fce4c2c5a1245fb21a312f25655f1b`**, daté du 13 août 2026. Trois fichiers ont été acquis au commit et vérifiés par SHA de blob Git; leurs SHA-256 figurent dans [SOURCE_CHECKS.json](../../../docs/PIECES_REFERENCES.md#piece-39bb5144a9c936).
+Source primaire : [seeton/Voynich-public](https://github.com/seeton/Voynich-public/tree/8920f2e506fce4c2c5a1245fb21a312f25655f1b), commit **`8920f2e506fce4c2c5a1245fb21a312f25655f1b`**, daté du 13 août 2026. Trois fichiers ont été acquis au commit et vérifiés par SHA de blob Git; leurs SHA-256 figurent dans [SOURCE_CHECKS.json](SOURCE_CHECKS.json).
 
 - [summary.json, ligne 5](https://github.com/seeton/Voynich-public/blob/8920f2e506fce4c2c5a1245fb21a312f25655f1b/analysis/results/label_locality/summary.json#L5) précise pour son ordre de pages : “it is not production chronology or metric physical distance.” Les comptes 883/1 021/747 figurent aux lignes 10–12; la limite sémantique est explicitée ligne 7.
 - [manifest.json, lignes 39–59](https://github.com/seeton/Voynich-public/blob/8920f2e506fce4c2c5a1245fb21a312f25655f1b/analysis/results/label_locality/manifest.json#L39) documente le retrait public des champs textuels `known_tokens` et `raw_text`. Il donne les empreintes de l'interlinéaire et de l'EVT aux lignes 10–12.

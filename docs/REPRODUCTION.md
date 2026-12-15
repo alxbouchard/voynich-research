@@ -1,5 +1,7 @@
 # Reproduire et vérifier
 
+**Pour les phases 37 à 51**, suivre le [guide de vérification et de rejeu](REPRODUCTION_37_51.md). Les commandes historiques supposent des données qui doivent d’abord être préparées dans un dossier distinct. Le [registre technique](../reproduction/README.md) distingue les entrées fournies, les acquisitions, les dérivés et les journaux privés.
+
 ## 1. Vérifier l'édition
 
 Depuis la racine du dépôt :

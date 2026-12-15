@@ -1,0 +1,26 @@
+{
+  "phase": 50,
+  "status": "published_core_executed_technical_controls_only",
+  "project_status": "NOT_TRANSLATION",
+  "upstream_xib": "50dd1d4133ad154d89f37c476ad7a4adff06e970",
+  "upstream_dev_misc": "8cb3c73bebe444dd22da25e44a3fe05d13aff8c5",
+  "original_source_blobs": 103,
+  "runtime_edits": 4,
+  "technical_runs": 3,
+  "training_steps_per_run": 5,
+  "original_paper_replicated": false,
+  "linguistic_calibration_run": false,
+  "manuscript_run": false,
+  "decipherment_goal_achieved": false,
+  "translation_validated": false,
+  "published_or_pushed": false,
+  "known_limitations": [
+    "Missing original aligned phonetic datasets",
+    "Native A@10 aggregation absent from inspected code",
+    "Tiny artificial technical fixture, no independent language holdout",
+    "No Voynich text passed to model"
+  ],
+  "annotation_invariance_passed": true,
+  "independent_verification": "SMOKE_VERIFICATION.json",
+  "linguistic_calibration_passed": null
+}

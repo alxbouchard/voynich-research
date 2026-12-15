@@ -1,9 +1,11 @@
 # Reproduction hors ligne
 
+**Édition GitHub du 15 décembre 2026.** Depuis la racine, préparer un dossier neuf avec `python3 -B tools/restore_phases.py stage 48 essai48 --download`. Les commandes ci-dessous concernent `essai48/`. [Sources, prérequis et limites](../docs/REPRODUCTION_37_51.md).
+
 Depuis la racine du dépôt, avec Python, NumPy, pandas et matplotlib :
 
 ```bash
-python3 voynich_phase48/src/analyse.py --out chemin-local/voynich-phase48-replay
+python3 voynich_phase48/src/analyse.py --out sorties48
 python3 voynich_phase48/src/provenance_audit.py
 python3 voynich_phase48/src/verify_independent.py
 ```

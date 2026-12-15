@@ -1,0 +1,25 @@
+{
+  "phase": 46,
+  "status": "completed_negative_descriptive_transfer",
+  "boundary": "NOT_TRANSLATION",
+  "frozen_commit": "ce6bc93aa4b07f72a5d99825b4922e20499b393d",
+  "labels": 9,
+  "targets": 8,
+  "page_groups_min_max": [
+    4,
+    14
+  ],
+  "configurations": 4,
+  "target_exact_hits": 0,
+  "approximate_direction_maintained": false,
+  "mean_approximate_ranks": {
+    "ZL/split": "113/336",
+    "ZL/join": "321/896",
+    "IT/split": "583/1344",
+    "IT/join": "583/1344"
+  },
+  "strict_agreement_rescues_direction": false,
+  "new_plaintext_verified": false,
+  "decipherment_goal_achieved": false,
+  "decision": "Do not infer a general rewrite or meaning from phase45 approximate neighbors; weaker-association transfer failed descriptively."
+}

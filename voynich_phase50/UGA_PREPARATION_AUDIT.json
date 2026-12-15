@@ -1,0 +1,155 @@
+{
+  "status": "INPUT_PROVENANCE_VERIFIED_PHONETIC_PREPARATION_NOT_AVAILABLE",
+  "ready_for_tacl_training": false,
+  "training_tsv_written": false,
+  "ipa_values_invented": false,
+  "source": {
+    "path": "inputs/uga-heb.small.no_spe.cog",
+    "bytes": 37020,
+    "sha256": "1130868034559949a62d0b63ed303a2260ebeadb3d909c1387ff30ef8e8d8c9d",
+    "git_blob_sha": "e512824bc946f1c841eb7bbc105a7101207c5a11",
+    "primary_blob_match": true,
+    "primary_commit": "480bad2487820e3737fecfdd108214efa769e34b",
+    "url": "https://github.com/j-luo93/NeuroDecipher/blob/480bad2487820e3737fecfdd108214efa769e34b/data/uga-heb.small.no_spe.cog",
+    "rows_without_header": 4535,
+    "both_sides_present": 221,
+    "ugaritic_only_rows": 514,
+    "hebrew_only_rows": 3800,
+    "both_sides_missing_rows": 0,
+    "duplicate_raw_rows": 0
+  },
+  "languages": {
+    "ugaritic": {
+      "rows_with_words": 735,
+      "missing_rows": 3800,
+      "rows_with_alternatives": 0,
+      "word_occurrences_in_file": 735,
+      "unique_word_forms": 735,
+      "character_occurrences": {
+        "$": 92,
+        "&": 9,
+        "*": 17,
+        "<": 107,
+        "@": 15,
+        "H": 54,
+        "S": 45,
+        "T": 11,
+        "Z": 7,
+        "a": 69,
+        "b": 211,
+        "d": 107,
+        "g": 49,
+        "h": 102,
+        "i": 57,
+        "k": 144,
+        "l": 242,
+        "m": 260,
+        "n": 222,
+        "p": 96,
+        "q": 66,
+        "r": 210,
+        "s": 39,
+        "t": 220,
+        "u": 20,
+        "v": 61,
+        "w": 109,
+        "x": 51,
+        "y": 176,
+        "z": 23
+      },
+      "symbols_outside_lowercase_ascii_letters": [
+        "$",
+        "&",
+        "*",
+        "<",
+        "@",
+        "H",
+        "S",
+        "T",
+        "Z"
+      ],
+      "ipa_mapping": null
+    },
+    "hebrew": {
+      "rows_with_words": 4021,
+      "missing_rows": 514,
+      "rows_with_alternatives": 62,
+      "word_occurrences_in_file": 4105,
+      "unique_word_forms": 4103,
+      "character_occurrences": {
+        "$": 728,
+        "&": 167,
+        "<": 711,
+        "H": 633,
+        "S": 374,
+        "T": 181,
+        "a": 785,
+        "b": 1152,
+        "d": 483,
+        "g": 300,
+        "h": 1444,
+        "k": 811,
+        "l": 1210,
+        "m": 1790,
+        "n": 1120,
+        "p": 450,
+        "q": 433,
+        "r": 1199,
+        "s": 221,
+        "t": 1412,
+        "w": 2657,
+        "y": 2164,
+        "z": 214
+      },
+      "symbols_outside_lowercase_ascii_letters": [
+        "$",
+        "&",
+        "<",
+        "H",
+        "S",
+        "T"
+      ],
+      "ipa_mapping": null
+    }
+  },
+  "author_format_contract": {
+    "url": "https://github.com/j-luo93/NeuroDecipher/blob/480bad2487820e3737fecfdd108214efa769e34b/data/README.md",
+    "contract": "Tab-separated languages; same-row entries are cognates; underscore means missing; vertical bar separates alternatives.",
+    "scope": "The small subset is documented for ACL 2019. It is not the absent TACL 2021 processed aligned corpus."
+  },
+  "upstream_tacl": {
+    "commit": "50dd1d4133ad154d89f37c476ad7a4adff06e970",
+    "rule_based_transcriber_language_keys": [
+      "got",
+      "germ"
+    ],
+    "transcriber_sha256": "95b0e7d311db2981ebc2847f87becef318d2e7867246949b41345c80cd5522b6",
+    "generator_sha256": "3fbc4ddfc05833ccdeda0a02a0c45b5ece9f596930bc672910b683e6aa96853d",
+    "generator_imports_not_in_tacl_tree": [
+      "xib.data_prepare.table",
+      "xib.gothic.core"
+    ],
+    "generator_scope": "The provided main script builds Gothic/Old English data; its embedded rule map covers Gothic and the germ alias, not Hebrew or Ugaritic."
+  },
+  "bounded_primary_search": [
+    "https://github.com/j-luo93/DecipherUnsegmented/tree/3cdd0f42572a6af5f4c386a09f322d8fbf3b8347",
+    "https://github.com/j-luo93/xib/tree/50dd1d4133ad154d89f37c476ad7a4adff06e970",
+    "https://github.com/j-luo93/xib/blob/ec06a4d62b8187b23966ae713f1b91a6ad4362d0/notebooks/preprocess.ipynb",
+    "https://github.com/j-luo93/NeuroDecipher/blob/480bad2487820e3737fecfdd108214efa769e34b/README.md",
+    "https://github.com/j-luo93/NeuroDecipher/blob/480bad2487820e3737fecfdd108214efa769e34b/data/README.md",
+    "https://aclanthology.org/2021.tacl-1.5.pdf",
+    "https://aclanthology.org/P10-1107.pdf"
+  ],
+  "missing_evidence": [
+    "A primary documented conversion from this exact ASCII Hebrew symbol inventory to the intended IPA convention.",
+    "The authors' TACL 2021 uga.real.small.tsv and heb.real.stems, or a reproducible source-supported reconstruction of their phonetic preprocessing."
+  ],
+  "next_step": "Preserve raw forms and cognate evaluation labels. Obtain an explicit primary mapping before writing IPA fields. Any later reconstructed dataset must have a distinct manifest and must not be described as an exact paper replication.",
+  "not_semantic_validation": true,
+  "limitations": [
+    "No mapping is inferred from cognate pairs or shared character spellings.",
+    "No alphabetic ASCII label is silently treated as an IPA phoneme.",
+    "Failure to locate a mapping in this bounded audit does not establish that no mapping exists elsewhere.",
+    "Counts describe the published file, not historical corpus frequencies or successful decipherment."
+  ]
+}

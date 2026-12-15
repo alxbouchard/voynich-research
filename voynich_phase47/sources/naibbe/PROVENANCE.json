@@ -1,0 +1,156 @@
+{
+  "schema": "voynich.phase47.naibbe_source_provenance.v1",
+  "audit_timestamp_utc": "2026-11-17T18:05:29Z",
+  "status": "SOURCE_PROVENANCE_ONLY_NOT_TRANSLATION",
+  "upstream": {
+    "repository": "https://github.com/greshko/naibbe-cipher",
+    "pinned_commit": "5145f526b52741a6dca14201147f687e62c7162e",
+    "commit_url": "https://github.com/greshko/naibbe-cipher/commit/5145f526b52741a6dca14201147f687e62c7162e",
+    "commit_timestamp_utc": "2026-11-04T19:00:00Z",
+    "tree_sha_from_commit_metadata": "15601db47173bf18193c2662df7edd7a7bd63a9e",
+    "tree_api_url": "https://api.github.com/repos/greshko/naibbe-cipher/git/trees/5145f526b52741a6dca14201147f687e62c7162e?recursive=1",
+    "tree_response_truncated": false,
+    "blob_metadata_verified_with": "GitHub connector mcp__codex_apps__github_fetch, pinned recursive Git tree API; checked again immediately before writing this file.",
+    "readme_blob_sha1": "486782221285186c0f78dd9474b676e067cd4bea",
+    "readme_url": "https://github.com/greshko/naibbe-cipher/blob/5145f526b52741a6dca14201147f687e62c7162e/README.md"
+  },
+  "primary_sources": {
+    "author_project_page": "https://www.michaelgreshko.com/naibbe-cipher",
+    "paper_doi": "10.1080/01611194.2025.2566408",
+    "paper_url": "https://doi.org/10.1080/01611194.2025.2566408",
+    "supplementary_data_doi": "10.5281/zenodo.16415087",
+    "supplementary_data_url": "https://doi.org/10.5281/zenodo.16415087",
+    "supplementary_data_link_evidence": "The pinned upstream README and the paper data-availability statement link this DOI; the Zenodo archive was not downloaded or audited in this task.",
+    "paper_access_limit": "Direct publisher HTML/PDF fetch returned HTTP 403. The author page, source repository, and publisher-indexed section 2.6 and data-availability statement were read."
+  },
+  "files": [
+    {
+      "local_path": "LICENSE_GRESHKO",
+      "local_size_bytes": 1065,
+      "local_sha256": "07858c1fed3ec0eaecd58d16a5ac0ac9139474e99191dfb4fb9123e5af9c16da",
+      "local_git_blob_sha1": "d8595fb728ca999bab817239dc6e56f94fd08453",
+      "copied_from_repository_path": "voynich_20261028/controls/LICENSE_GRESHKO",
+      "same_bytes_as_local_phase1_archive": true,
+      "upstream_path": "LICENSE",
+      "upstream_blob_sha1": "6570cbe139bc3530b7d5f6f73d9aa8bc796950e5",
+      "upstream_size_bytes": 1064,
+      "upstream_pinned_url": "https://github.com/greshko/naibbe-cipher/blob/5145f526b52741a6dca14201147f687e62c7162e/LICENSE",
+      "upstream_git_blob_api_url": "https://api.github.com/repos/greshko/naibbe-cipher/git/blobs/6570cbe139bc3530b7d5f6f73d9aa8bc796950e5",
+      "local_bytes_identical_to_upstream": false,
+      "local_to_upstream_reconstruction_steps": [
+        "Remove exactly one final LF byte (0x0a)."
+      ],
+      "reconstructed_size_bytes": 1064,
+      "reconstructed_git_blob_sha1": "6570cbe139bc3530b7d5f6f73d9aa8bc796950e5",
+      "reconstructed_sha256": "e8fb5c1110aaa38618eab2013d1e7c5cae343efd21ea9859478df4930f7746bc",
+      "reconstruction_matches_pinned_git_blob": true,
+      "source_content_equivalent_after_recorded_newline_transformations": true,
+      "transformation_history_claim": "These are verified reversible byte transformations; the historical download or editing mechanism is not inferred."
+    },
+    {
+      "local_path": "decrypt_naibbe.py",
+      "local_size_bytes": 6753,
+      "local_sha256": "f12d9a88201d6580b1d2794cc5c47b3d5edcb3370a3780cea79c21b31f69dcf0",
+      "local_git_blob_sha1": "26124f8950985a96a88ace4773eec0bccc059e95",
+      "copied_from_repository_path": "voynich_20261028/controls/decrypt_naibbe.py",
+      "same_bytes_as_local_phase1_archive": true,
+      "upstream_path": "decrypt_naibbe.py",
+      "upstream_blob_sha1": "b56a1e6e615a7b2e31ad386efdf7e6f2ef2b9d7b",
+      "upstream_size_bytes": 6752,
+      "upstream_pinned_url": "https://github.com/greshko/naibbe-cipher/blob/5145f526b52741a6dca14201147f687e62c7162e/decrypt_naibbe.py",
+      "upstream_git_blob_api_url": "https://api.github.com/repos/greshko/naibbe-cipher/git/blobs/b56a1e6e615a7b2e31ad386efdf7e6f2ef2b9d7b",
+      "local_bytes_identical_to_upstream": false,
+      "local_to_upstream_reconstruction_steps": [
+        "Remove exactly one final LF byte (0x0a)."
+      ],
+      "reconstructed_size_bytes": 6752,
+      "reconstructed_git_blob_sha1": "b56a1e6e615a7b2e31ad386efdf7e6f2ef2b9d7b",
+      "reconstructed_sha256": "1c18514bbaba914989f1961f41a3930b7c1afe81d6db37b07b1dd7d9e6ea3b49",
+      "reconstruction_matches_pinned_git_blob": true,
+      "source_content_equivalent_after_recorded_newline_transformations": true,
+      "transformation_history_claim": "These are verified reversible byte transformations; the historical download or editing mechanism is not inferred."
+    },
+    {
+      "local_path": "naibbe_cv_vc_reuse.py",
+      "local_size_bytes": 23133,
+      "local_sha256": "542fbd28602c256974a525baac62d8d5f4bf7a18a6d5f91805b86baff57ca025",
+      "local_git_blob_sha1": "7d3ac9877ccbbb7e62aceac3c32293c620374862",
+      "copied_from_repository_path": "voynich_20261028/controls/naibbe_cv_vc_reuse.py",
+      "same_bytes_as_local_phase1_archive": true,
+      "upstream_path": "naibbe_cv_vc_reuse.py",
+      "upstream_blob_sha1": "77c9a6d72f92fc5dec52756676a34dcc10b7fe56",
+      "upstream_size_bytes": 23132,
+      "upstream_pinned_url": "https://github.com/greshko/naibbe-cipher/blob/5145f526b52741a6dca14201147f687e62c7162e/naibbe_cv_vc_reuse.py",
+      "upstream_git_blob_api_url": "https://api.github.com/repos/greshko/naibbe-cipher/git/blobs/77c9a6d72f92fc5dec52756676a34dcc10b7fe56",
+      "local_bytes_identical_to_upstream": false,
+      "local_to_upstream_reconstruction_steps": [
+        "Remove exactly one final LF byte (0x0a)."
+      ],
+      "reconstructed_size_bytes": 23132,
+      "reconstructed_git_blob_sha1": "77c9a6d72f92fc5dec52756676a34dcc10b7fe56",
+      "reconstructed_sha256": "097b7130484dcd95ec3ffdac9f01bf0c8297a9837cb72723eb4d1cf8ec2b922d",
+      "reconstruction_matches_pinned_git_blob": true,
+      "source_content_equivalent_after_recorded_newline_transformations": true,
+      "transformation_history_claim": "These are verified reversible byte transformations; the historical download or editing mechanism is not inferred."
+    },
+    {
+      "local_path": "naibbe_tables.csv",
+      "local_size_bytes": 8500,
+      "local_sha256": "434683bbae338737f88b14dde7f2f1e74c9b3b4ba8ee06b7a3b0ac08cfbae533",
+      "local_git_blob_sha1": "2348045ffcac8309c1562b33b634102f5e9fd7d0",
+      "copied_from_repository_path": "voynich_20261028/controls/references/naibbe_tables.csv",
+      "same_bytes_as_local_phase1_archive": true,
+      "upstream_path": "references/naibbe_tables.csv",
+      "upstream_blob_sha1": "5cd34fb81d80faf3b4d57dbf1719c05ffde25302",
+      "upstream_size_bytes": 8913,
+      "upstream_pinned_url": "https://github.com/greshko/naibbe-cipher/blob/5145f526b52741a6dca14201147f687e62c7162e/references/naibbe_tables.csv",
+      "upstream_git_blob_api_url": "https://api.github.com/repos/greshko/naibbe-cipher/git/blobs/5cd34fb81d80faf3b4d57dbf1719c05ffde25302",
+      "local_bytes_identical_to_upstream": false,
+      "local_to_upstream_reconstruction_steps": [
+        "Remove exactly one final LF byte (0x0a).",
+        "Replace every remaining LF (0x0a) with CRLF (0x0d0a)."
+      ],
+      "reconstructed_size_bytes": 8913,
+      "reconstructed_git_blob_sha1": "5cd34fb81d80faf3b4d57dbf1719c05ffde25302",
+      "reconstructed_sha256": "4e7cfd54b7ec66515d39a51e11ec97e8e19b643b0b189124eebc3982e707dcec",
+      "reconstruction_matches_pinned_git_blob": true,
+      "source_content_equivalent_after_recorded_newline_transformations": true,
+      "transformation_history_claim": "These are verified reversible byte transformations; the historical download or editing mechanism is not inferred."
+    }
+  ],
+  "verification_method": {
+    "local_source_files_read_live": true,
+    "git_blob_hash_formula": "SHA1(b\"blob \" + decimal_byte_length + b\"\\x00\" + exact_file_bytes)",
+    "comparison": "Reconstruct upstream bytes using only the recorded newline transformations, then compare byte length and Git blob SHA-1 with the pinned GitHub tree metadata.",
+    "scope": "Provenance and static dependency inspection only. No encryption, decryption, Voynich parsing, or Voynich statistics were executed for this audit.",
+    "upstream_byte_identity_claimed": false,
+    "only_file_written": "voynich_phase47/sources/naibbe/PROVENANCE.json"
+  },
+  "decoder_key_scope": {
+    "classification": "KNOWN_TABLE_DECODER",
+    "entry_point": "decrypt_naibbe_file(..., glyph_table_path=\"references/naibbe_tables.csv\", ...)",
+    "dependency": "pandas.read_csv(glyph_table_path) supplies the substitution correspondence; build_reverse_mappings maps row glyphs to the final component of row code via code.split(\"_\")[-1].",
+    "code_loci": [
+      "decrypt_naibbe.py:39-58",
+      "decrypt_naibbe.py:146-152"
+    ],
+    "segmentation_scope": "Prefix/suffix splits and two-component compounds are tested against those already known maps. This is not recovery of unknown letter assignments.",
+    "unknown_key_attack_supplied_in_examined_tools": false,
+    "negative_claim_scope": "Inspected pinned README, root Python generators and decoder, decoder notebook, and complete repository file inventory. No general claim about all possible unpublished or external attacks.",
+    "author_claim_limit": "The author project page explicitly presents Naibbe as a constructed cipher model, not a solution of the Voynich manuscript.",
+    "phase47_interpretation_limit": "Testing a language such as (U union PS)* or its open-boundary substrings is a test of a specified token grammar. Acceptance alone does not recover a substitution key, plaintext, or translation."
+  },
+  "licensing": {
+    "standalone_license_file": "The upstream LICENSE and local LICENSE_GRESHKO contain the standard MIT notice, copyright (c) 2025 greshko.",
+    "source_headers_and_readme": "The Python source headers and pinned README contain a modified MIT notice for Software and Datasets, copyright (c) 2025 Michael A. Greshko, including a publication-citation condition.",
+    "notices_to_preserve": "Preserve the existing copyright and permission notices in source copies and substantial portions; retain LICENSE_GRESHKO. The standalone MIT file does not reproduce the additional source-header citation condition.",
+    "publication_citation_required": "Greshko, Michael A. (2025). The Naibbe cipher: a substitution cipher that encrypts Latin and Italian as Voynich Manuscript-like ciphertext. Cryptologia. https://doi.org/10.1080/01611194.2025.2566408",
+    "modified_mit_notice_verbatim_from_decoder_header": "Copyright (c) 2025, Michael A. Greshko\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software, datasets, and associated documentation files (the \"Software\nand Datasets\"), to deal in the Software and Datasets without restriction,\nincluding without limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software and Datasets, and to\npermit persons to whom the Software is furnished to do so, subject to the\nfollowing conditions:\n\n- The above copyright notice and this permission notice shall be included\n  in all copies or substantial portions of the Software and Datasets.\n- Any publications making use of the Software and Datasets, or any substantial\n  portions thereof, shall cite the Software and Datasets's original publication:\n\n> Greshko, Michael A. (2025). The Naibbe cipher: a substitution cipher that\n  encrypts Latin and Italian as Voynich Manuscript-like ciphertext.\n  Cryptologia. https://doi.org/10.1080/01611194.2025.2566408\n  \nTHE SOFTWARE AND DATASETS ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO\nEVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR\nOTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE AND DATASETS.\n",
+    "standalone_mit_notice_verbatim_from_local_license": "MIT License\n\nCopyright (c) 2025 greshko\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n\n"
+  },
+  "reproduction_caveat": {
+    "generator": "naibbe_cv_vc_reuse.py",
+    "cli_options_not_reliably_applied": "Several CLI options are parsed but main uses module globals, including USE_78_CARD_DECK and SPACE_REMOVAL_RATE. A future generation experiment must verify effective settings instead of assuming parsed flags control behavior.",
+    "no_source_files_modified": true
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "literary_sources": [
+    {
+      "name": "doyle",
+      "book_id": "1661",
+      "catalogue": "https://www.gutenberg.org/ebooks/1661",
+      "url": "https://www.gutenberg.org/cache/epub/1661/pg1661.txt",
+      "path": "sources/doyle.txt",
+      "sha256": "922e2a12ccb43a4c9544c260b2166c6ad2097aeb5957faeee113f173bb857cd0",
+      "bytes": 607606
+    },
+    {
+      "name": "cervantes",
+      "book_id": "2000",
+      "catalogue": "https://www.gutenberg.org/ebooks/2000",
+      "url": "https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+      "path": "sources/cervantes.txt",
+      "sha256": "534f41d59f7142163fa0964076ac6351845c006ea6433778be637fac6d5b04d7",
+      "bytes": 2225803
+    },
+    {
+      "name": "verne",
+      "book_id": "800",
+      "catalogue": "https://www.gutenberg.org/ebooks/800",
+      "url": "https://www.gutenberg.org/cache/epub/800/pg800.txt",
+      "path": "sources/verne.txt",
+      "sha256": "bd89ef4c406ae063a1eeba2ec0689532e8c83ecfb1fce742cdd22bc47cb888da",
+      "bytes": 462173
+    }
+  ],
+  "provenance": "Byte copies from phase36 archive verified against its manifest; no new editions or authors.",
+  "manuscript_records": [
+    {
+      "source_path": "voynich_phase23/data/ZL_records.json",
+      "path": "sources/ZL_records.json",
+      "sha256": "6f178d7ea66a6ad806ceb9afc0ab7c3a53005f6f9fd63f20a456f33d4b7e9317",
+      "bytes": 14015211
+    },
+    {
+      "source_path": "voynich_phase23/data/IT_records.json",
+      "path": "sources/IT_records.json",
+      "sha256": "300497d8908c1cc54188a813d97481311316c6f77240c8cea32e20b685a7cf22",
+      "bytes": 16304028
+    }
+  ],
+  "primary_reading": [
+    {
+      "title": "Rightward and Downward Grapheme Distributions in the Voynich Manuscript",
+      "author": "Patrick Feaster",
+      "year": 2022,
+      "url": "https://ceur-ws.org/Vol-3313/paper12.pdf",
+      "role": "Context: positional structure need not be isolated to line edges; not a replicated study or justification of any phonetic value."
+    },
+    {
+      "title": "The Beinecke Cipher (Voynich) Manuscript",
+      "url": "https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript",
+      "consulted": "2026-11-17",
+      "role": "Repository description still calls the text undeciphered."
+    }
+  ]
+}

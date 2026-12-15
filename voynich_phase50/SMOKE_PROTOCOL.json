@@ -1,0 +1,25 @@
+{
+  "claim": "Technical CPU execution and annotation-invariance check only; NOT_TRANSLATION",
+  "natural_language": false,
+  "voynich_input": false,
+  "variants": [
+    "base",
+    "rotated_labels",
+    "changed_unused_ipa"
+  ],
+  "training_steps": 5,
+  "seed": 50001,
+  "criterion": "all trained model tensors bitwise identical across variants",
+  "not_tested": [
+    "linguistic decipherment quality",
+    "TACL2021 A@10 reproduction",
+    "manuscript translation"
+  ],
+  "files": {
+    "TRUTH_NOT_TRAINING_INPUT.json": "d52cf705d8caf24d647b29e8c9f3190a3e29895f1ad3b3d4e9ea98d0d8fb0b4f",
+    "base.tsv": "a212c68cff5dab6e6c3e253d291a3b7ca78967e39145cc6b205a461ff322c321",
+    "changed_unused_ipa.tsv": "9fd82397acab115c3b66dfdf354a0739509be375b564d7c122c2b13a336256e4",
+    "rotated_labels.tsv": "87041e59d7f9bed83d9349d0eb3ce3dffa161f98c1e98ce16971a68add7e80dc",
+    "vocab.words": "7873b82aa67997c46222529af638a857b89edce899eca077f55d179454d61c2b"
+  }
+}

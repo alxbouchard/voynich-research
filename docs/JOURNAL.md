@@ -2,6 +2,10 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 15 décembre 2026 · Restaurer les preuves de calcul
+
+Les notices des phases 37 à 50 renvoyaient à 46 chemins de scripts absents du dépôt public. Quatre autres manquaient à la phase 51. Les 14 livraisons d’origine, les inventaires et le gel permettent de les [retrouver avec leurs auxiliaires](REPRODUCTION_37_51.md). Le commit local mentionné en phase 51 reste indisponible. Les 242 fichiers du gel ont été contrôlés, sans relancer l’entraînement. Les programmes de rejeu des phases 37 à 47 aboutissent à 1 328 fichiers identiques aux références. Le guide indique séparément les essais et les limites des phases 48 à 51. Un [second calcul à partir des tables](../tools/recount_127_146.py) confirme les chiffres des études 127 et 146. La restauration ne change aucune conclusion linguistique.
+
 | Étape | Décision ou correction |
 |---|---|
 | Phase 1 | Repartir de transcriptions authentifiées après constat que l'extrait de démonstration ne correspond pas à f1r. |

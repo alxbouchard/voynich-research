@@ -4,6 +4,8 @@
 
 **Aucun passage déchiffré.** [Peut-on remettre les lignes dans l’ordre ?](research/2026-12-15-fins-de-ligne/RAPPORT.md) · [Les tirages](research/2026-12-15-fins-de-ligne/resultats/ordre.svg) · [Vérification de la PR 7](research/2026-12-15-fins-de-ligne/METHODS.md)
 
+**Reproduction des phases 37 à 51.** Les [50 scripts cités dans les commandes](docs/REPRODUCTION_37_51.md) sont accessibles avec leurs auxiliaires. [Contrôles hors ligne et format des archives](reproduction/README.md) · [Recalcul des études 127 et 146](tools/recount_127_146.py). L’entraînement de phase 51 reste en pause.
+
 [Bilan final des études 102 à 154](research/2026-12-15-le-compte-des-lignes/BILAN_FINAL.md) · [Findings in English](research/2026-12-15-le-compte-des-lignes/FINDINGS.md) · [Animation, code et texte](research/2026-12-15-le-compte-des-lignes/film/README.md)
 
 Sur les premières lignes de paragraphe, l’écriture varie avec [l’espace que laisse la ligne du dessus](research/2026-12-15-blanc-au-dessus/RAPPORT.md). Deux détails du manuscrit permettent de vérifier l’observation [sur le 104r](https://collections.library.yale.edu/iiif/2/1006256/1648,2389,499,195/1200,/0/default.jpg) et de voir [un contre-exemple sur le 112v](https://collections.library.yale.edu/iiif/2/1006269/913,1910,1510,247/full/0/default.jpg). Les [parallèles historiques](research/2026-12-15-astres-et-humeurs/HISTOIRE.md) rendent plausible un manuel de consultation. Sa fonction et sa langue restent inconnues.

@@ -1,5 +1,7 @@
 # Reproduire la phase 41
 
+**Édition GitHub du 15 décembre 2026.** Depuis la racine, préparer un dossier neuf avec `python3 -B tools/restore_phases.py stage 41 essai41 --download`. Le programme historique de rejeu utilise le répertoire temporaire de macOS. Voir le [mode portable](../docs/REPRODUCTION_37_51.md#rejouer-les-phases-37-à-47). Les commandes ci-dessous concernent `essai41/voynich_phase41/`. [Sources, prérequis et limites](../docs/REPRODUCTION_37_51.md).
+
 Les entrées sont incluses. Le calcul descriptif utilise Python3.9.6 et sa bibliothèque standard. Le vérificateur d'images utilise Pillow11.3.0. La préparation des vues géométriques utilisait également NumPy1.26.4 ; cette dépendance n'est pas nécessaire pour refaire les analyses ou vérifier les images déjà conservées.
 
 Depuis ce dossier :

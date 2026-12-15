@@ -1,5 +1,7 @@
 # Reproduire la phase 40
 
+**Édition GitHub du 15 décembre 2026.** Depuis la racine, préparer un dossier neuf avec `python3 -B tools/restore_phases.py stage 40 essai40 --download`. Le programme historique de rejeu utilise le répertoire temporaire de macOS. Voir le [mode portable](../docs/REPRODUCTION_37_51.md#rejouer-les-phases-37-à-47). Les commandes ci-dessous concernent `essai40/voynich_phase40/`. [Sources, prérequis et limites](../docs/REPRODUCTION_37_51.md).
+
 Python 3.9.6 ; bibliothèque standard pour les équations et les calculs. Pillow 11.3.0 est utilisé par le contrôle des images et la préparation des recadrages. Toutes les entrées nécessaires sont incluses ; aucun accès réseau n'est nécessaire pour la reproduction.
 
 Depuis ce dossier :

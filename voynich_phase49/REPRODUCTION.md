@@ -1,8 +1,10 @@
 # Reproduction locale
 
+**Édition GitHub du 15 décembre 2026.** Depuis la racine, préparer un dossier neuf avec `python3 -B tools/restore_phases.py stage 49 essai49 --download`. Pour Java, utiliser le [lanceur isolé](../docs/REPRODUCTION_37_51.md#phase-49) qui contrôle les classes et évite le chemin de compilation fixe. Les commandes ci-dessous concernent `essai49/`. [Sources, prérequis et limites](../docs/REPRODUCTION_37_51.md).
+
 Environnement utilisé : Python 3.9.6, Temurin OpenJDK 25.0.1, macOS. Les scripts Python emploient la bibliothèque standard. Le chemin Java est déclaré dans `src/build.py` ; pour une autre machine, adapter seulement ce chemin et conserver la modification dans un journal. Le lanceur utilise un répertoire de compilation temporaire.
 
-Depuis la racine du dépôt :
+Séquence historique de référence. Les deux destinations indiquées par `chemin-local` sont à choisir et le répertoire Java fixe doit être isolé. Le guide ci-dessus donne le rejeu testé.
 
 ```bash
 python3 voynich_phase49/src/build.py

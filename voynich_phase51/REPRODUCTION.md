@@ -4,21 +4,20 @@ Ce document décrit les commandes de préparation, d'exécution et d'évaluation
 
 ## État de référence et environnement
 
-Le commit du dépôt de recherche gelé avant entraînement est `b38fa082fcc9e732114a54a636a68a8e64026888`. Son dossier `voynich_phase51/` contient les scripts, les 103 blobs amont, les sources IE-CoR et les données préparées. Les copies générées de `runtime/` ne sont pas versionnées; leurs empreintes font partie des 242 fichiers de [FREEZE.json](../docs/PIECES_REFERENCES.md#piece-d2b0a8f7459a01). `REGISTRATION.json`, lorsqu'il accompagne les résultats, rapporte la vérification du commit avant les premiers entraînements.
+La [fiche d’origine](REGISTRATION.json) indique `b38fa082fcc9e732114a54a636a68a8e64026888`. Cet identifiant local est introuvable sur la branche publique consultée le 15 décembre 2026. L’édition GitHub permet de retrouver le contenu des 139 fichiers figés avant exécution et de reconstruire les 103 copies de travail. Les 242 empreintes de [FREEZE.json](FREEZE.json) concordent. Cette correspondance ne rétablit ni l’objet Git ni son historique.
 
-L'environnement existant est `chemin-local/python`. [ENVIRONMENT.json](../docs/PIECES_REFERENCES.md#piece-e658c0b21b9c44) enregistre Python 3.9.6 sur macOS 27.0.1 ARM64, PyTorch 2.8.0, NumPy 1.26.4, pandas 1.5.3 et ipapy 0.0.9.0, ainsi que les autres versions observées. Ce venv hérite de `system-site-packages`; une installation entièrement propre n'a pas été validée. `requirements_runtime.txt` est un inventaire de versions utiles, pas une garantie de résolution sur toute plateforme. `requirements_added.txt` décrit les ajouts du venv. Le conflit déclaré entre l'outil hérité `inflect` et la version locale de `typeguard` concerne un outil non utilisé ici; aucun environnement Python global n'a été modifié.
+**Portée du rejeu du 15 décembre.** Les cinq entrées ont été régénérées et les dix contrôles de l’évaluateur ont réussi. Le [suivi des deux essais](../voynich_phase51_longbudget/fin_deux_essais/RAPPORT.md) reste distinct. Trois graines sont encore en pause, le critère global n’a pas été évalué et la phase n’a pas été appliquée au Voynich.
 
-Les exemples suivants supposent que ce venv existe encore et que le dépôt local possède le commit indiqué. Sur une autre machine, il faut reconstituer et documenter l'environnement avant de revendiquer une reproduction; les mêmes graines ne garantissent pas à elles seules des résultats numériques identiques entre plateformes.
+[ENVIRONMENT.json](ENVIRONMENT.json) enregistre Python 3.9.6 sur macOS ARM64, PyTorch 2.8.0, NumPy 1.26.4, pandas 1.5.3 et ipapy 0.0.9.0. L’environnement historique hérite de `system-site-packages`. [requirements_runtime.txt](requirements_runtime.txt) indique des versions, sans garantie de résolution sur toute plateforme. Une partie des bibliothèques provenait de l’environnement existant. Voir les [conditions de reproduction](../docs/REPRODUCTION_37_51.md#phases-50-et-51).
 
 ## Copie isolée et reconstruction du moteur
 
-Créer une nouvelle copie depuis le commit gelé, sans réutiliser un dossier contenant des entraînements. Adapter seulement le chemin du dépôt si nécessaire :
+Depuis la racine GitHub, après activation de l’environnement requis. La première commande prépare et vérifie les données sans entraîner de modèle. Les deux dernières reconstruisent la copie d’exécution et régénèrent les entrées en important le parseur tiers. Examiner les sources avant cette étape.
 
 ```sh
-PHASE51_REPRO="$(mktemp -d chemin-local/voynich-phase51-reproduction.XXXXXX)"
-git -C la copie locale du dépôt archive b38fa082fcc9e732114a54a636a68a8e64026888 voynich_phase51 | tar -x -C "$PHASE51_REPRO"
-cd "$PHASE51_REPRO/voynich_phase51"
-export PHASE51_PYTHON=chemin-local/python
+python3 -B tools/restore_phases.py stage 51 essai51 --download
+cd essai51/voynich_phase51
+export PHASE51_PYTHON="$(command -v python3)"
 PYTHONDONTWRITEBYTECODE=1 "$PHASE51_PYTHON" build_runtime.py
 PYTHONDONTWRITEBYTECODE=1 "$PHASE51_PYTHON" prepare.py
 ```
@@ -51,6 +50,8 @@ PY
 Un écart doit être expliqué avant de poursuivre. Ne pas recalculer `FREEZE.json` simplement pour rendre un environnement divergent acceptable. Les commandes de reconstruction ci-dessus sont destinées à une copie neuve, pas au répertoire d'une expérience en cours.
 
 ## Cinq graines, deux tâches simultanées au maximum
+
+**Protocole historique.** La reproduction des données se termine au contrôle ci-dessus. Les commandes suivantes engagent des calculs longs et demeurent ici pour documenter le protocole initial.
 
 Pour une graine, la commande est `"$PHASE51_PYTHON" run.py 51001 --python "$PHASE51_PYTHON"`. Le lanceur vérifie le gel et refuse un dossier `runs/<graine>` préexistant. Pour exécuter les cinq graines sans dépasser deux tâches concurrentes, lancer une seule fois le bloc suivant dans la copie neuve :
 

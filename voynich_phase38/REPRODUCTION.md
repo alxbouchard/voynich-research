@@ -1,5 +1,7 @@
 # Reproduire la phase 38
 
+**Édition GitHub du 15 décembre 2026.** Depuis la racine, préparer un dossier neuf avec `python3 -B tools/restore_phases.py stage 38 essai38 --download`. Les commandes ci-dessous concernent `essai38/voynich_phase38/`. [Sources, prérequis et limites](../docs/REPRODUCTION_37_51.md).
+
 Python 3.9.6 et bibliothèque standard suffisent aux calculs. La lecture initiale du PDF a utilisé pdfplumber et PyMuPDF ; ils ne sont pas nécessaires à la reproduction. Les données nécessaires sont incluses, sans téléchargement ni dépendance à un autre dossier de phase.
 
 Depuis ce dossier :

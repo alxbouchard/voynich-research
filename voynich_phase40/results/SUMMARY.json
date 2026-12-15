@@ -1,0 +1,120 @@
+{
+  "boundary": "NOT_TRANSLATION",
+  "variant_count": 8,
+  "published_fit_statuses": {
+    "inconsistent": 7,
+    "unique_on_covered_letters": 1
+  },
+  "compatible_published_variants": [
+    "A0B0C1"
+  ],
+  "assignment_count": 960,
+  "assignments_by_variant": {
+    "A0B0C0": {
+      "inconsistent": 120
+    },
+    "A0B0C1": {
+      "inconsistent": 119,
+      "unique_on_covered_letters": 1
+    },
+    "A0B1C0": {
+      "inconsistent": 120
+    },
+    "A0B1C1": {
+      "inconsistent": 120
+    },
+    "A1B0C0": {
+      "inconsistent": 120
+    },
+    "A1B0C1": {
+      "inconsistent": 120
+    },
+    "A1B1C0": {
+      "inconsistent": 120
+    },
+    "A1B1C1": {
+      "inconsistent": 120
+    }
+  },
+  "omissions_count": 40,
+  "omissions_by_variant": {
+    "A0B0C0": {
+      "fit_statuses": {
+        "inconsistent": 4,
+        "unique_on_covered_letters": 1
+      },
+      "exact_claim_predictions": 0
+    },
+    "A0B0C1": {
+      "fit_statuses": {
+        "ambiguous": 1,
+        "unique_on_covered_letters": 4
+      },
+      "exact_claim_predictions": 3
+    },
+    "A0B1C0": {
+      "fit_statuses": {
+        "inconsistent": 5
+      },
+      "exact_claim_predictions": 0
+    },
+    "A0B1C1": {
+      "fit_statuses": {
+        "inconsistent": 4,
+        "unique_on_covered_letters": 1
+      },
+      "exact_claim_predictions": 0
+    },
+    "A1B0C0": {
+      "fit_statuses": {
+        "inconsistent": 5
+      },
+      "exact_claim_predictions": 0
+    },
+    "A1B0C1": {
+      "fit_statuses": {
+        "ambiguous": 1,
+        "inconsistent": 4
+      },
+      "exact_claim_predictions": 0
+    },
+    "A1B1C0": {
+      "fit_statuses": {
+        "inconsistent": 5
+      },
+      "exact_claim_predictions": 0
+    },
+    "A1B1C1": {
+      "fit_statuses": {
+        "inconsistent": 5
+      },
+      "exact_claim_predictions": 0
+    }
+  },
+  "projection_counts": [
+    {
+      "variant": "A0B0C1",
+      "source": "ZL",
+      "counts": {
+        "complete_literal": 12,
+        "unknown_code": 42,
+        "unsupported_markup": 4
+      },
+      "complete_outside_anchors": 8
+    },
+    {
+      "variant": "A0B0C1",
+      "source": "IT",
+      "counts": {
+        "complete_literal": 12,
+        "unknown_code": 46
+      },
+      "complete_outside_anchors": 8
+    }
+  ],
+  "selected_historical_transcription": null,
+  "historical_validation": false,
+  "new_plaintext_verified": false,
+  "language_identified": null,
+  "reason": "Proposed seeds are conjectures and share their derivation. Mechanical consistency and conditional glyph projection do not establish their meanings or a continuous plaintext."
+}

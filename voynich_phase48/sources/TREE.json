@@ -1,0 +1,3523 @@
+{
+  "sha": "c7c3b66fe6c4e5ea8c172df4c607befeae823740",
+  "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/trees/c7c3b66fe6c4e5ea8c172df4c607befeae823740",
+  "tree": [
+    {
+      "path": ".gitattributes",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ff0c423042b46cb1d617b81efb715defbe8054d",
+      "size": 2518,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/1ff0c423042b46cb1d617b81efb715defbe8054d"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "074cba80d888ebe5605104e94c9c11bc104099ce",
+      "size": 131,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/074cba80d888ebe5605104e94c9c11bc104099ce"
+    },
+    {
+      "path": "LICENSE.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8aa26455d23acf904be3ed9dfb3a3efe3e49245a",
+      "size": 1069,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/8aa26455d23acf904be3ed9dfb3a3efe3e49245a"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a9f74ba9522dd893f0ad21803b23009495a9754",
+      "size": 8429,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/1a9f74ba9522dd893f0ad21803b23009495a9754"
+    },
+    {
+      "path": "Voynich_Pipeline.pyproj",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c56559f72dbdebd010e66c503aca60d3c696096b",
+      "size": 3498,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/c56559f72dbdebd010e66c503aca60d3c696096b"
+    },
+    {
+      "path": "Voynich_Pipeline.sln",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2aaab7971e38b807b7467b6b450c3e13cd2117f8",
+      "size": 957,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/2aaab7971e38b807b7467b6b450c3e13cd2117f8"
+    },
+    {
+      "path": "archive",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c7548a154dbe5428057fdf56822449c2ee6290a3",
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/trees/c7548a154dbe5428057fdf56822449c2ee6290a3"
+    },
+    {
+      "path": "archive/decode_voynich.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f7df708ac502c2b6be7dc21f27da6ca2a64c1d5",
+      "size": 3725,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/2f7df708ac502c2b6be7dc21f27da6ca2a64c1d5"
+    },
+    {
+      "path": "archive/make_voynich_pdf.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83e62cd004c9515819047c3ab53313114cd7f8a0",
+      "size": 16472,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/83e62cd004c9515819047c3ab53313114cd7f8a0"
+    },
+    {
+      "path": "archive/vonich_full_pipeline.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "63f589bdebf27abfef922df81908b433b30676fd",
+      "size": 9693,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/63f589bdebf27abfef922df81908b433b30676fd"
+    },
+    {
+      "path": "archive/voynich_pipeline_old.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72ef911657cab1f34f0d8b66fb2dc3fcd7b33f07",
+      "size": 17893,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/72ef911657cab1f34f0d8b66fb2dc3fcd7b33f07"
+    },
+    {
+      "path": "build_full_voynich_csv_strict.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "13102e309cb1005335da274072e8a6883ed0aa95",
+      "size": 5020,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/13102e309cb1005335da274072e8a6883ed0aa95"
+    },
+    {
+      "path": "figs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "53914cc6a3d040f7eb342e6e23c099df7fcae85f",
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/trees/53914cc6a3d040f7eb342e6e23c099df7fcae85f"
+    },
+    {
+      "path": "figs/align.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ab1dbf7027a38c2fece8edf45c2656064d694c4",
+      "size": 40354,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/2ab1dbf7027a38c2fece8edf45c2656064d694c4"
+    },
+    {
+      "path": "figs/comp.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d41bdc87cdb0ee3cd376b1b225200d852512c833",
+      "size": 268026,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/d41bdc87cdb0ee3cd376b1b225200d852512c833"
+    },
+    {
+      "path": "figs/hist.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8aa0ee6f01e6232f0ab9b087761e12bd321c738c",
+      "size": 47746,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/8aa0ee6f01e6232f0ab9b087761e12bd321c738c"
+    },
+    {
+      "path": "input",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9f8ce0d97a2e4972d760ba0181d739f6243354c1",
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/trees/9f8ce0d97a2e4972d760ba0181d739f6243354c1"
+    },
+    {
+      "path": "input/IMG_3530.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e4085369b75557830f155b7372cf5690c274cb3",
+      "size": 1339371,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/5e4085369b75557830f155b7372cf5690c274cb3"
+    },
+    {
+      "path": "input/IMG_3532.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72c60e2506e6912c2b6d5c3e15e03cebccae0a25",
+      "size": 3051497,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/72c60e2506e6912c2b6d5c3e15e03cebccae0a25"
+    },
+    {
+      "path": "input/IMG_3533.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d2cfca8670ce24a19a701080114fb8d36d53fa75",
+      "size": 1381639,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/d2cfca8670ce24a19a701080114fb8d36d53fa75"
+    },
+    {
+      "path": "input/IMG_3534.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61181becb4ce9296197b8ec360007b2c8b7f351e",
+      "size": 2560605,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/61181becb4ce9296197b8ec360007b2c8b7f351e"
+    },
+    {
+      "path": "input/IMG_3535.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e2ba8c46e7486985cbaf6cbf1863321fe02a045",
+      "size": 4268111,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/6e2ba8c46e7486985cbaf6cbf1863321fe02a045"
+    },
+    {
+      "path": "input/IMG_3536.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0facc6308452e993095c9578c4b829faa7afe055",
+      "size": 1234660,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/0facc6308452e993095c9578c4b829faa7afe055"
+    },
+    {
+      "path": "input/IMG_3537.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b32116189bf0a6d10998c97ac569c2286696ea42",
+      "size": 2230578,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/b32116189bf0a6d10998c97ac569c2286696ea42"
+    },
+    {
+      "path": "input/LSI_ivtff_0d.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3eceabc57000de28c47814f0166a20f2e11728c3",
+      "size": 1518556,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/3eceabc57000de28c47814f0166a20f2e11728c3"
+    },
+    {
+      "path": "input/LSI_ivtff_0d_original.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d64d0f2001a031ef921eaa9ffb99931f48e726b",
+      "size": 1715356,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/6d64d0f2001a031ef921eaa9ffb99931f48e726b"
+    },
+    {
+      "path": "input/make_voynich_pdf.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39b68dce9e75ad52977e4e019ce12af023fc8765",
+      "size": 14671,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/39b68dce9e75ad52977e4e019ce12af023fc8765"
+    },
+    {
+      "path": "input/translation_guide.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a226526d288804c2b916a48638cab38023be4125",
+      "size": 3024,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/a226526d288804c2b916a48638cab38023be4125"
+    },
+    {
+      "path": "input/voynich_example_image.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e7aa767160f682b9277d6e19a468ac7251ec8a5d",
+      "size": 3254046,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/e7aa767160f682b9277d6e19a468ac7251ec8a5d"
+    },
+    {
+      "path": "input/voynich_full_transcription.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b7c8e51b29b541ceac0a787bb1a11ff4b3fe790",
+      "size": 639806,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/9b7c8e51b29b541ceac0a787bb1a11ff4b3fe790"
+    },
+    {
+      "path": "input/voynich_pages.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e2ba8c46e7486985cbaf6cbf1863321fe02a045",
+      "size": 4268111,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/6e2ba8c46e7486985cbaf6cbf1863321fe02a045"
+    },
+    {
+      "path": "input/voynich_table.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "391e0c1bc0ab7c2739df83f186505c23b9d353fe",
+      "size": 24874,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/391e0c1bc0ab7c2739df83f186505c23b9d353fe"
+    },
+    {
+      "path": "input/voynich_translations.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "94fafa77a3c5bfa356da1080f60bd9fe37feffb1",
+      "size": 3273719,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/94fafa77a3c5bfa356da1080f60bd9fe37feffb1"
+    },
+    {
+      "path": "make_pdf.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "705ee2a35d12a8bf3e5ced907a0d84a3b9b7b217",
+      "size": 26001,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/705ee2a35d12a8bf3e5ced907a0d84a3b9b7b217"
+    },
+    {
+      "path": "output",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ea4a1c24a49bc2a73f1fda5eb76ac9e0d31bdd3c",
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/trees/ea4a1c24a49bc2a73f1fda5eb76ac9e0d31bdd3c"
+    },
+    {
+      "path": "output/Voynich_Decipherment.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "04d03261e210f4f9d525bee0ca4cf3a99080f2f9",
+      "size": 4343397,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/04d03261e210f4f9d525bee0ca4cf3a99080f2f9"
+    },
+    {
+      "path": "output/decoded_K_CLAVIS_lat_en.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c29784c30cb15556335d1e4937c831a6b7bfebd",
+      "size": 12552733,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/8c29784c30cb15556335d1e4937c831a6b7bfebd"
+    },
+    {
+      "path": "output/decoded_K_COQUERE_lat_en.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e43f0e183b4bf27f58c3f995adcf35057bbfb086",
+      "size": 12626777,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/e43f0e183b4bf27f58c3f995adcf35057bbfb086"
+    },
+    {
+      "path": "output/decoded_folios.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5946763b9c8dbee931dbed3470669fdd56e4eed1",
+      "size": 1245680,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/5946763b9c8dbee931dbed3470669fdd56e4eed1"
+    },
+    {
+      "path": "output/entropy_histogram.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e687fe829e9e7fd9029a0632a2adda38a07c312b",
+      "size": 56853,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/e687fe829e9e7fd9029a0632a2adda38a07c312b"
+    },
+    {
+      "path": "output/freq_100r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "953cf204e7454b46bf985662d8f8955c9e975c53",
+      "size": 19018,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/953cf204e7454b46bf985662d8f8955c9e975c53"
+    },
+    {
+      "path": "output/freq_100v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3182abe607b4d5cb7087064a5be2ed6b0b917f2d",
+      "size": 19302,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/3182abe607b4d5cb7087064a5be2ed6b0b917f2d"
+    },
+    {
+      "path": "output/freq_101r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b292a2f712dd0e0a6c445df79bc0227043f51b03",
+      "size": 21103,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/b292a2f712dd0e0a6c445df79bc0227043f51b03"
+    },
+    {
+      "path": "output/freq_101v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79c5140a87fff62485aa784ec224497a4a3029eb",
+      "size": 18604,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/79c5140a87fff62485aa784ec224497a4a3029eb"
+    },
+    {
+      "path": "output/freq_102r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae7b3f2d480ff9045536c827753898359c14f0c6",
+      "size": 18706,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/ae7b3f2d480ff9045536c827753898359c14f0c6"
+    },
+    {
+      "path": "output/freq_102v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e61cecd711dc39bd00759b9ab72e1e3f7e4b2b5a",
+      "size": 19748,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/e61cecd711dc39bd00759b9ab72e1e3f7e4b2b5a"
+    },
+    {
+      "path": "output/freq_103r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf8f7d7b2c8b735adb6f316e1b5c5eb2a6c2880f",
+      "size": 19100,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/cf8f7d7b2c8b735adb6f316e1b5c5eb2a6c2880f"
+    },
+    {
+      "path": "output/freq_103v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99e3ac201957edec554b37329e63cdc16599f5bc",
+      "size": 21114,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/99e3ac201957edec554b37329e63cdc16599f5bc"
+    },
+    {
+      "path": "output/freq_104r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52f1e5c9426358772694cd34001e0225f0199828",
+      "size": 21070,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/52f1e5c9426358772694cd34001e0225f0199828"
+    },
+    {
+      "path": "output/freq_104v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "217111e1484667a85bd7e485a9d92a891d779cea",
+      "size": 20951,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/217111e1484667a85bd7e485a9d92a891d779cea"
+    },
+    {
+      "path": "output/freq_105r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66b782739cefca5476fa97ed146108b34a48a306",
+      "size": 19752,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/66b782739cefca5476fa97ed146108b34a48a306"
+    },
+    {
+      "path": "output/freq_105v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff7305e208bc39709a8d8d801add7e5d9db51115",
+      "size": 19359,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/ff7305e208bc39709a8d8d801add7e5d9db51115"
+    },
+    {
+      "path": "output/freq_106r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ca79c25f1f3ceaac9517e89f27c0b732742b469",
+      "size": 19239,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/8ca79c25f1f3ceaac9517e89f27c0b732742b469"
+    },
+    {
+      "path": "output/freq_106v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ded9bd93df71ff4c73bd68a9638c7868b9227db",
+      "size": 22373,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/7ded9bd93df71ff4c73bd68a9638c7868b9227db"
+    },
+    {
+      "path": "output/freq_107r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e6fa363e2d859c6c6ea51b34ad34e2bc038a83b7",
+      "size": 18833,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/e6fa363e2d859c6c6ea51b34ad34e2bc038a83b7"
+    },
+    {
+      "path": "output/freq_107v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c273fd37e009dae6d174614442211c4e41df523e",
+      "size": 18810,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/c273fd37e009dae6d174614442211c4e41df523e"
+    },
+    {
+      "path": "output/freq_108r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70e1e0fa009a72cfced891701383bce6c16e88cc",
+      "size": 20214,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/70e1e0fa009a72cfced891701383bce6c16e88cc"
+    },
+    {
+      "path": "output/freq_108v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ef895cfbf76fca4d0709c3efeabf49791458e692",
+      "size": 21733,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/ef895cfbf76fca4d0709c3efeabf49791458e692"
+    },
+    {
+      "path": "output/freq_10r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0918e82027f76855b7339427b8da8cb99866d796",
+      "size": 18846,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/0918e82027f76855b7339427b8da8cb99866d796"
+    },
+    {
+      "path": "output/freq_10v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb35d9b0c4747a943dd96e2dddc013997464a9b5",
+      "size": 19370,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/bb35d9b0c4747a943dd96e2dddc013997464a9b5"
+    },
+    {
+      "path": "output/freq_111r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "efd3c2b9c8ddb88f77b0946c9a90c2d7ab1eb71f",
+      "size": 21795,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/efd3c2b9c8ddb88f77b0946c9a90c2d7ab1eb71f"
+    },
+    {
+      "path": "output/freq_111v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb5e514ae7857332976f625483bd09483a5270dc",
+      "size": 21469,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/fb5e514ae7857332976f625483bd09483a5270dc"
+    },
+    {
+      "path": "output/freq_112r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d0e75d9a44478374a8cb490f97a2fb94c7a76d8",
+      "size": 20288,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/1d0e75d9a44478374a8cb490f97a2fb94c7a76d8"
+    },
+    {
+      "path": "output/freq_112v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8544e9171bf4728575536a3efae0ddf18d1068fc",
+      "size": 21265,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/8544e9171bf4728575536a3efae0ddf18d1068fc"
+    },
+    {
+      "path": "output/freq_113r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "671f9823b2ae4f0a43a823b94184820d5ad00b8b",
+      "size": 21495,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/671f9823b2ae4f0a43a823b94184820d5ad00b8b"
+    },
+    {
+      "path": "output/freq_113v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e81813c5c9fddf580a7a42f5a5a9ffbe3204a032",
+      "size": 20354,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/e81813c5c9fddf580a7a42f5a5a9ffbe3204a032"
+    },
+    {
+      "path": "output/freq_114r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a6a166350f99164e155d0f5f40bab8164e83f92c",
+      "size": 18239,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/a6a166350f99164e155d0f5f40bab8164e83f92c"
+    },
+    {
+      "path": "output/freq_114v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae77f7d430d961cdb2a0e6bc6465e2da760e3dfb",
+      "size": 19585,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/ae77f7d430d961cdb2a0e6bc6465e2da760e3dfb"
+    },
+    {
+      "path": "output/freq_115r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ccaaa62b7c00a2972e15ea92e5be36697c8226be",
+      "size": 20452,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/ccaaa62b7c00a2972e15ea92e5be36697c8226be"
+    },
+    {
+      "path": "output/freq_115v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "288bc59451669e008814b7c3a2de734fe23ebb99",
+      "size": 18322,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/288bc59451669e008814b7c3a2de734fe23ebb99"
+    },
+    {
+      "path": "output/freq_116r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e334c2915b185f3c8ae74e4dca31ca92db7708c",
+      "size": 19682,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/5e334c2915b185f3c8ae74e4dca31ca92db7708c"
+    },
+    {
+      "path": "output/freq_116v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89f5f7bc290745ebabfd6e03233256aa9405d39b",
+      "size": 15478,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/89f5f7bc290745ebabfd6e03233256aa9405d39b"
+    },
+    {
+      "path": "output/freq_11r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0d87badabcb26b2d06641fd0826e392634df2965",
+      "size": 17091,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/0d87badabcb26b2d06641fd0826e392634df2965"
+    },
+    {
+      "path": "output/freq_11v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c48e1d87d6b76c2df35375ad2d8a58ae5625cba",
+      "size": 19091,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/4c48e1d87d6b76c2df35375ad2d8a58ae5625cba"
+    },
+    {
+      "path": "output/freq_13r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c603062a248223818ec21e867bb359c99636934",
+      "size": 20033,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/4c603062a248223818ec21e867bb359c99636934"
+    },
+    {
+      "path": "output/freq_13v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8f72d1da1a56a76b43a7df2ac65ae1e3e3eba52a",
+      "size": 16601,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/8f72d1da1a56a76b43a7df2ac65ae1e3e3eba52a"
+    },
+    {
+      "path": "output/freq_14r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99a1f10ae5f2fc39fb2dde447b3db6a5124ea693",
+      "size": 19126,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/99a1f10ae5f2fc39fb2dde447b3db6a5124ea693"
+    },
+    {
+      "path": "output/freq_14v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e6d71a4cb73ce551f0968a6aab27f9381073a7a3",
+      "size": 18079,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/e6d71a4cb73ce551f0968a6aab27f9381073a7a3"
+    },
+    {
+      "path": "output/freq_15r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a73af42a0f1e8dc72b6828fedbbb03275064ec46",
+      "size": 16651,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/a73af42a0f1e8dc72b6828fedbbb03275064ec46"
+    },
+    {
+      "path": "output/freq_15v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84d7b125d108eb828cbf56828d579d49b45fd43c",
+      "size": 18501,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/84d7b125d108eb828cbf56828d579d49b45fd43c"
+    },
+    {
+      "path": "output/freq_16r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f4e36467d14d57c2694251177042f08c616e7266",
+      "size": 18906,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/f4e36467d14d57c2694251177042f08c616e7266"
+    },
+    {
+      "path": "output/freq_16v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "148ea07506ebd48580e406b4fb24228b6f9ba515",
+      "size": 18025,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/148ea07506ebd48580e406b4fb24228b6f9ba515"
+    },
+    {
+      "path": "output/freq_17r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "314fd497316049d3f2037ee7f469c804e3297c00",
+      "size": 19209,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/314fd497316049d3f2037ee7f469c804e3297c00"
+    },
+    {
+      "path": "output/freq_17v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8d7ffb23f47df3501c159af16df7db7cc984589",
+      "size": 21074,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/f8d7ffb23f47df3501c159af16df7db7cc984589"
+    },
+    {
+      "path": "output/freq_18r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "235a79f3f4c3a58d35a314b73a97eafd21e6bed0",
+      "size": 18778,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/235a79f3f4c3a58d35a314b73a97eafd21e6bed0"
+    },
+    {
+      "path": "output/freq_18v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9db68ffa9ea82ee8600d6e14a52790df02b32d5",
+      "size": 19150,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/e9db68ffa9ea82ee8600d6e14a52790df02b32d5"
+    },
+    {
+      "path": "output/freq_19r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19f7e2642b387629342207a55e4f07a1044adbc8",
+      "size": 18401,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/19f7e2642b387629342207a55e4f07a1044adbc8"
+    },
+    {
+      "path": "output/freq_19v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6212377ab5d4ebde0fdb93bb484a7f3a06fd68f",
+      "size": 17394,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/b6212377ab5d4ebde0fdb93bb484a7f3a06fd68f"
+    },
+    {
+      "path": "output/freq_1r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd2cb9057b857914ef4bd26d0838fb8aa8da7275",
+      "size": 18628,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/dd2cb9057b857914ef4bd26d0838fb8aa8da7275"
+    },
+    {
+      "path": "output/freq_1v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5dcb7692415066028033701626edcc908e717fa0",
+      "size": 18657,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/5dcb7692415066028033701626edcc908e717fa0"
+    },
+    {
+      "path": "output/freq_20r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83d7c0336f0ab408bd2a73493842f634a72f9c18",
+      "size": 18701,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/83d7c0336f0ab408bd2a73493842f634a72f9c18"
+    },
+    {
+      "path": "output/freq_20v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9989feeca63d127ce95e6c69e112b39d8cb1e66",
+      "size": 18922,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/f9989feeca63d127ce95e6c69e112b39d8cb1e66"
+    },
+    {
+      "path": "output/freq_21r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83119b75a0af7ea5015c484a3273c85093d660ce",
+      "size": 16800,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/83119b75a0af7ea5015c484a3273c85093d660ce"
+    },
+    {
+      "path": "output/freq_21v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "388ec74c13135a0811a82ea938f4f95e6a166541",
+      "size": 18744,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/388ec74c13135a0811a82ea938f4f95e6a166541"
+    },
+    {
+      "path": "output/freq_22r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b240cb0fd436e48a2e8459812b66de388ededd51",
+      "size": 17096,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/b240cb0fd436e48a2e8459812b66de388ededd51"
+    },
+    {
+      "path": "output/freq_22v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "75980d8442536c92cc3f167b9c60a2f2a581d74f",
+      "size": 18975,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/75980d8442536c92cc3f167b9c60a2f2a581d74f"
+    },
+    {
+      "path": "output/freq_23r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "73106129ebd157a9c2be6aec130088eb08c43320",
+      "size": 17884,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/73106129ebd157a9c2be6aec130088eb08c43320"
+    },
+    {
+      "path": "output/freq_23v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff5f81279956ae33af80bf2e022737b94175e64c",
+      "size": 20558,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/ff5f81279956ae33af80bf2e022737b94175e64c"
+    },
+    {
+      "path": "output/freq_24r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f7ed26dfb97f16fc76e7484015eabfad6800e1d",
+      "size": 17939,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/2f7ed26dfb97f16fc76e7484015eabfad6800e1d"
+    },
+    {
+      "path": "output/freq_24v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "44d7974ab91fa62e0dc71374b236d87cc127c1f3",
+      "size": 19222,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/44d7974ab91fa62e0dc71374b236d87cc127c1f3"
+    },
+    {
+      "path": "output/freq_25r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a18f4c4ac6971844c39ebee992fcd32a06f34ea",
+      "size": 18560,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/1a18f4c4ac6971844c39ebee992fcd32a06f34ea"
+    },
+    {
+      "path": "output/freq_25v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f93184c9dcf01326d1312ad4932e8ff90f7c578",
+      "size": 17724,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/5f93184c9dcf01326d1312ad4932e8ff90f7c578"
+    },
+    {
+      "path": "output/freq_26r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ab1023ac24254484ed09eead1ea9cd71295b0ba",
+      "size": 18036,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/1ab1023ac24254484ed09eead1ea9cd71295b0ba"
+    },
+    {
+      "path": "output/freq_26v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5406023a3aa900a252e3b9841fbb3ad79a0361c2",
+      "size": 20644,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/5406023a3aa900a252e3b9841fbb3ad79a0361c2"
+    },
+    {
+      "path": "output/freq_27r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65bf46ac0b42637f668c91e4232d92832bef8616",
+      "size": 19009,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/65bf46ac0b42637f668c91e4232d92832bef8616"
+    },
+    {
+      "path": "output/freq_27v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c0147226990e29c0e851f18dab15170c14fcebd",
+      "size": 17338,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/0c0147226990e29c0e851f18dab15170c14fcebd"
+    },
+    {
+      "path": "output/freq_28r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e0b0db99e76d06b29576d5538a386863edd1a0c",
+      "size": 19632,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/0e0b0db99e76d06b29576d5538a386863edd1a0c"
+    },
+    {
+      "path": "output/freq_28v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78289ed729fabc4b1af211e7e8ae24aaa870ade0",
+      "size": 19351,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/78289ed729fabc4b1af211e7e8ae24aaa870ade0"
+    },
+    {
+      "path": "output/freq_29r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "888d1c875ef7b6a2400a0dbb869c0ab79deef6e1",
+      "size": 18078,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/888d1c875ef7b6a2400a0dbb869c0ab79deef6e1"
+    },
+    {
+      "path": "output/freq_29v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37046963b92c9a96f777183f4e9779805a50d69a",
+      "size": 18484,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/37046963b92c9a96f777183f4e9779805a50d69a"
+    },
+    {
+      "path": "output/freq_2r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "53c4817e3391761ec2d87be41f92edf67316f0f2",
+      "size": 17683,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/53c4817e3391761ec2d87be41f92edf67316f0f2"
+    },
+    {
+      "path": "output/freq_2v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ca06a8fce24bbb918ce9479d7d945546a18ac8f",
+      "size": 17082,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/7ca06a8fce24bbb918ce9479d7d945546a18ac8f"
+    },
+    {
+      "path": "output/freq_30r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a804abf8f7b00818879d334591462ba8aeb90be3",
+      "size": 19689,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/a804abf8f7b00818879d334591462ba8aeb90be3"
+    },
+    {
+      "path": "output/freq_30v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c9fb0bb8ebcd7fae1f2a7abdae7c69b119a081c9",
+      "size": 18957,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/c9fb0bb8ebcd7fae1f2a7abdae7c69b119a081c9"
+    },
+    {
+      "path": "output/freq_31r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2e31d605cd65df4969ed0b43184ae6d4df781a3",
+      "size": 16879,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/a2e31d605cd65df4969ed0b43184ae6d4df781a3"
+    },
+    {
+      "path": "output/freq_31v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a20dbb5939f6c949eacaf3584fea6267f528614a",
+      "size": 18710,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/a20dbb5939f6c949eacaf3584fea6267f528614a"
+    },
+    {
+      "path": "output/freq_32r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4bbd537bc4f3fcde014080a14e29ec8334f467b7",
+      "size": 18133,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/4bbd537bc4f3fcde014080a14e29ec8334f467b7"
+    },
+    {
+      "path": "output/freq_32v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16f531d9e96fe6a97c5ac63195cdb83dfa8ff0ee",
+      "size": 18108,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/16f531d9e96fe6a97c5ac63195cdb83dfa8ff0ee"
+    },
+    {
+      "path": "output/freq_33r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "adb66aaef825b9afb3ce1e380a40fb9f24703aff",
+      "size": 19167,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/adb66aaef825b9afb3ce1e380a40fb9f24703aff"
+    },
+    {
+      "path": "output/freq_33v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01529e9c49533401fd3e50cfa1210e4cebc6c148",
+      "size": 17808,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/01529e9c49533401fd3e50cfa1210e4cebc6c148"
+    },
+    {
+      "path": "output/freq_34r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "06067e815da25eeb1987da53ca0927cc3c13c6d5",
+      "size": 19232,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/06067e815da25eeb1987da53ca0927cc3c13c6d5"
+    },
+    {
+      "path": "output/freq_34v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6775fffc6b2bacc11973cc9f62cd35eb08240a68",
+      "size": 18863,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/6775fffc6b2bacc11973cc9f62cd35eb08240a68"
+    },
+    {
+      "path": "output/freq_35r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8dcc30470f9fd9be52faef6216c070c59502690",
+      "size": 16918,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/a8dcc30470f9fd9be52faef6216c070c59502690"
+    },
+    {
+      "path": "output/freq_35v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "daae569c1149bf98eeab92c5ad0e5127629a3868",
+      "size": 18718,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/daae569c1149bf98eeab92c5ad0e5127629a3868"
+    },
+    {
+      "path": "output/freq_36r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ad3270660be5b1a289a34cfc178815a7a8dca3c",
+      "size": 18288,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/0ad3270660be5b1a289a34cfc178815a7a8dca3c"
+    },
+    {
+      "path": "output/freq_36v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e5d2444ab7dad3726cda3ea18237d025609f5d1f",
+      "size": 17408,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/e5d2444ab7dad3726cda3ea18237d025609f5d1f"
+    },
+    {
+      "path": "output/freq_37r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ccd6282cf159be21577e5afc3779bf56a32cd8b4",
+      "size": 17398,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/ccd6282cf159be21577e5afc3779bf56a32cd8b4"
+    },
+    {
+      "path": "output/freq_37v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b63a3b4c097e639f25e355548e5dd3bed4302835",
+      "size": 18442,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/b63a3b4c097e639f25e355548e5dd3bed4302835"
+    },
+    {
+      "path": "output/freq_38r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af61b053936d76563ceed38d941a701d383fb5a2",
+      "size": 18516,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/af61b053936d76563ceed38d941a701d383fb5a2"
+    },
+    {
+      "path": "output/freq_38v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab4a00426540fdd3e6d65f5292d688b591779b43",
+      "size": 19354,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/ab4a00426540fdd3e6d65f5292d688b591779b43"
+    },
+    {
+      "path": "output/freq_39r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74a6aea8a17d2ec6f1e999a93789ce703dc70d6d",
+      "size": 21792,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/74a6aea8a17d2ec6f1e999a93789ce703dc70d6d"
+    },
+    {
+      "path": "output/freq_39v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9059ec84d0777d26564045ad17204eef91c699c8",
+      "size": 20440,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/9059ec84d0777d26564045ad17204eef91c699c8"
+    },
+    {
+      "path": "output/freq_3r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a5d727cb7766786a05986ddf0203789bc60f1b34",
+      "size": 18704,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/a5d727cb7766786a05986ddf0203789bc60f1b34"
+    },
+    {
+      "path": "output/freq_3v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd09f834514e80f85df1e635a29c520f20131d05",
+      "size": 19651,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/cd09f834514e80f85df1e635a29c520f20131d05"
+    },
+    {
+      "path": "output/freq_40r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f4714716b4606922a0d7a82a7468d9502af1bc11",
+      "size": 19503,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/f4714716b4606922a0d7a82a7468d9502af1bc11"
+    },
+    {
+      "path": "output/freq_40v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d0f8f122a8ab62f9f5600f93f54a18faaa2851e",
+      "size": 19334,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/7d0f8f122a8ab62f9f5600f93f54a18faaa2851e"
+    },
+    {
+      "path": "output/freq_41r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d56f359c173fc2c5d74e21f776bbe653e4e3d01",
+      "size": 19871,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/7d56f359c173fc2c5d74e21f776bbe653e4e3d01"
+    },
+    {
+      "path": "output/freq_41v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ecb496430d599c8a1d5e3bda029e0b6bc63f519b",
+      "size": 17315,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/ecb496430d599c8a1d5e3bda029e0b6bc63f519b"
+    },
+    {
+      "path": "output/freq_42r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c215ea88d966ff4b184495a44b12214a6f7d1301",
+      "size": 21135,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/c215ea88d966ff4b184495a44b12214a6f7d1301"
+    },
+    {
+      "path": "output/freq_42v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "895bcc10a94aa782209136ce111a4e4327287bb4",
+      "size": 17359,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/895bcc10a94aa782209136ce111a4e4327287bb4"
+    },
+    {
+      "path": "output/freq_43r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d8d63f67894503038533f70d1d4a572e03c54ad",
+      "size": 18093,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/6d8d63f67894503038533f70d1d4a572e03c54ad"
+    },
+    {
+      "path": "output/freq_43v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1c227a9a24bb617511e8cb56b7d4c223dc3c88f",
+      "size": 18263,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/b1c227a9a24bb617511e8cb56b7d4c223dc3c88f"
+    },
+    {
+      "path": "output/freq_44r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01c954eaf16ca39653fa7c5df69b4a8166958253",
+      "size": 19304,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/01c954eaf16ca39653fa7c5df69b4a8166958253"
+    },
+    {
+      "path": "output/freq_44v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f4588dd9b2082f0007959c0f8e5e08e76a6ae46",
+      "size": 17042,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/7f4588dd9b2082f0007959c0f8e5e08e76a6ae46"
+    },
+    {
+      "path": "output/freq_45r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fce20e369cec323981f62f062dd713ce75cbc1bb",
+      "size": 18580,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/fce20e369cec323981f62f062dd713ce75cbc1bb"
+    },
+    {
+      "path": "output/freq_45v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f26b3c265af6b7ffe8e553fa7d31e17134fc0836",
+      "size": 18812,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/f26b3c265af6b7ffe8e553fa7d31e17134fc0836"
+    },
+    {
+      "path": "output/freq_46r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69a75076a28d9271f9770b9c0835636d06c2b9e5",
+      "size": 21522,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/69a75076a28d9271f9770b9c0835636d06c2b9e5"
+    },
+    {
+      "path": "output/freq_46v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac0096ecd35460f7ea25095553283487caf09e98",
+      "size": 20258,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/ac0096ecd35460f7ea25095553283487caf09e98"
+    },
+    {
+      "path": "output/freq_47r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3cd7d7615bf27c7b057c520be7fda8521716d44f",
+      "size": 18244,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/3cd7d7615bf27c7b057c520be7fda8521716d44f"
+    },
+    {
+      "path": "output/freq_47v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "339d47cd94b83bee4aa8ac14791f529ce21229d4",
+      "size": 18585,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/339d47cd94b83bee4aa8ac14791f529ce21229d4"
+    },
+    {
+      "path": "output/freq_48r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1758f82abb4a145a5ac7945cc41aa415cc5cf749",
+      "size": 17566,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/1758f82abb4a145a5ac7945cc41aa415cc5cf749"
+    },
+    {
+      "path": "output/freq_48v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "40007451ef630a8cf7959aa0dd03a953976dbb88",
+      "size": 20624,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/40007451ef630a8cf7959aa0dd03a953976dbb88"
+    },
+    {
+      "path": "output/freq_49r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3a807dc3ad7a19ef391c39bbff80f7b4b4607291",
+      "size": 16965,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/3a807dc3ad7a19ef391c39bbff80f7b4b4607291"
+    },
+    {
+      "path": "output/freq_49v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea4bbf427ea5d4f119c525c06abccff800b0a4f4",
+      "size": 18794,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/ea4bbf427ea5d4f119c525c06abccff800b0a4f4"
+    },
+    {
+      "path": "output/freq_4r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "76a0b9bb49a478e44491200e3c85f13790c66d69",
+      "size": 18420,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/76a0b9bb49a478e44491200e3c85f13790c66d69"
+    },
+    {
+      "path": "output/freq_4v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "43f64cfe59f1f8b799c452f5895e2d6f4fc824a3",
+      "size": 18710,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/43f64cfe59f1f8b799c452f5895e2d6f4fc824a3"
+    },
+    {
+      "path": "output/freq_50r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "256ebdefb1ac8414f0b4e5c3db4365be0202f1fe",
+      "size": 19064,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/256ebdefb1ac8414f0b4e5c3db4365be0202f1fe"
+    },
+    {
+      "path": "output/freq_50v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fcddb6c5f3173b368899563bbb49b7d284822d7f",
+      "size": 17666,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/fcddb6c5f3173b368899563bbb49b7d284822d7f"
+    },
+    {
+      "path": "output/freq_51r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6b8fae8bd00d3295180a3fef0c07d2c7db32047",
+      "size": 17926,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/d6b8fae8bd00d3295180a3fef0c07d2c7db32047"
+    },
+    {
+      "path": "output/freq_51v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e63fbaa266965f75af7afe8c83df438c0a29661c",
+      "size": 17648,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/e63fbaa266965f75af7afe8c83df438c0a29661c"
+    },
+    {
+      "path": "output/freq_52r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "781ad36f0e8bb12faa3e1f3f75d46f31251961fe",
+      "size": 19911,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/781ad36f0e8bb12faa3e1f3f75d46f31251961fe"
+    },
+    {
+      "path": "output/freq_52v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "074f8f6534a65ef2121dc67895cbd9a3b002218b",
+      "size": 17422,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/074f8f6534a65ef2121dc67895cbd9a3b002218b"
+    },
+    {
+      "path": "output/freq_53r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fdf0ccbca6036f3e3c9309e07eb6e74637cc56ec",
+      "size": 17231,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/fdf0ccbca6036f3e3c9309e07eb6e74637cc56ec"
+    },
+    {
+      "path": "output/freq_53v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4269e684bfc8f3db58416ea6ad19334e16df540a",
+      "size": 19970,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/4269e684bfc8f3db58416ea6ad19334e16df540a"
+    },
+    {
+      "path": "output/freq_54r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82718cda95d3ec10970538b8ddbe95b7f3c12bc5",
+      "size": 18963,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/82718cda95d3ec10970538b8ddbe95b7f3c12bc5"
+    },
+    {
+      "path": "output/freq_54v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a89f9ed5a3be09be4268bcdad2d11bbb258925ae",
+      "size": 18910,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/a89f9ed5a3be09be4268bcdad2d11bbb258925ae"
+    },
+    {
+      "path": "output/freq_55r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "579ce8bdc43cdb93bf938c5808f5419780b09fb9",
+      "size": 17605,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/579ce8bdc43cdb93bf938c5808f5419780b09fb9"
+    },
+    {
+      "path": "output/freq_55v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e68ad4e69332e8943ad9e9839acab94d5e895cb",
+      "size": 19279,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/2e68ad4e69332e8943ad9e9839acab94d5e895cb"
+    },
+    {
+      "path": "output/freq_56r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c25ebf54565602da62913f905e53be984aac184",
+      "size": 18574,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/2c25ebf54565602da62913f905e53be984aac184"
+    },
+    {
+      "path": "output/freq_56v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "80184a94efe56f9918213fe95a3cde58d0f8d869",
+      "size": 18729,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/80184a94efe56f9918213fe95a3cde58d0f8d869"
+    },
+    {
+      "path": "output/freq_57r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3d19879654fdb0fabf016fdace0212244e79b00",
+      "size": 18634,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/b3d19879654fdb0fabf016fdace0212244e79b00"
+    },
+    {
+      "path": "output/freq_57v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "45f163de3597bb1fd4098005551394582fac08f0",
+      "size": 19949,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/45f163de3597bb1fd4098005551394582fac08f0"
+    },
+    {
+      "path": "output/freq_58r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3af7d450d5930d3a5fb1a86d96629f2094908de",
+      "size": 18774,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/a3af7d450d5930d3a5fb1a86d96629f2094908de"
+    },
+    {
+      "path": "output/freq_58v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c5f7ecc22cff315f50fd395b0e4b8df13c684e4",
+      "size": 18841,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/5c5f7ecc22cff315f50fd395b0e4b8df13c684e4"
+    },
+    {
+      "path": "output/freq_5r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08cc10781a49d362d658d5c5be7941ebf334c9cb",
+      "size": 17136,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/08cc10781a49d362d658d5c5be7941ebf334c9cb"
+    },
+    {
+      "path": "output/freq_5v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1346859f0c8f97b6eb12d31e7869d939b363fee8",
+      "size": 19281,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/1346859f0c8f97b6eb12d31e7869d939b363fee8"
+    },
+    {
+      "path": "output/freq_65v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d393d13917053b8a4eb7a15cf97bafef93a0957",
+      "size": 17260,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/1d393d13917053b8a4eb7a15cf97bafef93a0957"
+    },
+    {
+      "path": "output/freq_66r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "59bdb11692d09fb718e17e5023f2b282f7016c6a",
+      "size": 18594,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/59bdb11692d09fb718e17e5023f2b282f7016c6a"
+    },
+    {
+      "path": "output/freq_66v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3cf212b9371b999caffb48605f31272bb29d02e",
+      "size": 19116,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/a3cf212b9371b999caffb48605f31272bb29d02e"
+    },
+    {
+      "path": "output/freq_67r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57374377d9395253e618ac43c51cc25878e005de",
+      "size": 18566,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/57374377d9395253e618ac43c51cc25878e005de"
+    },
+    {
+      "path": "output/freq_67v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b97ae2df42c59cf3b5c05c2a4bc780860af2d22",
+      "size": 17538,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/1b97ae2df42c59cf3b5c05c2a4bc780860af2d22"
+    },
+    {
+      "path": "output/freq_68r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6f567fe1d743b601b525690ca7bf49e9100f595",
+      "size": 18756,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/f6f567fe1d743b601b525690ca7bf49e9100f595"
+    },
+    {
+      "path": "output/freq_68v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "53bfce23092c8f92466653463dc5d9b7c5dd8014",
+      "size": 22598,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/53bfce23092c8f92466653463dc5d9b7c5dd8014"
+    },
+    {
+      "path": "output/freq_69r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ed080b4255c396b00e8105776b184eb926459fe",
+      "size": 20527,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/2ed080b4255c396b00e8105776b184eb926459fe"
+    },
+    {
+      "path": "output/freq_69v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c904b79b4e79e3a32cc87b022f4546d73e7f77f",
+      "size": 17562,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/6c904b79b4e79e3a32cc87b022f4546d73e7f77f"
+    },
+    {
+      "path": "output/freq_6r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "73080a3e530eb9df3f082898a1ac779017391255",
+      "size": 19711,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/73080a3e530eb9df3f082898a1ac779017391255"
+    },
+    {
+      "path": "output/freq_6v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09803d39679c57d3f28abfa1324aff7b9121390c",
+      "size": 18979,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/09803d39679c57d3f28abfa1324aff7b9121390c"
+    },
+    {
+      "path": "output/freq_70r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "befd24b4822c3a26d02af4d49175031d39570f29",
+      "size": 20886,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/befd24b4822c3a26d02af4d49175031d39570f29"
+    },
+    {
+      "path": "output/freq_70v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2556bc5c6828ba70bc457bbc1deeda1083bc6462",
+      "size": 18304,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/2556bc5c6828ba70bc457bbc1deeda1083bc6462"
+    },
+    {
+      "path": "output/freq_71r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d22ff8280e2a4fc70d4b7c7f915a34a2b7a40b68",
+      "size": 17823,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/d22ff8280e2a4fc70d4b7c7f915a34a2b7a40b68"
+    },
+    {
+      "path": "output/freq_71v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb18bdea55f62b59afb670de2a3169525598ec67",
+      "size": 19451,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/fb18bdea55f62b59afb670de2a3169525598ec67"
+    },
+    {
+      "path": "output/freq_72r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1fe7e046a7a29cb0ad361cdc95b9719cd1eca055",
+      "size": 19443,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/1fe7e046a7a29cb0ad361cdc95b9719cd1eca055"
+    },
+    {
+      "path": "output/freq_72v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ec49b5ade52d5e2643d8f0e989b244eaf0d1ef54",
+      "size": 18439,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/ec49b5ade52d5e2643d8f0e989b244eaf0d1ef54"
+    },
+    {
+      "path": "output/freq_73r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1727521f816297cfd84153f8cd8de46463ee80d7",
+      "size": 17913,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/1727521f816297cfd84153f8cd8de46463ee80d7"
+    },
+    {
+      "path": "output/freq_73v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aaac272e13b5c5d8b624d483198b57bfd6a918af",
+      "size": 18152,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/aaac272e13b5c5d8b624d483198b57bfd6a918af"
+    },
+    {
+      "path": "output/freq_75r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3da56245afb1b79887c3939f9c2937bf71b65570",
+      "size": 18257,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/3da56245afb1b79887c3939f9c2937bf71b65570"
+    },
+    {
+      "path": "output/freq_75v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d613bbd2349abfdb350466f2ac90db34b88f9fed",
+      "size": 18516,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/d613bbd2349abfdb350466f2ac90db34b88f9fed"
+    },
+    {
+      "path": "output/freq_76r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e38d89fd6d60bb865d6f7f389a2a17d2ec927b55",
+      "size": 21544,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/e38d89fd6d60bb865d6f7f389a2a17d2ec927b55"
+    },
+    {
+      "path": "output/freq_76v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5a638efc9286f6e689280155ea3dcd59c0c3833d",
+      "size": 22940,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/5a638efc9286f6e689280155ea3dcd59c0c3833d"
+    },
+    {
+      "path": "output/freq_77r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "27d4ce1495d2d5d610496a7de52c95a34a863791",
+      "size": 19443,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/27d4ce1495d2d5d610496a7de52c95a34a863791"
+    },
+    {
+      "path": "output/freq_77v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f07f8b09e1d6c9979e542c41a3d152366949fdf7",
+      "size": 18348,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/f07f8b09e1d6c9979e542c41a3d152366949fdf7"
+    },
+    {
+      "path": "output/freq_78r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b08d1ca41c20579069f5775fd2200baaa5f33e9e",
+      "size": 19707,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/b08d1ca41c20579069f5775fd2200baaa5f33e9e"
+    },
+    {
+      "path": "output/freq_78v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b98cd6dd30bea763b2f2cfd3074593827bd6a3bb",
+      "size": 22028,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/b98cd6dd30bea763b2f2cfd3074593827bd6a3bb"
+    },
+    {
+      "path": "output/freq_79r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0286c6b74567d1d61977bb87b9e242eda885afdb",
+      "size": 18840,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/0286c6b74567d1d61977bb87b9e242eda885afdb"
+    },
+    {
+      "path": "output/freq_79v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f6c50e11ea99035dfcbac4bf765d6b200e61822",
+      "size": 18988,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/9f6c50e11ea99035dfcbac4bf765d6b200e61822"
+    },
+    {
+      "path": "output/freq_7r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc8dc3a371e196342c6bf3385b3dcbed8d882a7e",
+      "size": 18962,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/fc8dc3a371e196342c6bf3385b3dcbed8d882a7e"
+    },
+    {
+      "path": "output/freq_7v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5a60bfa36b1bdabe092645ed6a4fd69a28c97ca",
+      "size": 18288,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/b5a60bfa36b1bdabe092645ed6a4fd69a28c97ca"
+    },
+    {
+      "path": "output/freq_80r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8e14989be86e25552b473bf454060ebe9d7b5d7",
+      "size": 20435,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/f8e14989be86e25552b473bf454060ebe9d7b5d7"
+    },
+    {
+      "path": "output/freq_80v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6449f3a86d5929ac7c7d77321fcc50e42e4375c",
+      "size": 19337,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/b6449f3a86d5929ac7c7d77321fcc50e42e4375c"
+    },
+    {
+      "path": "output/freq_81r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e0fee010f019570137c5a400fa1578532749da3e",
+      "size": 19231,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/e0fee010f019570137c5a400fa1578532749da3e"
+    },
+    {
+      "path": "output/freq_81v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84d5a348cfec5394e8165f96cb27d2798151e7a4",
+      "size": 19517,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/84d5a348cfec5394e8165f96cb27d2798151e7a4"
+    },
+    {
+      "path": "output/freq_82r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3a823715130f9bb767a85b55d8b2f378b095b57a",
+      "size": 18535,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/3a823715130f9bb767a85b55d8b2f378b095b57a"
+    },
+    {
+      "path": "output/freq_82v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e6d5a688b038c6dd1c3a604f2c2455b1e21b24a",
+      "size": 22505,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/4e6d5a688b038c6dd1c3a604f2c2455b1e21b24a"
+    },
+    {
+      "path": "output/freq_83r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7dac83c1c11070d604797f2ab5d9aaee463cb0d0",
+      "size": 19135,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/7dac83c1c11070d604797f2ab5d9aaee463cb0d0"
+    },
+    {
+      "path": "output/freq_83v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7343d86e095c3deedec8b98acc3dc46055aa2a8c",
+      "size": 21415,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/7343d86e095c3deedec8b98acc3dc46055aa2a8c"
+    },
+    {
+      "path": "output/freq_84r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f131fc2cfa5392823a868fa8b007e724d0d585aa",
+      "size": 18621,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/f131fc2cfa5392823a868fa8b007e724d0d585aa"
+    },
+    {
+      "path": "output/freq_84v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ccb1d098cdb54f2a0c2182778509c006b392a81",
+      "size": 18788,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/5ccb1d098cdb54f2a0c2182778509c006b392a81"
+    },
+    {
+      "path": "output/freq_85r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7eec1a4deae19f7ba435c9d320d7308760184526",
+      "size": 19123,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/7eec1a4deae19f7ba435c9d320d7308760184526"
+    },
+    {
+      "path": "output/freq_86v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1b43f10c6f274d40d5496aa0731bf2c1d776c90",
+      "size": 22058,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/c1b43f10c6f274d40d5496aa0731bf2c1d776c90"
+    },
+    {
+      "path": "output/freq_87r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0eb7bd8d8d035d16bd3087f6b1a81cdce6c1568b",
+      "size": 18093,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/0eb7bd8d8d035d16bd3087f6b1a81cdce6c1568b"
+    },
+    {
+      "path": "output/freq_87v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b50dd43c05a88f02437e0e9fba23a6cd25e793ac",
+      "size": 19694,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/b50dd43c05a88f02437e0e9fba23a6cd25e793ac"
+    },
+    {
+      "path": "output/freq_88r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31ab38637291c36894fe2f899651b723322718fb",
+      "size": 17292,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/31ab38637291c36894fe2f899651b723322718fb"
+    },
+    {
+      "path": "output/freq_88v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0639aed47ad4afe7ca5a2cba0d6a9a904104b0f6",
+      "size": 18763,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/0639aed47ad4afe7ca5a2cba0d6a9a904104b0f6"
+    },
+    {
+      "path": "output/freq_89r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f8eca71d3f2a5c6684e3cd50dac40feb21d5b3f",
+      "size": 19302,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/0f8eca71d3f2a5c6684e3cd50dac40feb21d5b3f"
+    },
+    {
+      "path": "output/freq_89v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "816b64ab69d48e0f95b779b0e448458b7bb019f0",
+      "size": 22694,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/816b64ab69d48e0f95b779b0e448458b7bb019f0"
+    },
+    {
+      "path": "output/freq_8r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9337b4960b50f2b7f1b509a42d5d155ee0ce7a7a",
+      "size": 18870,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/9337b4960b50f2b7f1b509a42d5d155ee0ce7a7a"
+    },
+    {
+      "path": "output/freq_8v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52a883a62ed6b141c472a09a8446bf6900d47f2a",
+      "size": 19875,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/52a883a62ed6b141c472a09a8446bf6900d47f2a"
+    },
+    {
+      "path": "output/freq_90r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "43fad21caeef379dc9070d270436c049189dfb66",
+      "size": 17718,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/43fad21caeef379dc9070d270436c049189dfb66"
+    },
+    {
+      "path": "output/freq_90v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2f97486e57c36fe766ad90b2f4aceaf701114cc",
+      "size": 17876,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/a2f97486e57c36fe766ad90b2f4aceaf701114cc"
+    },
+    {
+      "path": "output/freq_93r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a0dcec14694b22b6d82f60e27c0eb95546c8afa",
+      "size": 20242,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/0a0dcec14694b22b6d82f60e27c0eb95546c8afa"
+    },
+    {
+      "path": "output/freq_93v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a361c7c83b4ebe2a5b40be53532b16911d5106be",
+      "size": 20685,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/a361c7c83b4ebe2a5b40be53532b16911d5106be"
+    },
+    {
+      "path": "output/freq_94r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f1bdaacd72b99db3e8bd916682de907236569297",
+      "size": 18338,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/f1bdaacd72b99db3e8bd916682de907236569297"
+    },
+    {
+      "path": "output/freq_94v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33ec322580e218dddd857325bc7f4db7c2976878",
+      "size": 17054,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/33ec322580e218dddd857325bc7f4db7c2976878"
+    },
+    {
+      "path": "output/freq_95r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e3fcaac26707c41561d7ed21e137d55d7af4f786",
+      "size": 18820,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/e3fcaac26707c41561d7ed21e137d55d7af4f786"
+    },
+    {
+      "path": "output/freq_95v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2787007d4aec82b40b5e7c01fa3f6570833b3ef9",
+      "size": 17821,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/2787007d4aec82b40b5e7c01fa3f6570833b3ef9"
+    },
+    {
+      "path": "output/freq_96r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9009f245992a6b8215b1d449e2bccec20302676",
+      "size": 18606,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/a9009f245992a6b8215b1d449e2bccec20302676"
+    },
+    {
+      "path": "output/freq_96v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4dbf8f3c2002e075e7f252fd6e4d4f1833c41989",
+      "size": 16849,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/4dbf8f3c2002e075e7f252fd6e4d4f1833c41989"
+    },
+    {
+      "path": "output/freq_99r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "53b7f27cbed2c84a63cfa00d72c034bd10b30157",
+      "size": 19335,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/53b7f27cbed2c84a63cfa00d72c034bd10b30157"
+    },
+    {
+      "path": "output/freq_99v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d00f7e001294b3734207c6e9089f0f42d011f50",
+      "size": 20271,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/2d00f7e001294b3734207c6e9089f0f42d011f50"
+    },
+    {
+      "path": "output/freq_9r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21509f5520118eaeb715b81c12353d8be77aa971",
+      "size": 19007,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/21509f5520118eaeb715b81c12353d8be77aa971"
+    },
+    {
+      "path": "output/freq_9v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "763f5e08bad2c0aff50fbed96f54ae7e2bd7cb32",
+      "size": 17460,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/763f5e08bad2c0aff50fbed96f54ae7e2bd7cb32"
+    },
+    {
+      "path": "output/mapping.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6531dc88d5aa72cd805a4df090c6942886a324fd",
+      "size": 1129,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/6531dc88d5aa72cd805a4df090c6942886a324fd"
+    },
+    {
+      "path": "output/mapping_astral.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "410a6ccf151cfa0585a106d0b37391a80a8919a8",
+      "size": 1177,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/410a6ccf151cfa0585a106d0b37391a80a8919a8"
+    },
+    {
+      "path": "output/mapping_astronomical.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "85d725ad5f8741f20198f41c989aeee48b12013e",
+      "size": 1209,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/85d725ad5f8741f20198f41c989aeee48b12013e"
+    },
+    {
+      "path": "output/mapping_baths.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57afe372dbe348f7cf38d87f0ca223ecf92a866b",
+      "size": 1179,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/57afe372dbe348f7cf38d87f0ca223ecf92a866b"
+    },
+    {
+      "path": "output/mapping_biological.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4cfb347afd0b2d34294b25a5dd6210e3a3bb18d",
+      "size": 1210,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/d4cfb347afd0b2d34294b25a5dd6210e3a3bb18d"
+    },
+    {
+      "path": "output/mapping_botanical.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "76b55ec61e189827e473c552bd86600c7d902d4a",
+      "size": 1183,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/76b55ec61e189827e473c552bd86600c7d902d4a"
+    },
+    {
+      "path": "output/mapping_cakes.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37d25e8d6437a4d48a2fc032f351652b618081d5",
+      "size": 1215,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/37d25e8d6437a4d48a2fc032f351652b618081d5"
+    },
+    {
+      "path": "output/mapping_closing.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a547566eb2292010e0a811dbd39a19f972ed493f",
+      "size": 1181,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/a547566eb2292010e0a811dbd39a19f972ed493f"
+    },
+    {
+      "path": "output/mapping_general.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c76e4d0674ab2c6d0f66143d453f31732ce96af",
+      "size": 1207,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/1c76e4d0674ab2c6d0f66143d453f31732ce96af"
+    },
+    {
+      "path": "output/mapping_poultice.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "251544ea44c72859eac768eaee7a54971c257d07",
+      "size": 1192,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/251544ea44c72859eac768eaee7a54971c257d07"
+    },
+    {
+      "path": "output/metrics.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ba892e831f4392c1a464c91dec847e7325d1f31c",
+      "size": 16699,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/ba892e831f4392c1a464c91dec847e7325d1f31c"
+    },
+    {
+      "path": "output/validation_100r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e2dff166230ff84983ad308d485f40ea508819d7",
+      "size": 24734,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/e2dff166230ff84983ad308d485f40ea508819d7"
+    },
+    {
+      "path": "output/validation_100v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3139f526f6668a5dd164f13f9388d66f1067aad",
+      "size": 21070,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/f3139f526f6668a5dd164f13f9388d66f1067aad"
+    },
+    {
+      "path": "output/validation_101r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02dfd6e6554204c26aeec9fbf23b353618e93d75",
+      "size": 21022,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/02dfd6e6554204c26aeec9fbf23b353618e93d75"
+    },
+    {
+      "path": "output/validation_101v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c8c9a4de9bbd12f8f89cb37d09a259eb5f483364",
+      "size": 24773,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/c8c9a4de9bbd12f8f89cb37d09a259eb5f483364"
+    },
+    {
+      "path": "output/validation_103r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca9601656a3e5e75d39ef7c3f6f1f216864be524",
+      "size": 21089,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/ca9601656a3e5e75d39ef7c3f6f1f216864be524"
+    },
+    {
+      "path": "output/validation_103v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ed7240982301a7afd3960e35a8905ef1a9f5ce3",
+      "size": 25915,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/6ed7240982301a7afd3960e35a8905ef1a9f5ce3"
+    },
+    {
+      "path": "output/validation_104r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36c320d85de8399b2efb74077c45fa92f941a722",
+      "size": 25897,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/36c320d85de8399b2efb74077c45fa92f941a722"
+    },
+    {
+      "path": "output/validation_104v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf828e75edbbb836cc5d7939d2060257c248cf10",
+      "size": 25983,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/cf828e75edbbb836cc5d7939d2060257c248cf10"
+    },
+    {
+      "path": "output/validation_105r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ac29e6564a178921a226610c049eeadefc97981",
+      "size": 25872,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/2ac29e6564a178921a226610c049eeadefc97981"
+    },
+    {
+      "path": "output/validation_105v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "155d245466acfc02222552e90d784ada0e1f9965",
+      "size": 25979,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/155d245466acfc02222552e90d784ada0e1f9965"
+    },
+    {
+      "path": "output/validation_106r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "06f482142d1315a22aad27ca71e81b3cc6031382",
+      "size": 25897,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/06f482142d1315a22aad27ca71e81b3cc6031382"
+    },
+    {
+      "path": "output/validation_106v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "29ca54a11c647cbe914e5438ce8ee6a2a9b3a104",
+      "size": 25946,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/29ca54a11c647cbe914e5438ce8ee6a2a9b3a104"
+    },
+    {
+      "path": "output/validation_107r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a466581bbecd887252fbd07fe2d270ed5a8a28d4",
+      "size": 25899,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/a466581bbecd887252fbd07fe2d270ed5a8a28d4"
+    },
+    {
+      "path": "output/validation_107v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9122c71ae151b2072f8c8c102c19abb5ed7308b0",
+      "size": 21064,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/9122c71ae151b2072f8c8c102c19abb5ed7308b0"
+    },
+    {
+      "path": "output/validation_108r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "22e06134ed2209ad5bb43d548dfd990967e85691",
+      "size": 21075,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/22e06134ed2209ad5bb43d548dfd990967e85691"
+    },
+    {
+      "path": "output/validation_108v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7df3f22afa8df9a1e6d81d6d618c233c43e5c563",
+      "size": 21100,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/7df3f22afa8df9a1e6d81d6d618c233c43e5c563"
+    },
+    {
+      "path": "output/validation_10r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd439baba8066d008d9476316cf829663732b14c",
+      "size": 21087,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/cd439baba8066d008d9476316cf829663732b14c"
+    },
+    {
+      "path": "output/validation_10v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e7c0b6dbfde59eb978e5dc97f9c65e48489f933f",
+      "size": 21044,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/e7c0b6dbfde59eb978e5dc97f9c65e48489f933f"
+    },
+    {
+      "path": "output/validation_111r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0173c9861669d92e758eacf50db1ff9305387974",
+      "size": 25899,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/0173c9861669d92e758eacf50db1ff9305387974"
+    },
+    {
+      "path": "output/validation_111v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fed5f221c471d85b41aaf4f40c1bdd8bd87431cb",
+      "size": 25880,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/fed5f221c471d85b41aaf4f40c1bdd8bd87431cb"
+    },
+    {
+      "path": "output/validation_112r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c272efdf59abb887bdf093211c4ae2e34ab52d4",
+      "size": 25902,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/9c272efdf59abb887bdf093211c4ae2e34ab52d4"
+    },
+    {
+      "path": "output/validation_112v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b7f52fd56b49802dfc65e904753461209afbcbe",
+      "size": 25868,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/5b7f52fd56b49802dfc65e904753461209afbcbe"
+    },
+    {
+      "path": "output/validation_113r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e257ed96260c0203a1639d36a869fd8cf330f3f5",
+      "size": 24750,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/e257ed96260c0203a1639d36a869fd8cf330f3f5"
+    },
+    {
+      "path": "output/validation_113v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a83e8d201a991656dd81f60a0c7306c4b7881292",
+      "size": 25991,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/a83e8d201a991656dd81f60a0c7306c4b7881292"
+    },
+    {
+      "path": "output/validation_114r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6eb0841531040ee0d7eefa05b32baedc6e75f1e9",
+      "size": 25940,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/6eb0841531040ee0d7eefa05b32baedc6e75f1e9"
+    },
+    {
+      "path": "output/validation_114v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34f058a41254548f721cce93e391793eb0b7ef01",
+      "size": 21086,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/34f058a41254548f721cce93e391793eb0b7ef01"
+    },
+    {
+      "path": "output/validation_115r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "18a9a59a40c525b0e362b8338a72a03a9915769c",
+      "size": 21069,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/18a9a59a40c525b0e362b8338a72a03a9915769c"
+    },
+    {
+      "path": "output/validation_115v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "17535da0d6bcae2b7e12005d8fc5ea6c576c014b",
+      "size": 25928,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/17535da0d6bcae2b7e12005d8fc5ea6c576c014b"
+    },
+    {
+      "path": "output/validation_116r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "568fdd2117ae92b2452d7c8d0a5d17472908213f",
+      "size": 24765,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/568fdd2117ae92b2452d7c8d0a5d17472908213f"
+    },
+    {
+      "path": "output/validation_116v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37885d3a52e4cccb519812df0d9762c1ca57c3f2",
+      "size": 22097,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/37885d3a52e4cccb519812df0d9762c1ca57c3f2"
+    },
+    {
+      "path": "output/validation_11r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89fc3c3dc0bdf55eb472c1017f7571c916a869b7",
+      "size": 21061,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/89fc3c3dc0bdf55eb472c1017f7571c916a869b7"
+    },
+    {
+      "path": "output/validation_11v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a52624ef527b4757efa68ef3fb3bc4340365657b",
+      "size": 21752,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/a52624ef527b4757efa68ef3fb3bc4340365657b"
+    },
+    {
+      "path": "output/validation_13r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e7939e74d1668eb10ddd408f589423ab47351d7",
+      "size": 21056,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/6e7939e74d1668eb10ddd408f589423ab47351d7"
+    },
+    {
+      "path": "output/validation_13v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c97899919ebb5effef5372e9427b9bb347c4c0e5",
+      "size": 21769,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/c97899919ebb5effef5372e9427b9bb347c4c0e5"
+    },
+    {
+      "path": "output/validation_14r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f550423bb5689eab4bfcb77c2fc44813a9190ad",
+      "size": 21769,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/0f550423bb5689eab4bfcb77c2fc44813a9190ad"
+    },
+    {
+      "path": "output/validation_14v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "95364dff3b673865211e7f061de0d2b62c888c9b",
+      "size": 21066,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/95364dff3b673865211e7f061de0d2b62c888c9b"
+    },
+    {
+      "path": "output/validation_15r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01149b7df7ba6baf97ff1da476d0f917110555e3",
+      "size": 25887,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/01149b7df7ba6baf97ff1da476d0f917110555e3"
+    },
+    {
+      "path": "output/validation_15v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e52419f2cdde7e8b3c2e4dff84647f4b93e7bcfd",
+      "size": 21880,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/e52419f2cdde7e8b3c2e4dff84647f4b93e7bcfd"
+    },
+    {
+      "path": "output/validation_16r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a1d9f460b48f59aabdfe288a689a1ce402df28e1",
+      "size": 25896,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/a1d9f460b48f59aabdfe288a689a1ce402df28e1"
+    },
+    {
+      "path": "output/validation_16v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "865655d7f34f48ead09060ca7eea5f408435a443",
+      "size": 25968,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/865655d7f34f48ead09060ca7eea5f408435a443"
+    },
+    {
+      "path": "output/validation_17r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14f40ff7b436ff923743c27f5dfd5f6c4c55eb92",
+      "size": 21026,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/14f40ff7b436ff923743c27f5dfd5f6c4c55eb92"
+    },
+    {
+      "path": "output/validation_17v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82eb8eb442cbeda8ee2fd34805f7f99f3772b6e7",
+      "size": 25925,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/82eb8eb442cbeda8ee2fd34805f7f99f3772b6e7"
+    },
+    {
+      "path": "output/validation_18r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "525ca0cb246d24aeb5fdf535d67b01d48d5f970d",
+      "size": 25882,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/525ca0cb246d24aeb5fdf535d67b01d48d5f970d"
+    },
+    {
+      "path": "output/validation_18v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c2cd50eba917c2f9109b467490ea0c5ae4e1d2ff",
+      "size": 21057,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/c2cd50eba917c2f9109b467490ea0c5ae4e1d2ff"
+    },
+    {
+      "path": "output/validation_19r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca6c149ae60c0627f2826a2e2413a7c36dfb2d8a",
+      "size": 21907,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/ca6c149ae60c0627f2826a2e2413a7c36dfb2d8a"
+    },
+    {
+      "path": "output/validation_19v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "281ff252886d1fcff21d96aea9f5a3eeeec52317",
+      "size": 21067,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/281ff252886d1fcff21d96aea9f5a3eeeec52317"
+    },
+    {
+      "path": "output/validation_1r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "80ace4a97d6532f319029e01eefd65d552a4cb6f",
+      "size": 24753,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/80ace4a97d6532f319029e01eefd65d552a4cb6f"
+    },
+    {
+      "path": "output/validation_1v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "477d49230139981e8839f6c07e85610f71264b04",
+      "size": 25927,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/477d49230139981e8839f6c07e85610f71264b04"
+    },
+    {
+      "path": "output/validation_20r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e7a55a76018f0ecbe7509d609c311e650855007f",
+      "size": 21062,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/e7a55a76018f0ecbe7509d609c311e650855007f"
+    },
+    {
+      "path": "output/validation_20v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4844d8207cd8e4e29a608af58cc4b79a63a261a3",
+      "size": 21058,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/4844d8207cd8e4e29a608af58cc4b79a63a261a3"
+    },
+    {
+      "path": "output/validation_21r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "22dfeab3b64e0bbef08507dd4ecb967faa7d7a83",
+      "size": 24734,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/22dfeab3b64e0bbef08507dd4ecb967faa7d7a83"
+    },
+    {
+      "path": "output/validation_21v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f550423bb5689eab4bfcb77c2fc44813a9190ad",
+      "size": 21769,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/0f550423bb5689eab4bfcb77c2fc44813a9190ad"
+    },
+    {
+      "path": "output/validation_22r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8db2adb1d73b16136d7a7e41d460bf19fc6563c",
+      "size": 21061,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/b8db2adb1d73b16136d7a7e41d460bf19fc6563c"
+    },
+    {
+      "path": "output/validation_22v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9aedaf15dacafbb0fc7edf4cf089116477068a25",
+      "size": 21086,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/9aedaf15dacafbb0fc7edf4cf089116477068a25"
+    },
+    {
+      "path": "output/validation_23r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "880bf8e7c765ef0b57665454e30a57c866c493f3",
+      "size": 21050,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/880bf8e7c765ef0b57665454e30a57c866c493f3"
+    },
+    {
+      "path": "output/validation_23v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a81b3cbbe9a93e67b757ff1503cfcf24383e037",
+      "size": 21090,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/9a81b3cbbe9a93e67b757ff1503cfcf24383e037"
+    },
+    {
+      "path": "output/validation_24r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a6c5a55cfb1e5d7b5e1e05de3cdeba980225a3f1",
+      "size": 25945,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/a6c5a55cfb1e5d7b5e1e05de3cdeba980225a3f1"
+    },
+    {
+      "path": "output/validation_24v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "76c7f7a0195905dfdbde436c0a2a0e52c312ab19",
+      "size": 25918,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/76c7f7a0195905dfdbde436c0a2a0e52c312ab19"
+    },
+    {
+      "path": "output/validation_25r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "814317e865420621bf3cb4980b270d19f8774177",
+      "size": 21046,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/814317e865420621bf3cb4980b270d19f8774177"
+    },
+    {
+      "path": "output/validation_25v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1da30a64bd7cdd1700e14ccf9fbc0f2ca52c437b",
+      "size": 21802,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/1da30a64bd7cdd1700e14ccf9fbc0f2ca52c437b"
+    },
+    {
+      "path": "output/validation_26r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4832a50ab6b58b35278c49b713d1e264890c1abf",
+      "size": 25986,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/4832a50ab6b58b35278c49b713d1e264890c1abf"
+    },
+    {
+      "path": "output/validation_26v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5a6e0a2ecb62493bd8ba5092a2759373ff04d009",
+      "size": 21030,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/5a6e0a2ecb62493bd8ba5092a2759373ff04d009"
+    },
+    {
+      "path": "output/validation_27r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "20b05c9e2404f124899bec158b16394fbadc0d37",
+      "size": 21826,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/20b05c9e2404f124899bec158b16394fbadc0d37"
+    },
+    {
+      "path": "output/validation_27v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd7c5ac8e688a08ae32d712a922253294564cd37",
+      "size": 22835,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/dd7c5ac8e688a08ae32d712a922253294564cd37"
+    },
+    {
+      "path": "output/validation_28r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "516c44423edb7d1d6f56e3d199a40b9cd406a9ec",
+      "size": 20992,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/516c44423edb7d1d6f56e3d199a40b9cd406a9ec"
+    },
+    {
+      "path": "output/validation_28v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8869ae2a240579878e55c03a292e0f03fad749eb",
+      "size": 21054,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/8869ae2a240579878e55c03a292e0f03fad749eb"
+    },
+    {
+      "path": "output/validation_29r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1caa364c2f54e09a89c39848146218501bebf456",
+      "size": 21827,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/1caa364c2f54e09a89c39848146218501bebf456"
+    },
+    {
+      "path": "output/validation_29v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cbbc85420aec2cb453c0cac4eef11fe2440b383f",
+      "size": 21040,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/cbbc85420aec2cb453c0cac4eef11fe2440b383f"
+    },
+    {
+      "path": "output/validation_2r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0841087d8214fb7cb14929de6d23004fe5d0b484",
+      "size": 21054,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/0841087d8214fb7cb14929de6d23004fe5d0b484"
+    },
+    {
+      "path": "output/validation_2v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "848bb69ba7336acc9051999e0c2abdd4dad383c4",
+      "size": 21071,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/848bb69ba7336acc9051999e0c2abdd4dad383c4"
+    },
+    {
+      "path": "output/validation_30r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8490592e44c74fcf55992f12dae7fd88f8f6da9",
+      "size": 21058,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/e8490592e44c74fcf55992f12dae7fd88f8f6da9"
+    },
+    {
+      "path": "output/validation_30v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98ecd329057001b922af4ac2996bc57f9136d279",
+      "size": 21058,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/98ecd329057001b922af4ac2996bc57f9136d279"
+    },
+    {
+      "path": "output/validation_31r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "51c1ab8283c78d7e19402e1d0d4a47d512ca227f",
+      "size": 21051,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/51c1ab8283c78d7e19402e1d0d4a47d512ca227f"
+    },
+    {
+      "path": "output/validation_31v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e0c70537de988ec9b16c25d4d8b468f7b9bf244",
+      "size": 21055,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/5e0c70537de988ec9b16c25d4d8b468f7b9bf244"
+    },
+    {
+      "path": "output/validation_32r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "566faf3a236a9d98a03ee7bf1d9bb46a5edf9ef7",
+      "size": 21086,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/566faf3a236a9d98a03ee7bf1d9bb46a5edf9ef7"
+    },
+    {
+      "path": "output/validation_32v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d41821d0b1da9499197be5b9ba4176874726245",
+      "size": 21093,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/1d41821d0b1da9499197be5b9ba4176874726245"
+    },
+    {
+      "path": "output/validation_33r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "50c36af82bf19f683077ed861bf6e54791b9238a",
+      "size": 24735,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/50c36af82bf19f683077ed861bf6e54791b9238a"
+    },
+    {
+      "path": "output/validation_33v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7239f5999ad1ad52398124168aa33809b8afec8e",
+      "size": 21051,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/7239f5999ad1ad52398124168aa33809b8afec8e"
+    },
+    {
+      "path": "output/validation_34r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e879d8fad4a46cc09aa055c74368c1ef3242fc3a",
+      "size": 21087,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/e879d8fad4a46cc09aa055c74368c1ef3242fc3a"
+    },
+    {
+      "path": "output/validation_34v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5a69d2e702e33e57db5a1c1b021ce9fc8865d16e",
+      "size": 21775,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/5a69d2e702e33e57db5a1c1b021ce9fc8865d16e"
+    },
+    {
+      "path": "output/validation_35r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "94d071f5a58e5d58a0ab3c1f99f97f704cc7f2d2",
+      "size": 21137,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/94d071f5a58e5d58a0ab3c1f99f97f704cc7f2d2"
+    },
+    {
+      "path": "output/validation_35v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79854173345650444e9d343d2b302c4be429a4a3",
+      "size": 21064,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/79854173345650444e9d343d2b302c4be429a4a3"
+    },
+    {
+      "path": "output/validation_36r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff2e3468eb8186a2aa6ca695f124675146e58627",
+      "size": 21057,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/ff2e3468eb8186a2aa6ca695f124675146e58627"
+    },
+    {
+      "path": "output/validation_36v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8c184eac0669706cde542c0071533da6f084ccb",
+      "size": 25928,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/a8c184eac0669706cde542c0071533da6f084ccb"
+    },
+    {
+      "path": "output/validation_37r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa31abd1efaf5e15561ede7160a983132ca30add",
+      "size": 21052,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/aa31abd1efaf5e15561ede7160a983132ca30add"
+    },
+    {
+      "path": "output/validation_37v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "53116d50e923768c63393d21390eb574558f9c73",
+      "size": 21055,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/53116d50e923768c63393d21390eb574558f9c73"
+    },
+    {
+      "path": "output/validation_38r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c3504fc11499efd2b2931a8368efae665674fc93",
+      "size": 21879,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/c3504fc11499efd2b2931a8368efae665674fc93"
+    },
+    {
+      "path": "output/validation_38v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "321a0ec323d481c065d19144627f1aacf00a66f5",
+      "size": 21014,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/321a0ec323d481c065d19144627f1aacf00a66f5"
+    },
+    {
+      "path": "output/validation_39r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a964b417694034b80601d3d7a32a69f2afcb7f7f",
+      "size": 25890,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/a964b417694034b80601d3d7a32a69f2afcb7f7f"
+    },
+    {
+      "path": "output/validation_39v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa219310575763adeacd4440e96de373b8397d0a",
+      "size": 21074,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/fa219310575763adeacd4440e96de373b8397d0a"
+    },
+    {
+      "path": "output/validation_3r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ccdb7c8c662e430f87ae52ec6b2ab1821ab6f8a6",
+      "size": 25921,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/ccdb7c8c662e430f87ae52ec6b2ab1821ab6f8a6"
+    },
+    {
+      "path": "output/validation_3v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bdaebc7fa3845b5cabf0f7e1e7e8c698c78980b0",
+      "size": 24741,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/bdaebc7fa3845b5cabf0f7e1e7e8c698c78980b0"
+    },
+    {
+      "path": "output/validation_40r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0df30bcd44dd28686743090e95c5e874d09a1cf4",
+      "size": 21119,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/0df30bcd44dd28686743090e95c5e874d09a1cf4"
+    },
+    {
+      "path": "output/validation_40v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c7a610c9bad376475325f1dfa8d71dfb8406f708",
+      "size": 25885,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/c7a610c9bad376475325f1dfa8d71dfb8406f708"
+    },
+    {
+      "path": "output/validation_41r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72c9cc961830bc597d70f3afbbf0024ad6878b44",
+      "size": 21062,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/72c9cc961830bc597d70f3afbbf0024ad6878b44"
+    },
+    {
+      "path": "output/validation_41v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6254a62bc3b3e2992656f2655f556fef470af142",
+      "size": 21055,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/6254a62bc3b3e2992656f2655f556fef470af142"
+    },
+    {
+      "path": "output/validation_42r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5fa6d9d1773059c38602283b42e8e0cb1b34c6e2",
+      "size": 25951,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/5fa6d9d1773059c38602283b42e8e0cb1b34c6e2"
+    },
+    {
+      "path": "output/validation_42v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "786524d3e3f074d8c9204dd7d76b4cd8d1f2fd67",
+      "size": 21776,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/786524d3e3f074d8c9204dd7d76b4cd8d1f2fd67"
+    },
+    {
+      "path": "output/validation_43r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "326a9beb37ddb23ba4bfb62ea8e9eb053ec75b8b",
+      "size": 21044,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/326a9beb37ddb23ba4bfb62ea8e9eb053ec75b8b"
+    },
+    {
+      "path": "output/validation_43v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d0fb5f257503ca28cc92c900bdec6c273fc301c",
+      "size": 25843,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/4d0fb5f257503ca28cc92c900bdec6c273fc301c"
+    },
+    {
+      "path": "output/validation_44r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc41e14da29efb5b0d10cbdb045e049d5362a71d",
+      "size": 25926,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/fc41e14da29efb5b0d10cbdb045e049d5362a71d"
+    },
+    {
+      "path": "output/validation_44v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "73255c29116f656b35eaf5392d874a4551eecead",
+      "size": 20985,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/73255c29116f656b35eaf5392d874a4551eecead"
+    },
+    {
+      "path": "output/validation_45r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a89f0ea7af3e51c48ad476d8ec3b843b9050c0b",
+      "size": 21046,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/9a89f0ea7af3e51c48ad476d8ec3b843b9050c0b"
+    },
+    {
+      "path": "output/validation_45v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7abbb41845532790dfa1c037597b2e4924e88dbf",
+      "size": 21067,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/7abbb41845532790dfa1c037597b2e4924e88dbf"
+    },
+    {
+      "path": "output/validation_46r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2265d67a43078df6f944a79562588da0e6c694b",
+      "size": 25863,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/b2265d67a43078df6f944a79562588da0e6c694b"
+    },
+    {
+      "path": "output/validation_46v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d744dd8de73319ec2cfa879a91f652a817d53a6",
+      "size": 21108,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/2d744dd8de73319ec2cfa879a91f652a817d53a6"
+    },
+    {
+      "path": "output/validation_47r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f735c1d92d36f656f0a40192bdc0c70ac0e62f3e",
+      "size": 21758,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/f735c1d92d36f656f0a40192bdc0c70ac0e62f3e"
+    },
+    {
+      "path": "output/validation_47v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b372ee76867c9a419bc1274aed6ce4905a84da5e",
+      "size": 21087,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/b372ee76867c9a419bc1274aed6ce4905a84da5e"
+    },
+    {
+      "path": "output/validation_48r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d85ebfb7bda252bb0165d2c53a01fd5630fd5ccc",
+      "size": 21042,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/d85ebfb7bda252bb0165d2c53a01fd5630fd5ccc"
+    },
+    {
+      "path": "output/validation_48v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e88aaf47f2708dd5fca31991b5674cdb540ea165",
+      "size": 21048,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/e88aaf47f2708dd5fca31991b5674cdb540ea165"
+    },
+    {
+      "path": "output/validation_49r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9059e22c701e52381819a406dc49d3882b081a5f",
+      "size": 21033,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/9059e22c701e52381819a406dc49d3882b081a5f"
+    },
+    {
+      "path": "output/validation_49v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "857fe2138402991021433412c8fe05fe49be4674",
+      "size": 25871,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/857fe2138402991021433412c8fe05fe49be4674"
+    },
+    {
+      "path": "output/validation_4r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "359060ee3888f328e09fa9bec6768a51e8b2ec3d",
+      "size": 21862,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/359060ee3888f328e09fa9bec6768a51e8b2ec3d"
+    },
+    {
+      "path": "output/validation_4v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9123ef9aa748f2d91999fe4a8528165425177e74",
+      "size": 21875,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/9123ef9aa748f2d91999fe4a8528165425177e74"
+    },
+    {
+      "path": "output/validation_50r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3188d56c332478319387f42423bf467efd8f926",
+      "size": 24784,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/b3188d56c332478319387f42423bf467efd8f926"
+    },
+    {
+      "path": "output/validation_50v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36c2eb666034e03864d0446f71c012c55202e224",
+      "size": 25942,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/36c2eb666034e03864d0446f71c012c55202e224"
+    },
+    {
+      "path": "output/validation_51r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b08bf7a723b927f67beb97f89ddfbef0c8ba09e9",
+      "size": 24776,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/b08bf7a723b927f67beb97f89ddfbef0c8ba09e9"
+    },
+    {
+      "path": "output/validation_51v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87d320b7f5a5b16ced7a3879a066053f61697b8d",
+      "size": 21088,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/87d320b7f5a5b16ced7a3879a066053f61697b8d"
+    },
+    {
+      "path": "output/validation_52r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "954cef9c54a2c742f879c9bce9a7f3b4ab7906fc",
+      "size": 25946,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/954cef9c54a2c742f879c9bce9a7f3b4ab7906fc"
+    },
+    {
+      "path": "output/validation_52v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd20f4ab2e1f8657de197a35b68f00c106fd0373",
+      "size": 21122,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/bd20f4ab2e1f8657de197a35b68f00c106fd0373"
+    },
+    {
+      "path": "output/validation_53r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5a8dd6548254fe70f9682979aa123d040d77bff7",
+      "size": 25864,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/5a8dd6548254fe70f9682979aa123d040d77bff7"
+    },
+    {
+      "path": "output/validation_53v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74589577f49b972882ddca1806f43fc64362ef0e",
+      "size": 21124,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/74589577f49b972882ddca1806f43fc64362ef0e"
+    },
+    {
+      "path": "output/validation_54r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4424004baf9337d958e3d9f9b510c971c1961303",
+      "size": 25976,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/4424004baf9337d958e3d9f9b510c971c1961303"
+    },
+    {
+      "path": "output/validation_54v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33ad9e06983db0f5347916c283d7b2183c8066e0",
+      "size": 21062,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/33ad9e06983db0f5347916c283d7b2183c8066e0"
+    },
+    {
+      "path": "output/validation_55r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4ffedc0ebaaa37624fab45d797755425205340e3",
+      "size": 21062,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/4ffedc0ebaaa37624fab45d797755425205340e3"
+    },
+    {
+      "path": "output/validation_55v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "022706cf90bce4df59611c6640f746e8725a64c6",
+      "size": 25884,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/022706cf90bce4df59611c6640f746e8725a64c6"
+    },
+    {
+      "path": "output/validation_56r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d1d9e5b39a7e81e0474ab1360e287b0d420beab7",
+      "size": 21908,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/d1d9e5b39a7e81e0474ab1360e287b0d420beab7"
+    },
+    {
+      "path": "output/validation_56v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f1a948d8e64bba33b48a46d031ab3c38493ce2ca",
+      "size": 21892,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/f1a948d8e64bba33b48a46d031ab3c38493ce2ca"
+    },
+    {
+      "path": "output/validation_57r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d7d07e631d02f3e1a78eb2c3d5848300613c6f4",
+      "size": 21069,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/9d7d07e631d02f3e1a78eb2c3d5848300613c6f4"
+    },
+    {
+      "path": "output/validation_57v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a745511efa3a73532c06cabbfaecb1b1b993533f",
+      "size": 24659,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/a745511efa3a73532c06cabbfaecb1b1b993533f"
+    },
+    {
+      "path": "output/validation_58r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e1529caa6f92d911cc775613b4ccd81ea3cfda6",
+      "size": 25948,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/5e1529caa6f92d911cc775613b4ccd81ea3cfda6"
+    },
+    {
+      "path": "output/validation_58v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6312b456bcf053b7ef1d1abfdf6cdd3b25c88945",
+      "size": 24791,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/6312b456bcf053b7ef1d1abfdf6cdd3b25c88945"
+    },
+    {
+      "path": "output/validation_5r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "213840130546e0e151e24ab3d2fc24aaf8baba87",
+      "size": 21098,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/213840130546e0e151e24ab3d2fc24aaf8baba87"
+    },
+    {
+      "path": "output/validation_5v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0c559def6ba7666bd7deb0ffbca76180630c448",
+      "size": 21070,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/b0c559def6ba7666bd7deb0ffbca76180630c448"
+    },
+    {
+      "path": "output/validation_65v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f5f19ef41751f8f2d2aab2f922e1c033bc0274c",
+      "size": 21021,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/7f5f19ef41751f8f2d2aab2f922e1c033bc0274c"
+    },
+    {
+      "path": "output/validation_66r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5672c69c60771b893a5242401443ffbb36359223",
+      "size": 24769,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/5672c69c60771b893a5242401443ffbb36359223"
+    },
+    {
+      "path": "output/validation_66v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83d6c7ddff762942dbc47c5373ce3461178816dd",
+      "size": 23617,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/83d6c7ddff762942dbc47c5373ce3461178816dd"
+    },
+    {
+      "path": "output/validation_69r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d71bafdf6d58aff51f04ad72f0abf737be95d22d",
+      "size": 21090,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/d71bafdf6d58aff51f04ad72f0abf737be95d22d"
+    },
+    {
+      "path": "output/validation_69v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da39c83a1076be0e942a1e0f456a3e7ecdd126b9",
+      "size": 25915,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/da39c83a1076be0e942a1e0f456a3e7ecdd126b9"
+    },
+    {
+      "path": "output/validation_6r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e99a1e91dc7dbfdd0522d36a5864c18ca13c6392",
+      "size": 25941,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/e99a1e91dc7dbfdd0522d36a5864c18ca13c6392"
+    },
+    {
+      "path": "output/validation_6v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a68a690b89a15308ffae91b86e7f8db49748e3e",
+      "size": 21084,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/4a68a690b89a15308ffae91b86e7f8db49748e3e"
+    },
+    {
+      "path": "output/validation_71r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23d067d99d78981ddfb52c081d801896ccbbbe30",
+      "size": 21877,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/23d067d99d78981ddfb52c081d801896ccbbbe30"
+    },
+    {
+      "path": "output/validation_71v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "904122e18bbae84187c9fb77414aa196a23b8a09",
+      "size": 21051,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/904122e18bbae84187c9fb77414aa196a23b8a09"
+    },
+    {
+      "path": "output/validation_73r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d1bb4052d9891e372b57fd17b5fd6bf4cefb1783",
+      "size": 21844,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/d1bb4052d9891e372b57fd17b5fd6bf4cefb1783"
+    },
+    {
+      "path": "output/validation_73v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c369741ffa611b382c6e83fe4f8af3ebdcc7fc4",
+      "size": 21065,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/6c369741ffa611b382c6e83fe4f8af3ebdcc7fc4"
+    },
+    {
+      "path": "output/validation_75r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4fa7dbe353d9abb5f732c309b013b6ab5dc6f3ca",
+      "size": 25935,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/4fa7dbe353d9abb5f732c309b013b6ab5dc6f3ca"
+    },
+    {
+      "path": "output/validation_75v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c3eedf15ac2b7199d7fcf6b555634e027c51b31",
+      "size": 21060,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/2c3eedf15ac2b7199d7fcf6b555634e027c51b31"
+    },
+    {
+      "path": "output/validation_76r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b341183371e89276a2130ea2ce0f440b343a7b59",
+      "size": 24775,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/b341183371e89276a2130ea2ce0f440b343a7b59"
+    },
+    {
+      "path": "output/validation_76v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3948b295376e796b24cd7ab0334896379fd50d6",
+      "size": 24758,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/a3948b295376e796b24cd7ab0334896379fd50d6"
+    },
+    {
+      "path": "output/validation_77r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b25d96923249fde5d0ba5b51adb838625621ce26",
+      "size": 21116,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/b25d96923249fde5d0ba5b51adb838625621ce26"
+    },
+    {
+      "path": "output/validation_77v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74f51ca62de2c4119d6e27c828071a43be613227",
+      "size": 21074,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/74f51ca62de2c4119d6e27c828071a43be613227"
+    },
+    {
+      "path": "output/validation_78r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d142312fb44252d08fb63ec2454b3813e820252d",
+      "size": 25890,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/d142312fb44252d08fb63ec2454b3813e820252d"
+    },
+    {
+      "path": "output/validation_78v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b765527cddacb3c81c9e1ead160730f9e6403a0d",
+      "size": 21061,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/b765527cddacb3c81c9e1ead160730f9e6403a0d"
+    },
+    {
+      "path": "output/validation_79r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "435c731069ffa75360f655a09ed9b6961bb0dacd",
+      "size": 21114,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/435c731069ffa75360f655a09ed9b6961bb0dacd"
+    },
+    {
+      "path": "output/validation_79v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e61cb247d4944fbb3615aa1d85ba0cae7f7882c8",
+      "size": 26004,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/e61cb247d4944fbb3615aa1d85ba0cae7f7882c8"
+    },
+    {
+      "path": "output/validation_7r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "42fda4fc5b96f08c40f12fdd2d970c894155f70e",
+      "size": 21017,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/42fda4fc5b96f08c40f12fdd2d970c894155f70e"
+    },
+    {
+      "path": "output/validation_7v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c7380495bef7cb6d40f22ab437750aefb3a4fab6",
+      "size": 21020,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/c7380495bef7cb6d40f22ab437750aefb3a4fab6"
+    },
+    {
+      "path": "output/validation_80r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b9b723e6e313c0b0e60af6157d355b4ac88c397",
+      "size": 25990,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/4b9b723e6e313c0b0e60af6157d355b4ac88c397"
+    },
+    {
+      "path": "output/validation_80v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62955354831d85a81f630c4e7c145cd75f3c6cdb",
+      "size": 25900,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/62955354831d85a81f630c4e7c145cd75f3c6cdb"
+    },
+    {
+      "path": "output/validation_81r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7de93c619cb6b28d46a9023991c798f60398289f",
+      "size": 21119,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/7de93c619cb6b28d46a9023991c798f60398289f"
+    },
+    {
+      "path": "output/validation_81v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d428440f3e022bbea80396a8455eadb84ae08689",
+      "size": 21068,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/d428440f3e022bbea80396a8455eadb84ae08689"
+    },
+    {
+      "path": "output/validation_82r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7aec3b6b4731a266cc6b4db870cb09fffdc4509a",
+      "size": 21067,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/7aec3b6b4731a266cc6b4db870cb09fffdc4509a"
+    },
+    {
+      "path": "output/validation_82v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d3053fb33b0ef9ffda818fddcaf0b9fd4d8e3912",
+      "size": 25880,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/d3053fb33b0ef9ffda818fddcaf0b9fd4d8e3912"
+    },
+    {
+      "path": "output/validation_83r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "95e4970d0ac7244963638992164d5b47ca2ce1cf",
+      "size": 21128,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/95e4970d0ac7244963638992164d5b47ca2ce1cf"
+    },
+    {
+      "path": "output/validation_83v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "725dc2ef1314f672f5d5f247d23e9fec17627b5c",
+      "size": 21045,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/725dc2ef1314f672f5d5f247d23e9fec17627b5c"
+    },
+    {
+      "path": "output/validation_84r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9578618a49e145bce2ff4fd02cbf3b7b4e98c04b",
+      "size": 25950,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/9578618a49e145bce2ff4fd02cbf3b7b4e98c04b"
+    },
+    {
+      "path": "output/validation_84v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c2ed91b999e20a4ab2982072ccde46813c30e98",
+      "size": 24750,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/3c2ed91b999e20a4ab2982072ccde46813c30e98"
+    },
+    {
+      "path": "output/validation_87r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a86f2df9fa20da97daafad894fa4e35b17e1fc42",
+      "size": 21102,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/a86f2df9fa20da97daafad894fa4e35b17e1fc42"
+    },
+    {
+      "path": "output/validation_87v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "35f2ac994c20202ab7159bb488454c936749df75",
+      "size": 21090,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/35f2ac994c20202ab7159bb488454c936749df75"
+    },
+    {
+      "path": "output/validation_88r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "051b9562ee9edbab12ea14d885d8bc890e30f219",
+      "size": 21105,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/051b9562ee9edbab12ea14d885d8bc890e30f219"
+    },
+    {
+      "path": "output/validation_88v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2cad07962a3274d12e747966d724057ec242e79",
+      "size": 24734,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/b2cad07962a3274d12e747966d724057ec242e79"
+    },
+    {
+      "path": "output/validation_8r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "de3b8085cb2ab28ce21479c0850ded6b30c628cd",
+      "size": 21060,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/de3b8085cb2ab28ce21479c0850ded6b30c628cd"
+    },
+    {
+      "path": "output/validation_8v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f33afa70cedeadfc0b5f9e8b8c34d9036d40a73",
+      "size": 21096,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/6f33afa70cedeadfc0b5f9e8b8c34d9036d40a73"
+    },
+    {
+      "path": "output/validation_93r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3312bd8fd2e011d71aa336ac81845ef993cf6ccb",
+      "size": 21103,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/3312bd8fd2e011d71aa336ac81845ef993cf6ccb"
+    },
+    {
+      "path": "output/validation_93v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cc1d9e6f5ce453a4fe204def52962567f53145d9",
+      "size": 25859,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/cc1d9e6f5ce453a4fe204def52962567f53145d9"
+    },
+    {
+      "path": "output/validation_94r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a34c1b3308f53165df932d878d9c36ff8dee7b6d",
+      "size": 21096,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/a34c1b3308f53165df932d878d9c36ff8dee7b6d"
+    },
+    {
+      "path": "output/validation_94v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d4fee131523695737f72e6f2a81406c9303e05c",
+      "size": 25944,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/5d4fee131523695737f72e6f2a81406c9303e05c"
+    },
+    {
+      "path": "output/validation_96r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b67d90393ac6644cc78cb8cf731fbb89f9a45d9e",
+      "size": 21076,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/b67d90393ac6644cc78cb8cf731fbb89f9a45d9e"
+    },
+    {
+      "path": "output/validation_96v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1a560ae3eb3bb2c20d549d8e4ebd17b5362b67a",
+      "size": 21854,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/e1a560ae3eb3bb2c20d549d8e4ebd17b5362b67a"
+    },
+    {
+      "path": "output/validation_99r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "71c8eb62ec00e4d143037d7268fa68bf8dc350ed",
+      "size": 21082,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/71c8eb62ec00e4d143037d7268fa68bf8dc350ed"
+    },
+    {
+      "path": "output/validation_99v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92716406123c610a7abba1a2312791b7bb8750ce",
+      "size": 26015,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/92716406123c610a7abba1a2312791b7bb8750ce"
+    },
+    {
+      "path": "output/validation_9r.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ffd6c1047c48c170ea6a72fd47dd0a7a09dc16a",
+      "size": 21072,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/2ffd6c1047c48c170ea6a72fd47dd0a7a09dc16a"
+    },
+    {
+      "path": "output/validation_9v.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "962661880cc97bcc2215786de2c3d6572fa79300",
+      "size": 24750,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/962661880cc97bcc2215786de2c3d6572fa79300"
+    },
+    {
+      "path": "output/voynich_full_transcription.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b7c8e51b29b541ceac0a787bb1a11ff4b3fe790",
+      "size": 639806,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/9b7c8e51b29b541ceac0a787bb1a11ff4b3fe790"
+    },
+    {
+      "path": "output/voynich_table.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "391e0c1bc0ab7c2739df83f186505c23b9d353fe",
+      "size": 24874,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/391e0c1bc0ab7c2739df83f186505c23b9d353fe"
+    },
+    {
+      "path": "output/voynich_translations.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "94fafa77a3c5bfa356da1080f60bd9fe37feffb1",
+      "size": 3273719,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/94fafa77a3c5bfa356da1080f60bd9fe37feffb1"
+    },
+    {
+      "path": "translation_guide.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a226526d288804c2b916a48638cab38023be4125",
+      "size": 3024,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/a226526d288804c2b916a48638cab38023be4125"
+    },
+    {
+      "path": "voynich_pipeline.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "164562fcac382168c4511b61008110fb1a69d18a",
+      "size": 20406,
+      "url": "https://api.github.com/repos/keninayoung/Voynich_Pipeline/git/blobs/164562fcac382168c4511b61008110fb1a69d18a"
+    }
+  ],
+  "truncated": false
+}

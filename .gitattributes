@@ -1,0 +1,18 @@
+# Upstream books and license retain their original tabs, spaces and line endings.
+/voynich_phase37/sources/doyle.txt -whitespace
+/voynich_phase37/sources/cervantes.txt -whitespace
+/voynich_phase37/sources/verne.txt -whitespace
+/voynich_phase51/sources/iecor/LICENSE -whitespace
+# Keep checked inputs byte-identical even when core.autocrlf is enabled.
+/voynich_phase3[789]/** -text
+/voynich_phase4[0-9]/** -text
+/voynich_phase5[01]/** -text
+/reproduction/** -text
+/voynich_phase10/data/*_train_boundary.txt -text
+/voynich_20261028/controls/** -text
+/voynich_20261028/data/IT2a-n.txt -text
+/voynich_20261028/data/ZL3b-n.txt -text
+/voynich_20261028/results/naibbe_control.json -text
+/artifacts/file_index.json -text
+/research/2026-12-15-blanc-au-dessus/resultats/*.csv -text
+/research/2026-12-15-ordre-des-mots/resultats/*.csv -text

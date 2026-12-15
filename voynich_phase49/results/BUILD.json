@@ -1,0 +1,17 @@
+{
+  "upstream_sha256": "4a6454616e04c529995df6193316a71103994c8f94ac4cd89dd3cc2e94d05924",
+  "instrumented_sha256": "f53f1d172a977d45db4c3d9a8d83ae411076413ddb326530f213611e90dbed24",
+  "changes": [
+    "Four Random constructions share one seeded PRNG",
+    "Fixed finite restart count",
+    "Capture every best mapping including initial assignment",
+    "Count score calls"
+  ],
+  "not_changed": [
+    "Score functions",
+    "Acceptance rule",
+    "Moves and capacity checks",
+    "Reference normalization",
+    "Temporary suggestions restored by upstream code"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "records": [
+    {
+      "file": "sources/1006196.jpg",
+      "bytes": 7286292,
+      "sha256": "4b0f31d1e08b8f026886aa599232b7dfcd33417b1eef43a44e619c3ebd21faa5",
+      "url": "https://collections.library.yale.edu/iiif/2/1006196/full/full/0/default.jpg",
+      "origin": "Yale Beinecke MS408; native image downloaded2026-11-17"
+    },
+    {
+      "file": "sources/1006197.jpg",
+      "bytes": 6296138,
+      "sha256": "06d33798cd4f901771b9869078d3f29f7e7ef5a490a9abc6dd09f3a3adec867f",
+      "url": "https://collections.library.yale.edu/iiif/2/1006197/full/full/0/default.jpg",
+      "origin": "Yale Beinecke MS408; native image downloaded2026-11-17"
+    },
+    {
+      "file": "sources/IT.txt",
+      "bytes": 342104,
+      "sha256": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+      "url": null,
+      "origin": "byte-identical phase31/source inventory and raw transcript"
+    },
+    {
+      "file": "sources/ZL.txt",
+      "bytes": 411671,
+      "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+      "url": null,
+      "origin": "byte-identical phase31/source inventory and raw transcript"
+    },
+    {
+      "file": "sources/caspari-faccini.pdf",
+      "bytes": 1004970,
+      "sha256": "d5fc177a1a5fc4101f9c25b64b82a2ee883957769cd4b0e5246056e20d5bccd5",
+      "url": "https://pure.mpg.de/rest/items/item_3644902_2/component/file_3644903/content",
+      "origin": "Caspari and Faccini, A Key to the Voynich Manuscript; phase38 pinned source"
+    },
+    {
+      "file": "sources/f068r1_tr.txt",
+      "bytes": 6749,
+      "sha256": "5dd7fa3409fa53d2770c2edc7d1b5b7559ea7a88a03df111461fdcea0f929403",
+      "url": "https://www.voynich.nu/q09/f068r1_tr.txt",
+      "origin": "historical interlinear served by voynich.nu; downloaded2026-11-17"
+    },
+    {
+      "file": "sources/f068r2_tr.txt",
+      "bytes": 8371,
+      "sha256": "d71861cc69401794a5f020ed8ffa726efce1b60fd6ade2854749e6f3bbe8d3fd",
+      "url": "https://www.voynich.nu/q09/f068r2_tr.txt",
+      "origin": "historical interlinear served by voynich.nu; downloaded2026-11-17"
+    },
+    {
+      "file": "sources/f068r3_tr.txt",
+      "bytes": 7259,
+      "sha256": "be83cd076f90fcbfc2755cba59c2d8473c086d233d43e1008984691a562fea81",
+      "url": "https://www.voynich.nu/q09/f068r3_tr.txt",
+      "origin": "historical interlinear served by voynich.nu; downloaded2026-11-17"
+    },
+    {
+      "file": "sources/f068v2_tr.txt",
+      "bytes": 8486,
+      "sha256": "f5ca37a0168213f3126e32419aa88e775909188c53802e90045088a8d76a6649",
+      "url": "https://www.voynich.nu/q09/f068v2_tr.txt",
+      "origin": "historical interlinear served by voynich.nu; downloaded2026-11-17"
+    }
+  ],
+  "paper_doi": "10.31235/osf.io/8b4we_v1",
+  "paper_license": "CC BY-NC4.0",
+  "visual_limits": "Same AI operator knows proposed readings. Crops locate hypotheses, not independent palaeographic confirmation.",
+  "normalization_reference": "https://www.ic.unicamp.br/en/~stolfi/EXPORT/voynich/98-12-28-interln16e6/",
+  "normalization_limits": "The ! marker in interlinears is alignment padding. No unknown glyph * was removed. Eight variants are mixed local sensitivity scenarios, not independent manuscripts.",
+  "modern_transcript_versions": {
+    "ZL": "3b,13/05/2025",
+    "IT": "2a,02/02/2023,modified25/06/2025"
+  },
+  "reused_solver": [
+    {
+      "file": "src/equations.py",
+      "origin": "voynich_phase30/src/equations.py",
+      "sha256": "d599ca4dd047bb693fc533d482a9d3d6e70c9c11da9d0a746b0c19ecc473d72b",
+      "unchanged": true
+    },
+    {
+      "file": "src/common.py",
+      "origin": "voynich_phase30/src/common.py",
+      "sha256": "11a81e6bf868fca3d97f128d6247b43b642cd4795c4a2d78cf21d379ec4096c8",
+      "unchanged": true
+    }
+  ]
+}

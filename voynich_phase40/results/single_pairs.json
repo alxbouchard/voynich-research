@@ -1,0 +1,291 @@
+[
+  {
+    "anchor": "A",
+    "pair": {
+      "plain": "polar",
+      "cipher": "cholar"
+    },
+    "fit": {
+      "status": "ambiguous",
+      "nodes": 12,
+      "complete_search": false,
+      "models": [
+        {
+          "direction": 1,
+          "suffix": "",
+          "code": {
+            "a": "l",
+            "l": "o",
+            "o": "h",
+            "p": "c",
+            "r": "ar"
+          }
+        },
+        {
+          "direction": 1,
+          "suffix": "",
+          "code": {
+            "a": "la",
+            "l": "o",
+            "o": "h",
+            "p": "c",
+            "r": "r"
+          }
+        }
+      ],
+      "covered_letters": [
+        "a",
+        "l",
+        "o",
+        "p",
+        "r"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    }
+  },
+  {
+    "anchor": "A",
+    "pair": {
+      "plain": "polar",
+      "cipher": "chodar"
+    },
+    "fit": {
+      "status": "ambiguous",
+      "nodes": 12,
+      "complete_search": false,
+      "models": [
+        {
+          "direction": 1,
+          "suffix": "",
+          "code": {
+            "a": "d",
+            "l": "o",
+            "o": "h",
+            "p": "c",
+            "r": "ar"
+          }
+        },
+        {
+          "direction": 1,
+          "suffix": "",
+          "code": {
+            "a": "da",
+            "l": "o",
+            "o": "h",
+            "p": "c",
+            "r": "r"
+          }
+        }
+      ],
+      "covered_letters": [
+        "a",
+        "l",
+        "o",
+        "p",
+        "r"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    }
+  },
+  {
+    "anchor": "B",
+    "pair": {
+      "plain": "expe",
+      "cipher": "ypchy"
+    },
+    "fit": {
+      "status": "ambiguous",
+      "nodes": 13,
+      "complete_search": false,
+      "models": [
+        {
+          "direction": 1,
+          "suffix": "",
+          "code": {
+            "e": "y",
+            "p": "ch",
+            "x": "p"
+          }
+        },
+        {
+          "direction": 1,
+          "suffix": "",
+          "code": {
+            "e": "y",
+            "p": "h",
+            "x": "pc"
+          }
+        }
+      ],
+      "covered_letters": [
+        "e",
+        "p",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    }
+  },
+  {
+    "anchor": "B",
+    "pair": {
+      "plain": "expe",
+      "cipher": "yypchy"
+    },
+    "fit": {
+      "status": "ambiguous",
+      "nodes": 35,
+      "complete_search": false,
+      "models": [
+        {
+          "direction": -1,
+          "suffix": "",
+          "code": {
+            "e": "y",
+            "p": "cpy",
+            "x": "h"
+          }
+        },
+        {
+          "direction": -1,
+          "suffix": "",
+          "code": {
+            "e": "y",
+            "p": "py",
+            "x": "hc"
+          }
+        }
+      ],
+      "covered_letters": [
+        "e",
+        "p",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    }
+  },
+  {
+    "anchor": "C",
+    "pair": {
+      "plain": "toare",
+      "cipher": "doaro"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 24,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "e",
+        "o",
+        "r",
+        "t"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    }
+  },
+  {
+    "anchor": "C",
+    "pair": {
+      "plain": "toare",
+      "cipher": "doary"
+    },
+    "fit": {
+      "status": "ambiguous",
+      "nodes": 23,
+      "complete_search": false,
+      "models": [
+        {
+          "direction": 1,
+          "suffix": "",
+          "code": {
+            "a": "a",
+            "e": "y",
+            "o": "o",
+            "r": "r",
+            "t": "d"
+          }
+        },
+        {
+          "direction": -1,
+          "suffix": "",
+          "code": {
+            "a": "a",
+            "e": "d",
+            "o": "r",
+            "r": "o",
+            "t": "y"
+          }
+        }
+      ],
+      "covered_letters": [
+        "a",
+        "e",
+        "o",
+        "r",
+        "t"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    }
+  },
+  {
+    "anchor": "D",
+    "pair": {
+      "plain": "ocete",
+      "cipher": "otydy"
+    },
+    "fit": {
+      "status": "unique_on_covered_letters",
+      "nodes": 23,
+      "complete_search": true,
+      "models": [
+        {
+          "direction": 1,
+          "suffix": "",
+          "code": {
+            "c": "t",
+            "e": "y",
+            "o": "o",
+            "t": "d"
+          }
+        }
+      ],
+      "covered_letters": [
+        "c",
+        "e",
+        "o",
+        "t"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    }
+  },
+  {
+    "anchor": "E",
+    "pair": {
+      "plain": "ocor",
+      "cipher": "otor"
+    },
+    "fit": {
+      "status": "unique_on_covered_letters",
+      "nodes": 19,
+      "complete_search": true,
+      "models": [
+        {
+          "direction": 1,
+          "suffix": "",
+          "code": {
+            "c": "t",
+            "o": "o",
+            "r": "r"
+          }
+        }
+      ],
+      "covered_letters": [
+        "c",
+        "o",
+        "r"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    }
+  }
+]

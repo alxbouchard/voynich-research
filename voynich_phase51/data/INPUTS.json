@@ -1,0 +1,596 @@
+{
+  "status": "PREPARED_NO_TRAINING",
+  "source_commit": "dd1ebc997bc38c824fb18a1ef234bbf2c229420b",
+  "source_receipts_sha256": "d107b296a66d1ed5e3c463cf2f7d232e23e610ac8cbce498c26ffa90c7976213",
+  "source_files": [
+    {
+      "path": "iecor/README.md",
+      "sha256": "67ea79a438cb613eb149bc19d0b0d4621fc8abf510fa0daa5535e3fe4ec613bd",
+      "git_blob_sha": "0b55f993c4a6a3d643e329d912685ef9e06d7bfd"
+    },
+    {
+      "path": "iecor/LICENSE",
+      "sha256": "945fbcb37deca05bccd7c3ca0e261679f1f5373515504fdbad68f6f3cf6f49b9",
+      "git_blob_sha": "2fb94156cd39cad415432aeb1ac5b38d5cb53e1e"
+    },
+    {
+      "path": "iecor/FORMS.md",
+      "sha256": "e052747937d29301b69296cb254f928a02bbcf6b0dbf4839b8ea8b4d9395ec05",
+      "git_blob_sha": "17d556b68280db9c26c4390cc9efeaa0057014a5"
+    },
+    {
+      "path": "iecor/TRANSCRIPTION.md",
+      "sha256": "26c22eabf585d29c0ac10222ec5c9dbb6476eca1eb92d20c0130aad9ee534a53",
+      "git_blob_sha": "c91215c25a00864a67851346dbfd02e413ed5ddf"
+    },
+    {
+      "path": "iecor/etc/Transcription-and-Transliteration-Policy.md",
+      "sha256": "b4f42e7704a4b8deb0024d4c0490dc3618d9823cc65b96e1d9a227bef63e4410",
+      "git_blob_sha": "5f7d5c02e6b2c33b9f487e9c44daaf629c0f4c9c"
+    },
+    {
+      "path": "iecor/cldf/cldf-metadata.json",
+      "sha256": "41adabb86a0e06b81cf135e8e0840f01831be6c4bef98c4c4ba32fc18021bc0b",
+      "git_blob_sha": "a8ee8bbe54f50f9f0ae34c215d329bcc8658c34a"
+    },
+    {
+      "path": "iecor/cldf/languages.csv",
+      "sha256": "f46b326b117c7d0c5fba53225c4003c97f754e84549fb79495cc7daece0e8836",
+      "git_blob_sha": "c83d14227a3df2bb2a8af733435de72c5319e7c6"
+    },
+    {
+      "path": "iecor/cldf/authors.csv",
+      "sha256": "f4ba7e6d093409158f976f8a12d95aece9854a4fba0b31c21bb0e2265467939d",
+      "git_blob_sha": "74e5f9d73d539ee82c564e1f453fe755c647ccd7"
+    },
+    {
+      "path": "iecor/cldf/forms.csv",
+      "sha256": "055ce127b4033d6b96f5589228bf9a63b20564a0c0d19e5b9e97fe80b1a77202",
+      "git_blob_sha": "72e7c50c433f225ad0621642525300c790ba1e0a"
+    },
+    {
+      "path": "iecor/cldf/cognates.csv",
+      "sha256": "08473d6c668d266cb2477d2941a18563b219e8979d9b7e38a87b243b22a7fd34",
+      "git_blob_sha": "6f517b33f0b23a91df5d9a9942b45c8801905c81"
+    },
+    {
+      "path": "iecor/cldf/cognatesets.csv",
+      "sha256": "983e3bd5d1f1dc5b834d449a627b0cd7a0722946cf7915aa6c8522883d26d850",
+      "git_blob_sha": "74f924fe752e091caf5132b415fd96831867d65a"
+    },
+    {
+      "path": "iecor/cldf/loans.csv",
+      "sha256": "9ff104f0b5a2f6f9d65d2ed7c0e293aa09cdb70674a38b1a250c3340e0ba7c26",
+      "git_blob_sha": "230a9efe46e7eaab20918f4e8e7264de8ccca6d5"
+    },
+    {
+      "path": "iecor/cldf/parameters.csv",
+      "sha256": "659f799cca4cc76ee12e8d7388de57cc8d8b72553de24db479bb029a2215c0ea",
+      "git_blob_sha": "6d9d4234a48dc56076e6757763c9f8b5bc2f7e28"
+    },
+    {
+      "path": "iecor/cldf/sources.bib",
+      "sha256": "1f1eebddc31e5cf9b28116cb882a24d08f2508386a4af90a9437021a48152fbe",
+      "git_blob_sha": "ed8829296cc1d17cfb202f2ba1c562cddbdebbfd"
+    },
+    {
+      "path": "iecor/lexibank_iecor.py",
+      "sha256": "0b31ee571acc8abdf8999d9eeba85988c67e93846357333cecce12b49e025d99",
+      "git_blob_sha": "cb93323b48f56d957f2581fa87b689a8904456cd"
+    }
+  ],
+  "normalizer_runtime": {
+    "source_manifest_sha256": "7181b0f77c466272d3229945b695b80de7fdd037724d7fd7836d34b9508045df",
+    "compatibility_sha256": "a46479f1846fc458e24b80783e73bd9da5a5d083ca31bd3b451ab09e99be8e33",
+    "ipa_sequence_sha256": "62e9eb4884623bd885655b78bec5a406ab8cdc3637d80614becf9a54b44cc5de",
+    "source_blobs": 103,
+    "compatibility_edits": 4
+  },
+  "split": {
+    "method": "sort ascending SHA256(prefix+FormID), first31 test, rest92 train",
+    "prefix": "phase51-test-v1|",
+    "test_size": 31,
+    "ranked_form_ids": [
+      "303-37-1",
+      "303-99-1",
+      "303-91-1",
+      "303-196-1",
+      "303-177-1",
+      "303-86-1",
+      "303-162-1",
+      "303-63-1",
+      "303-213-1",
+      "303-181-1",
+      "303-12-1",
+      "303-125-1",
+      "303-121-1",
+      "303-127-1",
+      "303-10-1",
+      "303-152-1",
+      "303-74-1",
+      "303-147-1",
+      "303-133-1",
+      "303-111-1",
+      "303-178-1",
+      "303-27-1",
+      "303-106-1",
+      "303-40-1",
+      "303-134-1",
+      "303-88-1",
+      "303-13-1",
+      "303-89-1",
+      "303-64-1",
+      "303-114-1",
+      "303-19-1",
+      "303-198-1",
+      "303-22-1",
+      "303-55-1",
+      "303-68-1",
+      "303-109-1",
+      "303-95-1",
+      "303-25-1",
+      "303-222-1",
+      "303-124-1",
+      "303-180-1",
+      "303-132-1",
+      "303-224-1",
+      "303-87-1",
+      "303-145-1",
+      "303-223-1",
+      "303-72-1",
+      "303-52-1",
+      "303-31-1",
+      "303-58-1",
+      "303-32-1",
+      "303-187-1",
+      "303-219-1",
+      "303-119-1",
+      "303-137-1",
+      "303-35-1",
+      "303-151-1",
+      "303-23-1",
+      "303-182-1",
+      "303-150-1",
+      "303-45-1",
+      "303-164-1",
+      "303-50-1",
+      "303-51-1",
+      "303-214-1",
+      "303-216-1",
+      "303-129-1",
+      "303-158-1",
+      "303-15-1",
+      "303-146-1",
+      "303-159-1",
+      "303-105-1",
+      "303-36-1",
+      "303-69-1",
+      "303-104-1",
+      "303-62-1",
+      "303-38-1",
+      "303-110-1",
+      "303-59-1",
+      "303-29-1",
+      "303-28-1",
+      "303-76-1",
+      "303-20-1",
+      "303-42-1",
+      "303-73-1",
+      "303-7-1",
+      "303-102-1",
+      "303-90-1",
+      "303-220-1",
+      "303-215-1",
+      "303-188-1",
+      "303-173-1",
+      "303-204-1",
+      "303-161-1",
+      "303-65-1",
+      "303-122-1",
+      "303-41-1",
+      "303-143-1",
+      "303-176-1",
+      "303-115-1",
+      "303-24-1",
+      "303-138-1",
+      "303-61-1",
+      "303-202-1",
+      "303-218-1",
+      "303-108-1",
+      "303-139-1",
+      "303-184-1",
+      "303-71-1",
+      "303-221-1",
+      "303-18-1",
+      "303-136-1",
+      "303-206-1",
+      "303-11-1",
+      "303-107-1",
+      "303-101-1",
+      "303-142-1",
+      "303-183-1",
+      "303-78-1",
+      "303-194-1",
+      "303-179-1",
+      "303-14-1",
+      "303-4-1"
+    ],
+    "hash_by_form_id": {
+      "303-115-1": "cf7fee8bc64e25c0e3267e7af7ee3fff577dd81c22b577b2f8461b4ae00ce150",
+      "303-183-1": "f55ae2be6c57299a7f49cdce883cb5c1b01e695b73475c63f16ce26d638e613d",
+      "303-176-1": "cc3a977ef4b6def597fd460240a63f22adc4f5dd6e03743b8a9035294eeea6f6",
+      "303-59-1": "98d9fd235026b9eea93e5c5b0026a5f58ea6863e672411cbe5641e35b2e8014e",
+      "303-52-1": "52ef86e241a6f69740c2bf56dda8660f1afc5bd3fb99bfb9012cc55766f87807",
+      "303-71-1": "e437daf9f8d851d63016afb26f2e4aa37663aa507e364f180456e86e317d1990",
+      "303-68-1": "34fe9f67d327116f154d596734fe046fec7aab86ce5da7415c8c6c9a65a95877",
+      "303-40-1": "27cfb386bb33cb468d9a0501f711abdb40e154a403c4d11b4e547f14b31b9f83",
+      "303-36-1": "858c528ac02054c9bab4c5f9efcdc435d107b8f6f0f84421e38dcc05e3e0af07",
+      "303-105-1": "7d90f8f61fb122a60c504fce79a10fafd30fee2d12ef1f928466b10f9868ef63",
+      "303-180-1": "46e667696d911b4a9b544ed2c6f587c66acdc238b40cffe1290e56f49634fb95",
+      "303-179-1": "f743c0318f5226a8305687d4d2658fa525ebf06d6dd93f50d9dd22ee07fe2712",
+      "303-109-1": "37a10c3c0946ea7e00abd7648a1be430fb981f59cc108cbfe1028d1dd10d228c",
+      "303-69-1": "8601c01b756fb84174016632923c1909020c15a5002e1b097bf919356a09494f",
+      "303-18-1": "e5becd460b81abc3e49b7a5cf4f85cdd19476bdf44d7c474c6a73ae6d8743720",
+      "303-10-1": "1985fa726624f3f3ef681d31a6af39b702efb95b22bad50c1846fed8a436a791",
+      "303-87-1": "4e29408d6d49db80562a6d4682249da8a3766defcfeeb3e2befc6dec4ce9c217",
+      "303-58-1": "554d25930e247a3832a547c7555192d533820db10177dcb65b710ad611933ef1",
+      "303-15-1": "764fa01a7ed0916b3a68312e28512a6eb02cd44e8a590c1b2ab46cae53ca68de",
+      "303-73-1": "ad0749eda0e46c56d055a0bd686d7309a403d6748a39f2e24725923cb7689d31",
+      "303-202-1": "d5cd41a15a21e813dbc46eeb637578cd931e7a58c99a906fddf5413af1bc3402",
+      "303-106-1": "27bef42d71ebcfae59e54c3040affdc43bc4c460b0bf7f978d6a810a24da520e",
+      "303-31-1": "54ecd9a35ea2149e91161f34ebdbb9f1d8569c4f9edd5ee7d9cffb17b1de741b",
+      "303-78-1": "f56c1affa749b251cefc178b0eb7c4be77bf95db2fa7d3fff02b864e9d0ec186",
+      "303-151-1": "637d06ed31f1ebbc8c5045b17fe7d98a1355c52354a26228909bd4a3c67ad290",
+      "303-51-1": "6f3fbbfe07b90e668c80132024fb7cf33e3ae09534ff474d74bb2c7052353130",
+      "303-12-1": "166b54f3fdf42dfdcdee084d28262af108c65e28c37b02389656b5e16a9497fd",
+      "303-181-1": "1577ca037e5029b8ca7ead310c35d6876fa8b1ecf9cd1566b9d5834a490a0549",
+      "303-91-1": "03f1a2f8c6c0265829c0de743a50a343000ff38dfe532f4d8da716bf11f2dc58",
+      "303-127-1": "17c43c3d64c21eb5a62ae3280d1c7e8b2bf82014a29b9d6f02bb2495621e9ea0",
+      "303-55-1": "347c77d7228d4c1039e8640be039da5461965520453b808532fb6db8b47a59fb",
+      "303-65-1": "bf820dfee0bcda13df69f09588bdbdbc79dfb895f2096caba24dfc19b10ff418",
+      "303-145-1": "4e46356e15b03f3640e201f60730247b32e687d03ea722f9a5d2434fe4fed23a",
+      "303-22-1": "3420c8cc2b1769103d52251abf8bad9537516981866ed22b4894f04262a648fa",
+      "303-213-1": "147d19d046504ab1a0a4b1102ea9f0898057d1c5895967f7c5173ce5408a11e2",
+      "303-164-1": "6cb43b2139ea1869e47acf1d1835a8b6f75846a411c81fe0ae36418cdd1fbd93",
+      "303-27-1": "26c3d141a295e64c26ee71c17c9cdbd995d3443346980feaf35a63848080f81d",
+      "303-102-1": "ada0fd8536025056ae756d0ed622c47b960b9ed054c6a4c29a90b1622e3f9c46",
+      "303-111-1": "22dfd17deecbc0de60e237e8701dbae8db58f7a74592698a629b2134558fc1b9",
+      "303-159-1": "7c2602b61d0d8bbe9ef59177ce025aff130ae42a276752665c8b0944fc15150c",
+      "303-198-1": "3311b5f55d7c7df32d0f64114e7d539362e7d3619869bef7406b299100b32175",
+      "303-37-1": "037b0656c8ff824882cc4e17e6696158119013793a0ec157e281d535a2728856",
+      "303-104-1": "8bf3d21424358a1bbfce53b71a1bdf628287504de420849ba5ceaf7e66016345",
+      "303-161-1": "bee75d8f55be0c8080b20bc2f3ada220ac3689635b8de6ad041952ccfa2254c1",
+      "303-133-1": "1fc756651cccb3a10f7d8508f86dad606ea8ea89431978ef63be673568208495",
+      "303-35-1": "5ee1562282b51a7f5cdb4387df63036b110ceff5259fb495dac436f3844622fd",
+      "303-188-1": "b79c2fd8b39e463a020d2ad15132f8cdda3dcf4166c9b0289bf1870996f53cec",
+      "303-152-1": "1d0e702b1d2eac66954d0b0a1439a0431b0ded404996ba51ca8b67e23a23aa09",
+      "303-121-1": "16e3bfcf0c7bca9de230bac2c9b826e85b51ae538c3d35a8a63e3782ac486b3f",
+      "303-125-1": "1685b026803d35c30f61f06c054d4fb5b54c4e59e2a4bb90525c559431abe3cf",
+      "303-89-1": "2bf48f8d4410bb86275dc00c5b7d8ae715e1ad99534a39a0e5ea41783c85c6ec",
+      "303-136-1": "eaf1d9292011b7ba93fe75ff29564e4be27da6f0fe444c43a251449a68f51fd0",
+      "303-50-1": "6d02a9844aeb5bda685ffd33ba4aa7b124528063c763d1b28f0dced19fd75376",
+      "303-4-1": "f9b87fa6824a3f04a62bd4043b605f6ebfab4df097c936b86b5fdb093836f66d",
+      "303-206-1": "eafd280a9b9d392410bd60cc4a59f76719f8a4e6e9a516d24e4d7bb243068a5b",
+      "303-214-1": "7042fa1be929942fd3c6b0af58498b70b6058838e53f0b1d3b7cd3044273279b",
+      "303-101-1": "ef44efa4e8e738a05b550a6b761001cbb54dd3144145072a95c224be0a5702bf",
+      "303-132-1": "4a63f8c951f7165808130189a454e6caf055f90409e6690ec4b90b8f27c87f39",
+      "303-61-1": "d488b7dd9a2df0cf0132aeb1a3c44301493957d22ddf39ddbf581c2bbcc75f78",
+      "303-215-1": "b339ff10dc230492d6fe20c22bf7a717c6cb8b87c14ba6a71da7cde74d9bb1f6",
+      "303-64-1": "2ca530475a5d8c647341aa383913fa0e4372c25e8005929c0cd1e7f4b4066f80",
+      "303-7-1": "ad64ccfe4ffd7d861512328e48b22cc80398b87ec38b6913994f1c8071b99328",
+      "303-129-1": "74ba09f2e206f851dd82a4b6c9c3c82031e6965627ca5323331273fe30264e8f",
+      "303-114-1": "2e65021a0f20ea9d14332408fdc6f77b7a018995b224fb889000222ab6da6754",
+      "303-110-1": "94b42e9d2e56b3afb43a7dd0dea3dc62a107d23766fd2414982eaafee87a443e",
+      "303-23-1": "665caa47919f52ec1c2808d15b0a72f370887dc9af01c9ee2453c58f1e6fa9b3",
+      "303-196-1": "06c018f2c7e821a74579cd358edec4ed64b729f9b98c86977e4765481bc9f4d4",
+      "303-107-1": "ef3907fced0b1a68ebf75a6e90b61fdec75033616404cedbfb8a4ef9f311e607",
+      "303-74-1": "1ed7b8c8672736d1fd4cf716b72459331156e2fcccf4cc25b1f25accea3d02de",
+      "303-62-1": "8c908d18d8ecf2f408950647072c24661ccc0918cf8c01e4e70ca9198272fbb2",
+      "303-11-1": "ec034250d14166bd64c61e12df1b67d61a1f5fab4c0baf7a68b6faaed4672227",
+      "303-147-1": "1f57456ecf2286e1c6dd883456b4b7ae6126d551a0b713af4e2b2dd623ca0fd9",
+      "303-216-1": "71b77f8b08c9597ba0964c45140f4f20e09f547f4dbe2a5f2050383594d4fd36",
+      "303-150-1": "6b1929def8b6af000d28ebcdd54d1d62661480602f74ab1a9a134e5a58cfb821",
+      "303-162-1": "139c3a8235bd3bde2b00b407bccd59ded64bc788ec9425276b31b28c4ae05052",
+      "303-122-1": "c6a9091bc5398f711781e0b9fb9d1202b0a03ffa48e059730d55254afe39c973",
+      "303-14-1": "f83ed3ae88d08282c41e4177956e332d550c5581f4867afc473acf8ea3e1c73f",
+      "303-194-1": "f6ebdaa3b49c33ef76a206664dad0638454f042ba309ff8bfedaac48d46a5bd7",
+      "303-218-1": "d7137e28609f41675b94c5827513db1f7729b33bb65ff4b45b86a29475437775",
+      "303-24-1": "d1c341eff4955c9140c9ae7d84092aecea076f5d76c77c6b903f5cb6d9fc5736",
+      "303-182-1": "694bd6a88545c6b35500dc27e89dab29e91469af4782484081ccb2126872b158",
+      "303-158-1": "757ad599825097aeb2a820e64c58d25faa011c1cc7b14fa44a0e597dbba304ee",
+      "303-143-1": "c7a34933ba3e231ac2c70dc4c785d42878c8b4adab01445d7b2d4749f67266bd",
+      "303-41-1": "c6c4dcef722fa95c68797b41c7766f2903b00e77e6d3f725d0bb1bb5d756f71a",
+      "303-219-1": "5a757e8e4666f86c408ea110268c7c0e2a1c842c93238dc4c3762f18d5baf69f",
+      "303-137-1": "5d11035b9b5e19e1d5d5f2443c1833620d482de031cb85a6a3f668c742d2c6e5",
+      "303-72-1": "523fe60026ceefcd7e2d70eae64821d304e283952861a99733a8b9db71443ae3",
+      "303-224-1": "4c02fd5bfc7c3da1cf60af9dd31ed0c09a1eaff1f9b68070f9b3184385d68584",
+      "303-95-1": "39e2dccb96d83141fd8d28279741502005bcc183e7369078adb6b68c7460dce8",
+      "303-28-1": "9aae537710aedbb46df21b5ac8b5618ac74d6b9aa7ef43b61a32312a41029ec7",
+      "303-146-1": "7b40097e3eb1c50d8c1b465d8ce1cedc60eb5d3819903dda2ed590e1711cfc99",
+      "303-19-1": "31aaaf635f0a0da82627b3c88088726f86e6ba4ba30f7b26b610403207487b72",
+      "303-184-1": "da47ca1a5d912b88f14c1959f483a472a144d47c769644e89d755cefb3038905",
+      "303-13-1": "298fa0b9debb0294b3210f88b745250feaa6aaa230d90cfedc97a67af8c86615",
+      "303-32-1": "56c23d52da08aaaf0138f00b138af5b5a8f89e1c5ca9dcd89708a8043a5e927b",
+      "303-45-1": "6c40634dc044d70225ed15e45157997cf74dce2f2637ee3aec3c47811f82861f",
+      "303-88-1": "2935ea28450c050bb4e3bb3cc033c53a21ca6f55d94f0b30694791f9e14fc30b",
+      "303-173-1": "b7daa60f0d2f6b875039673788c4fed0f3371fd22880df7214d3e068b16a49d9",
+      "303-25-1": "418368b6521e6e679b96153609e96e42d243b91efeb2bb5f7090b31279a792c6",
+      "303-90-1": "ada34ab14d0ed41302d2f9f4478e94b199e2ad6ef421a91bf10d141882eea4ac",
+      "303-223-1": "4ee4fb25be322eb09fd3174a7fdde371cbfc665ef375ca81b6e8a69b70dbbc7c",
+      "303-134-1": "2901728ff22e55f7b77eeb965bfc38a8fa3f112f3a44ede33e839080855ecd80",
+      "303-142-1": "f0fd2afeda784c991b225b3bac33745f71ae15634a4d1fe9a852a0c40e7610a0",
+      "303-63-1": "139cbf34376913ad13b618a43c1e6145c07d5560652600e65c2001b9e90f218b",
+      "303-86-1": "0a7a3520391670acf973f54a83e1d25e771814356e423d1ffe9be56bb30cf611",
+      "303-221-1": "e47d8796adc8bf7789cffd9b4436eaaf6ee2c84ad4e74989ebf6caa3eb35764f",
+      "303-119-1": "5cd6ad136d8da53affa4567b3e6271be5c2917a1d186024eecde6bd8113cf006",
+      "303-178-1": "22e95cd9013970f8b582b8486d60767e23c99375cc43b1569ab0ecf9f7f604e6",
+      "303-220-1": "af556661dc0cf516df1d2c5d21e6d4c772d64ddb6824ffb8360173b0f0be35be",
+      "303-76-1": "9e1e2459f502560adb30ca0d014a3e9bc06432797a41207b51c2b504576186a7",
+      "303-187-1": "589323b225813c7bfb8b133fafa7d144a24ac766387f22f683bbfe10023cbc14",
+      "303-139-1": "d992e1d9784ead7940cf8f69210aecffec849905e67256ef948a29a3d9e2518a",
+      "303-20-1": "9e743ad5c48e7239f78bba00e49bb395c48647133bf15ec8cdc8986b62462a63",
+      "303-177-1": "077f90b9e6f53f4b58dac7ae29b8d3d1284fb538ae2f83c279bfd61a7b7067be",
+      "303-29-1": "99fae656783790b1ffc83f02959644b3008efcb3aa4819924ab4106575cbd390",
+      "303-222-1": "42684ec2f85fa625171534fc10a493253325bcbb30624a8983993f37cab570c9",
+      "303-108-1": "d8b8ef3e38d245bfbce454b91d2479c80319e370adc41eec276dc8cc9543a0e2",
+      "303-42-1": "a04d24bda26929bfd60a882ca4e8239b763329e7cbbeffc586c73689613dac75",
+      "303-124-1": "45ec386fb21a189137f8a1e69ff20c8b59b898195d3e7edcac7dfa4549ff9127",
+      "303-38-1": "915cf22260c379ff57051784cfd80095aa9261625fd4173f28a30b7130a8d835",
+      "303-99-1": "037bf1999b337fa17bdd9c5cb8716b2e6d9b875b8045d8470e7e2586d43c37be",
+      "303-138-1": "d1f3259b7c86723d6eca18ae175b00c944d616a50f817bc12f2d278fac4be68a",
+      "303-204-1": "bb4db6c2f9cfd18cf37780500ded5f231046f75713ab5b9b600233659ac7395d"
+    },
+    "order_before_shuffle": "ascending FormID within each partition",
+    "shuffle": "Python random.Random(seed).shuffle, independently per partition",
+    "shuffle_seeds": {
+      "train": 51101,
+      "test": 51102
+    },
+    "group_size": 2,
+    "last_unpaired_form": "one sequence of length one form"
+  },
+  "counts": {
+    "train": {
+      "forms": 92,
+      "sequences": 46,
+      "characters": 511,
+      "alphabet_size": 24,
+      "forms_with_cognate_targets": 63,
+      "forms_without_cognate_targets": 29
+    },
+    "test": {
+      "forms": 31,
+      "sequences": 16,
+      "characters": 162,
+      "alphabet_size": 23,
+      "forms_with_cognate_targets": 19,
+      "forms_without_cognate_targets": 12
+    }
+  },
+  "alphabets": {
+    "train": [
+      "𐌰",
+      "𐌱",
+      "𐌲",
+      "𐌳",
+      "𐌴",
+      "𐌵",
+      "𐌶",
+      "𐌷",
+      "𐌸",
+      "𐌹",
+      "𐌺",
+      "𐌻",
+      "𐌼",
+      "𐌽",
+      "𐌾",
+      "𐌿",
+      "𐍀",
+      "𐍂",
+      "𐍃",
+      "𐍄",
+      "𐍅",
+      "𐍆",
+      "𐍈",
+      "𐍉"
+    ],
+    "test": [
+      "𐌰",
+      "𐌱",
+      "𐌲",
+      "𐌳",
+      "𐌴",
+      "𐌵",
+      "𐌷",
+      "𐌸",
+      "𐌹",
+      "𐌺",
+      "𐌻",
+      "𐌼",
+      "𐌽",
+      "𐌾",
+      "𐌿",
+      "𐍀",
+      "𐍂",
+      "𐍃",
+      "𐍄",
+      "𐍅",
+      "𐍆",
+      "𐍈",
+      "𐍉"
+    ]
+  },
+  "test_characters_unseen_in_train": [],
+  "native_source_form_collisions": [],
+  "known_language": "Old Icelandic (Language_ID302, ISO non)",
+  "lost_language": "Gothic (Language_ID303, ISO got)",
+  "known_vocabulary_source_rows": 170,
+  "known_vocabulary_unique_entries": 166,
+  "known_vocabulary_raw_phonemic_unique": 167,
+  "known_vocabulary_supplied_ipa_unique": 167,
+  "known_vocabulary_units": [
+    "a",
+    "b",
+    "d",
+    "e",
+    "f",
+    "h",
+    "i",
+    "i̯",
+    "j",
+    "k",
+    "kʷ",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "r",
+    "s",
+    "t",
+    "u",
+    "w",
+    "y",
+    "y̯",
+    "ø",
+    "ɔ",
+    "ɛ",
+    "ɡ",
+    "θ"
+  ],
+  "known_vocabulary_length_range": [
+    1,
+    9
+  ],
+  "normalization": {
+    "input": "concatenate the source Phonemic_Segments tokens, without adding sounds",
+    "parse": "IpaSequence('non', supplied_ipa), author default use_length=False",
+    "source_stress": "Phonemic_Segments already omits stress recorded in Phonemic; source strings retained in GOLD",
+    "long_marks_removed": 85,
+    "known_rows_with_removed_long_marks": 77,
+    "native_aliases": [
+      {
+        "source": "u̯",
+        "canonical": "w",
+        "occurrences": 4,
+        "affected_form_ids": [
+          "302-122-1",
+          "302-139-1",
+          "302-208-1",
+          "302-30-1"
+        ],
+        "evidence": "ipapy 0.0.9 data/ipa.dat:377 lists 0077 0075_032F as canonical/alternative spellings"
+      }
+    ],
+    "unexpected_normalization_allowed": false,
+    "collision_groups": [
+      {
+        "normalized_ipa": "bɛi̯n",
+        "form_ids": [
+          "302-162-1",
+          "302-17-1"
+        ],
+        "supplied_ipa_values": [
+          "bɛi̯n",
+          "bɛi̯nː"
+        ],
+        "source_phonemic_values": [
+          "bɛi̯n",
+          "bɛi̯nː"
+        ],
+        "introduced_by_parser": true
+      },
+      {
+        "normalized_ipa": "fotr",
+        "form_ids": [
+          "302-58-1",
+          "302-93-1"
+        ],
+        "supplied_ipa_values": [
+          "foːtr"
+        ],
+        "source_phonemic_values": [
+          "foːtr"
+        ],
+        "introduced_by_parser": false
+      },
+      {
+        "normalized_ipa": "ormr",
+        "form_ids": [
+          "302-151-1",
+          "302-204-1"
+        ],
+        "supplied_ipa_values": [
+          "ormr"
+        ],
+        "source_phonemic_values": [
+          "ormr"
+        ],
+        "introduced_by_parser": false
+      },
+      {
+        "normalized_ipa": "watn",
+        "form_ids": [
+          "302-188-1",
+          "302-89-1"
+        ],
+        "supplied_ipa_values": [
+          "watn"
+        ],
+        "source_phonemic_values": [
+          "watn"
+        ],
+        "introduced_by_parser": false
+      }
+    ],
+    "collisions_introduced_by_parser": 1
+  },
+  "engine_input_contract": {
+    "train": "train.tsv",
+    "reserved": "test.tsv",
+    "known_lexicon": "vocab.words",
+    "one_source_word_object_per_sequence": true,
+    "internal_true_word_boundaries_supplied": false,
+    "source_ipa_placeholder": "a repeated once per native code point",
+    "known_annotation_placeholder": "a",
+    "known_annotation_policy": "same first normalized known-lexicon string for every row; not a cognate label",
+    "source_form_ids_supplied": false,
+    "concept_ids_supplied": false,
+    "gothic_phonetic_values_supplied": false,
+    "cognate_ids_supplied": false,
+    "native_evaluator_gold_is_dummy": true
+  },
+  "required_length_bounds": {
+    "min_word_length": 1,
+    "max_word_length": 9,
+    "min_segment_length": 1,
+    "max_segment_length": 14
+  },
+  "excluded_source_forms": [],
+  "excluded_known_forms": [],
+  "files": {
+    "GOLD.json": {
+      "sha256": "ba4c37a31369ae301070ffb1092e1663bdd3cd0ede035401220b7d48541377a3",
+      "bytes": 154933
+    },
+    "test.tsv": {
+      "sha256": "0f0d7acf697d79f925254594fced1db680f6fd4650caa966b1226aa079ee3bba",
+      "bytes": 1414
+    },
+    "train.tsv": {
+      "sha256": "639578bad460b75d0a846b50c81a9a016d4c7fdf34481618d9dc02f09fc88670",
+      "bytes": 4179
+    },
+    "vocab.words": {
+      "sha256": "c1a18b20913e4cae2ac516872113f2dcea8d70218ef2e95bcd45fa3b5f86c02d",
+      "bytes": 3000
+    }
+  },
+  "limitations": [
+    "Lexical sources; concatenations are constructed, not historical sentences.",
+    "Known vocabulary is supplied from the same source concept list, including targets occurring only in reserve.",
+    "Source phonemic length contrasts are discarded by the fixed original parser; all resulting collisions are recorded.",
+    "Gold is separate from optimizer arguments but not physically inaccessible in the filesystem.",
+    "This preparation performs no training and establishes no decipherment."
+  ]
+}

@@ -1,0 +1,2326 @@
+[
+  {
+    "variant": "A0B0C0",
+    "omitted_anchor": "A",
+    "training": [
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "ypchy"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doaro"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "A",
+      "plain": "polar",
+      "cipher": "cholar"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 86,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [
+      "l"
+    ],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A0B0C0",
+    "omitted_anchor": "B",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "cholar"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doaro"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "B",
+      "plain": "expe",
+      "cipher": "ypchy"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 36,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [
+      "x"
+    ],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A0B0C0",
+    "omitted_anchor": "C",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "cholar"
+      },
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "ypchy"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "C",
+      "plain": "toare",
+      "cipher": "doaro"
+    },
+    "fit": {
+      "status": "unique_on_covered_letters",
+      "nodes": 83,
+      "complete_search": true,
+      "models": [
+        {
+          "direction": 1,
+          "suffix": "",
+          "code": {
+            "a": "a",
+            "c": "t",
+            "e": "y",
+            "l": "l",
+            "o": "o",
+            "p": "ch",
+            "r": "r",
+            "t": "d",
+            "x": "p"
+          }
+        }
+      ],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [],
+    "prediction": {
+      "text": "toaro",
+      "errors": [],
+      "groups": [
+        [
+          "d",
+          "o",
+          "a",
+          "r",
+          "o"
+        ]
+      ]
+    },
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A0B0C0",
+    "omitted_anchor": "D",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "cholar"
+      },
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "ypchy"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doaro"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "D",
+      "plain": "ocete",
+      "cipher": "otydy"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 86,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A0B0C0",
+    "omitted_anchor": "E",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "cholar"
+      },
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "ypchy"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doaro"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      }
+    ],
+    "held": {
+      "id": "E",
+      "plain": "ocor",
+      "cipher": "otor"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 76,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A0B0C1",
+    "omitted_anchor": "A",
+    "training": [
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "ypchy"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doary"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "A",
+      "plain": "polar",
+      "cipher": "cholar"
+    },
+    "fit": {
+      "status": "ambiguous",
+      "nodes": 60,
+      "complete_search": false,
+      "models": [
+        {
+          "direction": 1,
+          "suffix": "",
+          "code": {
+            "a": "a",
+            "c": "t",
+            "e": "y",
+            "o": "o",
+            "p": "ch",
+            "r": "r",
+            "t": "d",
+            "x": "p"
+          }
+        },
+        {
+          "direction": 1,
+          "suffix": "",
+          "code": {
+            "a": "a",
+            "c": "t",
+            "e": "y",
+            "o": "o",
+            "p": "h",
+            "r": "r",
+            "t": "d",
+            "x": "pc"
+          }
+        }
+      ],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [
+      "l"
+    ],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A0B0C1",
+    "omitted_anchor": "B",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "cholar"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doary"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "B",
+      "plain": "expe",
+      "cipher": "ypchy"
+    },
+    "fit": {
+      "status": "unique_on_covered_letters",
+      "nodes": 49,
+      "complete_search": true,
+      "models": [
+        {
+          "direction": 1,
+          "suffix": "",
+          "code": {
+            "a": "a",
+            "c": "t",
+            "e": "y",
+            "l": "l",
+            "o": "o",
+            "p": "ch",
+            "r": "r",
+            "t": "d"
+          }
+        }
+      ],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [
+      "x"
+    ],
+    "prediction": {
+      "text": "e?",
+      "errors": [
+        [
+          0,
+          "unknown_code",
+          1
+        ]
+      ],
+      "groups": [
+        [
+          "y"
+        ]
+      ]
+    },
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A0B0C1",
+    "omitted_anchor": "C",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "cholar"
+      },
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "ypchy"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "C",
+      "plain": "toare",
+      "cipher": "doary"
+    },
+    "fit": {
+      "status": "unique_on_covered_letters",
+      "nodes": 83,
+      "complete_search": true,
+      "models": [
+        {
+          "direction": 1,
+          "suffix": "",
+          "code": {
+            "a": "a",
+            "c": "t",
+            "e": "y",
+            "l": "l",
+            "o": "o",
+            "p": "ch",
+            "r": "r",
+            "t": "d",
+            "x": "p"
+          }
+        }
+      ],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [],
+    "prediction": {
+      "text": "toare",
+      "errors": [],
+      "groups": [
+        [
+          "d",
+          "o",
+          "a",
+          "r",
+          "y"
+        ]
+      ]
+    },
+    "matches_claim_without_completion": true
+  },
+  {
+    "variant": "A0B0C1",
+    "omitted_anchor": "D",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "cholar"
+      },
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "ypchy"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doary"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "D",
+      "plain": "ocete",
+      "cipher": "otydy"
+    },
+    "fit": {
+      "status": "unique_on_covered_letters",
+      "nodes": 88,
+      "complete_search": true,
+      "models": [
+        {
+          "direction": 1,
+          "suffix": "",
+          "code": {
+            "a": "a",
+            "c": "t",
+            "e": "y",
+            "l": "l",
+            "o": "o",
+            "p": "ch",
+            "r": "r",
+            "t": "d",
+            "x": "p"
+          }
+        }
+      ],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [],
+    "prediction": {
+      "text": "ocete",
+      "errors": [],
+      "groups": [
+        [
+          "o",
+          "t",
+          "y",
+          "d",
+          "y"
+        ]
+      ]
+    },
+    "matches_claim_without_completion": true
+  },
+  {
+    "variant": "A0B0C1",
+    "omitted_anchor": "E",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "cholar"
+      },
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "ypchy"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doary"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      }
+    ],
+    "held": {
+      "id": "E",
+      "plain": "ocor",
+      "cipher": "otor"
+    },
+    "fit": {
+      "status": "unique_on_covered_letters",
+      "nodes": 90,
+      "complete_search": true,
+      "models": [
+        {
+          "direction": 1,
+          "suffix": "",
+          "code": {
+            "a": "a",
+            "c": "t",
+            "e": "y",
+            "l": "l",
+            "o": "o",
+            "p": "ch",
+            "r": "r",
+            "t": "d",
+            "x": "p"
+          }
+        }
+      ],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [],
+    "prediction": {
+      "text": "ocor",
+      "errors": [],
+      "groups": [
+        [
+          "o",
+          "t",
+          "o",
+          "r"
+        ]
+      ]
+    },
+    "matches_claim_without_completion": true
+  },
+  {
+    "variant": "A0B1C0",
+    "omitted_anchor": "A",
+    "training": [
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "yypchy"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doaro"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "A",
+      "plain": "polar",
+      "cipher": "cholar"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 37,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [
+      "l"
+    ],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A0B1C0",
+    "omitted_anchor": "B",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "cholar"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doaro"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "B",
+      "plain": "expe",
+      "cipher": "yypchy"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 36,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [
+      "x"
+    ],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A0B1C0",
+    "omitted_anchor": "C",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "cholar"
+      },
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "yypchy"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "C",
+      "plain": "toare",
+      "cipher": "doaro"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 37,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A0B1C0",
+    "omitted_anchor": "D",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "cholar"
+      },
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "yypchy"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doaro"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "D",
+      "plain": "ocete",
+      "cipher": "otydy"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 49,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A0B1C0",
+    "omitted_anchor": "E",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "cholar"
+      },
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "yypchy"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doaro"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      }
+    ],
+    "held": {
+      "id": "E",
+      "plain": "ocor",
+      "cipher": "otor"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 37,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A0B1C1",
+    "omitted_anchor": "A",
+    "training": [
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "yypchy"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doary"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "A",
+      "plain": "polar",
+      "cipher": "cholar"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 37,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [
+      "l"
+    ],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A0B1C1",
+    "omitted_anchor": "B",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "cholar"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doary"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "B",
+      "plain": "expe",
+      "cipher": "yypchy"
+    },
+    "fit": {
+      "status": "unique_on_covered_letters",
+      "nodes": 49,
+      "complete_search": true,
+      "models": [
+        {
+          "direction": 1,
+          "suffix": "",
+          "code": {
+            "a": "a",
+            "c": "t",
+            "e": "y",
+            "l": "l",
+            "o": "o",
+            "p": "ch",
+            "r": "r",
+            "t": "d"
+          }
+        }
+      ],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [
+      "x"
+    ],
+    "prediction": {
+      "text": "ee?",
+      "errors": [
+        [
+          0,
+          "unknown_code",
+          2
+        ]
+      ],
+      "groups": [
+        [
+          "y",
+          "y"
+        ]
+      ]
+    },
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A0B1C1",
+    "omitted_anchor": "C",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "cholar"
+      },
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "yypchy"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "C",
+      "plain": "toare",
+      "cipher": "doary"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 37,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A0B1C1",
+    "omitted_anchor": "D",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "cholar"
+      },
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "yypchy"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doary"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "D",
+      "plain": "ocete",
+      "cipher": "otydy"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 49,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A0B1C1",
+    "omitted_anchor": "E",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "cholar"
+      },
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "yypchy"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doary"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      }
+    ],
+    "held": {
+      "id": "E",
+      "plain": "ocor",
+      "cipher": "otor"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 37,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A1B0C0",
+    "omitted_anchor": "A",
+    "training": [
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "ypchy"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doaro"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "A",
+      "plain": "polar",
+      "cipher": "chodar"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 86,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [
+      "l"
+    ],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A1B0C0",
+    "omitted_anchor": "B",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "chodar"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doaro"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "B",
+      "plain": "expe",
+      "cipher": "ypchy"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 36,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [
+      "x"
+    ],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A1B0C0",
+    "omitted_anchor": "C",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "chodar"
+      },
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "ypchy"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "C",
+      "plain": "toare",
+      "cipher": "doaro"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 76,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A1B0C0",
+    "omitted_anchor": "D",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "chodar"
+      },
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "ypchy"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doaro"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "D",
+      "plain": "ocete",
+      "cipher": "otydy"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 80,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A1B0C0",
+    "omitted_anchor": "E",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "chodar"
+      },
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "ypchy"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doaro"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      }
+    ],
+    "held": {
+      "id": "E",
+      "plain": "ocor",
+      "cipher": "otor"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 76,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A1B0C1",
+    "omitted_anchor": "A",
+    "training": [
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "ypchy"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doary"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "A",
+      "plain": "polar",
+      "cipher": "chodar"
+    },
+    "fit": {
+      "status": "ambiguous",
+      "nodes": 60,
+      "complete_search": false,
+      "models": [
+        {
+          "direction": 1,
+          "suffix": "",
+          "code": {
+            "a": "a",
+            "c": "t",
+            "e": "y",
+            "o": "o",
+            "p": "ch",
+            "r": "r",
+            "t": "d",
+            "x": "p"
+          }
+        },
+        {
+          "direction": 1,
+          "suffix": "",
+          "code": {
+            "a": "a",
+            "c": "t",
+            "e": "y",
+            "o": "o",
+            "p": "h",
+            "r": "r",
+            "t": "d",
+            "x": "pc"
+          }
+        }
+      ],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [
+      "l"
+    ],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A1B0C1",
+    "omitted_anchor": "B",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "chodar"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doary"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "B",
+      "plain": "expe",
+      "cipher": "ypchy"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 43,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [
+      "x"
+    ],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A1B0C1",
+    "omitted_anchor": "C",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "chodar"
+      },
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "ypchy"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "C",
+      "plain": "toare",
+      "cipher": "doary"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 76,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A1B0C1",
+    "omitted_anchor": "D",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "chodar"
+      },
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "ypchy"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doary"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "D",
+      "plain": "ocete",
+      "cipher": "otydy"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 80,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A1B0C1",
+    "omitted_anchor": "E",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "chodar"
+      },
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "ypchy"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doary"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      }
+    ],
+    "held": {
+      "id": "E",
+      "plain": "ocor",
+      "cipher": "otor"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 84,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A1B1C0",
+    "omitted_anchor": "A",
+    "training": [
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "yypchy"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doaro"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "A",
+      "plain": "polar",
+      "cipher": "chodar"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 37,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [
+      "l"
+    ],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A1B1C0",
+    "omitted_anchor": "B",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "chodar"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doaro"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "B",
+      "plain": "expe",
+      "cipher": "yypchy"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 36,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [
+      "x"
+    ],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A1B1C0",
+    "omitted_anchor": "C",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "chodar"
+      },
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "yypchy"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "C",
+      "plain": "toare",
+      "cipher": "doaro"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 37,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A1B1C0",
+    "omitted_anchor": "D",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "chodar"
+      },
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "yypchy"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doaro"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "D",
+      "plain": "ocete",
+      "cipher": "otydy"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 49,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A1B1C0",
+    "omitted_anchor": "E",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "chodar"
+      },
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "yypchy"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doaro"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      }
+    ],
+    "held": {
+      "id": "E",
+      "plain": "ocor",
+      "cipher": "otor"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 37,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A1B1C1",
+    "omitted_anchor": "A",
+    "training": [
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "yypchy"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doary"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "A",
+      "plain": "polar",
+      "cipher": "chodar"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 37,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [
+      "l"
+    ],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A1B1C1",
+    "omitted_anchor": "B",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "chodar"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doary"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "B",
+      "plain": "expe",
+      "cipher": "yypchy"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 43,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [
+      "x"
+    ],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A1B1C1",
+    "omitted_anchor": "C",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "chodar"
+      },
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "yypchy"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "C",
+      "plain": "toare",
+      "cipher": "doary"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 37,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A1B1C1",
+    "omitted_anchor": "D",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "chodar"
+      },
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "yypchy"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doary"
+      },
+      {
+        "id": "E",
+        "plain": "ocor",
+        "cipher": "otor"
+      }
+    ],
+    "held": {
+      "id": "D",
+      "plain": "ocete",
+      "cipher": "otydy"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 49,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  },
+  {
+    "variant": "A1B1C1",
+    "omitted_anchor": "E",
+    "training": [
+      {
+        "id": "A",
+        "plain": "polar",
+        "cipher": "chodar"
+      },
+      {
+        "id": "B",
+        "plain": "expe",
+        "cipher": "yypchy"
+      },
+      {
+        "id": "C",
+        "plain": "toare",
+        "cipher": "doary"
+      },
+      {
+        "id": "D",
+        "plain": "ocete",
+        "cipher": "otydy"
+      }
+    ],
+    "held": {
+      "id": "E",
+      "plain": "ocor",
+      "cipher": "otor"
+    },
+    "fit": {
+      "status": "inconsistent",
+      "nodes": 37,
+      "complete_search": true,
+      "models": [],
+      "covered_letters": [
+        "a",
+        "c",
+        "e",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t",
+        "x"
+      ],
+      "uniqueness_scope": "Covered plaintext letters, suffix and direction; unused letters remain undetermined."
+    },
+    "letters_missing_from_training": [],
+    "prediction": null,
+    "matches_claim_without_completion": false
+  }
+]

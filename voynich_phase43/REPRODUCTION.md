@@ -1,5 +1,7 @@
 # Reproduction de la phase43
 
+**Édition GitHub du 15 décembre 2026.** Depuis la racine, préparer un dossier neuf avec `python3 -B tools/restore_phases.py stage 43 essai43 --download`. Les commandes ci-dessous concernent `essai43/`. [Sources, prérequis et limites](../docs/REPRODUCTION_37_51.md).
+
 Python3.9 ou ultérieur, bibliothèque standard uniquement. Depuis la racine du dépôt :
 
 ```sh

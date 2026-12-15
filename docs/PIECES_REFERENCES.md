@@ -894,7 +894,7 @@ SHA-256 `d5fc177a1a5fc4101f9c25b64b82a2ee883957769cd4b0e5246056e20d5bccd5`.
 
 **voynich_phase39/SOURCES.json**
 
-SHA-256 `bbc7a1ed6ac509f8e603244dcd63ee06162a3b7d432c45cd38ee9575fdaef13b`.
+SHA-256 `bbc7a1ed6ac509f8e603244dcd63ee06162a3b7d432c45cd38ee9575fdaef13b`. [Fichier vérifié](../voynich_phase39/SOURCES.json).
 
 <a id="piece-5e45efd07aab69"></a>
 
@@ -1002,7 +1002,7 @@ SHA-256 `78cc2469ebde08cf9fb113ec486fc8ab28b3bf220bc607ac82d6ced5d12593cc`.
 
 **voynich_phase43/sources/upstream/PROVENANCE.json**
 
-SHA-256 `cd2bad6ff2fa2ce8297d4f8c52caa6649d1439eecb774a5099d97bb90b53ac9e`.
+SHA-256 `cd2bad6ff2fa2ce8297d4f8c52caa6649d1439eecb774a5099d97bb90b53ac9e`. [Fichier vérifié](../voynich_phase43/sources/upstream/PROVENANCE.json).
 
 <a id="piece-bc1cba8371a33d"></a>
 
@@ -1014,7 +1014,7 @@ SHA-256 `a9ab0dcc6a182e4739f2e0010e141ac4f4d16c739ad7f5fe5626889a561295b2`.
 
 **voynich_phase44/SOURCES.json**
 
-SHA-256 `336820f1435ccbfdaac40595e2498256e958106870d87a6a549d011b59282abb`.
+SHA-256 `336820f1435ccbfdaac40595e2498256e958106870d87a6a549d011b59282abb`. [Fichier vérifié](../voynich_phase44/SOURCES.json).
 
 <a id="piece-bb9d8397001b28"></a>
 
@@ -1128,7 +1128,7 @@ SHA-256 `e35ebcd3cc95453745ce40f60eb72ba373c57f42cfbaa328a3aed5595b388b2e`.
 
 **voynich_phase45/sources/IMAGE_INDEX.json**
 
-SHA-256 `019f47e9851a9bc1a21284debf4269124173ea8beedfa0da9b605d6b23b55027`.
+SHA-256 `019f47e9851a9bc1a21284debf4269124173ea8beedfa0da9b605d6b23b55027`. [Fichier vérifié](../voynich_phase45/sources/IMAGE_INDEX.json).
 
 <a id="piece-de5d6cb7349e47"></a>
 
@@ -1140,7 +1140,7 @@ SHA-256 `1bad3869ba5510845a55feb7ad3b8ecdb41fc847b6149b2aa6926305979977c7`.
 
 **voynich_phase46/sources/IMAGE_INDEX.json**
 
-SHA-256 `6a070e5c516a54af8f1689fe3f27448843a0f4b590f9e27c721548fe454f459b`.
+SHA-256 `6a070e5c516a54af8f1689fe3f27448843a0f4b590f9e27c721548fe454f459b`. [Fichier vérifié](../voynich_phase46/sources/IMAGE_INDEX.json).
 
 <a id="piece-7e38ff34867c0f"></a>
 
@@ -1164,19 +1164,19 @@ SHA-256 `07858c1fed3ec0eaecd58d16a5ac0ac9139474e99191dfb4fb9123e5af9c16da`.
 
 **voynich_phase47/sources/naibbe/PROVENANCE.json**
 
-SHA-256 `7b35228f973e6c0ea81f99fc7febf255ff3d127bba9ef932974433e602e19eb2`.
+SHA-256 `7b35228f973e6c0ea81f99fc7febf255ff3d127bba9ef932974433e602e19eb2`. [Fichier vérifié](../voynich_phase47/sources/naibbe/PROVENANCE.json).
 
 <a id="piece-2d3f5f99743d6c"></a>
 
 **voynich_phase48/sources/TREE.json**
 
-SHA-256 `1bc010d838e7738fdb27e30535b96c5e83bd53dc4cc631770786286dfe771967`.
+SHA-256 `1bc010d838e7738fdb27e30535b96c5e83bd53dc4cc631770786286dfe771967`. [Fichier vérifié](../voynich_phase48/sources/TREE.json).
 
 <a id="piece-325c19df1f178f"></a>
 
 **voynich_phase48/sources/UPSTREAM.json**
 
-SHA-256 `97a39c8076e776b1998eb9687ff51f535c6a10ae0d396817b07ca5367208b6e2`.
+SHA-256 `97a39c8076e776b1998eb9687ff51f535c6a10ae0d396817b07ca5367208b6e2`. [Fichier vérifié](../voynich_phase48/sources/UPSTREAM.json).
 
 <a id="piece-4746e034b4a0ca"></a>
 
@@ -1194,55 +1194,55 @@ SHA-256 `e964f993367512003729ea53be660a7a88a212da82f803b2972c8ae684ff8df6`.
 
 **voynich_phase49/sources/TARGET_PROVENANCE.json**
 
-SHA-256 `372a6b0c1fa6f709d4abc89564f56a1e57a036eef4e5482e2166d5313d002ca9`.
+SHA-256 `372a6b0c1fa6f709d4abc89564f56a1e57a036eef4e5482e2166d5313d002ca9`. [Fichier vérifié](../voynich_phase49/sources/TARGET_PROVENANCE.json).
 
 <a id="piece-a72016d8853c7b"></a>
 
 **voynich_phase49/sources/UPSTREAM.json**
 
-SHA-256 `414821580f13b928297b6c01970f5418a4f8d4216fa9b36fff76453fd7db2227`.
+SHA-256 `414821580f13b928297b6c01970f5418a4f8d4216fa9b36fff76453fd7db2227`. [Fichier vérifié](../voynich_phase49/sources/UPSTREAM.json).
 
 <a id="piece-e658c0b21b9c44"></a>
 
 **voynich_phase51/ENVIRONMENT.json**
 
-SHA-256 `207373263f3636ae5340804f874dabbfafba4635bcec58e139b1d88946eeb8b1`.
+SHA-256 `207373263f3636ae5340804f874dabbfafba4635bcec58e139b1d88946eeb8b1`. [Fichier vérifié](../voynich_phase51/ENVIRONMENT.json).
 
 <a id="piece-d2b0a8f7459a01"></a>
 
 **voynich_phase51/FREEZE.json**
 
-SHA-256 `09bd1085acd57e3827a4cee8249f2d02e1e6ca733e3088f5b3dc78c8010204ba`.
+SHA-256 `09bd1085acd57e3827a4cee8249f2d02e1e6ca733e3088f5b3dc78c8010204ba`. [Fichier vérifié](../voynich_phase51/FREEZE.json).
 
 <a id="piece-2d67bfa89bd59d"></a>
 
 **voynich_phase51/data/GOLD.json**
 
-SHA-256 `ba4c37a31369ae301070ffb1092e1663bdd3cd0ede035401220b7d48541377a3`.
+SHA-256 `ba4c37a31369ae301070ffb1092e1663bdd3cd0ede035401220b7d48541377a3`. [Fichier vérifié](../voynich_phase51/data/GOLD.json).
 
 <a id="piece-32e35dfeaf96bf"></a>
 
 **voynich_phase51/data/INPUTS.json**
 
-SHA-256 `2ed36f5d880bf3c3b435bccadf1ff85da1551420d015c2cf45774b6275510e44`.
+SHA-256 `2ed36f5d880bf3c3b435bccadf1ff85da1551420d015c2cf45774b6275510e44`. [Fichier vérifié](../voynich_phase51/data/INPUTS.json).
 
 <a id="piece-39bb5144a9c936"></a>
 
 **voynich_phase51/research_notes/anchor_search/SOURCE_CHECKS.json**
 
-SHA-256 `314fa26f129b08b7a501eace95d4bc307ee41e392d4218270da88d7aa0029bd2`.
+SHA-256 `314fa26f129b08b7a501eace95d4bc307ee41e392d4218270da88d7aa0029bd2`. [Fichier vérifié](../voynich_phase51/research_notes/anchor_search/SOURCE_CHECKS.json).
 
 <a id="piece-d84bca478aba52"></a>
 
 **voynich_phase51/source_manifest.json**
 
-SHA-256 `7181b0f77c466272d3229945b695b80de7fdd037724d7fd7836d34b9508045df`.
+SHA-256 `7181b0f77c466272d3229945b695b80de7fdd037724d7fd7836d34b9508045df`. [Fichier vérifié](../voynich_phase51/source_manifest.json).
 
 <a id="piece-dd8bf540ece59b"></a>
 
 **voynich_phase51/sources/RECEIPTS.json**
 
-SHA-256 `d107b296a66d1ed5e3c463cf2f7d232e23e610ac8cbce498c26ffa90c7976213`.
+SHA-256 `d107b296a66d1ed5e3c463cf2f7d232e23e610ac8cbce498c26ffa90c7976213`. [Fichier vérifié](../voynich_phase51/sources/RECEIPTS.json).
 
 <a id="piece-d8418adae23548"></a>
 

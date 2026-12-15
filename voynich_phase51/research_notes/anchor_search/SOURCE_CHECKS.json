@@ -1,0 +1,98 @@
+{
+  "checked_date": "2026-11-17",
+  "scope": "Read-only source inspection; no execution of third-party analysis; no modification of phase51 frozen inputs",
+  "github_files": [
+    {
+      "repository": "seeton/Voynich-public",
+      "commit": "8920f2e506fce4c2c5a1245fb21a312f25655f1b",
+      "path": "analysis/results/label_locality/manifest.json",
+      "local_path": "yoshida/manifest.json",
+      "git_blob_sha": "815e3ea9d91efea099c58b027100a651c12c1ba5",
+      "expected_terminal_newline": true,
+      "url": "https://github.com/seeton/Voynich-public/blob/8920f2e506fce4c2c5a1245fb21a312f25655f1b/analysis/results/label_locality/manifest.json",
+      "bytes": 2608,
+      "sha256": "08bec1170cafbbe8efb4c5072d66659c3ea618419d8a7e8fdcf0a1f300440e46",
+      "git_blob_verified": true
+    },
+    {
+      "repository": "seeton/Voynich-public",
+      "commit": "8920f2e506fce4c2c5a1245fb21a312f25655f1b",
+      "path": "analysis/results/label_locality/summary.json",
+      "local_path": "yoshida/summary.json",
+      "git_blob_sha": "0034608c4aee5fcac948e09cc1a997cab448a6b4",
+      "expected_terminal_newline": true,
+      "url": "https://github.com/seeton/Voynich-public/blob/8920f2e506fce4c2c5a1245fb21a312f25655f1b/analysis/results/label_locality/summary.json",
+      "bytes": 23230,
+      "sha256": "1ff2cdeed1cac1a5c1edb107e026d9501b24f13c9a524d1e2ab6bd1156bd75ce",
+      "git_blob_verified": true
+    },
+    {
+      "repository": "seeton/Voynich-public",
+      "commit": "8920f2e506fce4c2c5a1245fb21a312f25655f1b",
+      "path": "analysis/results/label_locality/label_records.csv",
+      "local_path": "yoshida/label_records.csv",
+      "git_blob_sha": "1149796f1980d0d85e76e1140fdb1e381ef3b7fd",
+      "expected_terminal_newline": true,
+      "url": "https://github.com/seeton/Voynich-public/blob/8920f2e506fce4c2c5a1245fb21a312f25655f1b/analysis/results/label_locality/label_records.csv",
+      "bytes": 37867,
+      "sha256": "80c689e3022c6bc5205859ae2873d46a1cb437b664c4e2976021848fb94b98f9",
+      "git_blob_verified": true
+    }
+  ],
+  "checked_at_utc": "2026-11-17T19:14:46Z",
+  "web_sources": [
+    {
+      "url": "https://voynich.site/paper-2-labels?lang=en",
+      "section": "2. Data",
+      "extraction_lines": [
+        36,
+        37,
+        39,
+        40
+      ],
+      "observation": "Author reports withdrawal dated 25.10.2026 of degree alignment as evidence; corrected permutation p=0.63. Independent parser counts use same interlinear.",
+      "version_scope": "Mutable author HTML, no commit or immutable edition authenticated"
+    },
+    {
+      "url": "https://voynich.site/en/findings/labels-as-sigla/",
+      "section": "An independent witness",
+      "extraction_lines": [
+        67,
+        69
+      ],
+      "observation": "Different code on same source file, not independent historical semantics"
+    },
+    {
+      "url": "https://ciphermysteries.com/2026/01/22/finally-i-can-read-the-voynich-manuscript",
+      "extraction_lines": [
+        39,
+        69
+      ],
+      "observation": "Author proposes Occitan reading of f17r and balsamina; no independent main-text alignment established here"
+    },
+    {
+      "url": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript",
+      "extraction_lines": [
+        93,
+        107
+      ],
+      "observation": "Institutional description and access; not systematic adjudication of all research"
+    },
+    {
+      "url": "https://news.yale.edu/2025/02/21/deciphering-mysterious-manuscript",
+      "extraction_lines": [
+        88,
+        99
+      ],
+      "observation": "No parallel text or semantic correspondence supplied"
+    },
+    {
+      "url": "https://doi.org/10.4000/16k0a",
+      "observation": "Already inventoried; direct publisher page Anubis; primary indexed excerpts accessible, full text not authenticated"
+    },
+    {
+      "url": "https://www.ic.unicamp.br/~stolfi/EXPORT/projects/papers/voynich/2026-02-10-sps-is-sbj.pdf",
+      "observation": "Access timeout; no content conclusion"
+    }
+  ]
+}

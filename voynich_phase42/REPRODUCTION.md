@@ -1,5 +1,7 @@
 # Reproduire la phase42
 
+**Édition GitHub du 15 décembre 2026.** Depuis la racine, préparer un dossier neuf avec `python3 -B tools/restore_phases.py stage 42 essai42`. Les commandes ci-dessous concernent `essai42/`. [Sources, prérequis et limites](../docs/REPRODUCTION_37_51.md).
+
 Python3.9 ou ultérieur ; Pillow pour vérifier les cadrages. Exécution vérifiée ici avec Python3.9.6 et Pillow11.3.0. Aucune connexion réseau nécessaire après acquisition des sources.
 
 Depuis la racine du dépôt :
