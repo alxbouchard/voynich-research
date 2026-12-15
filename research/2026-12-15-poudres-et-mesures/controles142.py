@@ -39,26 +39,34 @@ def challenge():
             backward=(trial%4 in (1,2))
             def rotate(ws):return [w[::-1] for w in ws[::-1]] if backward else ws
             presented=rotate(seq)
-            view=rotate(presented)
+            directions={'+':presented,'-':[t[::-1] for t in presented[::-1]]}
+            methods={k:dict(spaced(ws)) for k,ws in directions.items()}
+            by_view={k:{(w,t):h for w,t,h in continuous(''.join(ws),'U')} for k,ws in directions.items()}
+            by_strokes={k:{(w,t):h for w,t,h in continuous(''.join(ws),'R')} for k,ws in directions.items()}
+            answer='-' if backward else '+'
+            view=directions[answer]
             s=''.join(view)
-            emitted=dict(spaced(view))
+            emitted=methods[answer]
             assert verify(view,u,emitted[u],'pair')
             assert deficit(rotate(rotate(merged)))[2]==0
-            results={(w,t):h for w,t,h in continuous(s,'U')}
+            results=by_view[answer]
             assert verify(s,u,results[u,''],'U')
             # Independently certify the injected positions, even if a different witness was returned.
             true=[(i,i+len(q[n]+u),{1:0,3:1,2:2}[n],q[n]) for i,n in hidden]
             assert verify(s,u,((q[1],q[3],q[2]),true),'U')
             count_r=None
             if x:
-                possible={(w,t):h for w,t,h in continuous(s,'R')}
+                possible=by_strokes[answer]
                 r=q[1]+u
                 assert verify(s,r,possible[r,x],'R',x)
                 count_r=len(possible)
             yield dict(copy=copy['copy'],trial=trial,reverse=int(backward),
                        amount1=q[1],amount2=q[2],amount3=q[3],unit=u,stroke=x,
                        unit_ok=1,pair_ok=1,merged_ok=1,stroke_ok=1 if x else '',
-                       units_same_direction=len(results),tails_same_direction=count_r)
+                       units_same_direction=len(results),tails_same_direction=count_r,
+                       units_both_directions=sum(map(len,by_view.values())),
+                       strokes_both_directions=sum(map(len,by_strokes.values())),
+                       pair_both_directions=sum(map(len,methods.values())))
 
 
 def can_place(qs,target):
