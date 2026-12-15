@@ -1,0 +1,129 @@
+{
+  "alignment": {
+    "IT": {
+      "detected": false,
+      "distribution": [
+        4717112400,
+        7007277200,
+        4144918800,
+        1247985200,
+        201088800,
+        16385600,
+        528000
+      ],
+      "excess_without_folio": {
+        "70": -0.044444444444444446,
+        "71": -0.049707602339181284,
+        "72": -0.7052631578947368,
+        "73": 0.3502923976608187
+      },
+      "expectation": 1.1497076023391812,
+      "hits": 1,
+      "p": 0.72788971125731,
+      "tail": 12618183600,
+      "total": 17335296000
+    },
+    "ZL": {
+      "detected": false,
+      "distribution": [
+        3567564000,
+        6748196400,
+        4934520800,
+        1751437600,
+        308519200,
+        24398000,
+        660000
+      ],
+      "excess_without_folio": {
+        "70": -0.2875,
+        "71": -0.24013157894736842,
+        "72": -0.8401315789473685,
+        "73": 0.3473684210526316
+      },
+      "expectation": 1.3401315789473685,
+      "hits": 1,
+      "p": 0.794202302631579,
+      "tail": 13767732000,
+      "total": 17335296000
+    }
+  },
+  "bounds": {
+    "0": {
+      "IT": {
+        "complete": 73,
+        "complete_fits": 1,
+        "fits": 1,
+        "impossible": 72,
+        "n": 76,
+        "unresolved": 3,
+        "upper": 4
+      },
+      "ZL": {
+        "complete": 64,
+        "complete_fits": 1,
+        "fits": 1,
+        "impossible": 63,
+        "n": 76,
+        "unresolved": 12,
+        "upper": 13
+      },
+      "agree": {
+        "complete": 33,
+        "complete_fits": 1,
+        "fits": 1,
+        "impossible": 32,
+        "n": 76,
+        "unresolved": 43,
+        "upper": 44
+      },
+      "union": {
+        "complete": 61,
+        "complete_fits": 1,
+        "fits": 1,
+        "impossible": 60,
+        "n": 76,
+        "unresolved": 15,
+        "upper": 16
+      }
+    },
+    "15": {
+      "IT": {
+        "complete": 73,
+        "complete_fits": 1,
+        "fits": 1,
+        "impossible": 72,
+        "n": 76,
+        "unresolved": 3,
+        "upper": 4
+      },
+      "ZL": {
+        "complete": 64,
+        "complete_fits": 1,
+        "fits": 1,
+        "impossible": 63,
+        "n": 76,
+        "unresolved": 12,
+        "upper": 13
+      },
+      "agree": {
+        "complete": 33,
+        "complete_fits": 1,
+        "fits": 1,
+        "impossible": 32,
+        "n": 76,
+        "unresolved": 43,
+        "upper": 44
+      },
+      "union": {
+        "complete": 61,
+        "complete_fits": 1,
+        "fits": 1,
+        "impossible": 60,
+        "n": 76,
+        "unresolved": 15,
+        "upper": 16
+      }
+    }
+  },
+  "gate": true
+}

@@ -1,0 +1,100 @@
+{
+  "all": {
+    "backward": 1312,
+    "changed": 113,
+    "expected_uniform": 1316.92674895,
+    "forward": 1307,
+    "hapax": 5527,
+    "panel": 1106,
+    "retained_both": 1253
+  },
+  "comparison": {
+    "auc": 0.579589216944801,
+    "count_sensitive": true,
+    "critical": 48,
+    "expected": 40.16720779220779,
+    "informative": 46,
+    "isolated_labels": 57,
+    "isolated_paragraphs": 55,
+    "labels": 194,
+    "leaves": 18,
+    "losses": 41,
+    "omission_auc": {
+      "f100": 0.575,
+      "f101": 0.5842391304347826,
+      "f102": 0.5645161290322581,
+      "f66": 0.5872905027932961,
+      "f67": 0.5850234009360374,
+      "f68": 0.5829931972789115,
+      "f69": 0.58,
+      "f75": 0.5804150453955902,
+      "f77": 0.576043068640646,
+      "f78": 0.5801825293350718,
+      "f80": 0.58203125,
+      "f81": 0.5798969072164949,
+      "f82": 0.5813492063492064,
+      "f83": 0.5653950953678474,
+      "f84": 0.5802069857697283,
+      "f88": 0.5863013698630137,
+      "f89": 0.5830965909090909,
+      "f99": 0.5789473684210527
+    },
+    "pairs": 779,
+    "panels": 32,
+    "paragraphs": 360,
+    "passes": true,
+    "power": {
+      "1": 0.021503831586954666,
+      "1/4": 1.857053294120847e-12,
+      "2": 0.6895134957013975,
+      "4": 0.9983800025713572
+    },
+    "strata": 96,
+    "ties": 573,
+    "upper_p": 2.807912351565296e-06,
+    "wins": 165
+  },
+  "name": "IT2a-n.txt",
+  "panels": 225,
+  "sha256": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+  "tokens": 37759,
+  "types": 8026,
+  "units": {
+    "C": {
+      "backward": 115,
+      "changed": 12,
+      "expected_uniform": 117.87970044,
+      "forward": 121,
+      "hapax": 435,
+      "panel": 106,
+      "retained_both": 112
+    },
+    "L": {
+      "backward": 127,
+      "changed": 12,
+      "expected_uniform": 126.2894097,
+      "forward": 123,
+      "hapax": 374,
+      "panel": 115,
+      "retained_both": 119
+    },
+    "P": {
+      "backward": 1041,
+      "changed": 89,
+      "expected_uniform": 1043.98302632,
+      "forward": 1034,
+      "hapax": 4610,
+      "panel": 857,
+      "retained_both": 993
+    },
+    "R": {
+      "backward": 29,
+      "changed": 0,
+      "expected_uniform": 28.77461248,
+      "forward": 29,
+      "hapax": 108,
+      "panel": 28,
+      "retained_both": 29
+    }
+  }
+}
