@@ -58,6 +58,7 @@ def exhibits(data):
                         assert im.size==(256,256)
                         panel.paste(im.convert('RGB'),(256*(x-col),256*(y-20)))
             panel=panel.crop((0,140,720,605))
+        panel.save(boards/(key+'_patch.png'))
         g=panel.convert('L')
         bg=g.filter(ImageFilter.GaussianBlur(6))
         fg=g.filter(ImageFilter.GaussianBlur(0.85))
