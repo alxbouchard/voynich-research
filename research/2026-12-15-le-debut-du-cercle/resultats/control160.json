@@ -1,0 +1,96 @@
+{
+  "capacity": {
+    "IT_joined": {
+      "by_sheet": {
+        "I1": 15,
+        "J1": 18,
+        "K1": 23,
+        "L1": 7
+      },
+      "eligible": 73,
+      "enough": true,
+      "n": 63,
+      "ok": true,
+      "power_at50": 0.978521727,
+      "power_at75": 0.985297786,
+      "reject_even_from": 40,
+      "reject_strong_through": 39,
+      "tied": 10
+    },
+    "IT_split": {
+      "by_sheet": {
+        "I1": 15,
+        "J1": 18,
+        "K1": 23,
+        "L1": 7
+      },
+      "eligible": 73,
+      "enough": true,
+      "n": 63,
+      "ok": true,
+      "power_at50": 0.978521727,
+      "power_at75": 0.985297786,
+      "reject_even_from": 40,
+      "reject_strong_through": 39,
+      "tied": 10
+    },
+    "ZL_joined": {
+      "by_sheet": {
+        "I1": 10,
+        "J1": 14,
+        "K1": 23,
+        "L1": 4
+      },
+      "eligible": 61,
+      "enough": true,
+      "n": 51,
+      "ok": true,
+      "power_at50": 0.954042725,
+      "power_at75": 0.96466929,
+      "reject_even_from": 33,
+      "reject_strong_through": 31,
+      "tied": 10
+    },
+    "ZL_split": {
+      "by_sheet": {
+        "I1": 11,
+        "J1": 13,
+        "K1": 24,
+        "L1": 5
+      },
+      "eligible": 67,
+      "enough": true,
+      "n": 53,
+      "ok": true,
+      "power_at50": 0.950814676,
+      "power_at75": 0.948250387,
+      "reject_even_from": 35,
+      "reject_strong_through": 32,
+      "tied": 14
+    }
+  },
+  "proceed": true,
+  "synthetic": {
+    "50": {
+      "hits": 24906,
+      "reject50": 15,
+      "reject75": 946
+    },
+    "75": {
+      "hits": 37481,
+      "reject50": 945,
+      "reject75": 15
+    },
+    "ok": true,
+    "selections": 50000,
+    "trials": 1000
+  },
+  "timm": {
+    "blocks": 360,
+    "hits": 176,
+    "missed": 153,
+    "n_groups": 10823,
+    "ties": 97,
+    "unused": 23
+  }
+}
