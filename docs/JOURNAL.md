@@ -175,3 +175,7 @@ Contrôles de [dictée](../research/2026-12-15-dictee-des-blancs/resultats/dicte
 ## 15 décembre 2026 UTC · Étude 143
 
 [Deux fonctions des noms d’astres](../research/2026-12-15-astres-et-humeurs/LECTURES.md). Le contrôle des valeurs imposées et l’inventaire privé par signe ont été ajoutés après la mesure. Les 400 clés artificielles du cas facile sont retrouvées et leur retrait partiel bloque les 400 correspondances. Sur le texte réel, 49 488 réattributions sur 80 640 gardent les cinq rôles possibles.
+
+## 15 décembre 2026 UTC · Étude 144
+
+[Deux limites sur une page](../research/2026-12-15-main-et-encre/RAPPORT.md). Le classifieur réussit sur les trajectoires de chiffres et échoue sur les assemblages de cahiers. Seuls les contrastes ont été observés sur T2. [La séparabilité géométrique](../research/2026-12-15-main-et-encre/POSITION.md) a été étudiée après mesure.

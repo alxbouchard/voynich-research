@@ -1,8 +1,10 @@
 # Voynich : carnet de recherche et expériences
 
-**Mise à jour du 15 décembre 2026.** 51 phases et 143 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
+**Mise à jour du 15 décembre 2026.** 51 phases et 144 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
 
-**Aucun passage déchiffré.** [Une fausse certitude dans le zodiaque](research/2026-12-15-astres-et-humeurs/RAPPORT.md) · [Prix, clients et usages des livres de santé](research/2026-12-15-astres-et-humeurs/HISTOIRE.md) · [Les quatorze détails du parchemin](research/2026-12-15-astres-et-humeurs/PHOTOS.md)
+**Aucun passage déchiffré.** [Qui a écrit les six lignes de f115r ?](research/2026-12-15-main-et-encre/RAPPORT.md) · [Le contraste sur deux pages](research/2026-12-15-main-et-encre/resultats/contraste.svg) · [Sept détails des signes](research/2026-12-15-main-et-encre/PHOTOS.md)
+
+[Une fausse certitude dans le zodiaque](research/2026-12-15-astres-et-humeurs/RAPPORT.md) · [Prix, clients et usages des livres de santé](research/2026-12-15-astres-et-humeurs/HISTOIRE.md) · [Les quatorze détails du parchemin](research/2026-12-15-astres-et-humeurs/PHOTOS.md)
 
 [Une unité de poids serait-elle reconnaissable ?](research/2026-12-15-poudres-et-mesures/RAPPORT.md) · [Deux copies](research/2026-12-15-poudres-et-mesures/poids.csv) · [Contrôle des espaces](research/2026-12-15-poudres-et-mesures/resultats/bords_resume.csv)
 
@@ -60,7 +62,7 @@
 
 **Documentation sur Google Drive : [ouvrir le dossier partagé](https://drive.google.com/drive/folders/1bHdug2Ng5kM1uNuCQiDq9LqFK9kDE2hm?usp=sharing).** Ce dossier a été fourni par Alex pour centraliser la documentation de recherche. Ses autorisations de partage sont gérées dans Google Drive.
 
-Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les soixante études du 12 au 15 décembre de celle de Codex. Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
+Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les soixante et une études du 12 au 15 décembre de celle de Codex. Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
 
 ## Commencer
 
@@ -71,7 +73,7 @@ Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, 
 - [Journal et corrections](docs/JOURNAL.md) : évolution des hypothèses et traçabilité de cette migration.
 - [Veille de décembre 2026](docs/VEILLE_2026-12.md) : travaux récents des autres équipes, non reproduits ici.
 - [Pistes ouvertes](docs/PISTES.md) : tests possibles et critères de réussite.
-- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 143 études qui prolongent les phases numérotées.
+- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 144 études qui prolongent les phases numérotées.
 
 ## Ce que nous avons établi
 

@@ -2,7 +2,9 @@
 
 ## État au 15 décembre 2026
 
-Les 51 phases et 143 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 144 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 144.** Respecter l’[abstention sur f115r](../research/2026-12-15-main-et-encre/RAPPORT.md). L’article de Davis propose aussi deux expansions de signes, qui demandent une prédiction hors de leur voisinage immédiat.
 
 **Après l’étude 143.** Fermer l’[association par présence dans les cercles](../research/2026-12-15-astres-et-humeurs/RAPPORT.md). Le [dossier historique](../research/2026-12-15-astres-et-humeurs/HISTOIRE.md) distingue commanditaires, usages et mains. L’attribution de lignes à des mains différentes sur un seul feuillet offre une vérification graphique séparée.
 

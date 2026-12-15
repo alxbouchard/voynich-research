@@ -183,3 +183,7 @@ Les poids reportés dans le [tableau](../research/2026-12-15-poudres-et-mesures/
 ## Étude 143 du 15 décembre 2026
 
 [Notices et signes](../research/2026-12-15-astres-et-humeurs/sources.csv) · [Comparaisons historiques](../research/2026-12-15-astres-et-humeurs/comparaisons.csv) · [Catalogues, travaux, comptes et limites](../research/2026-12-15-astres-et-humeurs/HISTOIRE.md). Les annotations astrologiques sont des lectures de travail.
+
+## Étude 144 du 15 décembre 2026
+
+[Détails des images](../research/2026-12-15-main-et-encre/PHOTOS.md) · [Sources et crédits](../research/2026-12-15-main-et-encre/METHODS.md) · [Lisa Fagin Davis, conférence de 2022](https://ceur-ws.org/Vol-3313/keynote2.pdf).
