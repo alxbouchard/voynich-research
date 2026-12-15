@@ -206,7 +206,8 @@ def stratify(rows):
             continue
         assert len({(x['hand'],x['quire'],x['section']) for x in records}) == 1
         x, y = sum(t['panel'] for t in l), sum(t['panel'] for t in b)
-        mixed.append(dict(page=p, leaf=re.match(r'f\d+',p)[0], length=k, hand=l[0]['hand'],
+        leaf = 'f85-86' if p == 'fRos' or p.startswith(('f85','f86')) else re.match(r'f\d+',p)[0]
+        mixed.append(dict(page=p, leaf=leaf, length=k, hand=l[0]['hand'],
                           quire=l[0]['quire'], section=l[0]['section'], L=len(l), P=len(b),
                           isolated_L=x, isolated_P=y, pairs=len(l)*len(b),
                           wins=x*(len(b)-y), losses=y*(len(l)-x)))
