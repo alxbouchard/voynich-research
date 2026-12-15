@@ -1,0 +1,8 @@
+# Détails de mise en œuvre avant la mesure de placement
+
+Le [protocole](PROTOCOLE.md) a précédé les comptages. Les [contrôles](resultats/calibration.csv) et la [réplication marginale](resultats/margins.csv) ont précédé cette note. Les effectifs d’origine et la persistance de l’excès marginal après correction des paragraphes sont donc connus. Aucun test de l’ordre réel des suites corrigées n’a encore été lancé.
+
+- Les deux valeurs seuils de l’expérience principale sont les scores 118 et 134, fixés par les distributions simulées des contrôles. Réutiliser ces tirages, y compris pour les égalités. Une décision de placement doit aussi passer le test par blocs de quatre.
+- Les résultats sur A et les sensibilités de transcription sont descriptifs. Pour la lecture commune, intersecter les suites admissibles dans le même ordre, avec un minimum de quatre lignes consécutives, et masquer chaque mot de bord sur lequel les éditions diffèrent. Ne sélectionner aucun voisin en fonction de son score. Réappliquer les mêmes permutations à ce sous-ensemble. Le critère principal sur B reste le test des deux éditions prises séparément.
+- Les suites admissibles d’au moins quatre lignes correspondent chacune à un paragraphe distinct d’après l’inventaire. Une suite peut en être un fragment. Le premier et le dernier locus de chaque suite sont immobiles. Le contrôle de face échange seulement les lignes intérieures de ces mêmes suites de même face et même main.
+- Dans l’audit de la PR, 361 jonctions de ZL-B et 376 de IT-B séparent des paragraphes distincts. Huit autres cas ZL-B sur le 84v sont en texte décalé sans paragraphes marqués. Leurs statuts sont séparés dans le relevé. Cette étape de l’audit conserve encore la lecture des mots de la PR.
