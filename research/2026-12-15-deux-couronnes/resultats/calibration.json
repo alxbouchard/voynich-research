@@ -1,0 +1,79 @@
+{
+  "allow_alignment": true,
+  "inputs": {
+    "align.csv": "82c716f14e8c7d5775c5d941239eb7e6c8000c84925b8af647595f606efcaba9",
+    "blocks.csv": "5ce6968bbd889cea0ad643dc95cdf202a5d16e80c4b7d8ebb1a2e37cb37525e9"
+  },
+  "jitter_sensitive": false,
+  "seed": 157001,
+  "simulations": [
+    {
+      "control": "independent",
+      "detects": 1,
+      "edition": "ZL",
+      "runs": 500
+    },
+    {
+      "control": "along",
+      "detects": 1,
+      "edition": "ZL",
+      "runs": 500
+    },
+    {
+      "control": "sector",
+      "detects": 5,
+      "edition": "ZL",
+      "runs": 500
+    },
+    {
+      "control": "across",
+      "detects": 500,
+      "edition": "ZL",
+      "runs": 500
+    },
+    {
+      "control": "jitter",
+      "detects": 500,
+      "edition": "ZL",
+      "runs": 500
+    },
+    {
+      "control": "independent",
+      "detects": 2,
+      "edition": "IT",
+      "runs": 500
+    },
+    {
+      "control": "along",
+      "detects": 1,
+      "edition": "IT",
+      "runs": 500
+    },
+    {
+      "control": "sector",
+      "detects": 2,
+      "edition": "IT",
+      "runs": 500
+    },
+    {
+      "control": "across",
+      "detects": 500,
+      "edition": "IT",
+      "runs": 500
+    },
+    {
+      "control": "jitter",
+      "detects": 500,
+      "edition": "IT",
+      "runs": 500
+    }
+  ],
+  "tests": {
+    "exact_small_tail": "1/36",
+    "small_string_pairs": 900,
+    "synthetic_known": 2,
+    "synthetic_total": 6,
+    "uncertain": "credited",
+    "wrap_and_ties": "verified"
+  }
+}
