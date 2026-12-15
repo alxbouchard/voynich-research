@@ -22,7 +22,7 @@ def apply():
         r=sites[i]
         details.append(dict(**r,word=w,glyph=q['eva'],height=heights[i],y0=q['y0'],y1=q['y1'],
                           side=d.raw[i],dx=d.x[i]-d.end[d.line[i]],expected=decimals(d.expected[i]),
-                          weight=decimals(d.weight[i]),**{k:decimals(y[0,i]) for k,y in outcomes.items()}))
+                          weight=decimals(d.weight[i]),**{k+'_residual':decimals(y[0,i]) for k,y in outcomes.items()}))
     save('observations',details)
     desc=[]
     for s in [-1,0,1]:
