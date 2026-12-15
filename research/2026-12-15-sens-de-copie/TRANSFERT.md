@@ -1,0 +1,10 @@
+# Application fixée après calibration et avant mesure historique
+
+La [calibration](resultats/gates.json) de la copie directe réussit. Celle du programme de Timm échoue, avec 2 détections sur 50. Les 14 diagnostics de direction inverse dans la branche « à distance » avertissent explicitement qu'un écart négatif ne veut pas dire que la plume remonte la page. La procédure évite mécaniquement les vrais voisins. La décision préétablie sur les témoins négatifs portait sur la direction positive uniquement.
+
+On conserve les positions IVTFF, les bifeuillets et chaque champ illisible ou coupure à l'identique. Chaque suite contiguë d'une même main sur la même face est une page pour cette mesure. Fixer ici deux fonds différents avant utilisation.
+
+1. **Condition principale**. Réaffecter au hasard les formes lisibles entre les seuls emplacements lisibles de la même page, séparément pour le premier, le dernier et les autres rangs. Échanger ensuite, avec une probabilité de 10 % à chaque occasion, un mot contre le collage littéral du début d'un groupe et de la fin de son voisin, chacun long de deux à quatre caractères, puis relire la page entière. Les donneurs proviennent du fond avant intervention. La copie peut être invisible si le résultat était déjà présent ou ambigu. La règle porte sur les essais, pas les succès. Le témoin sans collage utilise exactement le même fond. Il faut aussi au plus 3/50 alertes du témoin et les seuils du [protocole](PROTOCOLE.md), séparément pour chaque variété. Le score pour le rang est l'excès net par millier.
+2. **Sensibilité descriptive**. Garder le texte tel quel et ajouter la même intervention. Sert seulement à vérifier la visibilité d'un ajout sur ces pages et non à poser qu'elles étaient exemptes de copie au départ.
+
+Toutes les éditions et variétés sont liées, les résultats complets sont conservés. Graines 133101 à 133150. Ne pas confondre ces essais de résistance avec une réserve indépendante. Aucune recherche d'une autre taille de fenêtre ni d'une meilleure règle en cas d'échec.
