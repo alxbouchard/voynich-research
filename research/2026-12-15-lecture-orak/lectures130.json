@@ -1,0 +1,32 @@
+{
+  "version": "2026-12-15 UTC",
+  "sources": "Two context-separated Codex readers from the same model family. No external expert.",
+  "base_png": "d14890a68f75b6cc85f4eeb7d5eb7a39498b9229de3804da11904fda94caf9ef",
+  "instructions": "Deux images seulement. Prendre les vignettes R et Z de la table comme modèles graphiques. Classer le signe central de chaque case sans les traits voisins. R ou Z, C pour autre ou composé, ? pour un signe indécidable. Aucune langue, classe, cible ni réponse du premier lecteur donnée au second.",
+  "sheet1": "2a133036528069cb9d79f0a781e3a3ed8295433a0b636b0a2803dec8d51d35bc",
+  "reader1": [
+    "ZZRZR",
+    "ZRRRZ",
+    "ZZZRZ",
+    "RRRZR",
+    "ZRRRC",
+    "ZZZRZ",
+    "ZRRRZ",
+    "ZZRRZ",
+    "?RRZZ"
+  ],
+  "notes1": "L’oblique descendante distingue R du crochet de Z. Pieds peu nets en 02, 11, 17 et 23. 25 composé, 41 indécidable.",
+  "sheet2": "b49ca1cea0a372418d5250a42362d06abaf37742c3f8c12a43bbd1310c882821",
+  "reader2": [
+    "ZRZZR",
+    "ZRZRZ",
+    "ZRZZZ",
+    "ZRZRR",
+    "?ZRRR",
+    "ZRRCR",
+    "?RRRZ",
+    "ZZZRZ",
+    "RRZZC"
+  ],
+  "notes2": "Coude anguleux suivi d’un trait oblique pour R, retour de crochet pour Z. Pieds peu nets en 21 et 31. 29 et 45 autres."
+}
