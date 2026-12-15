@@ -1,0 +1,27 @@
+{
+  "consigne": "Classe visuellement des dessins médiévaux dans 10 planches uniquement. Lis par tools.view_image les fichiers 1.jpg à 10.jpg dans le seul dossier indiqué, une planche à la fois. Chaque planche a 4 rangées de 3 images. Ordre gauche à droite puis haut en bas. Évalue uniquement la forme du pied de la plante. Code B si, à la base de la tige ou sur une racine, tu vois au moins un renflement distinct, approximativement rond, ovoïde, en poire ou en navet, plus épais que son attache, évoquant un bulbe ou tubercule. Un simple carrefour de branches épaisses, un ruban uniforme ou une boucle creuse ne suffit pas. Code N si des racines ou une base souterraine sont visibles sans ce renflement. Code A si aucun pied racinaire n'est figuré dans l'extrait visible. Code ? si le dessin ou le critère hésite. Les lettres ou rectangles gris sont sans importance. Ne lis aucune autre ressource, ne cherche pas la page ou le texte, aucun fichier à écrire, aucune sous-délégation. Renvoie une fois, pour chaque planche de 1 à 10, une chaîne de 12 caractères B N A ? (sans espaces) et 1 à 3 précisions géométriques localisées par planche (numéro 1–12) notamment sur les hésitations. Vérifie le nombre des 12 codes. Aucune demande d'autorisation. Réponds par ton résultat final seulement.",
+  "i": [
+    "BNBN?NN?NB?N",
+    "B?BNBNBB?NNN",
+    "NBNNNNBBNBNB",
+    "?BNNNNBBBN?N",
+    "NBBB?NN?B?NN",
+    "?BNNNNNBNBNN",
+    "BNBNBBNNNNNB",
+    "NNNNBNBNB??N",
+    "NN?NN?NNNNN?",
+    "BNBNNNNNBNBN"
+  ],
+  "j": [
+    "NNN?NBNN?NBN",
+    "B?BNBNBNBNNB",
+    "B?NN?NBNNBNN",
+    "NBNNNBN?NNNN",
+    "BBBN?NBBNNNB",
+    "?NNNBBNBBNBN",
+    "N?NBBNNNNN?N",
+    "NNBBNNNBNN?B",
+    "BNNN?NBNBNNB",
+    "??NBN?NNNNBN"
+  ]
+}
