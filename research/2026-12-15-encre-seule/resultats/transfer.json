@@ -1,0 +1,75 @@
+{
+  "distinct": {
+    "chedy": 1,
+    "cheol": 1,
+    "chol": 1,
+    "chor": 2,
+    "daiin": 7,
+    "dam": 1,
+    "dar": 1,
+    "kchy": 1,
+    "lkeedy": 1,
+    "okaiin": 1,
+    "okedy": 1,
+    "otain": 1,
+    "otchor": 1,
+    "qokaiin": 1,
+    "qokal": 1,
+    "qokedy": 1,
+    "shedy": 1
+  },
+  "equal_field_counts": 21,
+  "extra": 354,
+  "extra_confirmed": 20,
+  "outcomes": {
+    "geometry": {
+      "different": 40,
+      "exact": 3,
+      "location": 3,
+      "uncertain_or_short": 24,
+      "unmapped": 109
+    },
+    "local": {
+      "abstain": 1,
+      "different": 47,
+      "location": 3,
+      "uncertain_or_short": 24,
+      "unmapped": 104
+    },
+    "pair": {
+      "different": 37,
+      "exact": 24,
+      "location": 2,
+      "uncertain_or_short": 22,
+      "unmapped": 94
+    }
+  },
+  "pass": true,
+  "positive_hits": [
+    19,
+    2
+  ],
+  "reference_possible": 129,
+  "screen": true,
+  "tests": [
+    {
+      "advantage": 21,
+      "informative": 21,
+      "n": 94,
+      "p": 9.5367431640625e-06,
+      "permutations": 19807040628566084398385987584,
+      "tail": 188894659314785808547840,
+      "unit": "folio"
+    },
+    {
+      "advantage": 21,
+      "informative": 20,
+      "n": 50,
+      "p": 1.71661376953125e-05,
+      "permutations": 1125899906842624,
+      "tail": 19327352832,
+      "unit": "sheet"
+    }
+  ],
+  "to_score": 179
+}
