@@ -4,6 +4,8 @@ Les rapports distinguent les lectures des signes, les ressemblances visuelles et
 
 [Bilan final des études 102 à 154](research/2026-12-15-le-compte-des-lignes/BILAN_FINAL.md) · [Findings in English](research/2026-12-15-le-compte-des-lignes/FINDINGS.md) · [Animation, code et texte](research/2026-12-15-le-compte-des-lignes/film/README.md)
 
+[Études 158 à 160 · Le début du cercle et le sens des groupes](research/2026-12-15-le-debut-du-cercle/RAPPORT.md) · [Deux formes interchangeables](research/2026-12-15-le-debut-du-cercle/voisins.svg) · [Les 41 détails](research/2026-12-15-le-debut-du-cercle/PHOTOS.md) · [Vérifier les calculs](research/2026-12-15-le-debut-du-cercle/verify.py)
+
 [Étude 157 · Les deux couronnes du Lion](research/2026-12-15-deux-couronnes/RAPPORT.md) · [Le livre et l’interprète](research/2026-12-15-deux-couronnes/LIVRE_ET_INTERPRETE.md) · [Conditions de reprise](research/2026-12-15-deux-couronnes/DECISIONS.md)
 
 [Étude 156 · Les formes isolées des légendes](research/2026-12-15-formes-et-legendes/RAPPORT.md) · [Annexe E.3 de Project Voynich, vérification](research/2026-12-15-formes-et-legendes/METHODS.md)
@@ -105,10 +107,13 @@ Les rapports distinguent les lectures des signes, les ressemblances visuelles et
 
 ## Études thématiques
 
-**Note sur les dates.** Les soixante-quatorze études en tête ont été conduites du 12 au 15 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
+**Note sur les dates.** Les soixante-dix-sept études en tête ont été conduites du 12 au 15 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
 
 | Étude | Observation ou état |
 |---|---|
+| [160 · Deux places, quatre voisins](research/2026-12-15-le-debut-du-cercle/RAPPORT.md) | À longueur et bords identiques, la règle de ressemblance choisit correctement 28/51, 27/53 et 33/63 fois. La préférence forte de 75 % échoue. |
+| [159 · Dans quel sens ?](research/2026-12-15-le-debut-du-cercle/RAPPORT.md) | Sur 41 tours, 31 succès communs, deux échecs communs et huit désaccords. Sur chaque anneau un autre ordre obtient exactement les mêmes scores. Les 41 anneaux ne représentent que quatre supports. |
+| [158 · Où commence le cercle ?](research/2026-12-15-le-debut-du-cercle/RAPPORT.md) | Les quatre grandes initiales ne repèrent que 5 des 8 débuts de paragraphe de la main 4. L’étalon exigeait 6 succès. Aucune mesure des initiales suivant les marques circulaires. |
 | [157 · Les deux couronnes](research/2026-12-15-deux-couronnes/RAPPORT.md) | Une paire à une modification près, `okaly` et `otaly`, sur 76 positions intérieures. En accordant toutes les lacunes, au plus 16 cas dans les deux éditions. Si tout désaccord suspend le jugement, le plafond monte à 44. |
 | [156 · Les formes isolées](research/2026-12-15-formes-et-legendes/RAPPORT.md) | Les 1 328 lignes du catalogue se retrouvent. À panneau et longueur identiques, le score par paire est de 55,42 % dans ZL et 57,96 % dans IT en comptant les égalités pour moitié. Aucun mot identifié. |
 | [155 · L’ordre des lignes](research/2026-12-15-fins-de-ligne/RAPPORT.md) | Les finales communes signalées par la PR 7 se retrouvent. En choisissant l’ordre de deux lignes intérieures, on compte 52 réussites pour 46 erreurs dans ZL, 59 pour 51 dans IT et plus de 70 % d’abstentions. |

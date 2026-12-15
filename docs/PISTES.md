@@ -2,7 +2,7 @@
 
 ## État au 15 décembre 2026
 
-Les 51 phases et 157 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 160 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
 
 ## Condition de reprise
 
@@ -14,9 +14,13 @@ Avant chaque nouvelle expérience, consigner [les trois questions de décision](
 
 Si la troisième réponse est négative ou indéfendable, ne pas lancer l’expérience. Nommer l’information manquante. Séparer une vérification de reproductibilité d’une nouvelle preuve sur le manuscrit.
 
-**Après les études 156 et 157.** La [distinction entre légendes et paragraphes](../research/2026-12-15-formes-et-legendes/RAPPORT.md) survit à un contrôle de longueur et de panneau. La [copie entre couronnes](../research/2026-12-15-deux-couronnes/RAPPORT.md) ne fournit aucune lecture. Pour passer du [lecteur unique dans la correspondance](../research/2026-12-15-deux-couronnes/LIVRE_ET_INTERPRETE.md) à une intention d’origine, il manque un témoignage contemporain rattaché à ce volume. Les données connues ne justifient pas une expérience sur cette intention. L’arrêt du déchiffrement reste en vigueur.
+**Après les études 158 à 160.** La [préférence d’ordre sur les anneaux](../research/2026-12-15-le-debut-du-cercle/RAPPORT.md) se retrouve aussi dans des suites fabriquées sans message. À bords fixés, chaque tour admet plusieurs ordres à égalité pour le score de direction. Un [échange sur f70v1.12](../research/2026-12-15-le-debut-du-cercle/voisins.svg) conserve même les quatre distances aux voisins. La préférence locale de 75 % ne tient pas. L’étude des initiales s’arrête au contrôle de la main 4. L’arrêt du déchiffrement demeure en vigueur.
+
+Une règle nouvelle devrait départager des lectures concurrentes sur une information indépendante et refuser des leurres construits avec les mêmes raccords. Une seconde copie, une glose rattachée sans ambiguïté ou une méthode historiquement documentée pourraient fournir une prédiction externe. Modifier les poids des quatre distances de f70v1.12 ne peut pas rompre leur égalité.
 
 ## Décisions antérieures
+
+**Après les études 156 et 157.** La [distinction entre légendes et paragraphes](../research/2026-12-15-formes-et-legendes/RAPPORT.md) survit à un contrôle de longueur et de panneau. La [copie entre couronnes](../research/2026-12-15-deux-couronnes/RAPPORT.md) ne fournit aucune lecture. Pour passer du [lecteur unique dans la correspondance](../research/2026-12-15-deux-couronnes/LIVRE_ET_INTERPRETE.md) à une intention d’origine, il manque un témoignage contemporain rattaché à ce volume. Les données connues ne justifient pas une expérience sur cette intention. L’arrêt du déchiffrement reste en vigueur.
 
 **Après l’étude 155.** La [comparaison des finales](../research/2026-12-15-fins-de-ligne/RAPPORT.md) ne permet pas de retrouver une ligne perdue. Les contrôles détectent les fortes préférences simulées. Un effet plus faible reste possible. Arrêt sur cette piste sans changer la longueur des finales.
 

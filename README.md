@@ -1,8 +1,10 @@
 # Voynich : carnet de recherche et expériences
 
-**Mise à jour du 15 décembre 2026.** 51 phases et 157 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
+**Mise à jour du 15 décembre 2026.** 51 phases et 160 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
 
-**Aucun passage déchiffré.** [Les lignes que Baresch dit avoir jointes en 1639](research/2026-12-15-prague-rome/RAPPORT.md) · [Que voulait-on cacher ? Deux lectures du latin](research/2026-12-15-prague-rome/LECTURE_353V.md) · [Archive audit in English](research/2026-12-15-prague-rome/METHODS.md)
+**Aucun passage déchiffré.** Sur 31 des 41 anneaux, les raccords appris dans les paragraphes favorisent l’ordre transcrit face à l’ordre inverse dans les trois préparations. Le même test réussit aussi sur des suites fabriquées sans message. [Études 158 à 160](research/2026-12-15-le-debut-du-cercle/RAPPORT.md) · [Les 41 détails de Yale](research/2026-12-15-le-debut-du-cercle/PHOTOS.md) · [Methods and checks](research/2026-12-15-le-debut-du-cercle/METHODS.md) · [English film source](research/2026-12-15-le-debut-du-cercle/film/README.md)
+
+[Les lignes que Baresch dit avoir jointes en 1639](research/2026-12-15-prague-rome/RAPPORT.md) · [Que voulait-on cacher ? Deux lectures du latin](research/2026-12-15-prague-rome/LECTURE_353V.md) · [Archive audit in English](research/2026-12-15-prague-rome/METHODS.md)
 
 [Le livre et l’homme qui, disait-on, pouvait seul le lire](research/2026-12-15-deux-couronnes/LIVRE_ET_INTERPRETE.md) · [Phrase de la lettre de Marci, à Yale](https://collections.library.yale.edu/iiif/2/1170955/893,1526,2100,236/1680,/0/default.jpg) · [Les trois questions avant de reprendre](research/2026-12-15-deux-couronnes/DECISIONS.md)
 
@@ -96,7 +98,7 @@ Sur les premières lignes de paragraphe, l’écriture varie avec [l’espace qu
 
 **Documentation sur Google Drive : [ouvrir le dossier partagé](https://drive.google.com/drive/folders/1bHdug2Ng5kM1uNuCQiDq9LqFK9kDE2hm?usp=sharing).** Ce dossier a été fourni par Alex pour centraliser la documentation de recherche. Ses autorisations de partage sont gérées dans Google Drive.
 
-Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les soixante-quatorze études du 12 au 15 décembre de celle de Codex. Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
+Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les soixante-dix-sept études du 12 au 15 décembre de celle de Codex. Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
 
 ## Commencer
 
@@ -107,7 +109,7 @@ Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, 
 - [Journal et corrections](docs/JOURNAL.md) : évolution des hypothèses et traçabilité de cette migration.
 - [Veille de décembre 2026](docs/VEILLE_2026-12.md) : travaux récents des autres équipes, non reproduits ici.
 - [Pistes ouvertes](docs/PISTES.md) : tests possibles et critères de réussite.
-- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 157 études qui prolongent les phases numérotées.
+- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 160 études qui prolongent les phases numérotées.
 
 ## Ce que nous avons établi
 
