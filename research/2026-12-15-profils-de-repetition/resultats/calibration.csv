@@ -1,0 +1,11 @@
+task,method,n,eligible,correct,pct_all,pct_eligible,heb_rank,heb_unique,heb_top,other_top_heb
+dev,pattern,380,380,319,83.94737,83.94737,2,0,arb,0
+dev,length,380,380,267,70.26316,70.26316,4,0,aii,1
+dev,within,380,380,62,16.31579,16.31579,7,0,hea,0
+dev,equal,380,302,100,26.31579,33.11258,4,0,eml,0
+dev,unigram,380,380,242,63.68421,63.68421,1,1,heb,0
+test,pattern,380,380,342,90.0,90.0,1,1,heb,0
+test,length,380,380,278,73.15789,73.15789,2,0,arb,0
+test,within,380,380,84,22.10526,22.10526,7,0,kri,2
+test,equal,380,307,124,32.63158,40.39088,2,0,xho,0
+test,unigram,380,380,264,69.47368,69.47368,2,0,ven,0
