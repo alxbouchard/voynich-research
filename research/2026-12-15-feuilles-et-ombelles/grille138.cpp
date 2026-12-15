@@ -49,10 +49,23 @@ struct Raster {
                 memset(at(x+4*(j%3)+u,y+4*(j/3)+t),25,3);
     }
 
-    void tile(const string &src, int n, bool top) {
+    void tile(const string &src, int n, bool top, bool yale) {
         Raster im(1,1);
-        im.read(src);
-        int l=top?0:int(.39*im.h), r=top?int(.39*im.h):int(.83*im.h);
+        if (yale) {
+            ifstream f(src);
+            string name; if(!getline(f,name))abort();
+            im.read(name);
+            int a,b,c,d;
+            while (f>>a>>b>>c>>d) {
+                for(int j=max(0,b-4);j<min(im.h,d+4);j++)
+                    for(int i=max(0,a-4);i<min(im.w,c+4);i++)
+                        memset(im.at(i,j),213,3);
+            }
+            if(!f.eof())abort();
+        } else im.read(src);
+        int y=yale?int(.05*im.h):0;
+        int h=im.h-2*y;
+        int l=y+(top?0:int(.39*h)), r=y+(top?int(.39*h):int(.83*h));
         int x0=n%3*508+3, y0=n/3*341+4;
         double f=max(im.w/496.,(r-l)/303.);
         int w1=int(im.w/f),h1=int((r-l)/f);
@@ -98,14 +111,15 @@ struct Raster {
     }
 };
 int main(int argc,char**argv) {
-    if(argc!=3 || (string(argv[2])!="top" && string(argv[2])!="middle")) return 2;
+    bool yale=argc==4 && string(argv[3])=="yale";
+    if((argc!=3 && !yale) || (string(argv[2])!="top" && string(argv[2])!="middle")) return 2;
     string line;
     int i=0;
     while(getline(cin,line)) {
         Raster s(1524,1364);
         for(int j=0;j<12;j++){
             if(j>0 && !getline(cin,line))return 3;
-            s.tile(line,j,string(argv[2])=="top");
+            s.tile(line,j,string(argv[2])=="top",yale);
         }
         s.write(string(argv[1])+"/"+to_string(++i)+".jpg");
     }
