@@ -47,3 +47,5 @@ L’[étude 125](research/2026-12-15-profils-de-repetition/METHODS.md) attribue 
 L’[étude 126](research/2026-12-15-la-lettre-double/METHODS.md) réutilise les données de l’étude 125 et consigne la provenance et les licences déclarées des [neuf éditions supplémentaires](research/2026-12-15-la-lettre-double/resultats/sources.csv). Les résultats contiennent des mesures et des repères. Les éditions complètes et les scans restent auprès de leurs détenteurs.
 
 L’[étude 127](research/2026-12-15-ordre-des-mots/METHODS.md) est un calcul distinct à partir des éditions de référence de l’étude 126 et des [sources de contrôle](research/2026-12-15-ordre-des-mots/editions.csv) supplémentaires. Les exemples expérimentaux ne confèrent aucun droit sur ces éditions. Les fichiers de travail contenant le texte des ouvrages restent externes au dépôt.
+
+L’[étude 128](research/2026-12-15-signes-au-choix/METHODS.md) reprend les transcriptions et sources des études 124 à 127. Le détail de la première ligne de f108v est servi directement par la Beinecke Library, Yale University, MS 408, vue 1006265. Les calculs de compatibilité des variantes ont été écrits pour ce dépôt.

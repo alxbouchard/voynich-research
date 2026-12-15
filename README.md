@@ -1,8 +1,10 @@
 # Voynich : carnet de recherche et expériences
 
-**Mise à jour du 15 décembre 2026.** 51 phases et 127 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
+**Mise à jour du 15 décembre 2026.** 51 phases et 128 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
 
-**Aucun passage déchiffré.** [235 correspondances retrouvées sur 238 dans sept livres hébreux](research/2026-12-15-ordre-des-mots/RAPPORT.md) · [Les trois prévisions manquées sur le Voynich](research/2026-12-15-ordre-des-mots/resultats/manuscript.csv)
+**Aucun passage déchiffré.** [Deux signes pour une lettre ?](research/2026-12-15-signes-au-choix/RAPPORT.md) · [Pourquoi les 34 signes demanderaient 26 valeurs dans ce modèle](research/2026-12-15-signes-au-choix/resultats/witnesses.csv)
+
+[235 correspondances retrouvées sur 238 dans sept livres hébreux](research/2026-12-15-ordre-des-mots/RAPPORT.md) · [Les trois prévisions manquées sur le Voynich](research/2026-12-15-ordre-des-mots/resultats/manuscript.csv)
 
 [La même lettre dans 3 095 groupes](research/2026-12-15-la-lettre-double/RAPPORT.md) · [Localiser chaque répétition](research/2026-12-15-la-lettre-double/resultats/positions.csv) · [Ce que change la lecture des courbes](research/2026-12-15-la-lettre-double/resultats/attribution.csv)
 
@@ -28,7 +30,7 @@
 
 **Documentation sur Google Drive : [ouvrir le dossier partagé](https://drive.google.com/drive/folders/1bHdug2Ng5kM1uNuCQiDq9LqFK9kDE2hm?usp=sharing).** Ce dossier a été fourni par Alex pour centraliser la documentation de recherche. Ses autorisations de partage sont gérées dans Google Drive.
 
-Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les quarante-quatre études du 12 au 15 décembre de celle de Codex. Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
+Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les quarante-cinq études du 12 au 15 décembre de celle de Codex. Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
 
 ## Commencer
 
@@ -39,7 +41,7 @@ Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, 
 - [Journal et corrections](docs/JOURNAL.md) : évolution des hypothèses et traçabilité de cette migration.
 - [Veille de décembre 2026](docs/VEILLE_2026-12.md) : travaux récents des autres équipes, non reproduits ici.
 - [Pistes ouvertes](docs/PISTES.md) : tests possibles et critères de réussite.
-- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 127 études qui prolongent les phases numérotées.
+- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 128 études qui prolongent les phases numérotées.
 
 ## Ce que nous avons établi
 

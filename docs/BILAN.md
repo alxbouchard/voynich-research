@@ -2,6 +2,8 @@
 
 **Aucune traduction validée.** Ce tableau résume les rapports archivés. Il ne constitue pas une nouvelle réplication des expériences.
 
+**15 décembre 2026 · [Étude 128](../research/2026-12-15-signes-au-choix/RAPPORT.md).** Sur Reddy B, la table de 22 valeurs à une ou deux graphies équiprobables demanderait au moins 26 valeurs. Les fréquences seules en imposent 20. Le test garde les frontières des mots et permet de déplacer les signes déjà définis dans chaque mot. La lecture en caractères EVA bruts change la conclusion.
+
 **15 décembre 2026 · [Étude 127](../research/2026-12-15-ordre-des-mots/RAPPORT.md).** 235 correspondances sur 238 retrouvées à partir des comptes sans ordre sur sept ouvrages hébreux chiffrés pour le test. Aucun des 55 contrôles négatifs ne passe. La clé Voynich rate les trois prévisions de la suite.
 
 **15 décembre 2026 · [Étude 126](../research/2026-12-15-la-lettre-double/RAPPORT.md).** Pour une lettre par signe de Reddy avec valeur fixe et ordre interne libre, une même lettre devrait se répéter dans 17,59 % des mots. Les contrôles de transfert ne permettent aucune exclusion de l’hébreu.
@@ -84,7 +86,7 @@ Le [bilan des deux premières études des 12 et 13 décembre](../research/2026-1
 | 50 | Moteur phonétique de Luo retrouvé et exécuté. | `ExtractModelV2` tourne sur CPU ; trois apprentissages courts sur mots artificiels. | Capacité d'exécution, pas reproduction de l'expérience publiée. |
 | 51 | Calibration du moteur de Luo sur langues connues. | Deux des cinq essais atteignent 3 000 étapes après relance à budget accru. | Critère à cinq essais indéterminé ; le Voynich n'entre pas dans l'essai. |
 
-Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 127 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
+Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 128 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
 
 Les pourcentages de contrôles ne décrivent jamais le pourcentage de Voynich décodé.
 

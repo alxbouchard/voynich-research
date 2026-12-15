@@ -2,7 +2,9 @@
 
 ## État au 15 décembre 2026
 
-Les 51 phases et 127 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 128 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 128.** [Les choix indépendants de graphies](../research/2026-12-15-signes-au-choix/RAPPORT.md) limitent fortement les signes secondaires dans les lectures étudiées. Un choix dicté par la valeur voisine, la position ou une convention d’abréviation échappe à cette preuve. Le regroupement des traits doit être justifié indépendamment.
 
 **Après l’étude 127.** [La clé proposée sur 20 faces](../research/2026-12-15-ordre-des-mots/RAPPORT.md) échoue aux trois prévisions sur les 23 suivantes. Les systèmes étalonnés choisissent indépendamment entre deux signes de même valeur. Cette hypothèse impose des contraintes vérifiables même sans connaître la langue.
 

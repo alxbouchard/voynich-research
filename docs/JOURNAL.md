@@ -111,3 +111,7 @@ Le programme de 2016 a été exécuté d’abord avec SeedLing puis avec une arc
 ## 15 décembre 2026 UTC · Étude 127
 
 [Épreuve de lecture](../research/2026-12-15-ordre-des-mots/RAPPORT.md) sur sept livres après deux pilotes. Le solveur retrouve les lettres de 23 147 occurrences inédites sur 23 571, avant remise en ordre interne. Sur le Voynich il ne valide aucune clé. La [seconde vérification](../research/2026-12-15-ordre-des-mots/audit127.py) contrôle le vrai mélange sur les sept clés et recalcule le décompte des paires.
+
+## 15 décembre 2026 UTC · Étude 128
+
+[Contraintes sur toutes les tables de variantes](../research/2026-12-15-signes-au-choix/RAPPORT.md). Aucune fausse séparation sur 430 paires présentes dans les 36 tables conformes. Pour les mots triés après le choix, l’usage indu des positions aurait écarté 127 des 143 paires. Le [second décompte](../research/2026-12-15-signes-au-choix/audit128.py) vérifie aussi les certificats des graphes.

@@ -119,3 +119,7 @@ Les fichiers source volumineux restent dans les dossiers et archives de ressourc
 ## Étude 127 du 15 décembre 2026
 
 [Dix éditions de Sefaria](../research/2026-12-15-ordre-des-mots/editions.csv) dont neuf retenues, [quatorze références filtrées](../research/2026-12-15-ordre-des-mots/resultats/reference.csv), [transcription de Reddy et Knight](../research/2026-12-15-lettres-repetees/resultats/author_sources.csv). La [méthode](../research/2026-12-15-ordre-des-mots/METHODS.md) précise les différences avec la recherche de clé de 2016.
+
+## Étude 128 du 15 décembre 2026
+
+[Exemple de f108v à Yale](https://collections.library.yale.edu/iiif/2/1006265/535,123,1966,326/full/0/default.jpg), [quatre fichiers Reddy et Knight](../research/2026-12-15-lettres-repetees/resultats/author_sources.csv), IT et ZL. [Les dix lectures et les témoins chiffrés](../research/2026-12-15-signes-au-choix/METHODS.md) détaillent les recouvrements et la provenance des textes.
