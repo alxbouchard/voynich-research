@@ -2,6 +2,8 @@
 
 **Aucune traduction validée.** Ce tableau résume les rapports archivés. Il ne constitue pas une nouvelle réplication des expériences.
 
+**15 décembre 2026 · [Étude 155](../research/2026-12-15-fins-de-ligne/RAPPORT.md).** La mesure [Suf2 de la PR 7](https://github.com/alxbouchard/voynich-research/pull/7) se reproduit. L’excès marginal persiste après correction des limites de paragraphe. Quand on déplace des lignes entières à l’intérieur de chacun, 40,1 % des ordres simulés en ZL et 32,4 % en IT atteignent ou dépassent le score réel. Aucune règle fiable de placement.
+
 **15 décembre 2026 · [Étude 154](../research/2026-12-15-le-compte-des-lignes/RAPPORT.md).** Sur le 76r, deux découpages sur 1 512 minimisent l’écart entre les totaux des blocs de même taille en EVA. La régularité dépend de l’édition. Une règle forte de comptage par trois lignes échoue ailleurs. Le [bilan des études 102 à 154](../research/2026-12-15-le-compte-des-lignes/BILAN_FINAL.md) explique l’arrêt de la recherche. Les mesures des formes à l’[étude 146](../research/2026-12-15-blanc-au-dessus/RAPPORT.md) renseignent sur le geste du scribe. Aucun passage n’est déchiffré.
 
 **15 décembre 2026 · [Étude 153](../research/2026-12-15-dix-figures/RAPPORT.md).** Les [dix inscriptions doubles](../research/2026-12-15-dix-figures/RAPPORT.md) du bassin et les dix blocs du texte en face ne forment pas un index par reprise systématique. Les plafonds pour une table commune sont de huit sur dix sans espaces et cinq sur dix pour le développement en un mot. Lecture et fonction des légendes inconnues.
@@ -138,7 +140,7 @@ Le [bilan des deux premières études des 12 et 13 décembre](../research/2026-1
 | 50 | Moteur phonétique de Luo retrouvé et exécuté. | `ExtractModelV2` tourne sur CPU ; trois apprentissages courts sur mots artificiels. | Capacité d'exécution, pas reproduction de l'expérience publiée. |
 | 51 | Calibration du moteur de Luo sur langues connues. | Deux des cinq essais atteignent 3 000 étapes après relance à budget accru. | Critère à cinq essais indéterminé ; le Voynich n'entre pas dans l'essai. |
 
-Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 154 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
+Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 155 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
 
 Les pourcentages de contrôles ne décrivent jamais le pourcentage de Voynich décodé.
 

@@ -2,7 +2,9 @@
 
 ## État au 15 décembre 2026
 
-Les 51 phases et 154 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 155 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 155.** La [comparaison des finales](../research/2026-12-15-fins-de-ligne/RAPPORT.md) ne permet pas de retrouver une ligne perdue. Les contrôles détectent les fortes préférences simulées. Un effet plus faible reste possible. Arrêt sur cette piste sans changer la longueur des finales.
 
 **Après l’étude 154.** **Arrêt du déchiffrement sur les preuves actuelles.** Le [compte des lignes](../research/2026-12-15-le-compte-des-lignes/RAPPORT.md) ne fournit pas de clé. Le [bilan final](../research/2026-12-15-le-compte-des-lignes/BILAN_FINAL.md) précise ce qui justifierait de reprendre, par exemple une glose à l’alignement démontré ou un témoin qui prédit des éléments masqués sans changer les règles après chaque essai.
 

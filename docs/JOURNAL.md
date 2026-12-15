@@ -219,3 +219,7 @@ La [prédiction](../research/2026-12-15-dix-figures/resultats/predictions.csv) �
 ## 15 décembre 2026 UTC · Étude 154
 
 Le [motif remarqué sur 76r](../research/2026-12-15-le-compte-des-lignes/RAPPORT.md) est local. Seize dispositions sur 1 512 font au moins aussi bien après prise en compte des 36 mesures. Le [bilan final](../research/2026-12-15-le-compte-des-lignes/BILAN_FINAL.md) distingue les contrôles positifs, les échecs et les mesures du geste. Le [film en anglais](../research/2026-12-15-le-compte-des-lignes/film/Transcript.en.md) illustre les comparaisons ajoutées après l’étude principale des espaces.
+
+## 15 décembre 2026 UTC · Étude 155
+
+[Test de placement](../research/2026-12-15-fins-de-ligne/PROTOCOLE.md) proposé à partir du diagnostic de marceloadryao, qui signe stolenangel. [Contrôles](../research/2026-12-15-fins-de-ligne/resultats/calibration.csv) avant mesure. Le [décompte initial](../research/2026-12-15-fins-de-ligne/resultats/replication.csv) est retrouvé. Une seconde implémentation vérifie 3 577 lignes des deux transcriptions et les décisions. [Bilan](../research/2026-12-15-fins-de-ligne/RAPPORT.md).

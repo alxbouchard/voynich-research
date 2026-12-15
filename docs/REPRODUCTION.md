@@ -250,3 +250,7 @@ Depuis la racine, `python3 -B research/2026-12-15-dix-figures/verify153.py` vér
 ## Étude 154 du 15 décembre 2026
 
 Depuis la racine, `python3 -B research/2026-12-15-le-compte-des-lignes/verify154.py` vérifie les [résultats](../research/2026-12-15-le-compte-des-lignes/RESULTATS.csv). [Reproduction](../research/2026-12-15-le-compte-des-lignes/METHODS.md). Les 23 sorties ont été reproduites dans une extraction distincte. [Sources et construction de l’animation de l’étude 146](../research/2026-12-15-le-compte-des-lignes/film/README.md).
+
+## Étude 155 du 15 décembre 2026
+
+Depuis la racine, `python3 -B research/2026-12-15-fins-de-ligne/verify155.py` vérifie les [résultats](../research/2026-12-15-fins-de-ligne/RESULTATS.csv). [Reproduction](../research/2026-12-15-fins-de-ligne/METHODS.md). Quatorze fichiers régénérés à l’identique dans une extraction distincte. [Audit des décisions](../research/2026-12-15-fins-de-ligne/audit155.py) en Python standard.

@@ -227,3 +227,7 @@ Les poids reportés dans le [tableau](../research/2026-12-15-poudres-et-mesures/
 ## Étude 154 du 15 décembre 2026
 
 [Éditions, clichés, repérage spatial et figure XX de Raban Maur](../research/2026-12-15-le-compte-des-lignes/METHODS.md) · [Reg. lat. 124, f. 27v](https://digi.vatlib.it/view/MSS_Reg.lat.124/0062) · [Folio 28r](https://digi.vatlib.it/view/MSS_Reg.lat.124/0063) · [Sources de l’animation](../research/2026-12-15-le-compte-des-lignes/film/README.md).
+
+## Étude 155 du 15 décembre 2026
+
+[PR 7, marceloadryao](https://github.com/alxbouchard/voynich-research/pull/7) · [Version lue](https://github.com/marceloadryao/voynich-research/tree/5b9e144456b4824b73abcdbbaae1c030723c4e9e/research/2026-12-14-distributional-grammar-audit) · [Données et méthode](../research/2026-12-15-fins-de-ligne/METHODS.md).
