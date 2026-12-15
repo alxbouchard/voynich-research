@@ -56,6 +56,8 @@ Les rapports sont conservés intégralement. Les extractions texte facilitent la
 | 50 | — | [RAPPORT.md](../voynich_phase50/RAPPORT.md) | [Dossier](../voynich_phase50/) · [Reproduction](../voynich_phase50/REPRODUCTION.md) |
 | 51 | — | [RAPPORT.md](../voynich_phase51/RAPPORT.md) | [Dossier](../voynich_phase51/) · [Protocole](../voynich_phase51/PROTOCOL.json) · [Reproduction](../voynich_phase51/REPRODUCTION.md) |
 
+**Code des phases 18 à 22** (dossiers `src/` du 30 octobre 2026) · [18](https://github.com/alxbouchard/voynich-research/tree/7542c393ad441383c0d9957a1eee999682ba1f03/voynich_phase18/src) · [19](https://github.com/alxbouchard/voynich-research/tree/7542c393ad441383c0d9957a1eee999682ba1f03/voynich_phase19/src) · [20](https://github.com/alxbouchard/voynich-research/tree/7542c393ad441383c0d9957a1eee999682ba1f03/voynich_phase20/src) · [21](https://github.com/alxbouchard/voynich-research/tree/7542c393ad441383c0d9957a1eee999682ba1f03/voynich_phase21/src) · [22](https://github.com/alxbouchard/voynich-research/tree/7542c393ad441383c0d9957a1eee999682ba1f03/voynich_phase22/src)
+
 Les phases 18 à 51 n'ont pas de PDF. Le [projet de protocole initial de la phase 18](../voynich_phase18/PROTOCOL_DRAFT.md) est conservé ; la phase a ensuite été exécutée. Campagne longue de la phase 51 : [bilan](../voynich_phase51_longbudget/fin_deux_essais/RAPPORT.md).
 
 Les fichiers `source_archive_phase` de l’inventaire indiquent la provenance exacte de chaque pièce. Les fichiers gzip sont restaurés avec `python3 tools/hydrate.py`.
