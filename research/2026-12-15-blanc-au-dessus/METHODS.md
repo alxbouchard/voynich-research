@@ -1,0 +1,51 @@
+# Study 146 · Do tall signs respond to clearance above the line?
+
+[French report](RAPPORT.md) · [Predictions before comparison](PROTOCOLE.md) · [Follow-up after the result](APRES.md) · [Image references](PHOTOS.md)
+
+## Inputs and provenance
+
+- [Beinecke Rare Book and Manuscript Library, Yale University, MS 408](https://collections.library.yale.edu/catalog/2002046). [JPEG URLs and digests](resultats/pages.csv) derive from the [pre-existing index](../2026-12-15-encre-seule/inventory.csv). Use native pixel coordinates, with endpoints excluded, without resizing the originals. The source index’s `subset` is a field inherited from another study and played no role in the selection.
+- **Ryan Allen, Voynich glyph map, [ryanallen.com/voynich](https://ryanallen.com/voynich/glyph-map.html)**, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), snapshot marked 22 November 2026, [project credits, transformations and volunteer tracers](../2026-12-12-unites-de-lecture/references/allen-2026-11-22/README.md). [Archive](https://ryanallen.com/voynich/glyph-map/glyph-map.zip) SHA-256 `d0b9bf0b7b12f2a62848a83b0c0127555a6d0f0e4b20728249f2d51c1908b02e`. This upstream link changes over time. A digest mismatch requires the archived revision. The derived tables here filter, combine and re-express positions, dimensions and readings. There are 933 automatically placed targets, 10 traced and 6 answered. Of 186 upper-line end words 185 are automatic. A placement label describes provenance only.
+- Zandbergen–Landini [ZL3b](../../voynich_20261028/data/ZL3b-n.txt), Takahashi [IT2a](../../voynich_20261028/data/IT2a-n.txt) and the pinned [strict P0 parser](../2026-12-12-initiales-masquees/src/corpus.py). See [IVTFF transcription background](https://www.voynich.nu/transcr.html). No IPA or plaintext value is assigned to an EVA symbol.
+- [Davis, *Voynich Paleography*, section 5.1](https://ceur-ws.org/Vol-3313/keynote2.pdf#page=7), [Nick Pelling and Ger Hungerink](https://ciphermysteries.com/2020/08/29/the-mystery-of-the-single-leg-gallows). The first-line effect has a history and the spatial interpretation has been suggested before. This study examines an association with the **moving endpoint within** first lines of interior paragraphs. The underlying manuscript is familiar. The statistical plan is prospective for this particular comparison. It does not convert the book into an untouched test set.
+
+## Reproduction
+
+Python 3.14.6, NumPy 2.4.6, Pillow 12.2.0 and OpenCV 4.13.0 on the reference host. Use Python with assertions enabled. Put the 21 JPEGs named `OID.jpg` and the original archive named `allen-glyph-map.zip` in the directory given by `YALE`. `PICTURES` should point to a new scratch directory outside this repository. No source photographs are redistributed here. From this study directory in a full checkout,
+
+```sh
+set -e
+export VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+python3 -B sites146.py
+python3 -B panels146.py "$PICTURES"
+python3 -B context146.py "$PICTURES"
+python3 -B anchors146.py "$PICTURES"
+python3 -B gate146.py
+python3 -B calibrate146.py
+python3 -B apply146.py
+python3 -B crops146.py "$PICTURES"
+python3 -B sensitivity146.py
+python3 -B ink146.py
+python3 -B scan146.py "$PICTURES"
+python3 -B compare146.py
+python3 -B figure146.py
+python3 -B verify146.py
+```
+
+The [registry](RESULTATS.csv) covers 27 output files. They matched byte for byte in a separate checkout of the study using the same pinned source inputs and libraries. [verify146.py](verify146.py) runs offline using only the standard library. It checks the output files only. The original inspection is recorded in [controls.csv](controls.csv) and is not regenerated. Inspecting the crops is a separate task. JPEG decoding, floating point math and random number implementations can affect exact replay in a different software environment.
+
+## Order of operations
+
+1. [Plan, 10cf5c1](https://github.com/alxbouchard/voynich-research/commit/10cf5c1). Files [sites146.py](sites146.py) and [panels146.py](panels146.py) freeze eligible pairs, geometry, candidate locations and the image check at [897b2ea](https://github.com/alxbouchard/voynich-research/commit/897b2ea). Require a consecutive upper line closed in ZL, a new paragraph, matching hand and section, good placement of starts and last word, and at least four retained pairs on the face. Strict words are compared to Allen strings with points of separation inside a word removed (spaces and plus signs). Nine candidates failed the word check. A height greater than zero is required, with no upper outlier exclusion. Missing outcomes on an otherwise accepted pair do not change the endpoint pool.
+2. A known balanced sample with different line pairs was chosen by hashes. The 32 sites were inspected at local scale, on [complete lines](context146.py) and with [left reference points](anchors146.py). The highlighted target may be recognised. No upper right endpoint marker was drawn. Three preliminary impressions changed when following the slope. Control labels were committed at [9ea8860](https://github.com/alxbouchard/voynich-research/commit/9ea8860). [gate146.py](gate146.py) requires at least 29 joint successes and at least 14 in each condition. This is an internal consistency check. Correct side placement cannot validate a height or every transcription.
+3. [calibrate146.py](calibrate146.py) was fixed at [3b0dfaf](https://github.com/alxbouchard/voynich-research/commit/3b0dfaf). Let S equal −1 below the written span, 0 under the 120-pixel uncertainty band excluding its endpoints, and +1 to the right. W is S minus the expected S under uniform reassignment of the upper endpoints on that page. All endpoints are assigned without replacement within each page, collectively by line. The sum of W times the line-centered binary `p f` indicator is the primary statistic. The secondary residual is log height centered by sign and face, then centered by line. Both use all sites. A constant outcome within a line contributes zero after centering. A uniform exposure in the observed line can still differ from the position-dependent permutation expectation. Recomputing the expected value at each assignment would yield the same expectation. Conditional exchangeability of upper endpoints is essential. Fixed positions account for broad horizontal gradients but leave possible paragraph-specific gradients, local changes and transcription errors.
+4. The exact toy enumerates 12 assignments across two pages including boundary values. The control seed is 14602026. Each condition reuses the same latent draws and 1,999 random redistributions (seed 146001). The synthetic binary odds use logit −1.5 plus page and line normal offsets (standard deviations .35 and .45), plus 0.5 times page-centered x in 800-pixel units. The injected term is S log(4)/2, 0 or its opposite. Synthetic heights use separately drawn `k t p f` with probabilities .46, .30, .20, .04, a log height centered at 4.1 with offsets 0, .04, .15, .13, page and line standard deviations .06 and .10, a slope .05 and noise .24. The treatment is S log(1.20)/2, 0 or its opposite. These are separate response models. The control decisions were saved at [7724a9e](https://github.com/alxbouchard/voynich-research/commit/7724a9e). They test those specified alternatives only.
+5. [apply146.py](apply146.py) used 19,999 fresh shuffles (seed 146002), a numerical tolerance of 1e−9 at ties, add-one probabilities and the two prespecified stability conditions. The first run stopped on duplicate export column names before any comparison. The [fix](https://github.com/alxbouchard/voynich-research/commit/b73000f) labels the residuals explicitly. [Results d960d54](https://github.com/alxbouchard/voynich-research/commit/d960d54) predate all following checks.
+
+## Sensitivity checks on the same images
+
+The [post-result plan](APRES.md) was committed at [2d01b71](https://github.com/alxbouchard/voynich-research/commit/2d01b71). [crops146.py](crops146.py) retains every tall case above 109 pixels. [sensitivity146.py](sensitivity146.py) reports shifts by one accepted pair on a page, with and without edges. Dropping tall cases and restricting the starting line to full agreement of both strict parsers are separate analyses. The pool of possible upper endpoints is fixed throughout. Missing or ambiguous tokens do not qualify for strict agreement. The preceding line itself need not be identical between editions.
+
+[ink146.py](ink146.py) adapts [the low-body baseline estimator](../2026-12-14-gestes-du-scribe/anchors.py) and two-axis detector of [study 89](../2026-12-14-gestes-du-scribe/frame.py). Only the horizontal center of the target and locations of nearby low letters are supplied by the map. An upper joint is sought directly on a remapped grayscale patch, in local units of 1/24 of median small-letter height. Slopes come from paired low-letter positions. The image detector looks for two long strokes and a dark connection over a lighter interior. A stable detector can lock onto the wrong feature. Resampling checks scale response and sharing the same coordinates leaves horizontal placement as a common dependency. The 400 artificial cases impose the true geometry with unambiguous parallel strokes. These overstate ease of recovery on parchment. [scan146.py](scan146.py) samples all 750 simple k and t locations, with horizontal and vertical rescaling and a fixed 40-image contact sheet. No registration or detection parameter was refitted after seeing those comparisons. All 40 markers were inspected for gross errors. Baseline variation remains visible, especially in examples 12 and 15.
+
+[compare146.py](compare146.py) compares paired within-line medians on the original, unscaled patches. The numerator is the clearance-side median. For the relative measure each site is divided by the local small-letter body before taking medians. A line can supply one k and one t comparison. It also reports the original position-adjusted score restricted to detected k and t sites with each measurement type. No extra discoveries or independent replications are claimed for those subsets. The [figure](figure146.py) shows raw proportions and unadjusted ratios. Counts and baseline corrections are in [the paired table](resultats/crossbar_pairs.csv).
