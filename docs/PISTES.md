@@ -2,7 +2,9 @@
 
 ## État au 15 décembre 2026
 
-Les 51 phases et 152 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 153 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 153.** Le [renvoi par légende](../research/2026-12-15-dix-figures/RAPPORT.md) échoue pour les deux conventions testées. Les [longueurs des blocs](../research/2026-12-15-dix-figures/resultats/blocks.csv) ont attiré l’attention après coup. Quatre groupes de trois lignes ont 187 caractères EVA. Quelle part de cette régularité survit au choix des coupures et des unités ?
 
 **Après l’étude 152.** La [position sous les blancs](../research/2026-12-15-entre-les-lignes/RAPPORT.md) ne passe pas le contrôle de sensibilité. En 75v et 76r, dix inscriptions doubles et neuf signes isolés suggèrent un contrôle d’une autre nature. Peut-on relier chaque inscription à une partie du texte ?
 

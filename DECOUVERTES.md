@@ -2,6 +2,8 @@
 
 Les rapports distinguent les lectures des signes, les ressemblances visuelles et les essais où une règle devait prédire un élément tenu à l’écart. Aucun passage du manuscrit ne dispose encore d’une traduction vérifiée. Les identifiants en caractères latins, tels que `okol`, désignent la forme des signes dans une translittération.
 
+[Étude 153 · Les dix figures et les neuf coupures](research/2026-12-15-dix-figures/RAPPORT.md) · [Les correspondances](research/2026-12-15-dix-figures/resultats/matrice.svg) · [Les tables](research/2026-12-15-dix-figures/resultats/ceilings.csv)
+
 [Étude 152 · Un signe qui passe entre deux mots](research/2026-12-15-entre-les-lignes/RAPPORT.md) · [Les 32 contrôles](research/2026-12-15-entre-les-lignes/resultats/review.csv) · [La calibration](research/2026-12-15-entre-les-lignes/resultats/controls.csv)
 
 [Étude 151 · La page qui a touché le pétale](research/2026-12-15-empreintes-en-miroir/RAPPORT.md) · [Les six marques](research/2026-12-15-empreintes-en-miroir/resultats/projection.csv) · [Le classement](research/2026-12-15-empreintes-en-miroir/resultats/retrieval.csv)
@@ -93,10 +95,11 @@ Les rapports distinguent les lectures des signes, les ressemblances visuelles et
 
 ## Études thématiques
 
-**Note sur les dates.** Les soixante-neuf études en tête ont été conduites du 12 au 15 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
+**Note sur les dates.** Les soixante-dix études en tête ont été conduites du 12 au 15 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
 
 | Étude | Observation ou état |
 |---|---|
+| [153 · Dix figures](research/2026-12-15-dix-figures/RAPPORT.md) | Sur 75v–76r, aucun des dix blocs ne reprend une ligne de légende comme mot au rang attendu. La même table signe par signe sans blancs en couvre au plus huit. |
 | [152 · Entre les lignes](research/2026-12-15-entre-les-lignes/RAPPORT.md) | Sur 831 positions, le test retrouve 663 des 1 000 gestes simulés, sous le seuil de 800. La fréquence réelle du geste relevé au f. 78v reste inconnue. |
 | [151 · Six taches et un pétale](research/2026-12-15-empreintes-en-miroir/RAPPORT.md) | Six taches prédisent une empreinte à 12 pixels près sur 41r. Le détecteur rate les trois directions de contrôle sur deux autres ouvertures. |
 | [150 · Les deux moitiés d’un bain](research/2026-12-15-les-deux-moities/RAPPORT.md) | Les deux conduits du 78v et du 81r distinguent cette paire de marges. Tous les ordres par feuilles successives la conservent. Les pointillés du 76v restent incertains. |

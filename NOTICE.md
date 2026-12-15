@@ -97,3 +97,5 @@ L’[étude 145](research/2026-12-15-lettres-abregees/METHODS.md) crédite Micha
 [Étude 151](research/2026-12-15-empreintes-en-miroir/METHODS.md). Liens vers les détails et mesures des photographies du MS 408 de la Beinecke Rare Book and Manuscript Library, Yale University. Observations antérieures de Jorge Stolfi citées dans le dossier.
 
 [Étude 152](research/2026-12-15-entre-les-lignes/METHODS.md). Coordonnées et intervalles dérivés de [Ryan Allen, Voynich glyph map](https://ryanallen.com/voynich/glyph-map.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Liens vers le MS 408 de la Beinecke Rare Book and Manuscript Library, Yale University. Transcriptions Zandbergen–Landini et Takahashi.
+
+[Étude 153](research/2026-12-15-dix-figures/METHODS.md). Extraits Zandbergen–Landini et Takahashi. Liens vers le MS 408, Beinecke Rare Book and Manuscript Library, Yale University. Localisation de détails avec [Ryan Allen, Voynich glyph map](https://ryanallen.com/voynich/glyph-map.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Attribution du Macer latin](research/2026-11-18-opcheor-paralleles/latin/SOURCE.md), Wikisource et Corpus Corporum.

@@ -219,3 +219,7 @@ Les poids reportés dans le [tableau](../research/2026-12-15-poudres-et-mesures/
 ## Étude 152 du 15 décembre 2026
 
 [René Zandbergen, description du 78v](https://www.voynich.nu/q13/index.html#f78v) · [Scans](../research/2026-12-15-entre-les-lignes/resultats/pages.csv) · [Éditions et carte](../research/2026-12-15-entre-les-lignes/METHODS.md).
+
+## Étude 153 du 15 décembre 2026
+
+[Deux transcriptions, rapprochements antérieurs, exemple de renvoi à Leyde et clichés des deux pages](../research/2026-12-15-dix-figures/METHODS.md) · [Macer latin et attribution](../research/2026-11-18-opcheor-paralleles/latin/SOURCE.md) · [Coûts et fiscalité, Booton et Park](../research/2026-12-15-astres-et-humeurs/HISTOIRE.md).

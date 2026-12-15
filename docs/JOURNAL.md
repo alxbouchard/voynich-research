@@ -211,3 +211,7 @@ Contrôles de [dictée](../research/2026-12-15-dictee-des-blancs/resultats/dicte
 ## 15 décembre 2026 UTC · Étude 152
 
 La [lecture des 32 photographies](../research/2026-12-15-entre-les-lignes/lecture.csv) a été fixée avant le rapprochement avec les prédictions. Le [contrôle](../research/2026-12-15-entre-les-lignes/resultats/controls.csv) échoue pour la sensibilité (663/1 000). Aucun contraste de direction annoncé sur le livre.
+
+## 15 décembre 2026 UTC · Étude 153
+
+La [prédiction](../research/2026-12-15-dix-figures/resultats/predictions.csv) échoue dès les huit rangs d’apprentissage. Deux calculs retrouvent les [mêmes maxima](../research/2026-12-15-dix-figures/resultats/verification.csv). Le [dossier historique](../research/2026-12-15-astres-et-humeurs/HISTOIRE.md) distingue les bibliothèques déclarées à Florence en 1427 et le coût contractuel d’une commande à Vitré en 1420.
