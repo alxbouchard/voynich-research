@@ -1,0 +1,61 @@
+{
+  "repo": "TorstenTimm/SelfCitationTextgenerator",
+  "revision": "a6ede2202dd7ad6285ce2c007bf22c2a0e7709b7",
+  "sources": {
+    "source/src/main/java/de/voynich/text/Constants.java": "c03aa0328333c4bc092abc973f087aa855a3d1cf",
+    "source/src/main/java/de/voynich/text/Glyph.java": "e3ea5c8c604ce8b796ad530e28afd899c5ce64e2",
+    "source/src/main/java/de/voynich/text/GlyphGroup.java": "781e22998af382785ed9822cdd03443c4c673569",
+    "source/src/main/java/de/voynich/text/SelfCitationTextGenerator.java": "62dab4c22f4b4ca631263083789f994789294273",
+    "source/src/main/java/de/voynich/text/StatisticHelper.java": "c1ee9b24bacfaff77d405899b861b9ed0c3e131b",
+    "source/src/main/java/de/voynich/text/Substitution.java": "38a51d8cc6f003f3585089d9276aea69a6c1ce12",
+    "source/src/main/java/de/voynich/text/canfollow/CurveLineCanFollow.java": "8b84e1770b9f7e9290165becb7f48cf7b90ffed7",
+    "source/src/main/java/de/voynich/text/canfollow/DummyCanFollow.java": "3ffd30858789eab831a4d931af6bfdac9f03c55b",
+    "source/src/main/java/de/voynich/text/canfollow/I_CanFollow.java": "04a8de3b095487fe9ff128963d442708636f82d2",
+    "source/src/main/java/de/voynich/text/canfollow/StatisticCanFollow.java": "da277374d78dc7325a7822ba72702281eee3bb68",
+    "source/src/main/java/de/voynich/text/canfollow/VoynichCanFollow.java": "e7bd73044f4582ae46f35b8f1d0c033ffba99b11",
+    "source/src/main/java/de/voynich/text/canfollow/vms/CalcGephiElements.java": "40ceb710f7a5b96f164475514fdd7c7f685e8077",
+    "source/src/main/java/de/voynich/text/canfollow/vms/FollowMatrix.java": "7cacf8a70d162efd43aaa1240fd51828592f2cae",
+    "source/src/main/java/de/voynich/text/canfollow/vms/VoynichGroups.java": "a06a1a57bd92a6087126109c5f275547b0d47e04",
+    "source/src/main/java/de/voynich/text/canfollow/vms/VoynichGroupsThree.java": "86b8bf5c6ce22964ea1e30a851f37a4a97d84741",
+    "source/src/main/java/de/voynich/text/canfollow/vms/VoynichGroupsTwo.java": "95883bd8472db6b8ef386e81b13e86814ab624df",
+    "source/src/main/java/de/voynich/text/morph/AbstractBaseGroupMorpher.java": "3e5506c3129624270f1b9042d1e431ce3134ade0",
+    "source/src/main/java/de/voynich/text/morph/I_GroupMorpher.java": "7f9f6f82f6d183f9ceb1adc4acb7cbbf6e986d64",
+    "source/src/main/java/de/voynich/text/morph/MorphTester.java": "bfc48b7d1aa5b74daa6689c4a37ac1f0016d8ad1",
+    "source/src/main/java/de/voynich/text/morph/SlimGroupMorpher.java": "91fb9bef16d04fbb8807c0b8892b29d78ccc9f62",
+    "source/src/main/java/de/voynich/text/sourcechooser/ChooserHelper.java": "440f2ee80fea08da889314349ac6304037be95ff",
+    "source/src/main/java/de/voynich/text/sourcechooser/I_SourceGroupChooser.java": "a4d25c80cc9bfc2580ab9fe6012e51a86213d2a9",
+    "source/src/main/java/de/voynich/text/sourcechooser/PageSourceGroupChooser.java": "a2284f6343d49ccf25144e7e862575dcef221b10",
+    "source/src/main/java/de/voynich/text/sourcechooser/PositionSourceGroupChooser.java": "fa603285f4d1e95fe835099599ec5b90fbb97a54",
+    "source/src/main/java/de/voynich/text/sourcechooser/RandomSourceGroupChooser.java": "ba9028e1ba9eedc3466635109b7aaae383af2ebb",
+    "source/src/main/java/de/voynich/text/util/Config.java": "3a61fb69d868e46a1b2274a747db90cad79d1fee",
+    "source/src/main/java/de/voynich/text/util/Converter.java": "a56cb3d579b2fe94f26be59ecc0de7e24a169f8e",
+    "source/src/main/java/de/voynich/text/util/FileTools.java": "0cce1975899fec71a4ab464ee84433aa239707f0",
+    "source/src/main/java/de/voynich/text/util/GephiNode.java": "82c4ebfba1687665a23e3099536378ed72abc129",
+    "source/src/main/java/de/voynich/text/util/Levenshtein.java": "8285880bc19ae8372c001d8dccc5f2c85edcbf95",
+    "source/src/main/java/de/voynich/text/util/PropertiesLoader.java": "05cd9f4d59b829384b0da217427c76db9e649b18",
+    "source/src/main/java/de/voynich/text/util/StringUtil.java": "bee095caf78d33962386be77716fc1514e56c460",
+    "source/src/main/java/de/voynich/text/util/random/I_RandomNumberGenerator.java": "86b2615a346be3c6c162e9e1ca8c5d1928dfa068",
+    "source/src/main/java/de/voynich/text/util/random/PseudoRandomNumberGenerator.java": "7c907beff30e8d80a56536631a4e27a0e8bad06e",
+    "source/src/main/java/de/voynich/text/util/random/RealRandomNumberGenerator.java": "6f8dac75214d99f26386c5a074dbcca20f54ebf8",
+    "source/src/main/resources/conf.properties": "75f44e933ee05b91b95ca6188e54bad636de43f9"
+  },
+  "humanSources": [
+    [
+      "https://raw.githubusercontent.com/danielgaskell/voynich/d076a7d081f35098fa405928239595afd2e75927/data/gibberish_transcriptions.zip",
+      "gibberish_transcriptions.zip"
+    ],
+    [
+      "https://raw.githubusercontent.com/danielgaskell/voynich/d076a7d081f35098fa405928239595afd2e75927/data/meaningful.zip",
+      "meaningful.zip"
+    ],
+    [
+      "https://raw.githubusercontent.com/danielgaskell/voynich/d076a7d081f35098fa405928239595afd2e75927/results/metadata.csv",
+      "metadata.csv"
+    ]
+  ],
+  "sha256": {
+    "metadata.csv": "0a7c0572a62cd51bf6a4057779a3a19e8e87fa66daad107235d0abd1e343c474",
+    "gibberish_transcriptions.zip": "a4bfa58af956603ab6607227ad640e01cb695c7b492c6914488bd30f6d0aebbe",
+    "meaningful.zip": "684edcf2a4e6abe08ce85b147c38d0e0dc5d48bd4d56cf81276c1251444342bd"
+  }
+}
