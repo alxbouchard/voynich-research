@@ -179,3 +179,7 @@ Les fichiers source volumineux restent dans les dossiers et archives de ressourc
 ## Étude 142 du 15 décembre 2026
 
 Les poids reportés dans le [tableau](../research/2026-12-15-poudres-et-mesures/poids.csv) proviennent des clichés des bibliothèques de l’Université de Pennsylvanie et de l’Université de Heidelberg. Les [méthodes](../research/2026-12-15-poudres-et-mesures/METHODS.md) décrivent les limites de cette lecture et le contrôle du folio de Yale.
+
+## Étude 143 du 15 décembre 2026
+
+[Notices et signes](../research/2026-12-15-astres-et-humeurs/sources.csv) · [Comparaisons historiques](../research/2026-12-15-astres-et-humeurs/comparaisons.csv) · [Catalogues, travaux, comptes et limites](../research/2026-12-15-astres-et-humeurs/HISTOIRE.md). Les annotations astrologiques sont des lectures de travail.

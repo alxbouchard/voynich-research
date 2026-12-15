@@ -77,3 +77,5 @@ Les modèles de l’[étude 140](research/2026-12-15-dictee-des-blancs/RAPPORT.m
 L’[étude 141](research/2026-12-15-fin-des-recettes/RAPPORT.md) réemploie les transcriptions et le découpage en paragraphes du projet. Les mentions historiques ne constituent pas un lexique de correspondances.
 
 L’[étude 142](research/2026-12-15-poudres-et-mesures/RAPPORT.md) décrit des détails de LJS 463, Cod. Pal. germ. 291 et Beinecke MS 408. Les scans sont liés chez les institutions détentrices. Les quantités normalisées sont des observations provisoires.
+
+L’[étude 143](research/2026-12-15-astres-et-humeurs/RAPPORT.md) renvoie aux images détenues par Penn, la bibliothèque universitaire de Heidelberg, la Bayerische Staatsbibliothek et Yale. Les registres indiquent leurs URL et empreintes. Le texte d’analyse et les rapprochements sont ceux de cette étude.

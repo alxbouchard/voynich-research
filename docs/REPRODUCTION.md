@@ -202,3 +202,7 @@ Depuis la racine, `python3 -B research/2026-12-15-fin-des-recettes/verify141.py`
 ## Étude 142 du 15 décembre 2026
 
 Depuis la racine, `python3 -B research/2026-12-15-poudres-et-mesures/verify142.py` vérifie les [résultats](../research/2026-12-15-poudres-et-mesures/RESULTATS.csv). [Reproduction](../research/2026-12-15-poudres-et-mesures/METHODS.md). Le recalcul des 12 fichiers a donné les mêmes empreintes. Les nombres relevés sur les fac-similés restent des entrées manuelles.
+
+## Étude 143 du 15 décembre 2026
+
+Depuis la racine, `python3 -B research/2026-12-15-astres-et-humeurs/verify143.py` vérifie les [résultats](../research/2026-12-15-astres-et-humeurs/RESULTATS.csv). [Reproduction](../research/2026-12-15-astres-et-humeurs/METHODS.md). Les 20 sorties ont été reproduites octet pour octet. Les notices médiévales sont des relevés manuels avec normalisation explicite, sur deux copies apparentées.

@@ -2,7 +2,9 @@
 
 ## État au 15 décembre 2026
 
-Les 51 phases et 142 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 143 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 143.** Fermer l’[association par présence dans les cercles](../research/2026-12-15-astres-et-humeurs/RAPPORT.md). Le [dossier historique](../research/2026-12-15-astres-et-humeurs/HISTOIRE.md) distingue commanditaires, usages et mains. L’attribution de lignes à des mains différentes sur un seul feuillet offre une vérification graphique séparée.
 
 **Après l’étude 142.** Les [huit poids](../research/2026-12-15-poudres-et-mesures/RAPPORT.md) répétés d’une préparation donnent une contrainte contrôlable. Les débuts `qoka` ne permettent pas d’en lire un seul. Un autre lien explicite dans le même manuel peut guider la comparaison entre les notices des signes du zodiaque.
 

@@ -171,3 +171,7 @@ Contrôles de [dictée](../research/2026-12-15-dictee-des-blancs/resultats/dicte
 ## 15 décembre 2026 UTC · Étude 142
 
 [Doses et unités](../research/2026-12-15-poudres-et-mesures/RAPPORT.md). Dans 200 recodages de contrôle, l’unité reste seule avec son orientation dans 200 cas avec les groupes et dans huit sans les blancs. Le contrôle des frontières a été ajouté après observation. Les deux éditions portent sur le même manuscrit.
+
+## 15 décembre 2026 UTC · Étude 143
+
+[Deux fonctions des noms d’astres](../research/2026-12-15-astres-et-humeurs/LECTURES.md). Le contrôle des valeurs imposées et l’inventaire privé par signe ont été ajoutés après la mesure. Les 400 clés artificielles du cas facile sont retrouvées et leur retrait partiel bloque les 400 correspondances. Sur le texte réel, 49 488 réattributions sur 80 640 gardent les cinq rôles possibles.
