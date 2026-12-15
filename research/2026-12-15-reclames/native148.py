@@ -24,5 +24,5 @@ def details():
     assert [v['tag'] for v in vv]==list(src)
     required=[v['tag'] for v in vv if int(v['mark']) or v['category']=='à vérifier']
     assert set(required)<=set(v['tag'] for v in rows)
-    print(len(rows),len(set(v['tag'] for v in rows)),len(set(v['page'].split('v')[0] for v in src.values() if 'v' in v['page'])))
+    print(len(rows),len(set(v['tag'] for v in rows)),len(set(v['page'].split('v')[0].split('+')[-1] for v in src.values() if 'v' in v['page'])))
 if __name__=='__main__':details()

@@ -68,7 +68,7 @@ def run():
             for label,i,h in shifts:
                 row[patch+'_'+label]=round(float(corr(A[y,x],resample(B,u+i,v+h))),5)
             row.setdefault(patch+'_line_above','')
-            # Side by side on disk for direct inspection, not re-distributed.
+            # Red/green overlay on disk for direct inspection, not re-distributed.
             aa=A[y,x].reshape(area[3]-area[1],-1)
             bb=resample(B,u,v).reshape(aa.shape)
             check=np.stack([aa,bb,aa*0],axis=-1)

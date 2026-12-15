@@ -43,7 +43,7 @@ def panels():
                              rect=rect,url=url,source=r['url'],sha256=r['sha256'],
                              review_width=band.width,review_height=band.height))
     assert len(rows)==len({r['oid'] for r in rows})==111
-    assert len({r['page'].split('v')[0] for r in rows if 'v' in r['page']})>=102
+    assert len({r['page'].split('v')[0].split('+')[-1] for r in rows if 'v' in r['page']})==102
     save('yale',rows)
 
 if __name__=='__main__':panels()
