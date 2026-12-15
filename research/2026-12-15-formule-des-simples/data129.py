@@ -53,7 +53,10 @@ class Unit:
 
 
 def tac():
-    s=source(WORK/'tac.html').split('</main>')[0]
+    # The HTML envelope includes per-request data. Pin the entire main body.
+    raw=(WORK/'tac.html').read_text(encoding='utf8')
+    s=raw[raw.index('<main'):raw.index('</main>')]
+    assert hashlib.sha256(s.encode('utf8')).hexdigest()=='5273c8060d8555075cd188ccafe7b93bd4ff662fb21575540e5e268c07124421'
     a=re.split(r'<p class="mb-6">\[([0-9]{3}[rv])\]</p>',s)[1:]
     seq=[]
     labels=Counter(a[::2])
