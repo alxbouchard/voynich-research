@@ -2,6 +2,8 @@
 
 Les rapports distinguent les lectures des signes, les ressemblances visuelles et les essais où une règle devait prédire un élément tenu à l’écart. Aucun passage du manuscrit ne dispose encore d’une traduction vérifiée. Les identifiants en caractères latins, tels que `okol`, désignent la forme des signes dans une translittération.
 
+[Étude 148 · Deux photos, une seule inscription](research/2026-12-15-reclames/RAPPORT.md) · [Les 44 détails de Yale](research/2026-12-15-reclames/resultats/PHOTOS.md) · [Les marques de cahier](research/2026-12-15-reclames/resultats/gatherings.csv)
+
 [Étude 147 · Que remplace la grande lettre ?](research/2026-12-15-contrepartie/RAPPORT.md) · [Quatorze détails de Yale](research/2026-12-15-contrepartie/PHOTOS.md) · [Identification sur témoins](research/2026-12-15-contrepartie/resultats/choice.csv)
 
 [Étude 146 · Là où la ligne du dessus s’arrête](research/2026-12-15-blanc-au-dessus/RAPPORT.md) · [Graphique](research/2026-12-15-blanc-au-dessus/resultats/blanc.svg) · [Quatre lignes et treize mesures fragiles](research/2026-12-15-blanc-au-dessus/PHOTOS.md)
@@ -83,10 +85,11 @@ Les rapports distinguent les lectures des signes, les ressemblances visuelles et
 
 ## Études thématiques
 
-**Note sur les dates.** Les soixante-quatre études en tête ont été conduites du 12 au 15 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
+**Note sur les dates.** Les soixante-cinq études en tête ont été conduites du 12 au 15 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
 
 | Étude | Observation ou état |
 |---|---|
+| [148 · Où commence le cahier suivant ?](research/2026-12-15-reclames/RAPPORT.md) | À Munich les deux annonces mènent à la bonne page parmi huit. À Yale les 17 marques attendues sont visibles. Aucune répétition du début du cahier suivant n’est établie. Deux groupes sous une découpe appartiennent au 103r. |
 | [147 · Que remplace la grande lettre ?](research/2026-12-15-contrepartie/RAPPORT.md) | Le test reconnaît 463 substitutions sur 1 000 simulations et propose 42 réponses sur 1 000 quand aucune ne convient. Aucune règle choisie. Les deux transcriptions s’accordent sur les dix groupes rares inspectés. |
 | [146 · Le blanc au-dessus](research/2026-12-15-blanc-au-dessus/RAPPORT.md) | Parmi quatre formes hautes, `p f` passent de 71/519 sous la ligne à 114/369 après sa fin. À signe et ligne identiques, la traverse monte dans 61/72 comparaisons pour `k` et 27/38 pour `t`. |
 | [145 · Retrouver la marque cachée](research/2026-12-15-lettres-abregees/RAPPORT.md) | Six annonces correctes et sept abstentions sur treize formes latines nouvelles. Effectif insuffisant. Sur dix lignes ordinaires signalées par l’une ou l’autre édition, une seule donne la même suite littérale `pe` ou `fe` dans les deux. |

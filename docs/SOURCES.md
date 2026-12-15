@@ -199,3 +199,7 @@ Les poids reportés dans le [tableau](../research/2026-12-15-poudres-et-mesures/
 ## Étude 147 du 15 décembre 2026
 
 [Sources et accès](../research/2026-12-15-contrepartie/METHODS.md) · [Photographies de Yale](../research/2026-12-15-contrepartie/resultats/photographs.csv) · [Carte de Ryan Allen](https://ryanallen.com/voynich/glyph-map.html) · [Davis, section 5.1](https://ceur-ws.org/Vol-3313/keynote2.pdf#page=7) · [Pelling sur la suite ech](https://ciphermysteries.com/2026/12/02/the-voynich-manuscript-and-avoiding-eva-ech).
+
+## Étude 148 du 15 décembre 2026
+
+[Accès aux clichés](../research/2026-12-15-reclames/METHODS.md) · [IRHT](https://lemo.irht.cnrs.fr/45/enjeux-scientifiques.htm) · [Munich, Cgm 730](https://kdih.badw.de/datenbank/handschrift/87/1/8) · [Yale, MS 408](../research/2026-12-15-reclames/resultats/yale.csv) · [Zandbergen](https://www.voynich.nu/descr.html) · [Davis](https://manuscriptroadtrip.wordpress.com/2025/01/19/voynich-codicology/).

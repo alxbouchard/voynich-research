@@ -2,7 +2,9 @@
 
 ## État au 15 décembre 2026
 
-Les 51 phases et 147 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 148 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 148.** La [revue des bas de page](../research/2026-12-15-reclames/RAPPORT.md) distingue la reprise d’un texte et une simple superposition des feuilles. De petits traits sous les marques des cahiers 1 et 3 demandent un contrôle géométrique séparé avant toute hypothèse d’ordre.
 
 **Après l’étude 147.** La [recherche de compensation](../research/2026-12-15-contrepartie/RAPPORT.md) manque la substitution imposée dans plus de la moitié des essais. Une répétition imposée par la fabrication matérielle du livre, par exemple une réclame, donnerait deux écritures d’un même passage choisies sans leur ressemblance.
 

@@ -191,3 +191,7 @@ Contrôles de [dictée](../research/2026-12-15-dictee-des-blancs/resultats/dicte
 ## 15 décembre 2026 UTC · Étude 147
 
 [Plan](../research/2026-12-15-contrepartie/PROTOCOLE.md) et [témoins](../research/2026-12-15-contrepartie/resultats/joint.csv). Le résultat insuffisant sur une substitution pure et les faux choix excluent l’application aux lectures du livre. Un [dossier séparé](../research/2026-12-15-contrepartie/PHOTOS.md) donne les dix exemples de la forme rare et quatre comparaisons, avec les incertitudes graphiques.
+
+## 15 décembre 2026 UTC · Étude 148
+
+[Notes visuelles](../research/2026-12-15-reclames/versos.csv) sur 111 bandes puis 44 détails et 20 débuts. [Calage](../research/2026-12-15-reclames/resultats/registration.csv) sur la partie gauche d’une inscription puis vérification de la partie droite sans la déplacer.

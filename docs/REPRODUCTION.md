@@ -222,3 +222,7 @@ Depuis la racine, `python3 -B research/2026-12-15-blanc-au-dessus/verify146.py` 
 ## Étude 147 du 15 décembre 2026
 
 Depuis la racine, `python3 -B research/2026-12-15-contrepartie/verify147.py` vérifie les [résultats](../research/2026-12-15-contrepartie/RESULTATS.csv). [Reproduction](../research/2026-12-15-contrepartie/METHODS.md). Les douze fichiers ont été reproduits à l’identique dans une seconde exécution. Les observations visuelles sont conservées comme entrées.
+
+## Étude 148 du 15 décembre 2026
+
+Depuis la racine, `python3 -B research/2026-12-15-reclames/verify148.py` vérifie les [résultats](../research/2026-12-15-reclames/RESULTATS.csv). [Reproduction](../research/2026-12-15-reclames/METHODS.md). Les onze résultats ont été reproduits à l’identique à partir des images et des observations consignées.

@@ -2,6 +2,8 @@
 
 **Aucune traduction validée.** Ce tableau résume les rapports archivés. Il ne constitue pas une nouvelle réplication des expériences.
 
+**15 décembre 2026 · [Étude 148](../research/2026-12-15-reclames/RAPPORT.md).** Deux annonces de fin de page reconnues dans le livre médical de Munich, aucune établie dans les marges inférieures du Voynich. Les [deux vues de `lchedy.loty`](../research/2026-12-15-reclames/RAPPORT.md) montrent le même passage du 103r.
+
 **15 décembre 2026 · [Étude 147](../research/2026-12-15-contrepartie/RAPPORT.md).** Les groupes `qokechy` et `qopchy` existent sur les [scans](../research/2026-12-15-contrepartie/PHOTOS.md). L’équivalence de lecture reste inconnue. La simulation à réponse connue arrête la recherche d’une compensation entre graphies avant de juger les quatre règles sur les lignes de Yale.
 
 **15 décembre 2026 · [Étude 146](../research/2026-12-15-blanc-au-dessus/RAPPORT.md).** Sur 21 faces du dernier cahier, 949 signes témoignent d’un lien entre la place disponible et l’écriture. L’association suit la vraie fin du paragraphe précédent. La distinction entre choix du signe, ajustement du mot et tracé reste à faire. [Graphique](../research/2026-12-15-blanc-au-dessus/resultats/blanc.svg).
@@ -124,7 +126,7 @@ Le [bilan des deux premières études des 12 et 13 décembre](../research/2026-1
 | 50 | Moteur phonétique de Luo retrouvé et exécuté. | `ExtractModelV2` tourne sur CPU ; trois apprentissages courts sur mots artificiels. | Capacité d'exécution, pas reproduction de l'expérience publiée. |
 | 51 | Calibration du moteur de Luo sur langues connues. | Deux des cinq essais atteignent 3 000 étapes après relance à budget accru. | Critère à cinq essais indéterminé ; le Voynich n'entre pas dans l'essai. |
 
-Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 147 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
+Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 148 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
 
 Les pourcentages de contrôles ne décrivent jamais le pourcentage de Voynich décodé.
 
