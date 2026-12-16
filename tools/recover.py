@@ -18,16 +18,12 @@ import zipfile
 
 if __package__:
     from .catalogue import ROOT, rows, require
-    from .recovery import local, replay_sources, safe
+    from .recovery import local, replay_sources, routed, safe
     from .verify_sources import digest
 else:
     from catalogue import ROOT, rows, require
-    from recovery import local, replay_sources, safe
+    from recovery import local, replay_sources, routed, safe
     from verify_sources import digest
-
-
-def routed(r):
-    return bool(r["sha256"] and any(r[k] for k in ("location", "supplement_url", "zip_declared", "external_url")))
 
 
 def selected(names, omitted, ivtff=False, available=False):
@@ -135,7 +131,7 @@ def manifest(refs):
                         "source": where, "member": member})
     ledger = rows("recovery")
     selected = {(r["path"], r["sha256"]) for r in outputs}
-    return {"schema": 1, "mode": "plan_only", "guide": "sources/README.md",
+    return {"schema": 1, "mode": "plan_only", "guide": "sources/README.md", "missing": "sources/missing.csv",
             "scope": "Historical ledger subset and selected IVTFF editions. Verify each file before use.",
             "ledger": {"path": "sources/recovery.csv",
                 "file_references": sum(bool(r["sha256"]) for r in ledger),

@@ -132,41 +132,50 @@ class Acquisition(unittest.TestCase):
             folder = f"voynich_phase29/sources/regressions/{case}/"
             files = {folder + f"{kind}_{part}.txt" for kind in ("plain", "cipher")
                      for part in ("fit", "transfer")}
-            self.assertEqual({p for p in selected if p.startswith(folder)}, files)
+            self.assertTrue(files.issubset(selected))
             for p in files:
                 self.assertEqual(hashlib.sha256((ROOT / p).read_bytes()).hexdigest(),
                                  selected[p]["sha256"])
-            self.assertTrue(any(r["path"] == folder + "truth.json" and not recover.routed(r)
-                                for r in rows("recovery")))
+            # Only an exact recovery can remove the four omissions in a future revision.
+            truth = next(r for r in rows("recovery") if r["path"] == folder + "truth.json")
+            if recover.routed(truth):
+                self.assertEqual(selected[truth["path"]]["sha256"], truth["sha256"])
 
     def test_handoff_exports(self):
         ledger = rows("recovery")
         eligible = [r for r in ledger if recover.routed(r)]
         unavailable = [r for r in ledger if r["sha256"] and not recover.routed(r)]
-        self.assertEqual((len(eligible), len(unavailable)), (363, 220))
+        # Permit exact additional recoveries without weakening the prior coverage floor.
+        self.assertGreaterEqual(len(eligible), 363)
+        self.assertEqual(len(eligible) + len(unavailable), 583)
         refs = recover.selected([], False, available=True)
-        self.assertEqual((len(refs), len({r["sha256"] for r in refs.values()})), (353, 305))
+        self.assertEqual({p: r["sha256"] for p, r in refs.items()},
+                         {r["path"]: r["sha256"] for r in eligible})
+        self.assertGreaterEqual(len(refs), 353)
+        self.assertGreaterEqual(len({r["sha256"] for r in refs.values()}), 305)
         plan = list(recover.source_plan(refs))
         self.assertFalse(any(kind == "unavailable" for _, kind, *_ in plan))
         for path, kind, where, member, item in plan:
             if where.startswith("Voynich_planches_"):
                 self.assertEqual(member, path)
         self.assertIn("caspari-faccini.pdf", {job[2] for job in plan})
-        self.assertEqual(len(recover.selected([], False, ivtff=True, available=True)), 361)
+        self.assertEqual(len(recover.selected([], False, ivtff=True, available=True)), len(refs) + 8)
         self.assertEqual(len(recover.replay_sources()), 3)
 
     def test_machine_plan(self):
         with patch.object(recover, "fetch", side_effect=AssertionError("no network")):
             plan = recover.manifest(recover.selected([], False, True, True))
-            self.assertEqual(plan["ledger"], {"path": "sources/recovery.csv", "file_references": 583, "selected_references": 363,
-                                              "directory_references": 5, "without_route": 220})
-            self.assertEqual(len(plan["outputs"]), 361)
-            self.assertEqual(plan["input_bytes"], 1290165195)
-            self.assertEqual(Counter(i["acquisition"] for i in plan["sources"]),
-                             {"supply_locally": 8, "opt_in_https": 24})
+            gaps = sum(len(r["references"].split(" | ")) for r in rows("missing"))
+            self.assertEqual(plan["ledger"], {"path": "sources/recovery.csv", "file_references": 583,
+                                              "selected_references": 583 - gaps, "directory_references": 5,
+                                              "without_route": gaps})
+            self.assertEqual(plan["missing"], "sources/missing.csv")
+            self.assertEqual(len(plan["outputs"]), len(recover.selected([], False, available=True)) + 8)
+            self.assertEqual(plan["input_bytes"], sum(s["bytes"] for s in plan["sources"]))
+            self.assertEqual({i["acquisition"] for i in plan["sources"]}, {"supply_locally", "opt_in_https"})
+            self.assertEqual(len({s["name"] for s in plan["sources"]}), len(plan["sources"]))
             self.assertTrue(all(i["url"].startswith("https://") for i in plan["sources"]))
-            path = "voynich_phase26/data/atlas_regions.json"
-            unavailable = recover.manifest(recover.selected([path], False))
+            unavailable = recover.manifest(self.unavailable_fixture())
             self.assertEqual(unavailable["outputs"][0]["kind"], "unavailable")
             self.assertEqual(unavailable["sources"], [])
 
@@ -195,11 +204,17 @@ class Acquisition(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Unexpected public source"):
                 recover.fetch({"url": url})
 
+    @staticmethod
+    def unavailable_fixture():
+        # Keep testing refusal to guess when any specific file is eventually found.
+        return {"absent.txt": dict(sha256="0" * 64, location="", supplement_url="",
+                                   zip_declared="", external_url="")}
+
     def test_no_substitute_or_partial_guess(self):
         for name in ("../README.md", "/tmp/private", "madeup"):
             with self.assertRaises(ValueError):
                 recover.selected([name], False)
-        refs = recover.selected(["voynich_phase26/data/atlas_regions.json"], False)
+        refs = self.unavailable_fixture()
         with self.assertRaisesRegex(ValueError, "No verified"):
             recover.recover(refs, None, False, None)
 

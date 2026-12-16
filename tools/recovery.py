@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build, check or search the offline recovery ledger. No extraction or downloads.
+"""Build, check, search or match the offline recovery ledger. No extraction or downloads.
 
 Each row is a reference, including duplicates. Status describes the requested
 path. Only location identifies verified local bytes. ZIP, Lazarus and external
@@ -311,13 +311,65 @@ def encode(rows):
     return out.getvalue()
 
 
+def routed(r):
+    return bool(r["sha256"] and any(r[k] for k in ("location", "supplement_url", "zip_declared", "external_url")))
+
+
+def source_requests(records, index):
+    """Group duplicate ledger references without treating revisions as interchangeable."""
+    grouped = defaultdict(list)
+    for item in records:
+        if item["sha256"] and not routed(item):
+            grouped[(item["path"], item["sha256"])].append(item["reference"])
+    for (path, sha), refs in sorted(grouped.items()):
+        safe(path)
+        require(re.fullmatch("[a-f0-9]{64}", sha), "Expected a full SHA-256")
+        entries = [e for e in index if path.startswith(e["folder"] + "/")]
+        require(entries, "Assign a research entry to the missing source " + path)
+        yield {
+            "ids": " ".join(e["id"] for e in entries),
+            "path": path,
+            "sha256": sha,
+            "review": "private_log" if path.endswith(".log") else "check_rights",
+            "reports": " | ".join(dict.fromkeys(e["report"] for e in entries)),
+            "references": " | ".join(sorted(refs)),
+        }
+
+
+def missing_csv(records):
+    out = io.StringIO(newline="")
+    fields = ("ids", "path", "sha256", "review", "reports", "references")
+    writer = csv.DictWriter(out, fields, lineterminator="\n")
+    writer.writeheader()
+    writer.writerows(source_requests(records, read_json("sources/research.json")))
+    return out.getvalue().encode("utf-8")
+
+
+def identify(candidate):
+    """Read a single regular file. Return public matches only, even on failure."""
+    require(not candidate.is_symlink() and candidate.is_file(),
+            "Supply one regular file without symlinks or special files")
+    with candidate.open("rb") as stream:
+        sha = digest(stream)
+    hits = [{"path": safe(r["path"]), "reference": r["reference"],
+             "sha256": sha, "has_route": routed(r),
+             "private_log": r["path"].endswith(".log")}
+            for r in read_csv(OUTPUT) if r["sha256"] == sha]
+    return {"matched": bool(hits), "references": hits}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="action", required=True)
     commands.add_parser("build", help="write the recovery ledger")
     commands.add_parser("check", help="compare the ledger with a fresh scan without writing")
     commands.add_parser("find", help="search the saved CSV, without rescanning").add_argument("text")
+    commands.add_parser("identify", help="match one regular file by content, without copying or uploading").add_argument("file", type=Path)
     args = parser.parse_args()
+    if args.action == "identify":
+        result = identify(args.file)
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+        return 0 if result["matched"] else 1
     if args.action == "find":
         key = args.text.strip().casefold()
         require(key, "Supply a nonempty search string")
@@ -340,6 +392,13 @@ def main():
         from recover import manifest, selected
     plan = manifest(selected([], False, ivtff=True, available=True))
     expected = (json.dumps(plan, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+    missing = local("sources/missing.csv")
+    requests = missing_csv(rows)
+    if args.action == "build":
+        missing.write_bytes(requests)
+    elif not missing.is_file() or missing.read_bytes() != requests:
+        print("Missing source list changed. Check the underlying inventory first.", file=sys.stderr)
+        return 1
     destination = local("sources/acquisition.json")
     if args.action == "build":
         destination.write_bytes(expected)

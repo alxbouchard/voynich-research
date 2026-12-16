@@ -11,6 +11,7 @@ from urllib.parse import unquote, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 GUIDES = (
     "README.md", "AGENTS.md", "CONTRIBUTING.md", "NOTICE.md", "DECOUVERTES.md",
+    "voynich_phase29/sources/README.md",
     "docs/REPRISE.md", "docs/ORDRE_DES_PAGES.md", "docs/PHASES.md", "docs/PIECES_REFERENCES.md", "docs/BILAN.md",
     "docs/SOURCES.md", "docs/JOURNAL.md", "docs/PISTES.md", "docs/REPRODUCTION.md",
     "docs/REPRODUCTION_37_51.md", "sources/README.md", "sources/REGIONS.md",

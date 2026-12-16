@@ -59,7 +59,7 @@ Sur un dépliant, vérifier le panneau et le cadrage. `f70v1.16` illustre un pre
 
 ## Les contributions les plus utiles
 
-1. **Récupérer une preuve manquante.** Rechercher un fichier précis dans le [registre de restitution](../sources/recovery.csv), par exemple `atlas_regions.json` de P26 ou le code absent des phases 23 à 36. Fournir une source redistribuable et une empreinte. Une reconstruction différente mérite une entrée distincte.
+1. **Récupérer une preuve manquante.** Rechercher un fichier précis dans la [liste des pièces recherchées](../sources/missing.csv) puis [vérifier la copie hors ligne](../CONTRIBUTING.md#verifier-une-copie), par exemple `atlas_regions.json` de P26 ou le code absent des phases 23 à 36. Fournir une source redistribuable et une empreinte. Une reconstruction différente mérite une entrée distincte.
 2. **Fournir des témoins indépendants.** Pour la plume, voir le [plan du pilote](../research/2026-12-16-retour-a-lencrier/pilot/README.md) et ses [critères d’arrêt](../research/2026-12-16-retour-a-lencrier/pilot/DECISIONS.md). Une tâche documentée, la vidéo des trempages et l’image finale permettent de tester la mesure avant de discuter de copie. Pour les images, distinguer une nouvelle annotation aveugle et une réserve de feuillets réellement intacte.
 3. **Vérifier une cote ou une lecture historique.** Le [dossier Prague–Rome](../research/2026-12-15-prague-rome/RAPPORT.md) documente la mention d’un envoi en 1639. Le [recto 354](../research/2026-12-15-prague-rome/COTES_354R.md) reste à contrôler. Une mention de pièces jointes ne livre pas leur texte.
 

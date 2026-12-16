@@ -30,6 +30,10 @@ python3 -B tools/recover.py --available --ivtff --json
 - **Controls.** S127 succeeded on artificial examples and missed its manuscript criteria. S146 documents layout effects. S159 also works on generated strings. S161 failed the metal-tip calibration. Its simulations allow the same optical profile under different histories. Do not infer meaning, authorship, copying, fabrication, sectarian intent or an ink refill from these alone. Phase 51 remains incomplete.
 - **Reproducibility.** The offline check tests integrity and navigation. It does not run historical solvers. P18–22 are restored verbatim. P23–36 are incomplete. For missing files see [the ledger](sources/recovery.csv) and `python3 -B tools/recovery.py find atlas_regions`. P37–51 have a [separate replay guide](docs/REPRODUCTION_37_51.md). Do not start expensive runs by default.
 
+## If you have old files
+
+The [missing source list](sources/missing.csv) groups the outstanding references by requested path and hash, with IDs and report paths. Use `python3 -B tools/recovery.py identify FILE` on one authorized local file. A match with `has_route: false` is a lead even if the filename changed. Keep logs private. [Check provenance and terms before submitting](CONTRIBUTING.md#verifier-une-copie). P25’s historical instructions refer to a blind review kit whose cards are currently missing. Keep the answer key and the reader separate.
+
 ## Before testing a claim
 
 Write down what would falsify it, what would favor it over the strongest alternative and whether the available evidence can deliver both outcomes. Stop when the third answer is no. A new experiment needs a genuinely different prediction, an appropriate positive control, a realistic competing mechanism, a fixed decision rule and untouched evaluation units. Specify how to abstain. If a control fails, report the failure before scoring the manuscript. Label post-hoc work as exploratory. Independent review must come from an actual independent reader.

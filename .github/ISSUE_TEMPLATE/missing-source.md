@@ -10,7 +10,7 @@ Phase or study ID, pinned commit, report and exact path or locus. Include the so
 
 ## Reproduction
 
-Command, source URL, access date, observed result and any mismatch. Remove private URLs, credentials, personal paths and private correspondence.
+Use `python3 -B tools/recovery.py identify FILE` locally for a possible match. See [missing files](https://github.com/alxbouchard/voynich-research/blob/main/sources/missing.csv). Keep logs private. Include the command without local paths, public source URL, access date, observed result and any mismatch. Remove private URLs, credentials, personal paths and private correspondence.
 
 ## Proposed resolution
 
