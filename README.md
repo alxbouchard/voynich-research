@@ -4,6 +4,8 @@
 
 **Aucun passage déchiffré.** Peut-on repérer le moment où la plume retourne à l’encrier ? Sur un profil moderne, la méthode retrouve 75,8 % des sauts artificiels forts. Le seuil de 80 % impose l’arrêt avant l’essai réel. Au pinceau, on retrouve les contrastes voulus par un calligraphe. Aucune recharge attribuée au Voynich. [Étude 161](research/2026-12-16-retour-a-lencrier/RAPPORT.md) · [Graphique en anglais](research/2026-12-16-retour-a-lencrier/resultats/control.png) · [Methods and checks](research/2026-12-16-retour-a-lencrier/METHODS.md)
 
+**Deux vérifications à préparer.** [Fiche pour huit calligraphes et protocole à l’aveugle](research/2026-12-16-retour-a-lencrier/pilot/README.md) · [Seuils et arrêt](research/2026-12-16-retour-a-lencrier/pilot/DECISIONS.md) · [APUG 557, bobine 3550, position 07](research/2026-12-15-prague-rome/COTES_354R.md). Le recto 354 reste à vérifier. Aucune nouvelle donnée de scripteur dans ce dossier.
+
 Sur 31 des 41 anneaux, les raccords appris dans les paragraphes favorisent l’ordre transcrit face à l’ordre inverse dans les trois préparations. Le même test réussit aussi sur des suites fabriquées sans message. [Études 158 à 160](research/2026-12-15-le-debut-du-cercle/RAPPORT.md) · [Les 41 détails de Yale](research/2026-12-15-le-debut-du-cercle/PHOTOS.md) · [Methods and checks](research/2026-12-15-le-debut-du-cercle/METHODS.md) · [English film source](research/2026-12-15-le-debut-du-cercle/film/README.md)
 
 [Les lignes que Baresch dit avoir jointes en 1639](research/2026-12-15-prague-rome/RAPPORT.md) · [Que voulait-on cacher ? Deux lectures du latin](research/2026-12-15-prague-rome/LECTURE_353V.md) · [Archive audit in English](research/2026-12-15-prague-rome/METHODS.md)
