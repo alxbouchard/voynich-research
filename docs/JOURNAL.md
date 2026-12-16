@@ -8,7 +8,7 @@ La [révision indiquée par Tyler Harris dans la PR 9](https://github.com/alxbou
 
 Le [registre](../sources/README.md) distingue les octets récupérés, les références au fonds d’origine et les pièces qui manquent. L’index des études a reçu des identifiants rétrospectifs pour rendre la navigation stable. La réorganisation conserve les résultats, y compris les contrôles qui ont échoué. Aucune expérience scientifique supplémentaire ne s’ajoute au décompte.
 
-### Complément du même jour
+### État archivé dans le dossier de lecture à la révision 76b96cd
 
 - [Index des sources](../sources/README.md) et [plan d’acquisition](../sources/acquisition.json). Cinq compléments déposés sur Drive, 304 070 311 octets. Pour les 583 références de fichiers du registre, 345 ont un chemin de restitution vérifié et 238 restent sans voie vérifiée. Avec les huit éditions IVTFF, l’export testé donne 343 chemins et 295 empreintes distinctes. Cette couverture porte sur les inventaires cités. Elle ne mesure pas la part des expériences reproductibles.
 - Recherche par chemin dans les 1 300 commits accessibles sur huit branches Git lors de la vérification de [052b096](https://github.com/alxbouchard/voynich-research/commit/052b09627984b862fe4b844f5f5d826a1216bf63). Aucun des 232 chemins de fichiers restants n’apparaissait à l’identique. Cette recherche ne couvre pas les noms différents, les anciennes pièces jointes, les révisions non accessibles ni les archives privées.
@@ -16,6 +16,12 @@ Le [registre](../sources/README.md) distingue les octets récupérés, les réf�
 - [P28 et P29](../tools/rebuild_texts.py). Les textes de contrôle reconstitués concordent avec les deux inventaires, soit 222 060 mots italiens et 53 336 mots latins selon la normalisation conservée. Les fichiers sources de l’expérience restent incomplets.
 - [P30](../sources/EDITION.md). Les trois images sont des vues réduites, y compris les deux JPEG décrits comme natifs dans la provenance historique. Les paramètres retrouvés restituent les trois empreintes sans modifier la note initiale. Les [46 PNG de P40–42 et P44–46](../sources/PANELS.md) correspondent aux manifestes antérieurs.
 - [Ordre des pages](ORDRE_DES_PAGES.md). Synthèse de S90 et S149–151. Les deux modèles de reliure et leurs limites viennent des tables existantes. Les commandes de consultation n’ajoutent ni nouvelle étude ni déchiffrement.
+
+### Complément après le dossier de lecture
+
+Le [texte d’Austen de P24](../voynich_phase24/sources/austen_1342.txt) provient d’une version historique de Gutenberg. Les [quatre cas de régression de P29](../voynich_phase29/sources/README.md) fournissent seize fichiers de texte, auxquels s’ajoute la notice d’origine. Les dix-huit empreintes concordent. Les quatre fichiers de réponses manquent et les cas sont déjà connus.
+
+Le [plan actuel](../sources/acquisition.json) permet de récupérer 363 des 583 références de fichiers, soit 353 chemins et 305 empreintes. Les huit éditions IVTFF portent l’export à 361 chemins et 311 empreintes. Les 220 références encore sans voie de récupération sont identifiables dans le [registre](../sources/recovery.csv).
 
 ## 16 décembre 2026 UTC · Étude 161
 

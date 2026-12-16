@@ -6,6 +6,7 @@
 - [Phases 1 à 17 et recadrages P31](../sources/README.md) · `python3 -B tools/recover.py --omitted` indique les fichiers à obtenir avant export. Le même outil accepte `--ivtff` pour les huit versions des transcriptions.
 - [Phases 18 à 22](../reproduction/phase18-22.json) · `python3 -B tools/catalogue.py check` contrôle les cinq manifestes et leurs 1 314 entrées.
 - [P28 et P29](../tools/rebuild_texts.py) · `python3 -B tools/rebuild_texts.py` vérifie les témoins préparés et les deux inventaires. [P30](../sources/EDITION.md) · les trois images de la mini-édition sont réduites. Leur restitution retrouve les trois empreintes.
+- [P24 et P29](../voynich_phase29/sources/README.md) · `python3 -B tools/restore_controls.py` contrôle le livre d’Austen, la notice et 16 témoins historiques. Les quatre fichiers `truth.json` demeurent absents. Ces témoins ont déjà été utilisés.
 - [Phases 23 à 36](../sources/recovery.csv) · les rapports sont disponibles, une partie des entrées et programmes manque. `python3 -B tools/recovery.py find voynich_phase24/src` affiche les références cibles.
 
 **Pour les phases 37 à 51**, suivre le [guide de vérification et de rejeu](REPRODUCTION_37_51.md). Les commandes historiques supposent des données qui doivent d’abord être préparées dans un dossier distinct. Le [registre technique](../reproduction/README.md) distingue les entrées fournies, les acquisitions, les dérivés et les journaux privés.

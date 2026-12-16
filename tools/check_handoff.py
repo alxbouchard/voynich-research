@@ -22,6 +22,7 @@ CHECKS = (
     ("recovery", ("tools/recovery.py", "check")),
     ("phase_1_17", ("tools/verify_snapshot.py",)),
     ("phase_28_29", ("tools/rebuild_texts.py",)),
+    ("archived_controls", ("tools/restore_controls.py",)),
     ("phase_37_51", ("tools/restore_phases.py", "audit")),
     ("study_156_157", ("tools/verify_156_157.py",)),
     ("tools", ("-m", "unittest", "discover", "-s", "tools", "-p", "test_*.py")),

@@ -6,9 +6,9 @@
   "ledger": {
     "path": "sources/recovery.csv",
     "file_references": 583,
-    "selected_references": 345,
+    "selected_references": 363,
     "directory_references": 5,
-    "without_route": 238
+    "without_route": 220
   },
   "input_bytes": 1290165195,
   "sources": [
@@ -1065,6 +1065,13 @@
       "member": ""
     },
     {
+      "path": "voynich_phase24/sources/austen_1342.txt",
+      "sha256": "48e0522844402a86a3ea98f0947ba85ea54838db3c59022299298ed968a5a163",
+      "kind": "file",
+      "source": "voynich_phase24/sources/austen_1342.txt",
+      "member": ""
+    },
+    {
       "path": "voynich_phase24/vendor/timm/LICENSE",
       "sha256": "3621db279bfbb241057694d91c22895b4c5210e3c161ecef89c8402d091eb029",
       "kind": "file",
@@ -1730,6 +1737,13 @@
       "member": ""
     },
     {
+      "path": "voynich_phase29/sources/PHASE28_NOTICE.md",
+      "sha256": "e0e4067de32e4a8530fa200f5370f0aacbacacfeb4763b1d53cd7891b900e1e4",
+      "kind": "file",
+      "source": "voynich_phase29/sources/PHASE28_NOTICE.md",
+      "member": ""
+    },
+    {
       "path": "voynich_phase29/sources/apuleius.xml",
       "sha256": "9267388b224ba0609fbe3b23a04b51b7e93691f94daa6a0f338dcae4fdfd25d3",
       "kind": "copy",
@@ -1755,6 +1769,118 @@
       "sha256": "b02e2bf8f01fc2b155e9e3ea9f7f99c39bafccca7ba9b4e5e5ad493743cbef6d",
       "kind": "copy",
       "source": "voynich_phase28/data/source_texts/latin.txt",
+      "member": ""
+    },
+    {
+      "path": "voynich_phase29/sources/regressions/c012/cipher_fit.txt",
+      "sha256": "28fd08c6dbb8c38265dc0c9344bc1ea24124016d3bea1d69a30decfc2b42bd85",
+      "kind": "file",
+      "source": "voynich_phase29/sources/regressions/c012/cipher_fit.txt",
+      "member": ""
+    },
+    {
+      "path": "voynich_phase29/sources/regressions/c012/cipher_transfer.txt",
+      "sha256": "d4b4f1052de3422a4068800901441de2aeb5c298d8685fbe0b7e137e3865f2f0",
+      "kind": "file",
+      "source": "voynich_phase29/sources/regressions/c012/cipher_transfer.txt",
+      "member": ""
+    },
+    {
+      "path": "voynich_phase29/sources/regressions/c012/plain_fit.txt",
+      "sha256": "db978d81a27683a47c71a084b0e7a4d15151995b4ba82826bfe2be148749e079",
+      "kind": "file",
+      "source": "voynich_phase29/sources/regressions/c012/plain_fit.txt",
+      "member": ""
+    },
+    {
+      "path": "voynich_phase29/sources/regressions/c012/plain_transfer.txt",
+      "sha256": "17bccc158150e242f0f8dd7ddac41406cb3b022578019af9752e198ca2857d3b",
+      "kind": "file",
+      "source": "voynich_phase29/sources/regressions/c012/plain_transfer.txt",
+      "member": ""
+    },
+    {
+      "path": "voynich_phase29/sources/regressions/c013/cipher_fit.txt",
+      "sha256": "8155beb63fa9b2bd6c9a0fd579ff135ef96a3edd0616dd0e45b77e9f235987f0",
+      "kind": "file",
+      "source": "voynich_phase29/sources/regressions/c013/cipher_fit.txt",
+      "member": ""
+    },
+    {
+      "path": "voynich_phase29/sources/regressions/c013/cipher_transfer.txt",
+      "sha256": "e251f4960534c9c7886e2f6f6206b6272530381c1b9dfb9cd6b5002da36e4251",
+      "kind": "file",
+      "source": "voynich_phase29/sources/regressions/c013/cipher_transfer.txt",
+      "member": ""
+    },
+    {
+      "path": "voynich_phase29/sources/regressions/c013/plain_fit.txt",
+      "sha256": "db978d81a27683a47c71a084b0e7a4d15151995b4ba82826bfe2be148749e079",
+      "kind": "file",
+      "source": "voynich_phase29/sources/regressions/c013/plain_fit.txt",
+      "member": ""
+    },
+    {
+      "path": "voynich_phase29/sources/regressions/c013/plain_transfer.txt",
+      "sha256": "17bccc158150e242f0f8dd7ddac41406cb3b022578019af9752e198ca2857d3b",
+      "kind": "file",
+      "source": "voynich_phase29/sources/regressions/c013/plain_transfer.txt",
+      "member": ""
+    },
+    {
+      "path": "voynich_phase29/sources/regressions/c017/cipher_fit.txt",
+      "sha256": "ab961f8f0b5dbeeec6e1ebec8d66e50e1ee4f42b8b9c2389902ea64f8d79c785",
+      "kind": "file",
+      "source": "voynich_phase29/sources/regressions/c017/cipher_fit.txt",
+      "member": ""
+    },
+    {
+      "path": "voynich_phase29/sources/regressions/c017/cipher_transfer.txt",
+      "sha256": "0059e76467cf0316ef7a3fe8b763d3023f070c7976a2ad78cb235b475642729d",
+      "kind": "file",
+      "source": "voynich_phase29/sources/regressions/c017/cipher_transfer.txt",
+      "member": ""
+    },
+    {
+      "path": "voynich_phase29/sources/regressions/c017/plain_fit.txt",
+      "sha256": "74f0075ff3fc903bd5d94ee6158c9ad738fe60133de275e40328f9105dd87e93",
+      "kind": "file",
+      "source": "voynich_phase29/sources/regressions/c017/plain_fit.txt",
+      "member": ""
+    },
+    {
+      "path": "voynich_phase29/sources/regressions/c017/plain_transfer.txt",
+      "sha256": "40cccde0673fd7f86c2d195e1e75e1cc0cb5bda46268d81bde653b8a4b1a13cd",
+      "kind": "file",
+      "source": "voynich_phase29/sources/regressions/c017/plain_transfer.txt",
+      "member": ""
+    },
+    {
+      "path": "voynich_phase29/sources/regressions/c035/cipher_fit.txt",
+      "sha256": "4419c8cc192d356631ac0403febc68866a4fca2b828aa746b5b19b59d1a05273",
+      "kind": "file",
+      "source": "voynich_phase29/sources/regressions/c035/cipher_fit.txt",
+      "member": ""
+    },
+    {
+      "path": "voynich_phase29/sources/regressions/c035/cipher_transfer.txt",
+      "sha256": "7b18de114eea39ec4f16beba596d767240128d792349f6ee5d63813b9fbff4ef",
+      "kind": "file",
+      "source": "voynich_phase29/sources/regressions/c035/cipher_transfer.txt",
+      "member": ""
+    },
+    {
+      "path": "voynich_phase29/sources/regressions/c035/plain_fit.txt",
+      "sha256": "96e8ebc5d0b8f42a57245c842a96ba26c1044f383d7ec3c592a4f592df5bdf11",
+      "kind": "file",
+      "source": "voynich_phase29/sources/regressions/c035/plain_fit.txt",
+      "member": ""
+    },
+    {
+      "path": "voynich_phase29/sources/regressions/c035/plain_transfer.txt",
+      "sha256": "e6608a70be76aa1f7bdb0a4330e1f820149abba36d8b14fea34481f0c027e019",
+      "kind": "file",
+      "source": "voynich_phase29/sources/regressions/c035/plain_transfer.txt",
       "member": ""
     },
     {

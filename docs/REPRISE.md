@@ -14,6 +14,8 @@
 - Les [161 études thématiques](../DECOUVERTES.md) portent les identifiants `S1` à `S161`. Les deux séries sont distinctes. Dans les premières entrées, le numéro est un repère éditorial ajouté après coup. Les études 158 à 160 partagent un rapport.
 - L’[index JSON](../sources/research.json) indique le rapport, son empreinte et cinq compléments. Les réserves, corrections et limites font partie du résultat. Lire aussi les fichiers `METHODS`, `DECISIONS` et `APRES` quand ils existent.
 
+Pour un exemple de restauration, consulter [les quatre cas historiques de P29](../voynich_phase29/sources/README.md). Le [plan d’acquisition à jour](../sources/acquisition.json) inclut les ajouts postérieurs au dossier de lecture.
+
 Depuis la racine, avec Python 3.9 ou plus récent, sans installation ni réseau pour ces commandes.
 
 ```sh

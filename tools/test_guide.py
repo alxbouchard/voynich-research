@@ -126,28 +126,41 @@ class Navigation(unittest.TestCase):
 
 
 class Acquisition(unittest.TestCase):
+    def test_exposed_controls_are_not_new_answers(self):
+        selected = recover.selected([], False, available=True)
+        for case in ("c012", "c013", "c017", "c035"):
+            folder = f"voynich_phase29/sources/regressions/{case}/"
+            files = {folder + f"{kind}_{part}.txt" for kind in ("plain", "cipher")
+                     for part in ("fit", "transfer")}
+            self.assertEqual({p for p in selected if p.startswith(folder)}, files)
+            for p in files:
+                self.assertEqual(hashlib.sha256((ROOT / p).read_bytes()).hexdigest(),
+                                 selected[p]["sha256"])
+            self.assertTrue(any(r["path"] == folder + "truth.json" and not recover.routed(r)
+                                for r in rows("recovery")))
+
     def test_handoff_exports(self):
         ledger = rows("recovery")
         eligible = [r for r in ledger if recover.routed(r)]
         unavailable = [r for r in ledger if r["sha256"] and not recover.routed(r)]
-        self.assertEqual((len(eligible), len(unavailable)), (345, 238))
+        self.assertEqual((len(eligible), len(unavailable)), (363, 220))
         refs = recover.selected([], False, available=True)
-        self.assertEqual((len(refs), len({r["sha256"] for r in refs.values()})), (335, 289))
+        self.assertEqual((len(refs), len({r["sha256"] for r in refs.values()})), (353, 305))
         plan = list(recover.source_plan(refs))
         self.assertFalse(any(kind == "unavailable" for _, kind, *_ in plan))
         for path, kind, where, member, item in plan:
             if where.startswith("Voynich_planches_"):
                 self.assertEqual(member, path)
         self.assertIn("caspari-faccini.pdf", {job[2] for job in plan})
-        self.assertEqual(len(recover.selected([], False, ivtff=True, available=True)), 343)
+        self.assertEqual(len(recover.selected([], False, ivtff=True, available=True)), 361)
         self.assertEqual(len(recover.replay_sources()), 3)
 
     def test_machine_plan(self):
         with patch.object(recover, "fetch", side_effect=AssertionError("no network")):
             plan = recover.manifest(recover.selected([], False, True, True))
-            self.assertEqual(plan["ledger"], {"path": "sources/recovery.csv", "file_references": 583, "selected_references": 345,
-                                              "directory_references": 5, "without_route": 238})
-            self.assertEqual(len(plan["outputs"]), 343)
+            self.assertEqual(plan["ledger"], {"path": "sources/recovery.csv", "file_references": 583, "selected_references": 363,
+                                              "directory_references": 5, "without_route": 220})
+            self.assertEqual(len(plan["outputs"]), 361)
             self.assertEqual(plan["input_bytes"], 1290165195)
             self.assertEqual(Counter(i["acquisition"] for i in plan["sources"]),
                              {"supply_locally": 8, "opt_in_https": 24})

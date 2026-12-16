@@ -43,7 +43,7 @@ Les deux dernières commandes consultent les références et préparent la liste
 |---|---|---|
 | [research.json](research.json) | 51 phases, 161 études, 5 notes complémentaires | `id`, `report`, `report_sha256`. Les numéros P et S sont distincts. |
 | [documents.csv](documents.csv) | Protocoles, sources, notices, manifestes et méthodes repérés par leur nom | `ids` séparés par des espaces, `path`, `bytes`, `sha256`. Une ligne peut relever de plusieurs études. |
-| [links.csv](links.csv) | 4 426 occurrences de liens Markdown correspondant à 2 650 URL distinctes | `cited_in` et `line` indiquent le contexte. Les URL citées ne sont pas toutes vérifiées. Les liens privés, Drive et certains paramètres sont exclus. |
+| [links.csv](links.csv) | 4 429 occurrences de liens Markdown correspondant à 2 650 URL distinctes | `cited_in` et `line` indiquent le contexte. Les URL citées ne sont pas toutes vérifiées. Les liens privés, Drive et certains paramètres sont exclus. |
 | [references.csv](references.csv) | 21 827 couples fichier–URL dans 358 fichiers JSON, CSV et TSV, soit 13 524 URL distinctes | `first` est un pointeur JSON RFC 6901 ou `RnCm`, en comptant lignes logiques et colonnes à partir de 1, en-têtes compris. `occurrences` donne le nombre de fois que la valeur est citée dans ce fichier. |
 | [commands.csv](commands.csv) | 1 147 appels explicites de scripts Python dans les notes étudiées | `cited_in`, `line`, `program`, `lookup` et `resolved_path`. Le repérage ne lance aucun programme. |
 | [ivtff.csv](ivtff.csv) | 8 versions de transcriptions comparées aux empreintes du [registre antérieur](../research/2026-11-18-consignes-de-couleur/inventaire/REGISTRE.json) | `header` contient l’alphabet. `local` indique ZL et IT incluses. Plusieurs fichiers sont apparentés. |
@@ -132,10 +132,13 @@ Le premier appel demande uniquement la bibliothèque standard. Les deux autres s
 
 **P18–22.** Les cinq dossiers correspondent à [la révision indiquée par Tyler Harris dans la PR 9](https://github.com/alxbouchard/voynich-research/tree/7542c393ad441383c0d9957a1eee999682ba1f03). Voir [les arbres, manifestes et différences avec l’édition précédente](../reproduction/phase18-22.json). Les cinq manifestes couvrent 1 314 entrées. Dix documents qui avaient reçu des corrections éditoriales sont revenus à leurs octets d’origine. Certains liens et exemples de chemins sont historiques. Utiliser [l’index actuel](../docs/PHASES.md) pour naviguer. Les solveurs n’ont pas été relancés pour cette restauration.
 
-**P23–36.** Le dépôt conserve des rapports et une partie des entrées. Les [sources de Timm](../voynich_phase24/vendor/timm/source) et les [trois fichiers Manzoni et Perseus](../voynich_phase28/sources) correspondent aux empreintes attendues. Apulée comporte un saut de ligne de plus que la version amont, comme documenté dans [NOTICE](../NOTICE.md). Deux versions actuelles de [Gutenberg 1342](https://www.gutenberg.org/ebooks/1342) diffèrent du fichier Austen de P24. Aucune n’a été substituée à l’original. Les [témoins préparés](../voynich_phase28/data/source_texts) de Manzoni et d’Apulée ont été reconstitués à partir des livres archivés et vérifiés contre les deux inventaires P28 et P29. On peut extraire une copie de Manzoni pour P29 hors de Git.
+**P23–36.** Le dépôt conserve des rapports et une partie des entrées. Les [sources de Timm](../voynich_phase24/vendor/timm/source) et les [trois fichiers Manzoni et Perseus](../voynich_phase28/sources) correspondent aux empreintes attendues. Apulée comporte un saut de ligne de plus que la version amont, comme documenté dans [NOTICE](../NOTICE.md). L’[édition archivée d’Austen](../voynich_phase24/sources/austen_1342.txt) correspond à l’empreinte de P24. Deux versions plus récentes de Gutenberg 1342 examinées avaient des octets différents. Les [témoins préparés](../voynich_phase28/data/source_texts) de Manzoni et d’Apulée ont été reconstitués à partir des livres archivés et vérifiés contre les deux inventaires P28 et P29. On peut extraire une copie de Manzoni pour P29 hors de Git.
+
+Dans [P29](../voynich_phase29/sources/README.md), les seize fichiers de texte clair et chiffré des quatre cas déjà connus sont vérifiables. Les quatre `truth.json` manquent. Les [inventaires](recovery.csv) de P24 et P29 comptent respectivement 47 références de fichiers récupérables sur 55 et 27 sur 43.
 
 ```sh
 python3 -B tools/rebuild_texts.py
+python3 -B tools/restore_controls.py
 python3 -B tools/recover.py voynich_phase29/sources/manzoni.txt --out ../phase29
 python3 -B tools/recovery.py find voynich_phase24/src
 ```
@@ -152,13 +155,13 @@ Dans les six inventaires figés examinés, 29 chemins distincts sous `src/` sont
 
 | Meilleure piste disponible | Nombre de références de fichiers |
 |---|---:|
-| Octets vérifiés dans le dépôt, dont 80 au chemin demandé | 133 |
+| Octets vérifiés dans le dépôt, dont 98 au chemin demandé | 151 |
 | ZIP du Drive initial | 54 |
 | Cinq compléments du Drive | 132 |
 | Fichiers publics externes contrôlés | 26 |
-| Aucune voie identifiée dans ces sources | 238 |
+| Aucune voie identifiée dans ces sources | 220 |
 
-Le registre offre une voie de restitution pour **345 références sur 583**, soit **335 chemins et 289 contenus distincts**. Les 238 références de fichiers sans voie vérifiée représentent 232 chemins et 228 empreintes. Le [PDF de Caspari et Faccini](https://pure.mpg.de/rest/items/item_3644902_2/component/file_3644903/content) et deux documents déjà décrits dans [files.csv](../reproduction/files.csv) complètent les quinze fichiers de [external.csv](external.csv). Les 133 références disponibles dans Git, toutes phases confondues, et les 133 omissions récupérables de P1 à P17 désignent deux ensembles différents.
+Le registre offre une voie de restitution pour **363 références sur 583**, soit **353 chemins et 305 contenus distincts**. Les 220 références de fichiers sans voie vérifiée représentent 214 chemins et 212 empreintes. Le [PDF de Caspari et Faccini](https://pure.mpg.de/rest/items/item_3644902_2/component/file_3644903/content) et deux documents déjà décrits dans [files.csv](../reproduction/files.csv) complètent les quinze fichiers de [external.csv](external.csv). Les 151 références disponibles dans Git, toutes phases confondues, et les 133 omissions récupérables de P1 à P17 désignent deux ensembles différents.
 
 ### Préparer un export complet du périmètre récupérable
 
@@ -168,6 +171,6 @@ python3 -B tools/recover.py --available --ivtff --inputs ../inputs --fetch-publi
 python3 -B tools/recover.py --available --ivtff --inputs ../inputs --fetch-public --out ../material
 ```
 
-La première commande restitue hors ligne [le JSON directement consultable](acquisition.json). Elle liste les sources à fournir, leurs tailles et empreintes, les sorties prévues et le nombre de références hors couverture. Mettre les huit fichiers `supply_locally` dans `../inputs` sous les noms indiqués. Il s’agit des deux ZIP Yale, de l’archive multispectrale et des cinq compléments. Les 24 petits fichiers `opt_in_https` peuvent être fournis dans le même dossier pour fonctionner sans `--fetch-public`. Le total de ces 32 entrées est de 1 290 165 195 octets. Les huit éditions IVTFF ajoutent huit chemins aux 335, avec réemploi de certains contenus. Chaque sortie est vérifiée sur ses propres octets. Aucune archive entière de session ni programme de recherche n’est exécuté.
+La première commande restitue hors ligne [le JSON directement consultable](acquisition.json). Elle liste les sources à fournir, leurs tailles et empreintes, les sorties prévues et le nombre de références hors couverture. Mettre les huit fichiers `supply_locally` dans `../inputs` sous les noms indiqués. Il s’agit des deux ZIP Yale, de l’archive multispectrale et des cinq compléments. Les 24 petits fichiers `opt_in_https` peuvent être fournis dans le même dossier pour fonctionner sans `--fetch-public`. Le total de ces 32 entrées est de 1 290 165 195 octets. Les huit éditions IVTFF ajoutent huit chemins aux 353, soit **361 sorties pour 311 empreintes distinctes**. Le dossier de lecture figé à `76b96cd` conserve le plan antérieur à la restauration des témoins P24 et P29. Pour télécharger les sources, utiliser [la version courante du plan](acquisition.json). Chaque sortie est vérifiée sur ses propres octets. Aucune archive entière de session ni programme de recherche n’est exécuté.
 
 Ces nombres portent sur les références, avec réemplois. Les liens vers les sources et les membres de ZIP aident à retrouver les fichiers. Le lecteur doit encore contrôler les octets récupérés. Les archives de session indiquées par `source_archive_phase` ou `source_member` sont des pistes de provenance. Leur disponibilité publique n’est pas garantie. [Signaler une source retrouvée ou un lien défectueux](https://github.com/alxbouchard/voynich-research/issues/new?template=missing-source.md).

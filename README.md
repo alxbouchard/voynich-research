@@ -15,7 +15,7 @@ python3 -B tools/guide.py opening f78v-f81r
 python3 -B tools/recover.py --available --ivtff --json
 ```
 
-**Restitution du 16 décembre.** Les [phases 18 à 22](reproduction/phase18-22.json) ont retrouvé leur code et leurs données d’archive. Pour les phases 1 à 17, [133 des 148 références omises](sources/README.md) sont récupérables. Les phases 23 à 36 ont encore des [pièces manquantes](sources/recovery.csv).
+**Restitution du 16 décembre.** Les [phases 18 à 22](reproduction/phase18-22.json) ont retrouvé leur code et leurs données d’archive. Pour les phases 1 à 17, [133 des 148 références omises](sources/README.md) sont récupérables. Les phases 23 à 36 ont encore des [pièces manquantes](sources/recovery.csv). Le [plan d’acquisition actuel](sources/acquisition.json) inclut les [témoins P24 et P29](voynich_phase29/sources/README.md) récupérés après la création du ZIP de lecture. Sur les 583 références de fichiers inventoriées, **363 sont récupérables et 220 restent à retrouver**. Cette mesure décrit les pièces disponibles, sans garantir le rejeu de chaque expérience.
 
 **Les pages sont-elles dans le désordre ?** [Ce qui a été testé sur l’ordre des feuillets](docs/ORDRE_DES_PAGES.md) · [Les images de f78v et f81r](research/2026-12-15-les-deux-moities/resultats/PHOTOS.md). Dans le cahier des bains, le raccord entre les deux conduits reste possible dans les 120 ordres par feuilles successives. L’ordre de lecture reste ouvert.
 
