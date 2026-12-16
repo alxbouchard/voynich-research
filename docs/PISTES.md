@@ -1,8 +1,8 @@
 # Pistes ouvertes et critères de progrès
 
-## État au 15 décembre 2026
+## État au 16 décembre 2026
 
-Les 51 phases et 160 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 161 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
 
 ## Condition de reprise
 
@@ -13,6 +13,8 @@ Avant chaque nouvelle expérience, consigner [les trois questions de décision](
 3. Les données disponibles, les contrôles positifs et les témoins permettent-ils réellement d’obtenir ces deux types de résultats ?
 
 Si la troisième réponse est négative ou indéfendable, ne pas lancer l’expérience. Nommer l’information manquante. Séparer une vérification de reproductibilité d’une nouvelle preuve sur le manuscrit.
+
+**Après l’étude 161 · [Retours à l’encrier](../research/2026-12-16-retour-a-lencrier/RAPPORT.md).** L’essai à la plume s’arrête au contrôle positif sur un profil moderne. Les indications d’un calligraphe au pinceau ne valident pas le geste sur parchemin. Pour reprendre cette piste, il faudrait des recharges et pauses sans recharge filmées, des rotations et retouches, ainsi que les scans finaux correspondants, avec des plumes et supports comparables. Il faudrait réussir sur des scripteurs réservés. Le resserrement près des marges ou des dessins a déjà fait l’objet de [l’étude 93](../research/2026-12-14-reperes-du-copiste/RAPPORT.md). L’arrêt du déchiffrement demeure en vigueur.
 
 **Après les études 158 à 160.** La [préférence d’ordre sur les anneaux](../research/2026-12-15-le-debut-du-cercle/RAPPORT.md) se retrouve aussi dans des suites fabriquées sans message. À bords fixés, chaque tour admet plusieurs ordres à égalité pour le score de direction. Un [échange sur f70v1.12](../research/2026-12-15-le-debut-du-cercle/voisins.svg) conserve même les quatre distances aux voisins. La préférence locale de 75 % ne tient pas. L’étude des initiales s’arrête au contrôle de la main 4. L’arrêt du déchiffrement demeure en vigueur.
 

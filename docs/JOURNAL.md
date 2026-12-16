@@ -2,6 +2,10 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 16 décembre 2026 UTC · Étude 161
+
+[Retour à l’encrier](../research/2026-12-16-retour-a-lencrier/RAPPORT.md). Deux protocoles sur documents modernes, un pour la plume et un pour le pinceau. Arrêt du premier au contrôle positif. Les emplacements sur les essais à la plume restent hors évaluation. Les classements au pinceau ont été enregistrés avant ouverture des repères. Le décompte direct retrouve les résultats du calcul sur les rangs. Le contrôle du quadrillage et le désaccord entre 28 caractères et 29 groupes visuels en 2013 sont des observations faites après le calcul. Aucun paramètre modifié pour les corriger. [Historique et reproduction](../research/2026-12-16-retour-a-lencrier/METHODS.md)
+
 ## 15 décembre 2026 · Restaurer les preuves de calcul
 
 Les notices des phases 37 à 50 renvoyaient à 46 chemins de scripts absents du dépôt public. Quatre autres manquaient à la phase 51. Les 14 livraisons d’origine, les inventaires et le gel permettent de les [retrouver avec leurs auxiliaires](REPRODUCTION_37_51.md). Le commit local mentionné en phase 51 reste indisponible. Les 242 fichiers du gel ont été contrôlés, sans relancer l’entraînement. Les programmes de rejeu des phases 37 à 47 aboutissent à 1 328 fichiers identiques aux références. Le guide indique séparément les essais et les limites des phases 48 à 51. Un [second calcul à partir des tables](../tools/recount_127_146.py) confirme les chiffres des études 127 et 146. La restauration ne change aucune conclusion linguistique.

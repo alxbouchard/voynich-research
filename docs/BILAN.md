@@ -2,6 +2,8 @@
 
 **Aucune traduction validée.** Ce tableau résume les rapports archivés. Il ne constitue pas une nouvelle réplication des expériences.
 
+**16 décembre 2026 · [Étude 161](../research/2026-12-16-retour-a-lencrier/RAPPORT.md).** Les essais portent sur des pièces modernes. Une règle localise 75,8 % des sauts artificiels les plus forts sur le profil d’une pointe métallique. Le seuil de 80 % n’est pas atteint. Sur trois œuvres d’un calligraphe, les neuf reprises signalées donnent 73 comparaisons favorables sur 74 par le contraste et 72 par l’épaisseur. Aucune conclusion sur les trempages d’une plume médiévale.
+
 **15 décembre 2026 · [Étude 157](../research/2026-12-15-deux-couronnes/RAPPORT.md).** Sur 76 positions intérieures du zodiaque, `okaly` et `otaly` donnent la seule proximité à une modification. Les rotations en donnent souvent autant. Même en créditant les lacunes, les deux éditions permettent au plus 16 reprises ainsi définies, en dessous des 26 requises. L’exigence d’un accord strict laisse 43 cas en suspens. La [lettre de Marci](../research/2026-12-15-deux-couronnes/LIVRE_ET_INTERPRETE.md) atteste une attente de lecture au XVIIᵉ siècle. Le projet initial des fabricants demeure inconnu.
 
 **15 décembre 2026 · [Étude 156](../research/2026-12-15-formes-et-legendes/RAPPORT.md).** Le catalogue externe des 1 328 formes uniques dites isolées se reproduit. Remplacer les quarante mots précédents par les suivants conserve le total ZL et modifie 108 statuts. Sans ordre et à longueur et panneau égaux, l’écart entre légendes et paragraphes persiste. Les paires à égalité restent majoritaires.

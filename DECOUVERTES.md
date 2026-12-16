@@ -4,6 +4,8 @@ Les rapports distinguent les lectures des signes, les ressemblances visuelles et
 
 [Bilan final des études 102 à 154](research/2026-12-15-le-compte-des-lignes/BILAN_FINAL.md) · [Findings in English](research/2026-12-15-le-compte-des-lignes/FINDINGS.md) · [Animation, code et texte](research/2026-12-15-le-compte-des-lignes/film/README.md)
 
+[Étude 161 · Un trait plus sombre révèle-t-il un retour à l’encrier ?](research/2026-12-16-retour-a-lencrier/RAPPORT.md) · [Graphique](research/2026-12-16-retour-a-lencrier/resultats/control.png) · [Témoins et vidéos](research/2026-12-16-retour-a-lencrier/SOURCES.md) · [Reproduire les résultats](research/2026-12-16-retour-a-lencrier/METHODS.md)
+
 [Études 158 à 160 · Le début du cercle et le sens des groupes](research/2026-12-15-le-debut-du-cercle/RAPPORT.md) · [Deux formes interchangeables](research/2026-12-15-le-debut-du-cercle/voisins.svg) · [Les 41 détails](research/2026-12-15-le-debut-du-cercle/PHOTOS.md) · [Vérifier les calculs](research/2026-12-15-le-debut-du-cercle/verify.py)
 
 [Étude 157 · Les deux couronnes du Lion](research/2026-12-15-deux-couronnes/RAPPORT.md) · [Le livre et l’interprète](research/2026-12-15-deux-couronnes/LIVRE_ET_INTERPRETE.md) · [Conditions de reprise](research/2026-12-15-deux-couronnes/DECISIONS.md)
@@ -111,6 +113,7 @@ Les rapports distinguent les lectures des signes, les ressemblances visuelles et
 
 | Étude | Observation ou état |
 |---|---|
+| [161 · Le retour à l’encrier](research/2026-12-16-retour-a-lencrier/RAPPORT.md) | Arrêt à la plume sur 5 835 réussites pour 7 701 sauts forts simulés. Au pinceau, neuf repères d’un artiste dominent 73 des 74 comparaisons. Aucun test sur le Voynich. |
 | [160 · Deux places, quatre voisins](research/2026-12-15-le-debut-du-cercle/RAPPORT.md) | À longueur et bords identiques, la règle de ressemblance choisit correctement 28/51, 27/53 et 33/63 fois. La préférence forte de 75 % échoue. |
 | [159 · Dans quel sens ?](research/2026-12-15-le-debut-du-cercle/RAPPORT.md) | Sur 41 tours, 31 succès communs, deux échecs communs et huit désaccords. Sur chaque anneau un autre ordre obtient exactement les mêmes scores. Les 41 anneaux ne représentent que quatre supports. |
 | [158 · Où commence le cercle ?](research/2026-12-15-le-debut-du-cercle/RAPPORT.md) | Les quatre grandes initiales ne repèrent que 5 des 8 débuts de paragraphe de la main 4. L’étalon exigeait 6 succès. Aucune mesure des initiales suivant les marques circulaires. |
