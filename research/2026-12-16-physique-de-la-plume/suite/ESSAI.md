@@ -1,0 +1,37 @@
+# Quelle observation pourrait réfuter le modèle ?
+
+**Proposition de banc d’essai moderne. Aucune donnée humaine ni mesure historique.** Ce document est distinct du [pilote de lecture sur feuilles sèches](../../2026-12-16-retour-a-lencrier/pilot/DECISIONS.md). Il ne modifie aucun de ses critères. Il précise une question que des mesures nouvelles permettraient de trancher.
+
+## 1. Le test minimal
+
+La question est de savoir si **attendre, plume levée sans apport, suffit à changer le dépôt à la reprise**. Utiliser des répétitions indépendantes avec la même préparation, la même pointe et le même support. Un banc qui impose le trajet et la force de contact permettrait d’abord d’isoler la physique. Une main humaine deviendrait utile ensuite pour savoir si l’effet subsiste en écriture ordinaire.
+
+- Contrôler la charge réelle avant le trajet et la vérifier indépendamment. Consigner le type de bec, l’encre, le support, l’angle, la rotation, la force, le trajet, la vitesse de contact, l’humidité et les pertes par évaporation. Ne pas déduire la charge d’un nombre de mots.
+- Filmer sans coupure la pointe, le support et l’encrier avec une échelle de longueur et une horloge vérifiable. Relever séparément les périodes en contact, les levées, les rotations, les changements de pression et les retouches. Une durée globale est insuffisante. Conserver une image finale enregistrée sur des repères de la même feuille.
+- Après des préparations identiques, répartir dans un ordre aléatoire des continuations immédiates, des levées très brèves, des repos de 5, 10 et 15 secondes sans apport et un vrai remplissage à 5 secondes. Contrôler la rotation seule et le même déplacement vers le pot sans mouiller le bec. Mesurer la durée effective. La remise en contact peut à elle seule changer le dépôt. Une levée de durée nulle est une limite mathématique. Pour une vraie série de repos, utiliser des durées de levée également espacées à partir du délai minimal réalisable. Conserver à part le trajet ininterrompu.
+- Mesurer le liquide par un canal indépendant du gris. Par exemple, comparer des dépôts sur supports pesés avec des témoins d’évaporation et des dépôts connus. Valider d’abord les quantités retrouvées, les pertes et la précision. Toute interruption pour peser crée elle-même une pause. Une possibilité est de terminer des répétitions indépendantes à des distances prévues puis de comparer les quantités cumulées. Il faut alors propager l’erreur des deux mesures. Cette méthode ne garantit pas la résolution requise.
+- Réserver des plumes, des lots de support et les dernières durées avant tout choix des paramètres. Fixer l’effectif et les tolérances d’après la variabilité sur des essais de préparation indépendants. Une même plume répétée cent fois n’est pas un échantillon de cent plumes.
+
+## 2. Les prédictions qui séparent les explications
+
+**Réserve unique sans évolution pendant la pause.** À état de départ, vitesse et contact identiques, le temps passé en l’air ne change aucun dépôt. Une variation reproductible au-delà de l’incertitude entre repos de durées différentes, après contrôle des pertes et du contact, réfuterait cette hypothèse précise.
+
+**Échange linéaire entre le haut et la pointe.** Sur un même intervalle de reprise, les différences de quantité déposée entre durées de repos régulièrement espacées doivent décroître selon un rapport commun compris entre zéro et un. Une fois les trois premières durées mesurées, on peut prédire la quatrième. On doit observer le même rapport dans les autres intervalles assez précis. Le passage d’un excédent local à un déficit doit survenir au même endroit pour les différentes durées positives si la préparation, la plume, la vitesse et la pression restent identiques. La distance elle-même doit être estimée sur le matériel réel. Une inversion nette qui se déplace systématiquement avec la durée, ou des gains incompatibles avec le rapport commun, réfuteraient cette version du modèle.
+
+**Vrai apport.** À même état initial, avec pertes contrôlées et sans autre source, une vidange complète doit rendre plus de liquide si du liquide a été ajouté. Un court segment peut cacher cette différence. Le cas calculé de remise à plein augmente les deux réserves par rapport au témoin de même durée et donne davantage de liquide sur tout tronçon fini à geste fixé. Ce résultat n’englobe pas toutes les manières de tremper ou d’essuyer un bec.
+
+**Abstention.** Une absence de différence n’est informative que si les témoins positifs réussissent, si la résolution suffit pour la prédiction étudiée et si les paramètres sont fixés sans réutiliser les données réservées. Des mesures de gris seules ne testent pas la relation géométrique des quantités. Des ordres entre signaux locaux peuvent être comparés uniquement si leur monotonie a été validée dans les conditions de l’essai.
+
+## 3. La difficulté de mesure est réelle
+
+Dans la [configuration illustrative](prediction.csv), l’intervalle de 70 à 75 mm reçoit 7,067 nL sans pause contre 6,668 nL après cinq secondes. Si chaque quantité comporte une erreur relative bornée par la même valeur, il faut **moins de 2,905 % environ** pour garder leur ordre certain. Une erreur absolue commune doit être inférieure à 0,1995 nL environ par mesure pour ces valeurs. Pour le premier intervalle de 5 mm, la marge relative correspondante est de 16,41 %. Ces chiffres illustrent l’écart entre voir la remontée précoce et démontrer le déficit tardif. Ce ne sont ni des seuils applicables à un scan, ni une promesse de précision instrumentale. Dans un véritable essai, il faut aussi inclure les écarts entre charges et entre plumes.
+
+**Règle générale.** Deux mesures positives A et B restent séparées sous des erreurs relatives symétriques bornées par e si `e < |A−B|/(A+B)`. L’égalité permet déjà un contact des intervalles. Lorsque la marge manque, conserver le résultat comme indéterminé.
+
+## 4. Qui a copié, qui a composé ?
+
+Ce serait une autre expérience. Comparer chez les mêmes personnes des passages composés puis recopiés à l’identique après délai. Contrebalancer autant que possible l’ordre avec des textes préparés auparavant et des textes d’autres auteurs. Garder la dictée et la copie de signes sans signification comme témoins. Séparer l’identité des textes, celle des mains, la maîtrise de l’écriture, le temps et la mise en page. Réserver les personnes et les passages avant analyse. Faire juger les pages sèches seules, sans fournir la vidéo, le contenu lisible ou le nom de la tâche au classifieur. La copie de son propre texte implique un ordre imposé et une familiarité particulière. Un résultat limité à cette paire ne suffirait pas.
+
+Un précédent montre l’intérêt d’un repère extérieur. Sur une tablette égyptienne dont le texte peut être lu, [Camilla Di Biase-Dyson, section sur la syntaxe, figures 2–3 et tableau 2](https://journals.sagepub.com/doi/full/10.1177/03075133231214559) rapproche au moins 24 coupures syntaxiques sur 33 ou 34 de reprises supposées. Les reprises sont proposées à partir de la couleur et de l’épaisseur, avec des réserves sur l’usure. Ce ne sont pas des gestes filmés. Transposer la démarche au Voynich en utilisant les mêmes marques pour deviner les phrases puis pour vérifier leurs limites rendrait le raisonnement circulaire.
+
+Les [vidéos et publications déjà examinées](../SOURCES.md) ne fournissent pas cet ensemble de mesures appariées. Aucune personne ne peut être classée à l’aide de cette simulation.

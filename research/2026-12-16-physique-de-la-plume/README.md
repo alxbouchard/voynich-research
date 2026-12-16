@@ -8,6 +8,8 @@ Un scribe peut retremper sa plume avant d’en avoir besoin. L’encre suppléme
 
 ![Les deux traces diffèrent quand une plume arrive à sec. Elles peuvent coïncider quand la charge suffit ou quand le geste sans recharge ralentit.](deposit.png)
 
+**Suite du 16 décembre.** L’[épreuve à vitesse libre](suite/README.md) montre qu’un geste ralenti peut aussi imiter le troisième trait. Une pause sans apport peut renforcer la trace si de l’encre déjà présente atteint la pointe. [Exemple simulé en anglais](suite/The-Pause-Test-30s.mp4) · [Mesures à prévoir](suite/ESSAI.md)
+
 ## Ce que j’ai calculé
 
 Deux plumes identiques commencent pleines. Chacune trace 20 mm à 5 mm/s, quitte la feuille pendant cinq secondes et reprend sur 20 mm. Une seule retourne dans l’encre. Je fais varier la charge et la manière dont le débit baisse à mesure que la réserve se vide. Les traits sont des trajets de référence. Les durées et les quantités simulées ne sont pas des mesures médiévales.
