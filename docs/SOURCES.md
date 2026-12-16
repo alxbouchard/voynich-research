@@ -2,7 +2,7 @@
 
 ## Dossier de documentation partagé
 
-[Documentation de recherche sur Google Drive](https://drive.google.com/drive/folders/1bHdug2Ng5kM1uNuCQiDq9LqFK9kDE2hm?usp=sharing), dossier fourni par Alex. Ce lien donne accès à sa collection documentaire ; les droits d'accès dépendent du partage Google Drive. Le contenu de ce dossier n'a pas été réinventorié lors de l'ajout du lien. Les empreintes ci-dessous concernent les sources effectivement archivées dans le projet.
+[Documentation de recherche sur Google Drive](https://drive.google.com/drive/folders/1bHdug2Ng5kM1uNuCQiDq9LqFK9kDE2hm?usp=sharing), dossier fourni par Alex. Le [catalogue filtrable](https://docs.google.com/spreadsheets/d/1WkTmqKtmMefAdOCzk-jrXB_nlGRB61rrqXzjY0KlGt4/edit) et le [registre versionné](../sources/README.md) donnent les fichiers, les empreintes et les modalités de vérification au 16 décembre 2026. Ils distinguent les copies sur Drive, les liens vers les fournisseurs d’origine et les pièces encore absentes.
 
 Les manifestes de chaque phase contiennent les versions, les SHA-256, les commits et le niveau d'accès effectivement obtenu. Cette page est un point d'entrée ; une référence ne signifie pas que tous ses résultats ont été reproduits.
 

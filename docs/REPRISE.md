@@ -1,0 +1,53 @@
+# Reprendre l’enquête Voynich
+
+**État au 16 décembre 2026.** On sait prédire certains choix de tracé et certaines successions de signes. On ne dispose d’aucune règle capable de lire un passage nouveau avec une vérification indépendante. Le manuscrit reste indéchiffré dans ce projet.
+
+[Accueil](../README.md) · [Instructions pour les agents](../AGENTS.md) · [Sources](../sources/README.md) · [Contribuer](../CONTRIBUTING.md) · [Résultats détaillés](../DECOUVERTES.md)
+
+## Trouver le bon point de départ
+
+- Les [51 phases](PHASES.md) portent les identifiants `P1` à `P51`. Le [bilan](BILAN.md) associe question, observation et limite.
+- Les [161 études thématiques](../DECOUVERTES.md) portent les identifiants `S1` à `S161`. Les deux séries sont distinctes. Dans les premières entrées, le numéro est un repère éditorial ajouté après coup. Les études 158 à 160 partagent un rapport.
+- L’[index JSON](../sources/research.json) indique le rapport, son empreinte et cinq compléments. Les réserves, corrections et limites font partie du résultat. Lire aussi les fichiers `METHODS`, `DECISIONS` et `APRES` quand ils existent.
+
+Depuis la racine, avec Python 3.9 ou plus récent, sans installation ni réseau pour ces commandes.
+
+```sh
+python3 -B tools/check_handoff.py
+python3 -B tools/guide.py search légende
+python3 -B tools/guide.py phase 25
+python3 -B tools/guide.py study 146
+python3 -B tools/guide.py sources S146 --json
+python3 -B tools/guide.py entry S161-model-followup
+```
+
+## Ce qu’il faut conserver d’une enquête à l’autre
+
+| Question | Ce que montrent les dossiers | Limite à conserver |
+|---|---|---|
+| Les étiquettes nomment-elles les dessins ? | [P23](../voynich_phase23/RAPPORT.md) retrouve des débuts d’étiquettes particuliers. [P25](../voynich_phase25/RAPPORT.md) mesure un contraste de −0,019 avec p = 0,625. [P26](../voynich_phase26/RAPPORT.md) trouve au mieux 64 affectations admissibles pour un seuil de 100. | Échantillon insuffisant pour cette comparaison. Impossible d’en tirer une traduction ou d’exclure toute relation image-texte. |
+| Peut-on retrouver une clé ? | [S127](../research/2026-12-15-ordre-des-mots/RAPPORT.md) retrouve 235 correspondances sur 238 sur sept livres artificiellement encodés. Sur 23 autres pages du Voynich après ajustement sur 20, l’ordre est prédit à 52,35 % pour 55 % requis. | Les trois critères manquent sur le manuscrit. Ce test particulier ne tranche pas la langue. [P51 et sa prolongation](../voynich_phase51_longbudget/fin_deux_essais/RAPPORT.md) n’ont mené que deux essais sur cinq au point prévu. |
+| Le scribe adapte-t-il ses signes ? | En [S146](../research/2026-12-15-blanc-au-dessus/RAPPORT.md), pour 949 sites sur 184 lignes, l’association entre hauteur et espace libre est positive sur 20 pages sur 21. f104r est l’exception. Pour le choix du signe, le bilan est de 14 sur 21. | Six supports dans ce décompte. Contrôler l’emplacement, la main et l’espace disponible avant d’attribuer une différence à la langue. [Recompter S127 et S146](../tools/recount_127_146.py). |
+| La régularité suffit-elle à expliquer le texte ? | [S159](../research/2026-12-15-le-debut-du-cercle/RAPPORT.md) préfère l’ordre transcrit à l’inverse dans 31 anneaux sur 41, sur quatre supports. Sur chacun, un autre ordre donne le même score. Le test réussit aussi sur des suites construites sans message. | Un mécanisme imitatif peut satisfaire ce critère. On ignore si le manuscrit véhicule un message, et l’intention de ses auteurs reste hors de portée de ce test. |
+| Une reprise d’encre révèle-t-elle une pause ou une copie ? | [S161](../research/2026-12-16-retour-a-lencrier/RAPPORT.md) localise 5 835 des 7 701 sauts artificiels forts à la pointe métallique, soit 75,8 % pour 80 % exigés. Les neuf reprises au pinceau proviennent d’un seul artiste. | Arrêt avant mesure sur le Voynich. Dans la [simulation](../research/2026-12-16-physique-de-la-plume/suite/README.md), la vitesse et la redistribution d’encre suffisent à rendre des histoires différentes compatibles avec le profil observé. |
+
+## Exemple vérifiable en une minute
+
+```sh
+python3 -B tools/guide.py folio f82v.44
+python3 -B tools/guide.py folio f82v.45 --json
+```
+
+1. [ZL, ligne 4912](../voynich_20261028/data/ZL3b-n.txt#L4912) et [IT, ligne 3265](../voynich_20261028/data/IT2a-n.txt#L3265) portent `<f82v.44,~Ln>     okol`. Au locus voisin `f82v.45`, les lectures sont `okoldy` et `otoldy`. Conserver cette divergence.
+2. Ouvrir le [détail Yale](https://collections.library.yale.edu/iiif/2/1006223/1750,2380,610,640/full/0/default.jpg) ou retrouver la [région d’origine](../sources/regions.csv) dans l’archive de recadrages. L’[audit P14, entrée 9](../voynich_phase14/results/image_audit.json) situe la forme à gauche d’une figure au bord d’un bassin vert. Le cadrage a été fait en connaissance du texte.
+3. Le voisinage est observable. Le référent demeure inconnu. Il pourrait s’agir d’un nom propre, d’une action, d’un attribut, d’un terme lié au bassin ou d’autre chose. Rien ne permet de traduire `okol` par « femme » ou d’établir une grossesse.
+
+Sur un dépliant, vérifier le panneau et le cadrage. `f70v1.16` illustre un premier recadrage erroné puis une correction exploratoire. Une édition vide reste une absence de lecture. Les systèmes de transcription diffèrent et certaines éditions dérivent d’autres.
+
+## Les contributions les plus utiles
+
+1. **Récupérer une preuve manquante.** Rechercher un fichier précis dans le [registre de restitution](../sources/recovery.csv), par exemple `atlas_regions.json` de P26 ou le code absent des phases 23 à 36. Fournir une source redistribuable et une empreinte. Une reconstruction différente mérite une entrée distincte.
+2. **Fournir des témoins indépendants.** Pour la plume, voir le [plan du pilote](../research/2026-12-16-retour-a-lencrier/pilot/README.md) et ses [critères d’arrêt](../research/2026-12-16-retour-a-lencrier/pilot/DECISIONS.md). Une tâche documentée, la vidéo des trempages et l’image finale permettent de tester la mesure avant de discuter de copie. Pour les images, distinguer une nouvelle annotation aveugle et une réserve de feuillets réellement intacte.
+3. **Vérifier une cote ou une lecture historique.** Le [dossier Prague–Rome](../research/2026-12-15-prague-rome/RAPPORT.md) documente la mention d’un envoi en 1639. Le [recto 354](../research/2026-12-15-prague-rome/COTES_354R.md) reste à contrôler. Une mention de pièces jointes ne livre pas leur texte.
+
+Le parcours de l’atlas porte sur 213 vues et 342 grandes régions d’après P26. Les 970 loci sans examen individuel dans P25–26 ne sont pas des couples validés. Les anciens feuillets réservés déjà vus ne peuvent servir de validation aveugle pour une nouvelle hypothèse. [Avant de lancer un test](PISTES.md), indiquer les deux résultats discriminants et vérifier que les données permettraient de les observer.

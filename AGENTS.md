@@ -1,0 +1,37 @@
+# Start here · Voynich MS 408
+
+This is a research archive and a place to test new predictions. **No reading of a passage, language, key or word meaning has been independently established here.** Preserve null results, corrections and failed calibrations. [Briefing in French](docs/REPRISE.md) · [Sources and downloads](sources/README.md) · [Contribute](CONTRIBUTING.md)
+
+## First five minutes
+
+1. Record the exact revision (`git rev-parse HEAD`) and inspect `git status --short`. Work from a clean copy or a separate branch. A GitHub source ZIP works for the offline checks if freshly extracted. Use Python 3.9+ from the repository root. The following commands need only the standard library and no downloads.
+
+```sh
+python3 -B tools/check_handoff.py
+python3 -B tools/guide.py phase 26
+python3 -B tools/guide.py study 146
+python3 -B tools/guide.py sources S146 --json
+python3 -B tools/guide.py folio f82v.44 --json
+python3 -B tools/guide.py search encrier
+```
+
+2. Read [the phase table](docs/BILAN.md), [the thematic index](DECOUVERTES.md) and [the stop rules](docs/PISTES.md). Find the original report, protocol, decisions, data and controls for the closest earlier work. Search the full texts as well. `search` covers summaries. Follow negative findings and later corrections before proposing a rerun.
+3. For machine ingestion use [research.json](sources/research.json) with IDs `P1`–`P51`, `S1`–`S161` and five additional notes. Join [documents](sources/documents.csv) and [citations](sources/links.csv) using space-separated `ids`. Some studies share a report. An empty ID means a project-level or unassigned record. Cite the path, exact revision and row or locus in your answer. A link alone does not show that the source was read or its method reproduced.
+
+## Limits to carry forward
+
+- **Images and words.** Transliterated forms such as `okol` are labels for groups of signs. At f82v.44 a nearby figure and pool do not establish a referent. Compare f82v.45 across editions. Keep raw lines, alphabets, doubtful marks, candidates for folded panels, the image ID, coordinate system and actual visual inspection separate. Three P31 crops were mislocalized. The tool flags these. P25–26 did not establish a general image dictionary.
+- **Sampling.** A view can include several panels. A view, a text locus, a drawing, a physical leaf and a hand are different units. The atlas reports 213 views and 342 broad regions. It did not independently inspect 970 label loci. Previously opened reserves cannot validate hypotheses chosen after looking. Multiple transcriptions, crops or trials on the same leaf are not independent samples.
+- **Controls.** S127 succeeded on artificial examples and missed its manuscript criteria. S146 documents layout effects. S159 also works on generated strings. S161 failed the metal-tip calibration. Its simulations allow the same optical profile under different histories. Do not infer meaning, authorship, copying, fabrication, sectarian intent or an ink refill from these alone. Phase 51 remains incomplete.
+- **Reproducibility.** The offline check tests integrity and navigation. It does not run historical solvers. P18–22 are restored verbatim. P23–36 are incomplete. For missing files see [the ledger](sources/recovery.csv) and `python3 -B tools/recovery.py find atlas_regions`. P37–51 have a [separate replay guide](docs/REPRODUCTION_37_51.md). Do not start expensive runs by default.
+
+## Before testing a claim
+
+Write down what would falsify it, what would favor it over the strongest alternative and whether the available evidence can deliver both outcomes. Stop when the third answer is no. A new experiment needs a genuinely different prediction, an appropriate positive control, a realistic competing mechanism, a fixed decision rule and untouched evaluation units. Specify how to abstain. If a control fails, report the failure before scoring the manuscript. Label post-hoc work as exploratory. Independent review must come from an actual independent reader.
+
+## When changing the repository
+
+- Preserve archived trees, file hashes, raw transcriptions and historical failures. Keep new work in a separate, dated folder. Link corrections without rewriting the original results. Follow [the contribution workflow](CONTRIBUTING.md) for metadata, tests and review.
+- Check [credits and terms](NOTICE.md) for each source. Keep unlicensed data, original large downloads, personal paths, tokens and private conversations out of commits. Do not copy file contents merely because a public URL is available. Never run downloaded material as a setup step.
+- Acquisition is opt-in. First obtain a plan from `tools/recover.py`. Export into a new directory outside this checkout. A digest mismatch is grounds to stop and document a version difference.
+- Report exactly which checks you ran, which inputs were actually available and which conclusions remain open. Do not claim full replication on the basis of a matching checksum.

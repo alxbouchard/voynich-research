@@ -1,5 +1,20 @@
 # Voynich : carnet de recherche et expériences
 
+**Aucun déchiffrement validé.** Pour reprendre le travail, commencer par [les conclusions, limites et trois priorités](docs/REPRISE.md). [Instructions pour agents IA](AGENTS.md) · [Contribuer](CONTRIBUTING.md) · [Sources et fichiers à récupérer](sources/README.md) · [Index du Drive](https://docs.google.com/spreadsheets/d/1WkTmqKtmMefAdOCzk-jrXB_nlGRB61rrqXzjY0KlGt4/edit)
+
+**For researchers and AI agents.** [Start here](AGENTS.md) · [Research index as JSON](sources/research.json) · [Image and transcription lookup](sources/README.md) · [Submit a correction or test](CONTRIBUTING.md). The project has no verified translation. These commands work offline with Python 3.9+ from the repository root.
+
+```sh
+python3 -B tools/check_handoff.py
+python3 -B tools/guide.py study 146
+python3 -B tools/guide.py folio f82v.44
+python3 -B tools/guide.py sources S146 --json
+```
+
+**Restitution du 16 décembre.** Les [phases 18 à 22](reproduction/phase18-22.json) ont retrouvé leur code et leurs données d’archive. Pour les phases 1 à 17, [133 des 148 références omises](sources/README.md) sont récupérables. Les phases 23 à 36 ont encore des [pièces manquantes](sources/recovery.csv).
+
+## Derniers résultats
+
 **Mise à jour du 16 décembre 2026.** 51 phases et 161 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
 
 **Aucun passage déchiffré.** Peut-on repérer le moment où la plume retourne à l’encrier ? Sur un profil moderne, la méthode retrouve 75,8 % des sauts artificiels forts. Le seuil de 80 % impose l’arrêt avant l’essai réel. Au pinceau, on retrouve les contrastes voulus par un calligraphe. Aucune recharge attribuée au Voynich. [Étude 161](research/2026-12-16-retour-a-lencrier/RAPPORT.md) · [Graphique en anglais](research/2026-12-16-retour-a-lencrier/resultats/control.png) · [Methods and checks](research/2026-12-16-retour-a-lencrier/METHODS.md)
@@ -106,7 +121,7 @@ Sur les premières lignes de paragraphe, l’écriture varie avec [l’espace qu
 
 **Documentation sur Google Drive : [ouvrir le dossier partagé](https://drive.google.com/drive/folders/1bHdug2Ng5kM1uNuCQiDq9LqFK9kDE2hm?usp=sharing).** Ce dossier a été fourni par Alex pour centraliser la documentation de recherche. Ses autorisations de partage sont gérées dans Google Drive.
 
-Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les soixante-dix-sept études du 12 au 15 décembre de celle de Codex. Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
+Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les 78 études du 12 au 16 décembre de celle de Codex. Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
 
 ## Commencer
 
@@ -177,7 +192,7 @@ Détail dans [DECOUVERTES](DECOUVERTES.md) et la [veille](docs/VEILLE_2026-12.md
 
 Les dossiers historiques `voynich_20261028/` et `voynich_phase2/` à `voynich_phase51/` restent côte à côte pour préserver les chemins des scripts. Le dossier de phase 1 s'appelle `voynich_20261028` pour une raison historique. Chaque phase conserve ses propres conventions de filtrage, ses unités et ses critères ; les chiffres ne sont pas automatiquement comparables entre phases.
 
-Les gros fichiers textuels sont conservés sous forme gzip, sans perte, dans `artifacts/compressed/`. Leur chemin d'origine et leur SHA-256 figurent dans [l'inventaire](artifacts/file_index.json). Les images sources et les grandes matrices binaires sont référencées séparément. Les 17 rapports PDF des premières phases et leur extraction textuelle sont inclus ; les phases 18 à 51 et les études thématiques ont un `RAPPORT.md` dans leur dossier.
+Les gros fichiers textuels sont conservés sous forme gzip, sans perte, dans `artifacts/compressed/`. Leur chemin d'origine et leur SHA-256 figurent dans [l'inventaire](artifacts/file_index.json). Les images sources et les grandes matrices binaires sont référencées séparément. Les 17 premiers rapports sont disponibles en PDF et en texte. Pour les phases suivantes et les études thématiques, [l’index](sources/research.json) indique le fichier exact de chaque rapport, y compris les documents partagés entre plusieurs études.
 
 ```bash
 python3 tools/verify_snapshot.py

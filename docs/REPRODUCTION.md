@@ -1,5 +1,11 @@
 # Reproduire et vérifier
 
+**Contrôle initial hors ligne.** Depuis une copie vierge, lancer `python3 -B tools/check_handoff.py` avec Python 3.9 ou plus récent. Le contrôle vérifie les inventaires, la navigation, les octets archivés et les tests des outils. Il laisse les fichiers compressés en place.
+
+- [Phases 1 à 17 et recadrages P31](../sources/README.md) · `python3 -B tools/recover.py --omitted` indique les fichiers à obtenir avant export. Le même outil accepte `--ivtff` pour les huit versions des transcriptions.
+- [Phases 18 à 22](../reproduction/phase18-22.json) · `python3 -B tools/catalogue.py check` contrôle les cinq manifestes et leurs 1 314 entrées.
+- [Phases 23 à 36](../sources/recovery.csv) · les rapports sont disponibles, une partie des entrées et programmes manque. `python3 -B tools/recovery.py find voynich_phase24/src` affiche les références cibles.
+
 **Pour les phases 37 à 51**, suivre le [guide de vérification et de rejeu](REPRODUCTION_37_51.md). Les commandes historiques supposent des données qui doivent d’abord être préparées dans un dossier distinct. Le [registre technique](../reproduction/README.md) distingue les entrées fournies, les acquisitions, les dérivés et les journaux privés.
 
 ## 1. Vérifier l'édition
@@ -44,7 +50,7 @@ Ces commandes réécrivent leurs résultats. Pour préserver la référence, tra
 
 Les sources photographiques Yale, les TIFF multispectraux et certaines matrices binaires ne sont pas inclus dans Git. Leur inventaire est dans `artifacts/omitted_binary_assets.json`. Les sources officielles sont décrites dans `docs/SOURCES.md` et les manifestes d'origine. Certaines petites figures dérivées sont également omises ; elles peuvent être régénérées lorsque les données sources correspondantes sont présentes.
 
-Les archives de reproduction complètes déjà produites restent les ensembles les plus simples pour reproduire une phase dépendant d'images. Les modèles de langue binaires régénérables se reconstruisent avec les scripts de préparation de chaque phase. Aucun téléchargement de TIFF ou recalcul coûteux ne se lance automatiquement.
+Les [compléments du Drive](../sources/supplements.csv) incluent des recadrages, la matrice de la phase 17, des figures et des tables binaires. Voir [les étapes de restitution](../sources/DERIVATIVES.md). Aucun téléchargement de TIFF ou recalcul scientifique ne se lance automatiquement.
 
 Pour la phase 17, la cryptanalyse utilise les deux fichiers IVTFF inclus. L'analyse spectrale requiert en plus `data/f116v_native_roi_22bands.npz`, ou les captures brutes référencées. Ne pas annoncer une reproduction spectrale si seule la cryptanalyse a été exécutée.
 

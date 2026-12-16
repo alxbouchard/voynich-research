@@ -1,5 +1,7 @@
 # Pistes ouvertes et critères de progrès
 
+[Proposer un test avec des critères de décision](../.github/ISSUE_TEMPLATE/discriminating-test.md) · [Aider à retrouver une source](../sources/README.md) · [Consignes de contribution](../CONTRIBUTING.md)
+
 ## État au 16 décembre 2026
 
 Les 51 phases et 161 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)

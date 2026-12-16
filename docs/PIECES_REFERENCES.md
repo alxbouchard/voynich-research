@@ -1,6 +1,6 @@
 # Pièces de recherche référencées dans les rapports
 
-Les notices ci-dessous permettent de repérer les annexes conservées dans la copie de travail. Les empreintes se rapportent au fichier d’origine. Les rapports publient les conclusions, leurs limites, les résultats numériques retenus et leurs sources. Les annexes disponibles dans cette édition sont liées directement depuis les rapports.
+Ces 210 notices donnent les chemins et, pour les fichiers, les empreintes d’origine. Certaines annexes restent indisponibles. Consulter le [registre de restitution](../sources/recovery.csv) ou exécuter `python3 -B tools/recovery.py find atlas_regions` depuis la racine pour retrouver un chemin, une copie ou une autre piste. [Interpréter les champs et récupérer un fichier](../sources/README.md).
 
 <a id="piece-091302e59a7574"></a>
 

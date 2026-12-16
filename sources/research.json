@@ -1,0 +1,2259 @@
+[
+  {
+    "id": "P1",
+    "question": "Vérifier les transcriptions et une démonstration antérieure ; structure du texte ; contrôle Naibbe.",
+    "observation": "Le mot `qokeedy` est absent de f1r dans ZL et IT, contrairement à l'extrait de démonstration. Un contrôle Naibbe restitue 52 641 lettres à clé connue.",
+    "limit": "La démonstration initiale ne porte pas sur le texte annoncé. Une récupération à clé connue ne résout pas une clé inconnue.",
+    "report": "docs/phases/01_rapport_integral.txt",
+    "folder": "voynich_20261028",
+    "links": {
+      "PDF": "voynich_20261028/output/pdf/Etude_Voynich_2026-10-28.pdf",
+      "Notice": "voynich_20261028/README.txt",
+      "Protocole": "voynich_20261028/PROTOCOL.json",
+      "Résultats": "voynich_20261028/results"
+    },
+    "group": "snapshot_1_17",
+    "report_sha256": "31936e0b2c5ee98d34ac2104373d460ee7800e01a533e860154c696bb701c94d"
+  },
+  {
+    "id": "P2",
+    "question": "Substitutions simples, deux langues, 30 configurations ; inventaire des légendes.",
+    "observation": "Contrôle latin : 28 639/28 641 lettres ; italien : 109 933/109 933. 729 loci de légendes inventoriés.",
+    "limit": "Aucune lecture du manuscrit ; sélection de variantes exploratoire.",
+    "report": "docs/phases/02_rapport_integral.txt",
+    "folder": "voynich_phase2",
+    "links": {
+      "PDF": "voynich_phase2/output/Voynich_phase2_2026-10-28.pdf",
+      "Notice": "voynich_phase2/README.txt",
+      "Protocole": "voynich_phase2/PROTOCOL.json",
+      "Résultats": "voynich_phase2/results"
+    },
+    "group": "snapshot_1_17",
+    "report_sha256": "630284c9289a540fc2bc0685fed5d5f8a1d0745409e973530ec51b82d9788e81"
+  },
+  {
+    "id": "P3",
+    "question": "Pilote de transcription et comparaison sur 12 pages.",
+    "observation": "384 loci comparés, huit zones d'image examinées avec les transcriptions.",
+    "limit": "Relecture non aveugle par l'assistant ; `okols` dépend d'une séparation incertaine.",
+    "report": "docs/phases/03_rapport_integral.txt",
+    "folder": "voynich_phase3",
+    "links": {
+      "PDF": "voynich_phase3/output/pdf/Voynich_pilote_12_pages_2026-10-28.pdf",
+      "Notice": "voynich_phase3/README.txt",
+      "Protocole": "voynich_phase3/PROTOCOL.json",
+      "Résultats": "voynich_phase3/results"
+    },
+    "group": "snapshot_1_17",
+    "report_sha256": "67d20610d53bb4610288952dc9e37906ac6298336c12fa87bb513fd7a26ae1e8"
+  },
+  {
+    "id": "P4",
+    "question": "Substitution homophonique fixe, 16 configurations et 16 mélanges.",
+    "observation": "Contrôles : 96,784 % en latin, 100 % en italien.",
+    "limit": "Une sortie latine erronée obtient un meilleur score que le texte exact. Le score ne certifie pas la lecture.",
+    "report": "docs/phases/04_rapport_integral.txt",
+    "folder": "voynich_phase4",
+    "links": {
+      "PDF": "voynich_phase4/output/pdf/Voynich_phase4_homophonie_2026-10-28.pdf",
+      "Notice": "voynich_phase4/README.txt",
+      "Protocole": "voynich_phase4/PROTOCOL.json",
+      "Résultats": "voynich_phase4/results"
+    },
+    "group": "snapshot_1_17",
+    "report_sha256": "0b54b592c9d2ecc7a1c7a552dd7fb0fc7363101662c88827222b16500103773a"
+  },
+  {
+    "id": "P5",
+    "question": "Unités d'une ou deux lettres, quatre inventaires CV/VC.",
+    "observation": "Huit contrôles et 64 essais réels/témoins ; les 32 clés Voynich retenues violent au moins une contrainte de redécoupage réservé.",
+    "limit": "Inventaires orthographiques restreints, pas syllabification historique complète.",
+    "report": "docs/phases/05_rapport_integral.txt",
+    "folder": "voynich_phase5",
+    "links": {
+      "PDF": "voynich_phase5/output/pdf/Voynich_phase5_syllabes_2026-10-28.pdf",
+      "Notice": "voynich_phase5/README.txt",
+      "Protocole": "voynich_phase5/PROTOCOL.json",
+      "Résultats": "voynich_phase5/results"
+    },
+    "group": "snapshot_1_17",
+    "report_sha256": "22c9f76609d9d7fddad5ebbbc3f663b7967b36ff04152128a52304c657c287ac"
+  },
+  {
+    "id": "P6",
+    "question": "Corriger la contrainte de découpage ; analyser les voisinages.",
+    "observation": "80 exécutions nouvelles. Contrôles latins >99,85 %, italiens 100 %. 14/32 sorties Voynich respectent aussi le découpage réservé.",
+    "limit": "La conformité au modèle ne donne pas de sens. Dépendances locales compatibles avec plusieurs mécanismes.",
+    "report": "docs/phases/06_rapport_integral.txt",
+    "folder": "voynich_phase6",
+    "links": {
+      "PDF": "voynich_phase6/output/pdf/Voynich_phase6_etude_approfondie_2026-10-28.pdf",
+      "Notice": "voynich_phase6/README.txt",
+      "Protocole": "voynich_phase6/PROTOCOL.json",
+      "Résultats": "voynich_phase6/results"
+    },
+    "group": "snapshot_1_17",
+    "report_sha256": "5a2c8390b97d81e5204ee62f74fa9cfa552fc6b181c9d5cb2f405e25c4207dbb"
+  },
+  {
+    "id": "P7",
+    "question": "Prédire les espaces nets hors cahier ; regroupements sans espaces.",
+    "observation": "F1 : 0,900 ZL et 0,893 IT. BPE64 traverse 19,88 % des espaces incertains ZL contre 2,52 % des nets.",
+    "limit": "Bonne prédiction graphique également possible sur un chiffre et un générateur sans message.",
+    "report": "docs/phases/07_rapport_integral.txt",
+    "folder": "voynich_phase7",
+    "links": {
+      "PDF": "voynich_phase7/output/pdf/Voynich_phase7_espaces_2026-10-28.pdf",
+      "Notice": "voynich_phase7/README.txt",
+      "Protocole": "voynich_phase7/PROTOCOL.json",
+      "Résultats": "voynich_phase7/results"
+    },
+    "group": "snapshot_1_17",
+    "report_sha256": "eacd206133755a04aff46de51fa1b3b1be0f28a191a343af626d5c92f84deaee"
+  },
+  {
+    "id": "P8",
+    "question": "Transférer le modèle aux espaces incertains ; vérifier des images.",
+    "observation": "716/1 089 accords avec IT, contre 700 pour « toujours séparer ».",
+    "limit": "Les scores extrêmes ne sont pas des probabilités fiables de lecture correcte. Aucune correction automatique.",
+    "report": "docs/phases/08_rapport_integral.txt",
+    "folder": "voynich_phase8",
+    "links": {
+      "PDF": "voynich_phase8/output/pdf/Voynich_phase8_audit_images_2026-10-28.pdf",
+      "Notice": "voynich_phase8/README.txt",
+      "Protocole": "voynich_phase8/PROTOCOL.json",
+      "Résultats": "voynich_phase8/results"
+    },
+    "group": "snapshot_1_17",
+    "report_sha256": "a0eea873c04c20e4fa68a95ffd7d9539094d8fc084cc5d8986d36610d20b1853"
+  },
+  {
+    "id": "P9",
+    "question": "Prédire l'initiale suivante à partir de la finale précédente.",
+    "observation": "Gain du modèle partagé : 0,082 à 0,202 bit par cible selon transcription et groupe.",
+    "limit": "Deuxième modèle ajouté après diagnostic ; gain prédictif, sans phonétique ou sens.",
+    "report": "docs/phases/09_rapport_integral.txt",
+    "folder": "voynich_phase9",
+    "links": {
+      "PDF": "voynich_phase9/output/pdf/Voynich_phase9_dependances_2026-10-28.pdf",
+      "Notice": "voynich_phase9/README.txt",
+      "Protocole": "voynich_phase9/PROTOCOL.json",
+      "Résultats": "voynich_phase9/results"
+    },
+    "group": "snapshot_1_17",
+    "report_sha256": "cc15776e5eafa58f2542bc22749adfa2de622c7b6f2b173a1377c8c3c6510b6c"
+  },
+  {
+    "id": "P10",
+    "question": "Deux alphabets, changement à l'initiale après EVA `y`.",
+    "observation": "Modèle restreint final : 99,986 à 100 % des lettres des huit contrôles. Aucun déchiffrement Voynich.",
+    "limit": "Les premiers modèles échouent à la calibration ; ils restent archivés. Le modèle final exclut homophonie et changements de segmentation.",
+    "report": "docs/phases/10_rapport_integral.txt",
+    "folder": "voynich_phase10",
+    "links": {
+      "PDF": "voynich_phase10/output/pdf/Voynich_phase10_chiffrement_contextuel_2026-10-28.pdf",
+      "Notice": "voynich_phase10/README.txt",
+      "Protocole": "voynich_phase10/PROTOCOL.json",
+      "Résultats": "voynich_phase10/results"
+    },
+    "group": "snapshot_1_17",
+    "report_sha256": "ce51f4e58bd579eda1ab5ffaec344e2aba63fbee27acb1950a4bc6423ee0ec05"
+  },
+  {
+    "id": "P11",
+    "question": "Exécuter et auditer deux décodeurs publics, Scott Schechter et ZFD.",
+    "observation": "Couvertures et plusieurs scores restent identiques après permutations des sens.",
+    "limit": "Ces métriques ne valident pas les significations. Le test ne réfute pas tous les arguments historiques des auteurs.",
+    "report": "docs/phases/11_rapport_integral.txt",
+    "folder": "voynich_phase11",
+    "links": {
+      "PDF": "voynich_phase11/output/pdf/Voynich_phase11_audit_des_decodeurs.pdf",
+      "Notice": "voynich_phase11/LISEZ_MOI.txt",
+      "Résultats": "voynich_phase11/results"
+    },
+    "group": "snapshot_1_17",
+    "report_sha256": "7503648fe3ffdf6cbe75e8b4fd7522958374dd59542065457ad3cb2873865d73"
+  },
+  {
+    "id": "P12",
+    "question": "Propager les règles de suppression de Scott depuis 18 mots ; contrôler des formes latines.",
+    "observation": "15,97 % à 18,85 % de couverture selon variante. 95 lectures changent lorsque la suppression précède le glossaire.",
+    "limit": "Les 18 sens de départ ne sont pas confirmés. Le test n'implémente pas tout le système.",
+    "report": "docs/phases/12_rapport_integral.txt",
+    "folder": "voynich_phase12",
+    "links": {
+      "PDF": "voynich_phase12/output/pdf/Voynich_phase12_regles_et_langue.pdf",
+      "Notice": "voynich_phase12/LISEZ_MOI.txt",
+      "Résultats": "voynich_phase12/results"
+    },
+    "group": "snapshot_1_17",
+    "report_sha256": "6e3404d1d8ce178b52679efd67c1f320727bf0aea6f4dc3d1bdf73a6e3c58003"
+  },
+  {
+    "id": "P13",
+    "question": "Adapter CSA_OptMatcher et tester l'appariement lexical.",
+    "observation": "64/64 mots réservés pour substitution simple et signe muet ; clés Voynich instables dans 7/8 cas.",
+    "limit": "Lexiques et budgets restreints ; aucune segmentation phonétique conjointe.",
+    "report": "docs/phases/13_rapport_integral.txt",
+    "folder": "voynich_phase13",
+    "links": {
+      "PDF": "voynich_phase13/output/Voynich_phase13_lexiques.pdf",
+      "Notice": "voynich_phase13/LISEZ_MOI.txt",
+      "Protocole": "voynich_phase13/PROTOCOL.json",
+      "Résultats": "voynich_phase13/results"
+    },
+    "group": "snapshot_1_17",
+    "report_sha256": "e4c5b8e6f617a70f35397337cc2e5dd8cbaef34b80e6d2e4483b4d229915a27a"
+  },
+  {
+    "id": "P14",
+    "question": "Vérifier les légendes pharmaceutiques et leur rapport à la prose.",
+    "observation": "Test de correspondance locale exacte : p=0,279 ZL et 0,193 IT.",
+    "limit": "Correspondances graphiques sans sens établi ; identifications d'objets prudentes.",
+    "report": "docs/phases/14_rapport_integral.txt",
+    "folder": "voynich_phase14",
+    "links": {
+      "PDF": "voynich_phase14/output/Voynich_phase14_images_et_etiquettes.pdf",
+      "Notice": "voynich_phase14/README.txt",
+      "Protocole": "voynich_phase14/PROTOCOL.json",
+      "Résultats": "voynich_phase14/results"
+    },
+    "group": "snapshot_1_17",
+    "report_sha256": "cb1de2d0898b4f96c5a577b690fc50355af515b2be4bcf1606d2b1d030fe8362"
+  },
+  {
+    "id": "P15",
+    "question": "Apprendre de courtes transformations entre légendes et prose, avec feuillet exclu.",
+    "observation": "Les quatre configurations dégradent le contraste par rapport à l'identité ; 17 280 ajustements avec 720 permutations.",
+    "limit": "Six feuillets seulement. Ce résultat ne réfute pas toutes les morphologies ou tous les liens texte/image.",
+    "report": "docs/phases/15_rapport_integral.txt",
+    "folder": "voynich_phase15",
+    "links": {
+      "PDF": "voynich_phase15/output/Voynich_phase15_variantes_et_prediction.pdf",
+      "Notice": "voynich_phase15/README.txt",
+      "Protocole": "voynich_phase15/PROTOCOL.json",
+      "Résultats": "voynich_phase15/results"
+    },
+    "group": "snapshot_1_17",
+    "report_sha256": "89a12db04ed969e81915d01dd738e55eb9511e77f0a55db7aa8a998833a3558a"
+  },
+  {
+    "id": "P16",
+    "question": "Examiner f116v, f104r et la table partielle en marge de f1r.",
+    "observation": "Une correspondance `aror/sheey` avec espace incertain apparaît hors marge. La table f1r couvre environ 40 % des occurrences retenues.",
+    "limit": "Rapprochement déjà publié ; couverture de signes, pas traduction.",
+    "report": "docs/phases/16_rapport_integral.txt",
+    "folder": "voynich_phase16",
+    "links": {
+      "PDF": "voynich_phase16/output/Voynich_phase16_points_appui_historiques.pdf",
+      "Notice": "voynich_phase16/README.txt",
+      "Protocole": "voynich_phase16/PROTOCOL.json",
+      "Résultats": "voynich_phase16/results"
+    },
+    "group": "snapshot_1_17",
+    "report_sha256": "80233e3f7173c2bb3808d917285617003bd973aac368c7648f929bf06851c1a5"
+  },
+  {
+    "id": "P17",
+    "question": "Traiter 22 bandes de f116v ; tester le motif hypothétique `six marix morix vix`.",
+    "observation": "Ambiguïté initiale persistante. Aucun alignement bijectif ; quelques alignements homophoniques sans espaces.",
+    "limit": "Le texte supposé clair n'est pas assuré. f104r échoue à l'extension testée ; f79r ne reproduit pas tout l'agencement marginal.",
+    "report": "docs/phases/17_rapport_integral.txt",
+    "folder": "voynich_phase17",
+    "links": {
+      "PDF": "voynich_phase17/output/Voynich_phase17_spectral_et_cryptanalyse.pdf",
+      "Notice": "voynich_phase17/README.txt",
+      "Protocole": "voynich_phase17/PROTOCOL.json",
+      "Résultats": "voynich_phase17/results"
+    },
+    "group": "snapshot_1_17",
+    "report_sha256": "11e5117adfa53b315e02ad9e2c8817caed3d8100cf2e8668adf9b50a535b1fa9"
+  },
+  {
+    "id": "P18",
+    "question": "Tables de substitution distinctes à l'initiale ou à la finale des mots.",
+    "observation": "Seize contrôles passent. Le critère exploratoire est atteint pour finale / modèle latin.",
+    "limit": "Autorise une nouvelle étude, pas une identification de langue.",
+    "report": "voynich_phase18/RAPPORT.md",
+    "folder": "voynich_phase18",
+    "links": {
+      "Protocole": "voynich_phase18/PROTOCOL.json",
+      "Résultats": "voynich_phase18/results",
+      "Code": "voynich_phase18/src",
+      "SHA-256": "voynich_phase18/SHA256SUMS.json"
+    },
+    "group": "restored_18_22",
+    "report_sha256": "d335dc892ece65b8c26dc14d816b716fc306efe6aa3c2728b1882ba6072ef335"
+  },
+  {
+    "id": "P19",
+    "question": "Les générateurs sans message reproduisent-ils le signal des finales ?",
+    "observation": "4 textes de Markov sur 6 et l'échantillon Timm–Schinner satisfont le critère.",
+    "limit": "Le signal de phase 18 n'est pas spécifique d'un message. Ne prouve pas l'absence de sens.",
+    "report": "voynich_phase19/RAPPORT.md",
+    "folder": "voynich_phase19",
+    "links": {
+      "Protocole": "voynich_phase19/PROTOCOL.json",
+      "Résultats": "voynich_phase19/results",
+      "Code": "voynich_phase19/src",
+      "SHA-256": "voynich_phase19/SHA256SUMS.json"
+    },
+    "group": "restored_18_22",
+    "report_sha256": "dcf8bf02113913a9faaed766e4a80598c2d20911689a0d47e0605a295d73c0d0"
+  },
+  {
+    "id": "P20",
+    "question": "Clés inconnues et espaces supprimés.",
+    "observation": "1/12 contrôle satisfait les deux critères.",
+    "limit": "Calibration échouée ; aucun essai sur le Voynich.",
+    "report": "voynich_phase20/RAPPORT.md",
+    "folder": "voynich_phase20",
+    "links": {
+      "Résultats": "voynich_phase20/results",
+      "Code": "voynich_phase20/src",
+      "SHA-256": "voynich_phase20/SHA256SUMS.json",
+      "Étalonnage": "voynich_phase20/CALIBRATION_PROTOCOL.json"
+    },
+    "group": "restored_18_22",
+    "report_sha256": "f16107a869d6eff1b6c0f82b7c5f4fe25699522f8854e550c1f0a81102e5b0c1"
+  },
+  {
+    "id": "P21",
+    "question": "Découpage avec mots inconnus.",
+    "observation": "5/12 contrôles passent, contre 0/12 pour le modèle fermé.",
+    "limit": "Seuil de 12/12 non atteint ; aucun essai sur le Voynich.",
+    "report": "voynich_phase21/RAPPORT.md",
+    "folder": "voynich_phase21",
+    "links": {
+      "Protocole": "voynich_phase21/PROTOCOL.json",
+      "Résultats": "voynich_phase21/results",
+      "Code": "voynich_phase21/src",
+      "SHA-256": "voynich_phase21/SHA256SUMS.json"
+    },
+    "group": "restored_18_22",
+    "report_sha256": "0fac148e248b0af59ab90b2fda42dd727dd1af8bfe92f7d49e9d619e5d046ccc"
+  },
+  {
+    "id": "P22",
+    "question": "Correction prudente des fusions de mots.",
+    "observation": "0 séparation rétablie, 0 fausse coupure ; 6/12 avant comme après.",
+    "limit": "Aucun gain ; aucun essai sur le Voynich.",
+    "report": "voynich_phase22/RAPPORT.md",
+    "folder": "voynich_phase22",
+    "links": {
+      "Protocole": "voynich_phase22/PROTOCOL.json",
+      "Résultats": "voynich_phase22/results",
+      "Code": "voynich_phase22/src",
+      "SHA-256": "voynich_phase22/SHA256SUMS.json"
+    },
+    "group": "restored_18_22",
+    "report_sha256": "46c881a925e1a67210267b7c2252ca24a3c5b92b8e83e2849be6960e1c044d54"
+  },
+  {
+    "id": "P23",
+    "question": "Ce qui distingue les étiquettes de la prose.",
+    "observation": "Les débuts d'étiquettes ont une structure distincte, retrouvée dans plusieurs cahiers.",
+    "limit": "Effet des finales sensible au comptage ; réserves déjà vues.",
+    "report": "voynich_phase23/RAPPORT.md",
+    "folder": "voynich_phase23",
+    "links": {
+      "Protocole": "voynich_phase23/PROTOCOL.json",
+      "Résultats": "voynich_phase23/results"
+    },
+    "group": "partial_23_36",
+    "report_sha256": "e2521434413b546cac63960fe998f2ec37cb240f0e6262e6b2082bda59bbe55f"
+  },
+  {
+    "id": "P24",
+    "question": "Associations entre mots face à des générateurs sans message.",
+    "observation": "Le critère sépare les codes bijectifs des mécanismes de copie ; le Voynich ne le franchit dans aucune variante.",
+    "limit": "Ne distingue pas un message de tous les générateurs.",
+    "report": "voynich_phase24/RAPPORT.md",
+    "folder": "voynich_phase24",
+    "links": {
+      "Protocole": "voynich_phase24/PROTOCOL.json",
+      "Résultats": "voynich_phase24/results"
+    },
+    "group": "partial_23_36",
+    "report_sha256": "b6bdd23efab6922359565ab7d1c428d74bc8315df9fa8e7bbbdf261aca65531e"
+  },
+  {
+    "id": "P25",
+    "question": "Étiquettes répétées et traits des dessins.",
+    "observation": "Contraste −0,019, p = 0,625.",
+    "limit": "Cinq folios sur six requis ; échantillon insuffisant.",
+    "report": "voynich_phase25/RAPPORT.md",
+    "folder": "voynich_phase25",
+    "links": {
+      "Protocole": "voynich_phase25/PROTOCOL.json",
+      "Résultats": "voynich_phase25/results"
+    },
+    "group": "partial_23_36",
+    "report_sha256": "d197dd84d2b05d99b582829768ec21772bc21f03a479e0108268c1c9734a04be"
+  },
+  {
+    "id": "P26",
+    "question": "Faisabilité d'un nouveau test image–étiquette.",
+    "observation": "Au plus 64 affectations possibles, sous les 100 exigées : test non relancé.",
+    "limit": "Borne propre au dispositif de phase 25.",
+    "report": "voynich_phase26/RAPPORT.md",
+    "folder": "voynich_phase26",
+    "links": {
+      "Protocole": "voynich_phase26/PROTOCOL.json",
+      "Résultats": "voynich_phase26/results"
+    },
+    "group": "partial_23_36",
+    "report_sha256": "ffb7c46957c1b72a2b6cbecf20bae68d916a685b002e1c1ff78786173b303572"
+  },
+  {
+    "id": "P27",
+    "question": "Invariant que les clés positionnelles ne peuvent pas corriger.",
+    "observation": "Les huit échantillons Voynich restent hors des bandes des textes témoins.",
+    "limit": "Des messages réels avec suffixe nul sortent aussi des bandes.",
+    "report": "voynich_phase27/RAPPORT.md",
+    "folder": "voynich_phase27",
+    "links": {
+      "Protocole": "voynich_phase27/PROTOCOL.json",
+      "Résultats": "voynich_phase27/results"
+    },
+    "group": "partial_23_36",
+    "report_sha256": "f85b51ef8e3b5c0d81f3738e8c5df81f334bf205d4aec4b1535bd0310adbe7ed"
+  },
+  {
+    "id": "P28",
+    "question": "Décoder avec signes ajoutés ou lettres à plusieurs signes.",
+    "observation": "22/24 contrôles retrouvent le passage de transfert.",
+    "limit": "24/24 exigés ; aucune application au Voynich.",
+    "report": "voynich_phase28/RAPPORT.md",
+    "folder": "voynich_phase28",
+    "links": {
+      "Protocole": "voynich_phase28/PROTOCOL.json",
+      "Résultats": "voynich_phase28/results"
+    },
+    "group": "partial_23_36",
+    "report_sha256": "99a13caccab16b9e91f65f82eccc52f3b241e875f436ab47aceab92ad4fbcc67"
+  },
+  {
+    "id": "P29",
+    "question": "Signes rares, abstention et ambiguïté des unités.",
+    "observation": "5/24 lectures exactes ; 18 variantes restent ambiguës.",
+    "limit": "Calibration non validée.",
+    "report": "voynich_phase29/RAPPORT.md",
+    "folder": "voynich_phase29",
+    "links": {
+      "Protocole": "voynich_phase29/PROTOCOL.json",
+      "Résultats": "voynich_phase29/results"
+    },
+    "group": "partial_23_36",
+    "report_sha256": "0f19db85db22af02aca64f9f0d73a38aafc6abf1f4309d7d0a1c910970926c7b"
+  },
+  {
+    "id": "P30",
+    "question": "Quels indices permettent de retrouver une règle de lecture ?",
+    "observation": "20/20 règles retrouvées avec 26 mots clairs alignés et 9 mots témoins.",
+    "limit": "Aucun alignement de ce type n'existe pour le Voynich.",
+    "report": "voynich_phase30/RAPPORT.md",
+    "folder": "voynich_phase30",
+    "links": {
+      "Protocole": "voynich_phase30/PROTOCOL.json",
+      "Résultats": "voynich_phase30/results"
+    },
+    "group": "partial_23_36",
+    "report_sha256": "2703e9b7460d742cc5de3680ce519252feadb8f47c00cafffd735db798f9458a"
+  },
+  {
+    "id": "P31",
+    "question": "Les noms de mois fournissent-ils un alignement ?",
+    "observation": "Dix diagrammes sur douze n'ont aucune légende autonome dans la région définie.",
+    "limit": "Aucune paire claire–chiffrée authentifiée.",
+    "report": "voynich_phase31/RAPPORT.md",
+    "folder": "voynich_phase31",
+    "links": {
+      "Protocole": "voynich_phase31/PROTOCOL.json",
+      "Résultats": "voynich_phase31/results"
+    },
+    "group": "partial_23_36",
+    "report_sha256": "7bcb719452a80c7022caece43f211f83338fc8d98ff8667514a45138f7ec184b"
+  },
+  {
+    "id": "P32",
+    "question": "Coupures d'avril : trois lectures IA séparées.",
+    "observation": "Les deux coupures restent non résolues.",
+    "limit": "Lecteurs IA, pas trois expertises humaines indépendantes.",
+    "report": "voynich_phase32/RAPPORT.md",
+    "folder": "voynich_phase32",
+    "links": {
+      "Protocole": "voynich_phase32/PROTOCOL.json",
+      "Résultats": "voynich_phase32/results"
+    },
+    "group": "partial_23_36",
+    "report_sha256": "f111d01cfaf42d64f7b52eec43f9710976bbcbc84b3170c7c54f29553db35dda"
+  },
+  {
+    "id": "P33",
+    "question": "Les conclusions résistent-elles aux deux découpages ?",
+    "observation": "Aucune forme commune aux étiquettes d'avril ne résiste aux quatre combinaisons.",
+    "limit": "Ne tranche pas le découpage correct.",
+    "report": "voynich_phase33/RAPPORT.md",
+    "folder": "voynich_phase33",
+    "links": {
+      "Protocole": "voynich_phase33/PROTOCOL.json",
+      "Résultats": "voynich_phase33/results"
+    },
+    "group": "partial_23_36",
+    "report_sha256": "d5eb9fcbd1f27f38a9f6687a60750620ba662dc31cc1e10dabb7ecc14fdeb415"
+  },
+  {
+    "id": "P34",
+    "question": "Variante a/o croisée avec les découpages.",
+    "observation": "Aucune forme commune ne résiste aux huit combinaisons.",
+    "limit": "Explique une dépendance à la transcription, sans la résoudre.",
+    "report": "voynich_phase34/RAPPORT.md",
+    "folder": "voynich_phase34",
+    "links": {
+      "Protocole": "voynich_phase34/PROTOCOL.json",
+      "Résultats": "voynich_phase34/results"
+    },
+    "group": "partial_23_36",
+    "report_sha256": "c2d2bfa2dd7b421ecf311dbedec0477a12547577ced84d5a3ba4d8bd70f9b896"
+  },
+  {
+    "id": "P35",
+    "question": "Coupure okealar / okeal.ar.",
+    "observation": "Ne change aucune correspondance d'avril dans les seize variantes.",
+    "limit": "Toutes les comparaisons ne sont pas invariantes.",
+    "report": "voynich_phase35/RAPPORT.md",
+    "folder": "voynich_phase35",
+    "links": {
+      "Protocole": "voynich_phase35/PROTOCOL.json",
+      "Résultats": "voynich_phase35/results"
+    },
+    "group": "partial_23_36",
+    "report_sha256": "3b0b466d39265295933d07228998a648a110fe5759c8a09683355c7a9f418248"
+  },
+  {
+    "id": "P36",
+    "question": "Équivalence de signes en début de ligne.",
+    "observation": "3/12 contrôles positifs, contre 10 requis.",
+    "limit": "Calibration non validée ; non appliquée au Voynich.",
+    "report": "voynich_phase36/RAPPORT.md",
+    "folder": "voynich_phase36",
+    "links": {
+      "Protocole": "voynich_phase36/PROTOCOL.json",
+      "Résultats": "voynich_phase36/results"
+    },
+    "group": "partial_23_36",
+    "report_sha256": "be76b185df854b149101d1c553da6a19d59973565432766efe7cc4859abb804a"
+  },
+  {
+    "id": "P37",
+    "question": "Correction de la règle de phase 36.",
+    "observation": "Douze clés stables retrouvées, mais une clé mélangée acceptée et 18 mots erronés.",
+    "limit": "Échec du contrôle de fiabilité ; non appliquée au Voynich.",
+    "report": "voynich_phase37/RAPPORT.md",
+    "folder": "voynich_phase37",
+    "links": {
+      "Protocole": "voynich_phase37/PROTOCOL.json",
+      "Résultats": "voynich_phase37/results",
+      "Reproduction": "voynich_phase37/REPRODUCTION.md"
+    },
+    "group": "replay_37_51",
+    "report_sha256": "b7e00dcd55191a0fb0dc83285cc42daee33c499be8f0d0693738d34928755426"
+  },
+  {
+    "id": "P38",
+    "question": "Table publiée de Caspari et Faccini.",
+    "observation": "Plus de correspondances italiennes que 198 variantes de clé, mais taux comparables sur six textes sans message.",
+    "limit": "Hypothèse conservée, non validée.",
+    "report": "voynich_phase38/RAPPORT.md",
+    "folder": "voynich_phase38",
+    "links": {
+      "Protocole": "voynich_phase38/PROTOCOL.json",
+      "Résultats": "voynich_phase38/results",
+      "Reproduction": "voynich_phase38/REPRODUCTION.md"
+    },
+    "group": "replay_37_51",
+    "report_sha256": "e97e29d0e1e19f644e12269cf655cc60fc940bff4c06665c8c0cd367bbc2ea2f"
+  },
+  {
+    "id": "P39",
+    "question": "Lire les abréviations avec des références médiévales.",
+    "observation": "260/350 expansions concordantes (74,29 %), couverture 9,45 %.",
+    "limit": "Seuil prévu manqué.",
+    "report": "voynich_phase39/RAPPORT.md",
+    "folder": "voynich_phase39",
+    "links": {
+      "Protocole": "voynich_phase39/PROTOCOL.json",
+      "Résultats": "voynich_phase39/results",
+      "Reproduction": "voynich_phase39/REPRODUCTION.md"
+    },
+    "group": "replay_37_51",
+    "report_sha256": "83783dd1edb2a5479f6350ffddaa4c604ef5df8643d4df438e0b4ba57116bced"
+  },
+  {
+    "id": "P40",
+    "question": "Cinq lectures astronomiques de Caspari et Faccini.",
+    "observation": "Compatibles avec une clé partielle dans une seule des huit configurations.",
+    "limit": "N'établit pas que ces mots sont ceux du manuscrit.",
+    "report": "voynich_phase40/RAPPORT.md",
+    "folder": "voynich_phase40",
+    "links": {
+      "Protocole": "voynich_phase40/PROTOCOL.json",
+      "Résultats": "voynich_phase40/results",
+      "Reproduction": "voynich_phase40/REPRODUCTION.md"
+    },
+    "group": "replay_37_51",
+    "report_sha256": "654594795406c7e23af83a4f05054a0b0ae4d4e5d90ba06dcf405b2e333910fc"
+  },
+  {
+    "id": "P41",
+    "question": "Le cercle répété de f57v fournit-il une clé ?",
+    "observation": "EVA `f` et `p` occupent la même place dans les répétitions.",
+    "limit": "Observation déjà publiée par Stolfi ; aucune valeur phonétique.",
+    "report": "voynich_phase41/RAPPORT.md",
+    "folder": "voynich_phase41",
+    "links": {
+      "Protocole": "voynich_phase41/PROTOCOL.json",
+      "Résultats": "voynich_phase41/results",
+      "Reproduction": "voynich_phase41/REPRODUCTION.md"
+    },
+    "group": "replay_37_51",
+    "report_sha256": "aaad59b9369ad2bd891e519626fdb655de2c0985c19223e13de11c3d36a494ee"
+  },
+  {
+    "id": "P42",
+    "question": "Signes marginaux de f49v comme compteurs.",
+    "observation": "Les règles de comptage échouent dans les deux transcriptions.",
+    "limit": "Retire une famille précise de candidats.",
+    "report": "voynich_phase42/RAPPORT.md",
+    "folder": "voynich_phase42",
+    "links": {
+      "Protocole": "voynich_phase42/PROTOCOL.json",
+      "Résultats": "voynich_phase42/results",
+      "Reproduction": "voynich_phase42/REPRODUCTION.md"
+    },
+    "group": "replay_37_51",
+    "report_sha256": "b5a1ee537819fbbd45a60418eff331fe1041538affd7ed4b3d9b871801e6b811"
+  },
+  {
+    "id": "P43",
+    "question": "Audit de la proposition Stalnecker.",
+    "observation": "Les modules reproduisent les résultats annoncés.",
+    "limit": "Ces résultats ne vérifient pas les valeurs phonétiques ; décodeur décisif absent.",
+    "report": "voynich_phase43/RAPPORT.md",
+    "folder": "voynich_phase43",
+    "links": {
+      "Protocole": "voynich_phase43/PROTOCOL.json",
+      "Résultats": "voynich_phase43/results",
+      "Reproduction": "voynich_phase43/REPRODUCTION.md"
+    },
+    "group": "replay_37_51",
+    "report_sha256": "dc773a0aed3be66c671883ed65e876a89bc23e1d9add1b2056951cbfdcdf97d6"
+  },
+  {
+    "id": "P44",
+    "question": "Lectures séparées de la marge de f17r.",
+    "observation": "Trois agents IA s'abstiennent de toute lecture continue.",
+    "limit": "`oteeeon.oiil` ni confirmé ni réfuté.",
+    "report": "voynich_phase44/RAPPORT.md",
+    "folder": "voynich_phase44",
+    "links": {
+      "Protocole": "voynich_phase44/PROTOCOL.json",
+      "Résultats": "voynich_phase44/results",
+      "Reproduction": "voynich_phase44/REPRODUCTION.md"
+    },
+    "group": "replay_37_51",
+    "report_sha256": "08dfe56aeca3b2d1913328ae1b7ddab51f85a0fd409bdb040d578e1951afbe94"
+  },
+  {
+    "id": "P45",
+    "question": "Plantes répétées et étiquettes.",
+    "observation": "Trois étiquettes absentes à l'identique des passages associés ; proximité approximative au premier rang sur douze.",
+    "limit": "Trois ou quatre changements de caractères, sans règle démontrée.",
+    "report": "voynich_phase45/RAPPORT.md",
+    "folder": "voynich_phase45",
+    "links": {
+      "Protocole": "voynich_phase45/PROTOCOL.json",
+      "Résultats": "voynich_phase45/results",
+      "Reproduction": "voynich_phase45/REPRODUCTION.md"
+    },
+    "group": "replay_37_51",
+    "report_sha256": "a0e9c5e3526b8cbd7cd076d21f9119a2941e8ab1c49ad7b27889a40efc2c3c68"
+  },
+  {
+    "id": "P46",
+    "question": "Transfert aux autres rapprochements de plantes.",
+    "observation": "L'avantage de phase 45 n'est pas retrouvé sur neuf étiquettes.",
+    "limit": "Aucun mot traduit.",
+    "report": "voynich_phase46/RAPPORT.md",
+    "folder": "voynich_phase46",
+    "links": {
+      "Protocole": "voynich_phase46/PROTOCOL.json",
+      "Résultats": "voynich_phase46/results",
+      "Reproduction": "voynich_phase46/REPRODUCTION.md"
+    },
+    "group": "replay_37_51",
+    "report_sha256": "db12558efbe49814c51df7be53fcbc2acb21a6d5c6a69c32e9710f78734ca068"
+  },
+  {
+    "id": "P47",
+    "question": "Naibbe sans clé, espaces ni extrémités imposés.",
+    "observation": "Le répertoire publié rejette 404/3 151 lignes ZL et 807/4 051 lignes IT.",
+    "limit": "Ne réfute pas un autre répertoire ou la famille entière.",
+    "report": "voynich_phase47/RAPPORT.md",
+    "folder": "voynich_phase47",
+    "links": {
+      "Protocole": "voynich_phase47/PROTOCOL.json",
+      "Résultats": "voynich_phase47/results",
+      "Reproduction": "voynich_phase47/REPRODUCTION.md"
+    },
+    "group": "replay_37_51",
+    "report_sha256": "ab89850b13b2a63a3c8094cc28ea0af12a6753d0f4e8f189dfca640e6febe66c"
+  },
+  {
+    "id": "P48",
+    "question": "Audit du décodeur public CMM.",
+    "observation": "Des chaînes sans message obtiennent environ 99 % d'accord lexical.",
+    "limit": "Le score est circulaire ; les sorties publiées sont reproduites.",
+    "report": "voynich_phase48/RAPPORT.md",
+    "folder": "voynich_phase48",
+    "links": {
+      "Protocole": "voynich_phase48/PROTOCOL.json",
+      "Résultats": "voynich_phase48/results",
+      "Reproduction": "voynich_phase48/REPRODUCTION.md"
+    },
+    "group": "replay_37_51",
+    "report_sha256": "57b06d69378adb377f224b8be95e46323f27f5b84d1f24b64c93f0f8ab07cb6a"
+  },
+  {
+    "id": "P49",
+    "question": "Recherche de clés homophoniques avec CTTS.",
+    "observation": "Huit clés témoins retrouvées sans erreur ; les huit candidats Voynich échouent au filtre fixé.",
+    "limit": "Pas le solveur syllabique de Lasry (2024).",
+    "report": "voynich_phase49/RAPPORT.md",
+    "folder": "voynich_phase49",
+    "links": {
+      "Protocole": "voynich_phase49/PROTOCOL.json",
+      "Résultats": "voynich_phase49/results",
+      "Reproduction": "voynich_phase49/REPRODUCTION.md"
+    },
+    "group": "replay_37_51",
+    "report_sha256": "ffa0867ca7769164e032a4f4fb29eda9ec1076f5f7c1399e8a44902bc46a93f7"
+  },
+  {
+    "id": "P50",
+    "question": "Moteur phonétique de Luo retrouvé et exécuté.",
+    "observation": "`ExtractModelV2` tourne sur CPU ; trois apprentissages courts sur mots artificiels.",
+    "limit": "Capacité d'exécution, pas reproduction de l'expérience publiée.",
+    "report": "voynich_phase50/RAPPORT.md",
+    "folder": "voynich_phase50",
+    "links": {
+      "Reproduction": "voynich_phase50/REPRODUCTION.md"
+    },
+    "group": "replay_37_51",
+    "report_sha256": "53515f3a2fd702f165e2eaf08a064e01c13a8043137d5804c4d19b876260bd35"
+  },
+  {
+    "id": "P51",
+    "question": "Calibration du moteur de Luo sur langues connues.",
+    "observation": "Deux des cinq essais atteignent 3 000 étapes après relance à budget accru.",
+    "limit": "Critère à cinq essais indéterminé ; le Voynich n'entre pas dans l'essai.",
+    "report": "voynich_phase51/RAPPORT.md",
+    "folder": "voynich_phase51",
+    "links": {
+      "Protocole": "voynich_phase51/PROTOCOL.json",
+      "Reproduction": "voynich_phase51/REPRODUCTION.md"
+    },
+    "group": "replay_37_51",
+    "report_sha256": "52513481465b111036e7c1b2c2dcf479a8741b4b460907364ec160436565c6eb"
+  },
+  {
+    "id": "S1",
+    "title": "Méthodes de déchiffrement publiées",
+    "report": "research/2026-10-30-methods/README.md",
+    "folder": "research/2026-10-30-methods",
+    "observation": "Recherche de sources et vérifications ciblées après la phase 19.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "740600ce99cdb52fd14be839a86d518a02b1c700a523265be796878614984803"
+  },
+  {
+    "id": "S2",
+    "title": "Panneau linguistique comparatif",
+    "report": "research/2026-11-17-known-panel-proposal/PROPOSAL.md",
+    "folder": "research/2026-11-17-known-panel-proposal",
+    "observation": "Proposition et inventaire de candidats pour une calibration ultérieure.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "4628862b8eb4b2083804a84f7057324ca9ae57ca3875aae8e4aa67cce74cbcfb"
+  },
+  {
+    "id": "S3",
+    "title": "Compatibilité des transcriptions phonétiques",
+    "report": "research/2026-11-17-known-lexicon-preflight/README.md",
+    "folder": "research/2026-11-17-known-lexicon-preflight",
+    "observation": "Préparation de 799 entrées réparties sur 156 concepts. Il s’agit d’un audit du parseur.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "b80616a0af0be69bc88b221e13fbca7d90fe5c0015e049dccbf8ce20803e9688"
+  },
+  {
+    "id": "S4",
+    "title": "Langues de contrôle",
+    "report": "research/2026-11-17-language-controls/README.md",
+    "folder": "research/2026-11-17-language-controls",
+    "observation": "Inventaire de ressources publiées et recouvrement entre langues avant un éventuel entraînement.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "9ebc78068ac24bc375a4c73ca6098140a84570ea8573853ae1d2ead56dbf15ae"
+  },
+  {
+    "id": "S5",
+    "title": "Reproduction du moteur",
+    "report": "research/2026-11-17-zero-context-equivalence/RAPPORT.md",
+    "folder": "research/2026-11-17-zero-context-equivalence",
+    "observation": "Sur une paire de calculs avec une même graine, le critère strict d’équivalence n’est pas satisfait.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "8a9d80d71a7b0a56173e448dd8ecf7e792b904d75d1b37cac40327d3952221c7"
+  },
+  {
+    "id": "S6",
+    "title": "Noms abrégés de stations",
+    "report": "research/2026-11-17-f69v-abbreviations/RAPPORT.md",
+    "folder": "research/2026-11-17-f69v-abbreviations",
+    "observation": "Sur 19 inscriptions, le meilleur ajustement de la règle dépend de la liste employée et ne dépasse pas 13.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "bc5ea9cea0ee9aa4cc06dcebdce2b645e19b17c6034c96247254c18e4ebc67c9"
+  },
+  {
+    "id": "S7",
+    "title": "Stations lunaires de f69v",
+    "report": "research/2026-11-17-f69v-mansions/RAPPORT.md",
+    "folder": "research/2026-11-17-f69v-mansions",
+    "observation": "Trois emplacements distincts portent la même inscription `okeod`, ce qui contraint la lecture par des noms complets différents.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "95a178b8ac38a0ea7cbe42e8aa495f144fca2f7998e3f534160cd54bbe74ab31"
+  },
+  {
+    "id": "S8",
+    "title": "Étiquettes et ouvertures",
+    "report": "research/2026-11-17-zodiac-paragraphs/RAPPORT.md",
+    "folder": "research/2026-11-17-zodiac-paragraphs",
+    "observation": "Aucune copie certaine entre les 299 étiquettes zodiacales et le début des 285 paragraphes marqués.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "3bd966259835a7ba0982eb027a75f7835a6e14720776c23673e59a082c39b33a"
+  },
+  {
+    "id": "S9",
+    "title": "Transfert hors du zodiaque",
+    "report": "research/2026-11-17-positions-hors-zodiaque/RAPPORT.md",
+    "folder": "research/2026-11-17-positions-hors-zodiaque",
+    "observation": "Aucun des six diagrammes comparables ne remplit la prédiction enregistrée dans les deux éditions.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "15dc8a624d8a8c361ef5a2271ab236f8820b32e7654133434340d37a3f62603d"
+  },
+  {
+    "id": "S10",
+    "title": "Quarts et groupes témoins",
+    "report": "research/2026-11-17-groupes-temoins-quarts/RAPPORT.md",
+    "folder": "research/2026-11-17-groupes-temoins-quarts",
+    "observation": "Dans ZL, les six `oteos` extérieurs sont en haut, contre quatre des six `oteey`. Le rapport tient compte des quantités de texte.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "d0693e85fe66ada00af2f67c3f45be36898f591348dccebba2c896765aeb86dc"
+  },
+  {
+    "id": "S11",
+    "title": "Anneaux zodiacaux",
+    "report": "research/2026-11-17-oteos-anneaux-zodiaque/RAPPORT.md",
+    "folder": "research/2026-11-17-oteos-anneaux-zodiaque",
+    "observation": "Cinq occurrences de `oteos` sur les anneaux intérieurs et six sur les cercles extérieurs.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "0ff7906a2310f50128a902c4e913dcae4374167eb43dd44c2a12af4faf0971c0"
+  },
+  {
+    "id": "S12",
+    "title": "Sept nouveaux panneaux",
+    "report": "research/2026-11-17-oteos-sept-panneaux/RAPPORT.md",
+    "folder": "research/2026-11-17-oteos-sept-panneaux",
+    "observation": "Une des sept prédictions de position est confirmée, vers 10 h 07 sur f72r2.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "59cc0d2d63bda1c12f75b283d399d494dac4ca8c857fe505f6c06b7b78dc5f39"
+  },
+  {
+    "id": "S13",
+    "title": "Localisation prévue de `oteos`",
+    "report": "research/2026-11-17-groupe-panneau/RAPPORT.md",
+    "folder": "research/2026-11-17-groupe-panneau",
+    "observation": "Le groupe est visible vers 9 h 54 sur f73r. Sa seconde occurrence entière dépend de la lecture d’un blanc.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "67f2a424fbe42c7ee41d1ec4b5e73167e98d83b26ac412ea1819673b2d4a0ea9"
+  },
+  {
+    "id": "S14",
+    "title": "Calendriers et pages entières",
+    "report": "research/2026-11-17-pages-en-serie/RAPPORT.md",
+    "folder": "research/2026-11-17-pages-en-serie",
+    "observation": "Deux livres d’heures permettent d’annoncer la balance à deux plateaux de f72v1. Le succès identifie un dessin.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "88f56e9abffa39bf2b51c70ae57852b5a14f219394248be7eccd41ad153e908e"
+  },
+  {
+    "id": "S15",
+    "title": "Finales sur f66r",
+    "report": "research/2026-11-17-f66r-paires-finales/RAPPORT.md",
+    "folder": "research/2026-11-17-f66r-paires-finales",
+    "observation": "Les signes groupés par paires ne prédisent aucune des cinq finales réservées.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "871c3a34c736eb780f8ba8df508ce7d752319acfc99871dd1bdde70b525f1ea8"
+  },
+  {
+    "id": "S16",
+    "title": "Initiales sur f66r",
+    "report": "research/2026-11-17-cle-index-f66r/RAPPORT.md",
+    "folder": "research/2026-11-17-cle-index-f66r",
+    "observation": "Une marque de la colonne marginale peut faire face à des initiales différentes, invalidant la table fixe testée.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "197b329e9ca37bc214dbf75e7e46b49e8e3e58e18e3401b39c3dc54736960595"
+  },
+  {
+    "id": "S17",
+    "title": "Texte clair supposé dans la prose",
+    "report": "research/2026-11-17-dechiffrement-prose/RAPPORT.md",
+    "folder": "research/2026-11-17-dechiffrement-prose",
+    "observation": "Six rapprochements avec l’ouvrage de Celse engendrent 18 prédictions de mots. Toutes échouent.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "567b208445b68c3704c03b6505df80870519357c27de1ca32c3a9ac3e7618298"
+  },
+  {
+    "id": "S18",
+    "title": "Fragments de f88",
+    "report": "research/2026-11-17-herbier-etiquettes-f88/RAPPORT.md",
+    "folder": "research/2026-11-17-herbier-etiquettes-f88",
+    "observation": "Sur 22 dessins, les deux lecteurs ne trouvent aucun nom botanique avec une confiance suffisante.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "b9cf6d65d9834bacf4140001b1ff376f1327559d57805ee4c001f5b2787a3246"
+  },
+  {
+    "id": "S19",
+    "title": "Plantes répétées",
+    "report": "research/2026-11-17-plantes-repetees/RAPPORT.md",
+    "folder": "research/2026-11-17-plantes-repetees",
+    "observation": "Sur les témoins historiques l’étiquette retrouve trois notices sur six. Dans le Voynich, `tolsasy` manque à l’identique sur les 126 pages botaniques examinées.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "18154318eb56f60d4708741faff51ff69fbc7ab0635fe9371203ffa33b6f5215"
+  },
+  {
+    "id": "S20",
+    "title": "Première ligne au verso",
+    "report": "research/2026-11-17-verso-premiere-ligne/RAPPORT.md",
+    "folder": "research/2026-11-17-verso-premiere-ligne",
+    "observation": "Aucune des dix nouvelles paires évaluables ne reproduit la prédiction. Le sous-ensemble remplissant tous les critères est vide.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "33d39d09f5f28724aedc8dffcbe660abe181121341ebcbd92d2fd9f5384af529"
+  },
+  {
+    "id": "S21",
+    "title": "Textes parallèles",
+    "report": "research/2026-11-18-texte-parallele/METHODE.md",
+    "folder": "research/2026-11-18-texte-parallele",
+    "observation": "Méthode proposée pour reconnaître des éléments rares d’une notice avant de chercher la lecture de ses mots.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "e1d179f1cccd36bc943f9b321b0f406c53d2775664adbd7600a71c7e1e13984d"
+  },
+  {
+    "id": "S22",
+    "title": "Notices aux étoiles",
+    "report": "research/2026-11-18-notices-etoilees/RAPPORT.md",
+    "folder": "research/2026-11-18-notices-etoilees",
+    "observation": "L’ordre de quatre rubriques d’un livre de santé se retrouve sur des notices réservées de cet ouvrage. Les mêmes exigences ne dégagent pas de formule comparable dans le Voynich.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "147098e97f631f2f307465af7aebb5eb82695c5797f0da2bfd58d557f5e4841b"
+  },
+  {
+    "id": "S23",
+    "title": "Abréviations du XVe siècle",
+    "report": "research/2026-11-18-abreviations-scribes/RAPPORT.md",
+    "folder": "research/2026-11-18-abreviations-scribes",
+    "observation": "Deux conventions contrôlées sur des textes connus laissent indéterminée la valeur du petit arc dans le Voynich.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "486029cd0636c212dc6bba7263a15dace4b972401504705f659614d3ca715112"
+  },
+  {
+    "id": "S24",
+    "title": "Petit arc de f2r.10",
+    "report": "research/2026-11-18-petit-arc/RAPPORT.md",
+    "folder": "research/2026-11-18-petit-arc",
+    "observation": "La photographie confirme une autre occurrence à f49r.15. Aucune des 21 fins de ligne nouvellement prédites ne porte le motif annoncé.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "ad60648cd89bae4b2777c2116031008af53dd49453977a2fffacb29986126f10"
+  },
+  {
+    "id": "S25",
+    "title": "Noms des bains",
+    "report": "research/2026-11-18-bains-texte-clair/RAPPORT.md",
+    "folder": "research/2026-11-18-bains-texte-clair",
+    "observation": "Le couple soleil–lune distingue un bain parmi 35 miniatures à Valence. Les deux séries de quatre puis cinq faces du Voynich ne permettent pas d’en attribuer le nom.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "304714e1f6a218a4902aa740591cb07745b42ad9d5af558c670a0e5544438e12"
+  },
+  {
+    "id": "S26",
+    "title": "Mots et dessins",
+    "report": "research/2026-11-18-mots-et-dessins/RAPPORT.md",
+    "folder": "research/2026-11-18-mots-et-dessins",
+    "observation": "Le texte de 40 positions classe 7/9 feuillets dans les deux éditions après exclusion du parchemin conjugué (8/9 dans une convention). Trois inscriptions botaniques contiennent `okol`. Le dessin ne fixe pas son sens.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "f0adfdc723c66b671991c28375cd84a34a232403ee9547be93602452a134a0ec"
+  },
+  {
+    "id": "S27",
+    "title": "Palumbare et le bain du Soleil et de la Lune",
+    "report": "research/2026-11-18-palumbare/RAPPORT.md",
+    "folder": "research/2026-11-18-palumbare",
+    "observation": "Les rubriques du Vatican permettent de vérifier deux noms proposés à partir d’images. Aucun des deux lecteurs ne retrouve la scène des oiseaux au-dessus des baigneurs sur les 16 faces du Voynich examinées.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "0a1307c0b137663e48baddbc247ae9daed6ad64b011b1a0563aac4422e15578a"
+  },
+  {
+    "id": "S28",
+    "title": "Fleurs dans les trois premiers cahiers",
+    "report": "research/2026-11-18-fleurs/RAPPORT.md",
+    "folder": "research/2026-11-18-fleurs",
+    "observation": "Sur les pages réservées, `qotor` annonce une corolle sur f5v et à tort sur f8r. Les deux occurrences ouvrent la quatrième ligne. Un contrôle sur d’autres feuillets montre une tendance initiale aussi présente pour `qotol`.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "d2c111301df2e72fbe600ec66de08e48794daf5e7f41d996ef3858204e72c8ce"
+  },
+  {
+    "id": "S29",
+    "title": "Épreuve de la table phonétique de Bax",
+    "report": "research/2026-11-18-bax/RAPPORT.md",
+    "folder": "research/2026-11-18-bax",
+    "observation": "Deux noms indépendamment documentés dans les herbiers ne se lisent pas aux ouvertures de f2v et f35v. Deux lecteurs IA vérifient trois signes litigieux. Sur une substitution artificielle, deux noms sur six sont lus en entier.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "fe5f62af723a9b1b2dfd32eeb61c842e2b202c9baa9cd02933b987cdc78e9724"
+  },
+  {
+    "id": "S30",
+    "title": "Les mots près des racines, des étoiles et des figures",
+    "report": "research/2026-11-18-mots-des-images/RAPPORT.md",
+    "folder": "research/2026-11-18-mots-des-images",
+    "observation": "`otoldy` est transcrit près de trois fragments végétaux. Deux éditions retrouvent `otor` près d’une étoile de f68r1 et dans le texte au-dessus, avec une ancienne lecture concurrente `otar`. Aucun des 299 emplacements des figures zodiacales ne contient le groupe entier `otor`. La paire `okaly/okal` échoue à distinguer les apparences sur les autres dessins. [Paire des Gémeaux et vérifications](research/2026-11-18-mots-des-images/figures-etoiles/paire/RESULTAT.md) · [Photographies et texte](research/2026-11-18-mots-des-images/etoiles/texte-voisin/RESULTAT.md)",
+    "numbering": "inferred_from_index",
+    "report_sha256": "15dd6afbc5dec24676369bb3e382657ceb1a03f9d5e30bb2f021418bc9e6cbcf"
+  },
+  {
+    "id": "S31",
+    "title": "Noms de plantes et terminaisons dans les notices",
+    "report": "research/2026-11-18-noms-dans-les-notices/RAPPORT.md",
+    "folder": "research/2026-11-18-noms-dans-les-notices",
+    "observation": "Dans un texte latin connu, 17 des 20 noms réservés désignent seuls la bonne notice. Dans le Voynich, aucune des dix étiquettes comparables ne désigne seule la page attendue. À f44r.3, deux lectures sur photographie favorisent `otal`.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "ba6825b2fdcd7b4798a644fba1a76dc15fc6b3a084582520b0ca54284d347934"
+  },
+  {
+    "id": "S32",
+    "title": "Consignes de couleur dans les plantes",
+    "report": "research/2026-11-18-consignes-de-couleur/RAPPORT.md",
+    "folder": "research/2026-11-18-consignes-de-couleur",
+    "observation": "La lecture de « vert » proposée à f2r reste incertaine. La table littérale qui en dérive échoue par manque de signes sur 52 débuts de notices comparés à 113 faces.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "fcd1ae683bf289e462f7ea78d659674fd9da3fc586f3fd9f211c168a198796cc"
+  },
+  {
+    "id": "S33",
+    "title": "De la légende otoldy au dessin",
+    "report": "research/2026-11-18-otoldy-dessin/RAPPORT.md",
+    "folder": "research/2026-11-18-otoldy-dessin",
+    "observation": "La prédiction d’une base renflée réussit dans une seule des cinq paires. Une légende de deux groupes des rosettes correspond à la ligne botanique f48v.9 dans deux éditions. La présence d’une petite barre sur le dépliant reste discutée.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "b255d0c2f3da14c691d84da21dd0de58b8ab3cb2865da3517f1431bc3552db82"
+  },
+  {
+    "id": "S34",
+    "title": "Les douze secteurs rouges de f67r2",
+    "report": "research/2026-11-18-secteurs-rouges/RAPPORT.md",
+    "folder": "research/2026-11-18-secteurs-rouges",
+    "observation": "Les deux séries de douze inscriptions échouent aux trois tables testées pour les noms de mois ou de signes en latin. Sur une roue autrichienne vers 1425, la balance et son nom *Libra* confirment la prédiction tirée de Chantilly.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "d9114351c976f0e2ca1c2d6be62c91dcf6aa1799c0ef2f36ef358f740edf2653"
+  },
+  {
+    "id": "S35",
+    "title": "Les sept figures du Cancer et les sept inscriptions de f67r2",
+    "report": "research/2026-11-18-sept-astres/RAPPORT.md",
+    "folder": "research/2026-11-18-sept-astres",
+    "observation": "Trois débuts communs signalés en 2023 se retrouvent ensemble dans une seule des 259 fenêtres zodiacales. La lecture des noms planétaires échoue aux tables testées. Le début associé au Soleil ou à la Lune manque sur quatre disques lisibles, avec un groupe indéterminé dans ZL.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "c619a70824ac4005f731ede37ed7a7723afe87e4d03a6b0b7e88d0e7a16f0f0f"
+  },
+  {
+    "id": "S36",
+    "title": "Retrouver le nom de l’image dans son propre paragraphe",
+    "report": "research/2026-11-18-noms-secteurs/RAPPORT.md",
+    "folder": "research/2026-11-18-noms-secteurs",
+    "observation": "Sur f67r2, aucune légende isolée entièrement reprise dans le paragraphe correspondant. Deux passages différents produisent la même légende `ytoaiin` par contraction. Sur photo, deux lecteurs préfèrent `otol` près de la feuille 218. Une finale pâle favorise `otoldy` près d’un récipient.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "6bff55c5b249440d5d2b0b1d8b103e0ea05ba77975400a45e9ee6806a3486cd0"
+  },
+  {
+    "id": "S37",
+    "title": "Deux feuilles près d’un pot et deux mots dans le cahier final",
+    "report": "research/2026-11-18-paires-ingredients/RAPPORT.md",
+    "folder": "research/2026-11-18-paires-ingredients",
+    "observation": "Sous la lecture photographique de f102v2.7, les légendes de deux feuilles, `otol` et `opchy`, reparaissent à quatre mots d’intervalle sur f112v. La paire prédite sur f58, f100 et f101 ne s’y retrouve pas. Le témoin du XVe siècle distingue trois recettes sur onze de façon unique.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "0ccec92503dcedac9c77b691a29673601b160ea12b321124c41aae82439a73f7"
+  },
+  {
+    "id": "S38",
+    "title": "Chiffres marginaux et trente figures du zodiaque",
+    "report": "research/2026-11-18-nombres-et-reperes/RAPPORT.md",
+    "folder": "research/2026-11-18-nombres-et-reperes",
+    "observation": "Sur 299 inscriptions, deux signes zodiacaux partagent au plus quatre étiquettes entières lisibles. La répétition attendue des unités à dix positions d’intervalle ne dépasse pas les témoins sur les trois derniers signes.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "8428d42bf92bd994a736143707aff77c64ac5de71acc1e8a345676ba3d6d4dcd"
+  },
+  {
+    "id": "S39",
+    "title": "Racines renflées et nom de l’aristoloche",
+    "report": "research/2026-11-18-formes-souterraines/RAPPORT.md",
+    "folder": "research/2026-11-18-formes-souterraines",
+    "observation": "La légende `opcheor` du fragment 36 réapparaît dans le texte de son panneau dans deux transcriptions. Le modèle de lecture testé ne peut en tirer les graphies médiévales de l’aristoloche. Sur quarante faces réservées, `or` manque les huit renflements reconnus par les deux lecteurs.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "3f4cd77ffea09c9867ee3c3b4ab1024621aec9c21bfd5332588d3262f141a20c"
+  },
+  {
+    "id": "S40",
+    "title": "La légende de f88v et la grande plante de f96r",
+    "report": "research/2026-11-18-fragment-f88v/RAPPORT.md",
+    "folder": "research/2026-11-18-fragment-f88v",
+    "observation": "`cpheor` revient sur f96r. Les deux lecteurs rapprochent la grande plante du petit dessin voisin, dont la légende `otar arody` manque sur f96r. Aucune des 48 paires de noms historiques proposées ne permet une lecture commune des deux légendes testées.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "a2cea5af78759b6e305e4e3f759dfa91925c0fea5b3fee88b664af2a31523cb2"
+  },
+  {
+    "id": "S41",
+    "title": "Prédire où se trouve une étoile dessinée",
+    "report": "research/2026-11-18-etoile-en-images/RAPPORT.md",
+    "folder": "research/2026-11-18-etoile-en-images",
+    "observation": "Quatre des huit lignes du cahier final portant le groupe `otor` sont à la hauteur d’une étoile. Ces quatre lignes ouvrent aussi un paragraphe. La lecture latine *stella* essayée sur le groupe ne se transfère pas aux autres légendes.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "2727ad2f88451ee87e73aacfc10996d6ff9127a99daa917e509cbb508d6da9e5"
+  },
+  {
+    "id": "S42",
+    "title": "Les sept étoiles de f68r3 et leurs deux légendes",
+    "report": "research/2026-11-18-carte-sept-etoiles/RAPPORT.md",
+    "folder": "research/2026-11-18-carte-sept-etoiles",
+    "observation": "Les trois étoiles réservées manquent les positions prédites par la carte des Pléiades. Une même table de signes échoue à lire les noms des Pléiades et d’Aldébaran dans les graphies arabes de Samarcande comme dans les témoins castillan et latin.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "a4cae6a49e5f4591fb39986ee9cec7a6327fa03953e74a2b583994fa7f9f4d2d"
+  },
+  {
+    "id": "S43",
+    "title": "Des légendes de plantes à une phrase de quatre mots",
+    "report": "research/2026-11-18-legendes-et-paragraphes/RAPPORT.md",
+    "folder": "research/2026-11-18-legendes-et-paragraphes",
+    "observation": "À f89r2, un essai calé sur quatre mots d’un herbier français échoue au cinquième, `sheol`. Au verso, ce groupe accompagne un fragment et revient dans le paragraphe sous sa rangée. Hors du panneau d’origine, les légendes ne désignent seules aucune de leurs 14 pages.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "5b937d516c33cb930a9039d0878b876fa6bcbc76f0abdf0bf5e20b9c0d94aefc"
+  },
+  {
+    "id": "S44",
+    "title": "Les quatre mois d’automne et la finale eody",
+    "report": "research/2026-11-18-mois-automne/RAPPORT.md",
+    "folder": "research/2026-11-18-mois-automne",
+    "observation": "La finale est certaine à 11 des 120 emplacements des figures de septembre à décembre et à 1 des 179 autres, en août. Les règles testées manquent octobre. Une table ajustée aux quatre réponses fonctionne aussi pour les 24 ordres possibles des mois.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "5a2215f5ac5d43cc99e77b8d52f2c3b1df41b30b7434b1a724c9874c171ba034"
+  },
+  {
+    "id": "S45",
+    "title": "Le mot de la plante et la ligne de f89r2",
+    "report": "research/2026-11-18-opcheor-paralleles/RAPPORT.md",
+    "folder": "research/2026-11-18-opcheor-paralleles",
+    "observation": "Deux fragments végétaux sur f89r2 et f100v portent des légendes voisines dont la prose reprend la forme. Une même table donne *herba herbae tam*, mais prédit ensuite *taeam*. La copie de 1478 porte *similis*.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "bc7eb6d860fc4d81ba9d133acadcf46c5842a2d3ffe641cf0d3c52adba64c54b"
+  },
+  {
+    "id": "S46",
+    "title": "Deux fragments aux légendes presque identiques",
+    "report": "research/2026-11-18-deux-legendes-botaniques/RAPPORT.md",
+    "folder": "research/2026-11-18-deux-legendes-botaniques",
+    "observation": "Deux lecteurs rapprochent les fragments 36 et 140 à partir des dessins. Aucune nouvelle paire p/k en réserve. La table de Tucker et Janick produit deux formes lexicales isolées sur dix mots de f100v.16. Les prédictions tirées des noms de deux cassies manquent les mentions dans les chapitres de 1485.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "42af1c58ab81d3101d270478d51d8920e192e363bb84727df9bab0fa095c6dd5"
+  },
+  {
+    "id": "S47",
+    "title": "Deux légendes répétées et la lecture « racine »",
+    "report": "research/2026-11-18-legendes-repetitions/RAPPORT.md",
+    "folder": "research/2026-11-18-legendes-repetitions",
+    "observation": "Pour les deux mots de f88r et f99v, les dessins attendus arrivent deuxièmes ou troisièmes parmi huit. La lecture littérale de `otaly` par *radix* donne deux formes du *Macer* sur 49 graphies testées ailleurs. Le cercle que 559 autres tables rendraient muet apparaît seul entre deux mots à f22r.2.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "e851d0de1a68a720f4b2e9dec26bd61f859317a66aa4b87f33e86245d49d8f70"
+  },
+  {
+    "id": "S48",
+    "title": "Deux paires aux mêmes lignes et la formule « sa racine »",
+    "report": "research/2026-11-18-racine-et-possessif/RAPPORT.md",
+    "folder": "research/2026-11-18-racine-et-possessif",
+    "observation": "Les mêmes groupes occupent les lignes 3 et 5 de f11r et f15r. Les trois autres départs ne reproduisent pas la suite entière. Les six clés ajustées sur les mots latins échouent au groupe suivant de f15r. La prédiction sur la notice de l’ortie est confirmée par la copie de 1478.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "5ce273aa34a8eaf503c77a3da5b8c3869a6a45cf2a285677dd2424a635d4b2db"
+  },
+  {
+    "id": "S49",
+    "title": "Les mots près des plantes, des étoiles et des baigneuses",
+    "report": "research/2026-11-18-finale-au-dessin/RAPPORT.md",
+    "folder": "research/2026-11-18-finale-au-dessin",
+    "observation": "Même inscription près de deux baigneuses sur un même bifeuillet. Trois lectures zodiacales divergent selon l’édition. Dix tables pour « femme » aboutissent à zéro paire attestée dans le Macer sur 52 occurrences de prose.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "0ee17bcc89737a91c47ccdbde76873bd97fc0346d92635828699983ab8f26184"
+  },
+  {
+    "id": "S50",
+    "title": "Le dessin de cheor et la phrase de f89r2",
+    "report": "research/2026-11-18-phrase-et-doublets/RAPPORT.md",
+    "folder": "research/2026-11-18-phrase-et-doublets",
+    "observation": "Le mot de la légende se répète trois fois sur sa page. Deux lecteurs préfèrent un autre fragment, légendé opchy. Les lectures latines et allemandes de trois groupes échouent au quatrième, vérifié sur deux imprimés du XVe siècle.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "634b1c6861c2a6cb2d286ec22170a0519bc1e5b654194ba9fed88723025e29c0"
+  },
+  {
+    "id": "S51",
+    "title": "Le mot sous le fragment 222",
+    "report": "research/2026-11-18-cheor-en-contexte/RAPPORT.md",
+    "folder": "research/2026-11-18-cheor-en-contexte",
+    "observation": "Les trois reprises de cheor sont sous un autre récipient. Dans un herbier de 1485, une phrase distingue la racine de la plante. Les lectures proposées sur trois mots latins ou allemands échouent au mot de contrôle.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "4d5735106ebda63e5abce3d6e3d3dcea0f83fb2ab46ca4136d568332fec296dd"
+  },
+  {
+    "id": "S52",
+    "title": "Une formule peut-elle prédire la place du nom de plante ?",
+    "report": "research/2026-11-18-formule-et-nom/RAPPORT.md",
+    "folder": "research/2026-11-18-formule-et-nom",
+    "observation": "Le romarin confirme une formule réelle de 1485. Aucune reprise exacte aux 24 positions de contrôle lisibles du Voynich. Une lecture latine prédit un mot de Celse puis échoue à la répétition suivante.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "c2b6cc9bc834d312ad4d450b67b2953094247e4cdfae012088dad166236d3c48"
+  },
+  {
+    "id": "S53",
+    "title": "Les légendes suivent-elles l’ordre des noms d’un herbier ?",
+    "report": "research/2026-11-18-ordre-des-noms/RAPPORT.md",
+    "folder": "research/2026-11-18-ordre-des-noms",
+    "observation": "Dans le registre de 1485, 47 initiales latines sur 48 sont prédites. Dans les rangées réservées du Voynich, 9 sur 29 pour 9,37 attendues. Deux clés ajustées sur des noms de plantes échouent au troisième dessin.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "a6e3022783da4cff0eacd958b1c7125c82b35c60977f17e7f83d788079c5635f"
+  },
+  {
+    "id": "S54",
+    "title": "Que nomme le texte près des baigneuses et des conduits ?",
+    "report": "research/2026-11-18-baigneuses-et-conduits/RAPPORT.md",
+    "folder": "research/2026-11-18-baigneuses-et-conduits",
+    "observation": "Dans le témoin de Valence, le poète explique à quoi servent les eaux. Dans le Voynich, le groupe prévu pour *aqua* se retrouve sous un dispositif. Deux clés donnent ensuite *aquas aqua* à f76r.36, mais contredisent les deux mots voisins.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "4b0ee26ea2613037d34b086a1fe9d649b0ca0b1f6ee0cff32bfa37643e605e0e"
+  },
+  {
+    "id": "S55",
+    "title": "Que peut-on lire à partir du geste d’une figure ?",
+    "report": "research/2026-11-18-gestes-des-bains/RAPPORT.md",
+    "folder": "research/2026-11-18-gestes-des-bains",
+    "observation": "L’inscription `okchdy`, près d’une figure qui touche une ouverture, revient à côté d’un dispositif sans main voisine. Deux passages d’une liste française d’eaux minérales reproduisent les répétitions de dix mots sur f84r.32. Tous deux échouent au onzième mot sur le parchemin.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "75565a1988f0dea06f0a766cde177c67bd2a3bda7595b8ed57c4faaf9ef4c91c"
+  },
+  {
+    "id": "S56",
+    "title": "Un mot près d’une racine et la ligne qui le reprend",
+    "report": "research/2026-11-18-noms-dans-une-phrase/RAPPORT.md",
+    "folder": "research/2026-11-18-noms-dans-une-phrase",
+    "observation": "`okeoly` se retrouve juste au-dessus de sa légende. Sur le feuillet 102, deux reprises déjà connues, `okeody` et `cheor`, se trouvent à la position horizontale prédite. Sur f88 et f89, aucune des 12 prédictions de mot vérifiables dans les deux transcriptions ne réussit.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "e909b9e3c2eeaf47252019d9b858c01556a8741741660d53cc02fd4fd2fc5ebe"
+  },
+  {
+    "id": "S57",
+    "title": "Quels mots le scribe pouvait-il écrire à côté d’une racine, d’une figure ou d’une étoile ?",
+    "report": "research/2026-11-18-du-dessin-au-paragraphe/RAPPORT.md",
+    "folder": "research/2026-11-18-du-dessin-au-paragraphe",
+    "observation": "Dans l’herbier de Passau, la prose nomme l’écorce de la racine de la mandragore. Dans le Voynich, les qualificatifs ajustés sur deux légendes de f99v ne prédisent aucun nouveau mot. Sur la roue f67r1, deux étoiles ne donnent pas plus de groupes contenant `ot` qu’une seule.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "736121db3aee5b17b94532e361155caab119b5ddb8afe79568ba06573efb8bda"
+  },
+  {
+    "id": "S58",
+    "title": "Quels signes permettent de prévoir une racine fourchue ?",
+    "report": "research/2026-11-18-racines-fourchues/RAPPORT.md",
+    "folder": "research/2026-11-18-racines-fourchues",
+    "observation": "Après `oldam` et `saldam`, la finale commune prédit correctement les deux bras du fragment 113 près de `doldam`. Deux dessins du rang sur cinq ont cette forme. Dans la prose, `oldam` figure aussi sur deux pages dont les racines ont plus de deux bras.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "efb94f116b8a48a85c854c23f97225b597bb3287e1906104276be76ab649d6c4"
+  },
+  {
+    "id": "S59",
+    "title": "La finale des trois légendes de racines aide-t-elle à les lire ?",
+    "report": "research/2026-11-18-dam-en-fin-de-ligne/RAPPORT.md",
+    "folder": "research/2026-11-18-dam-en-fin-de-ligne",
+    "observation": "En fin de ligne, une règle retrouve le signe caché dans 25 cas sur 34 du dernier cahier. Deux clés latines compatibles avec les trois étiquettes échouent sur les paires de mots de la prose.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "a56b8e234a870bfa1729939496dc9e4632dee96e5ebf524f46431e957d136f9a"
+  },
+  {
+    "id": "S60",
+    "title": "Peut-on distinguer le mot de la figure et le mot de l’étoile ?",
+    "report": "research/2026-11-18-etoile-ou-figure/RAPPORT.md",
+    "folder": "research/2026-11-18-etoile-ou-figure",
+    "observation": "La place initiale de `dshedy`, inscrit près d’une figure, est confirmée aux cinq emplois de prose réservés. Les huit prédictions de mots voisins tirées d’Hygin échouent.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "8e0f6d7973ce914527f23079abcb7239c0e81f30d98bc3e83549bde5e94cc3f3"
+  },
+  {
+    "id": "S61",
+    "title": "Les mots des dessins et leur suite dans la prose",
+    "report": "research/2026-11-18-d-initial-et-formules/RAPPORT.md",
+    "folder": "research/2026-11-18-d-initial-et-formules",
+    "observation": "Sur 48 légendes d’étoiles, 12 contiennent `ot`, également présent près de 26 fragments végétaux sur 130. Sous les figures de f84r, un modèle retrouve le mot masqué `qokedy`. Une clé qui lit trois mots de Celse échoue sur leur suite et sur 1 826 paires ailleurs. [Test des quatre noms communs](research/2026-11-18-d-initial-et-formules/objets/RAPPORT.md)",
+    "numbering": "inferred_from_index",
+    "report_sha256": "64905f8f28a7ec7a16dd6a11b478297e3f3e63804dc2928e196c929ad8ce945b"
+  },
+  {
+    "id": "S62",
+    "title": "Deux plantes à baies permettent de retrouver un mot dans deux panneaux",
+    "report": "research/2026-11-18-opcheor-suite/RAPPORT.md",
+    "folder": "research/2026-11-18-opcheor-suite",
+    "observation": "`ctheol` apparaît au cinquième rang sur f99r et f100r, dans les deux panneaux annoncés ; les fragments portent deux autres légendes. La lecture « feuilles de violette » échoue au troisième mot. Une copie de 1478 inverse aussi deux mots de la formule de la rose testée sur f52v.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "edbe95eb4884122cc3fcb98673bbf4fdf6c00f7e69cf63c11fe9b5ec84dab670"
+  },
+  {
+    "id": "S63",
+    "title": "Deux racines, deux légendes et deux phrases au même endroit",
+    "report": "research/2026-11-18-renvois-entre-plantes/RAPPORT.md",
+    "folder": "research/2026-11-18-renvois-entre-plantes",
+    "observation": "À partir des dessins et des légendes, le groupe annoncé `dar` est retrouvé trois fois sur f23r. Sur deux grandes plantes du même bifeuillet, les mots 4 et 6 de la septième ligne se répètent. La séquence attendue échoue sur f14r. Aucune traduction validée.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "f7a80d011f01f5ac99f0a6388a4e24685e6b406b5030d88a96efa21103401672"
+  },
+  {
+    "id": "S64",
+    "title": "Peut-on prévoir le mot suivant à partir de deux racines dessinées ?",
+    "report": "research/2026-11-18-dar-et-daiin/RAPPORT.md",
+    "folder": "research/2026-11-18-dar-et-daiin",
+    "observation": "Aucune des 58 suites lisibles sur les autres feuillets ne donne le mot annoncé. Six rapprochements chez Celse retrouvent un premier voisin, mais leurs lectures divergent au retour de `daiin` sur f23r.7 lorsque la comparaison s’étend au paragraphe.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "398f9a6b6b9b27584112a36a26e5369022abeaee49741e0e27127bce92c3fd10"
+  },
+  {
+    "id": "S65",
+    "title": "Abréviations en contexte sur un manuscrit connu",
+    "report": "research/2026-11-18-formes-abregees/RAPPORT.md",
+    "folder": "research/2026-11-18-formes-abregees",
+    "observation": "Dans le *Piers Plowman* de la Huntington Library, 1 développement exact sur 23 annonces. Les 22 autres allongent un mot déjà complet. Le seuil pour essayer cette règle sur le Voynich est manqué.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "9b52cfc6d3da7e2df1ff56019bb2218503233f9d63d638efb28643a834b5782e"
+  },
+  {
+    "id": "S66",
+    "title": "Suites répétées et groupes masqués sur d’autres feuillets",
+    "report": "research/2026-11-18-suites-masquees/RAPPORT.md",
+    "folder": "research/2026-11-18-suites-masquees",
+    "observation": "Onze triplets se répètent en EVA dans le premier lot. Les quatre prédictions échouent. Dans le second test, la paire `chedy qokeey` revient sur f113v.29, mais le groupe annoncé devant elle, `qol`, se lit `ykeeol` dans les deux relevés EVA. Le relevé v101 confirme le changement.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "cc1a428f60614cb3377f4df6861240253c8e67c15ae71d587ef7a47f9cbbff39"
+  },
+  {
+    "id": "S67",
+    "title": "Fréquence de qokeey après chedy sur d’autres feuillets",
+    "report": "research/2026-11-18-chedy-qokeey/RAPPORT.md",
+    "folder": "research/2026-11-18-chedy-qokeey",
+    "observation": "Zéro succès sur onze annonces vérifiables dans le lot principal. La paire est confirmée à f111v et f116r dans le complément (2/72, pour 0,975 attendu par redistribution sur les mêmes faces).",
+    "numbering": "inferred_from_index",
+    "report_sha256": "0f679a7ad5a2760cf3906f0fa359ae907273c235915ebbee0c0e3a8964548358"
+  },
+  {
+    "id": "S68",
+    "title": "Chaque mot note-t-il une ou deux lettres ? Message ou générateur, à budget égal",
+    "report": "research/2026-12-08-message-ou-generateur/RAPPORT.md",
+    "folder": "research/2026-12-08-message-ou-generateur",
+    "observation": "Un solveur lit à 96 % trois textes chiffrés par Naibbe sans leurs tables. Sur les pages B en latin, seul cas où le test a une puissance démontrée, le Voynich donne un gain d’ordre de 0,10 à 0,15 bit contre 2,19 pour un témoin construit avec le même inventaire de symboles. Pages A et italien : non concluant.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "37813d9f4e325abc77b84bedb73ee6ba20bd321ca7903db8a012fd0ae4493181"
+  },
+  {
+    "id": "S69",
+    "title": "Les mots d’une page annoncent-ils les couleurs de sa plante ?",
+    "report": "research/2026-12-09-mots-et-couleurs/RAPPORT.md",
+    "folder": "research/2026-12-09-mots-et-couleurs",
+    "observation": "Couleurs mesurées par pixels sur 119 pages d’herbier. Aucun mot n’est attaché au bleu ou au rouge au-delà du hasard (probabilités de 0,55 à 0,72). Le test aurait repéré dans 96 à 100 % des cas un mot présent sur 60 % des pages colorées et 10 % des autres. Même absence pour les débuts et fins de mots de 1 à 3 signes (probabilités de 0,40 à 0,97), alors qu’une marque portée par 2 % des mots aurait été vue dans 98 à 100 % des cas.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "852fc2a93986adc75fded78830ed803c28a403ecc282e47d8730383e0e6482d8"
+  },
+  {
+    "id": "S70",
+    "title": "Une étiquette dépend-elle de l’objet dessiné à côté d’elle ?",
+    "report": "research/2026-12-10-etiquettes-et-objets/RAPPORT.md",
+    "folder": "research/2026-12-10-etiquettes-et-objets",
+    "observation": "Comparaison à l’intérieur d’une même page. Aucune des trois sections ne passe le seuil. Aucune des 36 étiquettes de récipients ne finit par `r`, contre 22 des 141 étiquettes de fragments de plantes (probabilité corrigée 0,087). Section astronomique : 2 pages seulement, non concluant.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "857e9a69b219cf53741327547817f100962c44a7e5c13b1bfa4f81a37fce2227"
+  },
+  {
+    "id": "S71",
+    "title": "Zodiaque : l’étiquette dépend-elle de la place ou de l’aspect de la figure ?",
+    "report": "research/2026-12-11-zodiaque-anneaux/RAPPORT.md",
+    "folder": "research/2026-12-11-zodiaque-anneaux",
+    "observation": "Sur 290 étiquettes, aucune marque ne distingue l’anneau intérieur (probabilité 0,50), avec une puissance de 95 à 100 % pour un lien net. Les étiquettes intérieures sont plus courtes (6,1 signes contre 6,9). Figures vêtues ou nues : deux pages seulement mêlent les deux sortes, non concluant.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "17f3d5df9636e64cd0b7bd5254f130fe9aed5aed7ec1a2d612f6f9c06ef8f0ac"
+  },
+  {
+    "id": "S72",
+    "title": "L’absence de la fin `r` sur les étiquettes de récipients tient-elle ?",
+    "report": "research/2026-12-12-recipients-fin-r/RAPPORT.md",
+    "folder": "research/2026-12-12-recipients-fin-r",
+    "observation": "0 fin `r` sur 36 étiquettes de récipients dans deux transcriptions, contre 9 à 28 % pour les autres types. La prédiction nouvelle sur les tubes et bassins échoue (probabilité 0,55). Deux lecteurs jugent incertaine l’attribution de 19 étiquettes sur 36. Observation non confirmée.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "f2c51ac5ed81deedf9544951a6c5f343e8a78c181240dcf4cff6b2589ab6ffbe"
+  },
+  {
+    "id": "S73",
+    "title": "Autres découpages des mots : mot entier, trois morceaux, signes composés",
+    "report": "research/2026-12-13-autres-decoupages/RAPPORT.md",
+    "folder": "research/2026-12-13-autres-decoupages",
+    "observation": "Seul le découpage en signes composés donne un test puissant : le témoin apparié est lu à 94–100 % sur les pages A et B, en latin et en italien. Le Voynich reste à 4,1–4,3 bits par lettre contre 2,7–2,9 pour le témoin, avec un gain d’ordre de −0,16 à 0,40 contre 2,2. Mot entier et trois morceaux : sans puissance.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "db12e183b675036be6f1b08d5fd3791899bbb12884aa5d4da2d7715d1b586a0f"
+  },
+  {
+    "id": "S74",
+    "title": "Signes nuls et abréviations",
+    "report": "research/2026-12-14-nuls-et-abreviations/RAPPORT.md",
+    "folder": "research/2026-12-14-nuls-et-abreviations",
+    "observation": "Huit témoins appariés lus à plus de 99,9 %, signes nuls et abréviations de deux lettres retrouvés. Le Voynich reste à 4,0–4,5 bits par signe sans gain d’ordre dans les 16 combinaisons (pages A et B, latin et italien, deux transcriptions).",
+    "numbering": "inferred_from_index",
+    "report_sha256": "6d61583d7d1dda5abcdaa912ced74d9e58d2aa77951afc27af3859a40c688f33"
+  },
+  {
+    "id": "S75",
+    "title": "Transposition : mots à l’envers, signes déplacés, anagrammes",
+    "report": "research/2026-12-15-transposition/RAPPORT.md",
+    "folder": "research/2026-12-15-transposition",
+    "observation": "Quatre ordres fixes : 32 combinaisons, le Voynich reste à 4,0–4,9 bits contre 2,7–2,9 pour les témoins. Anagrammes : témoins lus à plus de 99 %, Voynich à 3,4–4,1 bits. Son gain sur un texte aux signes redistribués (1,0 à 1,2 bit) est égalé par le générateur sans message de Timm (1,2 à 1,3).",
+    "numbering": "inferred_from_index",
+    "report_sha256": "01173e87542890e9a879659d17fad1f32801256adad4bbd0bae5cad99c8b7e6f"
+  },
+  {
+    "id": "S76",
+    "title": "Le Voynich peut-il être un texte suivi noté mot pour mot ?",
+    "report": "research/2026-12-16-repertoire/RAPPORT.md",
+    "folder": "research/2026-12-16-repertoire",
+    "observation": "Le rapport des répétitions immédiates à leur attente va de 0 à 0,243 pour 47 extraits contre 1,041 à 1,163 dans les quatre extraits du Voynich. Il peut augmenter ou diminuer si un mot admet plusieurs graphies. [Rectification et test sur des copies exactes](research/2026-12-14-codes-et-passages/RAPPORT.md).",
+    "numbering": "inferred_from_index",
+    "report_sha256": "9ece71052aa7e61911de8d195e5e3c5e584beff130961bdadf30b6d212ba1c8d"
+  },
+  {
+    "id": "S77",
+    "title": "Le texte a-t-il été produit en tournant des roues ?",
+    "report": "research/2026-12-17-roues-combinatoires/RAPPORT.md",
+    "folder": "research/2026-12-17-roues-combinatoires",
+    "observation": "Sur 9 500 à 20 500 paires de mots voisins, 10 à 33 passages de fin de mot seulement se répètent, sans sens privilégié. La rotation régulière de roues combinatoires est écartée. Un sens privilégié existe pour l’ordre des mots entiers (écart 0,18 à 0,24), contre 0,15 pour le générateur et 0,67 pour le latin.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "e7937277a37c0e46295274d04791983725e60e65b0adb8857f531a0353281e3f"
+  },
+  {
+    "id": "S78",
+    "title": "Listes et nombres",
+    "report": "research/2026-12-18-listes-et-nombres/RAPPORT.md",
+    "folder": "research/2026-12-18-listes-et-nombres",
+    "observation": "Alignement vertical : 1,0 à 1,7 fois le hasard pour le Voynich, 4,5 pour une table fabriquée, 1,6 pour le générateur. Suites de trois mots répétées : 2 à 4 fois le hasard pour le Voynich, 21 à 41 pour deux listes réelles, 1,7 pour le générateur. Table en colonnes et liste à formules écartées.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "21bd4114e13bd0de2521c96198b2430b35b0a7d14cc79393bb136ac3b61e43d9"
+  },
+  {
+    "id": "S79",
+    "title": "Comment le texte a-t-il pu être fabriqué ?",
+    "report": "research/2026-12-19-fabrication/RAPPORT.md",
+    "folder": "research/2026-12-19-fabrication",
+    "observation": "Un procédé de copiste en six gestes, sans message, place 32 valeurs sur 33 dans les intervalles des pages B pour onze mesures (le texte de Timm et Schinner en passe 6 sur 11, le latin 3). Sans retouche, il ne passe que 7 à 8 mesures sur 11 pour les pages A, et il invente deux fois trop de formes absentes du manuscrit. Une seconde version à grille en douze cases fait moins bien (8 sur 13). Une troisième, qui termine les mots selon l’enchaînement habituel des signes, atteint 12 mesures sur 13 pour B ; seule la part de formes existantes reste trop basse (0,27 pour 0,32). Réglé à part pour les pages A, il y atteint 10 à 11 mesures sur 13. Jugé sur le bruit de 30 tirages, il reste distinct du Voynich sur 9 mesures sur 13 pour B et 7 pour A : l’ordre des mots est reproduit, le vocabulaire non. Réglé sur ce bruit, il garde 8 écarts sur 13 : les formes deviennent justes (0,39 pour 0,40) mais l’effet de début de ligne s’effondre (0,06 pour 0,22). Une quatrième version, avec débuts de ligne et de paragraphe corrigés, descend à 7 écarts sur 13 : restent surtout les formes uniques (0,56 pour 0,68) et les formes existantes (0,30 pour 0,40). Sur les pages A, cette version fait moins bien que la précédente : 10 écarts sans retouche, 9 réglée à part, contre 7.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "e3fbee5a1195b64ab050e39fa25eef6eb216806dc64e6a477600acb0ed20eeb7"
+  },
+  {
+    "id": "S80",
+    "title": "Comment les mots rares du Voynich sont-ils formés ?",
+    "report": "research/2026-12-21-formation-des-mots/RAPPORT.md",
+    "folder": "research/2026-12-21-formation-des-mots",
+    "observation": "Sur les formes nouvelles d’une moitié des pages, la règle « chaque signe dépend des deux précédents » prédit mieux que la grille en douze cases, le collage début + fin et la retouche d’un signe : 18,4 à 18,8 bits par forme et une forme inédite sur dix qui existe réellement. En latin, 26 bits et 1 %.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "70e8d959531bccba21c13384768cacb053b363647e7e8da03eb0f9846987519c"
+  },
+  {
+    "id": "S81",
+    "title": "Comment sont faits les mots de début de ligne ?",
+    "report": "research/2026-12-26-debuts-de-ligne/RAPPORT.md",
+    "folder": "research/2026-12-26-debuts-de-ligne",
+    "observation": "En début de paragraphe, un signe orné (`p`, `t`) est mis devant un mot ordinaire : 25 % des formes existent telles quelles, 62 % sans leur premier signe. En début de ligne, `d`, `y` et `s` ouvrent la moitié des lignes des pages B ; ni « signe ajouté » ni « mot choisi » ne suffit seul, leur mélange gagne un bit par mot.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "568a031189bc7b3724dca060bab8c12a8dca6fa7e92c3fcf414138fdc9e9a3d6"
+  },
+  {
+    "id": "S82",
+    "title": "D’où viennent les formes uniques ?",
+    "report": "research/2026-12-30-formes-uniques/RAPPORT.md",
+    "folder": "research/2026-12-30-formes-uniques",
+    "observation": "Mise au point sur A, vérification unique sur B. Inventer parfois un mot neuf ne ferme pas l’écart (0,57 de formes uniques pour 0,69 ; 10 écarts sur 13 pour B sans retouche). Diagnostic : le texte fabriqué a trop de formes de fréquence moyenne, 32 % des mots contre 18,5 % dans les pages A. Ne plus recopier les variantes porte les formes uniques à 0,64 (A) et 0,65 (B, sans retouche) ; le nombre d’écarts reste 9 et 10 sur 13. Un noyau de 50 mots favoris rétablit la part des formes très fréquentes (42 % pour 44,5 % sur A) et donne 8 écarts sur A, mais 11 sur B : non retenu.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "b1d948592537d376961104aea43a37cffee93ead87a9fe62dbae0cfabd65769e"
+  },
+  {
+    "id": "S83",
+    "title": "Les signes interchangeables cachent-ils une structure de langue ?",
+    "report": "research/2027-01-02-signes-interchangeables/RAPPORT.md",
+    "folder": "research/2027-01-02-signes-interchangeables",
+    "observation": "Vérification d’une observation publiée fin 2026. Fusionner `ch`/`sh`/`cth`/`ckh`, `k`/`t`, `d`/`s` et cinq fins de mot augmente la dépendance entre mots voisins de 1,2 à 1,4 fois, plus que 98,5 % des fusions au hasard. Mais le texte fabriqué sans message de ce dépôt monte de 1,4 à 1,6 fois : non confirmé comme signe de langue.",
+    "numbering": "inferred_from_index",
+    "report_sha256": "3947ee7c59c78107a7bc2becf6aec8c0208554477a2a8873a9035b138dcc01b3"
+  },
+  {
+    "id": "S84",
+    "title": "Initiales masquées",
+    "report": "research/2026-12-12-initiales-masquees/RAPPORT.md",
+    "folder": "research/2026-12-12-initiales-masquees",
+    "observation": "Prédire le signe initial avec le reste du groupe fait passer le résultat de 361 à 570 sur 1 193 lignes ordinaires. L’effet en tête de paragraphe se limite à deux gains nets. Aucun motif de suppression automatique.",
+    "numbering": "journal",
+    "report_sha256": "bab4f40fb5d014a732cd2404291e6ed6efdab35f56858f44f77a0e3851aadfd0"
+  },
+  {
+    "id": "S85",
+    "title": "Unités de lecture et illustrations",
+    "report": "research/2026-12-12-unites-de-lecture/RAPPORT.md",
+    "folder": "research/2026-12-12-unites-de-lecture",
+    "observation": "Une table fixe à 26 unités produit au plus 113 sorties distinctes sur 826 formes sous couverture lexicale totale. Les 15 essais admis sur le manuscrit ne livrent aucune lecture. [Photos et étiquettes](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [88 étoiles](research/2026-12-12-unites-de-lecture/images/ETOILES_RESULTAT.md) · [Coupures par les dessins](research/2026-12-12-unites-de-lecture/images/TRAVERSEE_RESULTAT.md)",
+    "numbering": "journal",
+    "report_sha256": "20c4fdadf30ea8f0d27af8f4b041408d48b72e390e3e368700c1f3e48f3493ea"
+  },
+  {
+    "id": "S86",
+    "title": "Jonctions et choix binaires",
+    "report": "research/2026-12-13-signes-aux-espaces/RAPPORT.md",
+    "folder": "research/2026-12-13-signes-aux-espaces",
+    "observation": "Les blocs de cinq bits nécessitent au moins 29 codes. Pour les jonctions IT-B, le plafond de 9 259 changements est inférieur au minimum de 10 020 des extraits comparés. Aucune lecture du manuscrit ne franchit les seuils.",
+    "numbering": "journal",
+    "report_sha256": "46ef9e330624e1a8d5bed746d36fc980b41e7809980ffab274baf4f2b231f684"
+  },
+  {
+    "id": "S87",
+    "title": "Retour à un repère commun",
+    "report": "research/2026-12-13-retour-au-repere/RAPPORT.md",
+    "folder": "research/2026-12-13-retour-au-repere",
+    "observation": "Les 78 systèmes additifs imposent un mouvement nul. Les permutations de trois états sont aussi exclues sur les lignes concordantes avec cette condition de fin. Les permutations générales par ligne restent possibles.",
+    "numbering": "journal",
+    "report_sha256": "269057bd900279cf28d44c3b22e0ccb93b5ffbe32b93ec42829a26f0f0ddf4e9"
+  },
+  {
+    "id": "S88",
+    "title": "Coupures imposées et clé des étoiles",
+    "report": "research/2026-12-13-coupures-obligatoires/RAPPORT.md",
+    "folder": "research/2026-12-13-coupures-obligatoires",
+    "observation": "Deux tables qui couvrent les 43 groupes hors ajustement donnent quatre ou cinq lettres à `octhey`. Le découpage des mots mélangés réussit plus souvent que celui des vrais textes chiffrés. [Images et exemples](research/2026-12-13-coupures-obligatoires/EXEMPLES.md)",
+    "numbering": "journal",
+    "report_sha256": "75706cf0de467fdf582b9123d3d1f15cd4a71af51184d13c2eb0536f641e0a24"
+  },
+  {
+    "id": "S89",
+    "title": "Les gestes du scribe et l’ordre des signes",
+    "report": "research/2026-12-14-gestes-du-scribe/RAPPORT.md",
+    "folder": "research/2026-12-14-gestes-du-scribe",
+    "observation": "Deux formes hautes ne se combinent pas aussi souvent avec le trait bas dans les groupes appariés. La différence vient surtout des débuts de mots. Le lecteur d’ordre ne passe pas ses contrôles. Aucun des deux découpages de `octhey` ne s’impose. [Vingt passages](research/2026-12-14-gestes-du-scribe/EXEMPLES.md)",
+    "numbering": "journal",
+    "report_sha256": "0f448fd71740ef52c6bb7b49ac5bc5437f5da76a8f1fb214da93d3ef61b60319"
+  },
+  {
+    "id": "S90",
+    "title": "Chercher un modèle illustré et son index",
+    "report": "research/2026-12-14-manuscrits-apparentes/RAPPORT.md",
+    "folder": "research/2026-12-14-manuscrits-apparentes",
+    "observation": "10/13 puis 14/15 séries documentées retrouvées dans les herbiers témoins, 0/64 propositions retenues sur le Voynich. Au plus 46 légendes sur 194 en ZL et 25 sur 195 en IT peuvent renvoyer littéralement à des notices distinctes selon la règle.",
+    "numbering": "title",
+    "report_sha256": "10403e10c317190ad57c831a2ff855bbc404520ec7cde6049b1e5edc8db7ac9d"
+  },
+  {
+    "id": "S91",
+    "title": "La place laissée après un dessin",
+    "report": "research/2026-12-14-place-du-mot/RAPPORT.md",
+    "folder": "research/2026-12-14-place-du-mot",
+    "observation": "168 interruptions permettent de comparer deux trajets. Les distances sont mesurables, le sens de la reprise échappe au test sur une écriture connue.",
+    "numbering": "title",
+    "report_sha256": "8789ae577ad02bf5133778205aa1fcc5d676a0c7ca466776bf11e54d82fb4906"
+  },
+  {
+    "id": "S92",
+    "title": "Un mot de part et d’autre de la tige",
+    "report": "research/2026-12-14-autour-des-tiges/RAPPORT.md",
+    "folder": "research/2026-12-14-autour-des-tiges",
+    "observation": "Les deux `d+y` de f53r font un raccord fréquent. Sur 255 interruptions, 15 ressemblent à un intérieur de groupe. Le test sur des mots lisibles ne passe que dans un des deux herbiers.",
+    "numbering": "title",
+    "report_sha256": "d6bab973b444147cb0007c034e434659336ba69963f0e7a565ac9c389c461b04"
+  },
+  {
+    "id": "S93",
+    "title": "Les repères du copiste",
+    "report": "research/2026-12-14-reperes-du-copiste/RAPPORT.md",
+    "folder": "research/2026-12-14-reperes-du-copiste",
+    "observation": "Sur 681 choix entre le groupe du dessus et le groupe de même rang, les deux gains sont presque identiques. Une tendance au resserrement des blancs dépend du témoin.",
+    "numbering": "title",
+    "report_sha256": "5779261ea7f39bfcff8a7601c690ddf536fdea6fd68b4fc8a36555e483f8d26a"
+  },
+  {
+    "id": "S94",
+    "title": "Le texte à travers le parchemin",
+    "report": "research/2026-12-14-trous-du-parchemin/RAPPORT.md",
+    "folder": "research/2026-12-14-trous-du-parchemin",
+    "observation": "Sur f107v, deux signes visibles dans un trou appartiennent très probablement au groupe `psheody` de f106v.28. Le recto reste sous le seuil.",
+    "numbering": "title",
+    "report_sha256": "4a8de3efee5eedb60f121143eb0e535e8976c9c9add5956b18e4a17ecf9ce2eb"
+  },
+  {
+    "id": "S95",
+    "title": "Ce que deux programmes de copie ne peuvent produire",
+    "report": "research/2026-12-14-memoire-du-feuillet/RAPPORT.md",
+    "folder": "research/2026-12-14-memoire-du-feuillet",
+    "observation": "Même en admettant des aides supplémentaires, 353 positions sur 5 005 restent impossibles. Atteindre les préfixes exige exactement 206 ajouts dans le modèle défini.",
+    "numbering": "title",
+    "report_sha256": "1f4ee3936239db5ee1d7d4522ee9af12bffe865d523f47ed6e54247070d3d6f9"
+  },
+  {
+    "id": "S96",
+    "title": "Les passages répétés",
+    "report": "research/2026-12-14-mots-entre-deux-livres/RAPPORT.md",
+    "folder": "research/2026-12-14-mots-entre-deux-livres",
+    "observation": "Après un groupe rare, le début du groupe suivant se conserve dans 14/28 cas entre deux rédactions du Viandier. Entre sections H et S du Voynich, 0/29 en ZL et 1/45 en IT. La puissance manque.",
+    "numbering": "title",
+    "report_sha256": "9242c678c99a126b1568332c83da88b3b6f10f0e123de0d111b76f70bc157428"
+  },
+  {
+    "id": "S97",
+    "title": "Que disent les deux bits ?",
+    "report": "research/2026-12-14-deux-bits/RAPPORT.md",
+    "folder": "research/2026-12-14-deux-bits",
+    "observation": "Avec des espaces, 2,07139 bits en EVA. 23 971 positions de mots peuvent changer sans toucher aux fréquences des paires. Un autre test détecte une structure supplémentaire, également présente dans des textes artificiels.",
+    "numbering": "title",
+    "report_sha256": "5cf19547b3dc54c4bef2c908aaefb6be8323ba92cda3bcf4181319b55ca26ead"
+  },
+  {
+    "id": "S98",
+    "title": "Les 34 signes et la roue",
+    "report": "research/2026-12-14-roue-et-colonne/RAPPORT.md",
+    "folder": "research/2026-12-14-roue-et-colonne",
+    "observation": "Deux attaches fixent un parcours de 17 rangs. Aucune des 15 autres paires ne donne le premier signe prévu. Les quinze inscriptions voisines ne forment pas la progression décimale examinée, même inversées.",
+    "numbering": "title",
+    "report_sha256": "b0a6f968b31fae325cd4db78b80c77b0b4bd7e106e3868fa5962401d8731fd7c"
+  },
+  {
+    "id": "S99",
+    "title": "La note au bas de f66r",
+    "report": "research/2026-12-14-petite-note-f66r/RAPPORT.md",
+    "folder": "research/2026-12-14-petite-note-f66r",
+    "observation": "Les deux lectures masquées du dernier groupe donnent `deſ` ou `del`. Les erreurs des lecteurs sur les témoins concernent notamment `cl`. La lecture « clef » ne peut servir de point de départ.",
+    "numbering": "title",
+    "report_sha256": "211e87d5b36aba5bacf06966aa1c2f4b2479a93a396e929d5c434fc732606c3d"
+  },
+  {
+    "id": "S100",
+    "title": "Une aiguille sur la roue de f57v",
+    "report": "research/2026-12-14-quart-de-tour/RAPPORT.md",
+    "folder": "research/2026-12-14-quart-de-tour",
+    "observation": "0/17 positions compatibles au point de la fleur, 17/17 au pivot ajusté sur les quatre quarts. En cachant chaque quart à son tour, la règle corrigée retrouve 26 positions sur 68.",
+    "numbering": "title",
+    "report_sha256": "70f659999e51b608062ef7b8bd39dc1372a604300d45a95f4950167d5c6e6eb5"
+  },
+  {
+    "id": "S101",
+    "title": "Changer d’alphabet en début de ligne",
+    "report": "research/2026-12-14-alphabet-de-ligne/RAPPORT.md",
+    "folder": "research/2026-12-14-alphabet-de-ligne",
+    "observation": "Sur les textes témoins, les deux lecteurs retrouvent assez de la clé dans 24/40 cas latins et 27/40 italiens. Il en fallait 32 dans chaque langue. Les lecteurs s’arrêtent aux contrôles. [Certificat de la borne sur les 70 paires de lignes](research/2026-12-14-alphabet-de-ligne/VERIFICATION.json)",
+    "numbering": "title",
+    "report_sha256": "5ea09d079fb2dd47ab1c0d3670140a72e9f6c9e754109b7d7742da2ea4d8e6e8"
+  },
+  {
+    "id": "S102",
+    "title": "Rotation des signes",
+    "report": "research/2026-12-14-rotation-des-signes/RAPPORT.md",
+    "folder": "research/2026-12-14-rotation-des-signes",
+    "observation": "Même avec une table par vue, 26 543 positions de signes regroupés sur 29 814 ne peuvent pas appartenir à une rotation obligatoire de graphies. Deux lignes de f76v montrent pourquoi.",
+    "numbering": "title",
+    "report_sha256": "40d79f062de49593684b836d26a4a7f0fa2a135c3585b39571ffe0953e3d0397"
+  },
+  {
+    "id": "S103",
+    "title": "Les rayons de f68v2 et les vents",
+    "report": "research/2026-12-14-rose-des-vents/RAPPORT.md",
+    "folder": "research/2026-12-14-rose-des-vents",
+    "observation": "La composition de deux noms en ordre inverse permet de prédire quatre paires sur quatre dans un tableau de Munich et aucune sur le panneau du Voynich.",
+    "numbering": "title",
+    "report_sha256": "d7431d8c7f5840a6d35a9251682dbd7d8520b590a427aba85a52f3b00a6be074"
+  },
+  {
+    "id": "S104",
+    "title": "Un texte clair parmi 2 691 documents",
+    "report": "research/2026-12-14-codes-et-passages/RAPPORT.md",
+    "folder": "research/2026-12-14-codes-et-passages",
+    "observation": "Aucune des 87 prévisions évaluables ne réussit. Sur la copie mot à mot, les [7 950 décisions](research/2026-12-14-codes-et-passages/PARATEXTE.md) restent négatives même après retrait de quatre lignes contestées.",
+    "numbering": "title",
+    "report_sha256": "c9683c94e02f696cc364e97ccebb205780c4d9825b048e23bdd803b808ed7962"
+  },
+  {
+    "id": "S105",
+    "title": "Les jours du cercle des Gémeaux",
+    "report": "research/2026-12-14-calendrier-syllabique/RAPPORT.md",
+    "folder": "research/2026-12-14-calendrier-syllabique",
+    "observation": "Les répétitions entrecroisées de `okal` et `okaly` à f72r2 contredisent deux calendriers en ordre de jours. En ordre libre et avec trois lectures concordantes les deux restent possibles.",
+    "numbering": "title",
+    "report_sha256": "038c2faeea2494bfcec82fca741465fad36f45b60162d3b7811e8b7bc25b9297"
+  },
+  {
+    "id": "S106",
+    "title": "Le minimum de cases pour trois tables",
+    "report": "research/2026-12-14-tables-inconnues/RAPPORT.md",
+    "folder": "research/2026-12-14-tables-inconnues",
+    "observation": "Sur 917 lignes, il faut et il suffit de 600 entrées. Avec 138 entrées par rôle le nombre minimal de blancs à rétablir est 265 ou 266. Aucun son n’est attribué.",
+    "numbering": "title",
+    "report_sha256": "3e0a4b7d1913aed9a2db48949ef3b3dd538721afd28c33368da2ce0192f38703"
+  },
+  {
+    "id": "S107",
+    "title": "Deux versions du même message",
+    "report": "research/2026-12-14-messages-en-double/RAPPORT.md",
+    "folder": "research/2026-12-14-messages-en-double",
+    "observation": "Les extraits désignent les quatre doubles milanais connus. Aucun des 43 rapprochements du Voynich n’est confirmé sur la suite. Le test perd sa sensibilité avec trop de variantes.",
+    "numbering": "title",
+    "report_sha256": "d7f4b34c90855d54c5e27282578408f514f3f23c246d22eb4deba21426708e81"
+  },
+  {
+    "id": "S108",
+    "title": "Oublier un blanc au hasard",
+    "report": "research/2026-12-14-blancs-au-hasard/RAPPORT.md",
+    "folder": "research/2026-12-14-blancs-au-hasard",
+    "observation": "À 414 entrées libres et 101 espaces permis par lacune, au moins 5,06 % de pertes dans ZL et 6,76 % dans IT en chiffres arrondis. Un biais de sélection peut simuler une protection des espaces devant `q`.",
+    "numbering": "title",
+    "report_sha256": "d50b553c66fe0a2dc4be12dbed69d2872fd00ddd23586ac1fb19f1e14806a8ca"
+  },
+  {
+    "id": "S109",
+    "title": "Les signes de remplissage",
+    "report": "research/2026-12-14-remplissage/RAPPORT.md",
+    "folder": "research/2026-12-14-remplissage",
+    "observation": "Au plus quatorze signes distincts dans les seize dernières positions des 251 fins concordantes retenues. Aucune suite d’ordre commun transférée au seuil prévu.",
+    "numbering": "title",
+    "report_sha256": "226603cc845ce003d4efe2d30b1e45e83f26c6858321ddd03b5d99ea52e2a856"
+  },
+  {
+    "id": "S110",
+    "title": "Les maîtres des décans",
+    "report": "research/2026-12-14-degres-et-astres/RAPPORT.md",
+    "folder": "research/2026-12-14-degres-et-astres",
+    "observation": "`okeey.ary` au Taureau et aux Gémeaux ne désigne pas isolément un même maître de décan. Deux autres répétitions donnent la même contradiction.",
+    "numbering": "title",
+    "report_sha256": "cae67faee5afc3bc5b852a5c2c2546744103f08500297b0ee0c02c037847ac3c"
+  },
+  {
+    "id": "S111",
+    "title": "Rouge et lune",
+    "report": "research/2026-12-14-rouge-et-lune/RAPPORT.md",
+    "folder": "research/2026-12-14-rouge-et-lune",
+    "observation": "Les 19 motifs de sept rouges sur f103r à départ libre sont ceux d’un espacement régulier. Aucune des 22 autres pages du cahier n’admet le même cycle de couleurs.",
+    "numbering": "title",
+    "report_sha256": "c105234c2ac0e13e4acafb2154218b9996ba88acc7c77f8e8ed4b69b2f25deda"
+  },
+  {
+    "id": "S112",
+    "title": "Les couleurs et le texte",
+    "report": "research/2026-12-14-deux-voix/RAPPORT.md",
+    "folder": "research/2026-12-14-deux-voix",
+    "observation": "Dans ZL, les ouvertures classent 64 paires sur 113. La position seule en classe 76. Le contrôle des deux rôles fonctionne chez Thomas d'Aquin mais manque un seuil sur le dialogue d'Alcuin.",
+    "numbering": "title",
+    "report_sha256": "a1bf357919e59887e080782a53da5907daadd0318bf8253ed58103c4b129b6ef"
+  },
+  {
+    "id": "S113",
+    "title": "Cinq figures et la Lune",
+    "report": "research/2026-12-14-cinq-figures/RAPPORT.md",
+    "folder": "research/2026-12-14-cinq-figures",
+    "observation": "Deux positions s’accordent avec 1408. Les deux autres rangs où l’on prévoyait une absence portent chacun une étoile.",
+    "numbering": "title",
+    "report_sha256": "1dc21c06d9fb6fe23927845dc1702d7a0eff8f0ccf2efe0e5adcadf7323edfd8"
+  },
+  {
+    "id": "S114",
+    "title": "La 24e place des Gémeaux",
+    "report": "research/2026-12-14-eclipse-et-legende/RAPPORT.md",
+    "folder": "research/2026-12-14-eclipse-et-legende",
+    "observation": "Les personnages et les légendes donnent deux étoiles différentes. La suite `ta` commune aux trois étiquettes proposées manque aux deux autres cas lisibles.",
+    "numbering": "title",
+    "report_sha256": "8ed68079a845d37d6e8a90e15a5a0ac24fe91680ae208b9950deb7624435b56f"
+  },
+  {
+    "id": "S115",
+    "title": "Un herbier en vers",
+    "report": "research/2026-12-14-herbier-en-vers/RAPPORT.md",
+    "folder": "research/2026-12-14-herbier-en-vers",
+    "observation": "Les dix lignes de f84v de mêmes longueurs que dix vers sur la bétoine imposent des lectures contradictoires. Le contrôle sur la copie de 1478 révèle aussi des erreurs de la méthode.",
+    "numbering": "title",
+    "report_sha256": "6234665aeed4c86e4b813ede135e21b05900a074139252c02cc437a8cca275e7"
+  },
+  {
+    "id": "S116",
+    "title": "Les quatre qualités",
+    "report": "research/2026-12-14-roue-des-qualites/RAPPORT.md",
+    "folder": "research/2026-12-14-roue-des-qualites",
+    "observation": "Le cycle cherché manque autour des quatre figures de f85r2. Sur f86v3, des contrôles mélangés le reproduisent souvent.",
+    "numbering": "title",
+    "report_sha256": "50e127c522c49627208f6d2b0fbe4b701c44e41f18666e07568dffe2c4badae9"
+  },
+  {
+    "id": "S117",
+    "title": "Double acrostiche",
+    "report": "research/2026-12-14-double-acrostiche/RAPPORT.md",
+    "folder": "research/2026-12-14-double-acrostiche",
+    "observation": "Au plus cinq lettres différentes sur les deux marges des 36 lignes étudiées, contre quinze dans le modèle latin, même en autorisant les homophones.",
+    "numbering": "title",
+    "report_sha256": "ed8f13f4bcb87fe96cda9924347acae8f6ff184e37f360cd49eeba762da29867"
+  },
+  {
+    "id": "S118",
+    "title": "Une lettre dans une clé hébraïque",
+    "report": "research/2026-12-14-cle-hebraique/RAPPORT.md",
+    "folder": "research/2026-12-14-cle-hebraique",
+    "observation": "La version imprimée échoue sur les mots 1 et 7. Une autre graphie donne quatre clés sans prédiction validée sur la suite de f1r.",
+    "numbering": "title",
+    "report_sha256": "e00b4ff3d059120d35b518e57650c7f55b142e7586ef784e3783d6c4730221c6"
+  },
+  {
+    "id": "S119",
+    "title": "La barre du scribe",
+    "report": "research/2026-12-14-barre-du-scribe/RAPPORT.md",
+    "folder": "research/2026-12-14-barre-du-scribe",
+    "observation": "L'indice de force proposé pour n l'emporte 9 fois sur 13 dans les exemples puis 7 fois sur 26 dans les autres herbiers. Deux égalités dans cette seconde série.",
+    "numbering": "title",
+    "report_sha256": "769c52a181b74621db4df51d504d745bb9a252764695e6fb46b3ec82f937100d"
+  },
+  {
+    "id": "S120",
+    "title": "Les lettres rangées en un tour",
+    "report": "research/2026-12-14-ordre-des-signes/RAPPORT.md",
+    "folder": "research/2026-12-14-ordre-des-signes",
+    "observation": "Sous les deux plafonds de 20 %, même avec un ordre libre par groupe, il faut écarter au moins 244 groupes en A et 334 en B dans CD.",
+    "numbering": "title",
+    "report_sha256": "72dc053f2a3cd0116d2db53c3a4eea016760da38b3412a99f65be6a246cd828d"
+  },
+  {
+    "id": "S121",
+    "title": "Placer cinq mots hébreux",
+    "report": "research/2026-12-15-cinq-mots/RAPPORT.md",
+    "folder": "research/2026-12-15-cinq-mots",
+    "observation": "Sur une entrée possible de 241 signes, 35 placements sans position imposée. Le signe `9` y prend une valeur incompatible avec la ligne de 2018 si l’astérisque est un signe.",
+    "numbering": "title",
+    "report_sha256": "20d7acb80fa7cc94cdceec1a20d8792613e34f1395a2f9365863edefc7874d52"
+  },
+  {
+    "id": "S122",
+    "title": "Les marques du scribe simulé",
+    "report": "research/2026-12-15-marques-doubles/RAPPORT.md",
+    "folder": "research/2026-12-15-marques-doubles",
+    "observation": "Les 250 mesures et distances se reproduisent. Sur f81v, trois suites de huit mots ne partagent aucune finale. Le nombre de signes dédoublés sous les règles simulées est trop élevé pour les groupes intérieurs étudiés.",
+    "numbering": "title",
+    "report_sha256": "434c01a7ea6ae3a33be195216ff34e6ec46f37c18004679904bd15655e23f50b"
+  },
+  {
+    "id": "S123",
+    "title": "Retirer et replacer `daiin`",
+    "report": "research/2026-12-15-place-de-daiin/RAPPORT.md",
+    "folder": "research/2026-12-15-place-de-daiin",
+    "observation": "109 places sur 190 en ZL, 168 sur 285 en IT. Le choix uniforme échoue. Les seules formes font aussi bien que le modèle enrichi du lexique.",
+    "numbering": "title",
+    "report_sha256": "95365d2692fd92333597003e20a76004230251e969390c13e76d3a5d27c4fa2e"
+  },
+  {
+    "id": "S124",
+    "title": "La transcription retrouvée",
+    "report": "research/2026-12-15-lettres-repetees/RAPPORT.md",
+    "folder": "research/2026-12-15-lettres-repetees",
+    "observation": "Les 49 caractères manquants sont 44 séparateurs et cinq marques de lacune sur f103r. Les lectures de f1r divergent au septième groupe.",
+    "numbering": "title",
+    "report_sha256": "11c4661529eab64b039f8c9ca2fef389a706d74f17b80dbebb3197ded0a05fc3"
+  },
+  {
+    "id": "S125",
+    "title": "Le classement de 2016 reproduit",
+    "report": "research/2026-12-15-profils-de-repetition/RAPPORT.md",
+    "folder": "research/2026-12-15-profils-de-repetition",
+    "observation": "Les deux distances imprimées et huit rangs se retrouvent avec les fichiers de 2021. Les 30 simulations qui réemploient des formes du manuscrit donnent aussi l’hébreu en tête en Currier.",
+    "numbering": "title",
+    "report_sha256": "7334bf5af20ea6bdd5f0865a9c21d81434a2eef8a360705f68d2d558a20ec1bb"
+  },
+  {
+    "id": "S126",
+    "title": "La lettre double",
+    "report": "research/2026-12-15-la-lettre-double/RAPPORT.md",
+    "folder": "research/2026-12-15-la-lettre-double",
+    "observation": "Une lettre fixe devrait se répéter dans au moins 3 095 groupes précis sur 17 597. Avec des courbes groupées, la contrainte change. Le plafond d’hébreu rejette six passages authentiques sur 102.",
+    "numbering": "title",
+    "report_sha256": "896d64c4a6ca500529ec27c42731dc3ab8c64ccf803e545c9955d7750d834b37"
+  },
+  {
+    "id": "S127",
+    "title": "Retrouver des lettres dans le désordre",
+    "report": "research/2026-12-15-ordre-des-mots/RAPPORT.md",
+    "folder": "research/2026-12-15-ordre-des-mots",
+    "observation": "Sur sept livres, 235 correspondances retrouvées sur 238. Sur 23 autres pages du Voynich après ajustement sur 20, le programme échoue aux trois critères.",
+    "numbering": "title",
+    "report_sha256": "271ec805cc2cb29ce93fd0d7c18c36dd72ae368110e26cf9d99eae37b5fa52cd"
+  },
+  {
+    "id": "S128",
+    "title": "Deux signes pour une lettre",
+    "report": "research/2026-12-15-signes-au-choix/RAPPORT.md",
+    "folder": "research/2026-12-15-signes-au-choix",
+    "observation": "Avec au plus deux signes équiprobables par valeur, les 34 signes de Reddy B exigent au moins 26 valeurs. Avec préférence libre par face et tirages indépendants, les représentants secondaires occupent au plus 1,72 % des positions.",
+    "numbering": "title",
+    "report_sha256": "d4a4f3c4880f06094df6605cc5778c460d1411a6da57e73dcbd3f8fc647c3f75"
+  },
+  {
+    "id": "S129",
+    "title": "La formule des simples",
+    "report": "research/2026-12-15-formule-des-simples/RAPPORT.md",
+    "folder": "research/2026-12-15-formule-des-simples",
+    "observation": "La formule latine des qualités se retrouve dans 46 des 87 notices suivantes. En IT, même le meilleur choix de quatre mots stables sans ordre plafonne à 20/95, contre 48 nécessaires.",
+    "numbering": "title",
+    "report_sha256": "a702c1a3fd0f5f9e1ee8ef5ba3cf85ac6c837879014befc748954bddcd216338"
+  },
+  {
+    "id": "S130",
+    "title": "Le mois et le bord de ligne",
+    "report": "research/2026-12-15-lecture-orak/RAPPORT.md",
+    "folder": "research/2026-12-15-lecture-orak",
+    "observation": "À lecture constante de la finale, il faudrait au minimum 207 fins en ak ou ek sur 2 343 lignes concordantes. Le témoin médical en a 104 sur 3 840. Contrôle de la roue incomplet.",
+    "numbering": "title",
+    "report_sha256": "e65d259c6c137d8f972f18aaaf449db958b1e11c110447c728b032298ea1a300"
+  },
+  {
+    "id": "S131",
+    "title": "Une paire sans EVA",
+    "report": "research/2026-12-15-encre-seule/RAPPORT.md",
+    "folder": "research/2026-12-15-encre-seule",
+    "observation": "24 des 179 premières propositions sont confirmées dans les deux éditions, contre trois avec les seules dimensions et l’aire. La règle propose aussi une paire sur les vingt témoins sans doublon.",
+    "numbering": "title",
+    "report_sha256": "333116504989e401f7e6e4978a588b1bbb48acb3853219d422d7502ab35ba8a3"
+  },
+  {
+    "id": "S132",
+    "title": "Une table de signes et les racines",
+    "report": "research/2026-12-15-racines-et-table/RAPPORT.md",
+    "folder": "research/2026-12-15-racines-et-table",
+    "observation": "Le début aide à prévoir la fin. Le générateur couvre 29 420/37 886 occurrences et échoue sur le milieu. Sur les 97 familles en e, 72 résultats nominaux deviennent 30 à tirages identiques puis 12 sous contrôle de section, main et variété.",
+    "numbering": "title",
+    "report_sha256": "cb576d31012854ecdee7f885a17c808d69e50e566421a696eb3bb4a493450227"
+  },
+  {
+    "id": "S133",
+    "title": "Une trace orientée du collage",
+    "report": "research/2026-12-15-sens-de-copie/RAPPORT.md",
+    "folder": "research/2026-12-15-sens-de-copie",
+    "observation": "Une injection orientée est retrouvée dans 50 essais sur 50, le programme complet de Timm seulement dans 2 sur 50. En B, l’excès observé vaut 0,37 à 0,62 pour mille, loin du collage fréquent simulé.",
+    "numbering": "title",
+    "report_sha256": "472356136cd511321e6cec0ecf97a8cd0f3328aedefe5918ff5fb12a1b9583a1"
+  },
+  {
+    "id": "S134",
+    "title": "Le retour de plume",
+    "report": "research/2026-12-15-retour-de-plume/RAPPORT.md",
+    "folder": "research/2026-12-15-retour-de-plume",
+    "observation": "Le contexte distingue 59 paires sur 160 avec 5 égalités. Le lecteur d’encre fournit 34 réponses sur 51. Les deux conditions échouent. Aucun sens attribué au trait.",
+    "numbering": "title",
+    "report_sha256": "2272c2ad158599e75dc198e9caaec7ad6e84ef2203ebd7ed1ac39a929327450e"
+  },
+  {
+    "id": "S135",
+    "title": "Les fins et le double e",
+    "report": "research/2026-12-15-place-restante/RAPPORT.md",
+    "folder": "research/2026-12-15-place-restante",
+    "observation": "Sur 1 126 formes concordantes, le meilleur rétablissement des doubles `e` en fin de segment comble au plus 24,4 % de l’écart. La règle élargie aux deux dernières places ne passe pas le seuil fixé.",
+    "numbering": "title",
+    "report_sha256": "1ab89b2033f5cf42e14e59170748b03d79c49e6d2a8a820d84604a5e15654ae1"
+  },
+  {
+    "id": "S136",
+    "title": "Deux lectures, un seul groupe",
+    "report": "research/2026-12-15-deux-lectures/RAPPORT.md",
+    "folder": "research/2026-12-15-deux-lectures",
+    "observation": "Le générateur retrouve 9 610 jonctions sur 10 000 construites. Sur les 36 cas ambigus de deux éditions, 15 séparations retrouvées contre 14 en prenant le centre. Même sans espaces, 112 lignes sur 2 016 sont impossibles.",
+    "numbering": "title",
+    "report_sha256": "815d9de76e7e589c271165dadfb563b0ec5e383eca6848c17822572339f67009"
+  },
+  {
+    "id": "S137",
+    "title": "Retrouver une plante par sa rangée",
+    "report": "research/2026-12-15-concept-et-rangee/RAPPORT.md",
+    "folder": "research/2026-12-15-concept-et-rangee",
+    "observation": "Sur les sorties du générateur, le meilleur calcul retrouve l’adresse dans 98,23 % des cas. Seules 2 des 19 étiquettes retenues sont possibles, sans reprise lisible à l’endroit proposé. Le test manque de sensibilité sur les adresses fréquentes.",
+    "numbering": "title",
+    "report_sha256": "c5ed4cbd71315ee8230827478f4612350cba153ab9a1076b5d1e910ea29fc454"
+  },
+  {
+    "id": "S138",
+    "title": "Deux traits de plantes",
+    "report": "research/2026-12-15-feuilles-et-ombelles/RAPPORT.md",
+    "folder": "research/2026-12-15-feuilles-et-ombelles",
+    "observation": "Les divisions des feuilles renseignent sur les bouquets dans un échantillon enrichi de Dioscoride. Sur le Voynich, seuls deux dessins font l’objet d’un accord sur les divisions secondaires. Trop peu pour conclure.",
+    "numbering": "title",
+    "report_sha256": "8c67e94be7686bffa3410d5cb4bb39acbe71a009da14572b0da788484fda5244"
+  },
+  {
+    "id": "S139",
+    "title": "L’atelier d’imitation",
+    "report": "research/2026-12-15-atelier-de-copie/RAPPORT.md",
+    "folder": "research/2026-12-15-atelier-de-copie",
+    "observation": "Trois recettes font revenir des débuts de mots à trois positions. Ce pic manque dans les deux éditions. Pour une quatrième, aucun raccord complet sur 13 358 suites IT et 8 633 ZL à la ligne suivante.",
+    "numbering": "title",
+    "report_sha256": "cb9d51ae62a185fd3edfc1b2005fc3dfa6b2a4cc76e5ed2b1fd1ebd99c231df5"
+  },
+  {
+    "id": "S140",
+    "title": "La dictée des blancs",
+    "report": "research/2026-12-15-dictee-des-blancs/RAPPORT.md",
+    "folder": "research/2026-12-15-dictee-des-blancs",
+    "observation": "Il faut exactement 87 modèles sur f114v. Le seuil de dix échoue sur 120 des 167 faces. Pour une seule table commune à tout le corpus retenu, au moins 1 137.",
+    "numbering": "title",
+    "report_sha256": "7900eda83495a0d8af0812977090c634369eefab58f9a346eea51b57d994c08f"
+  },
+  {
+    "id": "S141",
+    "title": "Les fins de recette",
+    "report": "research/2026-12-15-fin-des-recettes/RAPPORT.md",
+    "folder": "research/2026-12-15-fin-des-recettes",
+    "observation": "Le mot final le plus courant est `chedy` avec sept occurrences. Aucune paire finale répétée. En redistribuant les derniers mots au sein de chaque face, 60,91 % des tirages IT donnent déjà zéro.",
+    "numbering": "title",
+    "report_sha256": "1170c24e05b16b4d2fec95e630a14a223473e15d79f399376e953d4dd9fee985"
+  },
+  {
+    "id": "S142",
+    "title": "Les huit poids",
+    "report": "research/2026-12-15-poudres-et-mesures/RAPPORT.md",
+    "folder": "research/2026-12-15-poudres-et-mesures",
+    "observation": "Aucune des 261 notices n’a les huit paires lisibles attendues. Sans les espaces, 13 semblent régulières. Si on préserve les deux extrémités de chaque groupe, 444 mélanges sur 499 en IT et 420 en ZL en donnent autant ou plus.",
+    "numbering": "title",
+    "report_sha256": "a552318659fff54707c70209895b16447e08ea2594f52e30fef587cee43d54d6"
+  },
+  {
+    "id": "S143",
+    "title": "Astres et humeurs",
+    "report": "research/2026-12-15-astres-et-humeurs/RAPPORT.md",
+    "folder": "research/2026-12-15-astres-et-humeurs",
+    "observation": "Les 46 solutions exigent `oteos` pour les mêmes quatre signes. Le mot est présent sur neuf signes et reste imposé au même rôle dans 60 des 120 permutations locales. Aucun astre ni tempérament identifié.",
+    "numbering": "title",
+    "report_sha256": "ff47d53d0488723b4cd26eb68e54051c7efef30a3902d840a0c4b8aaac0fe23f"
+  },
+  {
+    "id": "S144",
+    "title": "Lignes 13 à 18 de f115r",
+    "report": "research/2026-12-15-main-et-encre/RAPPORT.md",
+    "folder": "research/2026-12-15-main-et-encre",
+    "observation": "À chaque emplacement imposé, 42 assemblages sur 62 sont reconnus. Il en fallait 44. La main reste indéterminée. Les lignes 13 à 18 ont un contraste plus proche du début dans les neuf classes.",
+    "numbering": "title",
+    "report_sha256": "d4c36707103c05febd9c10dbe7c93790ea40b3abb8fcea38064ac87662362f08"
+  },
+  {
+    "id": "S145",
+    "title": "Retrouver la marque cachée",
+    "report": "research/2026-12-15-lettres-abregees/RAPPORT.md",
+    "folder": "research/2026-12-15-lettres-abregees",
+    "observation": "Six annonces correctes et sept abstentions sur treize formes latines nouvelles. Effectif insuffisant. Sur dix lignes ordinaires signalées par l’une ou l’autre édition, une seule donne la même suite littérale `pe` ou `fe` dans les deux.",
+    "numbering": "title",
+    "report_sha256": "35a81ee87240f261871b078844013f6d61d8e516977d1766216c6b0c58fc0887"
+  },
+  {
+    "id": "S146",
+    "title": "Le blanc au-dessus",
+    "report": "research/2026-12-15-blanc-au-dessus/RAPPORT.md",
+    "folder": "research/2026-12-15-blanc-au-dessus",
+    "observation": "Parmi quatre formes hautes, `p f` passent de 71/519 sous la ligne à 114/369 après sa fin. À signe et ligne identiques, la traverse monte dans 61/72 comparaisons pour `k` et 27/38 pour `t`.",
+    "numbering": "title",
+    "report_sha256": "8c347085177327d5b69566e655634d9d7f412370b282ef21cbca5c5658a2b71b"
+  },
+  {
+    "id": "S147",
+    "title": "Que remplace la grande lettre ?",
+    "report": "research/2026-12-15-contrepartie/RAPPORT.md",
+    "folder": "research/2026-12-15-contrepartie",
+    "observation": "Le test reconnaît 463 substitutions sur 1 000 simulations et propose 42 réponses sur 1 000 quand aucune ne convient. Aucune règle choisie. Les deux transcriptions s’accordent sur les dix groupes rares inspectés.",
+    "numbering": "title",
+    "report_sha256": "335fe3f6d8ec85c4590ceb2b9afcfc22054ed07e5c10c8d1b4b9e5b01bc8b743"
+  },
+  {
+    "id": "S148",
+    "title": "Où commence le cahier suivant ?",
+    "report": "research/2026-12-15-reclames/RAPPORT.md",
+    "folder": "research/2026-12-15-reclames",
+    "observation": "À Munich les deux annonces mènent à la bonne page parmi huit. À Yale les 17 marques attendues sont visibles. Aucune répétition du début du cahier suivant n’est établie. Deux groupes sous une découpe appartiennent au 103r.",
+    "numbering": "title",
+    "report_sha256": "b3202a60cb440d6cdd95c0ac99ad088f25aaaac93e19e4d8a45a92d0de3ec3a3"
+  },
+  {
+    "id": "S149",
+    "title": "Deux traces sur la feuille du dessous",
+    "report": "research/2026-12-15-au-bord-du-cahier/RAPPORT.md",
+    "folder": "research/2026-12-15-au-bord-du-cahier",
+    "observation": "Deux points du 23v concordent avec le numéro du 24v après translation. Le 32v s’en approche. Au 8v, le dernier filet est trop incertain pour conclure.",
+    "numbering": "title",
+    "report_sha256": "6b69210d80ae6e484309bb7bb0075b916307568c0a53adee4d0e398a000f1a75"
+  },
+  {
+    "id": "S150",
+    "title": "Les deux moitiés d’un bain",
+    "report": "research/2026-12-15-les-deux-moities/RAPPORT.md",
+    "folder": "research/2026-12-15-les-deux-moities",
+    "observation": "Les deux conduits du 78v et du 81r distinguent cette paire de marges. Tous les ordres par feuilles successives la conservent. Les pointillés du 76v restent incertains.",
+    "numbering": "title",
+    "report_sha256": "bfd263a0625475b00bb1678dbc31bc6e712f80462d8c20e78884f55ebb24573c"
+  },
+  {
+    "id": "S151",
+    "title": "Six taches et un pétale",
+    "report": "research/2026-12-15-empreintes-en-miroir/RAPPORT.md",
+    "folder": "research/2026-12-15-empreintes-en-miroir",
+    "observation": "Six taches prédisent une empreinte à 12 pixels près sur 41r. Le détecteur rate les trois directions de contrôle sur deux autres ouvertures.",
+    "numbering": "title",
+    "report_sha256": "5601f6c21682663bdc6d644b5e27c3ca2956956334907382b9f9e0671c9809f9"
+  },
+  {
+    "id": "S152",
+    "title": "Entre les lignes",
+    "report": "research/2026-12-15-entre-les-lignes/RAPPORT.md",
+    "folder": "research/2026-12-15-entre-les-lignes",
+    "observation": "Sur 831 positions, le test retrouve 663 des 1 000 gestes simulés, sous le seuil de 800. La fréquence réelle du geste relevé au f. 78v reste inconnue.",
+    "numbering": "title",
+    "report_sha256": "e689f2c3afdbeda7461930a269409d456ea71989cc91fe0fdd744a8cf7c472ba"
+  },
+  {
+    "id": "S153",
+    "title": "Dix figures",
+    "report": "research/2026-12-15-dix-figures/RAPPORT.md",
+    "folder": "research/2026-12-15-dix-figures",
+    "observation": "Sur 75v–76r, aucun des dix blocs ne reprend une ligne de légende comme mot au rang attendu. La même table signe par signe sans blancs en couvre au plus huit.",
+    "numbering": "title",
+    "report_sha256": "c7b332256d561c0d1b83eb6ca45fa547981acb8e63d57e3c5f9de98fef30a648"
+  },
+  {
+    "id": "S154",
+    "title": "Le compte des lignes",
+    "report": "research/2026-12-15-le-compte-des-lignes/RAPPORT.md",
+    "folder": "research/2026-12-15-le-compte-des-lignes",
+    "observation": "Sur 76r, quatre groupes de trois lignes ont 187 caractères EVA. Deux découpages sur 1 512 minimisent les écarts. L’effet dépend de la transcription et la règle régulière échoue ailleurs.",
+    "numbering": "title",
+    "report_sha256": "bbb06d252d65e1545057795991dc42c47efc3718f162205d41b89d97043a6af1"
+  },
+  {
+    "id": "S155",
+    "title": "L’ordre des lignes",
+    "report": "research/2026-12-15-fins-de-ligne/RAPPORT.md",
+    "folder": "research/2026-12-15-fins-de-ligne",
+    "observation": "Les finales communes signalées par la PR 7 se retrouvent. En choisissant l’ordre de deux lignes intérieures, on compte 52 réussites pour 46 erreurs dans ZL, 59 pour 51 dans IT et plus de 70 % d’abstentions.",
+    "numbering": "title",
+    "report_sha256": "3c3f1daefc3ae6edce4ca608f87c74136d45e9dac53f49d46c41d66f78fc3783"
+  },
+  {
+    "id": "S156",
+    "title": "Les formes isolées",
+    "report": "research/2026-12-15-formes-et-legendes/RAPPORT.md",
+    "folder": "research/2026-12-15-formes-et-legendes",
+    "observation": "Les 1 328 lignes du catalogue se retrouvent. À panneau et longueur identiques, le score par paire est de 55,42 % dans ZL et 57,96 % dans IT en comptant les égalités pour moitié. Aucun mot identifié.",
+    "numbering": "title",
+    "report_sha256": "e282b18bcac85de09be256dec3afc09c0853503574d1e1206d021a0dc938243d"
+  },
+  {
+    "id": "S157",
+    "title": "Les deux couronnes",
+    "report": "research/2026-12-15-deux-couronnes/RAPPORT.md",
+    "folder": "research/2026-12-15-deux-couronnes",
+    "observation": "Une paire à une modification près, `okaly` et `otaly`, sur 76 positions intérieures. En accordant toutes les lacunes, au plus 16 cas dans les deux éditions. Si tout désaccord suspend le jugement, le plafond monte à 44.",
+    "numbering": "title",
+    "report_sha256": "2e785ba71ffad25265900b1e4e1288454628911f588294cd5bee5d348944e027"
+  },
+  {
+    "id": "S158",
+    "title": "Où commence le cercle ?",
+    "report": "research/2026-12-15-le-debut-du-cercle/RAPPORT.md",
+    "folder": "research/2026-12-15-le-debut-du-cercle",
+    "observation": "Les quatre grandes initiales ne repèrent que 5 des 8 débuts de paragraphe de la main 4. L’étalon exigeait 6 succès. Aucune mesure des initiales suivant les marques circulaires.",
+    "numbering": "title",
+    "report_sha256": "12e5e769e7c24bb6c2ca437945ddf48ee5bba9da028e197e2fd3a7a8ab21aae0"
+  },
+  {
+    "id": "S159",
+    "title": "Dans quel sens ?",
+    "report": "research/2026-12-15-le-debut-du-cercle/RAPPORT.md",
+    "folder": "research/2026-12-15-le-debut-du-cercle",
+    "observation": "Sur 41 tours, 31 succès communs, deux échecs communs et huit désaccords. Sur chaque anneau un autre ordre obtient exactement les mêmes scores. Les 41 anneaux ne représentent que quatre supports.",
+    "numbering": "title",
+    "report_sha256": "12e5e769e7c24bb6c2ca437945ddf48ee5bba9da028e197e2fd3a7a8ab21aae0"
+  },
+  {
+    "id": "S160",
+    "title": "Deux places, quatre voisins",
+    "report": "research/2026-12-15-le-debut-du-cercle/RAPPORT.md",
+    "folder": "research/2026-12-15-le-debut-du-cercle",
+    "observation": "À longueur et bords identiques, la règle de ressemblance choisit correctement 28/51, 27/53 et 33/63 fois. La préférence forte de 75 % échoue.",
+    "numbering": "title",
+    "report_sha256": "12e5e769e7c24bb6c2ca437945ddf48ee5bba9da028e197e2fd3a7a8ab21aae0"
+  },
+  {
+    "id": "S161",
+    "title": "Le retour à l’encrier",
+    "report": "research/2026-12-16-retour-a-lencrier/RAPPORT.md",
+    "folder": "research/2026-12-16-retour-a-lencrier",
+    "observation": "Arrêt à la plume sur 5 835 réussites pour 7 701 sauts forts simulés. Au pinceau, neuf repères d’un artiste dominent 73 des 74 comparaisons. Aucun test sur le Voynich.",
+    "numbering": "title",
+    "report_sha256": "d1ef0fd16fdf808adac4c3c3595291e91ac01b27ffd4812aa68476d72bce2ac6"
+  },
+  {
+    "id": "P51-extension",
+    "title": "Phase 51 en pause après les deux entraînements engagés",
+    "report": "voynich_phase51_longbudget/fin_deux_essais/RAPPORT.md",
+    "folder": "voynich_phase51_longbudget",
+    "group": "supplement",
+    "report_sha256": "689b3fd09b7c6726d409fc1fa9a333f344de3d6830286984991ecfe08263f29e"
+  },
+  {
+    "id": "Prague-Rome",
+    "title": "Les lignes que Baresch dit avoir jointes",
+    "report": "research/2026-12-15-prague-rome/RAPPORT.md",
+    "folder": "research/2026-12-15-prague-rome",
+    "group": "supplement",
+    "report_sha256": "eb3c735b1fe4c2b82c45c1f52158090af5601c467c500e416d15e2b0b0056a0f"
+  },
+  {
+    "id": "S161-pilot",
+    "title": "Retrouver une recharge en regardant l’encre sèche",
+    "report": "research/2026-12-16-retour-a-lencrier/pilot/DECISIONS.md",
+    "folder": "research/2026-12-16-retour-a-lencrier/pilot",
+    "group": "supplement",
+    "report_sha256": "57974b7dd9652efda6f61b7821557750ee88df06971da3aaa2aca456f22ae0cf"
+  },
+  {
+    "id": "S161-model",
+    "title": "Peut-on reconnaître une recharge à sa trace ?",
+    "report": "research/2026-12-16-physique-de-la-plume/README.md",
+    "folder": "research/2026-12-16-physique-de-la-plume",
+    "group": "supplement",
+    "report_sha256": "b941227a90965d67385719c9d626d2f5ee845be966fe057ba60237ce131d172c"
+  },
+  {
+    "id": "S161-model-followup",
+    "title": "Une plume peut-elle repartir plus chargée sans retourner à l’encrier ?",
+    "report": "research/2026-12-16-physique-de-la-plume/suite/README.md",
+    "folder": "research/2026-12-16-physique-de-la-plume/suite",
+    "group": "supplement",
+    "report_sha256": "180f580a438c0d14f17f45ed8cee075ce61174c96e7dbfe34e31ee50d66b2e91"
+  }
+]

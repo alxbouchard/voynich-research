@@ -1,5 +1,9 @@
 # Index des phases
 
+[Reprise](REPRISE.md) · [Sources et disponibilité](../sources/README.md) · [Recherche par identifiant](../tools/guide.py)
+
+Les cinq dossiers P18–22 sont rétablis à la [révision historique](../reproduction/phase18-22.json). Dix documents ont retrouvé leur forme d’origine, y compris des exemples de chemins temporaires. Utiliser les liens du tableau ci-dessous pour accéder aux répertoires. Les dépendances P23–36 sont partiellement disponibles.
+
 [Reproduction des phases 37 à 51](REPRODUCTION_37_51.md) · [Inventaires et programmes](../reproduction/README.md) · [Portée des contrôles par phase](../reproduction/replay_2026-12-15.json)
 
 Les rapports sont conservés intégralement. Les extractions texte facilitent la recherche, mais ne remplacent pas les images et tableaux du PDF.
@@ -23,11 +27,11 @@ Les rapports sont conservés intégralement. Les extractions texte facilitent la
 | 15 | [PDF](../voynich_phase15/output/Voynich_phase15_variantes_et_prediction.pdf) | [Lire](phases/15_rapport_integral.txt) | [Notice](../voynich_phase15/README.txt) · [Dossier](../voynich_phase15/) · [Protocole](../voynich_phase15/PROTOCOL.json) · [Résultats](../voynich_phase15/results) |
 | 16 | [PDF](../voynich_phase16/output/Voynich_phase16_points_appui_historiques.pdf) | [Lire](phases/16_rapport_integral.txt) | [Notice](../voynich_phase16/README.txt) · [Dossier](../voynich_phase16/) · [Protocole](../voynich_phase16/PROTOCOL.json) · [Résultats](../voynich_phase16/results) |
 | 17 | [PDF](../voynich_phase17/output/Voynich_phase17_spectral_et_cryptanalyse.pdf) | [Lire](phases/17_rapport_integral.txt) | [Notice](../voynich_phase17/README.txt) · [Dossier](../voynich_phase17/) · [Protocole](../voynich_phase17/PROTOCOL.json) · [Résultats](../voynich_phase17/results) |
-| 18 | — | [RAPPORT.md](../voynich_phase18/RAPPORT.md) | [Dossier](../voynich_phase18/) · [Protocole](../voynich_phase18/PROTOCOL.json) · [Résultats](../voynich_phase18/results) |
-| 19 | — | [RAPPORT.md](../voynich_phase19/RAPPORT.md) | [Dossier](../voynich_phase19/) · [Protocole](../voynich_phase19/PROTOCOL.json) · [Résultats](../voynich_phase19/results) |
-| 20 | — | [RAPPORT.md](../voynich_phase20/RAPPORT.md) | [Dossier](../voynich_phase20/) · [Résultats](../voynich_phase20/results) |
-| 21 | — | [RAPPORT.md](../voynich_phase21/RAPPORT.md) | [Dossier](../voynich_phase21/) · [Protocole](../voynich_phase21/PROTOCOL.json) · [Résultats](../voynich_phase21/results) |
-| 22 | — | [RAPPORT.md](../voynich_phase22/RAPPORT.md) | [Dossier](../voynich_phase22/) · [Protocole](../voynich_phase22/PROTOCOL.json) · [Résultats](../voynich_phase22/results) |
+| 18 | — | [RAPPORT.md](../voynich_phase18/RAPPORT.md) | [Dossier](../voynich_phase18/) · [Protocole](../voynich_phase18/PROTOCOL.json) · [Résultats](../voynich_phase18/results) · [Code](../voynich_phase18/src/) · [SHA-256](../voynich_phase18/SHA256SUMS.json) |
+| 19 | — | [RAPPORT.md](../voynich_phase19/RAPPORT.md) | [Dossier](../voynich_phase19/) · [Protocole](../voynich_phase19/PROTOCOL.json) · [Résultats](../voynich_phase19/results) · [Code](../voynich_phase19/src/) · [SHA-256](../voynich_phase19/SHA256SUMS.json) |
+| 20 | — | [RAPPORT.md](../voynich_phase20/RAPPORT.md) | [Dossier](../voynich_phase20/) · [Résultats](../voynich_phase20/results) · [Code](../voynich_phase20/src/) · [SHA-256](../voynich_phase20/SHA256SUMS.json) · [Étalonnage](../voynich_phase20/CALIBRATION_PROTOCOL.json) |
+| 21 | — | [RAPPORT.md](../voynich_phase21/RAPPORT.md) | [Dossier](../voynich_phase21/) · [Protocole](../voynich_phase21/PROTOCOL.json) · [Résultats](../voynich_phase21/results) · [Code](../voynich_phase21/src/) · [SHA-256](../voynich_phase21/SHA256SUMS.json) |
+| 22 | — | [RAPPORT.md](../voynich_phase22/RAPPORT.md) | [Dossier](../voynich_phase22/) · [Protocole](../voynich_phase22/PROTOCOL.json) · [Résultats](../voynich_phase22/results) · [Code](../voynich_phase22/src/) · [SHA-256](../voynich_phase22/SHA256SUMS.json) |
 | 23 | — | [RAPPORT.md](../voynich_phase23/RAPPORT.md) | [Dossier](../voynich_phase23/) · [Protocole](../voynich_phase23/PROTOCOL.json) · [Résultats](../voynich_phase23/results) |
 | 24 | — | [RAPPORT.md](../voynich_phase24/RAPPORT.md) | [Dossier](../voynich_phase24/) · [Protocole](../voynich_phase24/PROTOCOL.json) · [Résultats](../voynich_phase24/results) |
 | 25 | — | [RAPPORT.md](../voynich_phase25/RAPPORT.md) | [Dossier](../voynich_phase25/) · [Protocole](../voynich_phase25/PROTOCOL.json) · [Résultats](../voynich_phase25/results) |

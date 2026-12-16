@@ -2,6 +2,12 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 16 décembre 2026 UTC · Reprise et accès aux données
+
+La [révision indiquée par Tyler Harris dans la PR 9](https://github.com/alxbouchard/voynich-research/pull/9) a permis de restituer cinq dossiers complets, P18 à P22. Parmi les 1 319 fichiers de ces arbres, 1 281 manquaient dans l’édition [a52dd76](https://github.com/alxbouchard/voynich-research/commit/a52dd76ea192acd29c1719ca8a18f6c56c792861). [Détail des empreintes et dix documents remis à leur version d’origine](../reproduction/phase18-22.json). Les apports pour P24 et P28–29 sont documentés dans [les crédits](../NOTICE.md).
+
+Le [registre](../sources/README.md) distingue les octets récupérés, les références au fonds d’origine et les pièces qui manquent. L’index des études a reçu des identifiants rétrospectifs pour rendre la navigation stable. La réorganisation conserve les résultats, y compris les contrôles qui ont échoué. Aucune expérience scientifique supplémentaire ne s’ajoute au décompte.
+
 ## 16 décembre 2026 UTC · Étude 161
 
 [Retour à l’encrier](../research/2026-12-16-retour-a-lencrier/RAPPORT.md). Deux protocoles sur documents modernes, un pour la plume et un pour le pinceau. Arrêt du premier au contrôle positif. Les emplacements sur les essais à la plume restent hors évaluation. Les classements au pinceau ont été enregistrés avant ouverture des repères. Le décompte direct retrouve les résultats du calcul sur les rangs. Le contrôle du quadrillage et le désaccord entre 28 caractères et 29 groupes visuels en 2013 sont des observations faites après le calcul. Aucun paramètre modifié pour les corriger. [Historique et reproduction](../research/2026-12-16-retour-a-lencrier/METHODS.md)
