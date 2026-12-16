@@ -2,6 +2,8 @@
 
 This is a research archive and a place to test new predictions. **No reading of a passage, language, key or word meaning has been independently established here.** Preserve null results, corrections and failed calibrations. [Briefing in French](docs/REPRISE.md) · [Sources and downloads](sources/README.md) · [Contribute](CONTRIBUTING.md)
 
+**Limited bandwidth or context?** [Download the text-only reading kit](https://raw.githubusercontent.com/alxbouchard/voynich-research/main/sources/Voynich_reprise_217_76b96cd.zip) or [open the Drive copy](https://drive.google.com/file/d/1eBTsj3h_FbT_bkw25G4fz72NrpY6xYjO/view). After extraction, start with `START_HERE.md`, select an ID in `sources/research.json` and consult the matching `reports/` text. Its `manifest.json` links to immutable GitHub paths at [76b96cd](https://github.com/alxbouchard/voynich-research/tree/76b96cde3c684b841defc11c6315287ea1a32547). Verify [the ZIP checksum](sources/reading_kit.json). The kit includes 215 reports, 17 guides and the catalogues. Use a complete checkout to run the tools below. Check for later work on the main branch.
+
 ## First five minutes
 
 1. Record the exact revision (`git rev-parse HEAD`) and inspect `git status --short`. Work from a clean copy or a separate branch. A GitHub source ZIP works for the offline checks if freshly extracted. Use Python 3.9+ from the repository root. The following commands need only the standard library and no downloads.

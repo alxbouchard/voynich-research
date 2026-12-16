@@ -2,7 +2,9 @@
 
 **Aucun déchiffrement validé.** Pour reprendre le travail, commencer par [les conclusions, limites et trois priorités](docs/REPRISE.md). [Instructions pour agents IA](AGENTS.md) · [Contribuer](CONTRIBUTING.md) · [Sources et fichiers à récupérer](sources/README.md) · [Index du Drive](https://docs.google.com/spreadsheets/d/1WkTmqKtmMefAdOCzk-jrXB_nlGRB61rrqXzjY0KlGt4/edit) · [217 travaux filtrables](https://docs.google.com/spreadsheets/d/1WkTmqKtmMefAdOCzk-jrXB_nlGRB61rrqXzjY0KlGt4/edit#gid=164180734)
 
-**For researchers and AI agents.** [Start here](AGENTS.md) · [Research index as JSON](sources/research.json) · [Download plan as JSON](sources/acquisition.json) · [Image and transcription lookup](sources/README.md) · [Submit a correction or test](CONTRIBUTING.md). The project has no verified translation. These commands work offline with Python 3.9+ from the repository root.
+**Tout lire sans cloner le dépôt** · [Dossier de lecture de 1,56 Mo](https://raw.githubusercontent.com/alxbouchard/voynich-research/main/sources/Voynich_reprise_217_76b96cd.zip) · [Copie Drive](https://drive.google.com/file/d/1eBTsj3h_FbT_bkw25G4fz72NrpY6xYjO/view) · [Empreinte et version](sources/reading_kit.json). Extraire puis ouvrir `START_HERE.md`. Les 215 rapports couvrent 217 entrées. Les images et le code restent accessibles par les liens vers GitHub.
+
+**For researchers and AI agents.** [Start here](AGENTS.md) · [All reports in a small ZIP](sources/Voynich_reprise_217_76b96cd.zip) · [Research index as JSON](sources/research.json) · [Download plan as JSON](sources/acquisition.json) · [Image and transcription lookup](sources/README.md) · [Submit a correction or test](CONTRIBUTING.md). The project has no verified translation. These commands work offline with Python 3.9+ from the repository root.
 
 ```sh
 python3 -B tools/check_handoff.py

@@ -6,6 +6,23 @@
 
 **English quick start.** From the repository root, run the first block offline with Python 3.9+. Use `--json` for complete records. For one image use `jpeg` or `archive_url` and `member` in [yale.csv](yale.csv). For multispectral data use `original` in [lazarus.csv](lazarus.csv). The [Google Sheet](https://docs.google.com/spreadsheets/d/1WkTmqKtmMefAdOCzk-jrXB_nlGRB61rrqXzjY0KlGt4/edit) is a convenience view. Versioned CSV files contain the checksums. Use `tools/recover.py --available --ivtff --json` for a complete acquisition plan with expected hashes. The plan reports uncovered references too. Only `--fetch-public` fetches the small public inputs, never Drive. Supply downloaded archives by basename with `--inputs`. Use a new directory outside this repository for `--out`. A missing item or a changed digest halts the export. Never rely on a partial export after an error.
 
+## Lire les rapports hors ligne
+
+[ZIP sur GitHub](https://raw.githubusercontent.com/alxbouchard/voynich-research/main/sources/Voynich_reprise_217_76b96cd.zip) · [ZIP sur Drive](https://drive.google.com/file/d/1eBTsj3h_FbT_bkw25G4fz72NrpY6xYjO/view) · [Reçu JSON](reading_kit.json) · [Version source 76b96cd](https://github.com/alxbouchard/voynich-research/tree/76b96cde3c684b841defc11c6315287ea1a32547)
+
+L’archive de 1 558 060 octets contient **215 rapports distincts pour 217 entrées**, 17 guides, 17 registres, quatre tables de S150, un index, un manifeste et des sommes de contrôle. Elle est séparée des cinq compléments d’images et de données. Elle peut être lue avec un simple éditeur de texte. Son SHA-256 est `aaf93e4314576a5cea1255ac406d6d44ffcff9116a65a52705683a6678595c43`.
+
+1. Extraire le dossier et ouvrir `START_HERE.md`. Choisir un numéro ou rechercher une expression dans `sources/research.json`. Les entrées S158 à S160 renvoient au même rapport.
+2. Lire le texte correspondant dans `reports/`. Les fichiers `.txt` conservent les octets des rapports. Les liens relatifs à l’intérieur de ces textes supposent le dépôt complet. L’index pointe vers chaque rapport à la révision citée.
+3. Dans `manifest.json`, `path` désigne le texte local et `original` le chemin du dépôt. Les registres contiennent les chemins du dépôt. Les images, les outils de calcul et la plupart des données brutes sont à obtenir séparément.
+4. Pour vérifier les fichiers une fois extraits, lancer `shasum -a 256 -c SHA256SUMS.txt` dans le dossier. Dans une copie Git qui contient la révision historique et le [générateur](../tools/reading_kit.py), la commande ci-dessous compare le ZIP directement aux objets Git sans exécuter de code des études.
+
+```sh
+python3 -B tools/reading_kit.py 76b96cde3c684b841defc11c6315287ea1a32547 --verify sources/Voynich_reprise_217_76b96cd.zip
+```
+
+La commande accepte aussi `--out ../nouveau.zip` pour reconstruire le dossier depuis une révision disponible localement. Selon la bibliothèque de compression, les octets de l’enveloppe ZIP peuvent différer. `--verify` compare les fichiers internes. Pour les travaux plus récents, consulter la branche principale.
+
 ## Partir d’une question, d’une page ou d’une empreinte
 
 ```sh

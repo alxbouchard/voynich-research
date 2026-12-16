@@ -4,6 +4,10 @@
 
 [Accueil](../README.md) · [Instructions pour les agents](../AGENTS.md) · [Sources](../sources/README.md) · [Contribuer](../CONTRIBUTING.md) · [Résultats détaillés](../DECOUVERTES.md)
 
+## Consulter les travaux sans installer d’outils
+
+[Télécharger les rapports et registres, 1,56 Mo](https://raw.githubusercontent.com/alxbouchard/voynich-research/main/sources/Voynich_reprise_217_76b96cd.zip) · [Copie Drive](https://drive.google.com/file/d/1eBTsj3h_FbT_bkw25G4fz72NrpY6xYjO/view) · [Mode d’emploi et vérification](../sources/README.md). Extraire puis ouvrir `START_HERE.md`. L’archive conserve le texte des 215 rapports, avec les numéros de ligne et les liens vers la version étudiée. Consulter la version en ligne pour les images et les annexes. Pour les changements ultérieurs, voir le [journal](JOURNAL.md).
+
 ## Trouver le bon point de départ
 
 - Les [51 phases](PHASES.md) portent les identifiants `P1` à `P51`. Le [bilan](BILAN.md) associe question, observation et limite.

@@ -37,6 +37,8 @@ Si le témoin positif échoue, arrêter l’inférence sur le manuscrit. Conserv
 
 Si une commande manque, chercher `python3 -B tools/guide.py sources S7 --json` en remplaçant `S7` par l’identifiant concerné. Vérifier le contexte et le dossier de lancement dans le rapport. Le repérage est statique. Conserver la distinction entre un script retrouvé avec son ancienne empreinte, une copie candidate et une nouvelle implémentation. Ne jamais prendre le même nom de fichier ailleurs comme preuve d’identité.
 
+Le [dossier de lecture](sources/reading_kit.json) est une copie datée. Une nouvelle contribution ne doit pas écraser cette archive. Pour préparer une édition, utiliser `tools/reading_kit.py` sur une révision déjà publiée, examiner les fichiers inclus et attribuer un nouveau nom. Comparer le contenu avec `--verify`. N’inclure ni correspondance privée, ni données sans autorisation, ni exécutables.
+
 ## Check and submit
 
 From a clean checkout with Python 3.9 or later, record the base revision and run the offline checks.
