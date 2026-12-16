@@ -5,7 +5,7 @@ from functools import lru_cache
 from pathlib import Path
 from statistics import median
 
-from common import CAL, OUT, groups, read_brush, read_pen, require, table
+from common import CAL, OUT, groups, read_brush, require, table
 
 
 def jumps(signal):
@@ -120,17 +120,14 @@ def one_per_column(lengths):
     return combine(Counter(range(0, 2*n, 2)) for n in lengths)
 
 
-def predict(root=OUT, check=False, mode="full"):
-    if mode in ("full", "pen"):
-        table(root/"frontieres.tsv", pen_predictions(read_pen(root)), check)
-    if mode in ("full", "brush"):
-        table(root/"classements.tsv", brush_predictions(read_brush(root)), check)
+def predict(root=OUT, check=False, mode="brush"):
+    require(mode == "brush", "The pen trial stopped at calibration.")
+    table(root/"classements.tsv", brush_predictions(read_brush(root)), check)
 
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--output", type=Path, default=OUT)
     cli.add_argument("--check", action="store_true")
-    cli.add_argument("--mode", choices=("pen", "brush", "full"), default="full")
     a = cli.parse_args()
-    predict(a.output, a.check, a.mode)
+    predict(a.output, a.check)

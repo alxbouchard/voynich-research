@@ -99,17 +99,17 @@ def brush(folder):
 
 
 def extract(folder, mode, root=OUT, check=False):
-    if mode in ("control", "full", "red", "pen"):
-        name = {"control": "calibrage.tsv", "red": "rouge.tsv"}.get(mode, "profils.tsv")
-        table(root/name, pen(folder, mode), check)
-    if mode in ("brush", "full"):
+    require(mode in ("control", "brush"), "The pen trial stopped at calibration.")
+    if mode == "control":
+        table(root/"calibrage.tsv", pen(folder, mode), check)
+    else:
         table(root/"pinceau.tsv", brush(folder), check)
 
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("folder", type=Path)
-    cli.add_argument("mode", choices=("control", "full", "red", "pen", "brush"))
+    cli.add_argument("mode", choices=("control", "brush"))
     cli.add_argument("--check", action="store_true")
     cli.add_argument("--output", type=Path, default=OUT)
     a = cli.parse_args()
