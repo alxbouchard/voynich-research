@@ -1,0 +1,32 @@
+{
+  "checks": {
+    "attested": {
+      "gold": 1,
+      "max_steps": 4,
+      "n": 1,
+      "states": {
+        "multiple": 1
+      }
+    },
+    "injected": {
+      "gold": 220,
+      "max_steps": 3118,
+      "n": 220,
+      "states": {
+        "multiple": 220
+      }
+    },
+    "natural": {
+      "gold": 220,
+      "max_steps": 64892,
+      "n": 220,
+      "states": {
+        "multiple": 218,
+        "one": 2
+      }
+    }
+  },
+  "passed": true,
+  "rejected_contradiction": 441,
+  "seed": 2026121671
+}

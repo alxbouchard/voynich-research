@@ -2,6 +2,8 @@
 
 **Aucune traduction validée.** Ce tableau résume les rapports archivés. Il ne constitue pas une nouvelle réplication des expériences.
 
+**16 décembre 2026 · [Étude 162](../research/2026-12-16-hebreu-retourne/RAPPORT.md).** À 180°, la lecture hébraïque proposée impose une finale trop fréquente. Sur 661 blocs de 2 000 mots hébreux, la finale dominante atteint au plus 25,05 %. Dans les deux transcriptions, elle atteint au moins 37,75 % et 40,59 % sur la prose considérée. La contrainte porte sur un mot par groupe et une finale fixe. Aucune orientation physique du scribe n’est établie.
+
 **16 décembre 2026 · [Simulation du repos de la plume](../research/2026-12-16-physique-de-la-plume/suite/README.md).** À vitesse libre, trois histoires de recharge donnent le même profil sur trois trajets. Dans un modèle où l’encre peut se redistribuer, après cinq secondes de repos les 5 mm suivants reçoivent 22,7 % de liquide de plus que les 5 mm précédents, sans ajout. Ces résultats de méthode ne sont pas des mesures du manuscrit. [Prédiction et limites](../research/2026-12-16-physique-de-la-plume/suite/PREDICTION.md) · [Contrôles](../research/2026-12-16-physique-de-la-plume/suite/METHODS.md)
 
 **16 décembre 2026 · [Étude 161](../research/2026-12-16-retour-a-lencrier/RAPPORT.md).** Les essais portent sur des pièces modernes. Une règle localise 75,8 % des sauts artificiels les plus forts sur le profil d’une pointe métallique. Le seuil de 80 % n’est pas atteint. Sur trois œuvres d’un calligraphe, les neuf reprises signalées donnent 73 comparaisons favorables sur 74 par le contraste et 72 par l’épaisseur. Aucune conclusion sur les trempages d’une plume médiévale.

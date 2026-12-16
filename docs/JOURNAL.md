@@ -2,6 +2,10 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 16 décembre 2026 UTC · Étude 162
+
+Le [test de la lecture retournée](../research/2026-12-16-hebreu-retourne/RAPPORT.md) porte sur `shy` en f88r.11. Il distingue la reconnaissance du mot dans une autre main, la compatibilité lexicale, la fréquence des finales et la progression des lignes. Le modèle manque un mot hébreu authentique. La comparaison des finales écarte la règle proposée dans le cadre défini. [Protocole, chronologie et limites](../research/2026-12-16-hebreu-retourne/METHODS.md).
+
 ## 16 décembre 2026 UTC · Reprise et accès aux données
 
 La [révision indiquée par Tyler Harris dans la PR 9](https://github.com/alxbouchard/voynich-research/pull/9) a permis de restituer cinq dossiers complets, P18 à P22. Parmi les 1 319 fichiers de ces arbres, 1 281 manquaient dans l’édition [a52dd76](https://github.com/alxbouchard/voynich-research/commit/a52dd76ea192acd29c1719ca8a18f6c56c792861). [Détail des empreintes et dix documents remis à leur version d’origine](../reproduction/phase18-22.json). Les apports pour P24 et P28–29 sont documentés dans [les crédits](../NOTICE.md).

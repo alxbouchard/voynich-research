@@ -4,7 +4,9 @@
 
 ## État au 16 décembre 2026
 
-Les 51 phases et 161 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 162 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après [S162](../research/2026-12-16-hebreu-retourne/RAPPORT.md).** La lecture directe de la finale de `shy` échoue au contrôle. Changer la lettre tout en gardant une finale fixe ne suffit pas dans les textes comparés. Pour reprendre cette piste, justifier une segmentation ou une correspondance ailleurs, puis prédire une ligne tenue à l’écart. Un lecteur d’images doit aussi réussir sur d’autres mains hébraïques.
 
 ## Condition de reprise
 
