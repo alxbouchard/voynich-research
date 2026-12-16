@@ -74,6 +74,23 @@ def read_csv(name):
         return list(csv.DictReader(f))
 
 
+def replay_sources():
+    """Three exact public assets reused by the handoff references."""
+    allow = {
+        ("38", "sources/caspari-faccini.pdf"): "caspari-faccini.pdf",
+        ("43", "sources/upstream/LICENSE"): "VoynichPapers-LICENSE",
+        ("51", "sources/iecor/etc/Transcription-and-Transliteration-Policy.md"): "iecor-Transcription-and-Transliteration-Policy.md",
+    }
+    result = []
+    for r in read_csv("reproduction/files.csv"):
+        key = r["phase"], r["path"]
+        if key in allow:
+            require(r["storage"] == "remote" and 0 < int(r["bytes"]) <= 2_000_000, r["path"])
+            result.append(dict(name=allow.pop(key), bytes=r["bytes"], url=r["source"], sha256=r["sha256"]))
+    require(not allow, "Missing reproduction source records")
+    return result
+
+
 def references():
     text = local(NOTICES).read_text(encoding="utf-8")
     pieces = PIECE.findall(text)
@@ -245,11 +262,13 @@ def register(names=None):
     observed, copies, directories = scan(names, rows)
     compressed, packed, routes = embedded(names, wanted, observed)
     archives, originals = defaultdict(list), defaultdict(list)
-    external = {r["sha256"]: r["url"] for r in read_csv("sources/external.csv")}
+    external = {r["sha256"]: r["url"] for r in read_csv("sources/external.csv") + replay_sources()}
     supplements = {r["name"]: r for r in read_csv("sources/supplements.csv")}
     extra = {r["sha256"]: (r["url"], "") for r in supplements.values() if not r["entries"]}
     for r in read_csv("sources/supplement_zip.csv"):
-        extra[r["sha256"]] = (supplements[r["archive"]]["url"], safe(r["member"]))
+        extra.setdefault(r["sha256"], (supplements[r["archive"]]["url"], safe(r["member"])))
+    by_path = {(r["member"], r["sha256"]): (supplements[r["archive"]]["url"], r["member"])
+               for r in read_csv("sources/supplement_zip.csv")}
     for row in read_csv("sources/zip.csv"):
         if row["sha256"] in wanted:
             archives[row["sha256"]].append(safe(row["archive"]) + "!" + safe(row["member"]))
@@ -274,13 +293,13 @@ def register(names=None):
                     if expected in matches:
                         storage, location = method, matches[expected]
                         break
+        url, member = by_path.get((path, expected), extra.get(expected, ("", "")))
         row.update(status=status, location=location, storage=storage, observed_sha256=actual,
                    reproduction=" | ".join(sorted(routes[expected])),
                    zip_declared=" | ".join(sorted(archives[expected])),
                    lazarus_declared=" | ".join(sorted(originals[expected])),
                    external_url=external.get(expected, ""),
-                   supplement_url=extra.get(expected, ("", ""))[0],
-                   supplement_member=extra.get(expected, ("", ""))[1])
+                   supplement_url=url, supplement_member=member)
     return rows
 
 
@@ -315,7 +334,19 @@ def main():
         print("Recovery ledger differs or is missing. Review the inputs before rebuilding.",
               file=sys.stderr)
         return 1
-    print(f"OK {OUTPUT}, {len(rows)} references")
+    if __package__:
+        from .recover import manifest, selected
+    else:
+        from recover import manifest, selected
+    plan = manifest(selected([], False, ivtff=True, available=True))
+    expected = (json.dumps(plan, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+    destination = local("sources/acquisition.json")
+    if args.action == "build":
+        destination.write_bytes(expected)
+    elif not destination.is_file() or destination.read_bytes() != expected:
+        print("Acquisition plan differs or is missing. Check the source lists first.", file=sys.stderr)
+        return 1
+    print(f"OK {OUTPUT}, {len(rows)} references · {len(plan['outputs'])} export paths with IVTFF")
     for key in ("status", "storage"):
         print(key, dict(sorted(Counter(r[key] or "-" for r in rows).items())))
     return 0

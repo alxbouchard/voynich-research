@@ -2,8 +2,10 @@
 
 **Contrôle initial hors ligne.** Depuis une copie vierge, lancer `python3 -B tools/check_handoff.py` avec Python 3.9 ou plus récent. Le contrôle vérifie les inventaires, la navigation, les octets archivés et les tests des outils. Il laisse les fichiers compressés en place.
 
+- [Plan d’acquisition JSON](../sources/acquisition.json) · `python3 -B tools/recover.py --available --ivtff --json` identifie les entrées et leurs empreintes avant tout téléchargement. Pour les scripts et les références, consulter `python3 -B tools/guide.py sources S7 --json` en remplaçant l’identifiant.
 - [Phases 1 à 17 et recadrages P31](../sources/README.md) · `python3 -B tools/recover.py --omitted` indique les fichiers à obtenir avant export. Le même outil accepte `--ivtff` pour les huit versions des transcriptions.
 - [Phases 18 à 22](../reproduction/phase18-22.json) · `python3 -B tools/catalogue.py check` contrôle les cinq manifestes et leurs 1 314 entrées.
+- [P28 et P29](../tools/rebuild_texts.py) · `python3 -B tools/rebuild_texts.py` vérifie les témoins préparés et les deux inventaires. [P30](../sources/EDITION.md) · les trois images de la mini-édition sont réduites. Leur restitution retrouve les trois empreintes.
 - [Phases 23 à 36](../sources/recovery.csv) · les rapports sont disponibles, une partie des entrées et programmes manque. `python3 -B tools/recovery.py find voynich_phase24/src` affiche les références cibles.
 
 **Pour les phases 37 à 51**, suivre le [guide de vérification et de rejeu](REPRODUCTION_37_51.md). Les commandes historiques supposent des données qui doivent d’abord être préparées dans un dossier distinct. Le [registre technique](../reproduction/README.md) distingue les entrées fournies, les acquisitions, les dérivés et les journaux privés.

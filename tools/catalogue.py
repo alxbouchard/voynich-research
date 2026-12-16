@@ -9,6 +9,7 @@ import io
 import json
 from pathlib import Path, PurePosixPath
 from urllib.parse import parse_qsl, urlsplit
+import posixpath
 import re
 import subprocess
 import sys
@@ -163,6 +164,120 @@ def documents(entries, paths):
     return records
 
 
+def programs(entries, paths):
+    """Inventory literal Python script calls in research notes. Never run them."""
+    call = re.compile(r"(?<![\w.])python(?:3(?:\.\d+)?)?[ \t]+(?:-[BEIOsuX]+[ \t]+)*([\w./-]+\.py)\b")
+    known = {p for p in paths if p.endswith(".py")}
+    if (ROOT / ".git").exists():
+        tools = subprocess.check_output(["git", "ls-files", "-z", "--", "tools/*.py"], cwd=ROOT)
+        known.update(n for n in tools.decode("utf-8").split("\0") if n.endswith(".py"))
+    else:
+        known.update("tools/" + p.name for p in (ROOT / "tools").glob("*.py") if p.is_file())
+    folders = {r["id"]: r["folder"] for r in entries}
+    for name in paths:
+        if not name.endswith(".md") or set(PurePosixPath(name).parts) & {"sources", "vendor", "upstream"}:
+            continue
+        tags = ids(entries, name)
+        if not tags:
+            continue
+        roots = [folders[t] for t in tags.split()]
+        cwd = posixpath.dirname(name)
+        for line, text in enumerate(read(name).splitlines(), 1):
+            if text.lstrip().startswith(("\x60\x60\x60", "~~~")):
+                cwd = posixpath.dirname(name)
+            cd = re.fullmatch(r"\s*cd +([\w./-]+)\s*", text)
+            if cd and not cd[1].startswith("/"):
+                cwd = posixpath.normpath(posixpath.join(cwd, cd[1]))
+            for m in call.finditer(text):
+                prog = m[1]
+                placeholder = prog.startswith(("chemin-local/", "/chemin/vers/"))
+                if prog.startswith("/") and not placeholder:
+                    continue
+                script = posixpath.basename(prog) if placeholder else prog
+                dirs = [cwd, posixpath.dirname(name), *roots, ""]
+                options = [posixpath.normpath(posixpath.join(d, script)) for d in dirs]
+                matches = [p for p in options if p in known]
+                if matches:
+                    state, resolved = "in_tree", matches[0]
+                elif tags == "S132" and prog.startswith("scripts/"):
+                    state, resolved = "upstream", ""
+                else:
+                    nearby = sorted(p for p in known if posixpath.basename(p) == posixpath.basename(script)
+                                    and any(p.startswith(d + "/") for d in roots))
+                    state = "nearby_check_cwd" if nearby else "unresolved"
+                    resolved = " | ".join(nearby)
+                yield dict(ids=tags, cited_in=name, line=line, program=prog,
+                           lookup=state, resolved_path=resolved)
+
+
+def public_url(url):
+    """Only cite public URL forms. Do not duplicate cloud or credential links."""
+    if not url.startswith(("https://", "http://")) or re.search(r'[\s<>"{}\\]', url):
+        return None
+    u = urlsplit(url)
+    if (not u.hostname or u.username or u.password or "." not in u.hostname
+            or u.hostname in {"drive.google.com", "docs.google.com", "localhost"}
+            or u.hostname.endswith((".local", ".internal")) or u.hostname.replace(".", "").isdigit()):
+        return None
+    if any(re.search(r"session|ssid|token|auth|signature|credential|password|key", k, re.I)
+           for k, _ in parse_qsl(u.query, keep_blank_values=True)):
+        return None
+    return u.hostname
+
+
+def structured_links(entries, paths):
+    """Index references in static JSON values and table cells without opening URLs.
+
+    A row records the first location of a given URL within one source file
+    and its number of occurrences. JSON locations are RFC 6901 pointers.
+    CSV/TSV record and field numbers start at one, including headers.
+    """
+    def leaves(value, pointer=""):
+        if isinstance(value, dict):
+            for key, child in value.items():
+                yield from leaves(child, pointer + "/" + key.replace("~", "~0").replace("/", "~1"))
+        elif isinstance(value, list):
+            for i, child in enumerate(value):
+                yield from leaves(child, pointer + "/" + str(i))
+        elif isinstance(value, str):
+            yield pointer, value
+
+    def cells(raw, name):
+        if name.endswith(".json"):
+            yield from leaves(json.loads(raw))
+        else:
+            delimiter = "\t" if name.endswith(".tsv") else ","
+            text = io.StringIO(raw.decode("utf-8-sig"), newline="")
+            for i, row in enumerate(csv.reader(text, delimiter=delimiter), 1):
+                for j, value in enumerate(row, 1):
+                    yield f"R{i}C{j}", value
+
+    for name in paths:
+        if not name.endswith((".csv", ".json", ".tsv")):
+            continue
+        raw = located(name).read_bytes()
+        if b"http" not in raw:
+            continue
+        tags, seen = ids(entries, name), {}
+        table_phases = {}
+        if name == "reproduction/files.csv":
+            table_phases = {i: "P" + r["phase"] for i, r in enumerate(
+                csv.DictReader(io.StringIO(raw.decode("utf-8-sig"), newline="")), 2)}
+        for pos, url in cells(raw, name):
+            domain = public_url(url)
+            if not domain or domain in {"iiif.io", "www.w3.org"}:
+                continue
+            if url not in seen:
+                seen[url] = dict(ids=tags, domain=domain, url=url, cited_in=name, first=pos, occurrences=0)
+            if table_phases:
+                phase = table_phases[int(pos[1:].split("C")[0])]
+                assigned = seen[url]["ids"].split()
+                if phase not in assigned:
+                    seen[url]["ids"] = " ".join(assigned + [phase])
+            seen[url]["occurrences"] += 1
+        yield from seen.values()
+
+
 def links(entries, paths):
     """Locate explicit links as cited, without crawling or trusting the targets."""
     # Handle balanced parentheses one level deep in inline Markdown URLs.
@@ -174,16 +289,9 @@ def links(entries, paths):
         tags = ids(entries, name)
         for line, text in enumerate(read(name).splitlines(), 1):
             for url in dict.fromkeys(pattern.findall(text)):
-                u = urlsplit(url)
-                if not u.hostname or u.username or u.password or "." not in u.hostname:
-                    continue
-                if any(re.search(r"session|ssid|token|auth|signature|credential|password|key", k, re.I)
-                       for k, _ in parse_qsl(u.query, keep_blank_values=True)):
-                    continue
-                if u.hostname == "drive.google.com":
-                    # Cloud files are indexed separately, where access was audited.
-                    continue
-                records.append(dict(ids=tags, domain=u.hostname, url=url, cited_in=name, line=line))
+                domain = public_url(url)
+                if domain:
+                    records.append(dict(ids=tags, domain=domain, url=url, cited_in=name, line=line))
     return records
 
 
@@ -338,9 +446,10 @@ def supplements(boxes):
     external = unique(rows("external"), lambda r: r["sha256"])
     extra = unique(rows("supplements"), lambda r: r["method"])
     files = unique(rows("supplement_zip"), lambda r: r["member"])
-    require(len(external) == 15 and set(extra) == {"regions", "matrix", "derivatives"}, "external sources and supplements")
-    require(len(files) == 97 and int(extra["regions"]["entries"]) == 52
-            and int(extra["derivatives"]["entries"]) == 45, "supplemental ZIPs")
+    require(len(external) == 15 and set(extra) == {"regions", "matrix", "derivatives", "panels", "edition"}, "external sources and supplements")
+    require(len(files) == 168 and int(extra["regions"]["entries"]) == 52
+            and int(extra["derivatives"]["entries"]) == 45 and int(extra["panels"]["entries"]) == 62
+            and int(extra["edition"]["entries"]) == 9, "supplemental ZIPs")
     required = {r["sha256"] for r in data("artifacts/omitted_binary_assets.json")}
     required.update(r["sha256"] for r in rows("recovery") if r["reference"].startswith("docs/"))
     for key, r in external.items():
@@ -362,7 +471,33 @@ def supplements(boxes):
                                           "/boundary_information.png"))}
     for path in ("sources/DERIVATIVES.md", "voynich_phase10/data/LICENSE_GRESHKO"):
         derivatives[path] = digest(path)
-    require(len(derivatives) == 45 and set(files) == set(derivatives) | set(expected), "derivative paths")
+    panels = {"sources/PANELS.md": digest("sources/PANELS.md")}
+    attached = {"NOTICE.md", "SOURCES.json", "ANCHORS.json", "evidence/GEOMETRY.json", "evidence/CROP_GEOMETRY.json"}
+    with located("reproduction/files.csv").open(encoding="utf-8", newline="") as f:
+        for entry in csv.DictReader(f):
+            if int(entry["phase"]) in (40, 41, 42, 44, 45, 46) and (entry["storage"] == "image" or entry["path"] in attached):
+                p = f"voynich_phase{entry['phase']}/{entry['path']}"
+                panels[p] = entry["sha256"]
+                require(files[p]["bytes"] == entry["bytes"], p)
+    require(len(panels) == 62 and sum(n.endswith(".png") for n in panels) == 46, "panel inventory")
+    for path, h in panels.items():
+        require(files[path]["sha256"] == h and files[path]["archive"] == extra["panels"]["name"], path)
+    if __package__:
+        from .rebuild_edition import BASE as ed_root, notes as ed_notes
+    else:
+        from rebuild_edition import BASE as ed_root, notes as ed_notes
+    notes = ed_notes()
+    edition = {path: hashlib.sha256(value).hexdigest() for path, value in notes.items()}
+    work = data(ed_root + "IMAGE_PROVENANCE.json")
+    for r in work:
+        path = ed_root + r["image"]
+        edition[path] = r["sha256"]
+        require(int(files[path]["bytes"]) == r["bytes"], path)
+    require(len(edition) == 9 and len(work) == 3, "edition files")
+    for path, h in edition.items():
+        require(files[path]["sha256"] == h and files[path]["archive"] == extra["edition"]["name"], path)
+    require(len(derivatives) == 45 and set(files) == set(derivatives) | set(expected) | set(panels)
+            | set(edition), "derivative paths")
     for name, h in derivatives.items():
         require(files[name]["sha256"] == h and files[name]["archive"] == extra["derivatives"]["name"], name)
 
@@ -372,6 +507,8 @@ def generate():
     paths = research_paths()
     docs = documents(entries, paths)
     citations = links(entries, paths)
+    urls = list(structured_links(entries, paths))
+    commands = list(programs(entries, paths))
     views, images = holdings()
     boxes = regions(views, images)
     supplements(boxes)
@@ -380,10 +517,11 @@ def generate():
         h = item["commit"]
         require(re.fullmatch("[0-9a-f]{40}", h) and h in read(item["source"]), h)
     print(f"{len(entries)} entries, {len(docs)} supporting documents, {len(citations)} citations, "
-          f"{len(views)} views, "
+          f"{len(urls)} structured references, {len(commands)} Python calls, {len(views)} views, "
           f"{len(images)} Lazarus records, {len(boxes)} boxes, {count} archived file hashes")
     return {"research.json": json.dumps(entries, ensure_ascii=False, indent=2) + "\n",
-            "documents.csv": table(docs), "links.csv": table(citations),
+            "documents.csv": table(docs), "links.csv": table(citations), "references.csv": table(urls),
+            "commands.csv": table(commands),
             "yale.csv": table(views), "regions.csv": table(boxes)}
 
 

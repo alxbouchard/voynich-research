@@ -1,17 +1,21 @@
 # Voynich : carnet de recherche et expériences
 
-**Aucun déchiffrement validé.** Pour reprendre le travail, commencer par [les conclusions, limites et trois priorités](docs/REPRISE.md). [Instructions pour agents IA](AGENTS.md) · [Contribuer](CONTRIBUTING.md) · [Sources et fichiers à récupérer](sources/README.md) · [Index du Drive](https://docs.google.com/spreadsheets/d/1WkTmqKtmMefAdOCzk-jrXB_nlGRB61rrqXzjY0KlGt4/edit)
+**Aucun déchiffrement validé.** Pour reprendre le travail, commencer par [les conclusions, limites et trois priorités](docs/REPRISE.md). [Instructions pour agents IA](AGENTS.md) · [Contribuer](CONTRIBUTING.md) · [Sources et fichiers à récupérer](sources/README.md) · [Index du Drive](https://docs.google.com/spreadsheets/d/1WkTmqKtmMefAdOCzk-jrXB_nlGRB61rrqXzjY0KlGt4/edit) · [217 travaux filtrables](https://docs.google.com/spreadsheets/d/1WkTmqKtmMefAdOCzk-jrXB_nlGRB61rrqXzjY0KlGt4/edit#gid=164180734)
 
-**For researchers and AI agents.** [Start here](AGENTS.md) · [Research index as JSON](sources/research.json) · [Image and transcription lookup](sources/README.md) · [Submit a correction or test](CONTRIBUTING.md). The project has no verified translation. These commands work offline with Python 3.9+ from the repository root.
+**For researchers and AI agents.** [Start here](AGENTS.md) · [Research index as JSON](sources/research.json) · [Download plan as JSON](sources/acquisition.json) · [Image and transcription lookup](sources/README.md) · [Submit a correction or test](CONTRIBUTING.md). The project has no verified translation. These commands work offline with Python 3.9+ from the repository root.
 
 ```sh
 python3 -B tools/check_handoff.py
 python3 -B tools/guide.py study 146
 python3 -B tools/guide.py folio f82v.44
 python3 -B tools/guide.py sources S146 --json
+python3 -B tools/guide.py opening f78v-f81r
+python3 -B tools/recover.py --available --ivtff --json
 ```
 
 **Restitution du 16 décembre.** Les [phases 18 à 22](reproduction/phase18-22.json) ont retrouvé leur code et leurs données d’archive. Pour les phases 1 à 17, [133 des 148 références omises](sources/README.md) sont récupérables. Les phases 23 à 36 ont encore des [pièces manquantes](sources/recovery.csv).
+
+**Les pages sont-elles dans le désordre ?** [Ce qui a été testé sur l’ordre des feuillets](docs/ORDRE_DES_PAGES.md) · [Les images de f78v et f81r](research/2026-12-15-les-deux-moities/resultats/PHOTOS.md). Dans le cahier des bains, le raccord entre les deux conduits reste possible dans les 120 ordres par feuilles successives. L’ordre de lecture reste ouvert.
 
 ## Derniers résultats
 

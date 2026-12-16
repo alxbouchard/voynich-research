@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Read-only lookup for agents and people. Coordinates are source records, never glosses."""
 import argparse
+import csv
 import hashlib
 import json
 from pathlib import Path
@@ -8,6 +9,7 @@ import re
 import sys
 import unicodedata
 from functools import lru_cache
+from urllib.parse import quote
 
 if __package__:
     from .catalogue import ROOT, data, rows
@@ -26,23 +28,36 @@ def normalize(text):
                    if not unicodedata.combining(c))
 
 
+def entry_links(record):
+    origin = "https://github.com/alxbouchard/voynich-research/"
+    return dict(record, report_url=origin + "blob/main/" + quote(record["report"]),
+                folder_url=origin + "tree/main/" + quote(record["folder"]))
+
+
 def by_id(key):
     entries = data("sources/research.json")
     record = next((e for e in entries if e["id"].casefold() == key.casefold()), None)
     if record is None:
         raise ValueError(f"No entry {key}")
-    result = dict(record)
+    result = entry_links(record)
+    result["unresolved_programs"] = sorted({r["program"] for r in rows("commands")
+                                            if record["id"] in r["ids"].split() and r["lookup"] == "unresolved"})
     result["documents"] = [r["path"] for r in rows("documents") if record["id"] in r["ids"].split()]
     result["supplements"] = [e["report"] for e in entries if e["id"].startswith(record["id"] + "-")]
     return result
+
+
+ORDER_QUERIES = {"page order", "out of order", "reliure", "ordre des pages", "ordre des feuillets",
+                 "quire 13", "cahier 13", "bifolia", "binding order", "bifeuillets", "singulion"}
 
 
 def search(term):
     query = normalize(term.strip())
     if not query:
         raise ValueError("Empty query")
+    related = {"S90", "S149", "S150", "S151"} if query in ORDER_QUERIES else set()
     return [e for e in data("sources/research.json")
-            if query in normalize(" ".join(e.get(k, "") for k in
+            if e["id"] in related or query in normalize(" ".join(e.get(k, "") for k in
                                            ("id", "title", "question", "observation", "limit", "report")))]
 
 
@@ -60,9 +75,19 @@ def sources(term):
             return record["id"] in r["ids"].split()
         return any(query in normalize(r[key]) for key in fields)
 
-    return {"selector": term, "entry": record,
+    def related(r):
+        if record:
+            prefix = record["folder"] + "/"
+            return r["path"].startswith(prefix) or r["reference"].startswith(prefix)
+        return any(query in normalize(r[k]) for k in ("reference", "path", "location", "sha256",
+                                                       "external_url", "supplement_url", "zip_declared"))
+
+    return {"selector": term, "entry": entry_links(record) if record else None,
+            "commands": [r for r in rows("commands") if include(r, ("program", "cited_in", "resolved_path"))],
+            "recovery": [r for r in rows("recovery") if related(r)],
             "documents": [r for r in rows("documents") if include(r, ("path",))],
-            "citations": [r for r in rows("links") if include(r, ("domain", "url", "cited_in"))]}
+            "citations": [r for r in rows("links") if include(r, ("domain", "url", "cited_in"))],
+            "references": [r for r in rows("references") if include(r, ("domain", "url", "cited_in"))]}
 
 
 def base(page):
@@ -173,22 +198,82 @@ def folio(query, directory=None):
     return dict(query=label, yale=views, transcriptions=texts, regions=boxes, lazarus=other)
 
 
+def opening(term):
+    """Look up an existing S150 row. No assembly search or automatic visual inference."""
+    m = re.fullmatch(r"f?(\d+)v[-–]f?(\d+)r", term.strip().lower())
+    if not m:
+        raise ValueError("Use f78v-f81r, verso followed by recto, in quire 13 (75–84)")
+    left, right = f"f{m[1]}v", f"f{m[2]}r"
+    entry = by_id("S150")
+    folder = entry["folder"]
+
+    def records(path):
+        with (ROOT / folder / path).open(encoding="utf-8", newline="") as f:
+            return list(csv.DictReader(f))
+
+    table = "resultats/contacts.csv"
+    pair = next(((n, r) for n, r in enumerate(records(table), 2)
+                 if (r["verso"], r["recto"]) == (left, right)), None)
+    if not pair:
+        raise ValueError("Only the archived 10 × 10 combinations from f75 to f84 are covered")
+    line, contact = pair
+    notes = {r["page"]: r for r in records("notes.csv")}
+    margins = {r["page"]: r for r in records("resultats/margins.csv")}
+    details = records("resultats/details.csv")
+    images = {r["oid"]: r for r in rows("yale")}
+    pages = []
+    for p in (left, right):
+        margin = margins[p]
+        src = images[margin["oid"]]
+        parts = [r for r in details if r["page"] == p]
+        for r in [margin, *parts]:
+            if r["source"] != src["jpeg"] or r["sha256"] != src["sha256"]:
+                raise ValueError("S150 full-image record differs for " + p)
+        pages.append(dict(page=p, annotation=notes[p], margin=margin, details=parts, original=src))
+    return {"opening": contact["edge"], "report": entry["report"], "report_url": entry["report_url"],
+            "source": folder + "/" + table, "line": line, "row": contact, "pages": pages,
+            "orders_per_model": len(records("resultats/orders.csv")),
+            "limit": "S150 counts possible openings for five fixed-orientation bifolia. "
+                     "Counts are not probabilities. The ten same-leaf pairs cannot face each other. "
+                     "The drawings alone do not establish a reading sequence or when leaves touched."}
+
+
 def show(result):
     if isinstance(result, list):
         for e in result:
             print(e["id"], e.get("title", e.get("question", "")), "·", e["report"])
         if not result:
             print("No match in the indexed summaries.")
+    elif "opening" in result:
+        r, total = result["row"], result["orders_per_model"]
+        print("S150", result["opening"], "·", r["relation"], "· now", r["now"],
+              "· Table 14", r["table14"], "· Table 15", r["table15"])
+        print(f'Sequential {r["n_sequence"]}/{total} · nested {r["n_nested"]}/{total}')
+        for p in result["pages"]:
+            print(p["page"], p["annotation"]["observation"])
+            print(p["margin"]["detail"])
+        print(result["source"] + "#L" + str(result["line"]), result["report_url"])
+        print(result["limit"])
     elif "selector" in result:
         docs, citations = result["documents"], result["citations"]
         if result["entry"]:
             print(result["entry"]["id"], "·", result["entry"]["report"])
-        print(len(docs), "documents ·", len(citations), "citation occurrences")
+        refs = result["references"]
+        print(len(docs), "documents ·", len(citations), "Markdown citations ·", len(refs), "structured links")
+        print(len(result["commands"]), "literal script calls ·", len(result["recovery"]), "recovery records")
+        for r in result["commands"]:
+            if r["lookup"] != "in_tree":
+                print(r["lookup"], r["program"], f'{r["cited_in"]}#L{r["line"]}')
+        for r in result["recovery"][:5]:
+            source = r["location"] or r["supplement_url"] or r["zip_declared"] or r["external_url"]
+            print(r["status"], r["path"], source or "no indexed export")
         for d in docs[:12]:
             print(d["path"])
         for c in citations[:12]:
             print(f'{c["cited_in"]}#L{c["line"]}', c["url"])
-        print("Use --json for all matches. URLs are citations, not live access checks.")
+        for c in refs[:6]:
+            print(f'{c["cited_in"]} ({c["first"]})', c["url"])
+        print("Use --json for all matches. Check current access separately.")
     elif "query" in result:
         print(result["query"], "· Canvas labels may cover several panels.")
         for v in result["yale"]:
@@ -214,6 +299,9 @@ def show(result):
         for key in ("observation", "limit", "report", "folder", "group", "numbering"):
             if key in result:
                 print(key, "·", result[key])
+        print(result["report_url"])
+        if result["unresolved_programs"]:
+            print("Unresolved Python calls ·", ", ".join(result["unresolved_programs"]))
         for name, link in result.get("links", {}).items():
             print(name, "·", link)
         for name in result["supplements"]:
@@ -223,8 +311,8 @@ def show(result):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("command", choices=("phase", "study", "entry", "folio", "search", "sources"))
-    parser.add_argument("term", help="number, ID, IVTFF folio/locus, or phrase from a summary")
+    parser.add_argument("command", choices=("phase", "study", "entry", "folio", "opening", "search", "sources"))
+    parser.add_argument("term", help="number, ID, IVTFF folio/locus, S150 opening (f78v-f81r), or phrase from a summary")
     parser.add_argument("--json", action="store_true", help="emit the complete record")
     parser.add_argument("--editions", type=Path, help="folio only, add six hash-checked IVTFF files from DIR")
     args = parser.parse_args(argv)
@@ -237,7 +325,7 @@ def main(argv=None):
             parser.error("Expected a positive number")
         result = by_id(("P" if args.command == "phase" else "S") + str(int(args.term)))
     else:
-        result = {"sources": sources, "entry": by_id, "search": search}[args.command](args.term)
+        result = {"sources": sources, "entry": by_id, "search": search, "opening": opening}[args.command](args.term)
     if args.json:
         print(json.dumps(result, ensure_ascii=False, indent=2))
     else:

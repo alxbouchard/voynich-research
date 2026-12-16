@@ -12,10 +12,15 @@ import zlib
 from collections import defaultdict
 from pathlib import Path
 
+if __package__:
+    from .recovery import replay_sources
+else:
+    from recovery import replay_sources
+
 ROOT = Path(__file__).resolve().parents[1]
 INVENTORY, SUMS = "Inventaire.csv", "SHA256SUMS.txt"
 # Fail closed if a reference CSV from this release is accidentally truncated.
-ADDITIONAL = (15, 3, 97, 8)
+ADDITIONAL = (15, 5, 168, 8)
 RELEASE = (10, 7, 294, 479, 429)  # Drive, ZIPs, members, Lazarus IDs, TIFF inventory
 
 
@@ -110,6 +115,8 @@ class Catalog:
             for r in rows("external.csv", "name,bytes,sha256,url,attribution,checked_utc"):
                 self.by_hash[signature(r)].append("external/" + safe_name(r["name"]))
                 external_count += 1
+            for r in replay_sources():
+                self.by_hash[signature(r)].append("reproduction/" + safe_name(r["name"]))
             ivtff = set()
             for r in rows("ivtff.csv", "name,bytes,sha256,url,header,local,checked_utc"):
                 ivtff.add(safe_name(r["name"]))

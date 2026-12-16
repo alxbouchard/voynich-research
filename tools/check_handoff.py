@@ -11,16 +11,17 @@ from urllib.parse import unquote, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 GUIDES = (
     "README.md", "AGENTS.md", "CONTRIBUTING.md", "NOTICE.md", "DECOUVERTES.md",
-    "docs/REPRISE.md", "docs/PHASES.md", "docs/PIECES_REFERENCES.md", "docs/BILAN.md",
+    "docs/REPRISE.md", "docs/ORDRE_DES_PAGES.md", "docs/PHASES.md", "docs/PIECES_REFERENCES.md", "docs/BILAN.md",
     "docs/SOURCES.md", "docs/JOURNAL.md", "docs/PISTES.md", "docs/REPRODUCTION.md",
     "docs/REPRODUCTION_37_51.md", "sources/README.md", "sources/REGIONS.md",
-    "sources/DERIVATIVES.md", ".github/PULL_REQUEST_TEMPLATE.md",
+    "sources/DERIVATIVES.md", "sources/PANELS.md", "sources/EDITION.md", ".github/PULL_REQUEST_TEMPLATE.md",
     ".github/ISSUE_TEMPLATE/missing-source.md", ".github/ISSUE_TEMPLATE/discriminating-test.md",
 )
 CHECKS = (
     ("catalogue", ("tools/catalogue.py", "check")),
     ("recovery", ("tools/recovery.py", "check")),
     ("phase_1_17", ("tools/verify_snapshot.py",)),
+    ("phase_28_29", ("tools/rebuild_texts.py",)),
     ("phase_37_51", ("tools/restore_phases.py", "audit")),
     ("study_156_157", ("tools/verify_156_157.py",)),
     ("tools", ("-m", "unittest", "discover", "-s", "tools", "-p", "test_*.py")),
@@ -41,8 +42,9 @@ def links():
             if not dest.is_relative_to(ROOT) or not dest.exists():
                 raise ValueError(f"{name} links to a missing or external path {url.path}")
             fragment = unquote(url.fragment)
-            if re.fullmatch(r"L\d+", fragment):
-                if not 0 < int(fragment[1:]) <= len(dest.read_bytes().splitlines()):
+            lines = re.fullmatch(r"L(\d+)(?:-L(\d+))?", fragment)
+            if lines:
+                if not 0 < int(lines[1]) <= int(lines[2] or lines[1]) <= len(dest.read_bytes().splitlines()):
                     raise ValueError(f"{name} has an invalid line number {m[1]}")
             if fragment.startswith("piece-") and f'id="{fragment}"' not in dest.read_text(encoding="utf-8"):
                 raise ValueError(f"{name} links to a missing reference {m[1]}")

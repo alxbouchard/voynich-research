@@ -2,6 +2,10 @@
 
 Le 15 décembre 2026, une relecture a signalé des commandes inutilisables dans [l’édition précédente](https://github.com/alxbouchard/voynich-research/tree/e68a47c9d355ab07125816269e800d21ec764398). Il manquait **46 chemins de scripts** cités dans les blocs de commandes des phases 37 à 50, plus quatre en phase 51. Le comptage distingue deux fichiers homonymes dans deux phases. Les 50 chemins sont désormais présents avec leurs auxiliaires, soit **82 programmes Python du projet et un fichier Java**. Le contenu vient des livraisons du 17 novembre. Les protocoles et les résultats historiques gardent leurs empreintes.
 
+## Accès direct aux planches
+
+Les 46 fichiers PNG d’illustration de P40 à P42 et P44 à P46 sont disponibles dans un [ZIP séparé](https://drive.google.com/file/d/1lQU_9NMsx9_lEVotYhDTmzveSFtQV6o9/view) avec leurs notices. Les [instructions](../sources/PANELS.md) permettent de vérifier le ZIP ou de le reconstruire à partir des trois archives sources de Yale et du projet Lazarus. Pour P44, les deux images manuelles se trouvent aussi dans `Voynich_multispectral_et_analyses_01.zip`. Conserver le SHA-256 de chaque image. Le rejeu historique ci-dessous garde ses propres étapes.
+
 ## Vérifier en quelques secondes
 
 Depuis la racine d’une copie Git neuve, sans réseau ni installation de modèle, sous Python 3.9 ou plus récent, avec les assertions activées. Utiliser un dossier temporaire distinct du dépôt pour tout rejeu.

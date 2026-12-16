@@ -11,12 +11,12 @@ from unittest.mock import patch
 
 if __package__:
     from . import guide, recover, verify_sources
-    from .catalogue import ROOT, data, rows
+    from .catalogue import ROOT, data, public_url, rows
 else:
     import guide
     import recover
     import verify_sources
-    from catalogue import ROOT, data, rows
+    from catalogue import ROOT, data, public_url, rows
 
 
 class Navigation(unittest.TestCase):
@@ -29,6 +29,44 @@ class Navigation(unittest.TestCase):
         self.assertIn(guide.by_id("S161-model-followup")["report"], guide.by_id("s161")["supplements"])
         with self.assertRaises(ValueError):
             guide.by_id("P99999")
+
+    def test_bindings_are_lookups_only(self):
+        self.assertIn("S150", {e["id"] for e in guide.search("ordre des pages")})
+        item = guide.opening("f78v-f81r")
+        self.assertEqual((item["line"], item["orders_per_model"]), (38, 120))
+        self.assertEqual([p["original"]["oid"] for p in item["pages"]], ["1006215", "1006220"])
+        self.assertEqual([item["row"][k] for k in ("now", "table14", "table15", "n_sequence", "n_nested")],
+                         ["0", "1", "1", "120", "24"])
+        self.assertEqual(guide.opening("82v–78r")["row"]["table15"], "0")
+        self.assertEqual(guide.opening("83v-77r")["row"]["table15"], "1")
+        self.assertEqual(guide.opening("79v-80r")["row"]["now"], "1")
+        self.assertEqual(guide.opening("75v-75r")["row"]["relation"], "same-leaf")
+        for invalid in ("74v-76r", "../78v-81r", "78r-81v", "79v-85r"):
+            with self.assertRaises(ValueError):
+                guide.opening(invalid)
+
+    def test_research_scripts(self):
+        self.assertEqual(guide.by_id("S1")["unresolved_programs"], [])
+        self.assertEqual(guide.by_id("S7")["unresolved_programs"], ["check_circle.py", "render_sheet.py"])
+        self.assertIn("blob/main/", guide.by_id("S146")["report_url"])
+        sources = guide.sources("S132")
+        upstream = [r for r in sources["commands"] if r["lookup"] == "upstream"]
+        self.assertEqual(len(upstream), 5)
+        self.assertTrue(all(r["program"].startswith("scripts/") for r in upstream))
+        self.assertTrue(all(r["lookup"] == "in_tree" for r in guide.sources("S82")["commands"]))
+        self.assertTrue(any(r["path"].endswith("atlas_regions.json") for r in guide.sources("P26")["recovery"]))
+
+    def test_structured_sources(self):
+        self.assertTrue(any(r["cited_in"].endswith("ou-m8-audit.json")
+                            for r in guide.sources("S1")["references"]))
+        for phase in ("P38", "P40"):
+            rows_for_phase = guide.sources(phase)["references"]
+            self.assertTrue(any(r["domain"] == "pure.mpg.de" and r["first"].startswith("R")
+                                for r in rows_for_phase))
+        for url in ["https://user@example.com/a", "https://127.0.0.1/a", "http://host.internal/",
+                    "https://drive.google.com/file/d/123", "https://example.com/a?access_token=b",
+                    "https://example.com/a?%6Bey=1", "file:///hello", "https://host.local/a"]:
+            self.assertIsNone(public_url(url))
 
     def test_source_filter(self):
         result = guide.sources("s146")
@@ -88,6 +126,37 @@ class Navigation(unittest.TestCase):
 
 
 class Acquisition(unittest.TestCase):
+    def test_handoff_exports(self):
+        ledger = rows("recovery")
+        eligible = [r for r in ledger if recover.routed(r)]
+        unavailable = [r for r in ledger if r["sha256"] and not recover.routed(r)]
+        self.assertEqual((len(eligible), len(unavailable)), (345, 238))
+        refs = recover.selected([], False, available=True)
+        self.assertEqual((len(refs), len({r["sha256"] for r in refs.values()})), (335, 289))
+        plan = list(recover.source_plan(refs))
+        self.assertFalse(any(kind == "unavailable" for _, kind, *_ in plan))
+        for path, kind, where, member, item in plan:
+            if where.startswith("Voynich_planches_"):
+                self.assertEqual(member, path)
+        self.assertIn("caspari-faccini.pdf", {job[2] for job in plan})
+        self.assertEqual(len(recover.selected([], False, ivtff=True, available=True)), 343)
+        self.assertEqual(len(recover.replay_sources()), 3)
+
+    def test_machine_plan(self):
+        with patch.object(recover, "fetch", side_effect=AssertionError("no network")):
+            plan = recover.manifest(recover.selected([], False, True, True))
+            self.assertEqual(plan["ledger"], {"path": "sources/recovery.csv", "file_references": 583, "selected_references": 345,
+                                              "directory_references": 5, "without_route": 238})
+            self.assertEqual(len(plan["outputs"]), 343)
+            self.assertEqual(plan["input_bytes"], 1290165195)
+            self.assertEqual(Counter(i["acquisition"] for i in plan["sources"]),
+                             {"supply_locally": 8, "opt_in_https": 24})
+            self.assertTrue(all(i["url"].startswith("https://") for i in plan["sources"]))
+            path = "voynich_phase26/data/atlas_regions.json"
+            unavailable = recover.manifest(recover.selected([path], False))
+            self.assertEqual(unavailable["outputs"][0]["kind"], "unavailable")
+            self.assertEqual(unavailable["sources"], [])
+
     def test_omitted_ledger(self):
         entries = data("artifacts/omitted_binary_assets.json")
         wanted = [e for e in entries if not e["path"].endswith(".log")]
@@ -142,8 +211,8 @@ class Acquisition(unittest.TestCase):
 
     def test_complete_zip_references_and_editions(self):
         catalog = verify_sources.Catalog(ROOT)
-        self.assertEqual(len(catalog.members), 9)
-        self.assertEqual(sum(map(len, catalog.members.values())), 391)
+        self.assertEqual(len(catalog.members), 11)
+        self.assertEqual(sum(map(len, catalog.members.values())), 462)
         for r in rows("ivtff"):
             self.assertIn("ivtff/" + r["name"], catalog.by_hash[(int(r["bytes"]), r["sha256"])])
 

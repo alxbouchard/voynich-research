@@ -9,6 +9,7 @@ import collections
 import csv
 import gzip
 import hashlib
+import json
 from pathlib import Path
 import sys
 import urllib.parse
@@ -17,17 +18,23 @@ import zipfile
 
 if __package__:
     from .catalogue import ROOT, rows, require
-    from .recovery import local, safe
+    from .recovery import local, replay_sources, safe
     from .verify_sources import digest
 else:
     from catalogue import ROOT, rows, require
-    from recovery import local, safe
+    from recovery import local, replay_sources, safe
     from verify_sources import digest
 
 
-def selected(names, omitted, ivtff=False):
+def routed(r):
+    return bool(r["sha256"] and any(r[k] for k in ("location", "supplement_url", "zip_declared", "external_url")))
+
+
+def selected(names, omitted, ivtff=False, available=False):
     refs = rows("recovery")
     names = set(names)
+    if available:
+        names.update(r["path"] for r in refs if routed(r))
     if omitted:
         names.update(r["path"] for r in refs if r["reference"].startswith("artifacts/omitted_binary")
                      and not r["path"].endswith(".log"))
@@ -51,7 +58,7 @@ def selected(names, omitted, ivtff=False):
 
 def source_plan(refs):
     archives = {r["name"]: r for r in rows("drive") + rows("supplements")}
-    remote = {r["url"]: r for r in list(archives.values()) + rows("external") + rows("ivtff")}
+    remote = {r["url"]: r for r in list(archives.values()) + rows("external") + rows("ivtff") + replay_sources()}
     for path, r in sorted(refs.items()):
         if r["location"]:
             yield path, r["storage"], r["location"], "", None
@@ -75,6 +82,12 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
 
 def fetch(item):
     """Only public URLs explicitly recorded in the external source snapshot."""
+    if item in replay_sources():
+        if __package__:
+            from .restore_phases import download
+        else:
+            from restore_phases import download
+        return download(dict(item, source=item["url"]))
     url = urllib.parse.urlsplit(item["url"])
     allowed = {"voynich.nu", "www.voynich.nu", "manuscriptroadtrip.wordpress.com"}
     require(url.scheme == "https" and url.netloc in allowed and not url.query and not url.fragment,
@@ -107,6 +120,30 @@ def local_content(kind, where):
         require(len(content) == size, where)
         return content
     raise ValueError("Unknown storage " + kind)
+
+
+def manifest(refs):
+    """Group downloads and retain the expected hash at each destination."""
+    sources, outputs = {}, []
+    for path, kind, where, member, item in source_plan(refs):
+        if item:
+            source = {k: item[k] for k in ("name", "url", "sha256")}
+            source["bytes"] = int(item["bytes"])
+            source["acquisition"] = "opt_in_https" if kind == "external" else "supply_locally"
+            require(sources.setdefault(where, source) == source, "Ambiguous source " + where)
+        outputs.append({"path": path, "sha256": refs[path]["sha256"], "kind": kind,
+                        "source": where, "member": member})
+    ledger = rows("recovery")
+    selected = {(r["path"], r["sha256"]) for r in outputs}
+    return {"schema": 1, "mode": "plan_only", "guide": "sources/README.md",
+            "scope": "Historical ledger subset and selected IVTFF editions. Verify each file before use.",
+            "ledger": {"path": "sources/recovery.csv",
+                "file_references": sum(bool(r["sha256"]) for r in ledger),
+                "selected_references": sum((r["path"], r["sha256"]) in selected for r in ledger),
+                "directory_references": sum(not r["sha256"] for r in ledger),
+                "without_route": sum(bool(r["sha256"]) and not routed(r) for r in ledger)},
+            "input_bytes": sum(r["bytes"] for r in sources.values()),
+            "sources": [sources[key] for key in sorted(sources)], "outputs": outputs}
 
 
 def recover(refs, inputs, fetch_public, out):
@@ -174,15 +211,29 @@ def recover(refs, inputs, fetch_public, out):
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("paths", nargs="*", help="exact path(s) in sources/recovery.csv")
+    cli.add_argument("--json", action="store_true", help="machine-readable acquisition plan only, no I/O outside repository")
+    cli.add_argument("--available", action="store_true", help="all file references with an indexed recovery route")
     cli.add_argument("--omitted", action="store_true", help="phase 1–17 binary inventory except logs")
     cli.add_argument("--ivtff", action="store_true", help="all eight IVTFF files at the export root")
     cli.add_argument("--inputs", type=Path, help="directory with the source files, keep the listed names")
-    cli.add_argument("--fetch-public", action="store_true", help="fetch missing public files from external.csv or ivtff.csv")
+    cli.add_argument("--fetch-public", action="store_true", help="fetch missing indexed public texts, PDFs and licenses (never Drive)")
     cli.add_argument("--out", type=Path, help="write matching files under a new directory outside the repository")
     args = cli.parse_args()
-    if not (args.paths or args.omitted or args.ivtff):
-        cli.error("Specify an exact path, --omitted or --ivtff")
-    recover(selected(args.paths, args.omitted, args.ivtff), args.inputs, args.fetch_public, args.out)
+    if not (args.paths or args.omitted or args.ivtff or args.available):
+        cli.error("Specify an exact path, --omitted, --available or --ivtff")
+    refs = selected(args.paths, args.omitted, args.ivtff, args.available)
+    if args.json:
+        if args.out or args.fetch_public or args.inputs:
+            cli.error("--json is a read-only plan. Omit --out, --fetch-public and --inputs.")
+        print(json.dumps(manifest(refs), ensure_ascii=False, indent=2))
+        return
+    if args.available:
+        ledger = rows("recovery")
+        files = [r for r in ledger if r["sha256"]]
+        count = sum(map(routed, files))
+        print(f"{count}/{len(files)} file references covered · {len(files) - count} without an export route"
+              f" · {len(ledger) - len(files)} directory references excluded")
+    recover(refs, args.inputs, args.fetch_public, args.out)
 
 
 if __name__ == "__main__":

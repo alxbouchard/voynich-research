@@ -19,6 +19,8 @@ python3 -B tools/guide.py phase 25
 python3 -B tools/guide.py study 146
 python3 -B tools/guide.py sources S146 --json
 python3 -B tools/guide.py entry S161-model-followup
+python3 -B tools/guide.py opening f78v-f81r
+python3 -B tools/recover.py --available --ivtff --json
 ```
 
 ## Ce qu’il faut conserver d’une enquête à l’autre
@@ -28,8 +30,13 @@ python3 -B tools/guide.py entry S161-model-followup
 | Les étiquettes nomment-elles les dessins ? | [P23](../voynich_phase23/RAPPORT.md) retrouve des débuts d’étiquettes particuliers. [P25](../voynich_phase25/RAPPORT.md) mesure un contraste de −0,019 avec p = 0,625. [P26](../voynich_phase26/RAPPORT.md) trouve au mieux 64 affectations admissibles pour un seuil de 100. | Échantillon insuffisant pour cette comparaison. Impossible d’en tirer une traduction ou d’exclure toute relation image-texte. |
 | Peut-on retrouver une clé ? | [S127](../research/2026-12-15-ordre-des-mots/RAPPORT.md) retrouve 235 correspondances sur 238 sur sept livres artificiellement encodés. Sur 23 autres pages du Voynich après ajustement sur 20, l’ordre est prédit à 52,35 % pour 55 % requis. | Les trois critères manquent sur le manuscrit. Ce test particulier ne tranche pas la langue. [P51 et sa prolongation](../voynich_phase51_longbudget/fin_deux_essais/RAPPORT.md) n’ont mené que deux essais sur cinq au point prévu. |
 | Le scribe adapte-t-il ses signes ? | En [S146](../research/2026-12-15-blanc-au-dessus/RAPPORT.md), pour 949 sites sur 184 lignes, l’association entre hauteur et espace libre est positive sur 20 pages sur 21. f104r est l’exception. Pour le choix du signe, le bilan est de 14 sur 21. | Six supports dans ce décompte. Contrôler l’emplacement, la main et l’espace disponible avant d’attribuer une différence à la langue. [Recompter S127 et S146](../tools/recount_127_146.py). |
+| Les feuillets ont-ils changé d’ordre ? | [S90, S149 à S151](ORDRE_DES_PAGES.md) distinguent les deux moitiés d’une feuille des passages entre feuilles. Le raccord plausible 78v–81r est commun aux 120 ordres successifs du cahier 13 à orientation fixée. | Ce raccord ne permet pas de choisir l’ordre. Le repérage automatique des transferts de pigment a échoué aux trois contrôles supplémentaires. |
 | La régularité suffit-elle à expliquer le texte ? | [S159](../research/2026-12-15-le-debut-du-cercle/RAPPORT.md) préfère l’ordre transcrit à l’inverse dans 31 anneaux sur 41, sur quatre supports. Sur chacun, un autre ordre donne le même score. Le test réussit aussi sur des suites construites sans message. | Un mécanisme imitatif peut satisfaire ce critère. On ignore si le manuscrit véhicule un message, et l’intention de ses auteurs reste hors de portée de ce test. |
 | Une reprise d’encre révèle-t-elle une pause ou une copie ? | [S161](../research/2026-12-16-retour-a-lencrier/RAPPORT.md) localise 5 835 des 7 701 sauts artificiels forts à la pointe métallique, soit 75,8 % pour 80 % exigés. Les neuf reprises au pinceau proviennent d’un seul artiste. | Arrêt avant mesure sur le Voynich. Dans la [simulation](../research/2026-12-16-physique-de-la-plume/suite/README.md), la vitesse et la redistribution d’encre suffisent à rendre des histoires différentes compatibles avec le profil observé. |
+
+## Retrouver le matériel d’un résultat
+
+`python3 -B tools/guide.py sources S7` montre les commandes non résolues et leurs lignes. `--json` fournit les [documents](../sources/documents.csv), les [liens des rapports](../sources/links.csv), les [sources dans les tables et fichiers JSON](../sources/references.csv), les [appels de scripts](../sources/commands.csv) et les [pièces inventoriées](../sources/recovery.csv). Remplacer `S7` par une autre étude ou une phase. Une liste vide peut traduire une lacune de l’inventaire. Toujours relire le rapport.
 
 ## Exemple vérifiable en une minute
 

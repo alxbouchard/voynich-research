@@ -31,3 +31,11 @@
 /voynich_phase28/sources/** -text -whitespace
 /voynich_resources/materials/source_index.json -text
 /sources/** text eol=lf
+
+# Exact source and control bytes checked by the handoff tools.
+/research/2026-10-30-methods/audit_ou_m8.py -text
+/research/2026-10-30-methods/github-search.json -text
+/research/2026-11-17-language-controls/sources/northeuralex/** -text -whitespace
+/voynich_phase28/data/source_texts/** -text
+/voynich_phase30/critical_edition/** -text
+/voynich_phase30/NOTICE.md -text
