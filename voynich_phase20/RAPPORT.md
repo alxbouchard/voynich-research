@@ -8,7 +8,7 @@ texte clair ni ses espaces. Elles sont ensuite appliquées sans changement
 correctes et un F1 des limites de mots d'au moins 0,90 pour **chacun** des
 douze passages réservés. Le seuil global est fermé.
 
-[Comparaison sur les passages réservés](https://github.com/alxbouchard/voynich-research/blob/7542c393ad441383c0d9957a1eee999682ba1f03/voynich_phase20/results/calibration/unknown_key_controls.png)
+![Comparaison sur les passages réservés](results/calibration/unknown_key_controls.png)
 
 ## Dispositif et portée
 

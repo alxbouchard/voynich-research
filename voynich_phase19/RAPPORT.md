@@ -9,7 +9,7 @@ L’échantillon publié Timm–Schinner **le satisfait également**.
 Tous les tirages et échecs figurent ci-dessous ; aucune graine n’a été choisie
 après consultation d’un score.
 
-[Signal observé et témoins](https://github.com/alxbouchard/voynich-research/blob/7542c393ad441383c0d9957a1eee999682ba1f03/voynich_phase19/results/message_free_comparison.png)
+![Signal observé et témoins](results/message_free_comparison.png)
 
 ## Question héritée de la phase 18
 

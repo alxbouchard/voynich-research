@@ -38,10 +38,10 @@ bijective, pas un modèle général d'écriture inconnue ou syllabique.
 
 Neuf fichiers sources sont conservés sans modification dans `vendor/`.
 Leurs empreintes et leur révision figurent dans
-[vendor_sources.json](https://github.com/alxbouchard/voynich-research/blob/7542c393ad441383c0d9957a1eee999682ba1f03/voynich_phase20/data/vendor_sources.json). Les modèles anglais
+[vendor_sources.json](data/vendor_sources.json). Les modèles anglais
 publiés, dérivés du New York Times selon le README des auteurs, sont
 acquis localement et vérifiés par empreinte. Ils ne sont pas redistribués.
-Les versions sont décrites dans [authors_model_sources.json](https://github.com/alxbouchard/voynich-research/blob/7542c393ad441383c0d9957a1eee999682ba1f03/voynich_phase20/data/authors_model_sources.json).
+Les versions sont décrites dans [authors_model_sources.json](data/authors_model_sources.json).
 
 Le programme MCTS des auteurs a exécuté 100 itérations sur leur propre
 exemple de README, avec `PERL_HASH_SEED=0` et `PERL_PERTURB_KEYS=0`.
@@ -57,7 +57,7 @@ Ce sont des tests d'installation sur un exemple public connu de l'analyste,
 **pas une calibration sur des textes réservés ni une réplication complète
 des expériences de l'article**. Le résultat sans espaces ne prouve pas
 que davantage d'itérations donneraient exactement la même sortie.
-Voir [les résultats bruts](https://github.com/alxbouchard/voynich-research/blob/7542c393ad441383c0d9957a1eee999682ba1f03/voynich_phase20/results/authors_smoke_summary.json).
+Voir [les résultats bruts](results/authors_smoke_summary.json).
 
 ## Défaut observé sur cet exemple
 
@@ -145,7 +145,7 @@ exact documenté ici.
 
 Le logiciel amont est sous **CC BY-SA 4.0**, avec attribution à Hauer,
 Hayward et Kondrak et citation de leur article ci-dessus. La
-[licence originale](https://github.com/alxbouchard/voynich-research/blob/7542c393ad441383c0d9957a1eee999682ba1f03/voynich_phase20/vendor/hhk-decipherment/LICENCE) est conservée.
+[licence originale](vendor/hhk-decipherment/LICENCE) est conservée.
 Les adaptations de calcul et les scripts de ce dossier `src/` sont aussi
 diffusés sous CC BY-SA 4.0 ; ils ont été ajoutés par ce projet. Les modules
 dans `vendor/` restent inchangés. Les droits sur les modèles et corpus

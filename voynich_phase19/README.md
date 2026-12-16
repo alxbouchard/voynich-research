@@ -31,7 +31,7 @@ python3 voynich_phase19/src/verify.py
 Pour reconstruire le rapport et la figure, ajouter Matplotlib :
 
 ```sh
-MPLCONFIGDIR=chemin-local/voynich-matplotlib XDG_CACHE_HOME=chemin-local/voynich-cache python3 voynich_phase19/src/report.py
+MPLCONFIGDIR=/tmp/voynich-matplotlib XDG_CACHE_HOME=/tmp/voynich-cache python3 voynich_phase19/src/report.py
 ```
 
 Les résultats présents sont relus uniquement si leurs empreintes correspondent

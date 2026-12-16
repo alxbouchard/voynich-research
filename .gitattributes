@@ -20,3 +20,10 @@
 /research/2026-12-14-degres-et-astres/resultats/01-tables/blocks.csv -text
 /research/2026-12-15-formes-et-legendes/resultats/** -text
 /research/2026-12-15-deux-couronnes/resultats/** -text
+
+# Preserve archived bytes for the phase 18 to 22 manifests.
+/voynich_phase1[89]/** -text
+/voynich_phase2[012]/** -text
+# Vendored upstream files and the frozen solver prefix retain original whitespace.
+/voynich_phase20/vendor/hhk-decipherment/** -whitespace
+/voynich_phase22/src/phase21_model.hpp -whitespace

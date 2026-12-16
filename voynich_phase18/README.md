@@ -42,7 +42,7 @@ figures ; les fichiers régénérables de `tmp/` en sont exclus.
 Pour reconstruire le rapport et la figure, installer aussi Matplotlib :
 
 ```sh
-MPLCONFIGDIR=chemin-local/voynich-matplotlib python3 voynich_phase18/src/report.py
+MPLCONFIGDIR=/tmp/voynich-matplotlib python3 voynich_phase18/src/report.py
 ```
 
 ## Mesures et limites

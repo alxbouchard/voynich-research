@@ -7,7 +7,7 @@ ajouter de coupure erronée » n'est pas atteint sur cette série.
 6/12 contrôles passent les deux seuils de lettres et d'espaces,
 contre 6/12 avant correction. Aucun essai sur le Voynich.**
 
-[Fusions et fausses coupures](https://github.com/alxbouchard/voynich-research/blob/7542c393ad441383c0d9957a1eee999682ba1f03/voynich_phase22/results/conservative_boundaries.png)
+![Fusions et fausses coupures](results/conservative_boundaries.png)
 
 ## Ce qui a été modifié
 

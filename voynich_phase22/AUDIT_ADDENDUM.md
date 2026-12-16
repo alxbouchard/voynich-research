@@ -4,7 +4,7 @@ Après le calcul des douze nouveaux contrôles, le premier lancement de
 `src/verify.py` a échoué avant de vérifier une sortie. La dépendance partagée
 `phase22lib` place le dossier de phase 21 en tête des chemins Python ;
 `import study` dans le vérificateur figé chargeait donc le programme de phase 21.
-Il cherchait alors le fichier inexistant `voynich_phase22chemin-local/closed_solver`.
+Il cherchait alors le fichier inexistant `voynich_phase22/tmp/closed_solver`.
 
 La correction est limitée au nouveau lanceur `src/run_verification.py` :
 il charge explicitement `voynich_phase22/src/study.py` avant d'exécuter le

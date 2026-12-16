@@ -48,7 +48,7 @@ python3 voynich_phase22/src/study.py fit
 python3 voynich_phase22/src/study.py evaluate
 python3 voynich_phase22/src/run_verification.py
 python3 voynich_phase22/src/diagnose.py
-MPLCONFIGDIR=chemin-local/voynich-matplotlib python3 voynich_phase22/src/report.py
+MPLCONFIGDIR=/tmp/voynich-matplotlib python3 voynich_phase22/src/report.py
 ```
 
 `prepare` refuse d'écraser une série de contrôles existante. Pour reproduire les

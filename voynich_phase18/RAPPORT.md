@@ -6,7 +6,7 @@ Les seize contrôles synthétiques passent les seuils fixés. Les deux modèles
 ont ensuite été appliqués aux transcriptions, avec des pages réservées et
 des mélanges de lettres respectant leur rôle dans le mot. Le critère exploratoire de poursuite est atteint pour : **finale / modèle latin**. Il autorise à concevoir une nouvelle étude, pas à identifier une langue ou à annoncer un déchiffrement.
 
-[Comparaison des gains](https://github.com/alxbouchard/voynich-research/blob/7542c393ad441383c0d9957a1eee999682ba1f03/voynich_phase18/results/position_comparison.png)
+![Comparaison des gains](results/position_comparison.png)
 
 ## Question et protocole
 
@@ -62,7 +62,7 @@ La liste lexicographique des feuillets physiques est réservée aux indices
 est plafonné à 24 000 lettres en lignes complètes. Cette partition reproduit
 la phase 10 : elle n’est pas nouvelle pour l’analyste et ne réserve pas des
 cahiers entiers. Elle ne garantit pas une représentation équilibrée des mains
-et sections. Voir [les feuillets exacts](https://github.com/alxbouchard/voynich-research/blob/7542c393ad441383c0d9957a1eee999682ba1f03/voynich_phase18/data/split.json).
+et sections. Voir [les feuillets exacts](data/split.json).
 
 Le gain est la diminution du score négatif de langue, en bits par fenêtre
 de quatre caractères, espaces inclus, face à une seule table. Un gain positif

@@ -6,7 +6,7 @@ Elle satisfait les deux seuils dans 5/12 cas, contre
 Le seuil global exigeant douze réussites n'est pas atteint : aucun essai
 sur le Voynich n'a été exécuté.**
 
-[Comparaison réservée](https://github.com/alxbouchard/voynich-research/blob/7542c393ad441383c0d9957a1eee999682ba1f03/voynich_phase21/results/open_vocabulary_comparison.png)
+![Comparaison réservée](results/open_vocabulary_comparison.png)
 
 ## Séparation du développement et du test
 
