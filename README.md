@@ -2,9 +2,9 @@
 
 **Aucun déchiffrement validé.** Pour reprendre le travail, commencer par [les conclusions, limites et trois priorités](docs/REPRISE.md). [Instructions pour agents IA](AGENTS.md) · [Contribuer](CONTRIBUTING.md) · [Sources et fichiers à récupérer](sources/README.md) · [Index du Drive](https://docs.google.com/spreadsheets/d/1WkTmqKtmMefAdOCzk-jrXB_nlGRB61rrqXzjY0KlGt4/edit) · [217 travaux filtrables](https://docs.google.com/spreadsheets/d/1WkTmqKtmMefAdOCzk-jrXB_nlGRB61rrqXzjY0KlGt4/edit#gid=164180734)
 
-**Tout lire sans cloner le dépôt** · [Dossier de lecture de 1,56 Mo](https://raw.githubusercontent.com/alxbouchard/voynich-research/main/sources/Voynich_reprise_217_76b96cd.zip) · [Copie Drive](https://drive.google.com/file/d/1eBTsj3h_FbT_bkw25G4fz72NrpY6xYjO/view) · [Empreinte et version](sources/reading_kit.json). Extraire puis ouvrir `START_HERE.md`. Les 215 rapports couvrent 217 entrées. Les images et le code restent accessibles par les liens vers GitHub.
+**Lire sans cloner le dépôt** · [Dossier de lecture de 1,56 Mo](https://raw.githubusercontent.com/alxbouchard/voynich-research/main/sources/Voynich_reprise_217_76b96cd.zip) · [Copie Drive](https://drive.google.com/file/d/1eBTsj3h_FbT_bkw25G4fz72NrpY6xYjO/view) · [Empreinte et version](sources/reading_kit.json). Extraire puis ouvrir `START_HERE.md`. Les 215 rapports couvrent 217 entrées jusqu’à S161. Lire aussi [S162 sur la lecture retournée](research/2026-12-16-hebreu-retourne/RAPPORT.md). Les images et le code restent accessibles par les liens vers GitHub.
 
-**For researchers and AI agents.** [Start here](AGENTS.md) · [All reports in a small ZIP](sources/Voynich_reprise_217_76b96cd.zip) · [Research index as JSON](sources/research.json) · [Download plan as JSON](sources/acquisition.json) · [Image and transcription lookup](sources/README.md) · [Submit a correction or test](CONTRIBUTING.md). The project has no verified translation. These commands work offline with Python 3.9+ from the repository root.
+**For researchers and AI agents.** [Start here](AGENTS.md) · [Reading kit through S161](sources/Voynich_reprise_217_76b96cd.zip) · [Research index as JSON](sources/research.json) · [Download plan as JSON](sources/acquisition.json) · [Image and transcription lookup](sources/README.md) · [Submit a correction or test](CONTRIBUTING.md). The project has no verified translation. These commands work offline with Python 3.9+ from the repository root.
 
 ```sh
 python3 -B tools/check_handoff.py
@@ -21,7 +21,9 @@ python3 -B tools/recover.py --available --ivtff --json
 
 ## Derniers résultats
 
-**Mise à jour du 16 décembre 2026.** 51 phases et 161 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
+**Mise à jour du 16 décembre 2026.** 51 phases et 162 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
+
+**Lecture hébraïque à 180°.** Une lecture proposée du [feuillet 88 recto](research/2026-12-16-hebreu-retourne/RAPPORT.md) impose une lettre finale présente dans 0,54 % des mots hébreux témoins. Le signe correspondant termine 45,06 % des groupes du Voynich comparés. La règle échoue. La langue reste inconnue. [Méthode et vérification](research/2026-12-16-hebreu-retourne/METHODS.md).
 
 **Aucun passage déchiffré.** Peut-on repérer le moment où la plume retourne à l’encrier ? Sur un profil moderne, la méthode retrouve 75,8 % des sauts artificiels forts. Le seuil de 80 % impose l’arrêt avant l’essai réel. Au pinceau, on retrouve les contrastes voulus par un calligraphe. Aucune recharge attribuée au Voynich. [Étude 161](research/2026-12-16-retour-a-lencrier/RAPPORT.md) · [Graphique en anglais](research/2026-12-16-retour-a-lencrier/resultats/control.png) · [Methods and checks](research/2026-12-16-retour-a-lencrier/METHODS.md)
 
@@ -138,7 +140,7 @@ Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, 
 - [Journal et corrections](docs/JOURNAL.md) : évolution des hypothèses et traçabilité de cette migration.
 - [Veille de décembre 2026](docs/VEILLE_2026-12.md) : travaux récents des autres équipes, non reproduits ici.
 - [Pistes ouvertes](docs/PISTES.md) : tests possibles et critères de réussite.
-- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 161 études qui prolongent les phases numérotées.
+- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 162 études qui prolongent les phases numérotées.
 
 ## Ce que nous avons établi
 

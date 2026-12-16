@@ -10,6 +10,8 @@
 
 [ZIP sur GitHub](https://raw.githubusercontent.com/alxbouchard/voynich-research/main/sources/Voynich_reprise_217_76b96cd.zip) · [ZIP sur Drive](https://drive.google.com/file/d/1eBTsj3h_FbT_bkw25G4fz72NrpY6xYjO/view) · [Reçu JSON](reading_kit.json) · [Version source 76b96cd](https://github.com/alxbouchard/voynich-research/tree/76b96cde3c684b841defc11c6315287ea1a32547)
 
+Le dossier figé s’arrête à S161. [Sources de S162](../research/2026-12-16-hebreu-retourne/SOURCES.md) · [Reproduction](../research/2026-12-16-hebreu-retourne/METHODS.md).
+
 L’archive de 1 558 060 octets contient **215 rapports distincts pour 217 entrées**, 17 guides, 17 registres, quatre tables de S150, un index, un manifeste et des sommes de contrôle. Elle est séparée des cinq compléments d’images et de données. Elle peut être lue avec un simple éditeur de texte. Son SHA-256 est `aaf93e4314576a5cea1255ac406d6d44ffcff9116a65a52705683a6678595c43`.
 
 1. Extraire le dossier et ouvrir `START_HERE.md`. Choisir un numéro ou rechercher une expression dans `sources/research.json`. Les entrées S158 à S160 renvoient au même rapport.
@@ -41,11 +43,11 @@ Les deux dernières commandes consultent les références et préparent la liste
 
 | Registre | Ce qu’il contient | Clés et précautions |
 |---|---|---|
-| [research.json](research.json) | 51 phases, 161 études, 5 notes complémentaires | `id`, `report`, `report_sha256`. Les numéros P et S sont distincts. |
+| [research.json](research.json) | 51 phases, 162 études, 5 notes complémentaires | `id`, `report`, `report_sha256`. Les numéros P et S sont distincts. |
 | [documents.csv](documents.csv) | Protocoles, sources, notices, manifestes et méthodes repérés par leur nom | `ids` séparés par des espaces, `path`, `bytes`, `sha256`. Une ligne peut relever de plusieurs études. |
-| [links.csv](links.csv) | 4 429 occurrences de liens Markdown correspondant à 2 650 URL distinctes | `cited_in` et `line` indiquent le contexte. Les URL citées ne sont pas toutes vérifiées. Les liens privés, Drive et certains paramètres sont exclus. |
-| [references.csv](references.csv) | 21 827 couples fichier–URL dans 358 fichiers JSON, CSV et TSV, soit 13 524 URL distinctes | `first` est un pointeur JSON RFC 6901 ou `RnCm`, en comptant lignes logiques et colonnes à partir de 1, en-têtes compris. `occurrences` donne le nombre de fois que la valeur est citée dans ce fichier. |
-| [commands.csv](commands.csv) | 1 147 appels explicites de scripts Python dans les notes étudiées | `cited_in`, `line`, `program`, `lookup` et `resolved_path`. Le repérage ne lance aucun programme. |
+| [links.csv](links.csv) | 4 453 occurrences de liens Markdown correspondant à 2 663 URL distinctes | `cited_in` et `line` indiquent le contexte. Les URL citées ne sont pas toutes vérifiées. Les liens privés, Drive et certains paramètres sont exclus. |
+| [references.csv](references.csv) | 21 911 couples fichier–URL dans 362 fichiers JSON, CSV et TSV, soit 13 578 URL distinctes | `first` est un pointeur JSON RFC 6901 ou `RnCm`, en comptant lignes logiques et colonnes à partir de 1, en-têtes compris. `occurrences` donne le nombre de fois que la valeur est citée dans ce fichier. |
+| [commands.csv](commands.csv) | 1 165 appels explicites de scripts Python dans les notes étudiées | `cited_in`, `line`, `program`, `lookup` et `resolved_path`. Le repérage ne lance aucun programme. |
 | [ivtff.csv](ivtff.csv) | 8 versions de transcriptions comparées aux empreintes du [registre antérieur](../research/2026-11-18-consignes-de-couleur/inventaire/REGISTRE.json) | `header` contient l’alphabet. `local` indique ZL et IT incluses. Plusieurs fichiers sont apparentés. |
 | [yale.csv](yale.csv) | 213 vues JPEG, couvertures comprises | `oid`, `canvas`, `candidate_folios`, `jpeg` et `member`. Les empreintes concernent les JPEG d’archive. Les liens `tiff_url` ne certifient aucun téléchargement. |
 | [lazarus.csv](lazarus.csv) | 479 objets du fonds multispectral, 478 contenus distincts | Utiliser `original` pour identifier un objet. `mirror`, `archive` et `member` repèrent les copies. Les deux fichiers `f71r_PSC.jpg` ont des identifiants différents et le même contenu. |
@@ -59,7 +61,7 @@ Les deux dernières commandes consultent les références et préparent la liste
 
 Les deux registres de liens réunissent **15 245 URL distinctes**. Une citation atteste la présence d’une référence, sans garantir sa disponibilité aujourd’hui. Les fichiers structurés sont parcourus par valeurs complètes. Des URL incluses dans des phrases ou du code peuvent donc manquer. La table de reproduction est reliée à chaque phase concernée.
 
-Le relevé des commandes recherche les appels littéraux de type `python3 -B script.py` dans les fichiers Markdown des dossiers indexés, hors sources tierces. Pour 1 054 appels, le chemin est présent (`in_tree`). Trois autres demandent de contrôler le répertoire de lancement (`nearby_check_cwd`). Cinq proviennent du [programme externe de S132](../research/2026-12-15-racines-et-table/METHODS.md#L23-L31). Les 85 appels `unresolved` concernent 66 couples identifiant–nom de programme, répartis sur 24 entrées. Par exemple, `python3 -B tools/guide.py sources S7` indique les deux programmes cités dans cette étude. Un chemin non résolu ne suffit pas à prouver la disparition du script. Les appels dynamiques et les modules importés ne sont pas couverts.
+Le relevé des commandes recherche les appels littéraux de type `python3 -B script.py` dans les fichiers Markdown des dossiers indexés, hors sources tierces. Pour 1 072 appels, le chemin est présent (`in_tree`). Trois autres demandent de contrôler le répertoire de lancement (`nearby_check_cwd`). Cinq proviennent du [programme externe de S132](../research/2026-12-15-racines-et-table/METHODS.md#L23-L31). Les 85 appels `unresolved` concernent 66 couples identifiant–nom de programme, répartis sur 24 entrées. Par exemple, `python3 -B tools/guide.py sources S7` indique les deux programmes cités dans cette étude. Un chemin non résolu ne suffit pas à prouver la disparition du script. Les appels dynamiques et les modules importés ne sont pas couverts.
 
 ## Obtenir une image et sa transcription
 
