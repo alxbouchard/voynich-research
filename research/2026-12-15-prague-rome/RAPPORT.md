@@ -1,5 +1,7 @@
 # Les lignes que Baresch dit avoir jointes
 
+> **Mise à jour du 17 décembre 2026.** [Les deux faces manquantes sont visibles sur GATE](2026-12-17-gate/README.md). Aucun échantillon distinct identifié sur le 354r ni sur le 127v. Les mentions « à vérifier » ci-dessous décrivent l’état du 15 décembre.
+
 **Enquête de Prague à Rome · 15 décembre 2026 · Bilan documentaire**
 
 **Le meilleur indice se trouve au bas d’une lettre du 27 avril 1639.** Georg Baresch prévient Athanasius Kircher qu’il joint quelques lignes de l’écriture inconnue pour lui rappeler un envoi antérieur. On peut lire l’annonce sur le [verso signé, APUG 557, f. 353v](https://web.archive.org/web/20180913014804id_/https://archimede.imss.fi.it/kircher/557/large/353v.jpg). **L’échantillon lui-même reste introuvable dans les sources consultées.** Je donne désormais priorité à ce témoignage sur le billet de septembre 1640, dont le contenu demeure incertain.

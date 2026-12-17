@@ -1,5 +1,7 @@
 # Prague correspondence and displaced enclosures
 
+> **17 December 2026 update.** [Direct inspection of 354r and 127v on GATE](2026-12-17-gate/METHODS.md) supersedes the two missing-view statements below. The retrieval log records the earlier queries. The announced sample remains unlocated.
+
 **Documentary audit, 15 December 2026.** [French report](RAPPORT.md) · [Images](images.csv) · [Letters](lettres.csv) · [Decision rules for further experiments](../2026-12-15-deux-couronnes/DECISIONS.md)
 
 The initial question concerned the enclosure reported on 12 September 1640. The work turned up a stronger lead in a letter already known to scholars. In April 1639 Jiří Bareš explicitly reported attaching several lines of the unknown writing. The location of that sample is unresolved. No ciphers were fitted, no image retrieval model was run and no one was contacted.
