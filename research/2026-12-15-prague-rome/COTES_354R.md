@@ -1,5 +1,7 @@
 # Le recto 354 reste à voir
 
+> **17 décembre 2026 · Recto vérifié.** Les [images de la Grégorienne](2026-12-17-gate/README.md) répondent à la question du titre. Il reste à établir le lien matériel des feuillets et à chercher un renvoi à une annexe. Cette fiche conserve la décision du 16 décembre.
+
 **Complément au [dossier Prague–Rome](RAPPORT.md) du 15 décembre. Vérifications du 16 décembre 2026.** On peut désormais désigner une bobine et une position dans l’inventaire de Saint Louis. L’inventaire ne dit pas si le recto recherché a été photographié. La demande prioritaire reste une description de l’original à Rome. Aucun échantillon de l’écriture n’a été récupéré.
 
 ## Ce qu’il faut distinguer

@@ -1,5 +1,7 @@
 # Que pensait Baresch du secret ?
 
+> **17 décembre 2026.** Une [variante de la transcription GATE](2026-12-17-gate/README.md#deux-précautions-de-lecture) touche le verbe du passage sur le secret. La lecture de travail ci-dessous reste provisoire. L’annonce de l’envoi se trouve plus bas.
+
 **Rectification du dossier sur le livre et l’interprète · 15 décembre 2026**
 
 Dans la première version du [dossier](https://github.com/alxbouchard/voynich-research/blob/c5ee2e3a6288dfffb708ed46ae96531ffb53f694/research/2026-12-15-deux-couronnes/LIVRE_ET_INTERPRETE.md), j’ai repris la traduction de Philip Neal et attribué à Baresch l’idée que l’auteur voulait tenir les gens sans instruction à l’écart. Cette attribution est trop assurée.

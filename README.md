@@ -29,7 +29,9 @@ python3 -B tools/recover.py --available --ivtff --json
 
 **Simulation initiale de la plume.** Deux plumes peuvent déposer autant d’encre à chaque endroit même si une seule a été rechargée. Dans deux exemples, un troisième trait à vitesse imposée révèle la différence. Aucun nouveau relevé sur le manuscrit. [Calculs et limites](research/2026-12-16-physique-de-la-plume/README.md) · [Film en anglais, 30 s](research/2026-12-16-physique-de-la-plume/Ink-and-the-Quill-30s.mp4)
 
-**Deux vérifications à préparer.** [Fiche pour huit calligraphes et protocole à l’aveugle](research/2026-12-16-retour-a-lencrier/pilot/README.md) · [Seuils et arrêt](research/2026-12-16-retour-a-lencrier/pilot/DECISIONS.md) · [APUG 557, bobine 3550, position 07](research/2026-12-15-prague-rome/COTES_354R.md). Le recto 354 reste à vérifier. Aucune nouvelle donnée de scripteur dans ce dossier.
+**Protocole de plume archivé.** [Fiche pour huit calligraphes et protocole à l’aveugle](research/2026-12-16-retour-a-lencrier/pilot/README.md) · [Seuils et arrêt](research/2026-12-16-retour-a-lencrier/pilot/DECISIONS.md). Aucune nouvelle donnée de scripteur dans ce dossier.
+
+**Prague–Rome · 17 décembre 2026.** Le [354r de Baresch et le 127v de Marci](research/2026-12-15-prague-rome/2026-12-17-gate/README.md) ont été examinés sur les fac-similés de la Grégorienne. Les traces pâles suivent l’écriture de l’autre face. Les lignes annoncées en 1639 restent non localisées. [Contrôle par transparence](research/2026-12-15-prague-rome/2026-12-17-gate/METHODS.md) · [Repère de microfilm du 16 décembre](research/2026-12-15-prague-rome/COTES_354R.md)
 
 Sur 31 des 41 anneaux, les raccords appris dans les paragraphes favorisent l’ordre transcrit face à l’ordre inverse dans les trois préparations. Le même test réussit aussi sur des suites fabriquées sans message. [Études 158 à 160](research/2026-12-15-le-debut-du-cercle/RAPPORT.md) · [Les 41 détails de Yale](research/2026-12-15-le-debut-du-cercle/PHOTOS.md) · [Methods and checks](research/2026-12-15-le-debut-du-cercle/METHODS.md) · [English film source](research/2026-12-15-le-debut-du-cercle/film/README.md)
 
