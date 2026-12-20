@@ -37,7 +37,7 @@ Pass 2 left four statements standing that this folder's run does not support.
 | Statement left by pass 2 | What the run under protocol found |
 |---|---|
 | Only the near corner carries information | The far corner is small but above every one of thirty seam-only texts. First-with-first is further above. "Mostly the seam." |
-| No natural language shows this pattern | Latin verse in this repository shows a near corner as large, a weak far corner, and the same loss at line breaks. The pattern separates the manuscript from the prose tested, not clearly from verse. The earlier language panel was nearly all prose (scripture translations, encyclopaedia articles, technical texts), and nobody had checked whether its few verse texts kept their lines. |
+| No natural language shows this pattern | Too strong. Latin verse in this repository shows a near corner as large and the same loss at line breaks. Its far corner is about four times the manuscript's and passes the limit set in advance only between long words. The pattern separates the manuscript from the prose tested. Against this one poem, what is left is a quieter far corner. The earlier language panel was nearly all prose (scripture translations, encyclopaedia articles, technical texts), and nobody had checked whether its few verse texts kept their lines. |
 | 16 of 83 manuscript blocks exceed the strongest volunteer text | 5 of 83. Pass 2 had taken the volunteer values from pass 1's output file instead of recomputing them. |
 | Adjacency as read by the script | The script joined words across unreadable tokens and drawing gaps. Breaking adjacency there moves the main figures in the third decimal. |
 

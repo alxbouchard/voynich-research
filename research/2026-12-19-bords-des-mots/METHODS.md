@@ -84,7 +84,7 @@ A count of how many Currier B blocks exceed the 90th percentile and the maximum 
 
 - The protocol's section 3 misread the `+` locus code. This was caught and corrected in Addendum 1 before any measurement. Both versions of the line-break figure are in the results.
 - The protocol says "median" for the thirty planted values. With an even count the program reports the sixteenth lowest.
-- R4 for Latin verse: the prediction failed. The stricter condition that would have forced the verdict to say "does not separate from verse" was missed on all word pairs and met on long words. The report says so in its verdict anyway.
+- R4 for Latin verse: the prediction failed, since the far corner is well under a third of the near corner. The stricter condition that would have forced the verdict to say "does not separate from verse" was missed on all word pairs (0.035 for 0.026 allowed) and met on long words (0.017 for 0.024 allowed). The report states both and goes no further.
 
 ## What was not done
 
