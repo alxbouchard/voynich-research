@@ -54,10 +54,14 @@ def integrity():
 
 def simulations(ed):
     n = 0
-    for test in ("Y", "Q", "location", "three"):
+    for test in ("Y", "Q", "location", "three", "short"):
         if test == "three":
             name = "three/" + ed + "_controls.csv"
             expected = {k: d["fixed"] for k, d in obj("three/controls.json")[ed]["counts"].items()}
+            group, rep = "scenario", "repetition"
+        elif test == "short":
+            name = "short/" + ed + "_controls.csv"
+            expected = obj("short/controls.json")[ed]["counts"]
             group, rep = "scenario", "repetition"
         else:
             name = ed + "_" + test + "_controls.csv"
@@ -83,18 +87,24 @@ def simulations(ed):
 
 def variants(ed, test):
     """Enumerate selections of arm A from fixed targets, not targets from A/B."""
-    report = obj("observed/" + test + ".json")[ed]["primary"]
-    root = "observed/" + ed + "_" + test
-    arm_a, arm_b, target = ("D", "M", "y") if test == "Y" else ("L", "D", "qo")
+    if test == "short":
+        report = obj("short/observed.json")[ed]["primary"]
+        root = "short/" + ed
+        arm_a, arm_b, target = "D", "M", {"d", "y", "s"}
+    else:
+        report = obj("observed/" + test + ".json")[ed]["primary"]
+        root = "observed/" + ed + "_" + test
+        arm_a, arm_b, target = ("D", "M", {"y"}) if test == "Y" else ("L", "D", {"qo"})
     obs = defaultdict(lambda: defaultdict(list))
     unique = set()
     for r in rows(root + "_members.csv"):
         check(r["id"] not in unique and r["position"] in (arm_a, arm_b), r["id"])
         unique.add(r["id"])
-        obs[r["stratum"]][r["position"]].append(int(r["prefix"] == target))
+        obs[r["stratum"]][r["position"]].append(int(r["prefix"] in target))
     weights, high, low = [], [], []
     distribution = {0: F(1)}
     total_u = 0
+    qsum = defaultdict(F)
     for r in rows(root + "_cells.csv"):
         pair = obs.pop(r["stratum"])
         x, y = pair[arm_a], pair[arm_b]
@@ -102,6 +112,7 @@ def variants(ed, test):
         check((a, b, u, v) == tuple(int(r[k]) for k in
               ("first", "second", "target_first", "target_second")), r["stratum"])
         total_u += u
+        qsum[r["quire"]] += F(b*u-a*v, a+b)
         m, n = u + v, a + b
         weights.append(F(a*b, n))
         high.append(F(sum(i for i in x for _ in y), n))
@@ -118,6 +129,11 @@ def variants(ed, test):
         same(val/sum(weights), report[key], ed+test+key)
     check(float(f"{float(exact):.10g}") == report["p"], "Exact one-sided probability")
     check(len(unique) == report["restarts"] + report["comparison"], "Site total")
+    require_pos = sum(v > 0 for v in qsum.values())
+    require_neg = sum(v < 0 for v in qsum.values())
+    check((require_pos, require_neg) == (report["positive"], report["negative"]), "Signs")
+    if test == "short":
+        check((require_pos, require_neg, len(qsum)) == (5, 0, 9), "Sheet-stratified signs")
     print(f"{ed} {test}  n={len(unique)}  delta={report['diff']:.6f}  p={float(exact):.8g}")
     return len(unique)
 
@@ -196,14 +212,14 @@ def run():
     keys, n, nsites = {}, 0, 0
     for ed in ED:
         n += simulations(ed)
-        for test in "YQ":
+        for test in ("Y", "Q", "short"):
             nsites += variants(ed, test)
         keys[ed] = positions(ed)
         three(ed)
     shared = set(keys["IT"]) & set(keys["ZL"])
     for ed in ED:
         score_positions(ed, keys[ed], shared)
-    check(n == 46000 and nsites == 719 and len(shared) == 104, "Unexpected audit totals")
+    check(n == 60000 and nsites == 1091 and len(shared) == 104, "Unexpected audit totals")
     print(f"OK  {n} simulation rows  {nsites} matched entries (including overlaps)")
 
 

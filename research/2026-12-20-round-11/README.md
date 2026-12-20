@@ -1,8 +1,8 @@
 # Round 11 · Là où le texte reprend
 
-**20 décembre 2026 · Une préférence d’écriture liée à la place dans la ligne.** À fin de groupe identique, la forme en `y` gagne du terrain sur la forme en `o` juste après une interruption signalée par la transcription. La forme en `qo` est beaucoup plus fréquente au début d’une ligne qu’à la reprise. On peut donc prévoir une partie des choix graphiques. Le sens des groupes reste inconnu.
+**20 décembre 2026 · Une préférence d’écriture liée à la place dans la ligne.** À fin de groupe identique, la forme en `y` gagne du terrain sur la forme en `o` juste après une interruption signalée par la transcription. La forme en `qo` est beaucoup plus fréquente au début d’une ligne qu’à la reprise. Le même type de préférence apparaît aussi dans des groupes sans aucune des quatre lettres évitées en tête de reprise. On peut donc prévoir une partie des choix graphiques. Le sens des groupes reste inconnu.
 
-[English summary](SUMMARY_EN.md) · [Protocole fixé](PROTOCOL.md) · [Témoins](CALIBRATION.md) · [Méthode et reproduction](METHODS_EN.md) · [Fichiers et crédits](ORIGINS.md) · [Fiche 23](https://github.com/alxbouchard/voynich-research/issues/23)
+[Bilan en ASCII](CONSTAT.txt) · [English summary](SUMMARY_EN.md) · [Protocole fixé](PROTOCOL.md) · [Témoins](CALIBRATION.md) · [Méthode et reproduction](METHODS_EN.md) · [Fichiers et crédits](ORIGINS.md) · [Fiche 23](https://github.com/alxbouchard/voynich-research/issues/23)
 
 ## Deux paires à lire soi-même
 
@@ -49,6 +49,21 @@ Les pourcentages donnent plus de poids aux comparaisons bien fournies des deux c
 - **Stabilité.** Chacun des deux écarts garde son sens quand on retire un cahier entier ou une suite R. Sur les emplacements de graphie et d’adresse concordantes, il reste +21,8 points pour Y et −37,7 pour Q. Sur un seul panneau à la fois, Y tombe à +15,3 et +11,5 points, avec seulement 19 et 26 reprises. Voir [les vérifications de portée](results/scope/scope.json).
 - **Confiance.** Les deux éditions décrivent un seul livre et peuvent partager des choix de balisage. Les probabilités du tableau supposent qu’à marges fixées, on puisse échanger les graphies entre positions comparables. Des répétitions dans le même passage peuvent mettre cette hypothèse en défaut. Les seuils sont internes à cette étude.
 
+## L’habitude dépasse-t-elle les quatre lettres ?
+
+Si la seule opération à la reprise était de placer un caractère devant un `k`, `t`, `p` ou `f` initial en laissant les autres choix inchangés, que devrait-on observer dans des groupes **entièrement dépourvus de ces quatre lettres** ? Leur répartition devrait rester identique à contexte égal. Le [test complémentaire](SHORT.md) compare des suites en `ch` ou `sh` et les mêmes suites précédées d’un seul `d`, `y` ou `s`. Il impose cette fois le même bifeuillet et la même classe de finale à gauche.
+
+**Sur une seule ligne**, [f47v.11 en ZL](https://github.com/alxbouchard/voynich-research/blob/718162ac949b85c81b750e18c725ccce730adf2b/voynich_20261028/data/ZL3b-n.txt#L2048) et [en IT](https://github.com/alxbouchard/voynich-research/blob/718162ac949b85c81b750e18c725ccce730adf2b/voynich_20261028/data/IT2a-n.txt#L1257) donnent `chdy.chy.key.chyky<->dchy.daiin.chy`. La suite `chy` apparaît avant et après. La forme `dchy` suit immédiatement la coupure. La dernière occurrence `chy` illustre la ligne, mais son statut final l’exclut de la comparaison avec `dchy`.
+
+| Lecture | Forme plus longue après un point | À la reprise | Taux pondérés, point → reprise |
+|---|---:|---:|---:|
+| [ZL](results/short/ZL_members.csv) | 3 / 115 | 14 / 43 | 2,2 % → 34,5 % |
+| [IT](results/short/IT_members.csv) | 8 / 164 | 16 / 50 | 4,6 % → 34,0 % |
+
+La plus grande part de la différence vient de `d`. Sur neuf cahiers, [cinq montrent un écart positif et quatre une égalité](results/short/observed.json). À l’échelle d’un même panneau, l’écart reste de +33,2 et +28,5 points. Le groupe cible des tests Y et Q ne peut jamais entrer dans cette famille. Des lignes entières ont déjà servi au test d’emplacement. Il s’agit d’une vérification exploratoire, sans nouvelle réserve.
+
+**La seule protection contre ces quatre initiales explique mal l’ensemble.** L’emploi plus fréquent d’une forme longue peut aussi venir du choix de groupes différents, de leur longueur ou du découpage. [À f10r.8](https://github.com/alxbouchard/voynich-research/blob/718162ac949b85c81b750e18c725ccce730adf2b/voynich_20261028/data/IT2a-n.txt#L278), on trouve `otol.chol.cholor<->chol`. [À f49r.3](https://github.com/alxbouchard/voynich-research/blob/718162ac949b85c81b750e18c725ccce730adf2b/voynich_20261028/data/IT2a-n.txt#L1286), on lit `dsho<->dchor.dchor`. La forme courte comme la longue peuvent rester identiques. La comparaison ne démontre pas que le scribe a ajouté un caractère à une forme préexistante.
+
 ## Peut-on retrouver une interruption cachée ?
 
 Sur les lignes admissibles, une coupure a été transformée en point. On sait qu’il existe exactement une coupure et qu’elle se trouve parmi au moins deux candidats. Les quatre méthodes écartent déjà les initiales nues `k/t/p/f`. La base utilise la position, la longueur du groupe suivant et la finale du groupe précédent. La méthode « début » reproduit la tendance des débuts de ligne. « Mixte » combine les deux. La règle « reprise » multiplie le poids de base par 3 devant `y` ou `s` hors `sh`, par 0,35 devant `q` et par 1 ailleurs.
@@ -72,7 +87,7 @@ Les autres éditions ASCII ne tranchent pas. [GC](results/gc.json) et [FG](resul
 
 ## Accès et vérification
 
-Les 46 000 simulations comprennent [32 000 témoins principaux](CALIBRATION.md) et 14 000 pour le [diagnostic exploratoire](results/three/controls.json). Un deuxième lecteur ASCII a vérifié les 7 769 enregistrements P0 des deux éditions, les 719 entrées appariées en comptant les recoupements et les 3 892 positions candidates. Les 40 fichiers de résultats ont été reproduits à l’octet près. Il s’agit de contrôles internes.
+Les 60 000 simulations comprennent [32 000 témoins principaux](CALIBRATION.md), 14 000 pour le [diagnostic de mélange](results/three/controls.json) et [14 000 pour les formes sans les quatre lettres](SHORT_CONTROLS.md). Un deuxième lecteur ASCII a vérifié les 7 769 enregistrements P0 des deux éditions, les 1 091 entrées appariées en comptant les recoupements et les 3 892 positions candidates. Les 48 fichiers de résultats ont été reproduits à l’octet près. Il s’agit de contrôles internes.
 
 Depuis ce dossier, Python 3.10 ou plus récent, bibliothèque standard. La première commande vérifie le kit sans les fichiers sources. Les trois suivantes utilisent les deux fichiers du dépôt. Le [mode de reproduction complet](METHODS_EN.md) précise les trois autres entrées à fournir localement. Le lecteur HTML autonome reste sur la machine où il est produit.
 

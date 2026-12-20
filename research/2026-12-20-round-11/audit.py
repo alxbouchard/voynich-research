@@ -68,7 +68,7 @@ def read(data, ed):
     raw = (data/name).read_bytes()
     require(sha256(raw).hexdigest() == pin, "Wrong edition " + name)
     gaps, candidates, counted, lines = [], [], Counter(), []
-    cells = {t: defaultdict(lambda: defaultdict(list)) for t in ("Y", "Q", "3")}
+    cells = {t: defaultdict(lambda: defaultdict(list)) for t in ("Y", "Q", "3", "short")}
     positions = {}
     snapshots = {}
     for n, line in enumerate(raw.decode("ascii").splitlines(), 1):
@@ -115,6 +115,20 @@ def read(data, ed):
             if not (keep and ok and group in ("A", "B") and hand in set("12345")
                     and section in set("ABCHPSTZ")):
                 continue
+            if i > 0 and not any(g in w for g in "ktpf"):
+                # A literal prefix followed by ch/sh and at least one more letter.
+                # Bare sh... starts with s. It must keep both characters here.
+                if w.startswith(("ch", "sh")):
+                    start, rest = "", w
+                else:
+                    start, rest = w[0], w[1:]
+                if start in ("", "s", "d", "y") and len(rest)>2 and rest.startswith(("ch", "sh")):
+                    prev = "Y" if words[i-1].endswith("y") else "N"
+                    ident = f"{locus}.w{i+1}"
+                    key = (sheet, rest, group, hand, section, str(int(final)), prev)
+                    val = (ident, n, sheet, role, start, rest)
+                    cells["short"][key][role].append(val)
+                    positions["short", ident] = (len(words), key, sheet, role, start)
             prefix = "qo" if w[:2] == "qo" else w[0]
             tail = w[len(prefix):]
             if prefix not in ("qo", "o", "y") or len(tail)<2 or tail[0] not in "kt":
@@ -167,10 +181,16 @@ def run(data):
                 require(len(part) == inv.get(stem, 0) and
                         sum(x[6] == "?" for x in part) == inv[stem+"_unknown_initial"] and
                         sum(x[8] for x in part) == inv[stem+"_bare"], stem)
-        for test, roles in (("Y", "DM"), ("Q", "LD"), ("3", "DML")):
+        for test, roles in (("Y", "DM"), ("Q", "LD"), ("3", "DML"), ("short", "DM")):
             keys = sorted(k for k, v in cells[test].items() if set(v) == set(roles))
             members = []
-            if test == "3":
+            file = "short/"+ed if test == "short" else root+test
+            loc_lines = {r[0] for r in lines}
+            if test == "short":
+                table = csvdata(file+"_cells.csv")
+                equivalent([(i, k[0][0], *k) for i, k in enumerate(keys, 1)],
+                           [r.values() for r in table], test)
+            elif test == "3":
                 table = csvdata("three/"+ed+"_cells.csv")
                 require(len(table) == len(keys), "Triplet count")
             else:
@@ -188,9 +208,13 @@ def run(data):
                     else:
                         for v in selected:
                             index = test, v[0]
-                            members.append((i, *v, int(positions[index] == other.get(index))))
+                            member = (i, *v, int(positions[index] == other.get(index)))
+                            if test == "short":
+                                require(all((t, v[0]) not in positions for t in ("Y", "Q")), index)
+                                member += (int(v[0].rsplit(".", 1)[0] in loc_lines),)
+                            members.append(member)
             if test != "3":
-                equivalent(members, [r.values() for r in csvdata(root+test+"_members.csv")], test)
+                equivalent(members, [r.values() for r in csvdata(file+"_members.csv")], test)
                 totals["members"] += len(members)
             else:
                 totals["triplets"] += len(keys)

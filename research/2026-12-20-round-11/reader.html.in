@@ -53,6 +53,7 @@ input{width:18px;height:18px}
 #words{padding:19px 0 12px;min-height:91px;font:21px/2.8 var(--mono);overflow-wrap:anywhere;display:flex;align-items:baseline;flex-wrap:wrap;row-gap:6px}
 #words>span{white-space:nowrap;max-width:100%;display:inline-flex;align-items:center;line-height:1.5;word-break:normal}
 #words .end{white-space:normal;overflow-wrap:anywhere;min-width:0}
+p code{overflow-wrap:anywhere}
 #words button{background:var(--tint);border:1px dashed #55837b;min-width:43px;min-height:46px;margin:0 5px;font:700 19px var(--mono);padding:5px 6px}
 #words button:hover{background:#c9e3d7}
 #words button.chosen{outline:2px solid var(--red);outline-offset:2px}
@@ -147,7 +148,7 @@ main{padding:0 12px}.sample{grid-template-columns:5.3em 1fr}td{font-size:13px}th
 <button class="primary" id="reveal">Voir la réponse</button>
 </nav>
 </div>
-<div class="hotspots"><b>Accès direct</b><button class="link" data-loc="f11v.2">f11v.2</button><button class="link" data-loc="f29r.6">f29r.6</button><button class="link" data-loc="f9v.2">f9v.2</button><button class="link" data-loc="f41r.4">f41r.4</button></div>
+<div class="hotspots"><b>Accès direct</b><button class="link" data-loc="f11v.2">f11v.2</button><button class="link" data-loc="f29r.6">f29r.6</button><button class="link" data-loc="f9v.2">f9v.2</button><button class="link" data-loc="f41r.4">f41r.4</button><button class="link" data-loc="f47v.11">f47v.11</button><button class="link" data-loc="f49r.3">f49r.3</button></div>
 <noscript>Le jeu demande JavaScript. Le bilan reste lisible sans JavaScript.</noscript>
 </section>
 <section>
@@ -172,6 +173,12 @@ main{padding:0 12px}.sample{grid-template-columns:5.3em 1fr}td{font-size:13px}th
 </div>
 <p class="exception"><strong>Le contre-exemple de f48v.8</strong><br><code>chkey&lt;-&gt;okedy.chckhedy.ykedy</code><br>Ici, <code>o</code> suit la coupure et <code>y</code> suit un point. Remplacer automatiquement l’un par l’autre produirait des erreurs.</p>
 </section>
+<details open>
+<summary>Une autre famille donne-t-elle le même indice&nbsp;?</summary>
+<p>À f47v.11, les deux éditions lisent <code>chdy.chy.key.chyky&lt;-&gt;dchy.daiin.chy</code>. La suite <code>chy</code> apparaît avec un <code>d</code> juste après la coupure. À f49r.3, on trouve aussi <code>dsho&lt;-&gt;dchor.dchor</code>. La forme longue existe des deux côtés.</p>
+<p>Nous avons exclu des groupes étudiés toute présence de <code>k</code>, <code>t</code>, <code>p</code> ou <code>f</code>. À suite identique en <code>ch</code> ou <code>sh</code> sur le même bifeuillet, la part des formes précédées de <code>d</code>, <code>y</code> ou <code>s</code> passe de <strong>2,2 % à 34,5 % en ZL</strong> et de <strong>4,6 % à 34,0 % en IT</strong>. Taux pondérés sur 43 et 50 reprises appariées. Le changement dépasse donc les quatre initiales évitées. Ce contrôle exploratoire ne démontre aucune addition automatique.</p>
+<p>La méthode du jeu a été fixée avant ce contrôle. Elle n’accorde aucun bonus au <code>d</code> et se trompe sur f47v.11.</p>
+</details>
 <details open>
 <summary>Combien de fois la règle tombe-t-elle juste&nbsp;?</summary>
 <p>La règle de reprise choisit le bon espace sur <strong>134 des 270 lignes ZL</strong> et <strong>139 des 322 lignes IT</strong>. Le repère de base en trouve 107 et 112. La position exacte échappe le plus souvent aux deux méthodes.</p>

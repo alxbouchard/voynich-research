@@ -22,6 +22,12 @@ We asked about choices **among the remaining possibilities**. Compare the same w
 
 The rates are weighted. The first test also matches whether the previous group ends in `y`. It covers 48 and 62 matched restarts, the second 45 and 49. Each contrast keeps its direction when any one quire or ending is removed. The two questions use different subsets.
 
+## Beyond the four avoided letters
+
+The [exploratory test](SHORT.md) excludes **any** group containing `k`, `t`, `p` or `f`. It compares the same string beginning with `ch` or `sh` with and without a single preceding `d`, `y` or `s`, on the same folded sheet. At [f47v.11](https://github.com/alxbouchard/voynich-research/blob/718162ac949b85c81b750e18c725ccce730adf2b/voynich_20261028/data/IT2a-n.txt#L1257) both readings have `chdy.chy.key.chyky<->dchy.daiin.chy`. Weighted rates for the longer form rise from 2.2% to 34.5% in ZL and 4.6% to 34.0% in IT. The comparison includes 43 and 50 matched restarts. Five quires contribute positively, four are tied.
+
+A procedure that only shields the four avoided initials while leaving all other choices unchanged falls short here. Group selection, available length and spacing decisions could also yield this difference. This [follow-up](results/short/observed.json) uses other groups on many of the same lines already examined.
+
 ## What breaks
 
 In both readings, [two neighbouring lines](https://github.com/alxbouchard/voynich-research/blob/718162ac949b85c81b750e18c725ccce730adf2b/voynich_20261028/data/IT2a-n.txt#L846-L847) give `dy<->ykar` and `oldy<->okar`. Even with the same page, the same final two letters before the gap and the same `kar` after the initial, the initial varies. No automatic substitution follows.
@@ -30,4 +36,4 @@ When one known interruption is hidden, a fixed rule places it correctly on **134
 
 **Keep the positional preference. Leave the mechanism open.** The same distribution could arise from selecting whole groups, varying their initial forms or splitting the text differently. Nothing here establishes that `okol` and `ykol` have the same meaning or that either has been translated.
 
-[Full report in French](README.md) · [Protocol](PROTOCOL.md) · [Methods, all failures and replay](METHODS_EN.md) · [ASCII files and credits](ORIGINS.md)
+[ASCII note in French](CONSTAT.txt) · [Full report in French](README.md) · [Protocol](PROTOCOL.md) · [Methods, all failures and replay](METHODS_EN.md) · [ASCII files and credits](ORIGINS.md)

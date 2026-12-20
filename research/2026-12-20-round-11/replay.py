@@ -16,6 +16,7 @@ import followup
 import gc_audit
 import measure
 import other
+import short
 import three
 import verify
 
@@ -50,6 +51,9 @@ def replay(data, others=None):
         step("14,000 exploratory controls", three.run, data, base/"three")
         match("three/controls.json")
         step("mixture diagnostic", three.run, data, base/"three", True)
+        step("14,000 additional ASCII controls", short.run, data, base/"short")
+        match("short/controls.json")
+        step("groups excluding all four letters", short.run, data, base/"short", True)
         if others is not None:
             step("GC2a", gc_audit.run, data, others/"GC2a-n.txt", base)
             step("CD2a and FG2a", other.run, data, others, base)
