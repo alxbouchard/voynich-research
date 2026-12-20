@@ -2,6 +2,22 @@
 
 [Accueil](../README.md) · [Reprise scientifique](../docs/REPRISE.md) · [Agents](../AGENTS.md) · [Contribuer](../CONTRIBUTING.md) · [Bibliographie](../docs/SOURCES.md) · [Crédits](../NOTICE.md)
 
+<a id="round-8"></a>
+
+## Round 8 · 20 December 2026
+
+[Download only Round 8, 654 kB](https://raw.githubusercontent.com/alxbouchard/voynich-research/main/sources/Voynich-Round-8-2026-12-20.zip) · [French report](../research/2026-12-20-round-8/README.md) · [English summary](../research/2026-12-20-round-8/SUMMARY_EN.md) · [Technical method](../research/2026-12-20-round-8/METHODS_EN.md) · [Manifest](../research/2026-12-20-round-8/MANIFEST.sha256)
+
+SHA-256 of [the Round 8 ZIP](Voynich-Round-8-2026-12-20.zip), 654,260 bytes
+
+```text
+789c9352b1ed8f1c4e1bc4c9a54f5e0b433714abae0c74556bc9ee5336d2442a
+```
+
+After extraction, open `Voynich-Round-8/README.md`. Run `python3 -I -B replay.py` in that folder to verify the 43 listed files, the predictions, the numerical decision and the post-opening tables offline. The [full replay](../research/2026-12-20-round-8/METHODS_EN.md#replay-from-the-evidence) uses the two archived input files and the Python standard library. No credentials or model access are required.
+
+L’archive contient le bilan, les quatre procédés, les deux implémentations du calcul, les prédictions et le plan ouvert. Pour le rejeu complet hors du dépôt, placer les deux [fichiers de transcription cités dans la méthode](../research/2026-12-20-round-8/METHODS_EN.md#known-material-and-selection) dans un même dossier et ajouter `--full --data /chemin/vers/ce/dossier`. Les 800 livres sont désormais connus. Ils servent à vérifier le calcul.
+
 <a id="round-7"></a>
 
 ## Round 7 · 20 December 2026
@@ -57,11 +73,11 @@ Les deux dernières commandes consultent les références et préparent la liste
 
 | Registre | Ce qu’il contient | Clés et précautions |
 |---|---|---|
-| [research.json](research.json) | 51 phases, 161 études, 5 notes antérieures et le bilan transversal R7 | `id`, `report`, `report_sha256`. Les numéros P et S sont distincts. |
+| [research.json](research.json) | 51 phases, 161 études, 5 notes antérieures et les dossiers R7 et R8 | `id`, `report`, `report_sha256`. Les numéros P et S sont distincts. |
 | [documents.csv](documents.csv) | Protocoles, sources, notices, manifestes et méthodes repérés par leur nom | `ids` séparés par des espaces, `path`, `bytes`, `sha256`. Une ligne peut relever de plusieurs études. |
-| [links.csv](links.csv) | 4 464 occurrences de liens Markdown correspondant à 2 667 URL distinctes | `cited_in` et `line` indiquent le contexte. Les URL citées ne sont pas toutes vérifiées. Les liens privés, Drive et certains paramètres sont exclus. |
+| [links.csv](links.csv) | 4 497 occurrences de liens Markdown correspondant à 2 686 URL distinctes | `cited_in` et `line` indiquent le contexte. Les URL citées ne sont pas toutes vérifiées. Les liens privés, Drive et certains paramètres sont exclus. |
 | [references.csv](references.csv) | 22 697 couples fichier–URL dans 364 fichiers JSON, CSV et TSV, soit 13 823 URL distinctes | `first` est un pointeur JSON RFC 6901 ou `RnCm`, en comptant lignes logiques et colonnes à partir de 1, en-têtes compris. `occurrences` donne le nombre de fois que la valeur est citée dans ce fichier. |
-| [commands.csv](commands.csv) | 1 152 appels explicites de scripts Python dans les notes étudiées | `cited_in`, `line`, `program`, `lookup` et `resolved_path`. Le repérage ne lance aucun programme. |
+| [commands.csv](commands.csv) | 1 156 appels explicites de scripts Python dans les notes étudiées | `cited_in`, `line`, `program`, `lookup` et `resolved_path`. Le repérage ne lance aucun programme. |
 | [ivtff.csv](ivtff.csv) | 8 versions de transcriptions comparées aux empreintes du [registre antérieur](../research/2026-11-18-consignes-de-couleur/inventaire/REGISTRE.json) | `header` contient l’alphabet. `local` indique ZL et IT incluses. Plusieurs fichiers sont apparentés. |
 | [yale.csv](yale.csv) | 213 vues JPEG, couvertures comprises | `oid`, `canvas`, `candidate_folios`, `jpeg` et `member`. Les empreintes concernent les JPEG d’archive. Les liens `tiff_url` ne certifient aucun téléchargement. |
 | [lazarus.csv](lazarus.csv) | 479 objets du fonds multispectral, 478 contenus distincts | Utiliser `original` pour identifier un objet. `mirror`, `archive` et `member` repèrent les copies. Les deux fichiers `f71r_PSC.jpg` ont des identifiants différents et le même contenu. |

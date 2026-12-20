@@ -1,5 +1,15 @@
 # Voynich : carnet de recherche et expériences
 
+## Round 8 · 20 décembre 2026
+
+**Could we tell if a scribe copied four words and changed the first?** In a blind test, all 200 simulated books made this way scored above the 600 others. The fixed cutoff still flagged 15 and 14 books in two control groups, above the limit of 10 per group. We stopped before scoring the Voynich manuscript. The scribes’ method remains open.
+
+**[English summary](research/2026-12-20-round-8/SUMMARY_EN.md)** · [All 800 scores](research/2026-12-20-round-8/scores.png) · [Methods and evidence](research/2026-12-20-round-8/METHODS_EN.md) · [Download Round 8 only, 654 kB](https://raw.githubusercontent.com/alxbouchard/voynich-research/main/sources/Voynich-Round-8-2026-12-20.zip)
+
+**[La trace du premier mot](research/2026-12-20-round-8/README.md)** · [Rapport illustré, 2 pages](research/2026-12-20-round-8/Voynich-Round-8-2026-12-20.pdf) · [Protocole](research/2026-12-20-round-8/PROTOCOL.md) · [Vérification et données](sources/README.md#round-8)
+
+Une idée issue de la [fiche 25](https://github.com/alxbouchard/voynich-research/issues/25) a donné un test concret sur les passages répétés. Deux groupes témoins ont produit trop de fausses alertes. La méthode de copie reste indéterminée. Aucun mot n’a de sens vérifié.
+
 ## Round 7 · 20 décembre 2026
 
 **No word has a verified meaning. We are stopping with the evidence available.** In Currier B, the frequency of two final signs depends on whether the paragraph continues. The adjusted gap was 16.26 percentage points in one transcription and 16.58 in the other. One copy-and-vary model reached at most 6.19 points in 100 simulations. We can constrain how the writing was produced. Its meaning remains open.

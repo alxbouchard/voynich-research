@@ -2,6 +2,8 @@
 
 **Contrôle initial hors ligne.** Depuis une copie vierge, lancer `python3 -B tools/check_handoff.py` avec Python 3.9 ou plus récent. Le contrôle vérifie les inventaires, la navigation, les octets archivés et les tests des outils. Il laisse les fichiers compressés en place.
 
+- [Round 8](../research/2026-12-20-round-8/README.md) · `python3 -I -B research/2026-12-20-round-8/replay.py` vérifie les prédictions, le seuil et l’arrêt. Ajouter `--full --workers 3` pour reproduire les pilotes, le développement et le lot à l’aveugle depuis les transcriptions archivées. L’ensemble fonctionne hors ligne avec la bibliothèque standard. [Versions vérifiées et méthode](../research/2026-12-20-round-8/METHODS_EN.md).
+
 - [Plan d’acquisition JSON](../sources/acquisition.json) · `python3 -B tools/recover.py --available --ivtff --json` identifie les entrées et leurs empreintes avant tout téléchargement. Pour les scripts et les références, consulter `python3 -B tools/guide.py sources S7 --json` en remplaçant l’identifiant.
 - [Phases 1 à 17 et recadrages P31](../sources/README.md) · `python3 -B tools/recover.py --omitted` indique les fichiers à obtenir avant export. Le même outil accepte `--ivtff` pour les huit versions des transcriptions.
 - [Phases 18 à 22](../reproduction/phase18-22.json) · `python3 -B tools/catalogue.py check` contrôle les cinq manifestes et leurs 1 314 entrées.

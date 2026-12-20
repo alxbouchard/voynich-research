@@ -2,6 +2,12 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 20 décembre 2026 UTC · Round 8 · Retouche du premier mot
+
+La [fiche 25](https://github.com/alxbouchard/voynich-research/issues/25#issuecomment-7880266746) motive une épreuve sur les voisins de trois mots répétés. [Protocole et engagement](https://github.com/alxbouchard/voynich-research/commit/db23e5610c249c0c7de3846672a260a948261ea2) · [Deux pilotes puis gel des programmes](https://github.com/alxbouchard/voynich-research/commit/00fbb447597d17cd9842f42d111e888d59663704) · [Seuil fixé sur 400 livres](https://github.com/alxbouchard/voynich-research/commit/1407146353ecae3d3b730d7d24c7c4a070eb77c6) · [800 prédictions publiées](https://github.com/alxbouchard/voynich-research/commit/af4282d1abda7305c59f9756653761f52eb33a0b) · [Ouverture du plan et décision](https://github.com/alxbouchard/voynich-research/commit/b51ed2f358b025d310f90f8f7948a85e6435c143).
+
+L’épreuve interne donne 200 détections sur 200 et 15, 14, 0 fausses alertes sur 200 par procédé concurrent. Deux groupes dépassent le plafond de 10. Les 14 et 15 alertes se concentrent sur les mêmes séries à une près. La séparation des scores observée après ouverture reste descriptive. Aucun score de voisinage du manuscrit. [Rapport et relevés](../research/2026-12-20-round-8/README.md) · [Rejeu](../sources/README.md#round-8).
+
 ## 20 décembre 2026 UTC · Round 7 · Décision d’arrêt
 
 [Rapport et code](../research/2026-12-20-round-7/README.md) · [Méthode](../research/2026-12-20-round-7/METHODS_EN.md) · [Protocole local](../research/2026-12-20-round-7/PROTOCOL.md) · [Empreintes](../research/2026-12-20-round-7/MANIFEST.sha256)

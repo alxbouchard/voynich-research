@@ -45,6 +45,30 @@ class Navigation(unittest.TestCase):
         self.assertEqual(hashlib.sha256((directory / "PROTOCOL.md").read_bytes()).hexdigest(),
                          "01e6af6ae03aa99fe8e55b754efaefdb749e309fdc10f5c4970018fbb369abeb")
 
+    def test_round8_stop_and_sealed_records(self):
+        row = guide.by_id("R8")
+        self.assertEqual(row["report"], "research/2026-12-20-round-8/README.md")
+        self.assertIn("R8", {r["id"] for r in guide.search("round 8")})
+        self.assertFalse(row["unresolved_programs"])
+        self.assertIn(row["folder"] + "/PROTOCOL.md", row["documents"])
+        directory = ROOT / row["folder"]
+        for rel, expected in [
+                ("README.md", row["report_sha256"]),
+                ("PROTOCOL.md", "4f398d7fd2beb016e39e4c8ef2b5f78c2f4f61bceba54a3a2b07009023412056"),
+                ("blind/plan-ouvert.json", "b6e9f34907bb538af504e6da6493304c90e25fc4af333b9d46cd756ddcc81157"),
+                ("blind/predictions.jsonl", "016d41d2a6c27310e788cabaaab2a2a28d9180f6f05a8c4062878476f2d670cf"),
+                ("development/threshold.json", "ff65b533c16588047dee511051a59b8d9febebb8e98541f042cdf5db85b8c33e")]:
+            self.assertEqual(hashlib.sha256((directory / rel).read_bytes()).hexdigest(), expected)
+        report = data(row["folder"] + "/results/controls.json")
+        self.assertFalse(report["passed"])
+        self.assertEqual([report["families"][key]["positive"]
+                          for key in ("first", "independent", "formula", "last")], [200, 15, 14, 0])
+        self.assertEqual(data(row["folder"] + "/results/verdict.json"),
+                         {"decision": "stop_calibration", "scored": False})
+        package = ROOT / "sources/Voynich-Round-8-2026-12-20.zip"
+        self.assertEqual(hashlib.sha256(package.read_bytes()).hexdigest(),
+                         "789c9352b1ed8f1c4e1bc4c9a54f5e0b433714abae0c74556bc9ee5336d2442a")
+
     def test_bindings_are_lookups_only(self):
         self.assertIn("S150", {e["id"] for e in guide.search("ordre des pages")})
         item = guide.opening("f78v-f81r")

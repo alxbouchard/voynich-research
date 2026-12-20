@@ -1,5 +1,7 @@
 # Reprendre l’enquête Voynich
 
+**20 décembre 2026 · [Round 8](../research/2026-12-20-round-8/README.md).** La piste des blocs de quatre mots s’arrête au test sur 800 livres simulés. Deux taux de fausses alertes dépassent la limite prévue. Le manuscrit a fourni la géométrie et des fréquences connues. Il n’a reçu aucun score de retouche. [Dossier autonome](../sources/README.md#round-8) · [Critères de reprise](PISTES.md).
+
 **20 décembre 2026 · [Arrêt au Round 7](../research/2026-12-20-round-7/README.md).** L’effet de fin de ligne résiste aux comparaisons prévues dans le groupe B. L’association entre signes voisins reste descriptive. Les contrôles ne permettent pas d’attribuer une langue ou une intention au manuscrit. [English summary](../research/2026-12-20-round-7/SUMMARY_EN.md) · [Rapport PDF](../research/2026-12-20-round-7/Voynich-Round-7-2026-12-20.pdf) · [Conditions de reprise](PISTES.md).
 
 **Bilan antérieur du 16 décembre 2026.** On sait prédire certains choix de tracé et certaines successions de signes. On ne dispose d’aucune règle capable de lire un passage nouveau avec une vérification indépendante. Le manuscrit reste indéchiffré dans ce projet.
@@ -14,7 +16,7 @@
 
 - Les [51 phases](PHASES.md) portent les identifiants `P1` à `P51`. Le [bilan](BILAN.md) associe question, observation et limite.
 - Les [161 études thématiques](../DECOUVERTES.md) portent les identifiants `S1` à `S161`. Les deux séries sont distinctes. Dans les premières entrées, le numéro est un repère éditorial ajouté après coup. Les études 158 à 160 partagent un rapport.
-- L’[index JSON](../sources/research.json) contient 218 entrées. Aux phases et aux études s’ajoutent cinq compléments historiques et le bilan transversal `R7`. Le relevé analysé dans R7 conserve les 217 entrées de départ. Les réserves, corrections et limites font partie du résultat. Lire aussi les fichiers `METHODS`, `DECISIONS` et `APRES` quand ils existent.
+- L’[index JSON](../sources/research.json) contient 219 entrées. Aux phases et aux études s’ajoutent cinq compléments historiques et les dossiers `R7` et `R8`. Le relevé analysé dans R7 conserve les 217 entrées de départ. Les réserves, corrections et limites font partie du résultat. Lire aussi les fichiers `METHODS`, `DECISIONS` et `APRES` quand ils existent.
 
 Pour un exemple de restauration, consulter [les quatre cas historiques de P29](../voynich_phase29/sources/README.md). Le [plan d’acquisition à jour](../sources/acquisition.json) inclut les ajouts postérieurs au dossier de lecture.
 
@@ -27,6 +29,7 @@ python3 -B tools/guide.py phase 25
 python3 -B tools/guide.py study 146
 python3 -B tools/guide.py sources S146 --json
 python3 -B tools/guide.py entry S161-model-followup
+python3 -B tools/guide.py entry R8
 python3 -B tools/guide.py entry R7
 python3 -B tools/guide.py opening f78v-f81r
 python3 -B tools/recover.py --available --ivtff --json
