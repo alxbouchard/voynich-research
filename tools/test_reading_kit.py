@@ -10,6 +10,29 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class ReadingKit(unittest.TestCase):
+    def test_round7_delivery_matches_tree(self):
+        root = ROOT / "research/2026-12-20-round-7"
+        packet = ROOT / "sources/Voynich-Round-7-2026-12-20.zip"
+        digest = hashlib.sha256(packet.read_bytes()).hexdigest()
+        self.assertIn(digest, (ROOT / "sources/README.md").read_text(encoding="utf-8"))
+        manifest = (root / "MANIFEST.sha256").read_bytes()
+        files = {"MANIFEST.sha256": hashlib.sha256(manifest).hexdigest()}
+        for line in manifest.decode("utf-8").splitlines():
+            sha, name = line.split("  ", 1)
+            self.assertNotIn(name, files)
+            self.assertRegex(sha, r"^[0-9a-f]{64}$")
+            self.assertTrue((root / name).resolve().is_relative_to(root.resolve()))
+            files[name] = sha
+        with zipfile.ZipFile(packet) as z:
+            prefix = "Voynich-Round-7/"
+            self.assertEqual(len(z.namelist()), len(files))
+            self.assertEqual(set(z.namelist()), {prefix + path for path in files})
+            self.assertLess(sum(m.file_size for m in z.infolist()), 12_000_000)
+            for name, sha in files.items():
+                content = (root / name).read_bytes()
+                self.assertEqual(hashlib.sha256(content).hexdigest(), sha, name)
+                self.assertTrue(z.read(prefix + name) == content, name)
+
     def test_archive_and_member_hashes(self):
         record = json.loads((ROOT / "sources/reading_kit.json").read_bytes())
         self.assertRegex(record["name"], r"^Voynich_reprise_\d+_[0-9a-f]{7}\.zip$")

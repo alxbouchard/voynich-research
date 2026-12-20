@@ -1,0 +1,42 @@
+{
+  "I": {
+    "checks": {
+      "detector_control": true,
+      "observed_adequate": true,
+      "all_books_adequate": false,
+      "observed_over_ten": true,
+      "above_full_range": true,
+      "deletions_positive": true,
+      "disjoint_positive_and_adequate": false
+    },
+    "all_pass": false,
+    "ZL": 0.39340950439983635,
+    "IT": 0.34602841911357884,
+    "supported": 46,
+    "max_supported": 0.13922553946201596,
+    "min_supported": -0.10377924415116978,
+    "reference_42": -0.057418465778594406,
+    "additional_supported": 46,
+    "min_delete": 0.3279489772634438
+  },
+  "E": {
+    "checks": {
+      "detector_control": true,
+      "observed_adequate": true,
+      "all_books_adequate": true,
+      "observed_over_ten": true,
+      "above_full_range": true,
+      "deletions_positive": true,
+      "disjoint_positive_and_adequate": true
+    },
+    "all_pass": true,
+    "ZL": 0.16264720389530807,
+    "IT": 0.16581333053914615,
+    "supported": 100,
+    "max_supported": 0.061879176648103815,
+    "min_supported": -0.0544592098631239,
+    "reference_42": -0.005283521878081112,
+    "additional_supported": 99,
+    "min_delete": 0.09456550032902543
+  }
+}

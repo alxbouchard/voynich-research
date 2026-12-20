@@ -2,6 +2,16 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 20 décembre 2026 UTC · Round 7 · Décision d’arrêt
+
+[Rapport et code](../research/2026-12-20-round-7/README.md) · [Méthode](../research/2026-12-20-round-7/METHODS_EN.md) · [Protocole local](../research/2026-12-20-round-7/PROTOCOL.md) · [Empreintes](../research/2026-12-20-round-7/MANIFEST.sha256)
+
+Le bilan part du [catalogue 816e49d](https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/sources/research.json) et des fiches GitHub 12 à 21 relevées à 02 h 35 UTC. Les 215 rapports ont été vérifiés par empreinte. Seuls les calculs ciblés ont été rejoués. Certaines dates internes, dont celles de S79 à S83, dépassent celle du relevé. Les noms de fichiers et les dates imprimées ne suffisent pas à établir l’ordre des décisions.
+
+Les [fiches 18](https://github.com/alxbouchard/voynich-research/issues/18#issuecomment-7857380139) et [21](https://github.com/alxbouchard/voynich-research/issues/21#issuecomment-7869617096) avaient déjà identifié les deux effets. La sélection commune, l’appariement et les retraits successifs de supports précisent leur portée. Un seul contraste satisfait toutes les conditions face à v4. Le classement sur textes connus échoue aux contrôles de transfert. Aucune traduction validée.
+
+L’entrée `R7` et son [ZIP autonome](../sources/Voynich-Round-7-2026-12-20.zip) complètent l’archive antérieure. Les rapports anciens, le protocole local de R7 et les 31 sorties du calcul ont gardé leurs empreintes. L’édition publique ajoute les crédits complets, un résumé en anglais et des indications de reproduction.
+
 ## 16 décembre 2026 UTC · Reprise et accès aux données
 
 La [révision indiquée par Tyler Harris dans la PR 9](https://github.com/alxbouchard/voynich-research/pull/9) a permis de restituer cinq dossiers complets, P18 à P22. Parmi les 1 319 fichiers de ces arbres, 1 281 manquaient dans l’édition [a52dd76](https://github.com/alxbouchard/voynich-research/commit/a52dd76ea192acd29c1719ca8a18f6c56c792861). [Détail des empreintes et dix documents remis à leur version d’origine](../reproduction/phase18-22.json). Les apports pour P24 et P28–29 sont documentés dans [les crédits](../NOTICE.md).
