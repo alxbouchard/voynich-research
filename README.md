@@ -1,5 +1,15 @@
 # Voynich : carnet de recherche et expériences
 
+## Round 9 · 20 décembre 2026
+
+**Could we recognize a paragraph by matching its opening to its ending?** Only 2 of 80 real books cleared the cutoff in both spelling conditions. An arbitrary rule linking words at the two ends cleared it in 66 versions of the same books. We stopped before scoring the manuscript.
+
+[English summary](research/2026-12-20-round-9/SUMMARY_EN.md) · [Chart](research/2026-12-20-round-9/controls-en.png) · [Methods and replay](research/2026-12-20-round-9/METHODS_EN.md) · [Offline kit](sources/Voynich-Round-9-2026-12-20.zip)
+
+**[La mémoire du paragraphe](research/2026-12-20-round-9/README.md)** · [Rapport illustré, 2 pages](research/2026-12-20-round-9/Voynich-Round-9-2026-12-20.pdf) · [Les 80 comparaisons](research/2026-12-20-round-9/results/paired.csv) · [Sources et vérification](sources/README.md#round-9)
+
+Le score moyen des paragraphes d’origine atteint 52,10 % et celui des fins réattribuées à pile ou face 52,09 %. Le test repère très bien des associations fabriquées. Il ne permet pas d’établir le sens des répétitions du Voynich.
+
 ## Round 8 bis · 20 décembre 2026
 
 **We tested the revised cutoff on 800 fresh simulated books.** It detected 198 of 200 first-word edits at book level, with no false alarms in 600 matched controls. The 43 pairs of Voynich passages fell well outside the expected range for this specific procedure. A recurring formula and a separately chosen preceding word remain compatible. No word meaning has been verified.

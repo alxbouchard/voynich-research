@@ -97,6 +97,33 @@ class Navigation(unittest.TestCase):
         self.assertEqual(hashlib.sha256((ROOT / "sources/Voynich-Round-8b-2026-12-20.zip").read_bytes()).hexdigest(),
                          "b119ea30dfc99362b1d874e8c9e6b4fad1bfd97209e9e3cf44db1bf29e21724b")
 
+    def test_round9_blind_controls_and_stopping_rule(self):
+        row = guide.by_id("R9")
+        self.assertIn("R9", {r["id"] for r in guide.search("round 9")})
+        self.assertEqual(row["folder"], "research/2026-12-20-round-9")
+        self.assertFalse(row["unresolved_programs"])
+        folder = row["folder"]
+        self.assertIn(folder + "/sources.csv", row["documents"])
+        report = data(folder + "/results/decision.json")
+        self.assertEqual((report["books"], report["records"]), (80, 960))
+        self.assertFalse(report["manuscript_scored"])
+        self.assertFalse(report["numeric_passed"])
+        self.assertEqual(report["next_step"], "stop_at_controls")
+        self.assertEqual(report["joint"], {"source": 2, "exchange": 4, "blocks": 2,
+                                           "pool": 3, "formula": 66, "planted": 80})
+        for rel, expected in [
+                ("README.md", row["report_sha256"]),
+                ("FREEZE.sha256", "ed94823d30682df1892b0861d324d525f78f3de4880d254f45a6b6c298733e73"),
+                ("public/predictions.jsonl", "3e949a0a62a004d8f84a591e943f7a1d5fd9cbb178e0ede25de0f2234093c861"),
+                ("opened/truth.jsonl", "5361c647abef660afab5c507790575a53ddd0e9d4a2abc233a5a011cea7eb4e6"),
+                ("MANIFEST.sha256", "5abee605ea1288875f1215c906302dca1748366a0e7f6205dd0edd2d2248b456")]:
+            self.assertEqual(hashlib.sha256((ROOT / folder / rel).read_bytes()).hexdigest(), expected)
+        for line in (ROOT / folder / "MANIFEST.sha256").read_text().splitlines():
+            value, rel = line.split(maxsplit=1)
+            self.assertEqual(hashlib.sha256((ROOT / folder / rel).read_bytes()).hexdigest(), value)
+        self.assertEqual(hashlib.sha256((ROOT / "sources/Voynich-Round-9-2026-12-20.zip").read_bytes()).hexdigest(),
+                         "a47114227bf7cc3e93cc4eb4b0893c54919496cef2d185438926cb8ae4ad23e9")
+
     def test_bindings_are_lookups_only(self):
         self.assertIn("S150", {e["id"] for e in guide.search("ordre des pages")})
         item = guide.opening("f78v-f81r")

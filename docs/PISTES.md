@@ -2,6 +2,12 @@
 
 [Proposer un test avec des critères de décision](../.github/ISSUE_TEMPLATE/discriminating-test.md) · [Aider à retrouver une source](../sources/README.md) · [Consignes de contribution](../CONTRIBUTING.md)
 
+## 20 décembre 2026 · Les deux extrémités d’un paragraphe au Round 9
+
+Le [critère d’appariement](../research/2026-12-20-round-9/PROTOCOL.md) retient deux livres lisibles et 66 versions à formules. **Un réglage du seuil commun ne suffit pas.** L’assouplir conserve au moins 66 imitations. Le durcir conserve au plus deux originaux. Inverser les mots des lignes intérieures de 14 000 paragraphes laisse les [entrées du programme intactes](../research/2026-12-20-round-9/results/audit.json).
+
+Ce dossier est clos pour ce critère. Une piste distincte devrait prédire une information que le procédé à formules ne reçoit pas déjà, sur des témoins encore réservés. Seule une des 33 suites du Round 8 a deux occurrences couvertes par les 84 paragraphes appariés, toutes lignes confondues. Le pilote ne permet donc pas d’évaluer leur sens une à une.
+
 ## 20 décembre 2026 · Décision après le Round 8 bis
 
 Le [nouveau lot](../research/2026-12-20-round-8b/README.md) permet une application exploratoire du test de retouche du premier mot. Les 43 paires sur 17 bifeuillets du groupe B s’écartent du procédé précis simulé. Les deux explications concurrentes proches de zéro restent possibles. Les deux lots et le score historique sont désormais connus. Arrêt de cette piste avec ce matériel. La distinction entre un mot choisi séparément et une formule répétée demanderait une prédiction différente avec des témoins qui permettent de les départager et des observations nouvelles.

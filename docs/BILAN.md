@@ -2,6 +2,8 @@
 
 **Aucune traduction validée.** Ce tableau résume les rapports archivés. Il ne constitue pas une nouvelle réplication des expériences.
 
+**20 décembre 2026 · [Round 9](../research/2026-12-20-round-9/README.md).** Sur les 80 ouvrages réservés, les paragraphes lisibles passent deux fois le critère conjoint, les imitations à formules 66 fois et le témoin mécanique systématique 80 fois. Les autres imitations passent 4, 2 et 3 fois. La moyenne sur les deux graphies perd 0,89 point face au simple rappel de mots. [Arrêt avant toute application du score au manuscrit](../research/2026-12-20-round-9/results/decision.json).
+
 **20 décembre 2026 · [Round 8 bis](../research/2026-12-20-round-8b/README.md).** Après réglage sur les 800 cas déjà ouverts, le test repère 198 des 200 nouveaux livres avec retouche du premier mot et ne donne aucune fausse alerte dans les trois groupes de 200. Dans les passages du groupe B, les valeurs de −0,00842 et +0,00370 permettent d’écarter ce réglage précis. Deux procédés restent compatibles. Le sens du texte demeure inconnu. [Verdict](../research/2026-12-20-round-8b/results/verdict.json).
 
 **20 décembre 2026 · [Round 8](../research/2026-12-20-round-8/README.md).** Le test de retouche du premier mot détecte 200 livres simulés sur 200. Il dépasse les 10 fausses alertes admises dans deux des trois groupes concurrents, avec 15, 14 et 0 alertes. L’épreuve s’arrête avant le calcul du score sur le manuscrit. Le scénario de copie reste ouvert. [Contrôles et incertitudes](../research/2026-12-20-round-8/results/controls.json).
