@@ -102,3 +102,13 @@ Descriptive only, no threshold: the same comparison after removing pairs of two 
 ## 7. What this cannot show
 
 A seam rule is easy to imitate. Study 79 of this repository already adds an "accord" gesture to its generator, and other work reports that seam statistics can be matched by generators with no message. Passing or failing these thresholds therefore says nothing about meaning, cipher, language, intent or how the book was made. The measurements describe where the dependence between neighbouring words sits. They do not explain it.
+
+## Addendum 1, before any run of the program
+
+19 December 2026 (local). Written after the first commit of this protocol and before the program existed. No measurement had been made.
+
+**Error in section 3.** The reading rule assumed that the locus code `+` marks a continuation inside a paragraph. A count of the locus codes shows otherwise: about 500 of the roughly 3,800 `+` paragraph loci in each transliteration begin with the paragraph-start mark `<%>`, and each of them follows a locus that ends with `<$>`. The `+` code marks a following line, not a paragraph continuation. This count read the markup only; no edge statistic was computed.
+
+**Correction.** A line-break pair is formed only when the next locus is on the same page, is coded `+`, **does not begin with `<%>`, and the current locus does not end with `<$>`**. R7 is judged on these within-paragraph line breaks. The figure under the literal rule of section 3, which also joins the end of one paragraph to the start of the next, is reported beside it and is not used for the decision.
+
+Nothing else changes.
