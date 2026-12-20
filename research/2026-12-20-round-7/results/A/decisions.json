@@ -1,0 +1,576 @@
+{
+  "A1": {
+    "published": {
+      "labels": [
+        "G",
+        "K"
+      ],
+      "counts": {
+        "G": {
+          "n": 35,
+          "correct": 22,
+          "ties": 0,
+          "recall": 0.6285714285714286,
+          "distance95": 0.3676836865014204
+        },
+        "K": {
+          "n": 72,
+          "correct": 63,
+          "ties": 0,
+          "recall": 0.875,
+          "distance95": 0.36642967537892357
+        }
+      },
+      "balanced": 0.7517857142857143,
+      "family_deletions": {
+        "information": 0.7525793650793651,
+        "inside": 0.8154761904761905,
+        "inventory": 0.6884920634920635,
+        "length": 0.7652777777777777,
+        "lexicon": 0.7301587301587301,
+        "position": 0.6668650793650793,
+        "repetition": 0.7097222222222221
+      },
+      "permuted95": 0.6551785714285714,
+      "permuted_at_least": 0,
+      "latin": [
+        {
+          "work": "NT",
+          "expanded": "K",
+          "shortened": "K"
+        },
+        {
+          "work": "Pliny's Natural History",
+          "expanded": "K",
+          "shortened": "K"
+        }
+      ],
+      "passed": false,
+      "columns": {
+        "information": [
+          "entropy",
+          "compression"
+        ],
+        "inside": [
+          "charbias_words_mean",
+          "charbias_words_std",
+          "charbias_words_skew"
+        ],
+        "inventory": [
+          "chardist_max",
+          "chardist_shape",
+          "ngramdist_max",
+          "ngramdist_shape",
+          "unique_chars",
+          "unique_ngrams"
+        ],
+        "length": [
+          "wordlen_mean",
+          "wordlen_std",
+          "wordlen_skew",
+          "wordlen_unique_mean",
+          "wordlen_unique_std",
+          "wordlen_unique_skew",
+          "wordlen_autocorr"
+        ],
+        "lexicon": [
+          "wordunique_mean",
+          "wordunique_std",
+          "wordunique_skew",
+          "wordchange_mean",
+          "wordchange_std",
+          "wordchange_skew",
+          "worddist_max",
+          "worddist_shape",
+          "unique_words",
+          "zipf"
+        ],
+        "position": [
+          "wordbias_mean",
+          "wordbias_std",
+          "wordbias_skew",
+          "wordbias_lines_mean",
+          "wordbias_lines_std",
+          "wordbias_lines_skew",
+          "charbias_mean",
+          "charbias_std",
+          "charbias_skew"
+        ],
+        "repetition": [
+          "repeated_words",
+          "tripled_words",
+          "repeated_chars",
+          "tripled_chars",
+          "flipped_pairs"
+        ]
+      }
+    },
+    "subset": {
+      "labels": [
+        "G",
+        "K"
+      ],
+      "counts": {
+        "G": {
+          "n": 30,
+          "correct": 19,
+          "ties": 0,
+          "recall": 0.6333333333333333,
+          "distance95": 0.35912921591671
+        },
+        "K": {
+          "n": 69,
+          "correct": 57,
+          "ties": 0,
+          "recall": 0.8260869565217391,
+          "distance95": 0.3745200265108778
+        }
+      },
+      "balanced": 0.7297101449275363,
+      "family_deletions": {
+        "information": 0.7485507246376811,
+        "inside": 0.7463768115942029,
+        "inventory": 0.6601449275362319,
+        "length": 0.7014492753623188,
+        "lexicon": 0.7347826086956522,
+        "position": 0.6318840579710145,
+        "repetition": 0.6869565217391305
+      },
+      "permuted95": 0.6616666666666666,
+      "permuted_at_least": 0,
+      "latin": [
+        {
+          "work": "NT",
+          "expanded": "K",
+          "shortened": "K"
+        },
+        {
+          "work": "Pliny's Natural History",
+          "expanded": "K",
+          "shortened": "K"
+        }
+      ],
+      "passed": false,
+      "columns": {
+        "information": [
+          "entropy",
+          "compression"
+        ],
+        "inside": [
+          "charbias_words_mean",
+          "charbias_words_std",
+          "charbias_words_skew"
+        ],
+        "inventory": [
+          "chardist_max",
+          "chardist_shape",
+          "ngramdist_max",
+          "ngramdist_shape",
+          "unique_chars",
+          "unique_ngrams"
+        ],
+        "length": [
+          "wordlen_mean",
+          "wordlen_std",
+          "wordlen_skew",
+          "wordlen_unique_mean",
+          "wordlen_unique_std",
+          "wordlen_unique_skew",
+          "wordlen_autocorr"
+        ],
+        "lexicon": [
+          "wordunique_mean",
+          "wordunique_std",
+          "wordunique_skew",
+          "wordchange_mean",
+          "wordchange_std",
+          "wordchange_skew",
+          "worddist_max",
+          "worddist_shape",
+          "unique_words",
+          "zipf"
+        ],
+        "position": [
+          "wordbias_mean",
+          "wordbias_std",
+          "wordbias_skew",
+          "wordbias_lines_mean",
+          "wordbias_lines_std",
+          "wordbias_lines_skew",
+          "charbias_mean",
+          "charbias_std",
+          "charbias_skew"
+        ],
+        "repetition": [
+          "repeated_words",
+          "tripled_words",
+          "repeated_chars",
+          "tripled_chars",
+          "flipped_pairs"
+        ]
+      }
+    },
+    "raw160": {
+      "labels": [
+        "G",
+        "K"
+      ],
+      "counts": {
+        "G": {
+          "n": 30,
+          "correct": 15,
+          "ties": 0,
+          "recall": 0.5,
+          "distance95": 0.39424234034699146
+        },
+        "K": {
+          "n": 69,
+          "correct": 53,
+          "ties": 0,
+          "recall": 0.7681159420289855,
+          "distance95": 0.3371870397643593
+        }
+      },
+      "balanced": 0.6340579710144927,
+      "family_deletions": {
+        "inventory": 0.6891304347826087,
+        "length": 0.672463768115942,
+        "lexicon": 0.6152173913043478,
+        "position": 0.6507246376811594,
+        "repetition": 0.6768115942028985
+      },
+      "permuted95": 0.7052898550724638,
+      "permuted_at_least": 35,
+      "latin": [
+        {
+          "work": "NT",
+          "expanded": "G",
+          "shortened": "G"
+        },
+        {
+          "work": "Pliny's Natural History",
+          "expanded": "G",
+          "shortened": "G"
+        }
+      ],
+      "passed": false,
+      "columns": {
+        "inventory": [
+          "inventory.signs",
+          "inventory.H",
+          "inventory.pairs"
+        ],
+        "length": [
+          "length.mean",
+          "length.sd",
+          "length.rho"
+        ],
+        "lexicon": [
+          "lexicon.types",
+          "lexicon.hapax",
+          "lexicon.max"
+        ],
+        "position": [
+          "position.first_last",
+          "position.first_all",
+          "position.last_all"
+        ],
+        "repetition": [
+          "repetition.words",
+          "repetition.signs",
+          "repetition.first"
+        ]
+      }
+    },
+    "eligible_for_transfer": false,
+    "transfer": "abstain",
+    "scored_targets": 0
+  },
+  "A2": {
+    "published": {
+      "labels": [
+        "N",
+        "C"
+      ],
+      "counts": {
+        "N": {
+          "n": 57,
+          "correct": 35,
+          "ties": 0,
+          "recall": 0.6140350877192983,
+          "distance95": 0.3870756127847964
+        },
+        "C": {
+          "n": 15,
+          "correct": 7,
+          "ties": 0,
+          "recall": 0.4666666666666667,
+          "distance95": 0.32022420634920634
+        }
+      },
+      "balanced": 0.5403508771929825,
+      "family_deletions": {
+        "information": 0.5736842105263158,
+        "inside": 0.5228070175438597,
+        "inventory": 0.5403508771929825,
+        "length": 0.5754385964912281,
+        "lexicon": 0.5824561403508772,
+        "position": 0.5982456140350878,
+        "repetition": 0.5736842105263158
+      },
+      "permuted95": 0.6229824561403509,
+      "permuted_at_least": 70,
+      "latin": [
+        {
+          "work": "NT",
+          "expanded": "N",
+          "shortened": "C"
+        },
+        {
+          "work": "Pliny's Natural History",
+          "expanded": "N",
+          "shortened": "N"
+        }
+      ],
+      "passed": false,
+      "columns": {
+        "information": [
+          "entropy",
+          "compression"
+        ],
+        "inside": [
+          "charbias_words_mean",
+          "charbias_words_std",
+          "charbias_words_skew"
+        ],
+        "inventory": [
+          "chardist_max",
+          "chardist_shape",
+          "ngramdist_max",
+          "ngramdist_shape",
+          "unique_chars",
+          "unique_ngrams"
+        ],
+        "length": [
+          "wordlen_mean",
+          "wordlen_std",
+          "wordlen_skew",
+          "wordlen_unique_mean",
+          "wordlen_unique_std",
+          "wordlen_unique_skew",
+          "wordlen_autocorr"
+        ],
+        "lexicon": [
+          "wordunique_mean",
+          "wordunique_std",
+          "wordunique_skew",
+          "wordchange_mean",
+          "wordchange_std",
+          "wordchange_skew",
+          "worddist_max",
+          "worddist_shape",
+          "unique_words",
+          "zipf"
+        ],
+        "position": [
+          "wordbias_mean",
+          "wordbias_std",
+          "wordbias_skew",
+          "wordbias_lines_mean",
+          "wordbias_lines_std",
+          "wordbias_lines_skew",
+          "charbias_mean",
+          "charbias_std",
+          "charbias_skew"
+        ],
+        "repetition": [
+          "repeated_words",
+          "tripled_words",
+          "repeated_chars",
+          "tripled_chars",
+          "flipped_pairs"
+        ]
+      }
+    },
+    "subset": {
+      "labels": [
+        "N",
+        "C"
+      ],
+      "counts": {
+        "N": {
+          "n": 54,
+          "correct": 34,
+          "ties": 0,
+          "recall": 0.6296296296296297,
+          "distance95": 0.3889660540833248
+        },
+        "C": {
+          "n": 15,
+          "correct": 7,
+          "ties": 0,
+          "recall": 0.4666666666666667,
+          "distance95": 0.32022420634920634
+        }
+      },
+      "balanced": 0.5481481481481482,
+      "family_deletions": {
+        "information": 0.5574074074074074,
+        "inside": 0.5296296296296297,
+        "inventory": 0.5481481481481482,
+        "length": 0.575925925925926,
+        "lexicon": 0.5814814814814815,
+        "position": 0.6055555555555556,
+        "repetition": 0.5814814814814815
+      },
+      "permuted95": 0.6299999999999999,
+      "permuted_at_least": 65,
+      "latin": [
+        {
+          "work": "NT",
+          "expanded": "N",
+          "shortened": "C"
+        },
+        {
+          "work": "Pliny's Natural History",
+          "expanded": "N",
+          "shortened": "N"
+        }
+      ],
+      "passed": false,
+      "columns": {
+        "information": [
+          "entropy",
+          "compression"
+        ],
+        "inside": [
+          "charbias_words_mean",
+          "charbias_words_std",
+          "charbias_words_skew"
+        ],
+        "inventory": [
+          "chardist_max",
+          "chardist_shape",
+          "ngramdist_max",
+          "ngramdist_shape",
+          "unique_chars",
+          "unique_ngrams"
+        ],
+        "length": [
+          "wordlen_mean",
+          "wordlen_std",
+          "wordlen_skew",
+          "wordlen_unique_mean",
+          "wordlen_unique_std",
+          "wordlen_unique_skew",
+          "wordlen_autocorr"
+        ],
+        "lexicon": [
+          "wordunique_mean",
+          "wordunique_std",
+          "wordunique_skew",
+          "wordchange_mean",
+          "wordchange_std",
+          "wordchange_skew",
+          "worddist_max",
+          "worddist_shape",
+          "unique_words",
+          "zipf"
+        ],
+        "position": [
+          "wordbias_mean",
+          "wordbias_std",
+          "wordbias_skew",
+          "wordbias_lines_mean",
+          "wordbias_lines_std",
+          "wordbias_lines_skew",
+          "charbias_mean",
+          "charbias_std",
+          "charbias_skew"
+        ],
+        "repetition": [
+          "repeated_words",
+          "tripled_words",
+          "repeated_chars",
+          "tripled_chars",
+          "flipped_pairs"
+        ]
+      }
+    },
+    "raw160": {
+      "labels": [
+        "N",
+        "C"
+      ],
+      "counts": {
+        "N": {
+          "n": 54,
+          "correct": 38,
+          "ties": 0,
+          "recall": 0.7037037037037037,
+          "distance95": 0.32927083333333323
+        },
+        "C": {
+          "n": 15,
+          "correct": 8,
+          "ties": 0,
+          "recall": 0.5333333333333333,
+          "distance95": 0.3810348258706467
+        }
+      },
+      "balanced": 0.6185185185185185,
+      "family_deletions": {
+        "inventory": 0.5629629629629629,
+        "length": 0.5666666666666667,
+        "lexicon": 0.47314814814814815,
+        "position": 0.624074074074074,
+        "repetition": 0.5962962962962963
+      },
+      "permuted95": 0.6352777777777777,
+      "permuted_at_least": 16,
+      "latin": [
+        {
+          "work": "NT",
+          "expanded": "N",
+          "shortened": "N"
+        },
+        {
+          "work": "Pliny's Natural History",
+          "expanded": "N",
+          "shortened": "N"
+        }
+      ],
+      "passed": false,
+      "columns": {
+        "inventory": [
+          "inventory.signs",
+          "inventory.H",
+          "inventory.pairs"
+        ],
+        "length": [
+          "length.mean",
+          "length.sd",
+          "length.rho"
+        ],
+        "lexicon": [
+          "lexicon.types",
+          "lexicon.hapax",
+          "lexicon.max"
+        ],
+        "position": [
+          "position.first_last",
+          "position.first_all",
+          "position.last_all"
+        ],
+        "repetition": [
+          "repetition.words",
+          "repetition.signs",
+          "repetition.first"
+        ]
+      }
+    },
+    "eligible_for_transfer": false,
+    "transfer": "abstain",
+    "scored_targets": 0
+  }
+}

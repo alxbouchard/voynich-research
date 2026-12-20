@@ -2,6 +2,22 @@
 
 [Accueil](../README.md) · [Reprise scientifique](../docs/REPRISE.md) · [Agents](../AGENTS.md) · [Contribuer](../CONTRIBUTING.md) · [Bibliographie](../docs/SOURCES.md) · [Crédits](../NOTICE.md)
 
+<a id="round-7"></a>
+
+## Round 7 · 20 December 2026
+
+[Download only Round 7, 3.1 MB](https://raw.githubusercontent.com/alxbouchard/voynich-research/main/sources/Voynich-Round-7-2026-12-20.zip) · [Browse the files](../research/2026-12-20-round-7/README.md) · [English summary](../research/2026-12-20-round-7/SUMMARY_EN.md) · [Input versions and hashes](../research/2026-12-20-round-7/sources.json).
+
+SHA-256 of [the Round 7 ZIP](Voynich-Round-7-2026-12-20.zip), 3,058,956 bytes
+
+```text
+91a9d3d10f4378298fc2ff290787e9719571465af37acfb82b46ffc52e6be702
+```
+
+After extraction, open `Voynich-Round-7/README.md`. From that folder, run `python3 -I -B verify_offline.py` with the Python 3.12 standard library. The [full replay](../research/2026-12-20-round-7/README.md#replay) uses NumPy and 14 pinned inputs. Both input paths, local files and explicit HTTPS download, reproduced all 31 result files.
+
+Le ZIP contient le rapport illustré, le résumé anglais, l’index HTML autonome et les tables dérivées. Le [manifeste](../research/2026-12-20-round-7/MANIFEST.sha256) couvre les 60 fichiers qu’il accompagne. Les corpus bruts et les contributions privées restent exclus. Les 217 entrées du relevé source précèdent l’ajout du bilan `R7`. L’archive du 16 décembre ci-dessous est inchangée.
+
 **Pointage du 16 décembre 2026.** [Index consultable et filtrable sur Google Sheets](https://docs.google.com/spreadsheets/d/1WkTmqKtmMefAdOCzk-jrXB_nlGRB61rrqXzjY0KlGt4/edit) · [Dossier partagé, fichiers originaux et compléments](https://drive.google.com/drive/folders/1bHdug2Ng5kM1uNuCQiDq9LqFK9kDE2hm)
 
 **English quick start.** From the repository root, run the first block offline with Python 3.9+. Use `--json` for complete records. For one image use `jpeg` or `archive_url` and `member` in [yale.csv](yale.csv). For multispectral data use `original` in [lazarus.csv](lazarus.csv). The [Google Sheet](https://docs.google.com/spreadsheets/d/1WkTmqKtmMefAdOCzk-jrXB_nlGRB61rrqXzjY0KlGt4/edit) is a convenience view. Versioned CSV files contain the checksums. Use `tools/recover.py --available --ivtff --json` for a complete acquisition plan with expected hashes. The plan reports uncovered references too. Only `--fetch-public` fetches the small public inputs, never Drive. Supply downloaded archives by basename with `--inputs`. Use a new directory outside this repository for `--out`. A missing item or a changed digest halts the export. Never rely on a partial export after an error.
@@ -41,11 +57,11 @@ Les deux dernières commandes consultent les références et préparent la liste
 
 | Registre | Ce qu’il contient | Clés et précautions |
 |---|---|---|
-| [research.json](research.json) | 51 phases, 161 études, 5 notes complémentaires | `id`, `report`, `report_sha256`. Les numéros P et S sont distincts. |
+| [research.json](research.json) | 51 phases, 161 études, 5 notes antérieures et le bilan transversal R7 | `id`, `report`, `report_sha256`. Les numéros P et S sont distincts. |
 | [documents.csv](documents.csv) | Protocoles, sources, notices, manifestes et méthodes repérés par leur nom | `ids` séparés par des espaces, `path`, `bytes`, `sha256`. Une ligne peut relever de plusieurs études. |
-| [links.csv](links.csv) | 4 429 occurrences de liens Markdown correspondant à 2 650 URL distinctes | `cited_in` et `line` indiquent le contexte. Les URL citées ne sont pas toutes vérifiées. Les liens privés, Drive et certains paramètres sont exclus. |
-| [references.csv](references.csv) | 21 827 couples fichier–URL dans 358 fichiers JSON, CSV et TSV, soit 13 524 URL distinctes | `first` est un pointeur JSON RFC 6901 ou `RnCm`, en comptant lignes logiques et colonnes à partir de 1, en-têtes compris. `occurrences` donne le nombre de fois que la valeur est citée dans ce fichier. |
-| [commands.csv](commands.csv) | 1 147 appels explicites de scripts Python dans les notes étudiées | `cited_in`, `line`, `program`, `lookup` et `resolved_path`. Le repérage ne lance aucun programme. |
+| [links.csv](links.csv) | 4 464 occurrences de liens Markdown correspondant à 2 667 URL distinctes | `cited_in` et `line` indiquent le contexte. Les URL citées ne sont pas toutes vérifiées. Les liens privés, Drive et certains paramètres sont exclus. |
+| [references.csv](references.csv) | 22 697 couples fichier–URL dans 364 fichiers JSON, CSV et TSV, soit 13 823 URL distinctes | `first` est un pointeur JSON RFC 6901 ou `RnCm`, en comptant lignes logiques et colonnes à partir de 1, en-têtes compris. `occurrences` donne le nombre de fois que la valeur est citée dans ce fichier. |
+| [commands.csv](commands.csv) | 1 152 appels explicites de scripts Python dans les notes étudiées | `cited_in`, `line`, `program`, `lookup` et `resolved_path`. Le repérage ne lance aucun programme. |
 | [ivtff.csv](ivtff.csv) | 8 versions de transcriptions comparées aux empreintes du [registre antérieur](../research/2026-11-18-consignes-de-couleur/inventaire/REGISTRE.json) | `header` contient l’alphabet. `local` indique ZL et IT incluses. Plusieurs fichiers sont apparentés. |
 | [yale.csv](yale.csv) | 213 vues JPEG, couvertures comprises | `oid`, `canvas`, `candidate_folios`, `jpeg` et `member`. Les empreintes concernent les JPEG d’archive. Les liens `tiff_url` ne certifient aucun téléchargement. |
 | [lazarus.csv](lazarus.csv) | 479 objets du fonds multispectral, 478 contenus distincts | Utiliser `original` pour identifier un objet. `mirror`, `archive` et `member` repèrent les copies. Les deux fichiers `f71r_PSC.jpg` ont des identifiants différents et le même contenu. |

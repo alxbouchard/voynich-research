@@ -2,6 +2,8 @@
 
 **Aucune traduction validée.** Ce tableau résume les rapports archivés. Il ne constitue pas une nouvelle réplication des expériences.
 
+**20 décembre 2026 · [Round 7](../research/2026-12-20-round-7/README.md).** Sur 1 837 lignes du groupe B avant appariement, les finales `m` et `g` varient avec la poursuite du paragraphe. Les deux éditions des mêmes pages donnent des écarts ajustés de +16,26 et +16,58 points. Le maximum des 100 imitations v4 atteint +6,19 points. L’autre comparaison, entre mots voisins, manque de cas dans 54 simulations. Aucun sens établi. [Résultats détaillés](../research/2026-12-20-round-7/METHODS_EN.md) · [Données et reproduction](../sources/README.md#round-7).
+
 **16 décembre 2026 · [Simulation du repos de la plume](../research/2026-12-16-physique-de-la-plume/suite/README.md).** À vitesse libre, trois histoires de recharge donnent le même profil sur trois trajets. Dans un modèle où l’encre peut se redistribuer, après cinq secondes de repos les 5 mm suivants reçoivent 22,7 % de liquide de plus que les 5 mm précédents, sans ajout. Ces résultats de méthode ne sont pas des mesures du manuscrit. [Prédiction et limites](../research/2026-12-16-physique-de-la-plume/suite/PREDICTION.md) · [Contrôles](../research/2026-12-16-physique-de-la-plume/suite/METHODS.md)
 
 **16 décembre 2026 · [Étude 161](../research/2026-12-16-retour-a-lencrier/RAPPORT.md).** Les essais portent sur des pièces modernes. Une règle localise 75,8 % des sauts artificiels les plus forts sur le profil d’une pointe métallique. Le seuil de 80 % n’est pas atteint. Sur trois œuvres d’un calligraphe, les neuf reprises signalées donnent 73 comparaisons favorables sur 74 par le contraste et 72 par l’épaisseur. Aucune conclusion sur les trempages d’une plume médiévale.
