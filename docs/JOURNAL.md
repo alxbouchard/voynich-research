@@ -2,6 +2,12 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 20 décembre 2026 UTC · Round 9 · Raccord des paragraphes
+
+[Protocole et titres](https://github.com/alxbouchard/voynich-research/commit/f04a3642d1a1065c69d893d47b9a891a1bc5752f) · [Méthode et huit livres de développement](https://github.com/alxbouchard/voynich-research/commit/917040a6a7fbe969d4c6cec1973661f99dc07d94) · [960 prédictions avant ouverture](https://github.com/alxbouchard/voynich-research/commit/7c2763a69927dd21a9644b047313c42037cd552e) · [Réponses et décision](https://github.com/alxbouchard/voynich-research/commit/14e36be519e76eb06e8255052baab2ce5743495f).
+
+Le premier lot signalait déjà la force des correspondances fabriquées. Les 80 livres réservés confirment le défaut de la méthode retenue. La [comparaison livre par livre](../research/2026-12-20-round-9/results/paired.csv) est descriptive et postérieure à l’ouverture. Le dossier hors ligne ajoute une représentation numérique vérifiée contre les empreintes des entrées d’origine. Deux programmes internes concordent. Aucun réglage après ouverture ni calcul de ce score sur le Voynich.
+
 ## 20 décembre 2026 UTC · Round 8 bis · Un seuil ajusté sur 800 autres livres
 
 Sur proposition d’Alex, les 800 cas ouverts du Round 8 ont servi au choix d’un seuil unique pour une seconde épreuve interne. [Engagement du protocole et du seuil](https://github.com/alxbouchard/voynich-research/commit/9c8573d03b8689249c4ee11620b3a20a9fe0bc55) · [800 prédictions masquées](https://github.com/alxbouchard/voynich-research/commit/d879a409bd1ec76276c023345a40bc7237f02b79) · [Levée et contrôles réussis](https://github.com/alxbouchard/voynich-research/commit/affa2545182cbfbf25c294ca94cb0791d97525c2) · [Comparaison au manuscrit](https://github.com/alxbouchard/voynich-research/commit/837b2b341460dfc824f2e6e3065dd21cf31400d1).
