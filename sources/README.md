@@ -2,6 +2,22 @@
 
 [Accueil](../README.md) · [Reprise scientifique](../docs/REPRISE.md) · [Agents](../AGENTS.md) · [Contribuer](../CONTRIBUTING.md) · [Bibliographie](../docs/SOURCES.md) · [Crédits](../NOTICE.md)
 
+<a id="round-8b"></a>
+
+## Round 8B · 20 December 2026
+
+[Download both Round 8 studies, 1.15 MB](https://raw.githubusercontent.com/alxbouchard/voynich-research/main/sources/Voynich-Round-8b-2026-12-20.zip) · [French report](../research/2026-12-20-round-8b/README.md) · [English summary](../research/2026-12-20-round-8b/SUMMARY_EN.md) · [Methods](../research/2026-12-20-round-8b/METHODS_EN.md) · [Manifest](../research/2026-12-20-round-8b/MANIFEST.sha256)
+
+SHA-256 of [the combined ZIP](Voynich-Round-8b-2026-12-20.zip), 1,154,425 bytes
+
+```text
+b119ea30dfc99362b1d874e8c9e6b4fad1bfd97209e9e3cf44db1bf29e21724b
+```
+
+Keep the two research folders side by side. From the extracted `Voynich-Round-8b` directory, run `python3 -I -B research/2026-12-20-round-8b/replay.py` to verify the new decisions offline. The original folder supplies the frozen implementation and the records used to choose the revised threshold. The initial stop remains documented separately.
+
+L’archive contient les deux expériences, le graphique, le PDF et les données par paire. Depuis la racine extraite, ajouter `--full --data /chemin/vers/les/transcriptions` à la commande ci-dessus pour régénérer les 800 nouveaux livres et vérifier la décision historique. [Fichiers à fournir](../research/2026-12-20-round-8b/METHODS_EN.md#offline-verification). Les originaux des deux transcriptions restent dans le dépôt.
+
 <a id="round-8"></a>
 
 ## Round 8 · 20 December 2026
@@ -73,11 +89,11 @@ Les deux dernières commandes consultent les références et préparent la liste
 
 | Registre | Ce qu’il contient | Clés et précautions |
 |---|---|---|
-| [research.json](research.json) | 51 phases, 161 études, 5 notes antérieures et les dossiers R7 et R8 | `id`, `report`, `report_sha256`. Les numéros P et S sont distincts. |
+| [research.json](research.json) | 51 phases, 161 études, 5 notes antérieures et les dossiers R7, R8 et R8B | `id`, `report`, `report_sha256`. Les numéros P et S sont distincts. |
 | [documents.csv](documents.csv) | Protocoles, sources, notices, manifestes et méthodes repérés par leur nom | `ids` séparés par des espaces, `path`, `bytes`, `sha256`. Une ligne peut relever de plusieurs études. |
-| [links.csv](links.csv) | 4 497 occurrences de liens Markdown correspondant à 2 686 URL distinctes | `cited_in` et `line` indiquent le contexte. Les URL citées ne sont pas toutes vérifiées. Les liens privés, Drive et certains paramètres sont exclus. |
+| [links.csv](links.csv) | 4 529 occurrences de liens Markdown correspondant à 2 700 URL distinctes | `cited_in` et `line` indiquent le contexte. Les URL citées ne sont pas toutes vérifiées. Les liens privés, Drive et certains paramètres sont exclus. |
 | [references.csv](references.csv) | 22 697 couples fichier–URL dans 364 fichiers JSON, CSV et TSV, soit 13 823 URL distinctes | `first` est un pointeur JSON RFC 6901 ou `RnCm`, en comptant lignes logiques et colonnes à partir de 1, en-têtes compris. `occurrences` donne le nombre de fois que la valeur est citée dans ce fichier. |
-| [commands.csv](commands.csv) | 1 156 appels explicites de scripts Python dans les notes étudiées | `cited_in`, `line`, `program`, `lookup` et `resolved_path`. Le repérage ne lance aucun programme. |
+| [commands.csv](commands.csv) | 1 164 appels explicites de scripts Python dans les notes étudiées | `cited_in`, `line`, `program`, `lookup` et `resolved_path`. Le repérage ne lance aucun programme. |
 | [ivtff.csv](ivtff.csv) | 8 versions de transcriptions comparées aux empreintes du [registre antérieur](../research/2026-11-18-consignes-de-couleur/inventaire/REGISTRE.json) | `header` contient l’alphabet. `local` indique ZL et IT incluses. Plusieurs fichiers sont apparentés. |
 | [yale.csv](yale.csv) | 213 vues JPEG, couvertures comprises | `oid`, `canvas`, `candidate_folios`, `jpeg` et `member`. Les empreintes concernent les JPEG d’archive. Les liens `tiff_url` ne certifient aucun téléchargement. |
 | [lazarus.csv](lazarus.csv) | 479 objets du fonds multispectral, 478 contenus distincts | Utiliser `original` pour identifier un objet. `mirror`, `archive` et `member` repèrent les copies. Les deux fichiers `f71r_PSC.jpg` ont des identifiants différents et le même contenu. |

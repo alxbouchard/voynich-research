@@ -2,6 +2,8 @@
 
 **Contrôle initial hors ligne.** Depuis une copie vierge, lancer `python3 -B tools/check_handoff.py` avec Python 3.9 ou plus récent. Le contrôle vérifie les inventaires, la navigation, les octets archivés et les tests des outils. Il laisse les fichiers compressés en place.
 
+- [Round 8 bis](../research/2026-12-20-round-8b/README.md) · `python3 -I -B research/2026-12-20-round-8b/replay.py` vérifie les engagements, le contrôle interne, les paires et le verdict. Avec `--full --workers 3`, le rejeu reconstruit les deux lectures de chaque livre et l’application historique. [Archive commune](../sources/README.md#round-8b).
+
 - [Round 8](../research/2026-12-20-round-8/README.md) · `python3 -I -B research/2026-12-20-round-8/replay.py` vérifie les prédictions, le seuil et l’arrêt. Ajouter `--full --workers 3` pour reproduire les pilotes, le développement et le lot à l’aveugle depuis les transcriptions archivées. L’ensemble fonctionne hors ligne avec la bibliothèque standard. [Versions vérifiées et méthode](../research/2026-12-20-round-8/METHODS_EN.md).
 
 - [Plan d’acquisition JSON](../sources/acquisition.json) · `python3 -B tools/recover.py --available --ivtff --json` identifie les entrées et leurs empreintes avant tout téléchargement. Pour les scripts et les références, consulter `python3 -B tools/guide.py sources S7 --json` en remplaçant l’identifiant.

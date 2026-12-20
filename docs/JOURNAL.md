@@ -2,6 +2,12 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 20 décembre 2026 UTC · Round 8 bis · Un seuil ajusté sur 800 autres livres
+
+Sur proposition d’Alex, les 800 cas ouverts du Round 8 ont servi au choix d’un seuil unique pour une seconde épreuve interne. [Engagement du protocole et du seuil](https://github.com/alxbouchard/voynich-research/commit/9c8573d03b8689249c4ee11620b3a20a9fe0bc55) · [800 prédictions masquées](https://github.com/alxbouchard/voynich-research/commit/d879a409bd1ec76276c023345a40bc7237f02b79) · [Levée et contrôles réussis](https://github.com/alxbouchard/voynich-research/commit/affa2545182cbfbf25c294ca94cb0791d97525c2) · [Comparaison au manuscrit](https://github.com/alxbouchard/voynich-research/commit/837b2b341460dfc824f2e6e3065dd21cf31400d1).
+
+Le seuil de 0,077346743295 évite 25 fausses alertes et manque deux positifs par rapport à l’ancien seuil appliqué aux mêmes nouveaux livres. Les deux lectures historiques tombent sous la zone centrale des retouches initiales, dans celles des deux mêmes concurrents. [Décision et limites](../research/2026-12-20-round-8b/README.md) · [Comparaison des seuils](../research/2026-12-20-round-8b/results/comparison.json) · [Répartition des 43 paires](../research/2026-12-20-round-8b/results/pairs.csv).
+
 ## 20 décembre 2026 UTC · Round 8 · Retouche du premier mot
 
 La [fiche 25](https://github.com/alxbouchard/voynich-research/issues/25#issuecomment-7880266746) motive une épreuve sur les voisins de trois mots répétés. [Protocole et engagement](https://github.com/alxbouchard/voynich-research/commit/db23e5610c249c0c7de3846672a260a948261ea2) · [Deux pilotes puis gel des programmes](https://github.com/alxbouchard/voynich-research/commit/00fbb447597d17cd9842f42d111e888d59663704) · [Seuil fixé sur 400 livres](https://github.com/alxbouchard/voynich-research/commit/1407146353ecae3d3b730d7d24c7c4a070eb77c6) · [800 prédictions publiées](https://github.com/alxbouchard/voynich-research/commit/af4282d1abda7305c59f9756653761f52eb33a0b) · [Ouverture du plan et décision](https://github.com/alxbouchard/voynich-research/commit/b51ed2f358b025d310f90f8f7948a85e6435c143).

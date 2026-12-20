@@ -1,5 +1,15 @@
 # Voynich : carnet de recherche et expériences
 
+## Round 8 bis · 20 décembre 2026
+
+**We tested the revised cutoff on 800 fresh simulated books.** It detected 198 of 200 first-word edits at book level, with no false alarms in 600 matched controls. The 43 pairs of Voynich passages fell well outside the expected range for this specific procedure. A recurring formula and a separately chosen preceding word remain compatible. No word meaning has been verified.
+
+**[English summary](research/2026-12-20-round-8b/SUMMARY_EN.md)** · [Chart](research/2026-12-20-round-8b/scores.png) · [Methods and limitations](research/2026-12-20-round-8b/METHODS_EN.md) · [Download both Round 8 studies, 1.15 MB](https://raw.githubusercontent.com/alxbouchard/voynich-research/main/sources/Voynich-Round-8b-2026-12-20.zip)
+
+**[Le test sur le manuscrit](research/2026-12-20-round-8b/README.md)** · [Rapport illustré, 2 pages](research/2026-12-20-round-8b/Voynich-Round-8b-2026-12-20.pdf) · [Les 43 paires](research/2026-12-20-round-8b/results/pairs.csv) · [Vérification des deux lots](sources/README.md#round-8b)
+
+Le score du Voynich est proche de zéro dans les deux transcriptions. À f80v.20, une différence de découpage suffit à en changer le signe. Le verdict sur la retouche du premier mot reste identique. Le premier essai ci-dessous conserve son arrêt initial.
+
 ## Round 8 · 20 décembre 2026
 
 **Could we tell if a scribe copied four words and changed the first?** In a blind test, all 200 simulated books made this way scored above the 600 others. The fixed cutoff still flagged 15 and 14 books in two control groups, above the limit of 10 per group. We stopped before scoring the Voynich manuscript. The scribes’ method remains open.
