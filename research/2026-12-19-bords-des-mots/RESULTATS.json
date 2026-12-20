@@ -1,0 +1,1168 @@
+{
+ "inputs": {
+  "IT": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+  "ZL": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "macer": "ccbb4145e1e00f3f5a55259a47e661da39d514ebe53618eacf98f956db4c6b34",
+  "austen": "48e0522844402a86a3ea98f0947ba85ea54838db3c59022299298ed968a5a163",
+  "timm": "75e3bab72b7b9104d43efa048a17d53986df8f54088f9b4a2a9c9fb578c1bce2",
+  "naibbe": "0a513353388ab77af3650c2e9906bc8d5d9563f90bee3fa34ebc7f4089891f60"
+ },
+ "manuscript": {
+  "IT": {
+   "B": {
+    "lines": 2466,
+    "words": 22797,
+    "within": {
+     "pairs": 20097,
+     "ES": 0.2296,
+     "SE": 0.0084,
+     "SS": 0.0524,
+     "EE": 0.0136
+    },
+    "within_len5": {
+     "pairs": 9949,
+     "ES": 0.1561,
+     "SE": 0.0054
+    },
+    "within_no_identical": {
+     "pairs": 19913,
+     "ES": 0.23,
+     "SE": 0.0082
+    },
+    "break_in_paragraph": {
+     "pairs": 1953,
+     "ES": 0.0094,
+     "SE": 0.0082
+    },
+    "break_literal_rule": {
+     "pairs": 2339,
+     "ES": 0.0271,
+     "SE": 0.0095
+    },
+    "half_samples": {
+     "pages": 82,
+     "ES": [
+      0.2139,
+      0.2294,
+      0.2449
+     ],
+     "SE": [
+      0.0058,
+      0.009,
+      0.0127
+     ]
+    }
+   },
+   "A": {
+    "lines": 1557,
+    "words": 11081,
+    "within": {
+     "pairs": 8952,
+     "ES": 0.1106,
+     "SE": 0.0076,
+     "SS": 0.0335,
+     "EE": 0.0185
+    },
+    "within_len5": {
+     "pairs": 3258,
+     "ES": 0.0709,
+     "SE": -0.0003
+    },
+    "within_no_identical": {
+     "pairs": 8853,
+     "ES": 0.1115,
+     "SE": 0.0083
+    },
+    "break_in_paragraph": {
+     "pairs": 1261,
+     "ES": 0.0039,
+     "SE": -0.0024
+    },
+    "break_literal_rule": {
+     "pairs": 1369,
+     "ES": -0.0043,
+     "SE": -0.0039
+    }
+   },
+   "hands": {
+    "1": {
+     "words": 10349,
+     "scored": true,
+     "languages": {
+      "A": 10349
+     },
+     "pairs": 8300,
+     "ES": 0.111,
+     "SE": 0.0058
+    },
+    "2": {
+     "words": 10824,
+     "scored": true,
+     "languages": {
+      "B": 10824
+     },
+     "pairs": 9415,
+     "ES": 0.2421,
+     "SE": 0.012
+    },
+    "3": {
+     "words": 11875,
+     "scored": true,
+     "languages": {
+      "?": 44,
+      "A": 732,
+      "B": 11099
+     },
+     "pairs": 10623,
+     "ES": 0.2252,
+     "SE": 0.0078
+    },
+    "4": {
+     "words": 489,
+     "scored": false
+    },
+    "5": {
+     "words": 874,
+     "scored": false
+    }
+   }
+  },
+  "ZL": {
+   "B": {
+    "lines": 2478,
+    "words": 22915,
+    "within": {
+     "pairs": 20039,
+     "ES": 0.2468,
+     "SE": 0.0087,
+     "SS": 0.0544,
+     "EE": 0.0162
+    },
+    "within_len5": {
+     "pairs": 9476,
+     "ES": 0.1526,
+     "SE": 0.0041
+    },
+    "within_no_identical": {
+     "pairs": 19855,
+     "ES": 0.2475,
+     "SE": 0.0085
+    },
+    "break_in_paragraph": {
+     "pairs": 1917,
+     "ES": 0.0031,
+     "SE": 0.0034
+    },
+    "break_literal_rule": {
+     "pairs": 2276,
+     "ES": 0.0252,
+     "SE": 0.0064
+    },
+    "half_samples": {
+     "pages": 83,
+     "ES": [
+      0.2268,
+      0.2481,
+      0.2634
+     ],
+     "SE": [
+      0.0052,
+      0.0094,
+      0.0127
+     ]
+    }
+   },
+   "A": {
+    "lines": 1557,
+    "words": 11054,
+    "within": {
+     "pairs": 8828,
+     "ES": 0.1405,
+     "SE": 0.0087,
+     "SS": 0.0328,
+     "EE": 0.018
+    },
+    "within_len5": {
+     "pairs": 3005,
+     "ES": 0.0667,
+     "SE": 0.0068
+    },
+    "within_no_identical": {
+     "pairs": 8736,
+     "ES": 0.1415,
+     "SE": 0.009
+    },
+    "break_in_paragraph": {
+     "pairs": 1228,
+     "ES": 0.0018,
+     "SE": 0.0052
+    },
+    "break_literal_rule": {
+     "pairs": 1313,
+     "ES": -0.0011,
+     "SE": 0.0041
+    }
+   },
+   "hands": {
+    "1": {
+     "words": 10312,
+     "scored": true,
+     "languages": {
+      "A": 10312
+     },
+     "pairs": 8175,
+     "ES": 0.1421,
+     "SE": 0.0071
+    },
+    "2": {
+     "words": 10848,
+     "scored": true,
+     "languages": {
+      "B": 10848
+     },
+     "pairs": 9363,
+     "ES": 0.2623,
+     "SE": 0.0117
+    },
+    "3": {
+     "words": 11950,
+     "scored": true,
+     "languages": {
+      "?": 44,
+      "A": 742,
+      "B": 11164
+     },
+     "pairs": 10605,
+     "ES": 0.2429,
+     "SE": 0.0084
+    },
+    "4": {
+     "words": 533,
+     "scored": false
+    },
+    "5": {
+     "words": 866,
+     "scored": false
+    }
+   }
+  },
+  "ZL_comma_joined": {
+   "B": {
+    "lines": 2478,
+    "words": 21282,
+    "within": {
+     "pairs": 18414,
+     "ES": 0.2069,
+     "SE": 0.0069
+    }
+   },
+   "A": {
+    "lines": 1557,
+    "words": 10248,
+    "within": {
+     "pairs": 8031,
+     "ES": 0.0992,
+     "SE": 0.0085
+    }
+   }
+  }
+ },
+ "planted": {
+  "manuscript_near": 0.2296,
+  "manuscript_far": 0.0084,
+  "manuscript_far_without_identical_pairs": 0.0082,
+  "near_min_median_max": [
+   0.2268,
+   0.2377,
+   0.2497
+  ],
+  "far_min_median_max": [
+   -0.0014,
+   0.0,
+   0.0024
+  ],
+  "near": [
+   0.2268,
+   0.2415,
+   0.2381,
+   0.2303,
+   0.2396,
+   0.234,
+   0.2322,
+   0.2441,
+   0.2377,
+   0.2497,
+   0.2306,
+   0.2406,
+   0.2374,
+   0.2329,
+   0.2368,
+   0.2434,
+   0.2322,
+   0.2394,
+   0.233,
+   0.2413,
+   0.2363,
+   0.2401,
+   0.2374,
+   0.2388,
+   0.2471,
+   0.2439,
+   0.2378,
+   0.2354,
+   0.2348,
+   0.2375
+  ],
+  "far": [
+   0.0024,
+   -0.0013,
+   -0.0002,
+   0.0009,
+   -0.0002,
+   0.0004,
+   -0.0014,
+   -0.0003,
+   0.0008,
+   0.0001,
+   0.0,
+   -0.0001,
+   -0.0002,
+   -0.0005,
+   -0.0,
+   -0.0003,
+   -0.0003,
+   0.0005,
+   -0.0005,
+   -0.0003,
+   -0.0007,
+   0.0001,
+   -0.0006,
+   0.0005,
+   0.0008,
+   -0.0001,
+   0.0003,
+   0.0,
+   0.0001,
+   0.0002
+  ]
+ },
+ "controls": {
+  "macer_latin_verse": {
+   "lines": 2269,
+   "words": 13967,
+   "within": {
+    "pairs": 11698,
+    "ES": 0.2645,
+    "SE": 0.0351
+   },
+   "within_len5": {
+    "pairs": 5956,
+    "ES": 0.2373,
+    "SE": 0.0166
+   },
+   "line_break": {
+    "pairs": 2192,
+    "ES": 0.0076,
+    "SE": 0.0092
+   }
+  },
+  "austen_english_prose": {
+   "lines": 10717,
+   "words": 122834,
+   "within": {
+    "pairs": 112117,
+    "ES": 0.0686,
+    "SE": 0.0604
+   },
+   "within_len5": {
+    "pairs": 10362,
+    "ES": 0.0468,
+    "SE": 0.07
+   },
+   "line_break": {
+    "pairs": 8595,
+    "ES": 0.0545,
+    "SE": 0.0545
+   }
+  },
+  "timm_schinner_sample": {
+   "lines": 1200,
+   "words": 10832,
+   "within": {
+    "pairs": 9632,
+    "ES": 0.0136,
+    "SE": 0.0051
+   },
+   "within_len5": {
+    "pairs": 2910,
+    "ES": 0.0063,
+    "SE": 0.0046
+   },
+   "line_break": {
+    "pairs": 1199,
+    "ES": -0.004,
+    "SE": 0.0036
+   }
+  },
+  "naibbe_sample": {
+   "lines": 1063,
+   "words": 34809,
+   "within": {
+    "pairs": 33746,
+    "ES": 0.0026,
+    "SE": 0.0009
+   },
+   "within_len5": {
+    "pairs": 16600,
+    "ES": 0.0031,
+    "SE": -0.0003
+   },
+   "line_break": {
+    "pairs": 1062,
+    "ES": 0.0074,
+    "SE": -0.005
+   }
+  }
+ },
+ "blocks_currier_b_IT": {
+  "scored": 83,
+  "not_scored": [],
+  "near_median": 0.2225,
+  "near_p90": 0.3194,
+  "near_max": 0.4155,
+  "criterion_near_gt_0.15_far_lt_0.05": 57,
+  "passing": [
+   "block001",
+   "block003",
+   "block004",
+   "block006",
+   "block007",
+   "block008",
+   "block009",
+   "block011",
+   "block012",
+   "block014",
+   "block015",
+   "block017",
+   "block018",
+   "block019",
+   "block022",
+   "block023",
+   "block025",
+   "block026",
+   "block027",
+   "block029",
+   "block030",
+   "block031",
+   "block032",
+   "block033",
+   "block036",
+   "block037",
+   "block039",
+   "block041",
+   "block042",
+   "block046",
+   "block047",
+   "block048",
+   "block050",
+   "block053",
+   "block054",
+   "block055",
+   "block056",
+   "block057",
+   "block058",
+   "block060",
+   "block061",
+   "block062",
+   "block063",
+   "block064",
+   "block065",
+   "block066",
+   "block067",
+   "block068",
+   "block069",
+   "block070",
+   "block072",
+   "block073",
+   "block078",
+   "block079",
+   "block080",
+   "block081",
+   "block082"
+  ],
+  "rows": {
+   "block000": {
+    "pairs": 250,
+    "ES": 0.0251,
+    "SE": 0.0106
+   },
+   "block001": {
+    "pairs": 258,
+    "ES": 0.1912,
+    "SE": 0.032
+   },
+   "block002": {
+    "pairs": 243,
+    "ES": 0.2314,
+    "SE": 0.053
+   },
+   "block003": {
+    "pairs": 269,
+    "ES": 0.2283,
+    "SE": 0.0093
+   },
+   "block004": {
+    "pairs": 251,
+    "ES": 0.3181,
+    "SE": 0.011
+   },
+   "block005": {
+    "pairs": 257,
+    "ES": 0.1649,
+    "SE": 0.0502
+   },
+   "block006": {
+    "pairs": 278,
+    "ES": 0.1532,
+    "SE": -0.0095
+   },
+   "block007": {
+    "pairs": 270,
+    "ES": 0.1983,
+    "SE": 0.0092
+   },
+   "block008": {
+    "pairs": 261,
+    "ES": 0.1828,
+    "SE": -0.0219
+   },
+   "block009": {
+    "pairs": 258,
+    "ES": 0.1711,
+    "SE": -0.0183
+   },
+   "block010": {
+    "pairs": 270,
+    "ES": 0.1125,
+    "SE": 0.0018
+   },
+   "block011": {
+    "pairs": 260,
+    "ES": 0.2363,
+    "SE": 0.0188
+   },
+   "block012": {
+    "pairs": 254,
+    "ES": 0.3194,
+    "SE": 0.0321
+   },
+   "block013": {
+    "pairs": 263,
+    "ES": 0.1898,
+    "SE": 0.0716
+   },
+   "block014": {
+    "pairs": 269,
+    "ES": 0.1685,
+    "SE": -0.0511
+   },
+   "block015": {
+    "pairs": 272,
+    "ES": 0.1539,
+    "SE": 0.0255
+   },
+   "block016": {
+    "pairs": 274,
+    "ES": 0.1546,
+    "SE": 0.0556
+   },
+   "block017": {
+    "pairs": 274,
+    "ES": 0.2879,
+    "SE": 0.044
+   },
+   "block018": {
+    "pairs": 273,
+    "ES": 0.251,
+    "SE": 0.0085
+   },
+   "block019": {
+    "pairs": 274,
+    "ES": 0.2853,
+    "SE": 0.0388
+   },
+   "block020": {
+    "pairs": 269,
+    "ES": 0.1493,
+    "SE": 0.0077
+   },
+   "block021": {
+    "pairs": 279,
+    "ES": 0.1477,
+    "SE": -0.0011
+   },
+   "block022": {
+    "pairs": 276,
+    "ES": 0.2344,
+    "SE": 0.034
+   },
+   "block023": {
+    "pairs": 275,
+    "ES": 0.1783,
+    "SE": 0.0026
+   },
+   "block024": {
+    "pairs": 277,
+    "ES": 0.1382,
+    "SE": 0.0171
+   },
+   "block025": {
+    "pairs": 274,
+    "ES": 0.2845,
+    "SE": 0.0038
+   },
+   "block026": {
+    "pairs": 271,
+    "ES": 0.3383,
+    "SE": 0.034
+   },
+   "block027": {
+    "pairs": 274,
+    "ES": 0.3239,
+    "SE": -0.0216
+   },
+   "block028": {
+    "pairs": 276,
+    "ES": 0.093,
+    "SE": -0.0084
+   },
+   "block029": {
+    "pairs": 268,
+    "ES": 0.1505,
+    "SE": -0.0237
+   },
+   "block030": {
+    "pairs": 275,
+    "ES": 0.2721,
+    "SE": 0.0034
+   },
+   "block031": {
+    "pairs": 272,
+    "ES": 0.2768,
+    "SE": -0.034
+   },
+   "block032": {
+    "pairs": 274,
+    "ES": 0.1921,
+    "SE": 0.0088
+   },
+   "block033": {
+    "pairs": 271,
+    "ES": 0.1558,
+    "SE": -0.0046
+   },
+   "block034": {
+    "pairs": 269,
+    "ES": 0.1198,
+    "SE": 0.0199
+   },
+   "block035": {
+    "pairs": 275,
+    "ES": 0.0932,
+    "SE": 0.0003
+   },
+   "block036": {
+    "pairs": 270,
+    "ES": 0.21,
+    "SE": -0.0317
+   },
+   "block037": {
+    "pairs": 270,
+    "ES": 0.2339,
+    "SE": -0.0481
+   },
+   "block038": {
+    "pairs": 274,
+    "ES": 0.1184,
+    "SE": -0.0198
+   },
+   "block039": {
+    "pairs": 269,
+    "ES": 0.1519,
+    "SE": 0.0391
+   },
+   "block040": {
+    "pairs": 269,
+    "ES": 0.3409,
+    "SE": 0.0526
+   },
+   "block041": {
+    "pairs": 265,
+    "ES": 0.2225,
+    "SE": -0.0334
+   },
+   "block042": {
+    "pairs": 265,
+    "ES": 0.2384,
+    "SE": 0.0264
+   },
+   "block043": {
+    "pairs": 266,
+    "ES": 0.1245,
+    "SE": 0.0264
+   },
+   "block044": {
+    "pairs": 270,
+    "ES": 0.2213,
+    "SE": 0.0537
+   },
+   "block045": {
+    "pairs": 269,
+    "ES": 0.08,
+    "SE": 0.058
+   },
+   "block046": {
+    "pairs": 274,
+    "ES": 0.2469,
+    "SE": 0.0023
+   },
+   "block047": {
+    "pairs": 277,
+    "ES": 0.2024,
+    "SE": 0.0076
+   },
+   "block048": {
+    "pairs": 271,
+    "ES": 0.2895,
+    "SE": -0.0293
+   },
+   "block049": {
+    "pairs": 273,
+    "ES": 0.2547,
+    "SE": 0.0598
+   },
+   "block050": {
+    "pairs": 274,
+    "ES": 0.4155,
+    "SE": 0.0381
+   },
+   "block051": {
+    "pairs": 275,
+    "ES": 0.1269,
+    "SE": -0.0008
+   },
+   "block052": {
+    "pairs": 273,
+    "ES": 0.1422,
+    "SE": 0.0337
+   },
+   "block053": {
+    "pairs": 270,
+    "ES": 0.2478,
+    "SE": -0.0081
+   },
+   "block054": {
+    "pairs": 272,
+    "ES": 0.36,
+    "SE": 0.0331
+   },
+   "block055": {
+    "pairs": 274,
+    "ES": 0.2727,
+    "SE": -0.0222
+   },
+   "block056": {
+    "pairs": 281,
+    "ES": 0.1654,
+    "SE": -0.0004
+   },
+   "block057": {
+    "pairs": 271,
+    "ES": 0.2374,
+    "SE": -0.016
+   },
+   "block058": {
+    "pairs": 271,
+    "ES": 0.1632,
+    "SE": 0.0212
+   },
+   "block059": {
+    "pairs": 277,
+    "ES": 0.2418,
+    "SE": 0.0781
+   },
+   "block060": {
+    "pairs": 272,
+    "ES": 0.2221,
+    "SE": -0.0007
+   },
+   "block061": {
+    "pairs": 273,
+    "ES": 0.2092,
+    "SE": -0.0139
+   },
+   "block062": {
+    "pairs": 277,
+    "ES": 0.2812,
+    "SE": 0.0056
+   },
+   "block063": {
+    "pairs": 272,
+    "ES": 0.2958,
+    "SE": -0.008
+   },
+   "block064": {
+    "pairs": 275,
+    "ES": 0.2364,
+    "SE": 0.0241
+   },
+   "block065": {
+    "pairs": 274,
+    "ES": 0.2424,
+    "SE": -0.0008
+   },
+   "block066": {
+    "pairs": 274,
+    "ES": 0.3179,
+    "SE": 0.0317
+   },
+   "block067": {
+    "pairs": 278,
+    "ES": 0.2727,
+    "SE": -0.0155
+   },
+   "block068": {
+    "pairs": 277,
+    "ES": 0.2378,
+    "SE": 0.0288
+   },
+   "block069": {
+    "pairs": 272,
+    "ES": 0.1938,
+    "SE": -0.0525
+   },
+   "block070": {
+    "pairs": 276,
+    "ES": 0.3248,
+    "SE": 0.0441
+   },
+   "block071": {
+    "pairs": 271,
+    "ES": 0.0922,
+    "SE": 0.0308
+   },
+   "block072": {
+    "pairs": 278,
+    "ES": 0.2232,
+    "SE": -0.0045
+   },
+   "block073": {
+    "pairs": 272,
+    "ES": 0.1973,
+    "SE": 0.0031
+   },
+   "block074": {
+    "pairs": 272,
+    "ES": 0.2528,
+    "SE": 0.0941
+   },
+   "block075": {
+    "pairs": 271,
+    "ES": 0.1316,
+    "SE": 0.0586
+   },
+   "block076": {
+    "pairs": 272,
+    "ES": 0.0951,
+    "SE": -0.0131
+   },
+   "block077": {
+    "pairs": 273,
+    "ES": 0.1199,
+    "SE": 0.0343
+   },
+   "block078": {
+    "pairs": 270,
+    "ES": 0.3288,
+    "SE": 0.0286
+   },
+   "block079": {
+    "pairs": 275,
+    "ES": 0.2239,
+    "SE": -0.0343
+   },
+   "block080": {
+    "pairs": 272,
+    "ES": 0.243,
+    "SE": 0.0017
+   },
+   "block081": {
+    "pairs": 274,
+    "ES": 0.2292,
+    "SE": 0.0023
+   },
+   "block082": {
+    "pairs": 275,
+    "ES": 0.3454,
+    "SE": -0.0054
+   }
+  }
+ },
+ "external": {
+  "seraphinianus": {
+   "lines": 7747,
+   "words": 45865,
+   "within": {
+    "pairs": 37354,
+    "ES": 0.231,
+    "SE": 0.0936
+   },
+   "within_len5": {
+    "pairs": 18067,
+    "ES": 0.1365,
+    "SE": 0.0642
+   },
+   "line_break": {
+    "pairs": 7203,
+    "ES": 0.0552,
+    "SE": 0.0662
+   }
+  },
+  "gibberish": {
+   "scored": 36,
+   "not_scored": [
+    "Gibberish - DC_03.txt",
+    "Gibberish - DC_24.txt"
+   ],
+   "near_median": 0.0819,
+   "near_p90": 0.1681,
+   "near_max": 0.3304,
+   "criterion_near_gt_0.15_far_lt_0.05": 2,
+   "passing": [
+    "Gibberish - DC_09.txt",
+    "Gibberish - DC_16.txt"
+   ],
+   "rows": {
+    "Gibberish - DA_01.txt": {
+     "pairs": 212,
+     "ES": 0.0871,
+     "SE": -0.0551
+    },
+    "Gibberish - DA_02.txt": {
+     "pairs": 353,
+     "ES": 0.1681,
+     "SE": 0.1536
+    },
+    "Gibberish - DC_01.txt": {
+     "pairs": 362,
+     "ES": 0.0661,
+     "SE": 0.0293
+    },
+    "Gibberish - DC_04.txt": {
+     "pairs": 267,
+     "ES": 0.1159,
+     "SE": 0.0705
+    },
+    "Gibberish - DC_05.txt": {
+     "pairs": 199,
+     "ES": -0.0087,
+     "SE": -0.0845
+    },
+    "Gibberish - DC_06.txt": {
+     "pairs": 298,
+     "ES": 0.1351,
+     "SE": 0.1068
+    },
+    "Gibberish - DC_08.txt": {
+     "pairs": 245,
+     "ES": 0.0351,
+     "SE": -0.107
+    },
+    "Gibberish - DC_09.txt": {
+     "pairs": 214,
+     "ES": 0.1891,
+     "SE": -0.0157
+    },
+    "Gibberish - DC_10.txt": {
+     "pairs": 219,
+     "ES": -0.0906,
+     "SE": 0.0234
+    },
+    "Gibberish - DC_11.txt": {
+     "pairs": 220,
+     "ES": -0.0446,
+     "SE": 0.028
+    },
+    "Gibberish - DC_12.txt": {
+     "pairs": 204,
+     "ES": -0.0249,
+     "SE": 0.0457
+    },
+    "Gibberish - DC_15.txt": {
+     "pairs": 477,
+     "ES": 0.0864,
+     "SE": 0.0228
+    },
+    "Gibberish - DC_16.txt": {
+     "pairs": 335,
+     "ES": 0.3304,
+     "SE": -0.0238
+    },
+    "Gibberish - DC_18.txt": {
+     "pairs": 419,
+     "ES": 0.1277,
+     "SE": 0.0827
+    },
+    "Gibberish - DC_20.txt": {
+     "pairs": 271,
+     "ES": 0.0389,
+     "SE": 0.0655
+    },
+    "Gibberish - DC_21.txt": {
+     "pairs": 270,
+     "ES": 0.0559,
+     "SE": 0.0386
+    },
+    "Gibberish - DC_22.txt": {
+     "pairs": 147,
+     "ES": 0.048,
+     "SE": 0.0376
+    },
+    "Gibberish - DC_23.txt": {
+     "pairs": 119,
+     "ES": 0.1391,
+     "SE": 0.0878
+    },
+    "Gibberish - DC_25.txt": {
+     "pairs": 154,
+     "ES": 0.0258,
+     "SE": -0.0107
+    },
+    "Gibberish - DC_26.txt": {
+     "pairs": 226,
+     "ES": 0.0705,
+     "SE": -0.019
+    },
+    "Gibberish - DC_27.txt": {
+     "pairs": 329,
+     "ES": 0.0866,
+     "SE": 0.0544
+    },
+    "Gibberish - DC_28.txt": {
+     "pairs": 213,
+     "ES": 0.0491,
+     "SE": -0.0174
+    },
+    "Gibberish - DC_29.txt": {
+     "pairs": 183,
+     "ES": 0.0379,
+     "SE": 0.0074
+    },
+    "Gibberish - DC_30.txt": {
+     "pairs": 320,
+     "ES": 0.0017,
+     "SE": 0.0009
+    },
+    "Gibberish - DC_31.txt": {
+     "pairs": 353,
+     "ES": 0.1183,
+     "SE": 0.0173
+    },
+    "Gibberish - DC_32.txt": {
+     "pairs": 278,
+     "ES": 0.2238,
+     "SE": 0.1818
+    },
+    "Gibberish - DC_33.txt": {
+     "pairs": 186,
+     "ES": 0.1053,
+     "SE": -0.0307
+    },
+    "Gibberish - DC_34.txt": {
+     "pairs": 273,
+     "ES": 0.014,
+     "SE": 0.0429
+    },
+    "Gibberish - DC_35.txt": {
+     "pairs": 264,
+     "ES": 0.0792,
+     "SE": 0.0981
+    },
+    "Gibberish - DC_36.txt": {
+     "pairs": 195,
+     "ES": 0.1124,
+     "SE": 0.0126
+    },
+    "Gibberish - DC_37.txt": {
+     "pairs": 315,
+     "ES": 0.1467,
+     "SE": 0.0084
+    },
+    "Gibberish - DC_38.txt": {
+     "pairs": 290,
+     "ES": 0.0819,
+     "SE": 0.0784
+    },
+    "Gibberish - DC_39.txt": {
+     "pairs": 310,
+     "ES": -0.0105,
+     "SE": -0.0414
+    },
+    "Gibberish - DC_40.txt": {
+     "pairs": 223,
+     "ES": 0.1346,
+     "SE": 0.0107
+    },
+    "Gibberish - DC_41.txt": {
+     "pairs": 148,
+     "ES": 0.0053,
+     "SE": 0.0361
+    },
+    "Gibberish - DC_42.txt": {
+     "pairs": 340,
+     "ES": 0.1532,
+     "SE": 0.1414
+    }
+   }
+  }
+ },
+ "decisions": {
+  "R1_ZL_near_ge_0.15_and_far_le_0.03": true,
+  "R2_planted_median_near_over_manuscript": 1.035,
+  "R2_positive_control_passes": true,
+  "R3_manuscript_far_exceeds_all_planted": true,
+  "R3_residue_manuscript_minus_planted_median": 0.0084,
+  "R4_austen_english_prose_far_ge_third_of_near": true,
+  "R4_macer_latin_verse_far_ge_third_of_near": false,
+  "R4_macer_shows_manuscript_pattern": false,
+  "R4_timm_near_le_0.10": true,
+  "R5_IT_hand1_near_ge_0.08_far_le_0.03": true,
+  "R5_IT_hand2_near_ge_0.08_far_le_0.03": true,
+  "R5_IT_hand3_near_ge_0.08_far_le_0.03": true,
+  "R6_IT_len5_near_ge_0.10_far_le_0.03": true,
+  "R7_IT_line_break_near_le_0.05": true,
+  "R5_ZL_hand1_near_ge_0.08_far_le_0.03": true,
+  "R5_ZL_hand2_near_ge_0.08_far_le_0.03": true,
+  "R5_ZL_hand3_near_ge_0.08_far_le_0.03": true,
+  "R6_ZL_len5_near_ge_0.10_far_le_0.03": true,
+  "R7_ZL_line_break_near_le_0.05": true
+ },
+ "post_hoc": {
+  "manuscript_first_first": 0.0524,
+  "planted_first_first_min_median_max": [
+   0.0093,
+   0.0131,
+   0.0156
+  ],
+  "manuscript_last_last": 0.0136,
+  "planted_last_last_min_median_max": [
+   0.0023,
+   0.0043,
+   0.0058
+  ],
+  "macer_near_all_letters": 0.2645,
+  "macer_near_vowel_or_consonant_only": 0.1143,
+  "blocks_above_volunteer_p90": 57,
+  "blocks_above_volunteer_max": 5
+ }
+}
