@@ -1,5 +1,13 @@
 # Voynich : carnet de recherche et expériences
 
+## Round 11 · Là où le texte reprend · 20 décembre 2026
+
+[Rapport français](research/2026-12-20-round-11/README.md) · [Bilan ASCII](research/2026-12-20-round-11/CONSTAT.txt) · [English summary](research/2026-12-20-round-11/SUMMARY_EN.md) · [Dossier de vérification](sources/README.md#round-11)
+
+**`chdy.okol` et `chdy<->ykol`.** Le point note un espace. La balise `<->` signale une ligne interrompue par un dessin selon la transcription. Dans les groupes comparables, la part de `y` face à `o` passe de 20 à 47 % en ZL et de 26 à 44 % en IT. La ligne f48v.8 montre l'ordre inverse. Les deux transcriptions du même livre permettent de décrire une préférence locale. On ignore si ces formes ont le même sens.
+
+**English.** What changes where a line resumes? A second comparison excludes all four letters usually avoided at that position. A preference still appears. On 104 lines with identical choices the restart model falls behind a line-start model. The mechanism remains open. All manuscript evidence here comes from ASCII files.
+
 ## Round 8 bis · 20 décembre 2026
 
 **We tested the revised cutoff on 800 fresh simulated books.** It detected 198 of 200 first-word edits at book level, with no false alarms in 600 matched controls. The 43 pairs of Voynich passages fell well outside the expected range for this specific procedure. A recurring formula and a separately chosen preceding word remain compatible. No word meaning has been verified.
