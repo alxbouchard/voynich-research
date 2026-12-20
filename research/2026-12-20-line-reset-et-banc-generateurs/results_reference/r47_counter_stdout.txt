@@ -1,0 +1,85 @@
+R47 COUNTER-TEST: final->initial association across line breaks vs within-line joins
+Statistic T = mean held-out PMI(final char, next initial char) minus its EXACT within-page
+permutation expectation (cancels line-start/line-end letter marginals). beta = T_type / T_MID.
+Uncertainty: join-level exclusion ([a:b], ?, @-codes, comma spaces); <-> treated as physical GAP.
+Decision: RESET-LIKE needs beta_BREAK upper CI<0.5 AND BREAK<EDGE_L,EDGE_R; CONTINUITY needs lower CI>0.5.
+No claim of decipherment; patterns only.
+
+=== MAIN (lenient, by Currier language; permutation within page) ===
+[Currier A] MID-trained PMI, test leaf held out; train_joins=5504 leaves=54
+   type        N  T_mnats/join     z   p_perm   beta=T/T_MID  95%CI
+   MID      5504     129.50   24.05   0.0050     1.00  [ 1.00, 1.00]
+   EDGE_L   1276     114.83   12.22   0.0050     0.89  [ 0.73, 1.05]
+   EDGE_R   1133     118.64    9.05   0.0050     0.92  [ 0.72, 1.15]
+   GAP       477      22.20    1.71   0.0448     0.17  [-0.02, 0.40]
+   BREAK    1184       3.21    0.28   0.4229     0.02  [-0.12, 0.16]
+   PARA       33     -39.86   -1.25   0.8756    -0.31  [-0.90, 0.27]
+   BREAK-MID      -126.29 mnats [-147.61,-106.48]  P_boot(diff>=0)=0.0020
+   BREAK-EDGE_L   -111.61 mnats [-142.91, -81.77]  P_boot(diff>=0)=0.0020
+   BREAK-EDGE_R   -115.42 mnats [-144.72, -83.50]  P_boot(diff>=0)=0.0020
+   BREAK-GAP       -18.99 mnats [ -56.80,  15.51]  P_boot(diff>=0)=0.1257
+   VERDICT A : RESET-LIKE at line breaks, beyond edge effects (proposal direction): beta_BREAK=0.02 CI[-0.12,0.16] P(B>=EDGE_L)=0.0020 P(B>=EDGE_R)=0.0020; GAP beta=0.17 CI[-0.02, 0.40] P(BREAK>=GAP)=0.1257
+[Currier B] MID-trained PMI, test leaf held out; train_joins=14013 leaves=40
+   type        N  T_mnats/join     z   p_perm   beta=T/T_MID  95%CI
+   MID     14013     284.07   60.07   0.0050     1.00  [ 1.00, 1.00]
+   EDGE_L   2107     297.90   26.24   0.0050     1.05  [ 0.96, 1.14]
+   EDGE_R   2003     284.62   21.50   0.0050     1.00  [ 0.86, 1.11]
+   GAP       197      47.02    1.84   0.0299     0.17  [ 0.01, 0.27]
+   BREAK    1840       5.80    0.56   0.2687     0.02  [-0.04, 0.08]
+   PARA      340       7.11    0.52   0.2736     0.03  [-0.09, 0.16]
+   BREAK-MID      -278.27 mnats [-305.51,-254.45]  P_boot(diff>=0)=0.0020
+   BREAK-EDGE_L   -292.09 mnats [-328.75,-256.22]  P_boot(diff>=0)=0.0020
+   BREAK-EDGE_R   -278.82 mnats [-321.36,-233.92]  P_boot(diff>=0)=0.0020
+   BREAK-GAP       -41.21 mnats [ -74.07,   5.70]  P_boot(diff>=0)=0.0499
+   VERDICT B : RESET-LIKE at line breaks, beyond edge effects (proposal direction): beta_BREAK=0.02 CI[-0.04,0.08] P(B>=EDGE_L)=0.0020 P(B>=EDGE_R)=0.0020; GAP beta=0.17 CI[ 0.01, 0.27] P(BREAK>=GAP)=0.0499
+
+=== MESSAGE-FREE CONTROLS (generator calibration: continuous should give beta~1, reset beta~0) ===
+  Markov continuous      A: MID T=163.7 p=0.020 b=1.00[ 1.00, 1.00] | BREAK T=189.4 p=0.020 b=1.16[ 0.94, 1.45] | GAP T=133.6 p=0.020 b=0.82[ 0.56, 1.05] | EDGE_L T=140.3 p=0.020 b=0.86[ 0.64, 1.07]
+  Markov continuous      B: MID T=320.5 p=0.020 b=1.00[ 1.00, 1.00] | BREAK T=285.5 p=0.020 b=0.89[ 0.80, 0.99] | GAP T=263.7 p=0.020 b=0.82[ 0.53, 0.98] | EDGE_L T=331.6 p=0.020 b=1.03[ 0.94, 1.13]
+  Markov line-reset      A: MID T=171.3 p=0.020 b=1.00[ 1.00, 1.00] | BREAK T=25.6 p=0.020 b=0.15[-0.04, 0.34] | GAP T=156.3 p=0.020 b=0.91[ 0.57, 1.26] | EDGE_L T=165.3 p=0.020 b=0.96[ 0.77, 1.18]
+  Markov line-reset      B: MID T=296.1 p=0.020 b=1.00[ 1.00, 1.00] | BREAK T=-3.3 p=0.569 b=-0.01[-0.09, 0.07] | GAP T=235.3 p=0.020 b=0.79[ 0.48, 1.04] | EDGE_L T=318.4 p=0.020 b=1.08[ 0.98, 1.17]
+  word-shuffled in page  A: MID T=2.3 p=0.196 b=1.00[ 1.00, 1.00] | BREAK T=-9.1 p=0.941 b=-3.92[-28.94, 0.49] | GAP T=-3.2 p=0.627 b=-1.39[-9.40, 7.36] | EDGE_L T=4.5 p=0.078 b=1.93[-1.64,27.19]
+  word-shuffled in page  B: MID T=0.3 p=0.373 b=1.00[ 1.00, 1.00] | BREAK T=0.1 p=0.510 b=0.41[-23.12,12.71] | GAP T=9.2 p=0.235 b=32.82[-34.43,144.24] | EDGE_L T=1.6 p=0.333 b=5.54[-6.17,22.56]
+
+=== SENSITIVITY: strict whole-line exclusion; near-copy joins (edit<=1) removed ===
+  STRICT A : RESET-LIKE at line breaks, beyond edge effects (proposal direction): beta_BREAK=0.15 CI[-0.12,0.47] P(B>=EDGE_L)=0.0033 P(B>=EDGE_R)=0.0033; GAP beta=0.46 CI[ 0.02, 1.15] P(BREAK>=GAP)=0.1661
+  NOCOPY A : RESET-LIKE at line breaks, beyond edge effects (proposal direction): beta_BREAK=0.00 CI[-0.15,0.14] P(B>=EDGE_L)=0.0033 P(B>=EDGE_R)=0.0033; GAP beta=0.13 CI[-0.04, 0.32] P(BREAK>=GAP)=0.1628
+  STRICT B : RESET-LIKE at line breaks, beyond edge effects (proposal direction): beta_BREAK=-0.05 CI[-0.18,0.06] P(B>=EDGE_L)=0.0033 P(B>=EDGE_R)=0.0033; GAP beta=-0.04 CI[-0.31, 0.14] P(BREAK>=GAP)=0.3721
+  NOCOPY B : RESET-LIKE at line breaks, beyond edge effects (proposal direction): beta_BREAK=0.01 CI[-0.05,0.08] P(B>=EDGE_L)=0.0033 P(B>=EDGE_R)=0.0033; GAP beta=0.17 CI[ 0.05, 0.27] P(BREAK>=GAP)=0.0233
+
+=== DO BREAKS HAVE THEIR OWN (DIFFERENT) ASSOCIATION? equal training size ===
+  A: train MID(n=1184) -> MID T=120.2 p=0.010, BREAK T=12.2 p=0.139 | train BREAK(n=1184) -> BREAK T=-3.9 p=0.792, MID T=40.8 p=0.010, GAP T=35.2 p=0.010
+  B: train MID(n=1840) -> MID T=261.7 p=0.010, BREAK T=6.0 p=0.267 | train BREAK(n=1840) -> BREAK T=-5.1 p=0.861, MID T=-15.3 p=1.000, GAP T=21.6 p=0.030
+
+=== JOINT STRATA L/H/I (own training per stratum; Bonferroni over eligible strata) ===
+  skip A/1/T MID=115 BREAK=22
+  skip B/2/C MID=219 BREAK=48
+  skip B/5/T MID=177 BREAK=24
+  skip B/@/S MID=301 BREAK=32
+  eligible strata K=9; alpha per stratum=0.0056 (one-sided 0.025/K for contrasts)
+  A/1/H MID N=3470 T=125.0 p=0.089 | BREAK N=930 T=8.4 p_adj=1.000
+      BREAK attenuated but not below line-edge joins (edge effect, not break-specific): beta_BREAK=0.07 CI[-0.12,0.23] P(B>=EDGE_L)=0.0033 P(B>=EDGE_R)=0.0033; GAP beta=0.14 CI[-0.05, 0.41] P(BREAK>=GAP)=0.2757
+  A/1/P MID N=1466 T=124.3 p=0.089 | BREAK N=168 T=-11.7 p_adj=1.000
+      BREAK attenuated but not below line-edge joins (edge effect, not break-specific): beta_BREAK=-0.09 CI[-0.39,0.27] P(B>=EDGE_L)=0.0033 P(B>=EDGE_R)=0.0033; GAP beta=0.39 CI[ 0.13, 0.93] P(BREAK>=GAP)=0.0432
+  A/3/S MID N=453 T=0.0 p=1.000 | BREAK N=64 T=0.0 p_adj=1.000
+      INCONCLUSIVE: interior association not established
+  B/2/B MID N=3652 T=340.0 p=0.089 | BREAK N=616 T=-27.5 p_adj=1.000
+      BREAK attenuated but not below line-edge joins (edge effect, not break-specific): beta_BREAK=-0.08 CI[-0.16,0.00] P(B>=EDGE_L)=0.0033 P(B>=EDGE_R)=0.0033; GAP beta=0.25 CI[-0.16, 0.56] P(BREAK>=GAP)=0.0616
+  B/2/H MID N=1298 T=230.5 p=0.089 | BREAK N=186 T=53.7 p_adj=0.267
+      PARTIAL attenuation: beta_BREAK=0.23 CI[0.06,0.54] P(B>=EDGE_L)=0.0033 P(B>=EDGE_R)=0.0033; GAP beta=0.26 CI[ 0.01, 0.62] P(BREAK>=GAP)=0.4219
+  B/2/T MID N=1164 T=239.5 p=0.089 | BREAK N=128 T=-5.0 p_adj=1.000
+      BREAK attenuated but not below line-edge joins (edge effect, not break-specific): beta_BREAK=-0.02 CI[-0.40,0.10] P(B>=EDGE_L)=0.0033 P(B>=EDGE_R)=0.0033
+  B/3/H MID N=311 T=97.5 p=0.089 | BREAK N=48 T=-31.8 p_adj=1.000
+      INCONCLUSIVE: beta_BREAK=-0.33 CI[-1.05,0.66] P(B>=EDGE_L)=0.0033 P(B>=EDGE_R)=0.0033; GAP beta=-0.62 CI[-0.81, 0.27] P(BREAK>=GAP)=0.7608
+  B/3/S MID N=6582 T=284.9 p=0.089 | BREAK N=718 T=15.4 p_adj=1.000
+      BREAK attenuated but not below line-edge joins (edge effect, not break-specific): beta_BREAK=0.05 CI[-0.05,0.19] P(B>=EDGE_L)=0.0033 P(B>=EDGE_R)=0.0033
+  B/5/H MID N=309 T=79.5 p=0.089 | BREAK N=40 T=-43.1 p_adj=1.000
+      BREAK attenuated but not below line-edge joins (edge effect, not break-specific): beta_BREAK=-0.54 CI[-1.03,-0.21] P(B>=EDGE_L)=0.0033 P(B>=EDGE_R)=0.0033; GAP beta=0.32 CI[-0.34, 1.37] P(BREAK>=GAP)=0.0033
+
+=== SCREENING ===
+  A: P-lines=1557 strict-clean=782 lines_with_<->=429 comma_spaces=809 unclean_words=377
+     joins: {'MID': 5504, 'EDGE_L': 1276, 'EDGE_R': 1133, 'GAP': 488, 'BREAK': 1184, 'PARA': 87} strict: {'MID': 2411, 'EDGE_L': 740, 'EDGE_R': 686, 'GAP': 249, 'BREAK': 358, 'PARA': 25}
+  B: P-lines=2467 strict-clean=1126 lines_with_<->=177 comma_spaces=1631 unclean_words=484
+     joins: {'MID': 14013, 'EDGE_L': 2107, 'EDGE_R': 2003, 'GAP': 203, 'BREAK': 1840, 'PARA': 360} strict: {'MID': 6118, 'EDGE_L': 1100, 'EDGE_R': 1098, 'GAP': 88, 'BREAK': 417, 'PARA': 103}
+
+runtime 1.9s
