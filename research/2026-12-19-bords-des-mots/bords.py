@@ -445,11 +445,13 @@ def run(seraphinianus: Path | None, gibberish: Path | None) -> dict:
 
     # R2 and R3: planted seam control on the Currier B lines of IT.
     b_it = [ln for ln in it if ln["lang"] == "B"]
-    near, far = [], []
+    near, far, first_first, last_last = [], [], [], []
     for seed in PLANTED_SEEDS:
         pairs = within_pairs(planted_text(b_it, seed))
         near.append(round(excess(pairs, "ES", f"planted|{seed}"), 4))
         far.append(round(excess(pairs, "SE", f"planted|{seed}"), 4))
+        first_first.append(round(excess(pairs, "SS", f"planted|{seed}"), 4))   # post hoc
+        last_last.append(round(excess(pairs, "EE", f"planted|{seed}"), 4))     # post hoc
     target = ms["IT"]["B"]["within"]
     res["planted"] = {
         "manuscript_near": target["ES"], "manuscript_far": target["SE"],
@@ -480,6 +482,27 @@ def run(seraphinianus: Path | None, gibberish: Path | None) -> dict:
         res["external"][key] = (control(reader(path), key) if key == "seraphinianus"
                                 else scored(reader(path)))
     res["decisions"] = decide(res)
+
+    # Post hoc: added after the first run and after its figures were seen. Not part of
+    # the protocol and not used by any decision. See METHODS.md, "After the first run".
+    def span(values):
+        return [min(values), sorted(values)[len(values) // 2], max(values)]
+
+    macer_pairs = within_pairs(read_macer(checked("macer")))
+    classes = [("v" if a[-1] in "aeiouy" else "c", "v" if b[0] in "aeiouy" else "c")
+               for a, b in macer_pairs]
+    post = {
+        "manuscript_first_first": target["SS"], "planted_first_first_min_median_max": span(first_first),
+        "manuscript_last_last": target["EE"], "planted_last_last_min_median_max": span(last_last),
+        "macer_near_all_letters": res["controls"]["macer_latin_verse"]["within"]["ES"],
+        "macer_near_vowel_or_consonant_only": round(excess(classes, "ES", "macer|vc"), 4),
+    }
+    gib = res["external"]["gibberish"]
+    if not isinstance(gib, str):
+        rows = res["blocks_currier_b_IT"]["rows"].values()
+        post["blocks_above_volunteer_p90"] = sum(r["ES"] > gib["near_p90"] for r in rows)
+        post["blocks_above_volunteer_max"] = sum(r["ES"] > gib["near_max"] for r in rows)
+    res["post_hoc"] = post
     return res
 
 
@@ -567,6 +590,9 @@ def show(res: dict) -> None:
     print("\nDecisions")
     for k, v in res["decisions"].items():
         print(f"  {k}: {v}")
+    print("\nPost hoc, not part of the protocol")
+    for k, v in res["post_hoc"].items():
+        print(f"  {k}: {v}")
 
 
 def main() -> int:
@@ -582,6 +608,7 @@ def main() -> int:
         got = dict(flatten(json.loads(json.dumps(res))))
         skipped = [k for k in want if k.startswith("/external/") and
                    isinstance(res["external"][k.split("/")[2]], str)]
+        skipped += [k for k in want if k.startswith("/post_hoc/blocks_above_volunteer") and k not in got]
         bad = []
         for key in sorted(set(want) | set(got)):
             if key in skipped or (key.startswith("/external/") and key not in want):
