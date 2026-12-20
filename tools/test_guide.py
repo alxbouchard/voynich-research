@@ -69,6 +69,41 @@ class Navigation(unittest.TestCase):
         self.assertEqual(hashlib.sha256(package.read_bytes()).hexdigest(),
                          "789c9352b1ed8f1c4e1bc4c9a54f5e0b433714abae0c74556bc9ee5336d2442a")
 
+    def test_round11_ascii_restart_and_limits(self):
+        row = guide.by_id("R11")
+        self.assertIn("R11", {r["id"] for r in guide.search("round 11")})
+        folder = row["folder"]
+        self.assertEqual(folder, "research/2026-12-20-round-11")
+        self.assertFalse(row["unresolved_programs"])
+        self.assertIn(folder + "/PROTOCOL.md", row["documents"])
+        self.assertEqual(data(folder + "/results/observed/decision.json"),
+                         {"Y": True, "Q": True, "location": True})
+        inventory = data(folder + "/results/observed/inventory.json")
+        loc = data(folder + "/results/observed/location.json")
+        mix = data(folder + "/results/three/diagnostic.json")
+        short = data(folder + "/results/short/observed.json")
+        self.assertTrue(short["both"])
+        for ed, count, hits, baseline, passed in (("ZL", 599, 134, 43, 1),
+                                                   ("IT", 621, 139, 42, 0)):
+            inv = inventory[ed]
+            self.assertEqual(inv["continued_D"] - inv["continued_D_unknown_initial"], count)
+            self.assertEqual((inv["continued_D_bare"], inv["opening_D_bare"]), (0, 2))
+            self.assertEqual(loc[ed]["primary"]["D"]["hits"], hits)
+            paired = loc[ed]["sensitivity"]["same_candidates"]
+            self.assertEqual((paired["lines"], paired["D"]["hits"], paired["L"]["hits"]),
+                             (104, 40, baseline))
+            self.assertEqual(mix[ed]["base"]["score"]["decision"], passed)
+            self.assertEqual(short[ed]["primary"]["positive"], 5)
+        manifest = ROOT / folder / "MANIFEST.sha256"
+        self.assertEqual(hashlib.sha256(manifest.read_bytes()).hexdigest(),
+                         "a7936a1c8bb74dbac0b5116dd23d2d044a287b83eb9ba7050ab4e31657c5c96a")
+        for line in manifest.read_text().splitlines():
+            value, rel = line.split(maxsplit=1)
+            self.assertEqual(hashlib.sha256((ROOT / folder / rel).read_bytes()).hexdigest(), value)
+        package = ROOT / "sources/Voynich-Round-11-2026-12-20.zip"
+        self.assertEqual(hashlib.sha256(package.read_bytes()).hexdigest(),
+                         "6ef33dbf2f0818da931e62f9f4b683f94f4d79628501ce719b531b467c69995f")
+
     def test_round8b_disjoint_sets_and_decision(self):
         row = guide.by_id("R8B")
         self.assertIn("R8B", {r["id"] for r in guide.search("round 8 bis")})

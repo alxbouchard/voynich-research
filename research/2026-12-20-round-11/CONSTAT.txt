@@ -1,0 +1,74 @@
+VOYNICH / MS 408                                        ROUND 11
+LA OU LE TEXTE REPREND                                  20 DEC 2026
+==================================================================
+
+Seules les transcriptions ASCII et leurs balises ont servi. Le point
+note un espace. <-> indique une interruption de la ligne par un dessin
+selon la transcription. Les caracteres EVA designent des formes.
+
+1    MEME FIN, DEBUT DIFFERENT
+------------------------------------------------------------------
+     f94v.11     chdy<->ykol          f95r1.9    chdy.okol
+     f26r.4      qokedy<->ytedy       f26v.2     qokedy.otedy
+
+A gauche de la coupure, le groupe precedent est le meme dans chaque
+paire. A droite, seule l'initiale change. Ce sont les deux seules
+paires aussi strictes communes aux deux editions pour ce test.
+
+Parmi les graphies yR et oR de meme fin R en k ou t suivi d'au moins
+un caractere, le y devient plus frequent a la reprise. Parmi yR, oR et
+qoR, le qo apparait davantage en debut de ligne.
+
+    Taux ponderes                      ZL 3b           IT 2a
+    y  / espace -> reprise          20.0 -> 47.4 %   25.7 -> 44.0 %
+    qo / debut  -> reprise          59.9 -> 18.0 %   58.9 -> 18.5 %
+
+Les deux comparaisons utilisent des groupes differents. Elles portent
+respectivement sur 48 et 45 reprises ZL, 62 et 49 IT. Les editions
+decrivent le meme livre.
+
+2    UNE AUTRE FAMILLE
+------------------------------------------------------------------
+     f47v.11     chdy.chy.key.chyky<->dchy.daiin.chy
+     f10r.8      otol.chol.cholor<->chol
+     f49r.3      dsho<->dchor.dchor
+
+Apres une interruption en cours de paragraphe, aucun k, t, p ou f
+initial parmi 599 debuts lisibles ZL et 621 IT. Cinq et six autres
+debuts sont incertains. Les ouvertures de paragraphe ont des exceptions.
+La notation Currier pourrait en presenter une autre a f41r.4.
+
+Enlevons de la comparaison les groupes contenant l'un de ces quatre
+caracteres, ou qu'il se trouve. Devant une meme suite en ch ou sh,
+la forme avec d, y ou s apparait plus souvent apres la coupure.
+
+    Apres un point             A la reprise           Taux ponderes
+    ZL       3 / 115              14 / 43              2.2 -> 34.5 %
+    IT       8 / 164              16 / 50              4.6 -> 34.0 %
+
+Cinq cahiers sur neuf montrent l'ecart, quatre sont a egalite. C'est
+un controle exploratoire. Eviter uniquement les quatre initiales ne
+suffit pas a rendre compte de cette association.
+
+3    CE QUE LA REGLE NE FAIT PAS
+------------------------------------------------------------------
+     f33v.5       dy<->ykar
+     f33v.6     oldy<->okar
+
+Meme page, meme finale dy a gauche, meme coupure et meme fin kar a
+droite. La place ne donne donc pas a elle seule la bonne forme.
+
+Quand une coupure est cachee, la regle la retrouve sur 134/270 lignes
+ZL et 139/322 lignes IT. La base en trouve 107 et 112. Sur les 104 cas
+a choix identiques, la regle en trouve 40. Une regle de debut de ligne
+en trouve 43 et 42. Le test de melange ne franchit son seuil qu'en ZL.
+
+VERDICT    Une preference d'ecriture locale tient dans ces lectures.
+           On ignore si le scribe modifiait un meme groupe, choisissait
+           un groupe different ou si le decoupage explique une partie
+           de l'effet. Aucun mot n'a recu de traduction verifiee.
+
+Dossier    README.md, METHODS_EN.md, ORIGINS.md, results/
+Credit     ZL, R. Zandbergen et G. Landini. IT, T. Takahashi.
+           Piste BTTP1605, fiche GitHub 23. Antecedent MarcoP, 2019.
+Audit      python3 -I -B verify.py     (depuis le dossier de l'etude)

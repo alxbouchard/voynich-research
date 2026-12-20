@@ -2,6 +2,10 @@
 
 [Proposer un test avec des critères de décision](../.github/ISSUE_TEMPLATE/discriminating-test.md) · [Aider à retrouver une source](../sources/README.md) · [Consignes de contribution](../CONTRIBUTING.md)
 
+## 20 décembre 2026 · Où s'arrête la convention de reprise ?
+
+Le [Round 11](../research/2026-12-20-round-11/README.md) établit des préférences de position dans deux transcriptions ASCII. Une explication limitée aux quatre initiales évitées laisse aussi un écart sur les groupes sans ces lettres. Il serait prématuré de fusionner `ykol` et `okol`. Pour le faire, il faudrait reconnaître la même unité indépendamment des initiales en question, par exemple dans un passage parallèle identifié avant mesure et disposé autrement. Il faudrait aussi distinguer un choix de groupes entiers d'une variation d'écriture et des décisions de segmentation. Les essais de localisation et de mélange ne tranchent pas. Conserver les seuils et clore cette série.
+
 ## 20 décembre 2026 · Décision après le Round 8 bis
 
 Le [nouveau lot](../research/2026-12-20-round-8b/README.md) permet une application exploratoire du test de retouche du premier mot. Les 43 paires sur 17 bifeuillets du groupe B s’écartent du procédé précis simulé. Les deux explications concurrentes proches de zéro restent possibles. Les deux lots et le score historique sont désormais connus. Arrêt de cette piste avec ce matériel. La distinction entre un mot choisi séparément et une formule répétée demanderait une prédiction différente avec des témoins qui permettent de les départager et des observations nouvelles.

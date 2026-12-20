@@ -12,6 +12,10 @@ Le texte latin César et ses dérivés normalisés restent sous CC BY-SA 4.0 sel
 
 Les sources intégrales non autorisées à la redistribution de certains décodeurs ne sont pas ajoutées. Les scripts d'acquisition conservent leurs versions et empreintes. Les traductions revendiquées par des projets tiers ne sont pas redistribuées comme résultats de ce projet.
 
+### Round 11 · Transcriptions ASCII et balises de reprise
+
+Le [dossier des sources](research/2026-12-20-round-11/ORIGINS.md) donne les crédits, versions et empreintes de ZL, IT, GC, CD et FG. Le [dossier de vérification](sources/README.md#round-11) contient méthodes, code, exemples brefs et résultats dérivés. Les fichiers de transcription complets restent soumis aux conditions de leurs auteurs. La [fiche 23](https://github.com/alxbouchard/voynich-research/issues/23) et la discussion de 2019 sont créditées dans le rapport.
+
 ### Matériaux des phases 37 à 51
 
 Les [témoins littéraires de phase 37](voynich_phase37/SOURCES.json) sont les fichiers intégraux de Project Gutenberg, avec leurs mentions et leurs conditions originales. [Arthur Conan Doyle, *The Adventures of Sherlock Holmes*](voynich_phase37/sources/doyle.txt) · [Miguel de Cervantes, *Don Quijote*](voynich_phase37/sources/cervantes.txt) · [Jules Verne, *Le tour du monde en quatre-vingts jours*](voynich_phase37/sources/verne.txt).

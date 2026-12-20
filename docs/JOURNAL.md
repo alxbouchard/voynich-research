@@ -2,6 +2,10 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 20 décembre 2026 UTC · Round 11 · Reprises en ASCII
+
+Suite à la [fiche 23](https://github.com/alxbouchard/voynich-research/issues/23), comparaison des initiales dans ZL 3b et IT 2a. Les cahiers A, C et H ont servi au développement. Après les [32 000 témoins initiaux](../research/2026-12-20-round-11/CALIBRATION.md), les contrastes Y et Q passent les critères fixés. La localisation perd face au modèle de début de ligne sur les 104 cas aux mêmes choix. Le [mélange](../research/2026-12-20-round-11/THREE.md) ne donne pas de décision commune. Une [dernière comparaison exploratoire](../research/2026-12-20-round-11/SHORT.md) retrouve une préférence à la reprise sans les quatre lettres. Ces deux examens ont chacun 14 000 témoins simulés. [Rapport, exceptions et arrêt](../research/2026-12-20-round-11/README.md).
+
 ## 20 décembre 2026 UTC · Round 8 bis · Un seuil ajusté sur 800 autres livres
 
 Sur proposition d’Alex, les 800 cas ouverts du Round 8 ont servi au choix d’un seuil unique pour une seconde épreuve interne. [Engagement du protocole et du seuil](https://github.com/alxbouchard/voynich-research/commit/9c8573d03b8689249c4ee11620b3a20a9fe0bc55) · [800 prédictions masquées](https://github.com/alxbouchard/voynich-research/commit/d879a409bd1ec76276c023345a40bc7237f02b79) · [Levée et contrôles réussis](https://github.com/alxbouchard/voynich-research/commit/affa2545182cbfbf25c294ca94cb0791d97525c2) · [Comparaison au manuscrit](https://github.com/alxbouchard/voynich-research/commit/837b2b341460dfc824f2e6e3065dd21cf31400d1).
