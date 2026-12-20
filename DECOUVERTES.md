@@ -2,6 +2,8 @@
 
 [Reprendre l’enquête](docs/REPRISE.md) · [Catalogue JSON](sources/research.json) · [Données et scans](sources/README.md) · [Proposer une contribution](CONTRIBUTING.md)
 
+**20 décembre 2026 · [Round 7 · Ce que la ligne révèle](research/2026-12-20-round-7/README.md).** Ce bilan transversal reprend le catalogue des 51 phases, 161 études et cinq compléments. Il ajoute deux comparaisons et les résultats des contrôles. Le catalogue actuel le repère par `R7`. [English summary](research/2026-12-20-round-7/SUMMARY_EN.md) · [Méthode et tables](research/2026-12-20-round-7/METHODS_EN.md).
+
 Les rapports distinguent les lectures des signes, les ressemblances visuelles et les essais où une règle devait prédire un élément tenu à l’écart. Aucun passage du manuscrit ne dispose encore d’une traduction vérifiée. Les identifiants en caractères latins, tels que `okol`, désignent la forme des signes dans une translittération.
 
 [Bilan final des études 102 à 154](research/2026-12-15-le-compte-des-lignes/BILAN_FINAL.md) · [Findings in English](research/2026-12-15-le-compte-des-lignes/FINDINGS.md) · [Animation, code et texte](research/2026-12-15-le-compte-des-lignes/film/README.md)

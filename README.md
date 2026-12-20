@@ -1,10 +1,22 @@
 # Voynich : carnet de recherche et expériences
 
-**Aucun déchiffrement validé.** Pour reprendre le travail, commencer par [les conclusions, limites et trois priorités](docs/REPRISE.md). [Instructions pour agents IA](AGENTS.md) · [Contribuer](CONTRIBUTING.md) · [Sources et fichiers à récupérer](sources/README.md) · [Index du Drive](https://docs.google.com/spreadsheets/d/1WkTmqKtmMefAdOCzk-jrXB_nlGRB61rrqXzjY0KlGt4/edit) · [217 travaux filtrables](https://docs.google.com/spreadsheets/d/1WkTmqKtmMefAdOCzk-jrXB_nlGRB61rrqXzjY0KlGt4/edit#gid=164180734)
+## Round 7 · 20 décembre 2026
 
-**Tout lire sans cloner le dépôt** · [Dossier de lecture de 1,56 Mo](https://raw.githubusercontent.com/alxbouchard/voynich-research/main/sources/Voynich_reprise_217_76b96cd.zip) · [Copie Drive](https://drive.google.com/file/d/1eBTsj3h_FbT_bkw25G4fz72NrpY6xYjO/view) · [Empreinte et version](sources/reading_kit.json). Extraire puis ouvrir `START_HERE.md`. Les 215 rapports couvrent 217 entrées. Les images et le code restent accessibles par les liens vers GitHub.
+**No word has a verified meaning. We are stopping with the evidence available.** In Currier B, the frequency of two final signs depends on whether the paragraph continues. The adjusted gap was 16.26 percentage points in one transcription and 16.58 in the other. One copy-and-vary model reached at most 6.19 points in 100 simulations. We can constrain how the writing was produced. Its meaning remains open.
 
-**For researchers and AI agents.** [Start here](AGENTS.md) · [All reports in a small ZIP](sources/Voynich_reprise_217_76b96cd.zip) · [Research index as JSON](sources/research.json) · [Download plan as JSON](sources/acquisition.json) · [Image and transcription lookup](sources/README.md) · [Submit a correction or test](CONTRIBUTING.md). The project has no verified translation. These commands work offline with Python 3.9+ from the repository root.
+**[Read the English summary](research/2026-12-20-round-7/SUMMARY_EN.md)** · [Methods and controls](research/2026-12-20-round-7/METHODS_EN.md) · [Download Round 7 only, 3.1 MB](https://raw.githubusercontent.com/alxbouchard/voynich-research/main/sources/Voynich-Round-7-2026-12-20.zip) · [Checksums and replay](sources/README.md#round-7)
+
+**[Lire le bilan en français](research/2026-12-20-round-7/README.md)** · [Rapport illustré, 8 pages](research/2026-12-20-round-7/Voynich-Round-7-2026-12-20.pdf) · [Explorateur HTML à télécharger](https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-20-round-7/Voynich-Round-7-2026-12-20.html) · [Index CSV](research/2026-12-20-round-7/results/D/index.csv)
+
+Le classement se trompe sur 13 des 35 pseudo-textes témoins. Nous gardons deux observations sur les lignes et suspendons la recherche d’une traduction jusqu’à l’arrivée d’une preuve indépendante. [Conditions de reprise](docs/PISTES.md)
+
+## Explorer les recherches antérieures
+
+Pour reprendre le travail, commencer par [les conclusions, limites et critères de reprise](docs/REPRISE.md). [Instructions pour agents IA](AGENTS.md) · [Contribuer](CONTRIBUTING.md) · [Sources et fichiers à récupérer](sources/README.md) · [Index du Drive](https://docs.google.com/spreadsheets/d/1WkTmqKtmMefAdOCzk-jrXB_nlGRB61rrqXzjY0KlGt4/edit) · [217 travaux filtrables](https://docs.google.com/spreadsheets/d/1WkTmqKtmMefAdOCzk-jrXB_nlGRB61rrqXzjY0KlGt4/edit#gid=164180734)
+
+**Archive de lecture antérieure au Round 7** · [Dossier de lecture de 1,56 Mo](https://raw.githubusercontent.com/alxbouchard/voynich-research/main/sources/Voynich_reprise_217_76b96cd.zip) · [Copie Drive](https://drive.google.com/file/d/1eBTsj3h_FbT_bkw25G4fz72NrpY6xYjO/view) · [Empreinte et version](sources/reading_kit.json). Extraire puis ouvrir `START_HERE.md`. Les 215 rapports couvrent 217 entrées. Les images et le code restent accessibles par les liens vers GitHub.
+
+**For researchers and AI agents.** [Start here](AGENTS.md) · [Earlier reports in a small ZIP](sources/Voynich_reprise_217_76b96cd.zip) · [Research index as JSON](sources/research.json) · [Download plan as JSON](sources/acquisition.json) · [Image and transcription lookup](sources/README.md) · [Submit a correction or test](CONTRIBUTING.md). The project has no verified translation. These commands work offline with Python 3.9+ from the repository root.
 
 ```sh
 python3 -B tools/check_handoff.py
@@ -19,7 +31,7 @@ python3 -B tools/recover.py --available --ivtff --json
 
 **Les pages sont-elles dans le désordre ?** [Ce qui a été testé sur l’ordre des feuillets](docs/ORDRE_DES_PAGES.md) · [Les images de f78v et f81r](research/2026-12-15-les-deux-moities/resultats/PHOTOS.md). Dans le cahier des bains, le raccord entre les deux conduits reste possible dans les 120 ordres par feuilles successives. L’ordre de lecture reste ouvert.
 
-## Derniers résultats
+## Résultats antérieurs au Round 7
 
 **Mise à jour du 16 décembre 2026.** 51 phases et 161 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
 

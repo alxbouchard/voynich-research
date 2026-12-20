@@ -2,6 +2,10 @@
 
 [Proposer un test avec des critères de décision](../.github/ISSUE_TEMPLATE/discriminating-test.md) · [Aider à retrouver une source](../sources/README.md) · [Consignes de contribution](../CONTRIBUTING.md)
 
+## 20 décembre 2026 · Décision après le Round 7
+
+La recherche active d’une traduction s’arrête avec les éléments disponibles. [Bilan des cinq hypothèses](../research/2026-12-20-round-7/results/D/hypotheses.csv) · [Résultats et contrôles](../research/2026-12-20-round-7/README.md). Une source indépendante reliée au livre et capable de prédire des passages réservés justifierait une reprise. Pour comparer des procédés de fabrication, il faudrait d’abord distinguer des procédés connus sur des exemples tenus à part. Les pistes ci-dessous restent un historique de travail.
+
 ## État au 16 décembre 2026
 
 Les 51 phases et 161 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)

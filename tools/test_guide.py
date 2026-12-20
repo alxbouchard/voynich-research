@@ -30,6 +30,21 @@ class Navigation(unittest.TestCase):
         with self.assertRaises(ValueError):
             guide.by_id("P99999")
 
+    def test_round7_record_and_frozen_inputs(self):
+        row = guide.by_id("R7")
+        self.assertEqual(row["report"], "research/2026-12-20-round-7/README.md")
+        self.assertIn("R7", {r["id"] for r in guide.search("round 7")})
+        self.assertFalse(row["unresolved_programs"])
+        self.assertEqual(hashlib.sha256((ROOT / row["report"]).read_bytes()).hexdigest(),
+                         row["report_sha256"])
+        directory = ROOT / row["folder"]
+        self.assertIn(row["folder"] + "/PROTOCOL.md", row["documents"])
+        pin = data(row["folder"] + "/sources.json")["research.json"]
+        self.assertIn("816e49d80f5451d258511b551060feb070ea9d41", pin[0])
+        self.assertEqual(pin[1], "41646a2c342a9917ac32d9194ee6e371b0926f8cb47911871c31c222d420f8ed")
+        self.assertEqual(hashlib.sha256((directory / "PROTOCOL.md").read_bytes()).hexdigest(),
+                         "01e6af6ae03aa99fe8e55b754efaefdb749e309fdc10f5c4970018fbb369abeb")
+
     def test_bindings_are_lookups_only(self):
         self.assertIn("S150", {e["id"] for e in guide.search("ordre des pages")})
         item = guide.opening("f78v-f81r")
