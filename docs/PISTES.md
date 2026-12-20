@@ -2,6 +2,12 @@
 
 [Proposer un test avec des critères de décision](../.github/ISSUE_TEMPLATE/discriminating-test.md) · [Aider à retrouver une source](../sources/README.md) · [Consignes de contribution](../CONTRIBUTING.md)
 
+## 20 décembre 2026 · La retouche du premier mot au Round 8
+
+Le [protocole](../research/2026-12-20-round-8/PROTOCOL.md) imposait un plafond de 10 fausses alertes par procédé sur 200 livres. Deux procédés l’ont dépassé. Le [classement des 800 livres](../research/2026-12-20-round-8/results/descriptive.json) a été examiné après ouverture du plan. Il ne peut servir à valider un nouveau seuil sur ces mêmes livres. La question du geste des scribes reste ouverte.
+
+Une raison de reprendre serait l’arrivée de livres témoins produits indépendamment, avec une histoire de fabrication connue et masquée pendant l’évaluation. Leurs procédés concurrents devraient reproduire la concentration des répétitions sur certaines lignes. Le [bilan](../research/2026-12-20-round-8/README.md) n’autorise aucune conclusion sur une traduction.
+
 ## 20 décembre 2026 · Décision après le Round 7
 
 La recherche active d’une traduction s’arrête avec les éléments disponibles. [Bilan des cinq hypothèses](../research/2026-12-20-round-7/results/D/hypotheses.csv) · [Résultats et contrôles](../research/2026-12-20-round-7/README.md). Une source indépendante reliée au livre et capable de prédire des passages réservés justifierait une reprise. Pour comparer des procédés de fabrication, il faudrait d’abord distinguer des procédés connus sur des exemples tenus à part. Les pistes ci-dessous restent un historique de travail.
