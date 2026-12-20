@@ -12,6 +12,10 @@ Le texte latin César et ses dérivés normalisés restent sous CC BY-SA 4.0 sel
 
 Les sources intégrales non autorisées à la redistribution de certains décodeurs ne sont pas ajoutées. Les scripts d'acquisition conservent leurs versions et empreintes. Les traductions revendiquées par des projets tiers ne sont pas redistribuées comme résultats de ce projet.
 
+### Round 10 · Reprises à côté des dessins
+
+Les [sources et transformations](research/2026-12-20-round-10/ORIGINS.md) du Round 10 identifient les photographies de la Beinecke Rare Book and Manuscript Library, Yale University, MS 408, les deux éditions et la carte de Ryan Allen, [Voynich glyph map](https://ryanallen.com/voynich/glyph-map.html), version du 22 novembre 2026. Les adaptations des masques et coordonnées conservent l’attribution et les conditions [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Les trois schémas illustrent les superpositions calculées. Les scans restent chez leur fournisseur.
+
 ### Matériaux des phases 37 à 51
 
 Les [témoins littéraires de phase 37](voynich_phase37/SOURCES.json) sont les fichiers intégraux de Project Gutenberg, avec leurs mentions et leurs conditions originales. [Arthur Conan Doyle, *The Adventures of Sherlock Holmes*](voynich_phase37/sources/doyle.txt) · [Miguel de Cervantes, *Don Quijote*](voynich_phase37/sources/cervantes.txt) · [Jules Verne, *Le tour du monde en quatre-vingts jours*](voynich_phase37/sources/verne.txt).

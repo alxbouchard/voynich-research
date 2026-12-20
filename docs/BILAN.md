@@ -2,6 +2,8 @@
 
 **Aucune traduction validée.** Ce tableau résume les rapports archivés. Il ne constitue pas une nouvelle réplication des expériences.
 
+**20 décembre 2026 · [Round 10](../research/2026-12-20-round-10/README.md).** L’effet de position subsiste dans le décompte à deux transcriptions. Sur 82 reprises réservées, 62 permettent une mesure. Trois exemples du même bifeuillet résistent à la vérification. L’excès de contacts dans 42 paires est de 4,67 points en moyenne par bifeuillet. [Aucun des deux critères de décision n’est atteint](../research/2026-12-20-round-10/results/verdict.json).
+
 **20 décembre 2026 · [Round 8 bis](../research/2026-12-20-round-8b/README.md).** Après réglage sur les 800 cas déjà ouverts, le test repère 198 des 200 nouveaux livres avec retouche du premier mot et ne donne aucune fausse alerte dans les trois groupes de 200. Dans les passages du groupe B, les valeurs de −0,00842 et +0,00370 permettent d’écarter ce réglage précis. Deux procédés restent compatibles. Le sens du texte demeure inconnu. [Verdict](../research/2026-12-20-round-8b/results/verdict.json).
 
 **20 décembre 2026 · [Round 8](../research/2026-12-20-round-8/README.md).** Le test de retouche du premier mot détecte 200 livres simulés sur 200. Il dépasse les 10 fausses alertes admises dans deux des trois groupes concurrents, avec 15, 14 et 0 alertes. L’épreuve s’arrête avant le calcul du score sur le manuscrit. Le scénario de copie reste ouvert. [Contrôles et incertitudes](../research/2026-12-20-round-8/results/controls.json).
