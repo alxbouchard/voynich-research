@@ -1,0 +1,151 @@
+{
+  "control_hits": {
+    "N": [
+      36,
+      38
+    ],
+    "T": [
+      52,
+      53
+    ]
+  },
+  "decision": "abstain",
+  "descriptive": {
+    "concordant": {
+      "count": 263,
+      "w1_contains": 120,
+      "w1_initial": 0,
+      "w2_contains": 126,
+      "w2_initial": 29
+    },
+    "distinct_donors_kept": 5,
+    "forms_kept": [
+      "k"
+    ],
+    "mapped": {
+      "count": 137,
+      "w1_contains": 62,
+      "w1_initial": 0,
+      "w2_contains": 71,
+      "w2_initial": 20
+    },
+    "measured": {
+      "count": 62,
+      "w1_contains": 28,
+      "w1_initial": 0,
+      "w2_contains": 27,
+      "w2_initial": 7
+    },
+    "reserved": {
+      "count": 82,
+      "w1_contains": 37,
+      "w1_initial": 0,
+      "w2_contains": 41,
+      "w2_initial": 11
+    },
+    "review_kept": {
+      "count": 3,
+      "w1_contains": 2,
+      "w1_initial": 0,
+      "w2_contains": 1,
+      "w2_initial": 1
+    }
+  },
+  "favor_large_obstruction_effect": false,
+  "flow": {
+    "donors": 10,
+    "drawing": 10,
+    "free": 16,
+    "multiple": 10,
+    "recipient": 10,
+    "retained": 62,
+    "wide": 11
+  },
+  "kept": [
+    "f2r.10.w6",
+    "f7r.7.w6",
+    "f7r.9.w5"
+  ],
+  "kept_sheets": [
+    "A2"
+  ],
+  "kept_strict_sheets": [
+    "A2"
+  ],
+  "masked_environments": {
+    "interior": {
+      "O": 42
+    },
+    "resume": {
+      "?": 3,
+      "D": 59
+    }
+  },
+  "masked_initials": {
+    "N": {
+      "?": 2,
+      "N": 102
+    },
+    "T": {
+      "?": 6,
+      "T": 79
+    }
+  },
+  "measured_sheets": 15,
+  "min_sheets_after_removal": 0,
+  "paired_contact": {
+    "delta": {
+      "A1": 0.0,
+      "A2": 0.0,
+      "A4": 0.0,
+      "B1": 0.0,
+      "B2": 0.0,
+      "D3": 0.25,
+      "E1": 0.25,
+      "E2": 0.0,
+      "E4": 0.0,
+      "F1": 0.0,
+      "F4": 0.0,
+      "G2": 0.0,
+      "G3": 0.2,
+      "H1": 0.0,
+      "Q1": 0.0
+    },
+    "direction_screen": false,
+    "leave_one_mean_max": 0.05,
+    "leave_one_mean_min": 0.0321429,
+    "mean": 0.0466667,
+    "negative": 0,
+    "p": 0.125,
+    "paired_restarts": {
+      "contact": 3,
+      "free": 11,
+      "uncertain": 28
+    },
+    "pairs": 42,
+    "positive": 3,
+    "sheets": 15,
+    "zero": 12
+  },
+  "prefilter": [
+    "f15r.14.w6",
+    "f27v.4.w7",
+    "f2r.10.w6",
+    "f30r.10.w5",
+    "f55v.5.w6",
+    "f7r.3.w4",
+    "f7r.7.w6",
+    "f7r.9.w5",
+    "f9r.5.w8",
+    "f9r.7.w8"
+  ],
+  "prefilter_sheets": [
+    "A2",
+    "B1",
+    "B2",
+    "D3",
+    "G2"
+  ],
+  "reject_universal_obstruction": false,
+  "visible_contacts": 3
+}

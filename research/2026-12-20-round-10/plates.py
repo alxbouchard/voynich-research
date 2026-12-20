@@ -1,8 +1,6 @@
 """Recreate local review plates from the original pixels. Read only after blind decisions."""
 import argparse
-import csv
 from pathlib import Path
-from collections import defaultdict
 import numpy as np
 import cv2
 from cards import detail
