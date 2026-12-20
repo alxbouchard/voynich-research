@@ -1,0 +1,59 @@
+R47: INTACT-LINE EXCHANGE AND DISPLACED CUTS
+Corpus ZL3b-n.txt
+Null models: reset beta=0, half=0.5, full Markov=1
+Prediction: LEFT > half, BREAK < half, RIGHT > half
+Conditional weighted tests; joint strata correction K = 6
+Training excludes entire physical test leaf.
+Rates are weighted preferred-order wins, not raw accuracy.
+MAIN RESULTS: L/H/I blocks leaves LEFT BREAK RIGHT joint_adj reverse_adj leaf_stable copy_direction
+A/1/H 17 10 0.292 0.605 0.797 1 0.92261 False False
+A/1/P 1 1 1.000 nan 1.000 1 1 False False
+B/2/B 20 10 0.763 0.466 0.910 1 1 False False
+B/2/H 1 1 nan 1.000 1.000 1 1 False False
+B/2/T 3 2 0.870 0.750 0.615 1 1 False False
+B/3/S 6 5 1.000 0.383 0.803 1 1 False False
+SUPPORT strata: []
+SUPPORT with leaf and copy-direction checks: []
+OPPOSITE-EVIDENCE strata: []
+
+FRAME DETAILS
+N=informative blocks; O=observed; H=half; F=full
+pH=predicted tail vs half; pOpp=opposite tail vs half
+p0=upper tail vs reset; p1=lower tail vs full
+Pow=endpoint power; RevPow=opposite endpoint power
+CF=copy-free N; CFmargin=directional excess over half
+A/1/H LEFT N=12 O=0.292 H=0.606 F=0.700 pH=0.9562 pOpp=0.05126 p0=0.8684 p1=0.01333 Pow=0.01 RevPow=0.01 LOO=False CF=7 CFmargin=-0.276
+A/1/H BREAK N=12 O=0.605 H=0.651 F=0.760 pH=0.3858 pOpp=0.6391 p0=0.3196 p1=0.1516 Pow=0.06 RevPow=0.00 LOO=False CF=8 CFmargin=-0.217
+A/1/H RIGHT N=9 O=0.797 H=0.755 F=0.838 pH=0.5475 pOpp=0.4848 p0=0.2227 p1=0.2894 Pow=0.02 RevPow=0.03 LOO=False CF=5 CFmargin=0.039
+A/1/P LEFT N=1 O=1.000 H=0.535 F=0.569 pH=0.5348 pOpp=1 p0=0.5 p1=1 Pow=0.00 RevPow=0.00 LOO=False CF=1 CFmargin=0.465
+A/1/P BREAK N=0 O=nan H=nan F=nan pH=1 pOpp=1 p0=1 p1=1 Pow=0.00 RevPow=0.00 LOO=False CF=0 CFmargin=nan
+A/1/P RIGHT N=1 O=1.000 H=0.604 F=0.699 pH=0.6035 pOpp=1 p0=0.5 p1=1 Pow=0.00 RevPow=0.00 LOO=False CF=1 CFmargin=0.396
+B/2/B LEFT N=14 O=0.763 H=0.788 F=0.908 pH=0.6283 pOpp=0.3808 p0=0.04358 p1=0.03547 Pow=0.00 RevPow=0.30 LOO=False CF=8 CFmargin=-0.113
+B/2/B BREAK N=10 O=0.466 H=0.723 F=0.858 pH=0.05959 pOpp=0.9476 p0=0.585 p1=0.002522 Pow=0.16 RevPow=0.00 LOO=True CF=4 CFmargin=0.225
+B/2/B RIGHT N=15 O=0.910 H=0.767 F=0.901 pH=0.1129 pOpp=0.8969 p0=0.00177 p1=0.5068 Pow=0.04 RevPow=0.23 LOO=True CF=7 CFmargin=0.032
+B/2/H LEFT N=0 O=nan H=nan F=nan pH=1 pOpp=1 p0=1 p1=1 Pow=0.00 RevPow=0.00 LOO=False CF=0 CFmargin=nan
+B/2/H BREAK N=1 O=1.000 H=0.603 F=0.698 pH=1 pOpp=0.6031 p0=0.5 p1=1 Pow=0.00 RevPow=0.00 LOO=False CF=1 CFmargin=-0.397
+B/2/H RIGHT N=1 O=1.000 H=0.572 F=0.641 pH=0.5718 pOpp=1 p0=0.5 p1=1 Pow=0.00 RevPow=0.00 LOO=False CF=1 CFmargin=0.428
+B/2/T LEFT N=2 O=0.870 H=0.704 F=0.839 pH=0.7283 pOpp=0.6059 p0=0.5 p1=0.4894 Pow=0.00 RevPow=0.00 LOO=False CF=0 CFmargin=nan
+B/2/T BREAK N=2 O=0.750 H=0.565 F=0.628 pH=0.6948 pOpp=0.5779 p0=0.5 p1=0.6373 Pow=0.00 RevPow=0.00 LOO=False CF=0 CFmargin=nan
+B/2/T RIGHT N=3 O=0.615 H=0.650 F=0.771 pH=0.5516 pOpp=0.5782 p0=0.375 p1=0.4033 Pow=0.00 RevPow=0.00 LOO=False CF=0 CFmargin=nan
+B/3/S LEFT N=5 O=1.000 H=0.778 F=0.908 pH=0.2211 pOpp=1 p0=0.03125 p1=1 Pow=0.00 RevPow=0.06 LOO=True CF=1 CFmargin=0.287
+B/3/S BREAK N=5 O=0.383 H=0.665 F=0.792 pH=0.1462 pOpp=0.888 p0=0.6875 p1=0.04012 Pow=0.03 RevPow=0.00 LOO=True CF=2 CFmargin=-0.017
+B/3/S RIGHT N=4 O=0.803 H=0.697 F=0.840 pH=0.3536 pOpp=0.7684 p0=0.125 p1=0.5134 Pow=0.00 RevPow=0.00 LOO=False CF=2 CFmargin=-0.115
+
+SCREENING
+Continuation codes available: True explicit paragraph markers available: True
+Observed P codes: {'@P0': 215, '+P0': 3536, '=Pt': 10, '*P0': 18, '+Pc': 17, '=P0': 36, '+Pr': 12, '+P1': 54, '@Pb': 13, '+Pb': 64, '@P1': 4}
+L/H/I P_loci uncertain other_drop clean train_joins blocks
+A/1/H 1225 744 128 353 957 17
+A/1/P 224 138 5 81 501 1
+A/1/T 28 14 6 8 42 0
+A/3/S 80 51 1 28 163 0
+B/2/B 745 374 35 336 1692 20
+B/2/C 63 33 5 25 85 0
+B/2/H 254 177 12 65 346 1
+B/2/T 166 96 2 68 462 3
+B/3/H 61 35 1 25 132 0
+B/3/S 1039 580 22 437 2781 6
+B/5/H 62 48 2 12 58 0
+B/5/T 32 16 1 15 88 0

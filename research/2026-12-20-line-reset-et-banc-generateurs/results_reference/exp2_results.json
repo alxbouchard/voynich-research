@@ -1,0 +1,369 @@
+{
+  "experiment": "exp2_eviction",
+  "seed": 42,
+  "lags": "5..24",
+  "n_null": 100,
+  "strata": [
+    {
+      "stratum": "B/3/S (Stars-Recipes)",
+      "n_train_paras": 140,
+      "n_test_paras": 132,
+      "train_beta_K": -0.000386,
+      "train_n_obs": 57714,
+      "test_beta_K": 0.000837,
+      "test_n_obs": 60459,
+      "test_p_low_K": 0.00606,
+      "test_p_high_K": 0.00625,
+      "test_mid_bins": {
+        "K<=6": {
+          "rate": 0.0,
+          "hits": 0,
+          "n": 11
+        },
+        "K=7..9": {
+          "rate": 0.00801,
+          "hits": 38,
+          "n": 4743
+        },
+        "K=10..12": {
+          "rate": 0.00622,
+          "hits": 66,
+          "n": 10603
+        },
+        "K>=13": {
+          "rate": 0.00499,
+          "hits": 60,
+          "n": 12036
+        }
+      },
+      "test_lru": {
+        "fresh": {
+          "rate": 0.00567,
+          "hits": 151,
+          "n": 26609
+        },
+        "ref_recent": {
+          "rate": 0.02023,
+          "hits": 16,
+          "n": 791
+        },
+        "ref_older": {
+          "rate": 0.01871,
+          "hits": 20,
+          "n": 1069
+        }
+      },
+      "null_shuffle": {
+        "mean": 6.1e-05,
+        "sd": 0.000435,
+        "z": 1.78,
+        "p_less": 0.9505,
+        "p_two": 0.1188
+      },
+      "null_dist_decay": {
+        "mean": -1.8e-05,
+        "sd": 0.000362,
+        "z": 2.36,
+        "p_less": 0.9802,
+        "p_two": 0.0594
+      },
+      "null_timm_schinner": {
+        "mean": -0.000556,
+        "sd": 0.000417,
+        "z": 3.34,
+        "p_less": 1.0,
+        "p_two": 0.0198
+      },
+      "dd_lru_diff_mean": 0.00032
+    },
+    {
+      "stratum": "A/1/H (Herbal-A)",
+      "n_train_paras": 85,
+      "n_test_paras": 94,
+      "train_beta_K": -0.00018,
+      "train_n_obs": 44019,
+      "test_beta_K": -0.000393,
+      "test_n_obs": 50959,
+      "test_p_low_K": 0.00663,
+      "test_p_high_K": 0.00432,
+      "test_mid_bins": {
+        "K<=6": {
+          "rate": 0.09091,
+          "hits": 1,
+          "n": 11
+        },
+        "K=7..9": {
+          "rate": 0.00778,
+          "hits": 34,
+          "n": 4372
+        },
+        "K=10..12": {
+          "rate": 0.00623,
+          "hits": 56,
+          "n": 8985
+        },
+        "K>=13": {
+          "rate": 0.00491,
+          "hits": 48,
+          "n": 9772
+        }
+      },
+      "test_lru": {
+        "fresh": {
+          "rate": 0.00625,
+          "hits": 134,
+          "n": 21423
+        },
+        "ref_recent": {
+          "rate": 0.03599,
+          "hits": 33,
+          "n": 917
+        },
+        "ref_older": {
+          "rate": 0.03041,
+          "hits": 27,
+          "n": 888
+        }
+      },
+      "null_shuffle": {
+        "mean": 0.000337,
+        "sd": 0.000407,
+        "z": -1.79,
+        "p_less": 0.0495,
+        "p_two": 0.099
+      },
+      "null_dist_decay": {
+        "mean": 0.000132,
+        "sd": 0.000398,
+        "z": -1.32,
+        "p_less": 0.1287,
+        "p_two": 0.2574
+      },
+      "null_timm_schinner": {
+        "mean": -0.000407,
+        "sd": 0.000473,
+        "z": 0.03,
+        "p_less": 0.5347,
+        "p_two": 0.9505
+      },
+      "dd_lru_diff_mean": 0.00041
+    },
+    {
+      "stratum": "B/2/B (Balneo)",
+      "n_train_paras": 46,
+      "n_test_paras": 38,
+      "train_beta_K": -0.00017,
+      "train_n_obs": 39532,
+      "test_beta_K": -0.000206,
+      "test_n_obs": 42663,
+      "test_p_low_K": 0.00985,
+      "test_p_high_K": 0.00871,
+      "test_mid_bins": {
+        "K<=6": {
+          "rate": 0.0,
+          "hits": 0,
+          "n": 63
+        },
+        "K=7..9": {
+          "rate": 0.01091,
+          "hits": 43,
+          "n": 3940
+        },
+        "K=10..12": {
+          "rate": 0.00827,
+          "hits": 63,
+          "n": 7614
+        },
+        "K>=13": {
+          "rate": 0.01021,
+          "hits": 78,
+          "n": 7639
+        }
+      },
+      "test_lru": {
+        "fresh": {
+          "rate": 0.00923,
+          "hits": 144,
+          "n": 15601
+        },
+        "ref_recent": {
+          "rate": 0.03673,
+          "hits": 36,
+          "n": 980
+        },
+        "ref_older": {
+          "rate": 0.03689,
+          "hits": 46,
+          "n": 1247
+        }
+      },
+      "null_shuffle": {
+        "mean": 0.000196,
+        "sd": 0.000438,
+        "z": -0.92,
+        "p_less": 0.198,
+        "p_two": 0.396
+      },
+      "null_dist_decay": {
+        "mean": 0.000136,
+        "sd": 0.00049,
+        "z": -0.7,
+        "p_less": 0.2574,
+        "p_two": 0.5149
+      },
+      "null_timm_schinner": {
+        "mean": -0.00025,
+        "sd": 0.000526,
+        "z": 0.08,
+        "p_less": 0.5248,
+        "p_two": 0.9703
+      },
+      "dd_lru_diff_mean": 7e-05
+    },
+    {
+      "stratum": "ALL_B (Currier B)",
+      "n_train_paras": 263,
+      "n_test_paras": 213,
+      "train_beta_K": -0.000454,
+      "train_n_obs": 138866,
+      "test_beta_K": -0.0002,
+      "test_n_obs": 145911,
+      "test_p_low_K": 0.00761,
+      "test_p_high_K": 0.00684,
+      "test_mid_bins": {
+        "K<=6": {
+          "rate": 0.0,
+          "hits": 0,
+          "n": 90
+        },
+        "K=7..9": {
+          "rate": 0.00955,
+          "hits": 119,
+          "n": 12466
+        },
+        "K=10..12": {
+          "rate": 0.00653,
+          "hits": 168,
+          "n": 25721
+        },
+        "K>=13": {
+          "rate": 0.00732,
+          "hits": 203,
+          "n": 27747
+        }
+      },
+      "test_lru": {
+        "fresh": {
+          "rate": 0.00728,
+          "hits": 422,
+          "n": 57960
+        },
+        "ref_recent": {
+          "rate": 0.02662,
+          "hits": 73,
+          "n": 2742
+        },
+        "ref_older": {
+          "rate": 0.02743,
+          "hits": 90,
+          "n": 3281
+        }
+      },
+      "null_shuffle": {
+        "mean": 6.9e-05,
+        "sd": 0.000245,
+        "z": -1.1,
+        "p_less": 0.1089,
+        "p_two": 0.2178
+      },
+      "null_dist_decay": {
+        "mean": -1e-06,
+        "sd": 0.000272,
+        "z": -0.73,
+        "p_less": 0.2673,
+        "p_two": 0.5347
+      },
+      "null_timm_schinner": {
+        "mean": -0.000359,
+        "sd": 0.000293,
+        "z": 0.54,
+        "p_less": 0.7426,
+        "p_two": 0.5347
+      },
+      "dd_lru_diff_mean": 0.00087
+    },
+    {
+      "stratum": "ALL_A (Currier A)",
+      "n_train_paras": 114,
+      "n_test_paras": 120,
+      "train_beta_K": -0.000822,
+      "train_n_obs": 68375,
+      "test_beta_K": -0.000196,
+      "test_n_obs": 71224,
+      "test_p_low_K": 0.00674,
+      "test_p_high_K": 0.00465,
+      "test_mid_bins": {
+        "K<=6": {
+          "rate": 0.03333,
+          "hits": 1,
+          "n": 30
+        },
+        "K=7..9": {
+          "rate": 0.00731,
+          "hits": 44,
+          "n": 6020
+        },
+        "K=10..12": {
+          "rate": 0.00721,
+          "hits": 90,
+          "n": 12478
+        },
+        "K>=13": {
+          "rate": 0.00514,
+          "hits": 71,
+          "n": 13804
+        }
+      },
+      "test_lru": {
+        "fresh": {
+          "rate": 0.0064,
+          "hits": 188,
+          "n": 29372
+        },
+        "ref_recent": {
+          "rate": 0.03701,
+          "hits": 47,
+          "n": 1270
+        },
+        "ref_older": {
+          "rate": 0.03163,
+          "hits": 39,
+          "n": 1233
+        }
+      },
+      "null_shuffle": {
+        "mean": 0.000379,
+        "sd": 0.0003,
+        "z": -1.91,
+        "p_less": 0.0594,
+        "p_two": 0.1188
+      },
+      "null_dist_decay": {
+        "mean": 7e-05,
+        "sd": 0.000307,
+        "z": -0.87,
+        "p_less": 0.2178,
+        "p_two": 0.4356
+      },
+      "null_timm_schinner": {
+        "mean": -0.000344,
+        "sd": 0.0004,
+        "z": 0.37,
+        "p_less": 0.6832,
+        "p_two": 0.6535
+      },
+      "dd_lru_diff_mean": 8e-05
+    }
+  ],
+  "elapsed_sec": 385.52
+}

@@ -1,0 +1,99 @@
+Port diff: original file -> packaged file. Only path handling changed, plus ivtff.load(CORPUS) in the R47 proposal script.
+
+
+--- ivtff.py: identical to original
+
+--- original/common.py
++++ src/common.py
+@@ -3 +3 @@
+-import re, sys, math, collections
++import os, re, sys, math, collections
+@@ -6 +6 @@
+-sys.path.insert(0, "<original-local>/voynich-duet")
++sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+@@ -9 +9,2 @@
+-DEFAULT_ZL = "<original-local>/data/ZL3b-n.txt"
++DATA_DIR = os.environ.get("VOYNICH_DATA_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "data"))
++DEFAULT_ZL = os.path.join(DATA_DIR, "ZL3b-n.txt")
+
+--- R47/gate_counter/test_script.py
++++ src/r47_counter_line_break.py
+@@ -2 +2 @@
+-sys.path.insert(0, "<original-local>/voynich-duet")
++sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+--- R47/gate_proposal/test_script.py
++++ src/r47_proposal_line_exchange.py
+@@ -2 +2,2 @@
+-sys.path.insert(0, "<original-local>/voynich-duet")
++import os
++sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+@@ -10 +11 @@
+-pages, loci = ivtff.load()
++pages, loci = ivtff.load(CORPUS)  # ported: honour VOYNICH_CORPUS (original used ivtff default path)
+
+--- original/exp1_conservation.py
++++ src/exp1_conservation.py
+@@ -0,0 +1 @@
++import os
+@@ -276 +277 @@
+-    with open("<original-local>/exp1_results.json", "w") as f:
++    with open(os.path.join(os.environ.get("VOYNICH_OUT_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "results")), "exp1_results.json"), "w") as f:
+@@ -278 +279 @@
+-    print(f"\nSaved <original-local>/exp1_results.json in {out['elapsed_sec']}s")
++    print(f"\nSaved results/exp1_results.json in {out['elapsed_sec']}s")
+
+--- original/exp2_eviction.py
++++ src/exp2_eviction.py
+@@ -0,0 +1 @@
++import os
+@@ -280 +281 @@
+-    with open("<original-local>/exp2_results.json", "w") as f:
++    with open(os.path.join(os.environ.get("VOYNICH_OUT_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "results")), "exp2_results.json"), "w") as f:
+@@ -282 +283 @@
+-    print(f"\nSaved <original-local>/exp2_results.json in {out['elapsed_sec']}s")
++    print(f"\nSaved results/exp2_results.json in {out['elapsed_sec']}s")
+
+--- original/exp3_ambiguous_descendants.py
++++ src/exp3_ambiguous_descendants.py
+@@ -1,0 +2 @@
++import os
+@@ -13 +14 @@
+-sys.path.insert(0, "<original-local>/voynich-duet")
++sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+@@ -16 +17,2 @@
+-ZL = "<original-local>/data/ZL3b-n.txt"
++DATA_DIR = os.environ.get("VOYNICH_DATA_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "data"))
++ZL = os.path.join(DATA_DIR, "ZL3b-n.txt")
+@@ -18,3 +20,3 @@
+-    "IT2a": "<original-local>/data/IT2a-n.txt",
+-    "VT0e": "<original-local>/data/vnu_VT0e-n.txt",
+-    "RF1b_er": "<original-local>/data/vnu_RF1b-er.txt",
++    "IT2a": os.path.join(DATA_DIR, "IT2a-n.txt"),
++    "VT0e": os.path.join(DATA_DIR, "vnu_VT0e-n.txt"),
++    "RF1b_er": os.path.join(DATA_DIR, "vnu_RF1b-er.txt"),
+@@ -314 +316 @@
+-    with open("<original-local>/exp3_results.json", "w") as f:
++    with open(os.path.join(os.environ.get("VOYNICH_OUT_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "results")), "exp3_results.json"), "w") as f:
+
+--- original/exp9_tournament.py
++++ src/exp9_tournament.py
+@@ -0,0 +1 @@
++import os
+@@ -698 +699 @@
+-    with open("<original-local>/exp9_results.json", "w") as f:
++    with open(os.path.join(os.environ.get("VOYNICH_OUT_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "results")), "exp9_results.json"), "w") as f:
+@@ -706 +707 @@
+-    print(f"\nSaved <original-local>/exp9_results.json in {out['elapsed_sec']}s")
++    print(f"\nSaved results/exp9_results.json in {out['elapsed_sec']}s")
+
+--- original/exp9b_stress_test.py
++++ src/exp9b_stress_test.py
+@@ -0,0 +1 @@
++import os
+@@ -10 +11 @@
+-sys.path.insert(0, "<original-local>/voynich-pivot")
++sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+@@ -289 +290 @@
+-    with open("<original-local>/exp9b_results.json", "w") as f:
++    with open(os.path.join(os.environ.get("VOYNICH_OUT_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "results")), "exp9b_results.json"), "w") as f:
