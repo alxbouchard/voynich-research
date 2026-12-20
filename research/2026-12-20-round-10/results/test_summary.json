@@ -1,0 +1,76 @@
+{
+  "contact_pairs": {
+    "delta": {
+      "A1": 0.0,
+      "A2": 0.0,
+      "A4": 0.0,
+      "B1": 0.0,
+      "B2": 0.0,
+      "D3": 0.25,
+      "E1": 0.25,
+      "E2": 0.0,
+      "E4": 0.0,
+      "F1": 0.0,
+      "F4": 0.0,
+      "G2": 0.0,
+      "G3": 0.2,
+      "H1": 0.0,
+      "Q1": 0.0
+    },
+    "direction_screen": false,
+    "mean": 0.0466667,
+    "negative": 0,
+    "p": 0.125,
+    "pairs": 42,
+    "positive": 3,
+    "sheets": 15,
+    "zero": 12
+  },
+  "interior": {
+    "any_free": 20,
+    "by_donors": {
+      "1": 4,
+      "2": 13,
+      "3": 25
+    },
+    "free_at_nominal": 17,
+    "no_removal_cap": 2,
+    "panels": 26,
+    "reasons": {},
+    "retained": 42,
+    "sheets": 15,
+    "stable_free": 5,
+    "status": {
+      "free": 6,
+      "uncertain": 36
+    },
+    "total": 42
+  },
+  "resume": {
+    "any_free": 35,
+    "by_donors": {
+      "1": 5,
+      "2": 14,
+      "3": 43
+    },
+    "free_at_nominal": 25,
+    "no_removal_cap": 1,
+    "panels": 29,
+    "reasons": {
+      "different_reading": 1,
+      "no_baseline": 9,
+      "no_donor": 3,
+      "no_map": 7
+    },
+    "retained": 62,
+    "sheets": 15,
+    "stable_free": 3,
+    "status": {
+      "contact": 3,
+      "excluded": 20,
+      "free": 16,
+      "uncertain": 43
+    },
+    "total": 82
+  }
+}

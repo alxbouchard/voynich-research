@@ -1,5 +1,15 @@
 # Voynich : carnet de recherche et expériences
 
+## Round 10 · Y avait-il la place ? · 20 décembre 2026
+
+**Would a tall initial fit where a line resumes after a drawing?** Of 62 measurable sites, 16 looked clear, 43 were uncertain and 3 showed overlap. After inspecting the original scans and masks, all three surviving examples came from a single folded sheet. The cause of the position effect remains open.
+
+[English summary](research/2026-12-20-round-10/SUMMARY_EN.md) · [Methods and replay](research/2026-12-20-round-10/METHODS_EN.md) · [Image sources](research/2026-12-20-round-10/ORIGINS.md) · [Offline audit kit](sources/README.md#round-10)
+
+**[Bilan du test de la fiche 23](research/2026-12-20-round-10/README.md)** · [Rapport illustré, 2 pages](research/2026-12-20-round-10/Voynich-Round-10-2026-12-20.pdf) · [13 examens sur les originaux](research/2026-12-20-round-10/results/cases.csv)
+
+Sur 263 lignes concordantes, les formes notées k, t, p ou f ouvrent le deuxième groupe 29 fois et le premier, jamais. L’expérience ne départage pas la place disponible, les choix du scribe et les conventions de transcription. Aucun sens vérifié.
+
 ## Round 8 bis · 20 décembre 2026
 
 **We tested the revised cutoff on 800 fresh simulated books.** It detected 198 of 200 first-word edits at book level, with no false alarms in 600 matched controls. The 43 pairs of Voynich passages fell well outside the expected range for this specific procedure. A recurring formula and a separately chosen preceding word remain compatible. No word meaning has been verified.

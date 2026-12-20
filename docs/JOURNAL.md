@@ -2,6 +2,12 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 20 décembre 2026 UTC · Round 10 · Les grands signes après une interruption
+
+[Question et répartition](../research/2026-12-20-round-10/DESIGN.md) · [Seuils fixés](../research/2026-12-20-round-10/PROTOCOL.md) · [Historique des décisions](../research/2026-12-20-round-10/METHODS_EN.md) · [Résultats](../research/2026-12-20-round-10/README.md)
+
+À la suite de la fiche 23, la comparaison géométrique a utilisé 56 scans de Yale. Parmi 53 positions témoins réellement occupées par une grande initiale, une autre silhouette passe dans 35 cas. Aucun des 54 passages libres barrés artificiellement ne reste classé libre. Les 62 reprises mesurables se répartissent entre 16 libres, 43 incertaines et 3 contacts. L’examen de dix candidats en écarte sept. Tous les exemples retenus dépendent d’A2. Relecture interne par IA, cause indéterminée.
+
 ## 20 décembre 2026 UTC · Round 8 bis · Un seuil ajusté sur 800 autres livres
 
 Sur proposition d’Alex, les 800 cas ouverts du Round 8 ont servi au choix d’un seuil unique pour une seconde épreuve interne. [Engagement du protocole et du seuil](https://github.com/alxbouchard/voynich-research/commit/9c8573d03b8689249c4ee11620b3a20a9fe0bc55) · [800 prédictions masquées](https://github.com/alxbouchard/voynich-research/commit/d879a409bd1ec76276c023345a40bc7237f02b79) · [Levée et contrôles réussis](https://github.com/alxbouchard/voynich-research/commit/affa2545182cbfbf25c294ca94cb0791d97525c2) · [Comparaison au manuscrit](https://github.com/alxbouchard/voynich-research/commit/837b2b341460dfc824f2e6e3065dd21cf31400d1).

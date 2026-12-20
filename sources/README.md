@@ -2,6 +2,20 @@
 
 [Accueil](../README.md) · [Reprise scientifique](../docs/REPRISE.md) · [Agents](../AGENTS.md) · [Contribuer](../CONTRIBUTING.md) · [Bibliographie](../docs/SOURCES.md) · [Crédits](../NOTICE.md)
 
+<a id="round-10"></a>
+
+## Round 10 · 20 December 2026
+
+[Download the record audit kit, 205 kB](Voynich-Round-10-2026-12-20.zip) · [French report](../research/2026-12-20-round-10/README.md) · [English summary](../research/2026-12-20-round-10/SUMMARY_EN.md) · [Image manifest](../research/2026-12-20-round-10/results/images.csv) · [Full replay](../research/2026-12-20-round-10/METHODS_EN.md#replay)
+
+SHA-256 of the ZIP, 204,847 bytes
+
+```text
+a3ab9e1aecf36b3f2f81cd423134af67f1ee48ae07772ae2fb3f15ebb81ab7a3
+```
+
+After extraction, enter `Voynich-Round-10`. Run `python3 -I -B verify.py` with Python 3.10+ to check the [54 digests](../research/2026-12-20-round-10/MANIFEST.sha256), control outcomes, splits, visual records and decision. An image replay also needs the base repository, the pinned glyph map and 56 local Yale JPEGs. The viewer can be built locally from those files. No scan archive or private material is included.
+
 <a id="round-8b"></a>
 
 ## Round 8B · 20 December 2026
@@ -89,7 +103,7 @@ Les deux dernières commandes consultent les références et préparent la liste
 
 | Registre | Ce qu’il contient | Clés et précautions |
 |---|---|---|
-| [research.json](research.json) | 51 phases, 161 études, 5 notes antérieures et les dossiers R7, R8 et R8B | `id`, `report`, `report_sha256`. Les numéros P et S sont distincts. |
+| [research.json](research.json) | 51 phases, 161 études, 5 notes antérieures et les dossiers R7, R8, R8B et R10 | `id`, `report`, `report_sha256`. Les numéros P et S sont distincts. |
 | [documents.csv](documents.csv) | Protocoles, sources, notices, manifestes et méthodes repérés par leur nom | `ids` séparés par des espaces, `path`, `bytes`, `sha256`. Une ligne peut relever de plusieurs études. |
 | [links.csv](links.csv) | 4 529 occurrences de liens Markdown correspondant à 2 700 URL distinctes | `cited_in` et `line` indiquent le contexte. Les URL citées ne sont pas toutes vérifiées. Les liens privés, Drive et certains paramètres sont exclus. |
 | [references.csv](references.csv) | 22 697 couples fichier–URL dans 364 fichiers JSON, CSV et TSV, soit 13 823 URL distinctes | `first` est un pointeur JSON RFC 6901 ou `RnCm`, en comptant lignes logiques et colonnes à partir de 1, en-têtes compris. `occurrences` donne le nombre de fois que la valeur est citée dans ce fichier. |

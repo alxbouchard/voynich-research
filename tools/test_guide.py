@@ -69,6 +69,36 @@ class Navigation(unittest.TestCase):
         self.assertEqual(hashlib.sha256(package.read_bytes()).hexdigest(),
                          "789c9352b1ed8f1c4e1bc4c9a54f5e0b433714abae0c74556bc9ee5336d2442a")
 
+    def test_round10_reviewed_clearance_and_limits(self):
+        row = guide.by_id("R10")
+        self.assertIn("R10", {r["id"] for r in guide.search("round 10")})
+        folder = row["folder"]
+        self.assertEqual(folder, "research/2026-12-20-round-10")
+        self.assertFalse(row["unresolved_programs"])
+        self.assertIn(folder + "/PROTOCOL.md", row["documents"])
+        self.assertTrue(data(folder + "/results/check_gate.json")["pass"])
+        self.assertTrue(data(folder + "/results/open.json")["visual"])
+        report = data(folder + "/results/verdict.json")
+        self.assertEqual(report["decision"], "abstain")
+        self.assertEqual(report["kept_sheets"], ["A2"])
+        self.assertEqual(report["descriptive"]["forms_kept"], ["k"])
+        self.assertEqual(report["flow"]["retained"], 62)
+        self.assertEqual(report["paired_contact"]["pairs"], 42)
+        self.assertEqual(report["paired_contact"]["p"], 0.125)
+        self.assertEqual(len(report["prefilter"]), 10)
+        self.assertEqual(len(report["kept"]), 3)
+        self.assertEqual(data(folder + "/results/test_summary.json")["resume"]["status"],
+                         {"excluded": 20, "free": 16, "uncertain": 43, "contact": 3})
+        manifest = ROOT / folder / "MANIFEST.sha256"
+        self.assertEqual(hashlib.sha256(manifest.read_bytes()).hexdigest(),
+                         "7bbd9b6a9e080a4adda9493f0451681920b4dfdd39d53f2be6afee9c1303b8af")
+        for line in manifest.read_text().splitlines():
+            value, rel = line.split(maxsplit=1)
+            self.assertEqual(hashlib.sha256((ROOT / folder / rel).read_bytes()).hexdigest(), value)
+        package = ROOT / "sources/Voynich-Round-10-2026-12-20.zip"
+        self.assertEqual(hashlib.sha256(package.read_bytes()).hexdigest(),
+                         "a3ab9e1aecf36b3f2f81cd423134af67f1ee48ae07772ae2fb3f15ebb81ab7a3")
+
     def test_round8b_disjoint_sets_and_decision(self):
         row = guide.by_id("R8B")
         self.assertIn("R8B", {r["id"] for r in guide.search("round 8 bis")})
