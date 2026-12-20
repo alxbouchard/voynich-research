@@ -1,0 +1,47 @@
+{
+  "books": 80,
+  "difference_vs_literal": {
+    "losses": 41,
+    "mean": -0.008893849206349206,
+    "ties": 0,
+    "title_se": 0.011812513803238169,
+    "wins": 39
+  },
+  "failed": [
+    "blocks.upper_limit",
+    "exchange.upper_limit",
+    "formula.count",
+    "formula.upper_limit",
+    "pool.upper_limit",
+    "source.count",
+    "source.gain",
+    "source.lower_limit"
+  ],
+  "independent_reimplementation": "internal",
+  "joint": {
+    "blocks": 2,
+    "exchange": 4,
+    "formula": 66,
+    "planted": 80,
+    "pool": 3,
+    "source": 2
+  },
+  "manuscript_scored": false,
+  "next_step": "stop_at_controls",
+  "numeric_passed": false,
+  "records": 960,
+  "tests": {
+    "blocks.count": true,
+    "blocks.upper_limit": false,
+    "exchange.count": true,
+    "exchange.upper_limit": false,
+    "formula.count": false,
+    "formula.upper_limit": false,
+    "planted.count": true,
+    "pool.count": true,
+    "pool.upper_limit": false,
+    "source.count": false,
+    "source.gain": false,
+    "source.lower_limit": false
+  }
+}
