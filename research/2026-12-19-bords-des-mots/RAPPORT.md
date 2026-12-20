@@ -46,7 +46,7 @@ Par main, selon l'attribution de Lisa Fagin Davis portée par les fichiers.
 | 3 | 11 875 | surtout B | 0,225 | 0,008 | 0,243 | 0,008 |
 | 4 et 5 | 489 et 874 | | trop peu de mots, non mesurées | | | |
 
-Les règles fixées d'avance pour la seconde transcription, les mains, les mots longs et le saut de ligne sont toutes remplies. L'effacement au saut de ligne et le lien dans la ligne étaient connus : [Tessio22](https://github.com/Tessio22/voynich-statistical-tests) les décrit, la [proposition 7](https://github.com/alxbouchard/voynich-research/pull/7) de ce dépôt les mesure aussi, pour les mains 1 et 2 notamment, et l'[étude 86](../2026-12-13-signes-aux-espaces/RAPPORT.md) cite Currier, puis Smith et Ponzi. Notre mesure les confirme avec un autre programme. Ce qu'elle ajoute est la comparaison avec les bords éloignés, la main 3 et le contrôle par la longueur.
+Les règles fixées d'avance pour la seconde transcription, les mains, les mots longs et le saut de ligne sont toutes remplies. L'effacement au saut de ligne et le lien dans la ligne étaient connus : [Tessio22](https://github.com/Tessio22/voynich-statistical-tests) les décrit, la [proposition 7](https://github.com/alxbouchard/voynich-research/pull/7) de ce dépôt les mesure aussi, pour les mains 1 et 2 notamment, et l'[étude 86](../2026-12-13-signes-aux-espaces/RAPPORT.md) cite Currier, puis Smith et Ponzi. Le [bilan du Round 7](../2026-12-20-round-7/README.md), publié dans ce dépôt après notre premier passage et avant cet envoi, relève un cas précis du même lien : un début en `o` ou `qo` est plus fréquent après un mot en `n` qu'après un mot en `l`, sur les treize bifeuillets comparables et dans les deux transcriptions. Notre mesure confirme ces observations avec un autre programme. Ce qu'elle ajoute est la comparaison avec les bords éloignés, la main 3 et le contrôle par la longueur.
 
 ## « Un seul bord » ? Non
 
@@ -102,7 +102,7 @@ Pour les textes inventés par des volontaires de [Gaskell et Bowern](https://ceu
 | Les trois mains mesurables portent le même lien | Confirmé sur deux transcriptions. |
 | Le lien tient entre mots longs | Confirmé. |
 
-Pour un procédé de fabrication comme celui de l'étude 79, la mesure donne des cibles simples : une jonction de 0,23 à 0,25 dans la ligne, presque rien d'une ligne à la suivante, 0,15 entre mots longs, et des débuts de mots voisins liés au-delà de ce que la jonction entraîne. Nous n'avons pas exécuté les générateurs de ce dépôt.
+Pour un procédé de fabrication comme celui de l'étude 79, la mesure donne des cibles simples : une jonction de 0,23 à 0,25 dans la ligne, presque rien d'une ligne à la suivante, 0,15 entre mots longs, et des débuts de mots voisins liés au-delà de ce que la jonction entraîne. Nous n'avons pas exécuté les générateurs de ce dépôt. Ces cibles ne remplacent pas ce que le Round 7 demande avant de comparer des procédés : savoir d'abord distinguer des procédés connus sur des exemples tenus à part.
 
 ## Limites
 

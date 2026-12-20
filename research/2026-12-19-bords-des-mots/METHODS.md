@@ -16,9 +16,11 @@ No decipherment, no translation. This file is the technical companion of [RAPPOR
 | `671b0cb` | Protocol only |
 | `da87ffe` | Addendum 1: the `+` locus code does not mean "same paragraph"; line-break rule corrected. No program yet |
 | `edef85e` | Program and the unedited output of its first run |
-| later commits | Two post hoc checks added to the program, the reports, then the nine generated index lines |
+| later commits | Two post hoc checks added to the program, the reports, a merge of `main` after Round 7 was published, then the nine generated index lines |
 
 Commit dates are the contributor's local clock. They were not public before the pull request, so the ordering rests on the commit history as pushed.
+
+[Round 7](../2026-12-20-round-7/SUMMARY_EN.md) was merged into `main` after the first run and before this pull request was opened. It was read afterwards. No figure was changed because of it. The report now cites its neighbouring-word result, and the terms of the volunteer texts below were corrected from its sources note.
 
 ## Quantity
 
@@ -56,8 +58,8 @@ In the English text an apostrophe splits a word, so `don't` is read as `don` and
 
 | Control | Where | Version | Terms |
 |---|---|---|---|
-| *Codex Seraphinianus*, OCR transliteration | [marcoponzi/codex_seraphinianus_ocr](https://github.com/marcoponzi/codex_seraphinianus_ocr), `CS_OCR_TRANSLITERATION.txt` | commit `6bc7c936462f0b3273511c4162ccfa42c11503b4`, SHA-256 `a0df6dc711b5ead2bc44c06b1ae850de65443a55248f2dbdfe08bbc6e452c5a6` | no licence file in the repository; the codex is a work in copyright. Not copied here |
-| Volunteer invented texts | [danielgaskell/voynich](https://github.com/danielgaskell/voynich), `data/gibberish_transcriptions.zip` | commit `d076a7d081f35098fa405928239595afd2e75927`, SHA-256 `a4bfa58af956603ab6607227ad640e01cb695c7b492c6914488bd30f6d0aebbe` | no licence file in the repository. Not copied here. [Paper](https://ceur-ws.org/Vol-3313/paper4.pdf) |
+| *Codex Seraphinianus*, OCR transliteration | [marcoponzi/codex_seraphinianus_ocr](https://github.com/marcoponzi/codex_seraphinianus_ocr), `CS_OCR_TRANSLITERATION.txt` | commit `6bc7c936462f0b3273511c4162ccfa42c11503b4`, SHA-256 `a0df6dc711b5ead2bc44c06b1ae850de65443a55248f2dbdfe08bbc6e452c5a6` | no licence stated in the repository; the codex is a work in copyright. Not copied here |
+| Volunteer invented texts | [danielgaskell/voynich](https://github.com/danielgaskell/voynich), `data/gibberish_transcriptions.zip` | commit `d076a7d081f35098fa405928239595afd2e75927`, SHA-256 `a4bfa58af956603ab6607227ad640e01cb695c7b492c6914488bd30f6d0aebbe` | the authors' modified MIT notice in the repository's README covers the invented texts and asks that the [2022 paper](https://ceur-ws.org/Vol-3313/paper4.pdf) be cited; a copy of the notice is [in this repository](../2026-12-20-round-7/GASKELL_BOWERN_NOTICE.txt). Not copied here |
 
 In the Seraphinianus file, upper and lower case are different signs and are kept apart. In the volunteer texts, tokens are lower-cased, leading and trailing punctuation is stripped, and a token with any other non-letter (the archive uses `_` for unclear signs) breaks adjacency. Two of the 38 documents have fewer than 100 neighbouring pairs and are not scored. All 38 are kept in the list; study 133 notes that three are by the experimenters. [RESULTATS.json](RESULTATS.json) holds one line of derived figures per document, no text.
 
@@ -96,9 +98,10 @@ A count of how many Currier B blocks exceed the 90th percentile and the maximum 
 
 ## Checks run
 
-- `python3 -B tools/check_handoff.py` on a clean checkout of the base commit `816e49d80f5451d258511b551060feb070ea9d41`: PASS.
-- The same with this folder staged and the catalogue not yet rebuilt: every check passes except `catalogue`, which reports `stale documents.csv, run build`. After `python3 -B tools/catalogue.py build`: PASS.
-- `python3 -B research/2026-12-19-bords-des-mots/bords.py --verify research/2026-12-19-bords-des-mots/RESULTATS.json`, with and without the two external files.
+- `python3 -B tools/check_handoff.py` on a clean checkout of `816e49d80f5451d258511b551060feb070ea9d41`, the commit the branch started from: PASS.
+- `main` then moved to `4ddcea598c2ee03773de39fd784a147361d1916f` (Round 7) and was merged into the branch. None of the six inputs changed; the program checks their digests at every run.
+- The same check with this folder present and the catalogue not yet rebuilt: every check passes except `catalogue`, which reports `stale documents.csv, run build`. After `python3 -B tools/catalogue.py build`: PASS.
+- `python3 -B research/2026-12-19-bords-des-mots/bords.py --verify research/2026-12-19-bords-des-mots/RESULTATS.json`, with and without the two external files, under Python 3.15 and 3.9.
 
 ## Credits
 
@@ -106,6 +109,8 @@ A count of how many Currier B blocks exceed the 90th percentile and the maximum 
 - **Latin verse.** *De viribus herbarum* (Macer Floridus), Latin Wikisource revision and Corpus Corporum as credited in [this repository's notice](../2026-11-18-opcheor-paralleles/latin/SOURCE.md), CC BY-SA 4.0. Read in place, not copied.
 - **English prose.** Jane Austen, *Pride and Prejudice*, Project Gutenberg no. 1342, as kept in phase 24.
 - **Self-citation sample.** Torsten Timm's generator, MIT, as kept in phase 6.
+- **Volunteer invented texts.** Daniel E. Gaskell and Claire L. Bowern, 2022, *Gibberish after all? Voynichese is statistically similar to human-produced samples of meaningless text*, CEUR Workshop Proceedings, International Conference on the Voynich Manuscript 2022, University of Malta. Copyright 2022 the authors, modified MIT notice. Only one line of derived figures per document is kept here.
+- ***Codex Seraphinianus* transliteration.** Marco Ponzi's OCR transliteration. Only derived figures are kept here.
 - **Naibbe sample.** The control text kept under `voynich_20261028/controls/generated/`, with Michael A. Greshko's licence beside it (`LICENSE_GRESHKO`).
 - **Earlier descriptions of the dependence across spaces.** Prescott Currier; Emma May Smith and Marco Ponzi, 2019, both already cited by study 86. The verse-like behaviour of the line: Tessio22, `voynich-statistical-tests`, MIT. The page-first words mentioned in the audit: John Grove, as recorded in Jorge Stolfi's notes.
 - **AI tools.** Gemini (Google) for the first November session; Claude (Anthropic) for the November audit and, as Claude Fable 5.2, for this protocol, program and report; Grok (xAI) for July work that is not in this folder. Model versions for the earlier sessions were not all recorded.
