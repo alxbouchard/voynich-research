@@ -69,6 +69,34 @@ class Navigation(unittest.TestCase):
         self.assertEqual(hashlib.sha256(package.read_bytes()).hexdigest(),
                          "789c9352b1ed8f1c4e1bc4c9a54f5e0b433714abae0c74556bc9ee5336d2442a")
 
+    def test_round8b_disjoint_sets_and_decision(self):
+        row = guide.by_id("R8B")
+        self.assertIn("R8B", {r["id"] for r in guide.search("round 8 bis")})
+        self.assertFalse(row["unresolved_programs"])
+        self.assertEqual(row["folder"], "research/2026-12-20-round-8b")
+        original = guide.by_id("R8")["folder"]
+        folder = row["folder"]
+        self.assertNotEqual(data(folder + "/threshold.json")["threshold"],
+                            data(original + "/development/threshold.json")["threshold"])
+        old = data(original + "/blind/plan-ouvert.json")
+        new = data(folder + "/blind/plan-ouvert.json")
+        self.assertTrue(set(old["seeds"]).isdisjoint(new["seeds"]))
+        self.assertEqual(len(set(new["seeds"])), 200)
+        self.assertTrue(data(folder + "/results/controls.json")["passed"])
+        result = data(folder + "/results/verdict.json")
+        self.assertTrue(result["scored"])
+        self.assertEqual(result["decision"], "reject_this_setting")
+        self.assertEqual((result["full"]["pairs"], result["full"]["types"]), (43, 33))
+        for rel, h in [
+                ("README.md", row["report_sha256"]),
+                ("PROTOCOL.md", "9ad96b6cea41df26e8d8e8bf0e1482f5c2ddeadc799ad291802389ccfa59566b"),
+                ("threshold.json", "e4a7caef35712b5da95b1f378e5a69ec99a0ef7d018c351b01879f6a2cb494c4"),
+                ("blind/plan-ouvert.json", "8c7cc2e784632eb7ec1ab0497523d4f65ac9ee2a43667930ec5aba192ce37c73"),
+                ("blind/predictions.jsonl", "4017be3419dc6610e97e7517e86c57ce6b652d4057bc158bd2bafb59c39964a5")]:
+            self.assertEqual(hashlib.sha256((ROOT / folder / rel).read_bytes()).hexdigest(), h)
+        self.assertEqual(hashlib.sha256((ROOT / "sources/Voynich-Round-8b-2026-12-20.zip").read_bytes()).hexdigest(),
+                         "b119ea30dfc99362b1d874e8c9e6b4fad1bfd97209e9e3cf44db1bf29e21724b")
+
     def test_bindings_are_lookups_only(self):
         self.assertIn("S150", {e["id"] for e in guide.search("ordre des pages")})
         item = guide.opening("f78v-f81r")
