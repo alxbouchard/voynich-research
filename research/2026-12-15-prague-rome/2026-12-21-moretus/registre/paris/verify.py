@@ -26,6 +26,7 @@ ROUTE = {s: k for k, group in READ.items() for s in group.split()}
 AUX = {"legatus11.pdf", "descriptio12.pdf", "desg12.pdf", "hletter12.pdf", "vkol12.html"}
 
 AUX.update("""
+ing17.json ing17-1.jpg sola17.json sola17-5.jpg sola17-7.jpg
 ah862-114.html ah862-115.html ah863-203.html ah863-278.html
 ah863-282.html ah863-295.html ah863-353.html ah863-411.html
 ah864-258.html ah865-105.html ah865-37.html ah865-97.html
@@ -135,7 +136,7 @@ def validate(records, registry):
           "manual additions")
     check({r["cote"][3:] for r in records if r["usage"] != "reperage"} ==
           set(ROUTE), "evidence set")
-    check(len(registry) == len({r["file"] for r in registry}) == 326, "registry")
+    check(len(registry) == len({r["file"] for r in registry}) == 331, "registry")
     urls = {r["file"]: r["url"] for r in registry}
     expected = AUX | {"obslist12.json"} | {"obsv%d12.json" % i for i in range(1, 17)}
     for v in range(1, 17):
@@ -263,8 +264,8 @@ def inventory(path, urls):
         if n == 30:
             check(p.get("CONTENTIDS") == "urn:nbn:de:bvb:29-bv017800463-0036-4",
                   "page 30 URN")
-        if n in (30, 41):
-            section, title = ("DTL284", "In Quarto") if n == 30 else ("DTL285", "In Octavo")
+        if n in (30, 33, 41, 47, 50):
+            section, title = ("DTL284", "In Quarto") if n in (30, 33) else ("DTL285", "In Octavo")
             check((section, p.get("ID")) in links and
                   any(t.get("ID") == section and t.get("LABEL") == title
                       for t in mets.iter(m+"div")), "METS section")
@@ -319,7 +320,8 @@ def strahov(read, urls):
 
 
 def extra_images(read, urls):
-    for stem in ("vat11562", "vat11590", "vat11591", "vat11593", "kane51"):
+    for stem in ("vat11562", "vat11590", "vat11591", "vat11593", "kane51",
+                 "ing17", "sola17"):
         manifest = read(stem+".json")
         check(manifest["@id"] == urls[stem+".json"], stem)
         for name, uri in urls.items():
@@ -331,7 +333,8 @@ def extra_images(read, urls):
                 view, = [c for c in views if c["label"] == "f. %s." % key]
                 width = 1100
             else:
-                view, width = views[int(key)-1], 800
+                view = views[int(key)-1]
+                width = 720 if stem in ("ing17", "sola17") else 800
             svc = view["images"][0]["resource"]["service"]["@id"]
             check(svc + "/full/%d,/0/default.jpg" % width == uri, name)
 
@@ -339,7 +342,7 @@ def extra_images(read, urls):
 def main():
     references()
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--snapshots", type=Path, help="321 local files listed in sources.csv")
+    p.add_argument("--snapshots", type=Path, help="326 local files listed in sources.csv")
     p.add_argument("--previous", type=Path, help="directory for C1/7-139 if separate")
     args = p.parse_args()
     if args.previous and not args.snapshots:
@@ -349,10 +352,10 @@ def main():
     before = table(HERE.parent.parent / "sources.csv")
     registry += [r for r in before if r["file"] in PREVIOUS]
     validate(records, registry)
-    print("48 records, 117 views, 321 current and 5 earlier file references")
+    print("48 records, 117 views, 326 current and 5 earlier file references")
     if args.snapshots:
         replay(records, registry, args.snapshots, args.previous or args.snapshots)
-        print("326 checksums, 2509 catalogue records and IIIF paths verified")
+        print("331 checksums, 2509 catalogue records and IIIF paths verified")
         print("59 Mattern images, 2 Kramerius sets and Census offsets checked")
     else:
         print("Tables only. No local images, remote files or readings verified.")

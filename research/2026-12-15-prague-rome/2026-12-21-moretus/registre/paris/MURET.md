@@ -22,3 +22,16 @@ Cet examen écarte une confusion de personnes dans un renvoi moderne. Il ne dit 
 - Une fiche antérieure au *Census* décrivant des dépliants, le nombre de feuillets ou une lettre avec le volume *Miscellanea*. [Les références de travail de la Vaticane](https://www.voynich.nu/extra/xc/Ruysschaert.htm), notamment les notes de Carusi signalées n. 18, concernent le catalogage. Leur existence ne prouve pas que Carusi ait examiné le manuscrit de Yale.
 
 Le contrôle de ces deux points doit être séparé. Une réponse favorable au premier n’établirait aucun transfert du second.
+
+## Quand « Mureti » désigne aussi le mathématicien
+
+L’erreur inverse est possible. Dans le [catalogue d’Hevelius](CATALOGUE.md), j’ai comparé les deux occurrences suivantes sur l’imprimé de 1688 et cherché les pages de titre. Les citations sont abrégées et les s longs normalisés.
+
+| Ligne du catalogue | Contrôle sur un livre | Conclusion |
+|---|---|---|
+| [p. 47, in-octavo, n° 230](https://digipool.bib-bvb.de/extern/view/6812669) · *Theodori Mureti Soliloquia. Antverp. 1656* | [Faux-titre, vue 5](https://www.digitale-sammlungen.de/en/view/bsb10412056?page=5) · *Theodori Moreti e Societate Iesu*. [Titre gravé, vue 7](https://www.digitale-sammlungen.de/en/view/bsb10412056?page=7) · en haut, le père Theodor. Au bas de la gravure, l’officine plantinienne de Balthasar Moretus à Anvers et la date 1656. | L’identification de l’œuvre de **Theodor Moretus** est solide. L’[USTC 1536678](https://www.ustc.ac.uk/editions/1536678) classe l’édition en in-douze. Le rangement dans la section des in-octavo du catalogue de vente laisse un écart de format à signaler. |
+| [p. 50, in-octavo, n° 302](https://digipool.bib-bvb.de/extern/view/6812672) · *Mureti Orationes & Epistolæ. Ingolstad.* | [Ingolstadt, 1592, vue 1](https://www.digitale-sammlungen.de/en/view/bsb11271305?page=1) · *M. Antonii Mureti*, suivi des discours, des lettres et des hymnes. | Le titre et la ville désignent très probablement **Marc-Antoine Muret**. La ligne du catalogue ne donne aucune année. Le livre de 1592 sert de comparaison et laisse ouverte l’édition possédée. |
+
+Le même catalogue écrit pourtant *Theodori Moreti* à la [page 33, in-quarto, n° 357](https://digipool.bib-bvb.de/extern/view/6812655), pour *De æstu maris*. Je lis **1665** sur la dernière ligne de ce numéro, en accord avec [USTC 1537043](https://www.ustc.ac.uk/editions/1537043). Le numéro regroupe aussi des ouvrages de Thévenot et de Vossius. Un regroupement sous un numéro ne prouve donc pas une origine commune.
+
+**Conséquence pratique.** Conserver les deux graphies dans les recherches et départager chaque cas par le titre, le prénom, la ville et la date. Dans le livre d’Anvers, l’auteur et l’imprimeur portent même le même nom. Les exemplaires bavarois donnent des pages de comparaison. Rien ici ne retrace leur passage par Gdańsk ou le voyage des papiers du mathématicien.
