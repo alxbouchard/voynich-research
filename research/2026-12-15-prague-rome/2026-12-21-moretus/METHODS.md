@@ -1,6 +1,6 @@
 # Moretus correspondence, Kinner's dates and provenance checks
 
-**Exploratory documentary audit, 21 December 2026 UTC.** [Findings in French](README.md) · [Żagań](ZAGAN.md) · [Olomouc](OLOMOUC.md) · [Sources](sources.csv) · [Previous register](../lettres.csv) · [Earlier photographic follow-up](https://github.com/alxbouchard/voynich-research/blob/c4308acf52351f65010008b64f8b0e95db5e07ef/research/2026-12-15-prague-rome/2026-12-17-gate/README.md)
+**Exploratory documentary audit, 21 December 2026 UTC.** [Findings in French](README.md) · [Żagań](ZAGAN.md) · [Transfer records](TRANSFERT.md) · [Olomouc](OLOMOUC.md) · [Sources](sources.csv) · [Previous register](../lettres.csv) · [Earlier photographic follow-up](https://github.com/alxbouchard/voynich-research/blob/c4308acf52351f65010008b64f8b0e95db5e07ef/research/2026-12-15-prague-rome/2026-12-17-gate/README.md)
 
 Base commit [718162ac949b](https://github.com/alxbouchard/voynich-research/tree/718162ac949b85c81b750e18c725ccce730adf2b). A follow-up to the Prague–Rome dossier. No new numbered phase or study. No Voynich image analysis, intervention in the text, language identification or translation. The observations concern correspondence, editions and catalogues. Existing ASCII editions were left intact.
 
@@ -30,6 +30,45 @@ This search developed during the investigation. Its decisions are recorded retro
 * [The four card files](https://www.bu.uwr.edu.pl/oddzialy/zbiory-specjalne/oddzial-starych-drukow-zbiory) are sampled locally around MARCI. The retained contiguous ranges, numbered from one, are I, MAR, cards 48–59 and II, MARCI, cards 7–16. The corresponding small checks in III (M, 525–527) and IV (Brzeg, MAR, 7–9) are not exhaustive. The numeric suffixes in the filenames in [sources.csv](sources.csv) use zero-based offsets. Scans of selected cards can be seen via the direct links. Revisit the shelfmarks in the general catalogue and through the library before requesting a volume.
 * [Digitized holdings](https://zz.bu.uwr.edu.pl/prod/) are a separate, limited index. The public search uses the RKP department for the catalogue and OSD for prints. Retain both successful controls and the application’s explicit Polish no-data response for each candidate. A network error is never counted as a negative. Repeating failed requests was necessary on PINAX and on the image server. Check the named view on the landing page if the image service is unavailable. The links to a photographed title page and to a lookup of digitized volumes answer different questions.
 
+## Transfer records
+
+[French findings](TRANSFERT.md) · [Inventory selections](transfers.csv). This is a provenance audit, outside the manuscript transcription experiments. No inference about the language follows. No archives were contacted. No manuscript reproductions were ordered.
+
+The [2013 inventory, pp. 244–245](https://bazhum.muzhp.pl/media/texts/hereditas-monasteriorum/2013-tom-3/hereditas_monasteriorum-r2013-t3-s241-299.pdf#page=5) by Bończuk-Dawidziuk, Jezierska and Wojtyła supplies the modern page or leaf numbers. [Staender 1899, pp. 9–10](https://sbc.org.pl/Content/17420/PDF/ii4026-1899-00-0001.pdf#page=11) and [p. 55, notes 5–7](https://sbc.org.pl/Content/17420/PDF/ii4026-1899-00-0001.pdf#page=57) give the older references. The chronology and subject of IV 77 fit the memorandum printed at pp. 11–24, dated 26 October 1811. This is a comparison between published sources about the same records. I have neither examined the handwritten transfer documents nor collated the edition against them.
+
+**Selection.** In the five tables only, locate the Polish substring `Żaga`, including inflected forms. It occurs 25 times in 21 entries. Exclude the locality concordance on PDF page 8. Read each hit in place. Retain 15 references with a substantive mention (`named`), mark six where Żagań is only the dateline (`place_only`) and record separately two adjacent Anders leads from Zielona Góra and four more Jungnitz records (`related`). These six do not establish an origin. Do not equate similar surnames in different towns. Add the printed memorandum (`edition`) because its paragraph 13 names Sagan despite a general inventory description. Dates are for the indexed documents. Item numbers restart at each volume. File status `notice_only` records reading the catalogue description. `edition_only` means the printed version was consulted. The 28 rows are a selection, not an exhaustive index of subjects. The three priority groups cover twelve distinct manuscript pages. III 189 shares p. 301 with III 190.
+
+**Local crosswalk.** For each working match below, take the first page in the 2013 table and subtract twice the older number. Within each volume the comparisons give the same difference. These examples were selected after inspection. They provide a way to locate likely pages, not a blind validation or a conversion for the whole series. The 2013 introduction explains why the two foliations can diverge. The title, correspondent, date or town must also fit.
+
+| 1899 reference and printed page | Modern volume, item and start page | Comparison |
+|---|---|---|
+| III 142, [p. 44](https://sbc.org.pl/Content/17420/PDF/ii4026-1899-00-0001.pdf#page=46) | III 181, 293 | 29 August, Freistadt / Kożuchów. The subject concerns Freistadt. Sagan is the dateline. |
+| III 147, [p. 45](https://sbc.org.pl/Content/17420/PDF/ii4026-1899-00-0001.pdf#page=47) | III 191, 303 | Glogau / Głogów, commission and library. Topic match, no exact date in this footnote. |
+| III 167, 176, p. 9 | III 211, 343 and III 219, 361 | 6 September, library organization and Büsching’s answer to that dated letter. |
+| IV 22, p. 9 | IV 24, 45 | 28 September, commission and library organization. |
+| IV 46, 58, p. 10 | IV 55, 93 and IV 71, 117 | 18 and 20 October, report and commission response about Grüssau / Krzeszów. |
+| IV 64–70, p. 10 | IV 77, 129–141 | General account, 26 October. The covering letter IV 78 also begins on p. 141. |
+
+The resulting eight comparisons give `2 × 146 + 9 = 301` and `2 × 1 + 1 = 3`. Each page contains two items. The mapping to the pair does not identify which item the footnote intends. Do **not** apply these calculations to the separate library administration file cited as 1811/12, 118. Compare the same series numbers 1 and 17–18 with the appointments on [pp. 25 and 61](https://sbc.org.pl/Content/17420/PDF/ii4026-1899-00-0001.pdf#page=27) before relying on a modern position. The earlier of those references appears twice in the article and counts as a single check.
+
+**Availability.** PINAX shelfmark `IV F 267` returns six records. The contents search `Acta manualia` and the all-fields search `Büsching` return the same five relevant volumes (1589–1593). Exclude IV F 267 b (1594). The shared Berlin link describes *Pelargiana*. PINAX gives 162 leaves for volume V where the 2013 inventory gives 160. No selected document uses volume V. The [administrative candidate](https://pinax.bu.uwr.edu.pl/prod/?id=13001) is retrieved by shelfmark, date phrase and neighboring series. These six administrative records are outside the 542 records of the abbey provenance search. The digitization index was queried with the shelfmark and title phrase in scope `0` and with two older accession numbers, two roll numbers, the administrative number, roll and years in `RKP`. IV F 279 is retrievable in both scopes. A no-data reply is limited to that search. The separate digital library collection URL timed out. The Polish state archive description was consulted as indexed web text only, with no object-level inspection. The source list includes reproducible snapshots only.
+
+**Comparison items.** Match the old-mark field `sygnatura_dawna` against an initial M followed by whitespace, a period or the end of the string, ignoring case. This is a metadata-only search. Compare the label on IV Q 38 a with that on II F 77 and the Goeber entry. Different marks on an apparent title match remain unresolved. A digital catalogue attributing an item to Sagan and the label on which it may rely are not two independent witnesses. The bookseller’s catalogue is evidence for a grouping of titles. It does not establish an ownership path.
+
+**Optional page check.** For the exact saved inventory, this was run locally with Poppler 26.07.0. Keep form feeds. No third-party code or commands are fetched by the checker.
+
+```sh
+pdftotext -layout "$SNAPSHOTS/akta13.pdf" "$SNAPSHOTS/akta13.txt"
+python3 -B research/2026-12-15-prague-rome/2026-12-21-moretus/verify.py --snapshots "$SNAPSHOTS" --inventory-layout "$SNAPSHOTS/akta13.txt"
+```
+
+```text
+PDF layout 1080 row numbers across 5 volumes, 28 locations and local dates checked
+8 local pagination comparisons, III 146 to p. 301 and IV 1 to p. 3, both shared
+```
+
+The text extraction is separate from the original file hash. It checks inventory row sequences (193, 222, 236, 199, 230), locations on the page and dates in a small window around the row marker. It cannot attribute each nearby word, verify the translations or read signatures. Different Poppler layout versions could require manual review. Ten temporary in-memory negative cases were rejected. They changed the status, group, film, range and scope for III 190, added a duplicate, removed a locality, displaced a comparison page, changed the administrative film and substituted a different label image.
+
 ## Checks to repeat
 
 From the project root, use Python 3.9 or later, standard library only.
@@ -46,18 +85,22 @@ GATE/EMLO 9 records, 3 matched, 6 additional in reverse
 Conditional calendar intersection 1666-01-01 to 1666-01-04 inclusive
 Moretus death to Kinner comparison letter 412 days
 Wroclaw 8 candidate shelfmarks, no ownership assignment
+Transfer ledger 15 named, 6 place only, 6 related and 1 located in print
+Request sets 4, 3 and 5 pages, 12 distinct. No manuscript originals claimed
 Offline ledger only. External bytes and historical readings not checked.
 ```
 
-The extended check was run on the 154 saved inputs. To repeat it, save those original public responses under the short names in [sources.csv](sources.csv) in a separate directory and pass its path via `--snapshots DIRECTORY`. The program itself never downloads anything or runs external content. It checks the recorded byte counts and SHA-256 digests before parsing. It then compares the HIKO extracts, reverse queries, four Paris service identifiers, Neal headings and phrase positions, Austrian catalogue and image links, Munich publication years, views and VD16 identifier. It also checks the Polish catalogue and item queries, III.280 in the Regensburg volume, and the historical catalogue view URLs. It cannot certify an interpretation of handwriting. The following are the additional outputs.
+The extended check was run on the 210 saved inputs. To repeat it, save those original public responses under the short names in [sources.csv](sources.csv) in a separate directory and pass its path via `--snapshots DIRECTORY`. The program itself never downloads anything or runs external content. It checks the recorded byte counts and SHA-256 digests before parsing. It then compares the HIKO extracts, reverse queries, four Paris service identifiers, Neal headings and phrase positions, Austrian catalogue and image links, Munich publication years, views and VD16 identifier. It also checks the Polish catalogue and item queries, III.280 in the Regensburg volume, and the historical catalogue view URLs. It cannot certify an interpretation of handwriting. The following are the additional outputs.
 
 ```text
-Snapshot hashes checked 154
+Snapshot hashes checked 210
 HIKO rows, pair queries and Paris IIIF service IDs checked
 Neal, 28 headings, 'anno superiore' by section {26: 1, 27: 2}
 Vienna 2 catalogue records, 4 manifests, 10 views including detail checked
 Munich title-page references, publication years and VD16 key checked
 PINAX 542 distinct records with tag 88, dictionary count 535, 3 controls, Marci 0
+PINAX 5 Acta volumes plus 1 administrative file, 9 empty digitization lookups and 2 controls
+Transfer and comparison materials, 8 IIIF manifests, 21 views or details
 Regensburg p. 280 and 10 views or details from 6 Sagan openings checked
 Digitizations 1 manuscript and 2 print controls, 8 empty lookups, 1631 edition checked
 Strahov report, 2 published MEI reference pairs and family notice checked

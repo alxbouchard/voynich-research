@@ -1,12 +1,13 @@
 # Peut-on retrouver la trace des envois en dehors des lettres déjà connues ?
 
-**Enquête documentaire du 21 décembre 2026, complément au [dossier Prague–Rome](../RAPPORT.md).** [Bibliothèque de Marci](ZAGAN.md) · [Méthode en anglais](METHODS.md) · [Registre tchèque](hiko.csv) · [Renvois de Rome](emlo.csv) · [Fichiers consultés](sources.csv) · [Contrôle hors ligne](verify.py)
+**Enquête documentaire du 21 décembre 2026, complément au [dossier Prague–Rome](../RAPPORT.md).** [Bibliothèque de Marci](ZAGAN.md) · [Le transfert des livres](TRANSFERT.md) · [Méthode en anglais](METHODS.md) · [Registre tchèque](hiko.csv) · [Renvois de Rome](emlo.csv) · [Fichiers consultés](sources.csv) · [Contrôle hors ligne](verify.py)
 
 **Aucun échantillon retrouvé.** J’ai suivi deux objets différents. En avril 1639, Georg Baresch dit envoyer quelques lignes pour rappeler une copie plus ancienne. Une génération plus tard, [Johannes Marcus Marci](https://collections.library.yale.edu/iiif/2/1170955/full/1500,/0/default.jpg) dit transmettre le livre et des notes de son ancien détenteur. Une lettre concernant l’un ne suffit pas à identifier l’autre. Pour l’instant, les documents les plus précieux qui nous manquent restent ces notes et les extraits attribuables au livre.
 
-Quatre résultats ont une conséquence pratique.
+Cinq résultats ont une conséquence pratique.
 
 * Le [catalogue manuscrit de Żagań](ZAGAN.md) contient trois entrées sous le nom de Marci, absent des champs consultés dans les 542 notices de provenance. La cote M.III.48 associe deux titres de 1648. Les [huit cotes candidates](copies.csv) restent à vérifier sur les volumes.
+* Le [mémoire de Büsching du 26 octobre 1811](TRANSFERT.md) explique comment les volumes ont été marqués et répartis. Les [références du procès-verbal et du rapport](transfers.csv) permettent de cibler quatre pages pour vérifier si un inventaire détaillé est cité. Je n’ai pas consulté ces quatre pages.
 * Un filtre du répertoire tchèque ne retrouve **aucune** lettre de Moretus à Kircher. On peut en localiser **six** à Rome en recherchant *Moret*. Le silence d’un répertoire ne suffit donc pas à déclarer une pièce disparue.
 * Une lettre du 7 juin 1664 mentionne des courriers que Kircher avait du mal à comprendre. Le contexte ne permet pas de les identifier. J’ai retrouvé un original voisin dans un autre fonds, à Paris. Sa pièce jointe visible est astronomique.
 * Le père provincial pris comme candidat pour le transport du livre a laissé des traces datées. À Vienne, j’ai contrôlé une lettre du 1er janvier 1666 et le début de janvier dans un journal de collège. Je n’ai reconnu aucune mention du livre dans les passages examinés. La date du voyage reste inconnue.

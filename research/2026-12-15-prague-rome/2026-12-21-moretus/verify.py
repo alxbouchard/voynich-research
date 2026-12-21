@@ -13,6 +13,8 @@ from urllib.parse import parse_qs, urlsplit
 from uuid import UUID
 from xml.etree import ElementTree as ET
 
+import transfer_checks
+
 HERE = Path(__file__).resolve().parent
 NK = "https://historicka-korespondence.cz/projekty/korespondencni-site-pobelohorskych-ucencu-zemi-koruny-ceske/soupis-korespondence/?letter="
 WORK = "https://emlo.bodleian.ox.ac.uk/profile/work/"
@@ -178,6 +180,7 @@ def provenance(data, files):
         hits = [k for k, s in texts.items() if re.search(pattern, s)]
         check(hits == expected, "PINAX metadata " + pattern)
     print("PINAX 542 distinct records with tag 88, dictionary count 535, 3 controls, Marci 0")
+    transfer_checks.archive_snapshots(data, files, rows)
 
 
 def zagan_views(data, files):
@@ -284,6 +287,7 @@ def replay(folder, records, files):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--snapshots", type=Path, help="folder of the exact source bytes")
+    parser.add_argument("--inventory-layout", type=Path, help="local pdftotext -layout of akta13.pdf")
     args = parser.parse_args()
     h, e, src = read("hiko.csv"), read("emlo.csv"), read("sources.csv")
     check_ids(h, "record", NK)
@@ -318,6 +322,10 @@ def main():
     print(f"GATE/EMLO {len(e)} records, {len(ha)} matched, {len(pairs - ha)} additional in reverse")
     letter_dates()
     copies(read("copies.csv"), files)
+    rows = read("transfers.csv")
+    transfer_checks.ledger(rows, files)
+    if args.inventory_layout:
+        transfer_checks.layout_check(args.inventory_layout.read_text(encoding="utf-8"), rows)
     if args.snapshots:
         replay(args.snapshots, h, files)
     else:

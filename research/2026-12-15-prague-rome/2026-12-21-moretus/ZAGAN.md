@@ -1,8 +1,10 @@
 # Peut-on retrouver les papiers de Baresch par la bibliothèque de Marci ?
 
-**21 décembre 2026 · Enquête de provenance.** [Rapport général](README.md) · [Méthode](METHODS.md) · [Sources et empreintes](sources.csv) · [Fiches à vérifier](copies.csv)
+**21 décembre 2026 · Enquête de provenance.** [Rapport général](README.md) · [Transfert en 1811–1812](TRANSFERT.md) · [Méthode](METHODS.md) · [Sources et empreintes](sources.csv) · [Fiches à vérifier](copies.csv)
 
 **Résultat.** Dans le catalogue manuscrit de Żagań, j’ai retrouvé [trois entrées au nom de Marci](https://glam.uwr.edu.pl/iiif/image-api/RKP_IV_F_279_73288_0161/1750,5070,4610,1730/1480,/0/default.jpg). L’une associe deux titres pragois de 1648 sous une même cote. Le catalogue photographique de Wrocław permet de désigner des exemplaires à contrôler. Je n’ai trouvé ni les essais de lecture annoncés par Marci, ni de preuve que l’un de ces imprimés lui ait appartenu.
+
+**Nouveau contrôle.** Le [dossier de transfert](TRANSFERT.md) montre deux étiquettes corrigées de Breslau à Sagan et un décalage de cote pour un titre de Bürgi. Un catalogue de vente décrit aussi un recueil réunissant les deux titres de Marci de 1648. Cette paire seule ne permet pas de reconnaître un exemplaire. Les cotes ci-dessous restent des candidats de recherche.
 
 ## Quel document cherche-t-on ?
 
