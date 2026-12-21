@@ -2,7 +2,7 @@
 
 [Retour à l’enquête](README.md) · [Les lettres citées à Vienne](../ELOGES.md) · [Inventaire de Paris](selection.csv)
 
-**Une œuvre de Marci est identifiable dans un courrier de Prague vers Gdańsk.** Le titre désigne un livre de physique publié en 1683. Le [catalogue de la bibliothèque mise en vente en 1688](CATALOGUE.md) enregistre cet ouvrage sous le même numéro que l’autre livre identifiable dans cet échange. Cette correspondance ne situe ni le volume de Yale, ni les papiers que Marci dit avoir reçus avec lui.
+**Une œuvre de Marci est identifiable dans un courrier de Prague vers Gdańsk.** L’ouvrage de physique existait [dès 1680](BALBIN.md). Le titre de la lettre ne suffit pas à choisir entre les impressions. Le [catalogue de la bibliothèque mise en vente en 1688](CATALOGUE.md) enregistre cet ouvrage sous le même numéro que l’autre livre identifiable dans cet échange. Cette correspondance ne situe ni le volume de Yale, ni les papiers que Marci dit avoir reçus avec lui.
 
 ## Où regarder
 
@@ -20,6 +20,8 @@ Lecture de travail du latin. Les crochets développent la nasale abrégée. Le p
 La [notice de la Bibliothèque scientifique d’Olomouc, OLA001 10.365](https://aleph.vkol.cz/pub/svk01/00066/04/000660479.htm) réunit les indices. Daniel Michalek imprime à Prague en 1683 l’*Otho-Sophia, seu Philosophia impulsus universalis* de Joannes Marcus Marci de Kronland. Le titre cite Dobřenský et rappelle l’annonce de l’œuvre dans la *Liturgia mentis*. L’édition annonce des figures gravées sur cuivre. La description matérielle comporte sept annexes. Ce nombre ne mesure pas les lacunes de l’envoi de mai.
 
 [Ivan Štoll, *Jan Marek Marci v dějinách fyziky*, 1997, p. 76–77 et 79, XII–XIII](https://dml.cz/bitstream/handle/10338.dmlcz/401037/DejinyMat_07-1997-1_6.pdf#page=9) identifie Dobřenský comme l’élève de Marci qui a fait paraître les deux œuvres posthumes. La première est la *Liturgia mentis* publiée à Ratisbonne en 1678. La seconde est bien l’*Otho-Sophia*. Cette séquence et le titre rare rendent l’identification solide.
+
+**Trois dates à conserver.** [L’exemplaire pragois de 1680](BALBIN.md) contient un texte anonyme sur le médecin. La revue de juin 1683 rend compte d’une impression datée de 1682. Le [catalogue de la vente](CATALOGUE.md) donne 1683 pour l’ouvrage d’Hevelius. Les [quatre notices de Prague](LOW.md) illustrent ce que les marques de possession ajoutent au titre et à la date.
 
 **L’exemplaire d’Olomouc a sa propre histoire.** D’après la notice, une inscription le rattache en 1693 au collège jésuite d’Olomouc. Je n’ai pas vérifié cette inscription sur le volume. Rien ne relie cet exemplaire précis à Gdańsk. La notice sert à identifier l’œuvre.
 

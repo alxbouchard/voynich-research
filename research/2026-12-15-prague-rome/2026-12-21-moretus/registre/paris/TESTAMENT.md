@@ -29,6 +29,10 @@ Il faut donc distinguer l’empreinte faite pour le testateur des empreintes de 
 
 [Černý et Divišová, 2023, p. 45, note 99](https://karolinum.cz/data/book/29303/Cerny%20-%20Mezi%20Markem%20Marci%20a%20Lowem%20z%20Erlsfeldu.pdf#page=45) rapportent que le médecin a légué à son fils Jan Ludvík sa bibliothèque avec ses instruments astronomiques. Leur note renvoie à Servít et au texte où Marci parle de Baresch. La description du testament **ne cite pas la clause**. Il serait prématuré d’étendre le mot « bibliothèque » aux manuscrits, brouillons, lettres et papiers volants. Même un legs général ne donnerait pas l’inventaire de ce qui restait chez lui, de ce que le fils a effectivement reçu, ni de ce qu’il a emporté à [Żagań](../../ZAGAN.md).
 
+**Repère de lecture.** [René Zandbergen, G.31](https://www.voynich.nu/curricula.html#g31), situe le legs de la bibliothèque à **l’article 15**. C’est une référence secondaire. Je n’ai ni vérifié sa numérotation sur le manuscrit, ni établi où commence et finit cet article dans l’édition. [G.34](https://www.voynich.nu/curricula.html#g34) indique une autre source pour le dépôt à Żagań. Une clause successorale et un dépôt ultérieur sont deux faits à documenter séparément.
+
+La [comparaison avec la bibliothèque de Löw](LOW.md) explique pourquoi un inventaire partiel ne suffirait pas à trancher. Un ouvrage de Marci y est décrit, alors qu’un autre, identifié par une marque de propriété, a échappé à la lecture de la liste par l’historienne.
+
 La vérification utile serait de lire l’intégralité de la disposition, les éventuelles exceptions et les renvois à un inventaire distinct. Si les seuls objets individualisés sont des imprimés ou des instruments, il faut arrêter d’utiliser cette clause pour attribuer un transfert d’archives à la famille. Un document identifié par son correspondant, sa date ou une description matérielle précise justifierait de reprendre la recherche.
 
 ### L’édition est repérée, sans avoir été lue ici
@@ -43,6 +47,10 @@ La [liste publique des volumes](https://kramerius5.nkp.cz/search/api/v5.0/item/u
 | [313 vues](https://kramerius5.nkp.cz/search/api/v5.0/item/uuid:72ef10bc-d22e-4fca-9373-17ae85197d6f/children) | [95](https://ndk.cz/view/uuid:c0ea2900-697d-11e8-8298-005056820560) | [110](https://ndk.cz/view/uuid:c30da540-697d-11e8-8298-005056820560) | [Seconde partie 1](https://kramerius5.nkp.cz/search/api/v5.0/item/uuid:0805989a-8090-471c-8aab-e72089ec5468/children) |
 
 Les listes donnent chacune les seize pages 95 à 110, toutes signalées `private` le 21 décembre 2026. Elles ont des identifiants distincts. Ce sont deux séries numériques du même volume bibliographique. Leur longueur différente n’établit pas que l’article ou le texte édité diffère. Je n’ai récupéré que les métadonnées publiques de ces séries.
+
+**Pages à demander.** Le [relevé de l’index de recherche des deux numérisations](index1969/README.md) oriente vers la page **98** (bibliothèque et instruments), la **103** (Ludvík et Żagań) et la **104** (maison). Je n’ai pas lu ces pages. La page 109 fournit un début de mot ambigu. Je n’en tire aucune identification de Baresch.
+
+[Les deux maisons et le registre des inventaires de la Vieille Ville](MAISONS.md) donnent une piste complémentaire. Les actes contrôlés dans le registre 1177 permettent de vérifier son index. Je n’y ai pas identifié d’inventaire du médecin. La compétence de la ville pour sa succession reste à établir.
 
 ## Vérifier la date auprès de l’université
 

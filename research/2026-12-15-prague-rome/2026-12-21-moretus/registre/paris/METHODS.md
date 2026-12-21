@@ -36,3 +36,25 @@ No script downloads content. No originals are included in Git. Obtain files only
 - For the cited pages only, volume I PDF views are printed page + 22, volume II views are printed page − 1086. Scan lists give image counts, not a complete label check. Volume I has no page numbers in that field. Page 1105 of II lacks one too. The other selected II labels are checked. The verifier also matches 11 Vatican and 2 Princeton image URLs to the corresponding manifests. It cannot read handwriting, adjudicate identifications, or certify the conclusions.
 
 For a stronger independent check, have another reader inspect the original leaves without the candidate numbers, record the observations first and reconcile disagreements explicitly. More copies of the same published entry do not constitute additional witnesses.
+
+## Prague probate and printed witnesses
+
+The [locator for Ryba's 1969 edition](index1969/README.md) maps 52 catalogue queries against 32 page identifiers for two digitizations of one edition. It reports disagreement and failed controls. Results refer to page metadata. No restricted article text was used. The candidate clause number comes independently of the index search from Zandbergen's note G.31. Its actual wording and location in the original remain unchecked.
+
+I added the [family queries F01–F13](MICHLE.md) after seeing the returns for page 103. I used the public family history by Županič to check a competing explanation for the terms indexed on that page. These results locate pages for consultation. The original wording of article 15 remains unverified.
+
+The [documentary checks](controles/README.md) separate the title, imprint, inscription and attributed owner. The example of an unlisted book was selected from a published study. It is a known discrepancy for checking the method and cannot estimate the probability of an omission in another inventory. The attribution of an anonymous memoir, its editor, the author of the review and the person who may have supplied the reviewer with information are distinct questions. Only the reviewer's identity is taken from a modern attribution index. No letter establishing the information source has been read.
+
+Run from the repository root. Both local snapshot options are optional. They require the corresponding raw public metadata responses, which are excluded from the repository.
+
+```sh
+D=research/2026-12-15-prague-rome/2026-12-21-moretus/registre/paris
+(cd "$D/index1969" && python3 -B -m unittest -v test_verify)
+python3 -B "$D/index1969/verify.py"
+(cd "$D/controles" && python3 -B -m unittest -v test_verify)
+python3 -B "$D/controles/verify.py"
+python3 -B "$D/index1969/verify.py" --snapshots "$PRAGUE/releves"
+python3 -B "$D/controles/verify.py" --snapshots "$PRAGUE/complements"
+```
+
+These are offline data integrity checks. They do not validate transcriptions, prove historical identities or audit the present state of a live catalogue.

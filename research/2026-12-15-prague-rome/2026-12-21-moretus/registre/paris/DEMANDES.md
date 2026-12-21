@@ -1,4 +1,4 @@
-# Cinq demandes de repérage à conserver
+# Six demandes de repérage à conserver
 
 **Brouillons non envoyés.** Aucun achat ni demande de reproduction payante. Les questions sur le [carnet de Moretus](../../CARNET.md), [Żagań](../../TRANSFERT.md) et [les autres dossiers](../DEMANDES.md) restent séparées.
 
@@ -10,7 +10,9 @@
 >
 > rád bych ověřil údaje o závěti Jana Marka Marci z Kronlandu ze dne 31. prosince 1666. Bohumil Ryba ji uvádí pod číslem 2107/44, Strahovská knihovna, sign. DJ I 8, *Diplomatarium Strahoviense* VII, s. 189–200, stará signatura O IV 2/13.
 >
-> Existuje veřejně dostupná reprodukce celého dokumentu včetně poznámky o vyhlášení dne 16. dubna 1667, pečetí a případných příloh? Zajímá mě zvláště ustanovení o knihovně a astronomických přístrojích pro syna Jana Ludvíka, případné výjimky a odkazy na soupis knih, rukopisů, korespondence nebo dalších písemností. Není-li snímek dostupný, existuje prosím přístupná verze edice B. Ryby ve sborníku *Strahovská knihovna* IV, 1969, s. 95–110?
+> Existuje veřejně dostupná reprodukce celého dokumentu včetně poznámky o vyhlášení dne 16. dubna 1667, pečetí a případných příloh? Bylo by možné ověřit, zda je ustanovení o knihovně skutečně v článku 15, a upřesnit jeho rozsah a stránkování? Zajímá mě zvláště ustanovení o knihovně a astronomických přístrojích pro syna Jana Ludvíka, případné výjimky a odkazy na soupis knih, rukopisů, korespondence nebo dalších písemností. Není-li snímek dostupný, existuje prosím přístupná verze edice B. Ryby ve sborníku *Strahovská knihovna* IV, 1969, s. 95–110?
+>
+> Pokud je k dispozici pouze edice, můžete prosím upřesnit, která ustanovení se týkají knihovny a přístrojů a zda Ryba v komentáři uvádí pramen k osudu knih? Pro orientaci bych začal na s. 97–99 a 101–107. Údaj o Zaháni hledám zejména na s. 103. Uvítal bych rozlišení mezi textem poslední vůle, poznámkami vydavatele a jiným případně citovaným dokumentem.
 >
 > Jde pouze o dotaz na prameny a možnosti studia, nikoli o objednávku placené služby. Děkuji Vám za pomoc.
 
@@ -61,3 +63,17 @@
 > Séparément, la réponse d’Hevelius C1/7-141 cite deux lettres de Theodor Moretus, datées du 16 décembre 1665 et du 24 mars 1666. Existe-t-il un renvoi à ces lettres ou au dessin de Gottignies pour la période du 2 février au 11 mars 1665, éventuellement sous une autre cote ? La table de C1/7-139 concerne le mois d’avril.
 >
 > Je cherche uniquement les références et conditions d’accès. Aucune commande de reproduction à ce stade. Merci de votre aide.
+
+## 6. Archiv hlavního města Prahy · maison n° 472/I
+
+[Dossier de la vente et registre des inventaires](MAISONS.md) · [État de la cote 5573](MICHLE.md)
+
+> Vážené kolegyně, vážení kolegové,
+>
+> podle Hany Skočkové (*Rodopisná revue on-line* 16, 2014, č. 2, s. 19) prodal dne 2. listopadu 1667 syn Jana Marka Marci z Kronlandu dům U zlaté svině, později U zelené lípy, čp. 472/I na Starém Městě pražském, za 3 000 zlatých Ignáci Tamovi.
+>
+> Rád bych zjistil, ze kterého pramene tento údaj pochází, který ze synů vystupoval jako prodávající a zda jednal též za další dědice. Obsahuje příslušná domovní rola (sign. 235 nebo 236) odkaz na původní zápis či dochovaný opis? Je v souvislosti s tímto domem znám pozůstalostní inventář z roku 1667 nebo zmínka o knihách či písemnostech?
+>
+> Samostatně bych si rád ověřil, zda je kniha pro Michli, sign. 5573 (1568–1710), kterou katalog uvádí jako nezvěstnou k dubnu 2002, stále nezvěstná a zda se dochovaly opisy či výpisky k letům 1672–1676. M. Vyšohlíd ji v roce 2021 uvádí na s. 335 v pozn. 15 k události roku 1625.
+>
+> Zajímá mě pouze signatura a možnost studia, nikoli placená reprodukce. Děkuji Vám za pomoc.

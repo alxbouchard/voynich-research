@@ -23,6 +23,15 @@
 
 **La priorité documentaire est la clause du testament**, puis tout inventaire qu’elle citerait. Une liste d’imprimés ou une clause générale n’individualiseraient pas les notes de l’ancien propriétaire. Pour l’envoi vers Rome, il faudrait un reçu qui nomme ce volume ou une description distinctive et datée. Les [deux courriers louant les ouvrages de Marci](../ELOGES.md) ne remplissent pas cette condition.
 
+**Nouveau repère pour Prague.** [Un article de 2014 sur la vente de 1667](MAISONS.md) associe un fils de Marci à un conseiller du prince de Żagań, sans nommer le fils. Le [relevé de l’édition du testament](index1969/README.md) précise quelles pages demander. L’administration du duché et la communauté de chanoines sont deux institutions distinctes.
+
+## Ce que les livres conservés permettent de vérifier
+
+- [Un livre absent de l’inventaire de Löw](LOW.md). Une cote mène à une inscription d’ancien propriétaire datée de 1684. La seconde cote appelle un examen matériel. La bibliothèque de Marci est un dossier différent.
+- [Un texte trouvé dans les papiers de l’éditeur](BALBIN.md). Le livre le donne sans nom en 1680. Un compte rendu en attribue la collecte à Balbín en 1683. Le texte concerne la médecine de Marci.
+- [Le moulin de Michle](MICHLE.md). À la page 103 de l’édition, les recherches renvoient aussi à une autre affaire familiale. Il reste à établir quels biens décrit l’inventaire.
+- [Tableaux de vérification](controles/README.md). Les sources, les cotes et les résultats négatifs sont séparés des interprétations. Pour le legs, [l’article 15 signalé par Zandbergen](TESTAMENT.md) est le passage à demander en priorité.
+
 ## Étendue de la vérification
 
 Le dépouillement des métadonnées porte sur **2 509 notices** parisiennes. [La sélection](selection.csv) porte sur 48 notices et 117 vues. Vingt et une pièces servent aux comparaisons documentaires, les 27 autres ont servi au repérage. Une notice peut présenter plusieurs faces d’une seule feuille. Les chiffres ne dénombrent ni les textes intégralement transcrits ni des attestations indépendantes.

@@ -6,6 +6,8 @@
 
 **[Suite sur pièces originales et contrôles](registre/README.md).** Une lettre de Moretus tenue pour perdue en 1928 est aujourd’hui cataloguée à [Anvers](registre/PROCURATION.md). Elle concerne sa famille. À [Vienne](registre/ELOGES.md), la notice de Marci mentionne un courrier de Kircher du 19 novembre 1665. Les éloges conservés portent sur des ouvrages de Marci. Aucun de ces deux témoignages ne constitue un reçu du manuscrit de Yale. Le complément distingue aussi les [deux dates de l’acte de Bareš](registre/ADMISSION.md) et les [limites de la photographie de 1921](registre/PRESSE.md).
 
+**[Les papiers de Marci à Prague](registre/paris/TESTAMENT.md).** Le catalogue localise l’original du testament. L’[édition de 1969](registre/paris/index1969/README.md) reste à consulter, notamment pour l’article 15 indiqué par Zandbergen. Les recherches sur la [maison](registre/paris/MAISONS.md) et le [moulin](registre/paris/MICHLE.md) montrent que plusieurs biens sont en jeu. L’[exemplaire de Löw](registre/paris/LOW.md) fournit un cas documenté où une marque de propriété complète l’information tirée d’une liste de livres.
+
 Six résultats du premier relevé ont une conséquence pratique.
 
 * La [proposition 410 du carnet de Moretus](CARNET.md) est citée dans une thèse pour le 19 février 1639. La référence porte sur le magnétisme. La page du carnet et le contenu exact de l’échange restent à vérifier.
