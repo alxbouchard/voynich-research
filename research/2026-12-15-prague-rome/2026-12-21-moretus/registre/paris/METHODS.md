@@ -43,9 +43,13 @@ The [locator for Ryba's 1969 edition](index1969/README.md) maps 52 catalogue que
 
 I added the [family queries F01–F13](MICHLE.md) after seeing the returns for page 103. I used the public family history by Županič to check a competing explanation for the terms indexed on that page. These results locate pages for consultation. The original wording of article 15 remains unverified.
 
+The online bibliography ends the page range at 108. Svatoš and the printed 2016 bibliography give 110. I repeated the page selection with both limits after seeing the disagreement, retaining the original data. The supplement check maps all 945 returns to public catalogue identifiers. It also verifies that the 313th child of B is a supplement record with 64 separate page identifiers. No content was retrieved from restricted pages.
+
+I tested a specific lexical confound after the page 109 result. [Eight additional public searches](index1969/barschaft.csv) check whether the German common noun *Barschaft* can account for every page returned by the prefix search. J08 illustrates the limit of exclusions. Removing pages indexed for an unrelated word on the same page can also remove all the results. Page-level overlaps cannot identify an individual or rule out a second word on the page. The original 52 queries remain unchanged.
+
 The [documentary checks](controles/README.md) separate the title, imprint, inscription and attributed owner. The example of an unlisted book was selected from a published study. It is a known discrepancy for checking the method and cannot estimate the probability of an omission in another inventory. The attribution of an anonymous memoir, its editor, the author of the review and the person who may have supplied the reviewer with information are distinct questions. Only the reviewer's identity is taken from a modern attribution index. No letter establishing the information source has been read.
 
-Run from the repository root. Both local snapshot options are optional. They require the corresponding raw public metadata responses, which are excluded from the repository.
+Run from the repository root. Snapshot checks are optional. They require the corresponding raw public metadata responses, which are excluded from the repository.
 
 ```sh
 D=research/2026-12-15-prague-rome/2026-12-21-moretus/registre/paris
@@ -54,6 +58,7 @@ python3 -B "$D/index1969/verify.py"
 (cd "$D/controles" && python3 -B -m unittest -v test_verify)
 python3 -B "$D/controles/verify.py"
 python3 -B "$D/index1969/verify.py" --snapshots "$PRAGUE/releves"
+python3 -B "$D/index1969/verify.py" --snapshots "$PRAGUE/releves" --supplement "$PRAGUE/supplement" --lexical "$PRAGUE/lexique"
 python3 -B "$D/controles/verify.py" --snapshots "$PRAGUE/complements"
 ```
 

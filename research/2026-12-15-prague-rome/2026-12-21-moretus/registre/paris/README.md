@@ -30,6 +30,7 @@
 - [Un livre absent de l’inventaire de Löw](LOW.md). Une cote mène à une inscription d’ancien propriétaire datée de 1684. La seconde cote appelle un examen matériel. La bibliothèque de Marci est un dossier différent.
 - [Un texte trouvé dans les papiers de l’éditeur](BALBIN.md). Le livre le donne sans nom en 1680. Un compte rendu en attribue la collecte à Balbín en 1683. Le texte concerne la médecine de Marci.
 - [Le moulin de Michle](MICHLE.md). À la page 103 de l’édition, les recherches renvoient aussi à une autre affaire familiale. Il reste à établir quels biens décrit l’inventaire.
+- [Un piège du catalogue à la page 109](index1969/README.md). Le terme allemand *Barschaft*, argent liquide, suffit à retrouver tous les résultats du préfixe *Barsch*. Ce préfixe n’apporte aucun appui à l’identification d’une personne.
 - [Tableaux de vérification](controles/README.md). Les sources, les cotes et les résultats négatifs sont séparés des interprétations. Pour le legs, [l’article 15 signalé par Zandbergen](TESTAMENT.md) est le passage à demander en priorité.
 
 ## Étendue de la vérification

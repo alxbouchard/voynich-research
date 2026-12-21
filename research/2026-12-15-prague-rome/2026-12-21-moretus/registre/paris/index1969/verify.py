@@ -109,7 +109,111 @@ def response(data, row, ids):
     check(select(records, ids) == [row['A'], row['B']], 'page mismatch ' + row['id'])
 
 
-def verify(source=None):
+EXTRA_PID = 'uuid:f3ba173b-3932-4115-b87e-86dcec916d3b'
+EXTRA_HASHES = {
+    'S': '5a49067fa2affeb1cad02dbe57eea7e2e68b784895e09a83b1c4db95ba7719a8',
+    'pages': '1208605c2bde3b483a44e1b9d4de1101c3241d344ec94a364eb1e2c9f739a19a',
+}
+
+
+def select_range(rows, end):
+    empty, different, count = set(), set(), 0
+    for row in rows:
+        pair = []
+        for tag in ('A', 'B'):
+            values = [int(p) for p in row[tag].split()]
+            check(values == sorted(set(values)) and set(values) <= set(PAGES),
+                  'selection outside window or unordered')
+            pair.append({p for p in values if p <= end})
+        if not any(pair):
+            empty.add(row['id'])
+        if pair[0] != pair[1]:
+            different.add(row['id'])
+        count += sum(map(len, pair))
+    return empty, different, count
+
+
+def classify(groups, data):
+    lookup = {}
+    for label, items in groups.items():
+        for item in items:
+            pid = item['pid']
+            check(pid not in lookup, 'ambiguous assignment')
+            lookup[pid] = label
+    hits = {k: [] for k in groups}
+    for query, records in data.items():
+        for hit in records:
+            pid = hit['PID']
+            check(pid in lookup, 'unmapped record')
+            group = lookup[pid]
+            if group == 'T':
+                wanted = 'supplement' if pid == EXTRA_PID else 'periodicalitem'
+                check(query == 'Q30' and hit['fedora.model'] == wanted, 'container')
+            else:
+                check(hit['fedora.model'] == 'page', 'page expected')
+            hits[group].append(pid)
+    return {k: (len(v), len(set(v))) for k, v in hits.items()}
+
+
+def extra_checks(folder, issues, data):
+    info = read(folder, 'S', EXTRA_HASHES['S'])
+    items = read(folder, 'pages', EXTRA_HASHES['pages'])
+    volume = 'uuid:0805989a-8090-471c-8aab-e72089ec5468'
+    parents = ['uuid:' + t[1] for t in PARTS]
+    check([x['pid'] for x in info['context'][0]] ==
+          [ROOT, volume, parents[1], EXTRA_PID] and info['pid'] == EXTRA_PID and
+          info['model'] == 'supplement' and info['details']['date'] == '1969',
+          'supplement parent')
+    check(len(items) == 64 and issues['B'][-1]['pid'] == EXTRA_PID and
+          issues['B'][-1]['model'] == 'supplement', 'supplement size and link')
+    groups = {'A': issues['A'], 'B': issues['B'][:-1], 'S': items}
+    expected = [str(i) for i in range(145, 209)]
+    check([x['title'] for x in items] == expected, 'supplement sequence')
+    for tag, pages in groups.items():
+        check(all(x['model'] == 'page' and x['root_pid'] == ROOT for x in pages)
+              and set(expected) <= {x['title'] for x in pages}, 'page group ' + tag)
+    groups['T'] = [{'pid': pid} for pid in parents + [EXTRA_PID]]
+    counts = classify(groups, data)
+    check(counts == {'A': (452, 194), 'B': (400, 183), 'S': (90, 56),
+                     'T': (3, 3)}, 'query assignments')
+    check(items[2]['pid'] == 'uuid:e9b98c40-697d-11e8-8298-005056820560'
+          and items[2]['pid'] in {x['PID'] for x in data['Q47']}, 'supplement 147')
+    print('Supplement verified. All 945 hits assigned to 436 distinct IDs.', counts)
+
+
+def lexical_checks(pages, folder=None):
+    rows = table(HERE / 'barschaft.csv', COLUMNS)
+    pair = ('109', '109')
+    none = ('', '')
+    broad = ('95 100 103 106 108 109',) * 2
+    rest = ('95 100 103 106 108',) * 2
+    context = '(Hinterlassenschaft* OR Nachlass* OR Geld* OR Gulden* OR Vermögen* OR Erbe*)'
+    tests = [
+        ('"Barschaft"', pair), ('Barschaft*', pair),
+        ('(Barsch* AND NOT Barschaft*)', none),
+        ('(Testament* AND (Kronland* OR Cronland*))', broad),
+        ('(Barsch* AND ' + context + ')', pair),
+        ('(Barsch* AND NOT Baresch*)', pair),
+        ('((Kronland* OR Cronland*) AND NOT Barschaft*)', rest),
+        ('(Barsch* AND NOT (Kronland* OR Cronland*))', none),
+    ]
+    check(len(rows) == len(tests), 'lexical count')
+    for n, (row, (term, expected)) in enumerate(zip(rows, tests), 1):
+        check(row['id'] == f'J{n:02}' and row['terms'] == term and
+              row['rows'] == '450' and row['url'] == url(term, '450') and
+              re.fullmatch('[a-f0-9]{64}', row['sha256']), 'lexical query')
+        check((row['A'], row['B']) == expected and
+              int(row['total_records']) == sum(len(s.split()) for s in expected),
+              'lexical pages')
+        if folder is not None:
+            response(read(folder, row['id'], row['sha256']), row, pages)
+    print('8 supplementary queries, 30 returns including overlaps.',
+          'Snapshots checked.' if folder else 'Table only.')
+
+
+def verify(source=None, supplement=None, lexical=None):
+    check(source is not None or supplement is None, 'supplement requires snapshots')
+    issues, data = {}, {}
     pages = mapping(table(HERE / 'pages.csv', CIDS))
     parts = table(HERE / 'series.csv', ['series', 'sha256', 'url'])
     check(len(parts) == 2, 'issue count')
@@ -117,7 +221,8 @@ def verify(source=None):
         check(row['series'] == series and re.fullmatch('[a-f0-9]{64}', row['sha256'])
               and row['url'] == HOST + 'item/uuid:' + pid + '/children', 'issue link')
         if source is not None:
-            issue(read(source, series, row['sha256']), series, size, pages)
+            issues[series] = read(source, series, row['sha256'])
+            issue(issues[series], series, size, pages)
     rows = table(HERE / 'queries.csv', COLUMNS)
     check([r['id'] for r in rows] == IDS and len({r['terms'] for r in rows}) == len(IDS),
           'query inventory')
@@ -132,7 +237,9 @@ def verify(source=None):
         count = len((row['A'] + ' ' + row['B']).split())
         check(count <= int(row['total_records']) <= int(row['rows']), 'result count')
         if source is not None:
-            response(read(source, row['id'], row['sha256']), row, pages)
+            raw = read(source, row['id'], row['sha256'])
+            response(raw, row, pages)
+            data[row['id']] = raw['response']['docs']
         by_term[row['terms']] = (row['A'], row['B'])
     for query, expected in (
         ('(Kronland* OR Cronland*) AND Franchimont*', ('95 100 106 109', '95 100 106')),
@@ -146,12 +253,19 @@ def verify(source=None):
         ('(Georg* OR Jiř*) AND (Baresch* OR Barsch*)', ('', '')),
     ):
         check(by_term.get(query) == expected, 'reported locator ' + query)
-    disagreements = sum(r['A'] != r['B'] for r in rows)
-    empty = sum(not (r['A'] or r['B']) for r in rows)
+    wide = select_range(rows, 110)
+    short = select_range(rows, 108)
+    check((len(wide[0]), len(wide[1]), wide[2]) == (17, 10, 187), 'pp. 95-110')
+    check((len(short[0]), len(short[1]), short[2]) == (21, 9, 163), 'pp. 95-108')
+    check(short[0] == wide[0] | {'Q17', 'Q22', 'Q35', 'Q44'} and
+          short[1] == wide[1] - {'Q39'}, 'change of scope')
+    lexical_checks(pages, lexical)
+    if supplement is not None:
+        extra_checks(supplement, issues, data)
     total = sum(int(r['total_records']) for r in rows)
     check(total == 945, 'sum including repeated records')
     print(f'2 issue lists, 32 page identifiers, {len(rows)} queries, '
-          f'{empty} empty within the article, {disagreements} disagree')
+          '95-108: 21 empty / 9 disagree / 163 hits, 95-110: 17 / 10 / 187')
     if source is not None:
         print(f'54 files verified, {total} result records replayed including overlaps')
     else:
@@ -161,4 +275,11 @@ def verify(source=None):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--snapshots', type=Path, help='A.json, B.json and Q01.json to Q52.json')
-    verify(parser.parse_args().snapshots)
+    parser.add_argument('--supplement', type=Path, help='optional folder with S.json and pages.json')
+    parser.add_argument('--lexical', type=Path, help='optional J01.json to J08.json')
+    args = parser.parse_args()
+    if args.supplement and not args.snapshots:
+        parser.error('--supplement requires --snapshots')
+    if args.lexical and not args.snapshots:
+        parser.error('--lexical requires --snapshots')
+    verify(args.snapshots, args.supplement, args.lexical)
