@@ -4,7 +4,9 @@
 
 **Aucun échantillon retrouvé.** J’ai suivi deux objets différents. En avril 1639, Georg Baresch dit envoyer quelques lignes pour rappeler une copie plus ancienne. Une génération plus tard, [Johannes Marcus Marci](https://collections.library.yale.edu/iiif/2/1170955/full/1500,/0/default.jpg) dit transmettre le livre et des notes de son ancien détenteur. Une lettre concernant l’un ne suffit pas à identifier l’autre. Pour l’instant, les documents les plus précieux qui nous manquent restent ces notes et les extraits attribuables au livre.
 
-Six résultats ont une conséquence pratique.
+**[Suite sur pièces originales et contrôles](registre/README.md).** Une lettre de Moretus tenue pour perdue en 1928 est aujourd’hui cataloguée à [Anvers](registre/PROCURATION.md). Elle concerne sa famille. À [Vienne](registre/ELOGES.md), la notice de Marci mentionne un courrier de Kircher du 19 novembre 1665. Les éloges conservés portent sur des ouvrages de Marci. Aucun de ces deux témoignages ne constitue un reçu du manuscrit de Yale. Le complément distingue aussi les [deux dates de l’acte de Bareš](registre/ADMISSION.md) et les [limites de la photographie de 1921](registre/PRESSE.md).
+
+Six résultats du premier relevé ont une conséquence pratique.
 
 * La [proposition 410 du carnet de Moretus](CARNET.md) est citée dans une thèse pour le 19 février 1639. La référence porte sur le magnétisme. La page du carnet et le contenu exact de l’échange restent à vérifier.
 * Le [catalogue manuscrit de Żagań](ZAGAN.md) contient trois entrées sous le nom de Marci, absent des champs consultés dans les 542 notices de provenance. La cote M.III.48 associe deux titres de 1648. Les [huit cotes candidates](copies.csv) restent à vérifier sur les volumes.
@@ -35,17 +37,17 @@ Dans le sens inverse, le filtre HIKO par expéditeur 17 et destinataire 74 donne
 
 ### Les archives familiales d’Anvers
 
-Dans les [lettres éditées par Henri Bosmans en 1928](https://www.dbnl.org/tekst/_gul005192801_01/_gul005192801_01_0007.php#section-8-54), j’ai vérifié cinq entrées autour du premier envoi supposé. Theodor échange avec son cousin Balthasar, de l’officine Plantin. Les textes publiés abordent entre autres les cartes, Ortelius, Mercator, les monnaies et les gravures de Goltzius. Je n’y ai pas reconnu de description qui permette d’identifier le livre. Cette vérification porte sur des extraits français, avec les commentaires de l’éditeur. Les originaux latins et le reste du fonds restent hors de cette vérification.
+Dans les [lettres éditées par Henri Bosmans en 1928](https://www.dbnl.org/tekst/_gul005192801_01/_gul005192801_01_0007.php#section-8-54), j’ai vérifié cinq entrées autour du premier envoi supposé. Theodor échange avec son cousin Balthasar, de l’officine Plantin. Les textes publiés abordent entre autres les cartes, Ortelius, Mercator, les monnaies et les gravures de Goltzius. Je n’y ai pas reconnu de description qui permette d’identifier le livre. La première lecture portait sur les extraits français de Bosmans. Le [contrôle des originaux et des annotations au dos](registre/ANVERS.md) a ensuite permis de confronter 17 lettres à six réponses. Le tableau donne les pages des pièces relevées au musée. Le [relevé brut de HIKO](hiko.csv) conserve les indications initiales, notamment 321–323 et 723–726.
 
 | Date donnée | Musée Plantin-Moretus | Repère dans l’édition |
 |---|---|---|
 | 19 septembre 1637 | Arch. 89, p. 717–718 | [Lettre vers Anvers](https://www.dbnl.org/tekst/_gul005192801_01/_gul005192801_01_0007.php#section-8-54) |
-| 13 novembre 1637 | Arch. 146, p. 321–323 | [Réponse de Balthasar](https://www.dbnl.org/tekst/_gul005192801_01/_gul005192801_01_0007.php#section-8-56) |
+| 13 novembre 1637 | Arch. 146, p. 321–322 | [Réponse de Balthasar](https://www.dbnl.org/tekst/_gul005192801_01/_gul005192801_01_0007.php#section-8-56) |
 | 27 novembre 1637 | Arch. 89, p. 719–720 | [Lettre vers Anvers](https://www.dbnl.org/tekst/_gul005192801_01/_gul005192801_01_0007.php#section-8-58) |
 | 5 novembre 1637 | Arch. 89, p. 721–722 | [Date à revoir](https://www.dbnl.org/tekst/_gul005192801_01/_gul005192801_01_0007.php#section-8-60) |
-| 9 janvier 1638 | Arch. 89, p. 723–726 | [Suite de l’échange](https://www.dbnl.org/tekst/_gul005192801_01/_gul005192801_01_0007.php#section-8-62) |
+| 9 janvier 1638 | Arch. 89, p. 723–724 | [Suite de l’échange](https://www.dbnl.org/tekst/_gul005192801_01/_gul005192801_01_0007.php#section-8-62) |
 
-Bosmans place le 5 novembre **après** le 27 novembre et évoque huit jours d’intervalle. Le correspondant dit avoir écrit huit jours plus tôt. Le 5 décembre conviendrait arithmétiquement si le renvoi vise le 27 novembre. Une autre lettre, une erreur de copie ou une erreur de l’édition restent possibles. Je conserve le 5 novembre du témoin publié. La notice HIKO cite Bosmans et ne constitue donc pas une datation indépendante.
+Bosmans place le 5 novembre **après** le 27 novembre et évoque huit jours d’intervalle. Le correspondant dit avoir écrit huit jours plus tôt. Le 5 décembre conviendrait arithmétiquement si le renvoi vise le 27 novembre. La [page manuscrite et son contexte](registre/ANVERS.md) confirment le 5 novembre écrit. Les nouvelles rapportées dans le même courrier renforcent l’hypothèse du 5 décembre. Je maintiens séparées la date transcrite et cette restitution. La notice HIKO cite Bosmans et ne constitue donc pas une datation indépendante.
 
 ## 2. Ce que Kircher ne comprenait pas en 1664
 

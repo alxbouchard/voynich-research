@@ -1,0 +1,49 @@
+# Une lettre à Jean Bolland dans les papiers de l’imprimeur
+
+[Sommaire](README.md) · [Le nom dans la lettre romaine](ROME.md) · [Anvers](ANVERS.md) · [Les pouvoirs de 1641](PROCURATION.md)
+
+**Une source de Prague emploie bien le nom Georgius Ferus en octobre 1640.** Elle apporte une information sur les demandes documentaires des jésuites. Elle ne place pas Ferus en Italie et ne démontre pas qu’il est le *Ferrarius* cité en septembre par Marci. Les deux noms doivent rester séparés dans une recherche de personnes.
+
+## Recto, adresse et personne qui doit recevoir le courrier
+
+1. [Prague, 20 octobre 1640](https://archief.museumplantinmoretus.be/doc/tg:mpmbr:1094), Museum Plantin-Moretus, Arch. 89, p. 755–756. La notice désigne Balthasar I Moretus. Au dos p. 756, à partir de (335,3210) sur 2070 × 567 pixels du fichier d’origine, on lit **Ioanni Bollando**. Au recto, la signature et la date sont le long de la marge. Le bas de la photographie laisse voir le document suivant daté du 18 mai. Il ne faut pas reporter cette date sur la lettre du dessus.
+2. L’[inventaire HIKO, nº 172](https://ucenci.historicka-korespondence.cz/api/letter/3a0ffa71-be9b-4348-8d0e-b63168fda26e) et [Bosmans, note de la p. 147](https://www.dbnl.org/tekst/_gul005192801_01/_gul005192801_01_0007.php#noot-157) distinguent le destinataire Jean Bolland et la communication prévue à Balthasar. Le catalogue du musée permet donc de trouver la pièce par l’imprimeur. Son adresse permet de la retrouver par le réseau des Bollandistes.
+3. P. 755, (655,1215) sur 2670 × 500 pixels. Lecture de travail, avec normalisation des espaces.
+
+   > Promiseram in ijs litteris me Praga inquisiturum de S. Agnete, sed P. Georgius Ferus mihi narrat se ea de re sufficienter R. V. informasse, ut mea inquisitione nil sit opus.
+
+   Moretus avait promis de se renseigner à Prague au sujet de sainte Agnès. Il rapporte que Ferus estime avoir déjà suffisamment informé Bolland. Il juge donc sa propre enquête inutile. Ce passage ne dit ni quand ni par quelle voie l’information a circulé. Le prénom de la sainte ne suffit pas à identifier sa vie avec certitude.
+4. Dans le même courrier Moretus parle des livres et de Balthasar. La [réponse d’Anvers du 14 décembre 1640](https://ucenci.historicka-korespondence.cz/api/letter/8a66c010-80ea-431a-a5be-eb6c7d636d0e) discute des livres et de Bolland. Dans [Arch. 150](https://hub3.digipolis.delving.io/iiif/AjfZcWLpEHCZSiPVhxCdVgdV/manifest), p. 15–16, vues 17–18, on relève le 15 juillet, le 14 et le 27 octobre. **Le 20 octobre est distinct des deux dernières dates.** Un même sujet peut passer par des plis différents.
+
+Un second cas impose la prudence. Le [3 décembre 1650, p. 780A–B](https://archief.museumplantinmoretus.be/doc/tg:mpmbr:1100), le musée donne Balthasar II et [HIKO, nº 174](https://ucenci.historicka-korespondence.cz/api/letter/64d0e874-d6c2-4aee-8fbc-f47c209bc999) donne Bolland. La pièce visible est un fragment. La deuxième face ne fournit pas une adresse aussi nette qu’en 1640. Je ne corrige aucune des deux notices sur cette base.
+
+## Vérifier la transmission dans l’ouvrage publié
+
+L’article du 6 mars sur Agnès de Bohême offre un **contrôle positif**. Il illustre quelles précisions permettent de reconnaître un envoi de documents même après dispersion des lettres.
+
+* [*Acta Sanctorum*, 6 mars, ` III, nº 11](https://www.heiligenlexikon.de/ActaSanctorum/6.Maerz.html#PC011172), sous *Acta Praga transmissa*. Le rédacteur décrit un recours au recteur du collège Saint-Clément, Jean Possmurnius, qu’il avait connu à Rome en **1661**. Celui-ci s’en remet à Jean Tanner et à Tobias Hlawitius. Ce passage décrit une démarche postérieure à 1640.
+* Dans les [annotations à l’autre Vie, note a](https://www.heiligenlexikon.de/ActaSanctorum/6.Maerz.html#PC011218), figurent à la fois l’objet, des documents manuscrits de l’ordre des Croisiers à l’étoile rouge, l’expéditeur **Theodorus Moretus**, et le point d’envoi, **Breslau**. Cette attribution explicite vaut davantage qu’une ressemblance entre deux thèmes de correspondance.
+* Le [catalogue de Bruxelles, V, p. 407, nº 3439, pièce 5](https://archive.org/download/cataloguedesmanu05brusuoft/cataloguedesmanu05brusuoft.pdf#page=421) signale sous **3196–3203, f. 14–18v** une réponse de Tobias Hlawigius aux difficultés sur la vie d’Agnès de Bohême. C’est une cote exploitable pour comparer le texte transmis à l’imprimé. Je n’ai pas consulté ces feuillets.
+
+L’existence de ce circuit est documentée. Le lien avec la démarche de Ferus en 1640 reste une hypothèse. Une collation devrait retrouver des détails communs identifiables, des renvois ou une date. Rien ici n’atteste la présence dans ce fonds d’un extrait du livre de Baresch.
+
+## Les lettres dispersées à Bruxelles
+
+Relevé sur les **pages imprimées** des [catalogues de la Bibliothèque royale de Belgique](https://www.kbr.be/en/manuscripts-catalogues-and-reference-works/), J. Van den Gheyn, t. I et V. Comparaison avec la [liste de Bosmans en 1928](https://www.dbnl.org/tekst/_gul005192801_01/_gul005192801_01_0007.php#noot-157) et les [notices HIKO, auteur 17, période élargie](https://ucenci.historicka-korespondence.cz/api/letters/?basic=1&limit=100&author=17&after=1644-01-01&before=1668-01-01). L’OCR a servi à repérer les pages. Les notices HIKO citent Van den Gheyn par numéro. Compter ces deux sources comme deux témoins indépendants créerait une fausse confirmation.
+
+| Date selon le catalogue imprimé | Volume, nº et folio de départ | Écart à conserver pour la consultation |
+|---|---|---|
+| 18 janvier 1648 | [V, p. 497, nº 3483, pièce 22](https://archive.org/download/cataloguedesmanu05brusuoft/cataloguedesmanu05brusuoft.pdf#page=511), 8917, **f. 96** | [HIKO 166](https://ucenci.historicka-korespondence.cz/api/letter/46ac63fd-7f10-4c3b-874c-02d3f38399eb) donne 99. Dans l’imprimé les f. 97–100 sont une histoire de sainte Ursule. Manque dans la liste de 1928. |
+| 25 juin 1649 | [V, p. 542, nº 3500, pièce 8](https://archive.org/download/cataloguedesmanu05brusuoft/cataloguedesmanu05brusuoft.pdf#page=556), 8940, **f. 15r–v** | [HIKO 163](https://ucenci.historicka-korespondence.cz/api/letter/b2f12214-9649-4bc3-9358-41507368c0ca) donne 16, où commence un autre ensemble. Bosmans, 23 juin, f. 11. Comparer les deux entrées sans présumer qu’il s’agit de la même lettre. |
+| 3 juillet 1649 | [V, p. 613, nº 3520, pièce 14](https://archive.org/download/cataloguedesmanu05brusuoft/cataloguedesmanu05brusuoft.pdf#page=627), **8972–73**, f. 40r–v | [HIKO 149](https://ucenci.historicka-korespondence.cz/api/letter/a7cff104-8f30-487a-befa-83a700a5b6da) concorde. La liste de Bosmans donne 8792–3 puis sa [note suivante](https://www.dbnl.org/tekst/_gul005192801_01/_gul005192801_01_0007.php#noot-158) corrige en 8972–3. |
+| 17 mai 1652 | [V, p. 670, nº 3558, pièce 23](https://archive.org/download/cataloguedesmanu05brusuoft/cataloguedesmanu05brusuoft.pdf#page=684), 7524–55, f. 92 | [HIKO 161](https://ucenci.historicka-korespondence.cz/api/letter/ee9318d9-85ed-417f-866c-0e9e61716582) concorde sur le mois. Bosmans donne novembre. La ligne imprimée n’indique pas le destinataire. |
+| 26 avril, 26 juillet et 23 août 1653 | [V, p. 668, nº 3557, pièce 8](https://archive.org/download/cataloguedesmanu05brusuoft/cataloguedesmanu05brusuoft.pdf#page=682), 22044, **f. 8–10** | Bosmans et HIKO [155](https://ucenci.historicka-korespondence.cz/api/letter/67b87eef-9cf3-4097-b9d7-d0bb1a22498d), [157](https://ucenci.historicka-korespondence.cz/api/letter/e8296355-df97-49bf-9a5c-f0f743250f10), [159](https://ucenci.historicka-korespondence.cz/api/letter/50350ed7-e49b-4800-b46d-de0bbb70192b) donnent 8, 7 et 10. Le f. 7 concerne Benigna dans le catalogue. Vérifier tout le groupe 7–10, sans assigner par défaut la lettre de juillet au f. 9. |
+| Décembre 1661 | [I, p. 315, nº 502, pièce 5](https://archive.org/download/cataloguedesmanu01brusuoft/cataloguedesmanu01brusuoft.pdf#page=337), **11322–26, f. 17**, parmi les ménologes de l’Église grecque | [HIKO 153](https://ucenci.historicka-korespondence.cz/api/letter/d4dbecd6-1ba4-4a10-821b-2b6ce9d6b8c2) précise Breslau et laisse le jour vide. Le 1er décembre du champ de tri est une convention informatique. La lettre manque dans la liste de 1928. |
+| 29 mars 1664 | [V, p. 549, nº 3501, pièce 62](https://archive.org/download/cataloguedesmanu05brusuoft/cataloguedesmanu05brusuoft.pdf#page=563), 8941, f. 167r–v | [HIKO 164](https://ucenci.historicka-korespondence.cz/api/letter/406f8f77-df65-4b40-9d23-28cab4be4aa1) concorde. Adressée à Papebroch, absente de la liste de 1928. |
+| 25 juin 1664 | [V, p. 555, nº 3503, pièce 21](https://archive.org/download/cataloguedesmanu05brusuoft/cataloguedesmanu05brusuoft.pdf#page=569), 8943, **f. 140r–v** | Le f. 141 commence une Vie de Ruffin. Bosmans donne Papebroch au f. 141, [HIKO 165](https://ucenci.historicka-korespondence.cz/api/letter/f9d89ca8-7ef2-4502-a28c-0df8f6b3b5d9) donne Bolland au même folio. La ligne imprimée ne nomme pas le correspondant. Il faut son adresse. |
+
+La lettre du [23 octobre 1665](https://ucenci.historicka-korespondence.cz/api/letter/4a016b12-997d-481b-9450-843b92f35ce3) relève d’une autre collection, les *Collectanea Bollandiana*, t. 169, dernier feuillet, à la Bibliothèque des Bollandistes. Ne pas demander ce volume comme un manuscrit de la KBR. Ces localisations servent à contrôler les chaînes d’attribution. **Elles n’impliquent aucune lecture des originaux de Bruxelles.**
+
+À retenir pour le [carnet de Prague](../CARNET.md) et les [archives romaines](ROME.md), il faut chercher à la fois l’adresse, les personnes citées, la série où un document a été réutilisé et le titre que lui donne le catalogue. Conserver le jour inconnu comme inconnu et demander les feuillets voisins quand les numérotations divergent.
+
+Crédit des vues d’Anvers — Collectie stad Antwerpen, Museum Plantin-Moretus.

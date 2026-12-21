@@ -4,6 +4,8 @@
 
 Base commit [718162ac949b](https://github.com/alxbouchard/voynich-research/tree/718162ac949b85c81b750e18c725ccce730adf2b). A follow-up to the Prague–Rome dossier. No new numbered phase or study. No Voynich image analysis, intervention in the text, language identification or translation. The observations concern correspondence, editions and catalogues. Existing ASCII editions were left intact.
 
+**Scope of this page.** These exposure counts describe the original register. The [subsequent archival and material checks](registre/METHODS.md) have their own file inventory, dated working notes and replay commands. The archival pagination in the [comparison](registre/ANVERS.md) takes precedence over ranges in the unaltered HIKO export.
+
 ## Questions and decision rules
 
 This search developed during the investigation. Its decisions are recorded retrospectively. There was no external preregistration, random sampling or untouched set. There is no claim of priority over existing historical scholarship.

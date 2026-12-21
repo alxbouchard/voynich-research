@@ -6,6 +6,8 @@
 
 **Nouveau contrôle.** Le [dossier de transfert](TRANSFERT.md) montre deux étiquettes corrigées de Breslau à Sagan et un décalage de cote pour un titre de Bürgi. Un catalogue de vente décrit aussi un recueil réunissant les deux titres de Marci de 1648. Cette paire seule ne permet pas de reconnaître un exemplaire. Les cotes ci-dessous restent des candidats de recherche.
 
+**Suite.** La [fiche 7215](registre/ORDRES.md) et les [registres de Wrocław](registre/WROCLAW.md) ouvrent une voie de contrôle de la biographie du fils. Une [déclaration familiale de 1667](registre/SCEAUX.md) donne un témoin pragois à vérifier. Rien ne permet encore d’attribuer les trois entrées à sa bibliothèque.
+
 ## Quel document cherche-t-on ?
 
 [La lettre conservée avec le manuscrit, à Yale](https://collections.library.yale.edu/iiif/2/1170955/full/1500,/0/default.jpg) mentionne un ami qui a légué le livre à Marci et des tentatives de cet ami envoyées avec la lettre. L’expression latine *ex conatibus ejusdem hic una tibi transmissis* donne une cible concrète. La lettre ne donne ni le nom de cet ami dans ce passage, ni l’étendue ou la forme matérielle des essais.
