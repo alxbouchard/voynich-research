@@ -19,6 +19,10 @@ La transmission possible se décompose en plusieurs affirmations dont la force d
 | Jan Ludvík → Żagań, aussi appelé Sagan ou Zaháň | [Štoll, 1997, p. 71](https://dml.cz/bitstream/handle/10338.dmlcz/401037/DejinyMat_07-1997-1_6.pdf#page=4) situe le fils chez les chanoines réguliers de saint Augustin à Żagań. [Zandbergen, G.31 et G.34](https://www.voynich.nu/curricula.html#g34) rapporte un dépôt de la bibliothèque. | Je n’ai consulté directement ni le testament publié par Ryba en 1969, ni la note 23 de Smolka, 2016, p. 744. Aucun bordereau de dépôt retrouvé. |
 | Żagań → plusieurs bibliothèques | [Ewa Nodzyńska, 2018, p. 494 et 498–505](https://www.rocznik.ifp.uz.zgora.pl/index.php/fprnuz/pl/article/download/42/41#page=4) documente la dispersion du fonds et des livres conservés à Zielona Góra. | Une provenance monastique seule ne permet pas de remonter à une famille précise. |
 
+**Deux testaments distincts.** [Josef Smolka, p. 35, note 1](https://rukovet.cms.flu.cas.cz/static/Odkazy_upload/AUC-HUCP_43_1-2_2003.pdf#page=17) date le testament de Marci du **31 décembre 1666**. Il cite les paragraphes 11 et 13 pour des arriérés de traitement, en renvoyant aux pages 97 et 98 de l’édition de Bohumil Ryba dans *Strahovská knihovna* IV (1969). [Martin Svatoš, note 4](https://rukovet.cms.flu.cas.cz/static/Odkazy_upload/AUC-HUCP_43_1-2_2003.pdf#page=26) confirme cette référence bibliographique. Je n’ai pas pu lire la clause sur les livres dans l’édition de Ryba.
+
+[Le même Smolka, dans un autre article](https://rukovet.cms.flu.cas.cz/static/Odkazy_upload/AUC-HUCP_43_1-2_2003.pdf#page=15) situe vers 1672–1673 le départ de Jan Ludvík pour Żagań. La [notice familiale de Jan Županič](https://www.novanobilitas.eu/rod/marci-z-kronlandu) évoque un testament du fils en **1674**, au bénéfice de sa sœur Barbora Cecilie. Le bien mentionné est un moulin près de Michle, avec une disposition liée à une éventuelle entrée en religion. Cette chronologie appelle vérification. Aucune de ces deux dates ne permet de dater l’arrivée des livres à l’abbaye.
+
 **Pourquoi suivre cette piste si Marci a envoyé les essais à Rome ?** Le trajet déclaré des pièces jointes conduit à Rome. À Żagań on chercherait un brouillon conservé, un autre exemplaire annoté, une réponse reçue à Prague ou une mention d’envoi. Rien ne garantit que l’un de ces témoins ait existé. La copie antérieure et les lignes évoquées en [avril 1639](README.md) sont encore d’autres objets.
 
 ## L’index ne donne pas le contenu du catalogue
@@ -74,3 +78,19 @@ Le [répertoire des numérisations](https://zz.bu.uwr.edu.pl/prod/) est un autre
 3. **Seuil de conclusion.** Une marque certaine de Żagań localiserait un livre de l’abbaye. Une inscription antérieure attribuable au père, au fils ou à Baresch établirait un second lien. Pour avancer sur le manuscrit, il faudrait encore un passage, une lettre ou une note identifiant cet objet ou un extrait déterminé. Même une provenance impeccable ne donnerait pas à elle seule la signification d’un mot.
 
 Le diagnostic porte sur les pièces effectivement consultées. Les pages de titre photographiées ne montrent pas systématiquement les gardes. Je n’ai pas manipulé les volumes, contacté les bibliothèques, ni obtenu de validation paléographique indépendante.
+
+## Demande préparée en polonais, non envoyée
+
+Ce brouillon s’adresse [au département des imprimés anciens de la Bibliothèque universitaire de Wrocław](https://www.bu.uwr.edu.pl/oddzialy/zbiory-specjalne/oddzial-starych-drukow-zbiory). La demande porte d’abord sur les inventaires disponibles. Elle ne commande aucune reproduction.
+
+> **Temat — Dawne sygnatury biblioteki w Żaganiu i druki Jana Marka Marciego**
+>
+> Szanowni Państwo,
+>
+> w katalogu biblioteki kanoników regularnych w Żaganiu, przechowywanym w BUWr pod sygnaturą IV F 279 ([skan 161, lewa strona](https://glam.uwr.edu.pl/iiif/image-api/RKP_IV_F_279_73288_0161/full/1330,/0/default.jpg)), pod dawną sygnaturą M.III.48 wymieniono dwa praskie druki z 1648 r. dotyczące kwadratury koła i tęczy. Czy zachował się wykaz pozwalający powiązać dawne sygnatury żagańskie z obecnymi sygnaturami BUWr?
+>
+> Zależy mi przede wszystkim na ustaleniu, czy w kartotece proweniencyjnej lub inwentarzu odnotowano przy sygnaturach **442641, 442643, 442642, 442646 lub 493576** znaki własnościowe klasztoru w Żaganiu, dawniejsze wpisy właścicieli lub ślady wspólnej oprawy obu dzieł. Drugie pytanie dotyczy pozycji M.III.44 z 1654 r. i sygnatur **442645, 444059 oraz 493575**. Powiązania tych egzemplarzy z Żaganiem pozostają hipotezą.
+>
+> Jeżeli istnieją już zdjęcia wyklejek, kart ochronnych lub dawnych sygnatur, będę wdzięczny za wskazanie, gdzie można je obejrzeć. Na tym etapie proszę jedynie o informację, bez zamawiania płatnych usług.
+>
+> Z wyrazami szacunku

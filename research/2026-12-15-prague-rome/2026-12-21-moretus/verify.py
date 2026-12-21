@@ -227,6 +227,22 @@ def digitizations(data):
     print("Digitizations 1 manuscript and 2 print controls, 8 empty lookups, 1631 edition checked")
 
 
+def source_notes(data):
+    def plain(name):
+        raw = data(name).decode("utf-8")
+        return " ".join(html.unescape(re.sub(r"<[^>]*>", " ", raw)).split())
+
+    report = plain("burlpaper.html")
+    check("approximately 125 incunabula" in report, "scope of the placement")
+    for shelfmark, identifier in (("DO V 24", "02177647"), ("DP IV 3", "02176145")):
+        check(f"Strahov, {shelfmark}; MEI {identifier}" in report, "CERL pair " + shelfmark)
+    family = plain("familie.html")
+    check("Ludwig učinil roku 1674" in family and "mlýn pod vsí Michle" in family,
+          "family notice")
+    check(data("rybart.pdf").startswith(b"%PDF-"), "journal response")
+    print("Strahov report, 2 published MEI reference pairs and family notice checked")
+
+
 def replay(folder, records, files):
     # Local files only. Never follow URLs or run material from an archive.
     def data(name):
@@ -262,6 +278,7 @@ def replay(folder, records, files):
     provenance(data, files)
     zagan_views(data, files)
     digitizations(data)
+    source_notes(data)
 
 
 def main():
