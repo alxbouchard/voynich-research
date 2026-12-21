@@ -1,0 +1,73 @@
+VOYNICH / ROUND 12                                            2026-12-21 UTC
+LE DEUXIEME GROUPE GARDE-T-IL UNE TRACE DU DEBUT DE LIGNE ?
+
+Avant calibration et mesure. Voir plan/PLAN.txt et plan/METHODE.txt.
+Revision de depart 718162ac949b85c81b750e18c725ccce730adf2b.
+Le commit febb6f1 conserve le projet d'hier et les deux listes de paires.
+
+Question et sort de l'hypothese
+--------------------------------
+Un meme groupe X s'ecrit au debut et a l'interieur de deux lignes. La
+premiere lettre ASCII de Y qui suit X donne-t-elle encore un indice sur
+la position de X ? La prediction nouvelle est un transfert dans les deux
+sens entre les cahiers M et T sur des X entiers retires des ajustements.
+
+La version forte proposee predit une preference partagee et suffisamment
+grande pour distinguer les deux suites dans les deux cahiers. Un echec
+apres etalonnage valide fait abandonner cette revendication sur ce jeu.
+Un effet plus faible peut subsister. L'absence de succes ne demontre
+ni une egalite des distributions ni une remise a zero par le scribe.
+
+On ne retiendra une association partagee que si les controles passent,
+si les predictions reussissent dans M et T en ZL et IT, si l'effet tient
+a distance de fin egale et si le retrait d'un bifeuillet ou d'une forme
+ne renverse pas la conclusion. Les cibles ne seront pas notees si
+l'etalonnage echoue. Pas de nouvelle famille ou de nouveau seuil apres
+la validation sur jeux frais. Les essais sur les autres cahiers ne
+peuvent pas compenser un echec.
+
+Faisabilite et masquage
+-----------------------
+Les sept fichiers du plan initial ont ete verifies. La liste principale
+de 111 paires et les 70 paires du controle ont ete reconstruites a
+l'identique, y compris avec un lecteur qui masque les champs pairs.
+Les deux listes partagent 60 lignes. Elles excluent de l'apprentissage
+302 lignes et 58 graphies de gauche distinctes, dans les deux sens.
+Les deux listes sont des instruments differents, et non deux repetitions
+independantes. Le projet a deja vu les transcriptions. Il n'existe pas de
+reserve externe ici.
+
+Un inventaire limite aux balises, rangs, graphies impaires et statuts de
+lisibilite donne 3 634 positions concordantes sur 1 271 lignes possibles.
+M garde 98 positions de debut et 161 interieures sur 121 lignes pour
+l'apprentissage. T en garde 186 et 391 sur 236 lignes. Sur les 56 paires
+principales M, la main attribuee est toujours 2. Pour les 39 T, toujours 3.
+Dans l'apprentissage T, quelques positions candidates relevent de la main 2.
+C'est un transfert entre cahiers. La main et le sujet restent confondus.
+
+M et T donnent respectivement 39 et 21 paires au controle de fin de ligne.
+Les 16 et 10 paires restantes sont descriptives. Les interruptions <-> ne
+sont pas dans cette experience. Le premier signe tout seul, la relation
+au voisin gauche, les fins de ligne et l'absence de certaines initiales
+apres un dessin ont deja ete examines. Aucune forme n'est fusionnee.
+
+Etapes
+------
+1. Extraire une maquette ASCII ou tous les caracteres cibles sont absents.
+   Y ne contribue que par son statut de lisibilite. L'appariement et les
+   deux listes doivent etre reproductibles a partir de cette maquette.
+2. Figer les comparateurs, les controles et leur condition de reussite.
+   Utiliser des jeux de travail puis une verification a graines disjointes.
+   Les deux lectures d'un meme jeu doivent partager les memes formes
+   latentes et les memes retraits de blocs.
+3. En cas de reussite des controles, ajuster les quatre classements hors
+   des 302 lignes et 58 X. Consigner leurs empreintes avant tout score.
+   Comparer seulement deux lettres placees dans un ordre aleatoire.
+4. Publier les erreurs, les abstentions et la fragilite, ou le controle
+   qui impose l'arret. Les resultats ne peuvent etablir ni l'intention,
+   ni le geste, ni le sens d'un groupe.
+
+Strictement les deux lectures ASCII locales de MS 408. Aucune photo,
+geometrie, sortie d'OCR, transcription d'un autre ouvrage ni hypothese de
+lecture n'entre dans les calculs. Les controles porteront sur les memes
+positions et sur des caracteres ASCII tires pour cette experience.
