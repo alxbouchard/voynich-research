@@ -1,0 +1,69 @@
+VOYNICH    /    UNE PREFERENCE ENTRE DEUX GROUPES           21 DEC 2026 UTC
+=========================================================================
+R7-oqo    /    Currier B    /    Deux transcriptions ASCII du meme livre
+
+Sur la meme ligne, dans les deux lectures
+-----------------------------------------
+    f116r.15      daiin.okeedy    ...    al.keedy
+                        ^                   ^
+                     avec o              sans o
+
+Le point separe les groupes. Dans cet exemple, la suite keedy apparait
+avec un o apres le n de daiin et sans o apres le l de al. La ligne
+f80v.27 offre l'ordre inverse avec pshol.kain puis oltaiin.okain.
+
+Ce que nous avons identifie
+---------------------------
+En Currier B, pour les suites commencant par k, t ou l et comprenant au
+moins deux lettres, la forme sans o ni qo est rare apres n. Elle est
+courante apres l. C'est surtout la forme avec o seul qui augmente.
+
+Nous avons compare la meme suite sur le meme panneau, a l'interieur
+des lignes. Par exemple, keedy, okeedy et qokeedy partagent la suite
+keedy. On ne sait pas si ces trois formes ont un lien de sens.
+
+    Lecture      Apres      Sans marque       o seul       qo       Total
+    ZL 3b          n             2               187        54        243
+                   l            93                70        58        221
+    IT 2a          n             3               185        52        240
+                   l            80                69        59        208
+
+    Ecarts ajustes, apres n moins apres l, en points de pourcentage
+    ZL 3b                     -39,34          +42,03     -2,69
+    IT 2a                     -34,60          +41,12     -6,52
+
+Les ecarts ponderent chaque comparaison de la meme facon des deux
+cotes. Ils different des soustractions directes sur les totaux bruts.
+Les quatre chiffres proposes par le lecteur de la fiche 25 sont retrouves.
+L'augmentation de o ou qo reunis est visible sur les 13 bifeuillets
+apparies des deux lectures. L'augmentation de o seul est visible sur
+12 des 13 en ZL et sur les 13 en IT.
+
+Trois limites que l'on peut verifier
+------------------------------------
+1. Sur f111v.48, cheykaiin.tain montre une forme sans o ni qo apres n.
+   Sur f113r.32, otal.okaiin et otain.okaiin gardent la meme forme.
+   En comptant aussi les cas sans partenaire, on trouve 40 formes nues
+   apres n sur 781 en ZL et 42 sur 793 en IT.
+
+2. Parmi les seules formes avec o ou qo, la part de o augmente en moyenne
+   de 20,57 et 22,37 points. Sur 12 bifeuillets qui permettent de trancher,
+   9 et 8 vont dans ce sens. Le test fixe avant le calcul est non concluant.
+   Les deux transcriptions ne fournissent pas deux manuscrits independants.
+
+3. Le modele qui reproduit environ 239 occurrences de triplets repetes
+   retrouve la tendance pour o. Il apprend les frequences des trois formes
+   apres chaque finale. A masque identique, il fournit seulement 35 a 59
+   comparaisons par livre, contre 132 dans le texte. L'essentiel de cet
+   ecart est deja attendu avec les frequences propres a chaque repertoire
+   et les emplacements disponibles. La simulation ne tranche donc pas
+   entre plusieurs manieres d'ecrire.
+
+Verdict
+-------
+Nous pouvons decrire une preference locale dans ces transcriptions.
+Nous ne savons pas si le scribe ajoutait un signe, changeait la coupe
+ou choisissait des groupes differents. Aucune traduction n'est etablie.
+
+Ouvrir review/LECTEUR.html hors ligne, ou review/CAS.txt sans navigateur.
+Le rapport, les controles et la methode se trouvent dans README.md.
