@@ -1,0 +1,158 @@
+{
+ "ZL": {
+  "feuilles": {
+   "bains, main 2": 5,
+   "herbier, main 1": 23,
+   "herbier, main 2": 5,
+   "herbier, main 3": 1,
+   "herbier, main 5": 2,
+   "pharmacie, main 1": 3,
+   "étoiles, main 3": 7
+  },
+  "ressemblance": {
+   "bains, main 2 / bains, main 2": 0.4397,
+   "bains, main 2 / herbier, main 1": 0.15,
+   "bains, main 2 / herbier, main 2": 0.2923,
+   "bains, main 2 / herbier, main 3": 0.2977,
+   "bains, main 2 / herbier, main 5": 0.2483,
+   "bains, main 2 / pharmacie, main 1": 0.2053,
+   "bains, main 2 / étoiles, main 3": 0.2898,
+   "herbier, main 1 / herbier, main 1": 0.3235,
+   "herbier, main 1 / herbier, main 2": 0.1888,
+   "herbier, main 1 / herbier, main 3": 0.1731,
+   "herbier, main 1 / herbier, main 5": 0.1473,
+   "herbier, main 1 / pharmacie, main 1": 0.2593,
+   "herbier, main 1 / étoiles, main 3": 0.1496,
+   "herbier, main 2 / herbier, main 2": 0.3489,
+   "herbier, main 2 / herbier, main 3": 0.3112,
+   "herbier, main 2 / herbier, main 5": 0.286,
+   "herbier, main 2 / pharmacie, main 1": 0.2236,
+   "herbier, main 2 / étoiles, main 3": 0.2563,
+   "herbier, main 3 / herbier, main 5": 0.2153,
+   "herbier, main 3 / pharmacie, main 1": 0.185,
+   "herbier, main 3 / étoiles, main 3": 0.2581,
+   "herbier, main 5 / herbier, main 5": 0.249,
+   "herbier, main 5 / pharmacie, main 1": 0.2014,
+   "herbier, main 5 / étoiles, main 3": 0.2076,
+   "pharmacie, main 1 / pharmacie, main 1": 0.3573,
+   "pharmacie, main 1 / étoiles, main 3": 0.2048,
+   "étoiles, main 3 / étoiles, main 3": 0.274
+  },
+  "tests": {
+   "même main 2, herbier contre bains": {
+    "feuilles": [
+     5,
+     5
+    ],
+    "ecart": 0.102,
+    "permutations": 252,
+    "p": 0.0079
+   },
+   "même herbier B, main 2 contre mains 3 et 5": {
+    "feuilles": [
+     5,
+     3
+    ],
+    "ecart": 0.0263,
+    "permutations": 56,
+    "p": 0.0893
+   },
+   "même herbier B, main 2 contre main 5": {
+    "feuilles": [
+     5,
+     2
+    ],
+    "ecart": 0.0539,
+    "permutations": 21,
+    "p": 0.0476
+   },
+   "même main 3, herbier contre étoiles": {
+    "feuilles": [
+     1,
+     7
+    ],
+    "ecart": 0.0159,
+    "permutations": 8,
+    "p": 0.375
+   }
+  }
+ },
+ "IT": {
+  "feuilles": {
+   "bains, main 2": 5,
+   "herbier, main 1": 23,
+   "herbier, main 2": 5,
+   "herbier, main 3": 1,
+   "herbier, main 5": 2,
+   "pharmacie, main 1": 3,
+   "étoiles, main 3": 7
+  },
+  "ressemblance": {
+   "bains, main 2 / bains, main 2": 0.4373,
+   "bains, main 2 / herbier, main 1": 0.1411,
+   "bains, main 2 / herbier, main 2": 0.2824,
+   "bains, main 2 / herbier, main 3": 0.2929,
+   "bains, main 2 / herbier, main 5": 0.2397,
+   "bains, main 2 / pharmacie, main 1": 0.1959,
+   "bains, main 2 / étoiles, main 3": 0.2814,
+   "herbier, main 1 / herbier, main 1": 0.3181,
+   "herbier, main 1 / herbier, main 2": 0.1807,
+   "herbier, main 1 / herbier, main 3": 0.1735,
+   "herbier, main 1 / herbier, main 5": 0.1479,
+   "herbier, main 1 / pharmacie, main 1": 0.2527,
+   "herbier, main 1 / étoiles, main 3": 0.1407,
+   "herbier, main 2 / herbier, main 2": 0.3394,
+   "herbier, main 2 / herbier, main 3": 0.3181,
+   "herbier, main 2 / herbier, main 5": 0.2768,
+   "herbier, main 2 / pharmacie, main 1": 0.2081,
+   "herbier, main 2 / étoiles, main 3": 0.2421,
+   "herbier, main 3 / herbier, main 5": 0.2127,
+   "herbier, main 3 / pharmacie, main 1": 0.181,
+   "herbier, main 3 / étoiles, main 3": 0.2547,
+   "herbier, main 5 / herbier, main 5": 0.2251,
+   "herbier, main 5 / pharmacie, main 1": 0.1991,
+   "herbier, main 5 / étoiles, main 3": 0.2073,
+   "pharmacie, main 1 / pharmacie, main 1": 0.3418,
+   "pharmacie, main 1 / étoiles, main 3": 0.1909,
+   "étoiles, main 3 / étoiles, main 3": 0.2572
+  },
+  "tests": {
+   "même main 2, herbier contre bains": {
+    "feuilles": [
+     5,
+     5
+    ],
+    "ecart": 0.106,
+    "permutations": 252,
+    "p": 0.0079
+   },
+   "même herbier B, main 2 contre mains 3 et 5": {
+    "feuilles": [
+     5,
+     3
+    ],
+    "ecart": 0.0206,
+    "permutations": 56,
+    "p": 0.125
+   },
+   "même herbier B, main 2 contre main 5": {
+    "feuilles": [
+     5,
+     2
+    ],
+    "ecart": 0.0522,
+    "permutations": 21,
+    "p": 0.0952
+   },
+   "même main 3, herbier contre étoiles": {
+    "feuilles": [
+     1,
+     7
+    ],
+    "ecart": 0.0026,
+    "permutations": 8,
+    "p": 0.5
+   }
+  }
+ }
+}

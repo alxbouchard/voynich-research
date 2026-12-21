@@ -2,6 +2,18 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 21 décembre 2026 UTC · Étude 162 · La feuille pliée comme unité d’écriture
+
+[Rapport](../research/2026-12-21-feuille-par-feuille/RAPPORT.md) · [Méthode](../research/2026-12-21-feuille-par-feuille/METHODS.md) · [Résultats](../research/2026-12-21-feuille-par-feuille/resultats/feuilles.json)
+
+Étude exploratoire faite à partir de la révision [718162a](https://github.com/alxbouchard/voynich-research/tree/718162ac949b85c81b750e18c725ccce730adf2b), sans protocole préalable, sur des pages déjà connues. Elle mesure un effet que la [synthèse sur l’ordre des pages](ORDRE_DES_PAGES.md) signalait comme non répliqué ici, avec une autre mesure que celle de Layfield et Davis. La rupture aux dessins recoupe la [proposition 35](https://github.com/alxbouchard/voynich-research/pull/35), déposée la veille. Un premier intervalle trop étroit sur ce point a été corrigé avant publication.
+
+Le numéro 162 est le premier libre sur `main`. La [proposition 10](https://github.com/alxbouchard/voynich-research/pull/10), encore ouverte, l’utilise aussi. La seconde intégrée devra prendre le suivant.
+
+**Portée du Round 7.** Le constat sur les finales `m` et `g` ([README, lignes 9 à 16](../research/2026-12-20-round-7/README.md#L9-L16)) est retrouvé. Entre lignes pleines seulement, l’écart passe de +17,5 à +7,9 points en ZL et de +17,1 à +6,6 en IT, avec des intervalles qui contiennent zéro. L’effet de la suite du texte et celui de la place restante ne sont pas séparés. Le verdict du Round 7 ne change pas. Son dossier reste tel quel.
+
+**Rejeu du Round 8 bis.** Sous Linux avec Python 3.13, [replay.py](../research/2026-12-20-round-8b/replay.py) s’arrête sur l’empreinte de `audit.json`. La borne recalculée vaut 0,018845326377266568 et la borne publiée 0,01884532637726656. L’écart porte sur la 17e décimale. [audit_result.py](../research/2026-12-20-round-8b/audit_result.py) confirme les comptes et le verdict. Aucun fichier modifié. Arrondir avant de calculer l’empreinte éviterait cet arrêt.
+
 ## 20 décembre 2026 UTC · Round 8 bis · Un seuil ajusté sur 800 autres livres
 
 Sur proposition d’Alex, les 800 cas ouverts du Round 8 ont servi au choix d’un seuil unique pour une seconde épreuve interne. [Engagement du protocole et du seuil](https://github.com/alxbouchard/voynich-research/commit/9c8573d03b8689249c4ee11620b3a20a9fe0bc55) · [800 prédictions masquées](https://github.com/alxbouchard/voynich-research/commit/d879a409bd1ec76276c023345a40bc7237f02b79) · [Levée et contrôles réussis](https://github.com/alxbouchard/voynich-research/commit/affa2545182cbfbf25c294ca94cb0791d97525c2) · [Comparaison au manuscrit](https://github.com/alxbouchard/voynich-research/commit/837b2b341460dfc824f2e6e3065dd21cf31400d1).
