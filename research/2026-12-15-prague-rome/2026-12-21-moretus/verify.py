@@ -246,6 +246,48 @@ def source_notes(data):
     print("Strahov report, 2 published MEI reference pairs and family notice checked")
 
 
+def prague_citation(raw, letters):
+    """Compare the thesis notes and chronological table with the two directions in EMLO."""
+    pages = raw.split("\f")
+    check(len(pages) >= 211, "incomplete thesis text")
+    p71, p125, p126, p211 = (" ".join(pages[n-1].split()) for n in (71, 125, 126, 211))
+    check("Truhlář 1045 a 1046" in p125, "catalogue references")
+    check(re.search(r"\b477 Rukopis:.+?VI B 12b, Propositio 410, De magnete, Responsum ad "
+                    r".{1,90}Kircheri Romam Anno 1639, 19\. Februari\. 478\b", p126)
+          and re.search(r"\b478 Rukopis: .{1,225}VI B 12b\./f\. 70\. 479\b", p126),
+          "thesis notes 477 and 478")
+    months = {"January": 1, "February": 2, "May": 5, "July": 7, "October": 10, "December": 12}
+    lines = re.findall(r"(\d+)\. Théodore Moret to Kircher, [^,]+, (\d+) ([A-Za-z]+) (\d{4})", p211)
+    check([int(item[0]) for item in lines] == [1, 2, 18, 21, 22, 23]
+          and all(m in months for _, _, m, _ in lines)
+          and "3. Georg Barschius to Kircher, Prague, 27 April 1639" in p211,
+          "thesis table 10.3")
+    dates = [dt.date(int(y), months[m], int(d)).isoformat() for _, d, m, y in lines]
+    check(len(letters) == 9 and dates == sorted(r["date"] for r in letters if r["from"] == "Moret")
+          and not any(r["date"] == "1639-02-19" for r in letters), "outgoing dates")
+    ref = [("12. března 1639", "1639-03-12", "73"), ("1. února 1642", "1642-02-01", "144"),
+           ("19. února 1642", "1642-02-19", "219")]
+    for label, _, fol in ref:
+        check(re.search(r"\b" + re.escape(label) + r": [^:]{1,240}VI B 12b f\. " + fol + r"rv\.", p71),
+              "thesis note 242 " + fol)
+    incoming = {(r["date"], r["locator"]) for r in letters if r["from"] == "Kircher"}
+    check(incoming == {(date, "NK CR VI B 12 b " + fol + "r-v") for _, date, fol in ref},
+          "incoming dates and folios")
+    print("Lelkova pp. 71, 125, 126, 211, 6 outgoing dates and 3 incoming references checked")
+    print("Proposition 410 referenced separately, no Roman letter added")
+
+
+def magnes(data):
+    scan = ET.fromstring(data("kirmagScan.xml"))
+    check(scan.findtext("./bookData/bookId") == "bub_gb_nK1DAAAAcAAJ", "Magnes scan ID")
+    refs = [(int(v.attrib["leafNum"]) + 1, v.findtext("pageNumber"))
+            for v in scan.findall("./pageData/page")
+            if v.findtext("pageNumber") in {"453", "454", "455", "753", "754"}]
+    check(refs == [(552, "453"), (553, "454"), (554, "455"), (854, "753"), (855, "754")],
+          "Magnes printed page vs PDF")
+    print("Magnes 1641 printed pages 453–455 and 753–754 located in scan metadata")
+
+
 def replay(folder, records, files):
     # Local files only. Never follow URLs or run material from an archive.
     def data(name):
@@ -282,12 +324,14 @@ def replay(folder, records, files):
     zagan_views(data, files)
     digitizations(data)
     source_notes(data)
+    magnes(data)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--snapshots", type=Path, help="folder of the exact source bytes")
     parser.add_argument("--inventory-layout", type=Path, help="local pdftotext -layout of akta13.pdf")
+    parser.add_argument("--thesis-layout", type=Path, help="local pdftotext -layout of lelkova.pdf")
     args = parser.parse_args()
     h, e, src = read("hiko.csv"), read("emlo.csv"), read("sources.csv")
     check_ids(h, "record", NK)
@@ -312,6 +356,8 @@ def main():
     check(prior == {r["work"] for r in e if r["to"] == "Moret"}, "previous ledger")
     files = {r["file"]: r for r in src}
     check(len(src) == len(files) and len({r["url"] for r in src}) == len(src), "duplicates")
+    check({"lelkova.pdf", "catpra.pdf", "kirmag.pdf", "kirmagScan.xml", "smolka2020.pdf",
+           "mssCZinfo.html"} <= files.keys(), "missing notebook sources")
     for name, row in files.items():
         check(re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]+", name) and
               re.fullmatch(r"[0-9a-f]{64}", row["sha256"]) and int(row["bytes"]) > 0
@@ -326,6 +372,8 @@ def main():
     transfer_checks.ledger(rows, files)
     if args.inventory_layout:
         transfer_checks.layout_check(args.inventory_layout.read_text(encoding="utf-8"), rows)
+    if args.thesis_layout:
+        prague_citation(args.thesis_layout.read_text(encoding="utf-8"), e)
     if args.snapshots:
         replay(args.snapshots, h, files)
     else:

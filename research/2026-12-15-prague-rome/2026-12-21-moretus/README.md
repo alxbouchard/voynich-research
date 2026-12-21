@@ -1,11 +1,12 @@
 # Peut-on retrouver la trace des envois en dehors des lettres déjà connues ?
 
-**Enquête documentaire du 21 décembre 2026, complément au [dossier Prague–Rome](../RAPPORT.md).** [Bibliothèque de Marci](ZAGAN.md) · [Le transfert des livres](TRANSFERT.md) · [Méthode en anglais](METHODS.md) · [Registre tchèque](hiko.csv) · [Renvois de Rome](emlo.csv) · [Fichiers consultés](sources.csv) · [Contrôle hors ligne](verify.py)
+**Enquête documentaire du 21 décembre 2026, complément au [dossier Prague–Rome](../RAPPORT.md).** [Carnet de Moretus](CARNET.md) · [Bibliothèque de Marci](ZAGAN.md) · [Le transfert des livres](TRANSFERT.md) · [Méthode en anglais](METHODS.md) · [Registre tchèque](hiko.csv) · [Renvois de Rome](emlo.csv) · [Fichiers consultés](sources.csv) · [Contrôle hors ligne](verify.py)
 
 **Aucun échantillon retrouvé.** J’ai suivi deux objets différents. En avril 1639, Georg Baresch dit envoyer quelques lignes pour rappeler une copie plus ancienne. Une génération plus tard, [Johannes Marcus Marci](https://collections.library.yale.edu/iiif/2/1170955/full/1500,/0/default.jpg) dit transmettre le livre et des notes de son ancien détenteur. Une lettre concernant l’un ne suffit pas à identifier l’autre. Pour l’instant, les documents les plus précieux qui nous manquent restent ces notes et les extraits attribuables au livre.
 
-Cinq résultats ont une conséquence pratique.
+Six résultats ont une conséquence pratique.
 
+* La [proposition 410 du carnet de Moretus](CARNET.md) est citée dans une thèse pour le 19 février 1639. La référence porte sur le magnétisme. La page du carnet et le contenu exact de l’échange restent à vérifier.
 * Le [catalogue manuscrit de Żagań](ZAGAN.md) contient trois entrées sous le nom de Marci, absent des champs consultés dans les 542 notices de provenance. La cote M.III.48 associe deux titres de 1648. Les [huit cotes candidates](copies.csv) restent à vérifier sur les volumes.
 * Le [mémoire de Büsching du 26 octobre 1811](TRANSFERT.md) explique comment les volumes ont été marqués et répartis. Les [références du procès-verbal et du rapport](transfers.csv) permettent de cibler quatre pages pour vérifier si un inventaire détaillé est cité. Je n’ai pas consulté ces quatre pages.
 * Un filtre du répertoire tchèque ne retrouve **aucune** lettre de Moretus à Kircher. On peut en localiser **six** à Rome en recherchant *Moret*. Le silence d’un répertoire ne suffit donc pas à déclarer une pièce disparue.
@@ -30,7 +31,7 @@ Le [catalogue HIKO](https://historicka-korespondence.cz/projekty/korespondencni-
 
 Dans le sens inverse, le filtre HIKO par expéditeur 17 et destinataire 74 donne zéro. L’[index de Rome](emlo.csv) et la [concordance de Philip Neal](https://web.archive.org/web/20241013193628id_/http://philipneal.net/voynichsources/kircher_prague_correspondence_summary/) permettent de suivre les envois des **25 décembre 1638 et 8 janvier 1639**, puis quatre autres en 1642, APUG 567. Les résumés des deux premiers concernent notamment le pied romain. Je n’ai pas lu les six originaux. L’écart renseigne sur la couverture de cette recherche dans les deux catalogues. Il ne fournit pas six nouveaux témoignages sur le Voynich.
 
-[René Zandbergen, note 9](https://www.voynich.nu/letters.html), mentionne en outre un envoi de Moretus le **19 février 1639**. Je n’ai pas établi sa cote. La lettre du 19 février **1642** vient de Kircher. La substituer à celle de 1639 créerait une fausse correspondance.
+[René Zandbergen, note 9](https://www.voynich.nu/letters.html#n09), mentionne en outre un envoi de Moretus le **19 février 1639**. La [note 477 de la thèse d’Iva Lelková](https://dspace.cuni.cz/bitstream/handle/20.500.11956/47204/140006682.pdf?isAllowed=y&sequence=1#page=126) donne un repère précis à Prague, **VI B 12 b, proposition 410, *De magnete***. La [comparaison avec le catalogue et l’imprimé de 1641](CARNET.md) distingue cette entrée de la lettre reçue par Moretus le 19 février **1642**. L’original d’une éventuelle lettre de 1639 à Rome reste à localiser. Je ne l’ai pas ajouté au registre.
 
 ### Les archives familiales d’Anvers
 
@@ -103,7 +104,7 @@ Une source distincte donne une position géographique réelle à vérifier. [Kl�
 ## Quand rouvrir l’enquête ?
 
 1. **Priorité aux pièces identifiables.** Un relevé ancien de l’envoi de Baresch, une copie de plusieurs lignes avec une provenance vérifiable ou les notes annoncées par Marci changeraient le dossier. Un simple mot comme « incompréhensible » ne suffit pas.
-2. **Vérification circonscrite à Prague.** Chercher le texte latin et les renvois de VI B 12 a, ff. 101r–102v et 105v–106v, ainsi que les deux lettres de 1642 en VI B 12 b. Un renvoi explicite à un autre objet classerait cette piste. Un lien à Marci, Baresch et au livre précis justifierait de remonter la chaîne.
+2. **Vérification circonscrite à Prague.** Examiner en premier lieu la [proposition 410](CARNET.md) de VI B 12 b et ses renvois. Chercher le texte latin et les renvois de VI B 12 a, ff. 101r–102v et 105v–106v, ainsi que les deux lettres de 1642 en VI B 12 b. Un renvoi explicite à un autre objet classerait cette piste. Un lien à Marci, Baresch et au livre précis justifierait de remonter la chaîne.
 3. **Pour dater le transport**, rechercher une remise, un bordereau, une lettre ou une réception mentionnant l’objet et les parties. Même un déplacement du provincial parfaitement établi ne prouverait pas ce qu’il transportait.
 
 Je suspends l’attribution des courriers et la datation du trajet à ce niveau. Je n’ai pas examiné la totalité des dépôts, ni fait valider ces lectures par un paléographe. Les lettres restent des témoignages sur la circulation d’un livre au XVIIᵉ siècle. Elles ne disent pas comment il a été fabriqué deux siècles plus tôt.
