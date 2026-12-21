@@ -89,11 +89,11 @@ Les deux dernières commandes consultent les références et préparent la liste
 
 | Registre | Ce qu’il contient | Clés et précautions |
 |---|---|---|
-| [research.json](research.json) | 51 phases, 161 études, 5 notes antérieures et les dossiers R7, R8 et R8B | `id`, `report`, `report_sha256`. Les numéros P et S sont distincts. |
+| [research.json](research.json) | 51 phases, 162 études, 5 notes antérieures et les dossiers R7, R8 et R8B | `id`, `report`, `report_sha256`. Les numéros P et S sont distincts. |
 | [documents.csv](documents.csv) | Protocoles, sources, notices, manifestes et méthodes repérés par leur nom | `ids` séparés par des espaces, `path`, `bytes`, `sha256`. Une ligne peut relever de plusieurs études. |
-| [links.csv](links.csv) | 4 529 occurrences de liens Markdown correspondant à 2 700 URL distinctes | `cited_in` et `line` indiquent le contexte. Les URL citées ne sont pas toutes vérifiées. Les liens privés, Drive et certains paramètres sont exclus. |
+| [links.csv](links.csv) | 4 539 occurrences de liens Markdown correspondant à 2 703 URL distinctes | `cited_in` et `line` indiquent le contexte. Les URL citées ne sont pas toutes vérifiées. Les liens privés, Drive et certains paramètres sont exclus. |
 | [references.csv](references.csv) | 22 697 couples fichier–URL dans 364 fichiers JSON, CSV et TSV, soit 13 823 URL distinctes | `first` est un pointeur JSON RFC 6901 ou `RnCm`, en comptant lignes logiques et colonnes à partir de 1, en-têtes compris. `occurrences` donne le nombre de fois que la valeur est citée dans ce fichier. |
-| [commands.csv](commands.csv) | 1 164 appels explicites de scripts Python dans les notes étudiées | `cited_in`, `line`, `program`, `lookup` et `resolved_path`. Le repérage ne lance aucun programme. |
+| [commands.csv](commands.csv) | 1 168 appels explicites de scripts Python dans les notes étudiées | `cited_in`, `line`, `program`, `lookup` et `resolved_path`. Le repérage ne lance aucun programme. |
 | [ivtff.csv](ivtff.csv) | 8 versions de transcriptions comparées aux empreintes du [registre antérieur](../research/2026-11-18-consignes-de-couleur/inventaire/REGISTRE.json) | `header` contient l’alphabet. `local` indique ZL et IT incluses. Plusieurs fichiers sont apparentés. |
 | [yale.csv](yale.csv) | 213 vues JPEG, couvertures comprises | `oid`, `canvas`, `candidate_folios`, `jpeg` et `member`. Les empreintes concernent les JPEG d’archive. Les liens `tiff_url` ne certifient aucun téléchargement. |
 | [lazarus.csv](lazarus.csv) | 479 objets du fonds multispectral, 478 contenus distincts | Utiliser `original` pour identifier un objet. `mirror`, `archive` et `member` repèrent les copies. Les deux fichiers `f71r_PSC.jpg` ont des identifiants différents et le même contenu. |

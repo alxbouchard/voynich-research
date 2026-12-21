@@ -17,8 +17,8 @@
 ## Trouver le bon point de départ
 
 - Les [51 phases](PHASES.md) portent les identifiants `P1` à `P51`. Le [bilan](BILAN.md) associe question, observation et limite.
-- Les [161 études thématiques](../DECOUVERTES.md) portent les identifiants `S1` à `S161`. Les deux séries sont distinctes. Dans les premières entrées, le numéro est un repère éditorial ajouté après coup. Les études 158 à 160 partagent un rapport.
-- L’[index JSON](../sources/research.json) contient 220 entrées. Aux phases et aux études s’ajoutent cinq compléments historiques et les dossiers `R7`, `R8` et `R8B`. Le relevé analysé dans R7 conserve les 217 entrées de départ. Les réserves, corrections et limites font partie du résultat. Lire aussi les fichiers `METHODS`, `DECISIONS` et `APRES` quand ils existent.
+- Les [162 études thématiques](../DECOUVERTES.md) portent les identifiants `S1` à `S162`. Les deux séries sont distinctes. Dans les premières entrées, le numéro est un repère éditorial ajouté après coup. Les études 158 à 160 partagent un rapport.
+- L’[index JSON](../sources/research.json) contient 221 entrées. Aux phases et aux études s’ajoutent cinq compléments historiques et les dossiers `R7`, `R8` et `R8B`. Le relevé analysé dans R7 conserve les 217 entrées de départ. Les réserves, corrections et limites font partie du résultat. Lire aussi les fichiers `METHODS`, `DECISIONS` et `APRES` quand ils existent.
 
 Pour un exemple de restauration, consulter [les quatre cas historiques de P29](../voynich_phase29/sources/README.md). Le [plan d’acquisition à jour](../sources/acquisition.json) inclut les ajouts postérieurs au dossier de lecture.
 
