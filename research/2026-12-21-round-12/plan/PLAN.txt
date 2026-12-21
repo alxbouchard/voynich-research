@@ -1,0 +1,131 @@
+VOYNICH / PROPOSITION POUR UN ROUND 12                         20 DEC 2026
+========================================================================
+JUSQU'OU PORTE LE DEBUT D'UNE LIGNE ?
+
+Statut   Inventaire de faisabilite. Aucun score sur les groupes cibles.
+Portee   Graphies transcrites en ASCII. Les signes EVA n'ont ici ni son
+         ni sens suppose. Un groupe est une suite delimitee par l'edition.
+
+Une question qui peut changer la conclusion
+------------------------------------------
+Si la position ne joue que sur le premier groupe et que sa graphie
+resume son effet sur la suite, la meme forme devrait laisser les memes
+choix au groupe suivant a contexte comparable. Si le debut de ligne
+affecte aussi le deuxieme groupe, ses formes pourraient encore permettre
+de distinguer les deux places.
+
+     Exemple reel des deux lectures. Un tiret bas vaut un groupe masque.
+     La cible est entre crochets. La suite est cachee dans cet inventaire.
+
+     f77r.31   qokain.[?]._._._._
+     f77r.28   _._.qokain.[?]._._
+
+Chacune de ces lignes compte six groupes. Apres appariement, cacher aussi
+qokain et retirer l'adresse, la position, la longueur de la ligne et tout
+le contexte. Presenter dans un ordre aleatoire les deux initiales cibles.
+Laquelle vient de la ligne ou qokain est en tete ? Pour chaque paire, le hasard
+donne une chance sur deux. Ce sont les essais sur d'autres cahiers
+qui importent.
+
+Ce qu'on connait deja
+---------------------
+La phase 9 a etudie l'effet du dernier signe sur l'initiale suivante.
+L'etude 84 a teste le q devant o et son voisin gauche. Le Round 11 a
+compare des formes qui suivent directement une interruption <->.
+La nouvelle question concerne le groupe d'apres, a premier groupe ecrit
+en entier strictement identique. Rien n'impose un sens commun aux deux
+occurrences de cette forme.
+
+Les possibilites reelles dans les deux fichiers
+-----------------------------------------------
+Selection                                            Ligne      Apres <->
+Au moins un temoin dans la lecture ZL                  825             67
+Au moins un temoin dans la lecture IT                 1093            101
+Meme site et meme temoin possibles, balises communes   373             29
+Longueurs egales en groupes, lignes non reutilisees    137             12
+Temoins a une position impaire                         111             10
+
+Les trois premieres lignes comptent des sites. Les deux dernieres donnent
+des paires selon un choix deterministe, sans pretendre au maximum possible.
+Les colonnes sont appariees separement. Si l'on reserve d'abord les lignes
+des 111 paires, seules 8 paires subsistent apres <-> avec ce dernier filtre.
+Je garderais les interruptions hors du test decisif. A titre indicatif,
+avec 12 paires independantes sans egalites, il faudrait 10 bonnes reponses
+pour un test binomial unilateral a 5 %. Meme un taux reel de 70 % n'aurait
+qu'environ 25 % de chances d'y arriver. Ce calcul ideal ne valide aucun
+seuil sur le manuscrit.
+
+Les 111 paires principales utilisent 222 lignes et 49 premiers groupes
+distincts. Elles se repartissent sur 9 cahiers et 3 mains attribuees.
+M fournit 56 paires, toutes de la main 2. T en fournit 39, toutes de la
+main 3. Les 16 autres se partagent entre sept cahiers. Cent paires sur
+111 appartiennent a Currier B. On ne peut pas isoler la main du sujet
+du texte ou du cahier par ce seul contraste.
+
+Le test que je propose, avant de lire les reponses
+--------------------------------------------------
+1. Geler les fichiers et les listes odd_L.csv et odd_right.csv. Conserver
+   les deux editions comme lectures paralleles du meme livre. Ne jamais
+   les additionner. Aucune pretention a un corpus historiquement vierge.
+
+2. Sur les lignes hors des deux listes, apprendre dans M une preference
+   de position pour chaque initiale ASCII du groupe cible, par comparaison
+   des frequences au deuxieme rang et a l'interieur. Fixer la correction
+   des faibles effectifs, l'equilibrage par ligne et les categories avant
+   tout score. Ecarter les 302 lignes et les 58 formes de gauche reservees
+   aux deux listes dans les deux sens. Interdire l'acces aux numeros de
+   ligne, aux formes de gauche et aux adresses dans le choix final.
+
+3. Appliquer le classement fige aux 39 paires de T. Faire l'inverse, de T
+   vers les 56 paires de M, avec exactement la meme methode. Concevoir et
+   verrouiller les deux classements avant de regarder la moindre reponse.
+   Attribuer un point par choix juste, un demi en cas d'egalite et zero
+   en cas d'erreur. Conserver aussi la proportion d'egalites. Les 16
+   autres paires forment un diagnostic de portee, sans pouvoir rattraper
+   un echec. Les lettres sont celles des transcriptions, sans regroupement
+   apres lecture des resultats.
+
+4. Refaire le controle sur les 70 paires de odd_right.csv, qui ont le
+   meme nombre de groupes apres la cible, au lieu du meme nombre total.
+   Soixante lignes figurent aussi dans le test principal. Ce controle
+   distingue partiellement la place du depart de la proximite de la fin.
+   Il ne fournit pas une repetition independante.
+
+5. Avant le manuscrit, verifier sur des jeux ASCII nouveaux de taille
+   identique que la methode detecte une preference commune au second
+   groupe. Lui opposer un effet sur le premier groupe seul, des habitudes
+   propres a chaque cahier, des formules locales repetees, des ecarts de
+   repartition des mains et un effet qui depend uniquement de la distance
+   a la fin. Inclure des lectures appauvries ou differemment segmentees.
+   Pour les essais qui changent la segmentation, refaire la selection.
+   Tirer des cahiers, des bifeuillets et des lignes en blocs et conserver
+   le lien entre les deux lectures. Tester aussi une permutation des deux
+   places par blocs. Fixer la regle de decision sur simulations de travail,
+   puis la verifier sans changement sur des simulations fraiches.
+
+6. Exiger sur cette derniere calibration au moins 800 detections sur 1000
+   jeux avec un effet partage fort defini a l'avance, et au plus 50 sur
+   1000 pour chaque autre mecanisme. Donner aussi la sensibilite aux
+   effets modestes. Aucun ajustement si elle echoue. Si elle passe,
+   exiger un avantage sur le hasard dans les deux transferts et dans
+   les deux lectures selon la regle commune calibree. Controler le sens
+   a distance de fin egale et la dependance a chaque bifeuillet et forme.
+   Une inversion impose de renoncer a la conclusion generale.
+
+Le resultat utile
+-----------------
+Un succes indiquerait que l'association avec le debut de ligne reste
+detectable au deuxieme groupe dans deux cahiers et deux mains attribuees.
+Ce serait une contrainte pour une description generale. Une formule
+frequente en debut de ligne pourrait produire le meme effet. On ne
+connaitrait toujours pas l'intention du scribe.
+
+Si le test calibre echoue, laisser tomber la version forte de cette
+hypothese sur les cas mesures. Si la calibration echoue, on ne peut pas
+trancher. Ne pas modifier la definition pour aller chercher un succes.
+
+Les 111 paires principales et les 70 paires de controle sont verifiees. La
+calibration, l'apprentissage et la notation du manuscrit sont proposes.
+Ils n'ont pas ete executes dans ce dossier. Aucun scan ni corpus externe.
+
+Details, sources et reproduction dans METHODE.txt.

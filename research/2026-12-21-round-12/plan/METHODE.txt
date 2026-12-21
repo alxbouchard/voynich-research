@@ -1,0 +1,112 @@
+INVENTAIRE DU DEUXIEME GROUPE                       20 DECEMBRE 2026 UTC
+=========================================================================
+
+Sources autorisees. Les deux transcriptions ASCII du MS 408 dans le depot
+alxbouchard/voynich-research. Les programmes ne font aucun acces au reseau.
+La description des mains, des sections et des cahiers vient des balises.
+Ces attributions restent des etiquettes de classement. Les deux editions
+portent sur le meme livre. Aucun examen d'image dans cette proposition.
+
+Revision source du Round 11
+https://github.com/alxbouchard/voynich-research/tree/7fa18728841cf8ddead9d4ec5b7415141f32400a
+
+Fichiers sous cette racine, noms et SHA-256
+  voynich_20261028/data/ZL3b-n.txt
+  bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
+  Rene Zandbergen et Gabriel Landini, EVMT et collaborateurs
+  voynich_20261028/data/IT2a-n.txt
+  7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5
+  Takeshi Takahashi
+  research/2026-12-20-round-11/corpus.py
+  353046973e8fe95c222bd40c01222da965f68ae86aa9827cdc35d567d2ae254c
+  Lecteur du projet. Lire aussi ORIGINS.md dans le meme dossier.
+  Respecter les droits des auteurs. Les textes sources ne sont pas joints.
+
+Reproduction depuis ce dossier (Python 3.10+, teste en 3.14.6)
+  python3 -I -B inventaire.py /chemin/vers/la/racine/du/depot nouveau
+  diff -r output nouveau
+  python3 -I -B validation.py /chemin/vers/la/racine/du/depot
+
+Choisir un dossier nouveau qui n'existe pas encore. Le lecteur local du projet
+est verifie par empreinte avant import. Lire les sources avant execution.
+Le second lecteur validation.py controle les deux listes directement
+dans les fichiers ASCII. Il masque les champs pairs avant comparaison.
+Il verifie les adresses et les criteres. Ce controle interne ne remplace
+pas une evaluation externe.
+
+Tous les fichiers du dossier de faisabilite sont en ASCII, y compris
+les explications. Le script produit les effectifs et les listes de paires,
+sans donner les cibles pour ces listes. Les empreintes verifient les
+fichiers distribues. Elles ne constituent pas une validation scientifique.
+
+Inventaire
+----------
+Utiliser uniquement les lignes P0 de continuation de type +, * ou @, sans
+marque d'ouverture de paragraphe, avec attributs connus. L est le premier
+groupe d'une ligne sans interruption. D suit la seule interruption alignee
+<-> d'une ligne sans autre marque de ce type et sans <~>. M est un groupe
+interieur, au moins au troisieme rang, avec deux points a sa gauche
+immediate entre groupes, sur une ligne sans interruption.
+
+Pour les trois, retenir un groupe de gauche X dont le suivant Y est
+entoure de deux points certains. Y ne peut donc pas etre le dernier.
+Exiger X et Y lisibles (a-z). Hors debut, le groupe juste avant X doit
+aussi etre lisible. Un champ incertain bloque la comparaison locale.
+Dans le test de ligne il n'y a aucun caractere de dessin.
+
+Comparer L ou D a un M de ligne distincte. Fixer X tout entier, le cahier,
+la main, la section et le groupe de Currier. Imposer l'accord entre les
+deux editions pour ces attributs, l'adresse, le statut de lecture,
+la forme de X et la suite des separateurs de chaque ligne. Ni le contenu
+ni la longueur de Y ne doivent concorder. Aucune statistique de ses
+caracteres ne sert a produire le bilan de faisabilite.
+
+Apparier d'abord les sites ayant le moins d'options. A egalite, preferer
+le meme panneau, puis le meme bifeuillet, puis les adresses en ordre
+lexical et le rang du controle. Ne pas reutiliser une ligne dans la meme
+liste. Ce choix glouton ne cherche pas le maximum possible de paires.
+L et D ne sont pas deux parties additives. Le diagnostic D_after_L exclut
+les lignes de la liste L correspondante.
+
+Protection supplementaire pour le test propose
+----------------------------------------------
+Au premier inventaire, un Y pouvait etre candidat comme X dans une
+autre comparaison. Dans odd_L et odd_right, X est obligatoirement de rang
+impair et Y de rang pair. L'inventaire remplace aussi tous les champs
+pairs lisibles par w et refait l'appariement de ligne a l'identique.
+Les positions precedemment publiees ou consultees restent connues.
+Il s'agit d'un masque pour cette question et non d'une reserve externe.
+
+D et M sont comptes pour evaluer la rarete du test de reprise. Pour D,
+le rang de X decoule de la position de <->, sans regle de parite. Une
+ligne D ne peut fournir aucun temoin M ou L. Les listes D ne sont pas
+exportees. La rubrique odd puis D dans les effectifs impose la parite seulement
+au temoin M. Aucun score de reprise n'est propose avec ces effectifs.
+
+Fichiers
+--------
+output/odd_L.csv       111 paires avec autant de groupes par ligne.
+output/odd_right.csv    70 paires avec autant de groupes apres Y.
+output/effectifs.json  Comptes avant et apres filtres et calculs ideaux.
+
+Les colonnes site et control donnent les adresses de ligne. anchor_group
+et control_anchor_group donnent le rang de X, a partir de 1. La colonne
+first donne X, commun aux deux lignes. Les longueurs sont des nombres de
+groupes ASCII et non une mesure de l'espace physique. Les colonnes sheet
+indiquent le bifeuillet de chaque cote.
+
+Les 302 lignes et les 58 formes X distinctes de l'union des deux listes
+sont a exclure des deux apprentissages. Le cahier M garde 98 positions
+de debut et 161 interieures sur 121 lignes. T en garde 186 et 391 sur
+236 lignes. Ce sont des positions, pas des paires supplementaires.
+Les deux sens du transfert seront fixes avant mesure. Cacher la place
+reelle a la procedure de classement, y compris l'ordre des deux reponses.
+La lecture de gauche X ne pourra pas contribuer au score.
+
+Avertissement
+-------------
+Les listes sont destinees a fixer les unites d'un test futur. Elles
+ne montrent aucun effet. Le tableau ideal_only suppose des decisions
+binaires independantes, sans egalites. Il sert a ecarter les essais a
+trop faible effectif. Les controles sur jeux nouveaux, prenant en compte
+la dependance par bifeuillet, restent a construire avant toute mesure.

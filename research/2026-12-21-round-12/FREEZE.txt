@@ -1,0 +1,26 @@
+SEUIL RETENU AVANT LES JEUX DE VALIDATION                 21 DEC 2026 UTC
+
+Revision du programme de travail 4782d2cffb9cc7bf5592743929745ff7afc17c28
+Plan 913b7fa7f3e9dba3a2965b89ddfed28e063a2bc0
+Maquette 6b48630, choix des sites febb6f1.
+
+Le seuil est 675 / 1000, soit 67,5 % sur la plus faible des quatre
+moyennes. Les poids des deux cahiers sont egaux. Les autres conditions
+restent celles de PROTOCOL.md. Le seuil adjacent de 65 % laisse passer
+9 temoins locaux sur 250. Le plafond de travail est 8. A 67,5 %, le
+maximum sur chaque mecanisme concurrent est 6 sur 250.
+
+Ces 3 500 jeux de travail ont servi a la selection. 245 des 250 effets
+forts et seulement 23 des 250 effets intermediaires passent a ce seuil.
+Un resultat negatif sur le manuscrit ne suffira pas a ecarter un effet
+modere. Il ne renseignera pas sur le sens du texte.
+
+Empreintes SHA-256 de la calibration de travail
+a000fdca46b5666fd560541a483e98d2990be73063d1803b32b6fed776fca959  results/work.csv
+df7ebff2629595bc251573b2c232b543196fb0131a3abe61f7d57f3363af0da5  results/work.json
+c1f8acd98561bbaef831efc01b10fccf36b0a0bbbbd6b89b9a91a6e23b5c3ef5  results/cut.json
+
+Suite unique. Lancer les 14 000 jeux frais prevus. Autoriser les
+classements historiques seulement si la decision globale passe. Garder
+le seuil et les deux sens dans tous les cas. Aucune reponse reservee
+n'a ete utilisee pour cette decision.

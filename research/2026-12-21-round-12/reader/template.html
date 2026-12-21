@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Voynich / Le deuxi&egrave;me groupe / R12</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#162c28;--paper:#f8f5eb;--muted:#455951;--clay:#973c20;--rule:#b7c2b8;--pine:#154e43;--soft:#e9eddf;--dim:#52645f}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.5 -apple-system,system-ui,sans-serif}
+main,header,footer{width:min(1050px,91%);margin:auto}
+header,footer,.between{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding:1.5em 0 .9em;border-bottom:1px solid var(--ink)}
+.tag,header,footer,code,.counter,small,th,.meta{font:600 .8rem/1.45 ui-monospace,"Courier New",monospace;letter-spacing:.055em}
+.tag,header,footer,small,th{text-transform:uppercase}
+.tag{color:var(--pine)}
+h1,h2{font:normal clamp(2.3rem,5.2vw,4.4rem)/1.04 Georgia,serif;letter-spacing:-.035em;margin:.36em 0}
+h2{font-size:clamp(1.7rem,4vw,2.45rem)}
+h3{font-size:1rem;margin:0 0 .5em}
+p{margin:.65em 0;max-width:78ch}
+.hero{padding:1.35em 0 1.2em}
+.lead{font:1.17rem/1.45 Georgia,serif;max-width:68ch}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);background:var(--pine);color:white}
+.stat{padding:1.2em 1.4em}
+.stat+ .stat{border-left:1px solid #8faea4}
+.big{font:clamp(2rem,4.8vw,3.35rem)/1.2 Georgia,serif;letter-spacing:-.025em;margin:.05em 0}
+.stat small{color:#d6e7da}
+.stat p{font-size:.87rem}
+section{padding:1.6em 0;border-bottom:1px solid var(--rule)}
+.note,summary{color:var(--muted);font-size:.93rem}
+summary{cursor:pointer;font-weight:650;text-decoration:underline;text-underline-offset:.24em}
+button,select,input{background:#fffdf7;border:1px solid #869a90;padding:.64em .85em;border-radius:5px;color:var(--ink);font:inherit;font-size:.93rem;min-height:44px;max-width:100%}
+button,select{cursor:pointer}
+button:hover,button[aria-pressed=true],button.primary{background:var(--pine);color:white}
+:focus-visible{outline:3px solid #aa5706;outline-offset:4px}
+button:disabled{cursor:default;opacity:.45}
+.actions{display:flex;gap:.42em;flex-wrap:wrap;align-items:center;margin:.65em 0}
+.panel{background:#fffdf7;border:1px solid var(--rule);margin-top:1em;padding:clamp(.85em,3vw,2em);border-radius:4px}
+.answers{display:grid;grid-template-columns:1fr 1fr;gap:.6em;max-width:34em;margin:1em auto;text-align:center}
+.letter{display:block;font:bold 2.6rem/1.1 ui-monospace,monospace}
+#case-label{font-size:1rem;color:var(--pine)}
+#feedback{border-top:1px solid var(--rule);margin-top:1.4em;padding-top:1em}
+.good{color:var(--pine)}.bad{color:var(--clay)}
+.mono{font:1rem/1.65 ui-monospace,"Courier New",monospace;overflow-wrap:anywhere}
+small{display:block}
+.chip{color:var(--clay);font-weight:bold;letter-spacing:.03em}
+.filters{display:flex;flex-wrap:wrap;align-items:end;gap:.75em;margin:1em 0}
+.filters label{font-size:.83rem;font-weight:600;flex:1 0 8em}
+label input,label select{display:block;width:100%;margin-top:.35em;font-weight:400}
+table{border-collapse:collapse;width:100%;font-size:.93rem;text-align:left;font-variant-numeric:tabular-nums}
+td,th{border-bottom:1px solid var(--rule);padding:.54em .35em;text-align:right}
+td:first-child,th:first-child{text-align:left}
+#examples td:nth-child(3),#examples th:nth-child(3){text-align:left;overflow-wrap:anywhere}
+#examples button{font:600 .9rem/1 ui-monospace,monospace;padding:.45em .65em}
+#examples [aria-current=true]{background:var(--soft)}
+footer{padding:1.5em 0 3em;color:var(--muted)}
+#selected{scroll-margin-top:.75em}
+[hidden]{display:none!important}
+@media(max-width:690px){
+body{font-size:16px}
+.grid{grid-template-columns:1fr}
+.stat{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:10px;padding:.85em 1em}
+.stat p{margin:0;grid-column:1/-1}
+.stat+ .stat{border-left:none;border-top:1px solid #8faea4}
+.wide{display:none}
+td,th{font-size:.8rem;padding:.46em .15em}
+#examples button{font-size:.8rem;padding:.4em .5em}
+}
+@media print{button,.filters,.actions,#explore{display:none}.grid{color:var(--ink);background:white}.stat small{color:var(--pine)}}
+</style>
+</head>
+<body>
+<header><span>Voynich &nbsp; / &nbsp; MS 408</span><span>Round 12 &nbsp; / &nbsp; ASCII</span></header>
+<main>
+<div class="hero">
+<span class="tag">Cahiers M et T &nbsp; / &nbsp; 21 d&eacute;cembre 2026</span>
+<h1>Le deuxi&egrave;me groupe</h1>
+<p class="lead">Une m&ecirc;me suite de signes ouvre une ligne et se retrouve au milieu d'une autre. Peut-on reconna&icirc;tre le d&eacute;but de ligne avec la seule initiale du groupe suivant&nbsp;?</p>
+<p><strong>La r&egrave;gle &eacute;choue dans l'un des deux sens.</strong> Les deux transcriptions donnent les m&ecirc;mes verdicts.</p>
+</div>
+<div class="grid">
+<div class="stat"><small>Test principal</small><div class="big">53,38 %</div><p>95 paires de lignes de m&ecirc;me longueur en groupes.</p></div>
+<div class="stat"><small>Contr&ocirc;le de fin</small><div class="big">49,73 %</div><p>60 paires avec autant de groupes apr&egrave;s la cible.</p></div>
+<div class="stat"><small>Plafond du test principal</small><div class="big">66,31 %</div><p>Calcul&eacute; apr&egrave;s coup. Le seuil fix&eacute; &eacute;tait de 67,5 %.</p></div>
+</div>
+<section>
+<h2>Pourquoi la r&egrave;gle &eacute;choue</h2>
+<table><thead><tr><th>Appris puis test&eacute;</th><th>Justes</th><th>Erreurs</th><th>&Eacute;galit&eacute;s</th><th>Score</th></tr></thead>
+<tbody>
+<tr><td>T vers M</td><td>23</td><td>14</td><td>19</td><td>58,04 %</td></tr>
+<tr><td>M vers T</td><td>13</td><td>14</td><td>12</td><td>48,72 %</td></tr>
+<tr><td>T vers M, fin</td><td>20</td><td>13</td><td>6</td><td>58,97 %</td></tr>
+<tr><td>M vers T, fin</td><td>6</td><td>10</td><td>5</td><td>40,48 %</td></tr>
+</tbody></table>
+<p class="note">Chaque sens p&egrave;se autant. Une &eacute;galit&eacute; vaut un demi-point. Le hasard donne 50 % en moyenne. La d&eacute;cision retient le plus faible score moyen parmi les deux listes et les deux lectures.</p>
+<details><summary>Comment v&eacute;rifier le plafond de 66,31 %</summary>
+<p>Sur les 95 paires principales, 31 offrent deux lettres identiques. Parmi les autres, il existe des paires de lettres qui appellent les deux r&eacute;ponses oppos&eacute;es. M&ecirc;me en choisissant la r&eacute;ponse majoritaire pour chacune, on perd au moins 10 points dans M et 6 dans T.</p>
+<p>Un classement coh&eacute;rent perd encore un point dans M. Les majorit&eacute;s pr&eacute;f&egrave;rent <code>c</code> &agrave; <code>l</code>, <code>l</code> &agrave; <code>q</code> et <code>q</code> &agrave; <code>c</code>. Impossible de respecter ces trois choix &agrave; la fois. Des classements construits apr&egrave;s lecture atteignent exactement 35,5 sur 56 et 27 sur 39. La moyenne est 66,31 %.</p>
+<p>Ce plafond concerne uniquement un classement fixe des deux initiales dans chaque cahier pour ces paires. Le contr&ocirc;le de fin aurait permis 76,47 %. Son score observ&eacute; reste proche de 50 %.</p>
+</details>
+</section>
+<noscript>Pour examiner les paires sans JavaScript, ouvrir CAS.txt.</noscript>
+<section id="selected" aria-labelledby="question">
+<span class="tag">Un essai &agrave; la fois</span>
+<h2 id="question" tabindex="-1">Quelle initiale vient de la deuxi&egrave;me place&nbsp;?</h2>
+<p>Voici exactement les deux lettres que le programme a re&ccedil;ues. Choisis-en une ou affiche les deux passages. Les adresses et le groupe commun restent masqu&eacute;s jusqu'&agrave; ta r&eacute;ponse.</p>
+<div class="actions">
+<button data-id="L008">Exemple L008</button>
+<button data-id="L090">Inversion L090</button>
+<button data-id="L098">Inversion L098</button>
+<button data-id="R064">&Eacute;galit&eacute; R064</button>
+</div>
+<div class="panel">
+<div class="between"><span class="meta" id="case-label"></span><span id="ranker" class="note"></span></div>
+<div class="answers">
+<button id="pickL">Gauche<span class="letter"></span></button>
+<button id="pickR">Droite<span class="letter"></span></button>
+</div>
+<div class="between">
+<button id="reveal" class="primary">Voir les deux passages</button>
+<button id="next">Paire suivante</button>
+</div>
+<div id="feedback" aria-live="polite" hidden>
+<h3 id="result"></h3>
+<p id="example" class="mono"></p>
+<p id="rank-detail"></p><p class="note" id="another"></p>
+</div>
+</div>
+<p class="note">Le point s&eacute;pare les groupes. Les crochets isolent l'initiale, les points de suspension cachent le reste. Le chiffre apr&egrave;s la barre donne le rang du groupe sur la ligne. Les lettres sont des conventions de transcription.</p>
+</section>
+<section id="explore">
+<span class="tag">Les deux lectures du m&ecirc;me livre</span>
+<h2>Parcourir les 181 paires</h2>
+<p>Les 16 paires principales et les 10 paires de contr&ocirc;le hors M et T servent &agrave; documenter les autres cahiers. Elles n'entrent pas dans le verdict. Les deux listes ont 60 lignes communes.</p>
+<div class="filters">
+<label>Lecture<select id="edition"><option value="ZL">ZL 3b</option><option value="IT">IT 2a</option></select></label>
+<label>Liste<select id="list"><option value="">Toutes</option><option value="L">M&ecirc;me longueur</option><option value="right">M&ecirc;me fin</option></select></label>
+<label>Cahier test&eacute;<select id="target"><option value="">Tous</option><option>M</option><option>T</option><option value="other">Autres</option></select></label>
+<label>R&eacute;sultat<select id="status"><option value="">Tous</option><option value="1">Juste</option><option value="-1">Erreur</option><option value="0">&Eacute;galit&eacute;</option><option value="diff">Lettres divergentes</option></select></label>
+<label>Groupe ou adresse<input id="search" type="search" placeholder="qokain, f77r, L008" autocomplete="off"></label>
+<button id="clear">Effacer</button>
+</div>
+<p id="count" class="note" aria-live="polite"></p>
+<table id="examples">
+<thead><tr><th>ID</th><th>Test</th><th>Groupe</th><th class="wide">Adresses de Y</th><th>2e / int.</th><th>Choix</th></tr></thead>
+<tbody></tbody>
+</table>
+<div class="between actions"><button id="prevPage">Pr&eacute;c&eacute;dent</button><span id="pg" class="counter"></span><button id="nextPage">Suivant</button></div>
+</section>
+<section>
+<h2>Port&eacute;e du r&eacute;sultat</h2>
+<p>Le classement appris dans T garde un petit avantage dans M. Le sens inverse &eacute;choue dans les deux listes. Sur 1 000 simulations &agrave; pr&eacute;f&eacute;rence commune forte, la proc&eacute;dure r&eacute;ussit 986 fois. Aucune de ces simulations ne comporte autant d'initiales identiques que le texte r&eacute;el dans le test principal.</p>
+<p>Un effet plus faible ou local reste possible. Cette comparaison ne d&eacute;termine ni un sens, ni un son, ni une intention. Les deux lectures et les listes qui se recoupent restent d&eacute;pendantes.</p>
+</section>
+</main>
+<footer><span>R12 / Version hors ligne</span><span>Sources ASCII / ZL 3b et IT 2a</span></footer>
+<script type="application/json" id="raw">{{DATA}}</script>
+<script>
+"use strict";
+const byId=id=>document.getElementById(id);
+const source=JSON.parse(byId("raw").textContent);
+const id=r=>(r.group==="L"?"L":"R")+r.pair.padStart(3,"0");
+const key=r=>r.edition+id(r);
+const pairs=new Map(source.pairs.map(r=>[key(r),r]));
+const tables=new Map(source.ranks.map(r=>[r.edition+r.source+r.letter,Number(r.rank)]));
+const names={"-1":"Erreur","0":"\u00c9galit\u00e9","1":"Juste"};
+const other=r=>pairs.get((r.edition==="ZL"?"IT":"ZL")+id(r));
+const letters=r=>r.start_side==="L"?[r.left,r.right]:[r.right,r.left];
+const differ=r=>letters(r).join("")!==letters(other(r)).join("");
+let current="L008",page=0,filtered=[],size=12;
+function choose(name,jump=false){
+  current=name;
+  const r=pairs.get(byId("edition").value+name);
+  byId("case-label").textContent=name+" / "+r.edition;
+  byId("ranker").textContent=r.source==="both"?"Accord des deux cahiers":"Appris dans "+r.source+", test\u00e9 dans "+r.target;
+  document.querySelector("#pickL span").textContent=r.left;
+  document.querySelector("#pickR span").textContent=r.right;
+  byId("feedback").hidden=true;
+  byId("feedback").querySelectorAll("h3,p").forEach(p=>p.replaceChildren());
+  for(const name of ["pickL","pickR"]){byId(name).setAttribute("aria-pressed","false")}
+  byId("next").disabled=filtered.length<2;
+  byId("next").textContent=filtered.some(v=>id(v)===current)?"Paire suivante":"Premi\u00e8re de la liste";
+  if(jump){
+    byId("question").focus({preventScroll:true});
+    byId("selected").scrollIntoView({block:"start"});
+  }
+  paint();
+}
+function reveal(chosen){
+  const r=pairs.get(byId("edition").value+current),[a,b]=letters(r);
+  const mine=!chosen?"":a===b?"Lettres indiscernables. ":chosen===r.start_side?"Bien vu. ":"C'\u00e9tait l'autre lettre. ";
+  const picked=r.predicted==="tie"?"\u00e9galit\u00e9":r.predicted==="L"?r.left:r.right;
+  byId("result").textContent=mine+"Programme : "+picked+" / "+names[r.net].toLowerCase()+".";
+  byId("result").className=r.net==="1"?"good":r.net==="-1"?"bad":"";
+  const example=byId("example");
+  example.replaceChildren(r.start+"/"+r.start_field+"   "+r.x+".["+a+"]...",document.createElement("br"),
+                  r.interior+"/"+r.interior_field+"   ..."+r.x+".["+b+"]...");
+  const rank=(q,s)=>tables.get(r.edition+q+s);
+  byId("rank-detail").textContent=(r.source==="both"?["M","T"]:[r.source]).map(q=>
+    "Rangs dans "+q+" : "+r.left+" = "+rank(q,r.left)+", "+r.right+" = "+rank(q,r.right)+"."
+    ).join(" ")+(r.source==="both"?" Accord strict requis.":" Le rang le plus \u00e9lev\u00e9 gagne.");
+  byId("another").textContent="Autre lecture ("+other(r).edition+") : "+letters(other(r)).join(" / ")+
+    " aux m\u00eames places. "+(differ(r)?"Une lettre change. Le verdict reste identique.":"Les initiales concordent.");
+  byId("feedback").hidden=false;
+  for(const k of ["L","R"]){byId("pick"+k).setAttribute("aria-pressed",chosen===k?"true":"false")}
+}
+function paint(){
+  const rows=document.querySelector("#examples tbody");rows.replaceChildren();
+  const pgMax=Math.ceil(filtered.length/size);
+  byId("count").textContent=filtered.length+" / 181 paires.  L = longueur de ligne, R = distance de fin.";
+  byId("pg").textContent=pgMax?("Page "+(page+1)+" / "+pgMax):"Aucun r\u00e9sultat";
+  byId("prevPage").disabled=page===0;
+  byId("nextPage").disabled=page+1>=pgMax;
+  for(const r of filtered.slice(page*size,(page+1)*size)){
+    const tr=document.createElement("tr"), th=document.createElement("td"), b=document.createElement("button");
+    if(id(r)===current)tr.setAttribute("aria-current","true");
+    b.textContent=id(r);
+    b.addEventListener("click",()=>choose(id(r),true)); th.append(b);tr.append(th);
+    const values=[r.target,r.x,r.start+"/"+r.start_field+"  "+r.interior+"/"+r.interior_field,
+                  letters(r).join(" / ")+(differ(r)?" *":""),names[r.net]];
+    values.forEach((v,i)=>{
+      const td=document.createElement("td");td.textContent=v;
+      if(i===2)td.className="wide";
+      if(i===4)td.className=r.net==="1"?"good":r.net==="-1"?"bad":"";
+      tr.append(td);
+    }); rows.append(tr);
+  }
+}
+function reset(){
+  const [ed,g,q,s,x]=["edition","list","target","status","search"].map(k=>byId(k).value);
+  const find=x.trim().toLowerCase();
+  filtered=source.pairs.filter(r=>r.edition===ed && (!g||g===r.group)
+    && (!q||q===r.target||(q==="other"&&r.source==="both"))
+    && (!s||s===r.net||(s==="diff"&&differ(r)))
+    && (!find||[r.start,r.interior,r.x,id(r)].some(v=>v.toLowerCase().includes(find))));
+  page=0;
+  byId("selected").hidden=!filtered.length;
+  if(filtered.length)choose(filtered.some(r=>id(r)===current)?current:id(filtered[0]));
+  else paint();
+}
+function clear(){
+  for(const i of ["list","target","status","search"])byId(i).value="";
+  reset();
+}
+for(const i of ["edition","list","target","status"])byId(i).addEventListener("change",reset);
+byId("search").addEventListener("input",reset);
+byId("clear").addEventListener("click",clear);
+byId("pickL").addEventListener("click",()=>reveal("L"));
+byId("pickR").addEventListener("click",()=>reveal("R"));
+byId("reveal").addEventListener("click",()=>reveal(""));
+byId("prevPage").addEventListener("click",()=>{page--;paint()});
+byId("nextPage").addEventListener("click",()=>{page++;paint()});
+byId("next").addEventListener("click",()=>{
+  let ix=(filtered.findIndex(r=>id(r)===current)+1)%filtered.length;
+  page=Math.floor(ix/size);choose(id(filtered[ix]));
+});
+document.querySelectorAll("[data-id]").forEach(b=>b.addEventListener("click",()=>{
+  clear(); const name=b.dataset.id;
+  page=Math.floor(filtered.findIndex(r=>id(r)===name)/size);
+  choose(name);
+}));
+reset();
+</script>
+</body>
+</html>

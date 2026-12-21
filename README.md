@@ -1,5 +1,13 @@
 # Voynich : carnet de recherche et expériences
 
+## Round 12 / Le deuxieme groupe / 21 decembre 2026 UTC
+
+[Rapport francais](research/2026-12-21-round-12/README.md) | [Bilan ASCII](research/2026-12-21-round-12/CONSTAT.txt) | [Les 181 paires](research/2026-12-21-round-12/review/CAS.txt) | [English](research/2026-12-21-round-12/SUMMARY_EN.md) | [Archive et lecteur hors ligne](sources/README.md#round-12)
+
+**Apres `qokain`, quelle initiale trahit un debut de ligne ?** Sur f77r, `c` gagne contre `o`. Dans deux autres comparaisons, la reponse s'inverse. Sur les deux cahiers testes, la regle atteint 53,38 % a longueur egale et 49,73 % a distance de fin egale. Le transfert echoue dans un sens. Le seuil de 67,5 % depassait meme le meilleur classement possible sur les paires principales, 66,31 %, calcule apres coup.
+
+**English.** A first-letter preference travels from T to M only. Even with the answers, a fixed ranking on the main pairs cannot reach the threshold set on simulations. A weaker positional effect remains possible. All manuscript observations come from the two ASCII readings.
+
 ## Round 8 bis · 20 décembre 2026
 
 **We tested the revised cutoff on 800 fresh simulated books.** It detected 198 of 200 first-word edits at book level, with no false alarms in 600 matched controls. The 43 pairs of Voynich passages fell well outside the expected range for this specific procedure. A recurring formula and a separately chosen preceding word remain compatible. No word meaning has been verified.

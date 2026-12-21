@@ -2,6 +2,10 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 21 decembre 2026 UTC / Round 12 / La deuxieme place en ASCII
+
+Apres [3 500 simulations de travail et 14 000 nouvelles](../research/2026-12-21-round-12/CALIBRATION.md), les quatre classements ont ete figes sur 836 positions. Les listes partagent 60 lignes. L'effet appris dans T tient faiblement dans M et le sens inverse echoue. Un [controle apres mesure](../research/2026-12-21-round-12/results/audit/maximum.csv) confirme un plafond de 66,31 % sur les paires principales. Le [recalcul](../research/2026-12-21-round-12/METHODS_EN.md) reproduit 24 fichiers. La verification interne ne constitue pas une validation externe.
+
 ## 20 décembre 2026 UTC · Round 8 bis · Un seuil ajusté sur 800 autres livres
 
 Sur proposition d’Alex, les 800 cas ouverts du Round 8 ont servi au choix d’un seuil unique pour une seconde épreuve interne. [Engagement du protocole et du seuil](https://github.com/alxbouchard/voynich-research/commit/9c8573d03b8689249c4ee11620b3a20a9fe0bc55) · [800 prédictions masquées](https://github.com/alxbouchard/voynich-research/commit/d879a409bd1ec76276c023345a40bc7237f02b79) · [Levée et contrôles réussis](https://github.com/alxbouchard/voynich-research/commit/affa2545182cbfbf25c294ca94cb0791d97525c2) · [Comparaison au manuscrit](https://github.com/alxbouchard/voynich-research/commit/837b2b341460dfc824f2e6e3065dd21cf31400d1).

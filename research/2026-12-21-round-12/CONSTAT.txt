@@ -1,0 +1,73 @@
+VOYNICH   /   ROUND 12                                  21 DECEMBRE 2026 UTC
+============================================================================
+LE DEUXIEME GROUPE GARDE-T-IL UNE TRACE DU DEBUT DE LIGNE ?
+
+La regle apprise dans le cahier T garde un petit avantage dans le cahier M.
+Dans l'autre sens, elle fait moins bien qu'un choix a pile ou face. J'arrete
+cette piste sous sa forme forte. Aucune convention generale n'est etablie.
+
+L'exemple choisi avant de voir la reponse
+-----------------------------------------
+Dans ces extraits, le point separe les groupes. Le meme qokain est tantot au
+debut, tantot a l'interieur. Dans les deux lignes, le programme ne voit que
+la premiere lettre du groupe suivant. On lui presente o et c dans cet ordre.
+Il choisit c pour la deuxieme place dans les trois paires.
+
+  Paire     X en debut de ligne       X a l'interieur           Resultat
+  L008      f77r.31 qokain.chckhy     f77r.28 qokain.olcheedy   juste
+  L090      f80v.40 qokain.ol         f80r.15 qokain.chey       erreur
+  L098      f75v.47 qokain.olshey     f80r.13 qokain.chedy      erreur
+
+La premiere paire etait dans le plan initial. Les deux suivantes ont ete
+choisies apres mesure pour montrer l'inversion. Meme groupe, meme cahier,
+memes deux initiales, reponses opposees. Les deux lectures ASCII concordent.
+
+Les comptes, egalites incluses
+------------------------------
+  Appris    Teste    Paires    Justes    Erreurs   Egalites    Score
+  T         M           56        23         14        19       58,04 %
+  M         T           39        13         14        12       48,72 %
+  Moyenne des deux cahiers, meme longueur de ligne              53,38 %
+
+  T         M           39        20         13         6       58,97 %
+  M         T           21         6         10         5       40,48 %
+  Moyenne, autant de groupes apres la cible                     49,73 %
+
+Un point par choix juste, un demi par egalite. Le hasard vaut 50 % en
+moyenne. Les deux sens ont le meme poids. Le test retient la plus faible
+moyenne, 49,73 %. Le seuil fixe avant la validation etait de 67,5 %.
+Le transfert devait aussi depasser 50 % dans chaque sens et tenir aux
+retraits et aux echanges par blocs. Il manque ces conditions egalement.
+
+Ce qui change l'interpretation
+------------------------------
+Apres le test, j'ai calcule le maximum theorique sur les paires observees.
+Sur 95 paires principales, 31 proposent deux lettres identiques. D'autres
+demandent des reponses contraires aux memes lettres. Meme en connaissant
+les reponses et en choisissant le meilleur classement pour chaque cahier,
+on plafonne a 66,31 %. Le seuil etait donc inaccessible sur cette liste.
+
+La difficulte vient aussi de la simulation. Sur 1 000 essais avec une forte
+preference commune, au plus 14 paires ZL et 16 paires IT avaient deux lettres
+identiques. On en observe 31 dans chaque lecture. Le controle a distance de
+fin egale, lui, permettait 76,47 %. La regle apprise n'y obtient que 49,73 %.
+
+La methode a detecte 986 effets forts, 139 intermediaires et 1 faible sur
+1 000 essais chacun. Le concurrent le plus trompeur passe 39 fois sur 1 000.
+Ces comptes concernent les mecanismes simules. Ils ne donnent pas la
+probabilite d'un effet dans le manuscrit.
+
+Ce qui reste
+------------
+L'avantage de T vers M resiste a tous les retraits prevus, un a la fois.
+Les echanges par blocs ne distinguent pas clairement le score global du
+hasard. Une habitude locale ou plus faible reste possible. La proximite
+de la fin, le sujet, le cahier et la main ne sont pas tous separables.
+
+Nous avons utilise seulement ZL 3b et IT 2a, deux lectures ASCII du meme
+livre. Les listes partagent 60 lignes. Les 16 et 10 paires hors M et T
+restent descriptives. Il n'y a ni validation externe ni traduction.
+Le seuil reste fixe. Ces exemples ne serviront pas de nouveaux temoins.
+
+Pour verifier, ouvrir review/CAS.txt ou review/LECTEUR.html hors ligne.
+Le dossier README.md renvoie au protocole, aux sources et aux calculs.

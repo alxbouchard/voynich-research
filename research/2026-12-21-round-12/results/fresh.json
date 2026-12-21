@@ -1,0 +1,370 @@
+{
+  "passed": true,
+  "required": {
+    "end": true,
+    "first_only": true,
+    "formulas": true,
+    "gradient": true,
+    "hand": true,
+    "local": true,
+    "loss_end": true,
+    "loss_null": true,
+    "neutral": true,
+    "strong": true,
+    "swap": true
+  },
+  "results": {
+    "end": {
+      "blocks": 19,
+      "called": 0,
+      "direction": 109,
+      "interval95": [
+        0.0,
+        0.003827
+      ],
+      "n": 1000,
+      "p50_mean": {
+        "L": 0.69185,
+        "right": 0.479853
+      },
+      "primary_only": 657,
+      "robust": 2,
+      "score": 0,
+      "stages": {
+        "blocks": 2,
+        "direction": 109,
+        "robust": 2,
+        "score": 0,
+        "support": 1000
+      },
+      "support": 1000
+    },
+    "first_only": {
+      "blocks": 1,
+      "called": 0,
+      "direction": 15,
+      "interval95": [
+        0.0,
+        0.003827
+      ],
+      "n": 1000,
+      "p50_mean": {
+        "L": 0.487752,
+        "right": 0.485348
+      },
+      "primary_only": 0,
+      "robust": 0,
+      "score": 0,
+      "stages": {
+        "blocks": 0,
+        "direction": 15,
+        "robust": 0,
+        "score": 0,
+        "support": 1000
+      },
+      "support": 1000
+    },
+    "formulas": {
+      "blocks": 19,
+      "called": 0,
+      "direction": 104,
+      "interval95": [
+        0.0,
+        0.003827
+      ],
+      "n": 1000,
+      "p50_mean": {
+        "L": 0.485749,
+        "right": 0.480769
+      },
+      "primary_only": 7,
+      "robust": 3,
+      "score": 1,
+      "stages": {
+        "blocks": 3,
+        "direction": 104,
+        "robust": 3,
+        "score": 0,
+        "support": 1000
+      },
+      "support": 1000
+    },
+    "gradient": {
+      "blocks": 18,
+      "called": 0,
+      "direction": 131,
+      "interval95": [
+        0.0,
+        0.003827
+      ],
+      "n": 1000,
+      "p50_mean": {
+        "L": 0.656708,
+        "right": 0.488095
+      },
+      "primary_only": 345,
+      "robust": 5,
+      "score": 0,
+      "stages": {
+        "blocks": 2,
+        "direction": 131,
+        "robust": 5,
+        "score": 0,
+        "support": 1000
+      },
+      "support": 1000
+    },
+    "hand": {
+      "blocks": 1,
+      "called": 0,
+      "direction": 18,
+      "interval95": [
+        0.0,
+        0.003827
+      ],
+      "n": 1000,
+      "p50_mean": {
+        "L": 0.484661,
+        "right": 0.484432
+      },
+      "primary_only": 0,
+      "robust": 0,
+      "score": 0,
+      "stages": {
+        "blocks": 0,
+        "direction": 18,
+        "robust": 0,
+        "score": 0,
+        "support": 1000
+      },
+      "support": 1000
+    },
+    "local": {
+      "blocks": 113,
+      "called": 39,
+      "direction": 190,
+      "interval95": [
+        0.028659,
+        0.052869
+      ],
+      "n": 1000,
+      "p50_mean": {
+        "L": 0.489526,
+        "right": 0.490385
+      },
+      "primary_only": 77,
+      "robust": 58,
+      "score": 51,
+      "stages": {
+        "blocks": 58,
+        "direction": 190,
+        "robust": 58,
+        "score": 39,
+        "support": 1000
+      },
+      "support": 1000
+    },
+    "loss_end": {
+      "blocks": 12,
+      "called": 2,
+      "direction": 117,
+      "interval95": [
+        0.000549,
+        0.007263
+      ],
+      "n": 1000,
+      "p50_mean": {
+        "L": 0.684775,
+        "right": 0.475625
+      },
+      "primary_only": 579,
+      "robust": 4,
+      "score": 3,
+      "stages": {
+        "blocks": 4,
+        "direction": 117,
+        "robust": 4,
+        "score": 2,
+        "support": 983
+      },
+      "support": 983
+    },
+    "loss_null": {
+      "blocks": 0,
+      "called": 0,
+      "direction": 11,
+      "interval95": [
+        0.0,
+        0.003827
+      ],
+      "n": 1000,
+      "p50_mean": {
+        "L": 0.486048,
+        "right": 0.483333
+      },
+      "primary_only": 0,
+      "robust": 0,
+      "score": 0,
+      "stages": {
+        "blocks": 0,
+        "direction": 11,
+        "robust": 0,
+        "score": 0,
+        "support": 984
+      },
+      "support": 984
+    },
+    "loss_positive": {
+      "blocks": 982,
+      "called": 943,
+      "direction": 987,
+      "interval95": [
+        0.926863,
+        0.955747
+      ],
+      "n": 1000,
+      "p50_mean": {
+        "L": 0.811604,
+        "right": 0.809805
+      },
+      "primary_only": 990,
+      "robust": 943,
+      "score": 981,
+      "stages": {
+        "blocks": 943,
+        "direction": 987,
+        "robust": 943,
+        "score": 943,
+        "support": 990
+      },
+      "support": 990
+    },
+    "middle": {
+      "blocks": 655,
+      "called": 139,
+      "direction": 877,
+      "interval95": [
+        0.118936,
+        0.161827
+      ],
+      "n": 1000,
+      "p50_mean": {
+        "L": 0.659799,
+        "right": 0.657509
+      },
+      "primary_only": 360,
+      "robust": 409,
+      "score": 156,
+      "stages": {
+        "blocks": 397,
+        "direction": 877,
+        "robust": 409,
+        "score": 139,
+        "support": 1000
+      },
+      "support": 1000
+    },
+    "neutral": {
+      "blocks": 1,
+      "called": 0,
+      "direction": 19,
+      "interval95": [
+        0.0,
+        0.003827
+      ],
+      "n": 1000,
+      "p50_mean": {
+        "L": 0.481342,
+        "right": 0.478938
+      },
+      "primary_only": 0,
+      "robust": 0,
+      "score": 0,
+      "stages": {
+        "blocks": 0,
+        "direction": 19,
+        "robust": 0,
+        "score": 0,
+        "support": 1000
+      },
+      "support": 1000
+    },
+    "strong": {
+      "blocks": 1000,
+      "called": 986,
+      "direction": 999,
+      "interval95": [
+        0.976638,
+        0.991642
+      ],
+      "n": 1000,
+      "p50_mean": {
+        "L": 0.813988,
+        "right": 0.811355
+      },
+      "primary_only": 1000,
+      "robust": 987,
+      "score": 999,
+      "stages": {
+        "blocks": 987,
+        "direction": 999,
+        "robust": 987,
+        "score": 986,
+        "support": 1000
+      },
+      "support": 1000
+    },
+    "swap": {
+      "blocks": 27,
+      "called": 12,
+      "direction": 127,
+      "interval95": [
+        0.006878,
+        0.020857
+      ],
+      "n": 1000,
+      "p50_mean": {
+        "L": 0.488897,
+        "right": 0.489011
+      },
+      "primary_only": 54,
+      "robust": 18,
+      "score": 28,
+      "stages": {
+        "blocks": 12,
+        "direction": 127,
+        "robust": 18,
+        "score": 12,
+        "support": 1000
+      },
+      "support": 1000
+    },
+    "weak": {
+      "blocks": 57,
+      "called": 1,
+      "direction": 261,
+      "interval95": [
+        0.000177,
+        0.005643
+      ],
+      "n": 1000,
+      "p50_mean": {
+        "L": 0.554373,
+        "right": 0.551282
+      },
+      "primary_only": 8,
+      "robust": 12,
+      "score": 2,
+      "stages": {
+        "blocks": 10,
+        "direction": 261,
+        "robust": 12,
+        "score": 1,
+        "support": 1000
+      },
+      "support": 1000
+    }
+  },
+  "split": "fresh",
+  "threshold_per_mille": 675
+}

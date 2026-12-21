@@ -1,0 +1,358 @@
+{
+  "passed": null,
+  "required": null,
+  "results": {
+    "end": {
+      "blocks": 4,
+      "called": 1,
+      "direction": 31,
+      "interval95": [
+        0.000706,
+        0.022306
+      ],
+      "n": 250,
+      "p50_mean": {
+        "L": 0.691163,
+        "right": 0.494505
+      },
+      "primary_only": 172,
+      "robust": 1,
+      "score": 1,
+      "stages": {
+        "blocks": 1,
+        "direction": 31,
+        "robust": 1,
+        "score": 1,
+        "support": 250
+      },
+      "support": 250
+    },
+    "first_only": {
+      "blocks": 0,
+      "called": 0,
+      "direction": 5,
+      "interval95": [
+        0.0,
+        0.015133
+      ],
+      "n": 250,
+      "p50_mean": {
+        "L": 0.489125,
+        "right": 0.487637
+      },
+      "primary_only": 0,
+      "robust": 0,
+      "score": 0,
+      "stages": {
+        "blocks": 0,
+        "direction": 5,
+        "robust": 0,
+        "score": 0,
+        "support": 250
+      },
+      "support": 250
+    },
+    "formulas": {
+      "blocks": 7,
+      "called": 1,
+      "direction": 34,
+      "interval95": [
+        0.000706,
+        0.022306
+      ],
+      "n": 250,
+      "p50_mean": {
+        "L": 0.49027,
+        "right": 0.479853
+      },
+      "primary_only": 5,
+      "robust": 4,
+      "score": 1,
+      "stages": {
+        "blocks": 4,
+        "direction": 34,
+        "robust": 4,
+        "score": 1,
+        "support": 250
+      },
+      "support": 250
+    },
+    "gradient": {
+      "blocks": 2,
+      "called": 0,
+      "direction": 23,
+      "interval95": [
+        0.0,
+        0.015133
+      ],
+      "n": 250,
+      "p50_mean": {
+        "L": 0.649496,
+        "right": 0.477564
+      },
+      "primary_only": 78,
+      "robust": 0,
+      "score": 0,
+      "stages": {
+        "blocks": 0,
+        "direction": 23,
+        "robust": 0,
+        "score": 0,
+        "support": 250
+      },
+      "support": 250
+    },
+    "hand": {
+      "blocks": 0,
+      "called": 0,
+      "direction": 3,
+      "interval95": [
+        0.0,
+        0.015133
+      ],
+      "n": 250,
+      "p50_mean": {
+        "L": 0.482715,
+        "right": 0.477564
+      },
+      "primary_only": 0,
+      "robust": 0,
+      "score": 0,
+      "stages": {
+        "blocks": 0,
+        "direction": 3,
+        "robust": 0,
+        "score": 0,
+        "support": 250
+      },
+      "support": 250
+    },
+    "local": {
+      "blocks": 28,
+      "called": 6,
+      "direction": 46,
+      "interval95": [
+        0.011045,
+        0.051362
+      ],
+      "n": 250,
+      "p50_mean": {
+        "L": 0.496108,
+        "right": 0.491758
+      },
+      "primary_only": 17,
+      "robust": 12,
+      "score": 7,
+      "stages": {
+        "blocks": 12,
+        "direction": 46,
+        "robust": 12,
+        "score": 6,
+        "support": 250
+      },
+      "support": 250
+    },
+    "loss_end": {
+      "blocks": 4,
+      "called": 1,
+      "direction": 30,
+      "interval95": [
+        0.000706,
+        0.022306
+      ],
+      "n": 250,
+      "p50_mean": {
+        "L": 0.685772,
+        "right": 0.473788
+      },
+      "primary_only": 140,
+      "robust": 1,
+      "score": 1,
+      "stages": {
+        "blocks": 1,
+        "direction": 30,
+        "robust": 1,
+        "score": 1,
+        "support": 246
+      },
+      "support": 246
+    },
+    "loss_null": {
+      "blocks": 0,
+      "called": 0,
+      "direction": 3,
+      "interval95": [
+        0.0,
+        0.015133
+      ],
+      "n": 250,
+      "p50_mean": {
+        "L": 0.483871,
+        "right": 0.480223
+      },
+      "primary_only": 0,
+      "robust": 0,
+      "score": 0,
+      "stages": {
+        "blocks": 0,
+        "direction": 3,
+        "robust": 0,
+        "score": 0,
+        "support": 247
+      },
+      "support": 247
+    },
+    "loss_positive": {
+      "blocks": 238,
+      "called": 225,
+      "direction": 242,
+      "interval95": [
+        0.856548,
+        0.931345
+      ],
+      "n": 250,
+      "p50_mean": {
+        "L": 0.813416,
+        "right": 0.815248
+      },
+      "primary_only": 241,
+      "robust": 226,
+      "score": 237,
+      "stages": {
+        "blocks": 226,
+        "direction": 242,
+        "robust": 226,
+        "score": 225,
+        "support": 242
+      },
+      "support": 242
+    },
+    "middle": {
+      "blocks": 166,
+      "called": 23,
+      "direction": 222,
+      "interval95": [
+        0.062087,
+        0.134262
+      ],
+      "n": 250,
+      "p50_mean": {
+        "L": 0.663404,
+        "right": 0.655678
+      },
+      "primary_only": 92,
+      "robust": 98,
+      "score": 28,
+      "stages": {
+        "blocks": 92,
+        "direction": 222,
+        "robust": 98,
+        "score": 23,
+        "support": 250
+      },
+      "support": 250
+    },
+    "neutral": {
+      "blocks": 1,
+      "called": 0,
+      "direction": 4,
+      "interval95": [
+        0.0,
+        0.015133
+      ],
+      "n": 250,
+      "p50_mean": {
+        "L": 0.476992,
+        "right": 0.475275
+      },
+      "primary_only": 0,
+      "robust": 0,
+      "score": 0,
+      "stages": {
+        "blocks": 0,
+        "direction": 4,
+        "robust": 0,
+        "score": 0,
+        "support": 250
+      },
+      "support": 250
+    },
+    "strong": {
+      "blocks": 250,
+      "called": 245,
+      "direction": 249,
+      "interval95": [
+        0.954044,
+        0.991428
+      ],
+      "n": 250,
+      "p50_mean": {
+        "L": 0.812614,
+        "right": 0.813187
+      },
+      "primary_only": 250,
+      "robust": 245,
+      "score": 250,
+      "stages": {
+        "blocks": 245,
+        "direction": 249,
+        "robust": 245,
+        "score": 245,
+        "support": 250
+      },
+      "support": 250
+    },
+    "swap": {
+      "blocks": 4,
+      "called": 3,
+      "direction": 34,
+      "interval95": [
+        0.004089,
+        0.034681
+      ],
+      "n": 250,
+      "p50_mean": {
+        "L": 0.492216,
+        "right": 0.483516
+      },
+      "primary_only": 14,
+      "robust": 6,
+      "score": 5,
+      "stages": {
+        "blocks": 3,
+        "direction": 34,
+        "robust": 6,
+        "score": 3,
+        "support": 250
+      },
+      "support": 250
+    },
+    "weak": {
+      "blocks": 11,
+      "called": 0,
+      "direction": 74,
+      "interval95": [
+        0.0,
+        0.015133
+      ],
+      "n": 250,
+      "p50_mean": {
+        "L": 0.554258,
+        "right": 0.553114
+      },
+      "primary_only": 1,
+      "robust": 2,
+      "score": 0,
+      "stages": {
+        "blocks": 1,
+        "direction": 74,
+        "robust": 2,
+        "score": 0,
+        "support": 250
+      },
+      "support": 250
+    }
+  },
+  "split": "work",
+  "threshold_per_mille": 675
+}
