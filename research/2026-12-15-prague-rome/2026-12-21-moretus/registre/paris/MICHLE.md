@@ -1,0 +1,33 @@
+# Deux héritages à distinguer à la page 103
+
+[La maison de la Vieille Ville](MAISONS.md) · [Le testament du père](TESTAMENT.md) · [Carte des pages de l’édition](index1969/README.md) · [Requêtes](controles/michle.csv)
+
+**Une page repérée pour les livres pourrait aussi parler d’un moulin.** Les mots liés à l’héritier, à Żagań et à un inventaire ressortent à la page 103 de l’article de Bohumil Ryba. À cette même page, l’index retrouve aussi le moulin, Michle, le nom de la sœur et l’année 1674. La seule présence de ces mots ne relie pas les livres au moulin. Elle rend particulièrement risquée l’attribution de la liste à la bibliothèque.
+
+## Deux personnes, deux actes
+
+| Témoin | Ce qu’il rapporte | Vérification nécessaire |
+|---|---|---|
+| [Catalogue de Strahov, p. 282](https://sources.cms.flu.cas.cz/src/online/863/282.jpg), n° 44 | Testament du père daté de 1666, proclamation en avril 1667. [Smolka, 2003, p. 47](https://rukovet.cms.flu.cas.cz/static/Odkazy_upload/AUC-HUCP_43_1-2_2003.pdf#page=23) dit que ce testament fait connaître les filles Lucie et Barbora Cecilie, en plus de Jan Jiří et Jan Ludvík déjà documentés par la faculté. | [L’article 15](https://www.voynich.nu/curricula.html#g31) signalé pour le legs de la bibliothèque doit être lu en entier, avec les clauses voisines. |
+| [Svatoš, 2003, p. 55, note 12](https://rukovet.cms.flu.cas.cz/static/Odkazy_upload/AUC-HUCP_43_1-2_2003.pdf#page=27) | Il rapporte que Ryba a rapproché la propriété évoquée dans un récit d’incendie du moulin de Michle, d’après les indications du testament du père. | Ce rapprochement vient de Ryba. Le citer à travers Svatoš n’ajoute pas un second acte. Il ne prouve aucune destruction de livres. |
+| [Jan Županič, notice familiale](https://www.novanobilitas.eu/rod/marci-z-kronlandu) | Ludwig aurait prévu en **1674** de transmettre le moulin *Pod Michlí* à sa sœur Barbora Cecilie à sa mort ou en cas d’entrée dans un ordre. L’auteur signale aussi une vente partielle en 1672, le testament de Judita Magdalena en 1675 et une contestation en 1676. | Retrouver les actes ou une référence à leur cote. Séparer les droits détenus par chacun. L’article cite une monographie de 2001, sans donner de folio pour ces actes. |
+
+La mention conditionnelle de 1674 appelle une confrontation avec la [fiche d’ordination de 1673](../ORDRES.md), qui ne nomme qu’un *Marci Ludowicus*. Un départ, un sous-diaconat, une profession religieuse et une disposition patrimoniale peuvent avoir des dates distinctes. Sans le texte des actes, ces dates n’établissent ni l’identité du candidat ni une contradiction.
+
+## Ce que les index permettent de contrôler
+
+Les trois familles de recherches sont conservées séparément. Q désigne le [relevé de l’édition de 1969](index1969/queries.csv), M le [premier repérage](controles/maisons.csv) et F le [contrôle sur la famille](controles/michle.csv). Les pages de cette section ont un accès restreint. Je n’ai utilisé que les réponses publiques du catalogue, sans lire le texte des pages.
+
+- **Chez Ryba, p. 103, [A](https://ndk.cz/view/uuid:04015b50-3efb-11e6-beb0-001018b5eb5c) et [B](https://ndk.cz/view/uuid:c2376980-697d-11e8-8298-005056820560).** Q41 et Q50 réunissent à l’échelle de cette page un nom de lieu et, respectivement, des termes de liste ou un prénom. F03 recherche ensemble Michle, Kronland et le moulin. F04 rapproche Cecilie, Kronland et 1674. F05 rapproche Michle, le prénom et Kronland. F07 réunit Marci, Michle, le moulin et 1674. Les deux numérisations de cette page figurent dans chacun de ces quatre retours. Q49, qui demande à la fois un terme d’inventaire et un terme de bibliothèque, donne 101, 106 et 107. La page 103 n’y paraît dans aucune série. L’index ayant des lacunes connues, cela ne prouve pas l’absence d’une bibliothèque à cette page.
+- **Chez Županič et Fiala, [*Praha 1648*, 2001](https://ndk.cz/view/uuid:dc920070-1ddd-11e2-a61d-005056827e52).** La [p. 36](https://ndk.cz/view/uuid:942b2bf028225308ce27c9983ea4873f) figure dans M01 (enseigne et n° 472) et F08 (*Kronland* avec terminaison libre). La [p. 37](https://ndk.cz/view/uuid:5455c10f7ecdd4a093b5e35ad2c30207) figure dans F07, F09 (Michle et moulin) et F10 (Šmuhař ou Bavorov avec terminaison libre). F08 ne la retrouve pas. Lire **36 et 37 ensemble**, y compris les notes. F13, qui cherche des termes de liste et de bibliothèque dans ce volume, ne retrouve que la p. 277. Je ne l’attribue pas à cette famille.
+- **Autre repère.** F03 donne aussi la [p. 165 d’un livre de 1997](https://ndk.cz/view/uuid:0a8fa8c0-e950-11e4-a511-5ef3fc9ae867). Sans lecture du passage et de ses références, je ne le compte pas comme témoignage indépendant. Les recherches F02, F06, F11 et F12 sont vides. Les formes des noms et les limites de la reconnaissance de caractères peuvent y contribuer.
+
+Ces recherches sont exploratoires. Les termes ont été choisis à partir de la notice familiale, après avoir vu les résultats de la série Q. Les quatre retours visant la page 103 ne constituent pas quatre confirmations de son interprétation.
+
+## Un registre cité alors qu’il est signalé manquant
+
+1. [Le guide des Archives de Prague, p. 36](https://www.ahmp.cz/page/docs/prehled-pisemnosti-patrimonialni-spravy.pdf#page=36), inscrit la cote **5573**, livre foncier de Michle, 1568–1710. La colonne d’état porte *ztracená*. Le guide place sous la même rubrique les registres 5574 à partir de 1715 et 5575 à partir de 1723.
+2. [La notice municipale, NAD 3, cote 5573](https://digi.ahmp.cz/pragapublica/permalink/E1BD3500B72711DF820F00166F1163D4), vérifiée le 21 décembre 2026, précise *Rukopis je nezvěstný (k dubnu 2002)*. Le manuscrit était signalé introuvable en avril 2002. La fiche ne contient aucune vue. Il faut distinguer la date de consultation de la date du constat.
+3. Martin Vyšohlíd, [*Archeologický výzkum zaniklého mlýna v Praze-Michli*](https://www.academia.edu/49122897/Archeologick%C3%BD_v%C3%BDzkum_zanikl%C3%A9ho_ml%C3%BDna_v_Praze_Michli_Archaeological_investigations_of_defunct_water_mill_in_Prague_Michle), *Archeologie ve středních Čechách* 25, 2021, p. 335, note 15, cite pourtant cette cote à propos d’une transaction du **6 avril 1625**. La référence ne donne pas le folio ni le mode de consultation. Elle n’établit donc ni une redécouverte du volume après 2002 ni son contenu en 1674.
+
+**Décision.** La vérification utile porte d’abord sur les références à la page 103 de Ryba et aux pages 36–37 de Županič et Fiala. Si ces références ne concernent que le moulin, ce détour s’arrête là. Pour rouvrir la piste des papiers, il faudrait une mention explicite de livres, de lettres ou d’une annexe liée à un détenteur identifiable. Les registres de Michle ne sont pas ceux de la vente de la [maison n° 472/I](MAISONS.md).

@@ -2,6 +2,20 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 21 décembre 2026 UTC · Les envois signalés par Baresch et Marci
+
+Le [complément documentaire](../research/2026-12-15-prague-rome/2026-12-21-moretus/README.md) rapproche 56 entrées de HIKO et neuf références de GATE/EMLO. Six lettres de Moretus à Kircher manquent dans les résultats du filtre tchèque. La [vérification photographique du 17 décembre](https://github.com/alxbouchard/voynich-research/blob/c4308acf52351f65010008b64f8b0e95db5e07ef/research/2026-12-15-prague-rome/2026-12-17-gate/README.md) avait déjà contrôlé le 354r et le 127v que la fiche de reprise demandait encore de voir. Aucun échantillon identifié.
+
+Le [catalogue de Żagań](../research/2026-12-15-prague-rome/2026-12-21-moretus/ZAGAN.md) contient trois entrées pour des œuvres de Marci. Huit cotes actuelles sont à vérifier. Deux éditions sur trois ont été retrouvées dans les contrôles de provenance. Aucun exemplaire de ces œuvres n’est attribué à sa bibliothèque personnelle.
+
+À Vienne, le nom de Krupský et la date du 1er janvier 1666 figurent dans un recueil administratif. Rien n’y identifie le livre. Pour le [Beyer d’Olomouc](../research/2026-12-15-prague-rome/2026-12-21-moretus/OLOMOUC.md), l’édition de 1549 est mieux étayée que 1542. Ces contrôles bibliographiques ne changent ni la numérotation des études ni le constat sur la lecture du manuscrit.
+
+### Complément sur les originaux et les pièces jointes
+
+Le [registre](../research/2026-12-15-prague-rome/2026-12-21-moretus/registre/README.md) compare treize annotations dorsales précises à cinq dates de réponses anversoises. L’hypothèse de la toute première réponse échoue pour le 1er mai 1638. La [lettre du 27 juillet 1641](../research/2026-12-15-prague-rome/2026-12-21-moretus/registre/PROCURATION.md), tenue pour perdue dans une édition de 1928, figure au catalogue dans une autre série. Elle concerne une succession. Un [témoignage conservé à Vienne](../research/2026-12-15-prague-rome/2026-12-21-moretus/registre/ELOGES.md) mentionne un courrier de Kircher du 19 novembre 1665. Il n’atteste pas la réception du manuscrit.
+
+Trois marques sont déjà visibles sur la [planche de 1921](../research/2026-12-15-prague-rome/2026-12-21-moretus/registre/PRESSE.md). La zone d’attache reste hors cadre. [Un ordre de pliage sur huit](../research/2026-12-15-prague-rome/2026-12-21-moretus/registre/YALE.md) convient à deux contacts simultanés dans le modèle simple. La [comparaison des bords de garde](../research/2026-12-15-prague-rome/2026-12-21-moretus/registre/PAPIER.md) échoue sur le témoin connu. Aucun raccord matériel attribué. Les mesures de 354r et 127v reprennent des vérifications antérieures. [Sources et reproduction](../research/2026-12-15-prague-rome/2026-12-21-moretus/registre/METHODS.md).
+
 ## 20 décembre 2026 UTC · Round 8 bis · Un seuil ajusté sur 800 autres livres
 
 Sur proposition d’Alex, les 800 cas ouverts du Round 8 ont servi au choix d’un seuil unique pour une seconde épreuve interne. [Engagement du protocole et du seuil](https://github.com/alxbouchard/voynich-research/commit/9c8573d03b8689249c4ee11620b3a20a9fe0bc55) · [800 prédictions masquées](https://github.com/alxbouchard/voynich-research/commit/d879a409bd1ec76276c023345a40bc7237f02b79) · [Levée et contrôles réussis](https://github.com/alxbouchard/voynich-research/commit/affa2545182cbfbf25c294ca94cb0791d97525c2) · [Comparaison au manuscrit](https://github.com/alxbouchard/voynich-research/commit/837b2b341460dfc824f2e6e3065dd21cf31400d1).

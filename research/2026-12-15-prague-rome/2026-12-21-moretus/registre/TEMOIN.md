@@ -1,0 +1,32 @@
+# Bareš, témoin d’une copie perdue en Bohême
+
+[Enquête de provenance](README.md) · [Registre d’admission](ADMISSION.md) · [Méthode](METHODS.md)
+
+**La pièce à demander est le registre 1093, folio 257, des Archives de la ville de Prague.** En 1923, František Vacek a cité ce feuillet à propos d’un document que Jiřík Bareš, employé du burgraviat, aurait vu et recopié. Le nom, la fonction et la période justifient de le rapprocher du correspondant d’Athanasius Kircher. Le document recopié concernait le statut personnel de Václav Šána. Il n’y a ici aucune mention du manuscrit de Yale.
+
+## Comment j’ai retrouvé la référence
+
+La [notice sur Georg Barschius de René Zandbergen, notes F.1 et F.14](https://www.voynich.nu/curricula.html#f1), crédite Rafał Prinke pour l’identification d’une source judiciaire. J’ai vérifié la rubrique dans [Josef Teige, *Úmluva*, Prague, 1893, p. 129](https://archive.org/download/mluvapspvekkdip00esgoog/mluvapspvekkdip00esgoog.pdf#page=147), puis l’intitulé de la liste [p. 133](https://archive.org/download/mluvapspvekkdip00esgoog/mluvapspvekkdip00esgoog.pdf#page=151) et la ligne [p. 134](https://archive.org/download/mluvapspvekkdip00esgoog/mluvapspvekkdip00esgoog.pdf#page=152). Teige donne **Jiřík Bareš, 1630–1646**, dans une liste de *relátoři* du burgraviat de Prague. Ces bornes ne datent ni sa nomination ni sa mort. Les renvois généraux aux *Desky zemské* dans ce chapitre ne localisent pas d’emblée un acte signé par lui.
+
+La graphie tchèque du nom et la fonction conduisent à un tout autre genre de source. Dans [František Vacek, *Dějiny Bubenče, Dejvic, Šárky a okolí*, tome IV du *Sborník*, Prague, 1923, p. 17–18](https://archive.org/download/sbornkpspvku04praguoft/sbornkpspvku04praguoft.pdf#page=26), la demande de citoyenneté d’un homme originaire de Tursko fait apparaître **« Jiřík Bareš, písař úřadu purkrabského »**. Deux mots dans le récit de Vacek comptent ici, *viděl a přepisoval*, « avait vu et recopié ». Ce sont les mots de l’historien. Je n’ai pas vérifié le libellé de la déposition originale.
+
+Selon Vacek, lors de la mobilisation de juillet 1634, des papiers de Šána furent mis à l’abri dans une cave puis emportés. Une partie réapparut. Pour son admission à la Vieille Ville en 1641, il lui manquait toujours un acte de congé délivré par son seigneur, le *výhostní list*. Bareš aurait témoigné l’avoir eu sous les yeux avant la perte. Le *zachovací list*, certificat relatif à la naissance et à la conduite, était une autre pièce. Confondre les deux reviendrait à annoncer à tort que l’acte perdu a été retrouvé.
+
+## Ce que les sources permettent de contrôler
+
+| Repère | Document qu’on peut vérifier | Portée |
+|---|---|---|
+| [Vacek, p. 18, n. 47](https://archive.org/details/sbornkpspvku04praguoft/page/18/mode/1up) | [Ancienne cote AMP PPL IV 28004, aujourd’hui AMP PGL II 2891](https://digi.ahmp.cz/pragapublica/permalink/48EA7EB8B66211DF820F00166F1163D4), NAD 1, inventaire 3410, instrument 3 | La notice donne le nom du père, Matěj, le certificat du **30 juin 1634** et une mention au dos du **14 mai 1641**. La notice décrit un parchemin dont le sceau manque. Je n’ai pas vu son verso. |
+| Admission de Šána | [Registre 536, vue 746](https://digi.ahmp.cz/pragapublica/permalink/E1BD36D2B72711DF820F00166F1163D4/6bd69ee1603043adb5c0bb5688cbcaf9), entrée centrale, graphie proche de *Waczlaw Ssana* | Je retrouve sur la photographie le certificat de juin 1634 et la date d’admission du **14 mai 1641**, un mardi. Je ne reconnais pas avec certitude Bareš sur cette page. Elle n’énonce pas tout le récit de Vacek. |
+| Vacek, p. 18, n. 48 | [Registre 1093, *Kniha svědomí bílá*, 1620–1643](https://digi.ahmp.cz/pragapublica/permalink/E1BD2A85B72711DF820F00166F1163D4), intitulé latin *Liber testimoniorum albus secundus* | La notice confirme la bonne série et la bonne période. Je n’ai trouvé aucune vue du f. 257 sur cette fiche. L’attribution du témoignage reste à contrôler sur les deux faces, avec le début et la fin de l’acte. |
+| [Vacek, p. 19, n. 54](https://archive.org/download/sbornkpspvku04praguoft/sbornkpspvku04praguoft.pdf#page=27) | [Registre 1176, index S](https://digi.ahmp.cz/pragapublica/permalink/E1BD2E4DB72711DF820F00166F1163D4/c573492bae124a279493191223608ee3), puis [vue 686](https://digi.ahmp.cz/pragapublica/permalink/E1BD2E4DB72711DF820F00166F1163D4/a38ea2a992e341c5842d7052db9abba3) et [vue 687](https://digi.ahmp.cz/pragapublica/permalink/E1BD2E4DB72711DF820F00166F1163D4/0fe4177ceaea4023adeff2a89a58df7f) | Le renvoi à **331** conduit à la succession Šána du **2 juin 1650**. La pagination manuscrite à l’encre diffère du nombre **351** au crayon et du numéro de vue. Les tuteurs Daniel Dvorský et Jan Huml ainsi que le jeune Mikuláš aident à identifier l’acte. |
+
+Ce dernier contrôle est volontaire. Si la cote de Vacek menait à une autre famille ou à une autre date, il faudrait d’abord résoudre le décalage de numérotation. Le contrôle fonctionne pour l’inventaire de Šána. On ne peut en déduire un décalage fixe applicable au livre de témoignages. Les trois rapprochements documentent **le dossier de Šána**. Ils ne constituent pas trois attestations indépendantes du nom du témoin.
+
+## Comment départager les personnes
+
+* **En faveur d’une même personne.** Concordance du prénom, du nom, du service et de la période. La fonction de scribe rapportée par Vacek et la liste de rapporteurs publiée par Teige ne suffisent pas à établir l’identité des tâches. L’indication d’un titre de maître, d’une origine, d’une résidence ou de collègues communs rendrait l’identification plus solide.
+* **Contre l’attribution.** Une lecture différente du nom au f. 257, un patronyme, un domicile ou un parcours incompatibles la feraient reculer. L’index de Vacek renvoie également à un jardinier nommé Jiří Bareš à une autre époque. Un nom isolé serait insuffisant.
+* **Ce qu’il faudrait pour aller plus loin.** Vérifier s’il s’agit d’une déposition personnelle, d’un témoignage rapporté ou de la transcription d’une pièce. Chercher un renvoi à un autre registre ou à une annexe et un éventuel seing. Un acte copié par un greffier ne fournit pas automatiquement l’écriture du témoin. Même en cas d’identification, le lien matériel avec les notes ou extraits évoqués dans la [correspondance de Prague et de Rome](../README.md) resterait à établir.
+
+Il s’agit d’un complément aux sources consultées dans ce dépôt. Je n’ai pas établi la priorité de ce rapprochement dans toute la littérature.

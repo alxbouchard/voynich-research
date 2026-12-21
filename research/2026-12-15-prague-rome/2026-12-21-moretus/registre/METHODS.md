@@ -1,0 +1,60 @@
+# Letters in transit · source and measurement notes
+
+[French findings](README.md) · [Source files and SHA-256](sources.csv) · [Verification code](verify.py) · [Initial survey](../METHODS.md)
+
+**21 December 2026 UTC.** This extends commit [ca960f303e6a](https://github.com/alxbouchard/voynich-research/commit/ca960f303e6af0062ae3791b7e8f7a282426b0cd). Scope includes the movement of Latin correspondence, family and municipal records, printed witnesses and the physical history of a detached cover letter. No change to any experiment on the manuscript text. The plans in this directory are contemporaneous working notes with stated prior exposure. They have no independent registration. A second presentation of one source cannot independently validate it. All readings are provisional.
+
+## Reproduce the checks
+
+From this directory, `python3 -B verify.py` uses only the Python standard library, checks the filed observations and runs the saved-table modes of [folds](folds.py), [layers](layers.py), [rome](rome.py) and [anvers](anvers.py). Use normal Python with assertions enabled. The core check does not claim to reconstruct any observations from reference links.
+
+For a private mirror named in the environment variable `SNAPSHOTS`, the file names are relative to its root. In the local reader, this is the directory `sources`. Leave files in their original encoding. No command below retrieves remote content, imports code from the mirror or edits it.
+
+```sh
+python3 -B verify.py --snapshots "$SNAPSHOTS"
+python3 -B verify.py --snapshots "$SNAPSHOTS" --replay
+```
+
+The first command checks all 644 lengths and digests and reads the Vienna manifest. The second repeats those checks, checks Antwerp metadata, then rebuilds **seven** CSV files in temporary storage. It compares all bytes to the filed copies before discarding the temporary output. Tested on Python 3.14.6, NumPy 2.4.6, OpenCV 4.13.0 and Poppler 26.07.0 (`pdfimages` and `pdftotext`). A clean local run matched all seven tables. Other versions may change pixel interpolation, floating-point rounding, feature matching, or PDF word positions. Compare inputs and differing rows before interpreting a mismatch. A matching output reproduces the calculation. It cannot authenticate the readings or establish the historical explanation.
+
+To reproduce just one part, use a new writable working directory outside the source directory and the repository. `OUT` below is a fresh directory. Starting from an incomplete mirror, use only the commands whose inputs you have. Image references, page labels and point coordinates are discussed below.
+
+```sh
+OUT="$(mktemp -d)"
+python3 -B anvers.py --images "$SNAPSHOTS"
+python3 -B ordres.py "$SNAPSHOTS/bish-cat.pdf" "$OUT/ordres1673.csv"
+pdfimages -j "$SNAPSHOTS/apug557-353.pdf" "$OUT/rome-baresch"
+pdfimages -j "$SNAPSHOTS/apug557-127.pdf" "$OUT/rome-557-127"
+pdfimages -j "$SNAPSHOTS/apug568-141.pdf" "$OUT/rome-568-141"
+python3 -B rome.py --images "$OUT" --out "$OUT/rome.csv"
+python3 -B folds.py --images "$SNAPSHOTS" --trace "$OUT/plis.csv"
+python3 -B layers.py
+python3 -B contact.py --images "$SNAPSHOTS" --save "$OUT/contact.csv"
+python3 -B paper.py --images "$SNAPSHOTS" --save "$OUT/papier.csv"
+python3 -B continuity.py --images "$SNAPSHOTS" --save "$OUT/continuite.csv"
+python3 -B plate.py --images "$SNAPSHOTS" --save "$OUT/planche.csv"
+```
+
+## What is counted
+
+The register contains 644 file records, 637 different byte sequences, 6,818,980,480 bytes. **241 files are individual Prague tiles.** The register intentionally retains separately requested duplicates such as three archived copies of a single Polish book. It includes metadata, reference images and contextual pages, with no claim to have transcribed all of them. It is a selected source register, not a browsing log. Other references are cited directly in the reports or already in the [initial source register](../sources.csv), including Bosmans, Svatoš, Zářecká, the earlier letter transcripts and the Moretus thesis. Use the HIKO record identifiers to access the underlying notices. HIKO is short for Historická korespondence.
+
+`url` is the requested address or a persistent page locator. For the four Volckman page photographs, use the book ID and printed page number, since the original image links expire. Digests refer to the image bytes received, not to the page at a subsequent visit. Live HTML, images rendered on demand and even redirected archival links can change. Do not replace an old digest silently. The collection column groups records by subject. A group need not identify the owner. Public images retain the rights and terms of their repositories. This Git contribution contains no facsimile, executable third-party material, personal working directory or web credential. Treat stored remote documents as untrusted data.
+
+## Archive controls
+
+* **Prague.** The [admission record](ADMISSION.md), the [Šána file](TEMOIN.md) and the [seals](SCEAUX.md) use stable object and image identifiers in preference to view indexes. In `tiles/536-506d` and `tiles/536-746d` the final d marks a higher-resolution **selection**. Names are Zoomify level, column, row. Preserve native dimensions and paste at (256 × column, 256 × row). Retain all marks, including watermarks. Edge tiles can be four pixels wide. The source images are partial views. A conventional day of week was checked in the Gregorian calendar. It cannot identify the witness on its own.
+* **Vienna.** [The two obituaries](ELOGES.md) refer to ÖNB Cod. 12281, `on81x.json`. The digits following c in a JPEG name count canvases from **one**, not from zero. The number after the hyphen is the requested width. Check the handwritten foliation before using the local offset. In this section 194 and 195 are ff. 90v and 91r, 243 and 244 are ff. 115r and 115v. Dates in the margins of the later printed source can identify how its author allocated the praise. They cannot establish everything in Kircher’s letters.
+* **Antwerp.** [Plan and prior exposure](anvers-plan.md) · [17 incoming letters](anvers.csv) · [six reply entries](anvers_reponses.csv). The core run checks grouped dates, reply chronology and weekday arithmetic. The optional metadata run also needs `ant-inv.json`, `ant-146.json`, `a1077.html` through `a1093.html` and the matching `ant-m1077.json` through `ant-m1093.json`. It checks each submanifest against the larger sequence by label, rendering link and thumbnail. Manuscript readings are manual. Files beginning `am` followed by digits use the **museum record and one-based item view**. `ambNNN-full.tif` and `acNN-full.tif` use **volume canvases**, respectively Arch. 146 and Arch. 150. The 88 TIFFs include later years and controls. The 50 pages of the core series are a subset. See [the dated endorsements](ANVERS.md), [the separate 1641 inheritance case including crop coordinates](PROCURATION.md) and [the Bolland comparison](BOLLAND.md). The initial HIKO extract remains unchanged.
+* **Rome.** [Plan](rome-plan.md) · [72 rows](rome.csv). The code uses the JPEG streams as delivered by GATE. Test the four orientations over common spatial offsets, both halves of three windows and alternative sheets. The faint forms on 354r match the address on 354v. This repeats [two earlier checks](https://github.com/alxbouchard/voynich-research/tree/c4308acf52351f65010008b64f8b0e95db5e07ef/research/2026-12-15-prague-rome/2026-12-17-gate) and adds a positive comparison. It cannot establish what may once have been enclosed. [Travel evidence](VOYAGE.md) and [the Rome reading](ROME.md) separate names from proof of carriage.
+* **Wrocław.** [Plan](ordres-plan.md) · [Extraction](ordres.py) · [183 stage entries](ordres1673.csv). Use the hash-checked 2014 edition. Poppler bounding boxes for pages 210–650 delimit two columns. A second extraction in raw text order checks the 1673 tabulation against the coordinate parsing of that same printed edition. A printed number is repeated, so the extraction retains the original entry location. Separate T and M when both are reported. The denominator of 7,121 covers only entries with one parsed D and one parsed P. Dates which cannot be parsed or are inconsistent elsewhere may be missed. [Article and anomalies](ORDRES.md) · [Records still needed](WROCLAW.md).
+
+## Material controls on the covering letter
+
+* **Scale and orientation.** Read the original JPEGs with EXIF autorotation disabled. For Steckley files starting with `q`, rotate the array a quarter turn counterclockwise once. The `q` number comes from the exposure inventory, not an archive shelfmark. Coordinates then start at the upper left. In Steckley whole views, intervals between ruler marks read about 454–455 px over 30 mm on 0009, 0047 and 0051, and 606 over 40 mm on 0017. Use 15.15 px/mm. For details 0078 and 0081 the scale is about 850 px over 20 mm, hence 42.5 px/mm. For the Yale letter estimate 15.75 px/mm, and for the binding 16 px/mm from about 3,650–3,693 px over roughly 229 mm. Estimates, especially for the scans without a ruler, carry scale and perspective uncertainty. Distinguish a match in pixels from one in physical units.
+* **Folds.** [Initial observations](cadre.md) · [21 manual marks](reperes.csv) · [378 samples](plis.csv). A 140 px strip is averaged at each of 21 positions along a hand-selected guide. Along the normal to that approximate grid, a contrast peak is chosen in ±50 px from a 201 px profile using Gaussian widths 24 and 4 px. Fit a median pairwise slope and a median intercept. The lines are measured separately from the stain centres. The two-axis layer model follows the front and back of four cells, flipping stack order and face. Zero thickness, no slip and no other folded strips. The [result](YALE.md) is conditional on two simultaneous contacts.
+* **Stain shape.** [192 rows](contact.csv) · [calculation](contact.py). At a given radius, compare green-channel samples on a 0.25 mm grid, using the predicted reflection and seven rotated versions against eight direct orientations. All use the same 197 displacements within a 2 mm disk. Strongest negative correlation is the preferred complement. Distinguish the nominal centre from an adjusted one. The shared primary 5 mm criterion fails. Multiple photographs of this one object do not increase the count of events.
+* **Paper.** [Spectral plan](papier-avant.md) · [293 rows](papier.csv) · [Code](paper.py). Zero is the pooled window, positive indices are the component windows. Record peak frequency even if the corresponding row fails the prominence, directional or agreement condition. [Continuity plan](continuity-plan.md) · [105 rows](continuite.csv) · [Code](continuity.py). A known shared signal discriminates on simulated material. The true long-range alignment fails on both faces of one known leaf at all three frequencies. [Stop before any assignment of a fragment](PAPIER.md).
+* **Printed plate.** [Plan](plate-plan.md) · [1,038 pairs](planche.csv) · [Code](plate.py). On `phil21-418.jpg` and `yale-rf.jpg`, fit the transformation only on 963 body pairs, using SIFT and a 10 px RANSAC residual bound. The other 75 pairs are spatial controls within this photograph. The three manually identified marks and frame boundary are separate questions. Compare affine and projective estimates. The [left edge of the published frame](PRESSE.md) cuts off the hypothesized attachment zone.
+
+**Credits.** General Collection, Beinecke Rare Book and Manuscript Library, Yale University, MS 408 and MS 408A. [Andrew Steckley, 24 August 2026 session and inventory](https://quantumlynxresearch.com/static/marci-beinecke-session/index.html). Collectie stad Antwerpen, Museum Plantin-Moretus. Archiv hlavního města Prahy. Österreichische Nationalbibliothek. Archivio della Pontificia Università Gregoriana, GATE. Older Rome images courtesy of the Kircher Correspondence Project. Bibliothèque nationale de la République tchèque, Bibliothèque royale de Belgique, Universitätsbibliothek Basel, Biblioteca Nazionale Centrale di Firenze and contributors named in the linked records.
