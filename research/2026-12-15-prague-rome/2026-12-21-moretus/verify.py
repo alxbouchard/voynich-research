@@ -235,6 +235,8 @@ def source_notes(data):
         raw = data(name).decode("utf-8")
         return " ".join(html.unescape(re.sub(r"<[^>]*>", " ", raw)).split())
 
+    check("Baresch to Kircher Prague, 27 April 1639 PUG 557 f. 353r f. 353v" in
+          plain("neal_prague.html"), "Neal Baresch reference")
     report = plain("burlpaper.html")
     check("approximately 125 incunabula" in report, "scope of the placement")
     for shelfmark, identifier in (("DO V 24", "02177647"), ("DP IV 3", "02176145")):
@@ -246,11 +248,28 @@ def source_notes(data):
     print("Strahov report, 2 published MEI reference pairs and family notice checked")
 
 
+def baresch_references(pages, ledger):
+    """Keep a repeated citation conflict visible rather than recording another object."""
+    for n, note in ((112, 429), (146, 574)):
+        page = " ".join(pages[n - 1].split())
+        check(f"{note} Jiří Bareš Athanasiu Kircherovi z Prahy 27. dubna 1637, "
+              "APUG 557/535r./535v./534r./534v." in page, f"Baresch thesis note {note}")
+    timeline = " ".join(pages[210].split())
+    check(re.search(r"\b3\. Georg Barschius to Kircher, Prague, 27 April 1639 4\.", timeline),
+          "Baresch thesis chronology")
+    rows = [(r["recipient"], r["emlo_date"], r["location_in_literature"], r["image_ids"],
+             r["emlo_work"]) for r in ledger if r["sender"] == "Baresch"]
+    check(rows == [("Kircher", "27 April 1639", "Rome APUG 557 353r-v", "B1 B2",
+                    WORK + "5cd1b05b-b6c9-459f-9a74-91c92b3b993d")], "Baresch ledger")
+    print("Baresch notes 429 and 574 cite 1637. Table 10.3 row 3 and previous ledger give 1639")
+
+
 def prague_citation(raw, letters):
     """Compare the thesis notes and chronological table with the two directions in EMLO."""
     pages = raw.split("\f")
     check(len(pages) >= 211, "incomplete thesis text")
     p71, p125, p126, p211 = (" ".join(pages[n-1].split()) for n in (71, 125, 126, 211))
+    baresch_references(pages, read("../lettres.csv"))
     check("Truhlář 1045 a 1046" in p125, "catalogue references")
     check(re.search(r"\b477 Rukopis:.+?VI B 12b, Propositio 410, De magnete, Responsum ad "
                     r".{1,90}Kircheri Romam Anno 1639, 19\. Februari\. 478\b", p126)
@@ -259,8 +278,7 @@ def prague_citation(raw, letters):
     months = {"January": 1, "February": 2, "May": 5, "July": 7, "October": 10, "December": 12}
     lines = re.findall(r"(\d+)\. Théodore Moret to Kircher, [^,]+, (\d+) ([A-Za-z]+) (\d{4})", p211)
     check([int(item[0]) for item in lines] == [1, 2, 18, 21, 22, 23]
-          and all(m in months for _, _, m, _ in lines)
-          and "3. Georg Barschius to Kircher, Prague, 27 April 1639" in p211,
+          and all(m in months for _, _, m, _ in lines),
           "thesis table 10.3")
     dates = [dt.date(int(y), months[m], int(d)).isoformat() for _, d, m, y in lines]
     check(len(letters) == 9 and dates == sorted(r["date"] for r in letters if r["from"] == "Moret")

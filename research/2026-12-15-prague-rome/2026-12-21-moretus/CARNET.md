@@ -22,6 +22,19 @@ Le [12 mars 1639](https://www.voynich.nu/letters.html), Kircher remercie Moretus
 
 Lelková a également participé à la constitution des données publiées dans EMLO, comme l’indique [l’équipe de Stanford](https://republicofletters.stanford.edu/publications/kircher/). Ces recoupements contrôlent les dates et l’orientation des références. Ils ne représentent pas des témoignages indépendants sur le contenu des pièces.
 
+## La date de la lettre conservée de Baresch
+
+**Le 27 avril 1639 est la date de la lettre signée.** En vérifiant la source de la note 477, j’ai trouvé un désaccord à l’intérieur de la thèse. Il pourrait faire croire qu’on a retrouvé le premier courrier.
+
+| Pièce | Lecture |
+|---|---|
+| Lelková, [p. 112, note 429](https://dspace.cuni.cz/bitstream/handle/20.500.11956/47204/140006682.pdf?isAllowed=y&sequence=1#page=112) et [p. 146, note 574](https://dspace.cuni.cz/bitstream/handle/20.500.11956/47204/140006682.pdf?isAllowed=y&sequence=1#page=146) | Les deux passages datent du 27 avril 1637 la lettre conservée. Les deux notes donnent APUG 557, ff. 535 et 534, dans cet ordre. La p. 146 décrit le rappel d’un envoi antérieur d’environ un an et demi. |
+| Même thèse, [p. 211, tableau 10.3, ligne 3](https://dspace.cuni.cz/bitstream/handle/20.500.11956/47204/140006682.pdf?isAllowed=y&sequence=1#page=211) | La chronologie donne le 27 avril 1639 sous le nom de Georg Barschius. Même date pour Jiří Bareš dans la [liste de GATE issue d’EMLO](https://gate.unigre.it/wiki/Athanasius_Kircher_Correspondence_metadata_%28EMLO%29) et le [registre du projet](../lettres.csv). |
+| [Lettre photographiée à Rome](https://gate.unigre.it/w/images/c/cb/AKC_1639_04_27_557_353-354.pdf#page=2) | Le [recto](https://gate.unigre.it/w/images/c/cb/AKC_1639_04_27_557_353-354.pdf#page=1) porte le numéro 353. Sur le verso, la date avant la signature se lit 1639, le 27 avril. Le millésime 1605, à la ligne suivante, concerne un séjour antérieur à Rome. La [vue 3](https://gate.unigre.it/w/images/c/cb/AKC_1639_04_27_557_353-354.pdf#page=3) est classée comme f. 354r. |
+| [Catalogue italien, CNMD 0000310385](https://manus.iccu.sbn.it/cnmd/0000310385) | La description interne d’APUG 557A-B rec couvre les feuillets 1 à 458 en deux volumes. Les numéros 534 et 535 sortent de cette plage. L’origine de la divergence reste inconnue. |
+
+Les renvois de 1637 répètent la même référence. Je ne les compte donc pas comme deux attestations indépendantes ou comme preuve d’une autre lettre conservée. **Fin 1637 reste une estimation** pour le premier envoi, déduite du délai indiqué dans la lettre d’avril 1639. Le rappel de 1639 et l’envoi qu’il évoque sont deux événements distincts. Le désaccord invite aussi à vérifier la proposition 410 sur le carnet avant d’en tirer une conclusion.
+
 ## Refaire la recherche dans le catalogue de Prague
 
 Dans [Manuscriptorium](https://www.manuscriptorium.com/hub/catalog/default/search/result?lang=en), le 21 décembre 2026, champ *Word(s) anywhere*, guillemets inclus, sans filtre supplémentaire.
