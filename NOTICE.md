@@ -12,6 +12,10 @@ Le texte latin César et ses dérivés normalisés restent sous CC BY-SA 4.0 sel
 
 Les sources intégrales non autorisées à la redistribution de certains décodeurs ne sont pas ajoutées. Les scripts d'acquisition conservent leurs versions et empreintes. Les traductions revendiquées par des projets tiers ne sont pas redistribuées comme résultats de ce projet.
 
+### R7-oqo / Trois formes dans deux transcriptions ASCII
+
+Le [dossier de verification](sources/README.md#r7-oqo) contient une reimplementation locale, des observations derivees et de courts exemples. Les [sources et credits](research/2026-12-21-trois-formes/ORIGINS.md) citent ZL 3b, IT 2a, le lecteur signale dans la fiche 25, les travaux de Valery35 et les fichiers du projet. Les textes complets et les programmes tiers restent soumis aux conditions de leurs auteurs et ne sont pas inclus dans ce dossier.
+
 ### Matériaux des phases 37 à 51
 
 Les [témoins littéraires de phase 37](voynich_phase37/SOURCES.json) sont les fichiers intégraux de Project Gutenberg, avec leurs mentions et leurs conditions originales. [Arthur Conan Doyle, *The Adventures of Sherlock Holmes*](voynich_phase37/sources/doyle.txt) · [Miguel de Cervantes, *Don Quijote*](voynich_phase37/sources/cervantes.txt) · [Jules Verne, *Le tour du monde en quatre-vingts jours*](voynich_phase37/sources/verne.txt).

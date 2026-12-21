@@ -1,5 +1,13 @@
 # Voynich : carnet de recherche et expériences
 
+## Trois formes apres n et l / 21 decembre 2026 UTC
+
+[Exemples et resultats](research/2026-12-21-trois-formes/README.md) | [Bilan texte](research/2026-12-21-trois-formes/CONSTAT.txt) | [English summary](research/2026-12-21-trois-formes/SUMMARY_EN.md) | [Lecteur hors ligne et archive](sources/README.md#r7-oqo)
+
+Sur f116r.15, les deux transcriptions donnent `daiin.okeedy` puis `al.keedy`. Dans les comparaisons du Round 7 en Currier B, la forme avec `o` seul gagne 42,03 points en ZL et 41,12 en IT apres `n` par rapport a `l`. Les quatre chiffres proposes sur la [fiche 25](https://github.com/alxbouchard/voynich-research/issues/25#issuecomment-7887906534) se reproduisent. Le choix entre `o` et `qo` parmi les formes qui portent deja une marque reste incertain.
+
+**English.** We reproduced the split suggested by a reader. A model that learns the prefix frequencies approximates the increase for `o`. It supplies too few matched cases for the original generator test. [Methods and checks](research/2026-12-21-trois-formes/METHODS_EN.md). No word meaning follows.
+
 ## Round 8 bis · 20 décembre 2026
 
 **We tested the revised cutoff on 800 fresh simulated books.** It detected 198 of 200 first-word edits at book level, with no false alarms in 600 matched controls. The 43 pairs of Voynich passages fell well outside the expected range for this specific procedure. A recurring formula and a separately chosen preceding word remain compatible. No word meaning has been verified.

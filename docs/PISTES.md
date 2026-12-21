@@ -2,6 +2,10 @@
 
 [Proposer un test avec des critères de décision](../.github/ISSUE_TEMPLATE/discriminating-test.md) · [Aider à retrouver une source](../sources/README.md) · [Consignes de contribution](../CONTRIBUTING.md)
 
+## 21 decembre 2026 / Trois formes en Currier B
+
+[Clore le recomptage du Round 7](../research/2026-12-21-trois-formes/README.md). Le gain de `o` seul est reproduit. L'effet conditionnel entre `o` et `qo` reste heterogene. Les [repertoires et places fixes](../research/2026-12-21-trois-formes/frequency/decomposition.csv) rendent deja compte de l'essentiel du deficit de comparaisons dans le modele. Une suite devrait predire une observation qui n'a pas servi a fixer les frequences, avec un appui suffisant et une evaluation distincte. Aucun nouvel ajustement sur les memes lignes.
+
 ## 20 décembre 2026 · Décision après le Round 8 bis
 
 Le [nouveau lot](../research/2026-12-20-round-8b/README.md) permet une application exploratoire du test de retouche du premier mot. Les 43 paires sur 17 bifeuillets du groupe B s’écartent du procédé précis simulé. Les deux explications concurrentes proches de zéro restent possibles. Les deux lots et le score historique sont désormais connus. Arrêt de cette piste avec ce matériel. La distinction entre un mot choisi séparément et une formule répétée demanderait une prédiction différente avec des témoins qui permettent de les départager et des observations nouvelles.
