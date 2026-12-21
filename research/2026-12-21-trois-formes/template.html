@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="us-ascii">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Voynich / Trois formes en contexte</title>
+<style>
+:root{--ink:#172e2d;--paper:#faf8f1;--muted:#4f625d;--line:#d4d7cc;--n:#006357;--l:#944020;--soft:#eeefe7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.52 system-ui,sans-serif}
+main{max-width:1060px;margin:auto;padding:26px clamp(14px,4vw,46px) 60px}
+header,footer,.head,.nav,.flex,.menu,.legend{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+header,footer{padding:12px 0;border-bottom:1px solid var(--ink)}
+header,.label,.tiny,.num,footer,code,button,select,input,.word,.pill{font-family:ui-monospace,"SFMono-Regular",Consolas,monospace}
+header,.label,footer{font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.label,.tiny,small,footer{color:var(--muted)}
+h1,h2{font:normal clamp(2.4rem,6vw,4.4rem)/1.05 Georgia,serif;margin:25px 0 14px;letter-spacing:-.04em}
+h2{font-size:clamp(1.7rem,3vw,2.3rem);margin:12px 0}
+p{margin:8px 0 16px;max-width:76ch}
+.lead{font-size:clamp(1.03rem,2.4vw,1.23rem);max-width:68ch}
+a{color:var(--n)}
+button,select,input{min-height:41px;border:1px solid #a1aaa0;border-radius:6px;padding:8px 11px;color:var(--ink);background:#fffef9;max-width:100%;font-size:14px}
+button,select{cursor:pointer}button:hover:not(:disabled){border-color:var(--n);background:#e4eee7}
+button:disabled{opacity:.5;cursor:default}button[aria-pressed=true],button[aria-pressed=true]:hover{background:var(--ink);color:white}
+:focus-visible{outline:3px solid #497aaf;outline-offset:2px}
+#sample{display:flex;gap:6px;flex-wrap:wrap}
+#exhibit{margin:22px 0;padding:clamp(16px,3vw,30px);background:var(--ink);color:white;border-radius:10px}
+#exhibit .label,#exhibit small{color:#c2d6ce}
+#exhibit p{margin:14px 0 8px;max-width:72ch}
+#exhibit h2{margin-top:0}
+#pairs{display:grid;gap:15px;grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr))}
+.word{color:#e3e6da;font-size:clamp(1.45rem,4vw,2.25rem);overflow-wrap:anywhere}
+.focus{color:#ffcf86;font-weight:700}
+.last{border-bottom:2px solid #a2d9d0}
+#groupStats{background:var(--soft);border-radius:10px;padding:18px 22px;margin:18px 0 25px}
+.chartRow{display:grid;grid-template-columns:50px 1fr 105px;align-items:center;gap:12px;padding:11px 0;border-top:1px solid #c6ccb9}
+.tracks{display:grid;gap:6px}
+.track{display:grid;grid-template-columns:18px 1fr 66px;align-items:center;font:14px ui-monospace,monospace;gap:5px}
+.track div{height:11px;background:#d9dfd1}
+.track i{display:block;height:100%;background:var(--n)}
+.track.l i{background:var(--l)}
+.track span:last-child,.gap{text-align:right}
+.n{color:var(--n)}.l{color:var(--l)}
+.gap{font:bold 15px ui-monospace,monospace}
+.legend{justify-content:flex-start;margin:13px 0;font-size:14px;gap:20px}
+.tiny{font-size:12px;overflow-wrap:anywhere}
+.filters{display:grid;grid-template-columns:1.6fr 1fr 1fr auto;gap:10px;align-items:end;margin:13px 0}
+label{font-size:14px}label>*{display:block;width:100%;margin-top:4px}
+#results{margin:12px 0}
+.hit{display:grid;grid-template-columns:130px minmax(0,1fr) 135px 120px;align-items:center;border-top:1px solid var(--line);padding:10px 0;gap:8px}
+.hit code{font-size:17px;overflow-wrap:anywhere}
+.hit strong{background:#f8e3bf;color:#743b04}
+.hit b{text-decoration:underline;text-underline-offset:3px}
+.hit .num{font-size:14px;overflow-wrap:anywhere}
+details{padding:13px 0;border-top:1px solid var(--line);margin-top:10px}
+summary{cursor:pointer;font-weight:600}
+footer{margin-top:26px}
+@media(max-width:720px){.filters{grid-template-columns:1fr 1fr}.hit{grid-template-columns:minmax(105px,1fr) minmax(0,1.45fr)}.hit small{font-size:12px}.hit code{font-size:15px}.chartRow{grid-template-columns:30px 1fr 72px;gap:6px}.gap{font-size:13px}.track{font-size:12px;grid-template-columns:12px 1fr 52px}#groupStats{padding:12px}.num{font-size:14px}.nav button{min-height:42px}header,footer{font-size:11px}}
+@media(max-width:390px){main{padding:12px}button,select,input{font-size:13px;padding:6px}#groupStats{padding:11px}.filters{gap:7px}.menu{gap:5px}.nav{gap:5px}}
+</style></head>
+<body><main>
+<header><span>MS 408 / Voynich</span><span>Currier B &nbsp; / &nbsp; R7-oqo</span></header>
+<h1>Un <i>o</i> de difference</h1>
+<p class="lead">Apres un groupe qui finit par <code>n</code>, la suite <code>keedy</code> se rencontre sous la forme <code>okeedy</code>. Quelques groupes plus loin, apres <code>l</code>, elle apparait sans le <code>o</code>. Les deux transcriptions concordent sur cette ligne.</p>
+<div id="sample" aria-label="Passages a examiner">
+<button data-example="0" aria-pressed="true">f116r.15</button><button data-example="1">f80v.27</button>
+<button data-example="2">f55r.12</button><button data-example="3">f113r.32</button>
+<button data-example="4">f111v.48</button><button data-example="5">f50v.6</button>
+</div>
+<section id="exhibit" aria-live="polite"><h2 id="title"></h2><div id="pairs"></div><p id="message"></p><small>La finale est soulignee. La partie initiale facultative est en or. Le point represente une separation.</small></section>
+<section id="groupStats">
+<div class="head"><h2>Ce qui change apres <code>n</code></h2>
+<div class="menu"><button class="edition" data-ed="ZL" aria-pressed="true">ZL 3b</button><button class="edition" data-ed="IT">IT 2a</button></div></div>
+<p>Comparaison sur le meme panneau, pour la meme suite R commencant par <code>k</code>, <code>t</code> ou <code>l</code>. Le dernier groupe de chaque ligne est exclu.</p>
+<div class="legend"><span class="n">n &nbsp; apres n</span><span class="l">l &nbsp; apres l</span><span>Ecart en points</span></div>
+<div id="chart" aria-live="polite"></div>
+<div id="scope" class="tiny"></div>
+<details><summary>Pourquoi les taux sont-ils ajustes ?</summary>
+<p>Quand la meme suite apparait a fois apres n et b fois apres l sur le meme panneau, le poids de la comparaison est a*b/(a+b). Les deux cotes recoivent ce meme poids. Cela limite l'influence d'un cote tres abondant. La liste ci-dessous compte les occurrences sans poids.</p>
+<p>La difference pour <code>oR</code> inclut aussi les formes nues <code>R</code> dans le denominateur. Parmi les seules formes <code>oR</code> et <code>qoR</code>, le contraste reste positif en moyenne, mais il varie selon les bifeuillets. Le test prevu n'est concluant dans aucune lecture.</p>
+<p>Les deux transcriptions decrivent le meme livre. Une preference statistique ne donne ni un son ni un sens.</p></details>
+</section>
+<section><div class="label">Registre des jonctions / ASCII</div>
+<h2>Voir les exemples et les exceptions</h2>
+<p>La lecture choisie en haut gouverne le registre. Les filtres ci-dessous agissent seulement sur la liste. Le separateur est uniformise en point, y compris pour les espaces douteux.</p>
+<div class="filters">
+<label>Lieu, groupe ou suite<input id="query" autocomplete="off" placeholder="Ex. f116r.15 ou keedy"></label>
+<label>Selection<select id="subset"><option value="m">Appariees</option><option value="*">Toutes</option><option value="x">Non appariees</option><option value="s">Accord strict*</option><option value="u">Nues apres n</option><option value="p">o contre qo</option></select></label>
+<label>Finale<select id="end"><option value="*">n et l</option><option value="n">n</option><option value="l">l</option></select></label>
+<button id="reset">Effacer</button></div>
+<div class="nav"><span id="count" role="status" class="num"></span><div class="menu"><button id="prev">Precedent</button><button id="next">Suivant</button></div></div>
+<div id="results"></div>
+<p class="tiny">Adresse / indice du groupe de droite, numero de ligne du fichier, paire, suite R et statut. * Accord strict des deux groupes et des separateurs, puis nouvel appariement dans ce sous-ensemble. Une occurrence non appariee n'a pas de comparaison apres l'autre finale pour la meme suite et le meme panneau.</p>
+</section>
+<footer><span>Deux lectures / un manuscrit</span><span>21 dec 2026 &nbsp; / &nbsp; Hors ligne</span></footer>
+<noscript>Ouvrir CAS.txt pour consulter les exemples sans JavaScript.</noscript>
+</main>
+<script>
+"use strict";
+const [D,F]=/*REPLACE*/;
+const $=id=>document.getElementById(id);
+const all=s=>Array.from(document.querySelectorAll(s));
+const add=(parent,name,txt,cls="")=>{const el=document.createElement(name); el.textContent=txt;el.className=cls;parent.append(el);return el};
+const fmt=x=>x.toFixed(2).replace(".",",");
+const examples=[
+ ["f116r.15","keedy","Une meme suite, deux formes","Ici, le groupe qui suit daiin commence par o. Celui qui suit al commence directement par k."],
+ ["f80v.27","kain","Dans l'autre ordre","Cette fois, la forme sans o vient en premier. Le groupe kain reapparait avec o apres oltaiin."],
+ ["f55r.12","kaiin","Le choix entre o et qo","Les deux groupes portent une marque initiale. Le partage entre o et qo est la question la plus difficile."],
+ ["f113r.32","kaiin","La forme ne change pas","Les deux occurrences ont o, quelle que soit la finale precedente. Une preference laisse place aux deux possibilites."],
+ ["f111v.48","tain","Une exception commune","Apres le n de cheykaiin, tain n'a ni o ni qo. La preference ne vaut pas comme obligation."],
+ ["f50v.6","kedair","Une exception hors comparaison","Le k suit directement une finale n. Sur ce panneau, kedair n'a pas de partenaire apres l. Une regle absolue tiree des seuls cas apparies serait trompeuse."]
+];
+let ed="ZL",selected=0,offset=0;const per=12;
+const id=r=>[r[0],r[1],r[8]].join("|");
+const strict=new Map();
+for(const r of D)if(r[10]){const key=id(r);if(!strict.has(key))strict.set(key,new Set());strict.get(key).add(r[6].slice(-1))}
+function word(el,r,hero){
+ const left=r[6], lead=r[9]==="-"?"":r[9];
+ el.append(left.slice(0,-1));add(el,hero?"span":"b",left.slice(-1),hero?"last":"");el.append(".");
+ if(lead)add(el,hero?"span":"strong",lead,hero?"focus":"");
+ el.append(r[8]);
+}
+function example(i){
+ selected=i; const [loc,core,title,message]=examples[i];
+ $("title").textContent=title;$("message").textContent=message;$("pairs").replaceChildren();
+ const hits=D.filter(r=>r[0]===ed&&r[3]===loc&&r[8]===core);
+ for(const r of hits){
+  const box=add($("pairs"),"div","");
+  add(box,"div",ed+" / "+loc+" / "+r[4]+"  +  ligne "+r[5],"label");
+  word(add(box,"div","","word"),r,true);
+ }
+ all("[data-example]").forEach(b=>b.setAttribute("aria-pressed",String(Number(b.dataset.example)===i)));
+}
+function chart(){
+ $("chart").replaceChildren();
+ for(const [edition,kind,name,n,l,d] of F){
+  if(edition!==ed||kind!=="round7")continue;
+  const line=add($("chart"),"div","","chartRow");
+  add(line,"code",(name==="bare"?"":name)+"R");
+  const tracks=add(line,"div","","tracks");
+  for(const [sym,p] of [["n",n],["l",l]]){
+   const row=add(tracks,"div","","track "+sym);
+   add(row,"span",sym);add(add(row,"div",""),"i","").style.width=p+"%";add(row,"span",fmt(p)+"%");
+  }
+  add(line,"div",(d>0?"+":"")+fmt(d),"gap");
+ }
+ const m=D.filter(r=>r[0]===ed&&r[11]);
+ $("scope").textContent=ed+" / "+m.length+" jonctions / "+new Set(m.map(id)).size+" comparaisons / 41 panneaux / 13 bifeuillets";
+}
+function list(start=0){
+ const q=$("query").value.toLowerCase().trim(),sub=$("subset").value,end=$("end").value;
+ const rows=D.filter(r=>{
+  const e=r[6].slice(-1);
+  if(r[0]!==ed||(end!=="*"&&end!==e))return false;
+  if(q&&![r[3],r[6]+"."+r[7],r[8]].some(x=>x.includes(q)))return false;
+  return sub==="*"||(sub==="m"&&r[11])||(sub==="x"&&!r[11])||(sub==="s"&&r[10]&&strict.get(id(r)).size===2)||(sub==="u"&&e==="n"&&r[9]==="-")||(sub==="p"&&r[12]);
+ });
+ offset=Math.min(Math.max(0,start),Math.max(0,Math.floor((rows.length-1)/per)*per));
+ $("count").textContent=rows.length?ed+"  "+(offset+1)+"-"+Math.min(offset+per,rows.length)+" / "+rows.length:ed+"  0 resultat";
+ $("prev").disabled=!offset;$("next").disabled=offset+per>=rows.length;
+ $("results").replaceChildren();
+ for(const r of rows.slice(offset,offset+per)){
+  const item=add($("results"),"div","","hit");
+  const addr=add(item,"div",r[3]+"/"+r[4],"num"); add(addr,"div",ed+" ligne "+r[5],"tiny");
+  word(add(item,"code",""),r,false);
+  add(item,"small","R = "+r[8],"num");
+  add(item,"small",r[11]?"appariee":"hors paire","tiny");
+ }
+}
+all("[data-example]").forEach(b=>b.onclick=()=>example(Number(b.dataset.example)));
+all("[data-ed]").forEach(b=>b.onclick=()=>{ed=b.dataset.ed;draw()});
+function draw(){
+ all("[data-ed]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.ed===ed)));
+ example(selected);chart();list();
+}
+$("prev").onclick=()=>list(offset-per);$("next").onclick=()=>list(offset+per);
+for(const k of ["query","end","subset"])$(k).oninput=()=>list();
+$("reset").onclick=()=>{$("query").value="";$("end").value="*";$("subset").value="m";list()};
+draw();
+</script></body></html>
