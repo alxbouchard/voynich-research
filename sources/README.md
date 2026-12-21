@@ -2,6 +2,20 @@
 
 [Accueil](../README.md) · [Reprise scientifique](../docs/REPRISE.md) · [Agents](../AGENTS.md) · [Contribuer](../CONTRIBUTING.md) · [Bibliographie](../docs/SOURCES.md) · [Crédits](../NOTICE.md)
 
+<a id="round-12"></a>
+
+## Round 12 / 21 December 2026 UTC
+
+[Download the audit kit](Voynich-Round-12-ASCII-2026-12-21.zip) | [French report](../research/2026-12-21-round-12/README.md) | [Bilan ASCII](../research/2026-12-21-round-12/CONSTAT.txt) | [English summary](../research/2026-12-21-round-12/SUMMARY_EN.md) | [Sources](../research/2026-12-21-round-12/ORIGINS.md)
+
+SHA-256 of the ZIP, 1,002,462 bytes
+
+```text
+2fd82d2d3b291ee5b08bc81cecf4bd86889c15b0bedd96392423a74f8f3ba86a
+```
+
+Open `Voynich-Round-12/review/LECTEUR.html` or `Voynich-Round-12/review/CAS.txt` locally to inspect all 181 comparisons. Run `python3 -I -B verify.py` from the extracted `Voynich-Round-12` directory to check the logged trials, calculations and package integrity. [Full replay](../research/2026-12-21-round-12/METHODS_EN.md) reproduces 24 files with the two ASCII inputs already in this repository. The archive omits complete transcriptions. No images or network access are required.
+
 <a id="round-8b"></a>
 
 ## Round 8B · 20 December 2026
@@ -89,7 +103,7 @@ Les deux dernières commandes consultent les références et préparent la liste
 
 | Registre | Ce qu’il contient | Clés et précautions |
 |---|---|---|
-| [research.json](research.json) | 51 phases, 161 études, 5 notes antérieures et les dossiers R7, R8 et R8B | `id`, `report`, `report_sha256`. Les numéros P et S sont distincts. |
+| [research.json](research.json) | 51 phases, 161 études, 5 notes antérieures et les dossiers R7, R8, R8B et R12 | `id`, `report`, `report_sha256`. Les numéros P et S sont distincts. |
 | [documents.csv](documents.csv) | Protocoles, sources, notices, manifestes et méthodes repérés par leur nom | `ids` séparés par des espaces, `path`, `bytes`, `sha256`. Une ligne peut relever de plusieurs études. |
 | [links.csv](links.csv) | 4 529 occurrences de liens Markdown correspondant à 2 700 URL distinctes | `cited_in` et `line` indiquent le contexte. Les URL citées ne sont pas toutes vérifiées. Les liens privés, Drive et certains paramètres sont exclus. |
 | [references.csv](references.csv) | 22 697 couples fichier–URL dans 364 fichiers JSON, CSV et TSV, soit 13 823 URL distinctes | `first` est un pointeur JSON RFC 6901 ou `RnCm`, en comptant lignes logiques et colonnes à partir de 1, en-têtes compris. `occurrences` donne le nombre de fois que la valeur est citée dans ce fichier. |
