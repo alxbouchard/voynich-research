@@ -2,6 +2,20 @@
 
 [Accueil](../README.md) · [Reprise scientifique](../docs/REPRISE.md) · [Agents](../AGENTS.md) · [Contribuer](../CONTRIBUTING.md) · [Bibliographie](../docs/SOURCES.md) · [Crédits](../NOTICE.md)
 
+<a id="r7-oqo"></a>
+
+## R7-oqo / 21 December 2026 UTC
+
+[Download the ASCII kit](Voynich-trois-formes-ASCII-2026-12-21.zip) | [Rapport](../research/2026-12-21-trois-formes/README.md) | [English summary](../research/2026-12-21-trois-formes/SUMMARY_EN.md) | [Inputs and credits](../research/2026-12-21-trois-formes/ORIGINS.md)
+
+SHA-256 of the ZIP, 389,450 bytes
+
+```text
+548afbcc923ae73f0ffe29d29d3d4a2edfd2451f9e7be8bd88ee9127cb443d0b
+```
+
+Open `Voynich-trois-formes/review/LECTEUR.html` locally to filter the 3,230 joins, or read `review/CAS.txt`. From the extracted study directory, run `python3 -I -B verify.py` to check the recorded evidence. [Replaying all 27 outputs](../research/2026-12-21-trois-formes/METHODS_EN.md) requires the repository's two ASCII transliterations and three Round 7 tables. This kit contains derived records and short examples, without either full transcription. No image or network access required.
+
 <a id="round-8b"></a>
 
 ## Round 8B · 20 December 2026
@@ -89,7 +103,7 @@ Les deux dernières commandes consultent les références et préparent la liste
 
 | Registre | Ce qu’il contient | Clés et précautions |
 |---|---|---|
-| [research.json](research.json) | 51 phases, 161 études, 5 notes antérieures et les dossiers R7, R8 et R8B | `id`, `report`, `report_sha256`. Les numéros P et S sont distincts. |
+| [research.json](research.json) | 51 phases, 161 études, 5 notes antérieures et les dossiers R7, R7-oqo, R8 et R8B | `id`, `report`, `report_sha256`. Les numéros P et S sont distincts. |
 | [documents.csv](documents.csv) | Protocoles, sources, notices, manifestes et méthodes repérés par leur nom | `ids` séparés par des espaces, `path`, `bytes`, `sha256`. Une ligne peut relever de plusieurs études. |
 | [links.csv](links.csv) | 4 529 occurrences de liens Markdown correspondant à 2 700 URL distinctes | `cited_in` et `line` indiquent le contexte. Les URL citées ne sont pas toutes vérifiées. Les liens privés, Drive et certains paramètres sont exclus. |
 | [references.csv](references.csv) | 22 697 couples fichier–URL dans 364 fichiers JSON, CSV et TSV, soit 13 823 URL distinctes | `first` est un pointeur JSON RFC 6901 ou `RnCm`, en comptant lignes logiques et colonnes à partir de 1, en-têtes compris. `occurrences` donne le nombre de fois que la valeur est citée dans ce fichier. |

@@ -1,0 +1,50 @@
+COMPARAISON DESCRIPTIVE DU MODELE 239     Annexe au point 4 de PLAN.txt
+
+Reference visible avant la reimplementation
+-------------------------------------------
+Valery35/voynich-structure-research a la revision
+08ec5582907584e69182be08ebf238582b5ca529. Les totaux regroupes, les
+methodes et les repetitions sont publics. Aucun des programmes de ce
+depot ne sera execute. Les seuls textes examines restent ZL3b-n et IT2a-n
+en ASCII. references.csv consigne les valeurs numeriques pour verifier
+nos propres calculs. Provenance detaillee dans ORIGINS.md.
+
+1. Refaire la mesure 501 sur B, y compris en fin de ligne, dans le
+   meme parcours pour les temoins et les deux editions. Controler les
+   nombres connus 1052/1114 et 593/1124 (ZL), 1103/1168 et 604/1123 (IT),
+   les repetitions B, et les autres colonnes de references.csv.
+   Il s'agit du +41,68 et +40,65 points, distinct du Round 7.
+
+2. Reconstituer 502 pour B. ZL uniquement pour apprendre et simuler.
+   Garder les cinq plis par bifeuillet, le reglage V6_A, les graines
+   501 a 512 et les trois regles orig, end, group 4 10. La derniere est
+   le modele dit 239. Chaque bloc compte quatre groupes, seule la tete
+   change et la tentative a probabilite 10/1000 si elle est possible.
+   Verifier les 36 lignes de references.csv. Entiers exacts et tolerance
+   absolue de 1e-12 sur les taux. Le fonds et la banque de blocs sont
+   propres au groupe et au pli. Les seules simulations omises sont
+   celles du groupe A, qui ne communiquent pas avec B dans ces modes.
+
+3. En cas de divergence, documenter la difference et suspendre la
+   comparaison de la decomposition tant que la reproduction echoue.
+   Apres concordance, publier pour chaque livre ses effectifs n et l,
+   les trois resultats, le total groupe et les repetitions. Donner les
+   moyennes et les etendues, y compris si le total simule est attenue.
+   Ne pas pretendre que le modele reproduit exactement +41,68 si le
+   total moyen ne l'atteint pas. Pas de refutation a partir de cet ecart.
+
+4. La mesure 501 ne repond pas directement a la question posee sur le
+   Round 7. Pour faire le lien, limiter le texte reel et ses simulations
+   aux memes lignes ZL de R7, avec le meme nombre de positions et le
+   masque des champs illisibles de 501. Refaire l'appariement R7 sur
+   le contenu de CHAQUE livre (meme panneau et meme reste litteral,
+   deux finales, dernier groupe exclu, poids a*b/(a+b)). Consigner les
+   pertes et les appuis. Comparer cette projection ZL a R7 non reduit.
+   Si la projection modifie les appuis, la presenter separement et ne
+   pas la traiter comme un recouvrement exact. Pas de simulation IT.
+
+Les donnees historiques et les 12 graines ont deja servi. Le modele
+end a appris les trois frequences apres chaque finale, et group aussi.
+Un accord sur ces frequences ne valide donc pas le procede. Pas de
+nouveau test statistique, de calcul de probabilite de l'hypothese, de
+recherche du meilleur reglage ni de lecture du texte.

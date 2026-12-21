@@ -2,6 +2,10 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 21 decembre 2026 UTC / R7-oqo
+
+Le [recalcul](../research/2026-12-21-trois-formes/README.md) de la fiche 25 confirme les quatre ecarts annonces pour `o` et `qo`. Sur les seules formes marquees, 9 puis 8 bifeuillets sur 12 vont dans le sens prevu. La [calibration](../research/2026-12-21-trois-formes/controls/gate.json) a porte sur 20 000 allocations internes. Les controles publies des [36 profils simules](../research/2026-12-21-trois-formes/benchmark/checked.csv) sont retrouves. Le [diagnostic de frequence](../research/2026-12-21-trois-formes/frequency/decomposition.csv) est retrospectif. Les 27 sorties se reproduisent a l'identique.
+
 ## 20 décembre 2026 UTC · Round 8 bis · Un seuil ajusté sur 800 autres livres
 
 Sur proposition d’Alex, les 800 cas ouverts du Round 8 ont servi au choix d’un seuil unique pour une seconde épreuve interne. [Engagement du protocole et du seuil](https://github.com/alxbouchard/voynich-research/commit/9c8573d03b8689249c4ee11620b3a20a9fe0bc55) · [800 prédictions masquées](https://github.com/alxbouchard/voynich-research/commit/d879a409bd1ec76276c023345a40bc7237f02b79) · [Levée et contrôles réussis](https://github.com/alxbouchard/voynich-research/commit/affa2545182cbfbf25c294ca94cb0791d97525c2) · [Comparaison au manuscrit](https://github.com/alxbouchard/voynich-research/commit/837b2b341460dfc824f2e6e3065dd21cf31400d1).

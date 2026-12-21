@@ -1,5 +1,7 @@
 # Reprendre l’enquête Voynich
 
+**21 decembre 2026 / [R7-oqo](../research/2026-12-21-trois-formes/README.md).** Commencer par [f116r.15 et f111v.48](../research/2026-12-21-trois-formes/CONSTAT.txt). Les deux lectures ASCII montrent la preference et une exception. Conserver la distinction entre les comptes 501, la projection sur les lignes communes et le resultat R7. [Methode](../research/2026-12-21-trois-formes/METHODS_EN.md) et [dossier de verification](../sources/README.md#r7-oqo).
+
 **20 décembre 2026 · [Round 8 bis](../research/2026-12-20-round-8b/README.md).** Un seuil calculé sur le premier lot réussit sur un second lot de 800 livres, avec les mêmes simulateurs. L’examen de 43 paires du groupe B écarte la retouche du premier mot au réglage testé. Le score du manuscrit est désormais connu. [Dossier des deux tours](../sources/README.md#round-8b) · [Méthode et limites](../research/2026-12-20-round-8b/METHODS_EN.md).
 
 **20 décembre 2026 · [Round 8](../research/2026-12-20-round-8/README.md).** La piste des blocs de quatre mots s’arrête au test sur 800 livres simulés. Deux taux de fausses alertes dépassent la limite prévue. Le manuscrit a fourni la géométrie et des fréquences connues. Il n’a reçu aucun score de retouche. [Dossier autonome](../sources/README.md#round-8) · [Critères de reprise](PISTES.md).
@@ -18,7 +20,7 @@
 
 - Les [51 phases](PHASES.md) portent les identifiants `P1` à `P51`. Le [bilan](BILAN.md) associe question, observation et limite.
 - Les [161 études thématiques](../DECOUVERTES.md) portent les identifiants `S1` à `S161`. Les deux séries sont distinctes. Dans les premières entrées, le numéro est un repère éditorial ajouté après coup. Les études 158 à 160 partagent un rapport.
-- L’[index JSON](../sources/research.json) contient 220 entrées. Aux phases et aux études s’ajoutent cinq compléments historiques et les dossiers `R7`, `R8` et `R8B`. Le relevé analysé dans R7 conserve les 217 entrées de départ. Les réserves, corrections et limites font partie du résultat. Lire aussi les fichiers `METHODS`, `DECISIONS` et `APRES` quand ils existent.
+- L’[index JSON](../sources/research.json) contient 221 entrées. Aux phases et aux études s’ajoutent cinq compléments historiques et les dossiers `R7`, `R7-oqo`, `R8` et `R8B`. Le relevé analysé dans R7 conserve les 217 entrées de départ. Les réserves, corrections et limites font partie du résultat. Lire aussi les fichiers `METHODS`, `DECISIONS` et `APRES` quand ils existent.
 
 Pour un exemple de restauration, consulter [les quatre cas historiques de P29](../voynich_phase29/sources/README.md). Le [plan d’acquisition à jour](../sources/acquisition.json) inclut les ajouts postérieurs au dossier de lecture.
 
@@ -31,6 +33,7 @@ python3 -B tools/guide.py phase 25
 python3 -B tools/guide.py study 146
 python3 -B tools/guide.py sources S146 --json
 python3 -B tools/guide.py entry S161-model-followup
+python3 -B tools/guide.py entry R7-oqo
 python3 -B tools/guide.py entry R8B
 python3 -B tools/guide.py entry R8
 python3 -B tools/guide.py entry R7

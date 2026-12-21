@@ -1,0 +1,28 @@
+Dernier diagnostic descriptif. Portee de la concentration locale
+
+Les listes que nous avons deja ouvertes ont des nombres de couples
+(panneau, reste) repetes et appariables tres differents. Meme apres
+reduction au meme nombre de jonctions, la diversite de chaque repertoire
+peut l'expliquer. Il faut donc isoler la part attendue de ces differences
+si les memes restes etaient simplement redistribues sur des positions
+compatibles du meme livre. Ce diagnostic reste sur les listes completes.
+Il ne se cumule pas avec la rarefaction de BALANCE.txt.
+
+Pour chaque livre, conserver le nombre exact de fois que chaque reste a
+ete vu. A chaque finale n ou l et famille k, t, l, conserver dans chaque
+panneau le nombre de places, fixer egalement les frequences des restes
+apres cette finale. Affecter sans remise les restes aux emplacements
+compatibles. Decrire separement une allocation dans tout B puis une
+dans chaque cahier de B. Donner les esperances exactes de cellules
+repetees et appariees avec les memes identites que BALANCE.txt. Exemple
+de verification sur un petit ensemble dont on peut lister toutes les
+permutations. Comparer les observations aux esperances pour chaque
+livre et les ecarts de moyennes pour chaque serie. Verifier aussi R7
+non reduit dans les deux lectures.
+
+Ceci est une decomposition descriptive a frequences fixees. Aucune
+independance historique n'est presumee. Les donnees sont exposees et il
+n'y a pas de valeur p, ni de seuil, ni de decision supplementaire.
+Conserver et nommer l'ecart inexplique, meme de signe oppose. Arreter
+ici ce diagnostic. Ni les sujets ni la cause d'une concentration locale
+ne sont identifiables par ce calcul.

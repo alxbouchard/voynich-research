@@ -1,0 +1,98 @@
+VOYNICH / IDENTIFIER UNE CONVENTION                         21 DEC 2026 UTC
+===========================================================================
+Audit de la suggestion ajoutee a la fiche 25, commentaire 7887906534.
+Protocole interne avant notre decomposition et tout calcul de ces lettres.
+Les chiffres avances par un lecteur sont publics. Cette verification ne
+peut pas etre presentee comme une decouverte independante.
+
+Question. Le groupe suivant se presente sous trois formes R, oR et qoR.
+R commence par k, t ou l et contient encore au moins une lettre. Apres
+une finale n plutot que l, le Round 7 constatait plus de oR ou qoR reunis.
+Le lecteur propose un ecart de +42,0 et +41,1 points pour oR seul et
+-2,7 et -6,5 pour qoR (ZL puis IT). Ces valeurs ne sont pas a ajuster.
+Ni R ni les lettres de la transcription ne recoivent de valeur de lecture.
+
+1. Recalcul de cette observation
+   Reprendre les deux seuls textes ASCII ZL3b-n et IT2a-n du depot, et les
+   adresses deja publiees du Round 7, a la revision 718162ac949b85c81b750e18c725ccce730adf2b.
+   Ne pas inclure de nouvelles images ni de texte comparatif externe.
+   Le lecteur, les listes de groupes, le retrait des derniers groupes
+   et le poids restent ceux de R7-I. Refaire la selection directement.
+   Verifier les lignes, chaque case archivee et le total avant de donner
+   un verdict. Conserver les choix contraires dans un journal lisible.
+   Comparer dans le meme panneau et devant exactement le meme R, jamais
+   entre deux lignes separees par un saut pour une jonction. Poids de la
+   case a*b/(a+b), a le nombre de n, b celui de l. Publier counts bruts
+   et differences ponderees en points. La somme des deux differences
+   doit rendre exactement celle de R7-I. Reproduit si les quatre valeurs
+   coincident a un dixieme de point apres arrondi usuel. Sinon, indiquer
+   lesquelles. Ne pas changer l'analyse en fonction des arrondis.
+
+2. Une question differente
+   Dans ce qui suit, les deux formes portent deja o ou qo. Sur les seuls
+   groupes oR et qoR, la finale precedente distingue-t-elle encore les
+   deux formes ? Un ecart brut de qo proche de zero ne tranche pas.
+   On sait que la somme o + qo change. Le concurrent le plus direct est
+   que le voisin n'affecte que la frequence de cette somme et que le
+   partage entre o et qo reste le meme a R et panneau egaux.
+   La prediction est plus de o parmi les formes o et qo apres n que l.
+   Recalculer les poids parmi les seules formes retenues. Rendre aussi
+   les nombres de jonctions, de panneaux, de bifeuillets, de cas sans
+   information et les retraits d'un bifeuillet, d'un R, d'un cahier et
+   d'une famille (k, t, l) a la fois. Ne deduire aucune causalite.
+
+3. Faisabilite avant explication
+   D'abord masquer le sens de l'association. Une case contient les deux
+   effectifs prefixed a,b et le nombre c de o parmi a+b, sans la maniere
+   dont ils sont repartis. Elle est informative si a,b>0 et 0<c<a+b.
+   Demander dans chaque edition au moins 40 jonctions par finale
+   sur les cases appariables, 15 cases informatives et 6 bifeuillets
+   informatifs. Sinon, abstention pour le test, et decompte descriptif.
+   Calculer AVANT le test les bornes permises par les marges et la
+   granularite des echanges. Interdire le retrait opportuniste des
+   egalites ou un changement de seuil.
+
+   Calibrer en gardant chaque total de case, le choix n ou l, les
+   formes nues, les longueurs des listes et la distribution de o contre
+   qo globale par case. Le temoin nul repartit sans preference les c
+   marques o sur a+b positions. Le temoin positif a un rapport des
+   cotes de 8 en faveur de o apres n. Avec x occurrences de o attribuees
+   apres n, poids C(a,x)*C(b,c-x)*odds^x. Donner aussi les sensibilites
+   pour 2 et 4 sans en tirer de verdict. Le concurrent par bifeuillet
+   tire a pile ou face, par bifeuillet, un rapport de 8 ou de 1/8.
+   Ce concurrent peut produire de fortes habitudes locales, de signe
+   variable. Evaluations par lecture, sans addition des deux lectures.
+   Utiliser 2000 essais par mecanisme par edition, graine 21210600 +
+   10000*edition (ZL=0, IT=1) + 100000*mecanisme (1,2,4,8,local
+   indexes 0..4) + numero dans 0..1999. Tirer les bifeuillets puis
+   les cases en ordre lexical avec random.Random.
+   Decision par lecture. Signe positif de l'ecart pondere, au moins
+   6 bifeuillets non nuls et nombre de bifeuillets positifs donnant une
+   queue binomiale exacte unilaterale <= 0,05 sur les non nuls.
+   L'ecart pondere doit rester strictement positif apres retrait de tout
+   bifeuillet. Les bifeuillets a egalite restent visibles, comme tous
+   les groupes. Interpretable pour la distribution simulee seulement.
+   Chaque lecture doit detecter >=1600/2000 temoins forts et accepter
+   <=100/2000 de chacun des concurrents nul et local. Sinon, s'abstenir
+   et ne pas utiliser la statistique sur le livre pour conclure.
+   Si ces conditions passent, la meme decision doit tenir dans les deux
+   lectures. Sinon abandonner l'affirmation de partage conditionnel fort.
+   Pas de reclamation de generalite entre familles ni entre cahiers si
+   un seul retrait possible de ces blocs ou d'une base change le sens.
+   La selection de ces lignes, la dependance entre sites et les sujets
+   restent des limites. Aucune nouvelle validation externe.
+
+4. Controle du modele cite
+   Distinguer le calcul R7 du diagnostic public 501/502, de perimetre
+   different. Comparer les resultats du modele des 239 repetitions
+   seulement si l'on peut retablir la procedure, ses effectifs, ses
+   reglages et le contraste groupe sur les bonnes unites. Sinon rapporter
+   les limites. Aucun programme tiers ne sera execute. Lire uniquement
+   le texte de la revision 08ec5582907584e69182be08ebf238582b5ca529
+   de Valery35/voynich-structure-research et les programmes historiques
+   du projet comme reference. Recompter avec notre propre code local.
+   Aucune conclusion de sens, d'intention ou de filiation.
+
+Arret. Le recalcul R7 et les marges sont des comptages descriptifs.
+Ils seront publies meme en cas d'abstention du point 3. Seul le test du
+point 2 est nouveau ici. Pas d'autre test inferentiel sur cette reserve.

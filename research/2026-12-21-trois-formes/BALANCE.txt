@@ -1,0 +1,27 @@
+Complement descriptif apres ouverture des resultats
+
+Le nombre de couples (panneau, R) comparables est plus faible dans les
+simulations. L'ecart est deja visible avant de distinguer les deux
+finales. Il y a moins de jonctions eligibles dans les simulations.
+Pour quantifier cet effet d'effectif sans chercher un nouveau seuil,
+calculer ce que l'on attend en prenant le meme nombre de jonctions
+dans chaque panneau, separement apres n et apres l, pour chaque
+comparaison entre ZL et une simulation. Le nombre retenu de chaque cote
+est le minimum des deux nombres disponibles. Les populations sont celles
+du cadre 501 projete. Aucune selection des graines. Les moyennes ZL
+sont donc des moyennes de reductions du meme texte.
+
+Pour chaque cote, N jonctions, K occurrences d'un reste et d tirees sans
+remise. P0=C(N-K,d)/C(N,d) et P1=K*C(N-K,d-1)/C(N,d). Tirages separes
+par panneau et par finale. Pour une case les chances de la revoir au
+moins deux fois sont 1 - P0n*P0l - P1n*P0l - P0n*P1l. Celles de la
+voir des deux cotes sont (1-P0n)*(1-P0l). Additionner les probabilites
+sur les cases, sans arrondir entre les operations. Verifier sur de
+petits exemples exhaustifs. Donner aussi le meme diagnostic en
+equilibrant dans les familles k, t, l. Les deux diagnostics ne sont
+pas des tests, ne mesurent pas la cause de l'ecart, et ne changent
+aucune decision de PLAN.txt ou MODEL.txt. Ne retirer aucun tirage.
+
+Les frequences et la diversite des restes eux-memes peuvent differer.
+On ne peut isoler ici une regle locale d'un repertoire plus concentre
+dans le livre. L'equilibrage traite le nombre d'occasions seulement.

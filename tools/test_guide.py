@@ -69,6 +69,36 @@ class Navigation(unittest.TestCase):
         self.assertEqual(hashlib.sha256(package.read_bytes()).hexdigest(),
                          "789c9352b1ed8f1c4e1bc4c9a54f5e0b433714abae0c74556bc9ee5336d2442a")
 
+    def test_three_forms_conditional_test_and_coverage(self):
+        entry = guide.by_id("R7-oqo")
+        self.assertIn(entry["report"], guide.by_id("R7")["supplements"])
+        self.assertIn("R7-oqo", {r["id"] for r in guide.search("trois formes")})
+        folder = entry["folder"]
+        self.assertEqual(folder, "research/2026-12-21-trois-formes")
+        self.assertFalse(entry["unresolved_programs"])
+        self.assertIn(folder + "/METHODS_EN.md", entry["documents"])
+        outcome = data(folder + "/observed/decision.json")
+        self.assertTrue(outcome["reproduced"] and outcome["admitted"])
+        self.assertFalse(outcome["shared_signal"])
+        self.assertEqual(outcome["rounded"], {"ZL":{"o":42.0,"qo":-2.7},
+                                             "IT":{"o":41.1,"qo":-6.5}})
+        self.assertEqual([outcome["tests"][ed]["sheet_pos"] for ed in ("ZL","IT")], [9,8])
+        self.assertEqual(data(folder + "/controls/gate.json")["total"], 20000)
+        support = (ROOT / folder / "coverage/support.csv").read_text("ascii").splitlines()[1:]
+        self.assertEqual(len(support), 37)
+        self.assertEqual([r.split(",")[0] for r in support if r.endswith(",1")], ["ZL"])
+        manifest = ROOT / folder / "MANIFEST.sha256"
+        self.assertEqual(hashlib.sha256(manifest.read_bytes()).hexdigest(),
+                         "599e7162acd4d70672b48b2724ad9c309acf00173d68b1c23d776baf3a840177")
+        for line in manifest.read_text("ascii").splitlines():
+            value, rel = line.split(maxsplit=1)
+            raw = (ROOT / folder / rel).read_bytes()
+            self.assertTrue(raw.isascii(), rel)
+            self.assertEqual(hashlib.sha256(raw).hexdigest(), value, rel)
+        package = ROOT / "sources/Voynich-trois-formes-ASCII-2026-12-21.zip"
+        self.assertEqual(hashlib.sha256(package.read_bytes()).hexdigest(),
+                         "548afbcc923ae73f0ffe29d29d3d4a2edfd2451f9e7be8bd88ee9127cb443d0b")
+
     def test_round8b_disjoint_sets_and_decision(self):
         row = guide.by_id("R8B")
         self.assertIn("R8B", {r["id"] for r in guide.search("round 8 bis")})
