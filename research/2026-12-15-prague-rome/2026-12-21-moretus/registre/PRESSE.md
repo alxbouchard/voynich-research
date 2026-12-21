@@ -46,6 +46,8 @@ Le [*Census* de Seymour de Ricci avec W. J. Wilson, tome II, 1937, p. 1846, succ
 
 Ce témoignage était connu. [René Zandbergen l’avait signalé](https://www.voynich.nu/misc/misc_09.html#J31). La [base Schoenberg de Penn, entrée 241175](https://sdbm.library.upenn.edu/entries/241175), l’[inscription au crayon sur le plat avant de Yale](https://collections.library.yale.edu/iiif/2/1006075/526,77,1698,834/1200,/0/default.jpg) et la [mention ajoutée sur la bande de l’inventaire romain APUG 3289](https://www.voynich.nu/extra/coll_rom_mss.html#vat109) renvoient toutes à ce catalogue. Leur convergence sur le numéro 1846 ne multiplie pas les témoins.
 
+[Contrôle sur le registre complet de Rome](paris/INDEX.md). Au f. 16r, la référence au *Census* est au crayon. La mention du n° 8 apparaît explicitement dans la liste de 1959 consultée en transcription. La ligne plus ancienne donne un intitulé générique.
+
 Le [tome I, préface, p. IX–XII](https://archive.org/details/dericci1) décrit les visites, les prêts et un questionnaire adressé à plus de quatre mille destinataires. [Nigel Ramsay](https://repository.upenn.edu/bitstreams/79e79964-8cbd-4d37-ad49-5cd53dde084d/download) restitue les contraintes de ce vaste inventaire, le recours à la documentation et la brièveté de certains examens. Je n’ai trouvé ni date de visite pour le n° 8, ni fiche de travail précisant ce que le rédacteur avait devant lui. **1937 est la date de publication d’une description au présent.** Elle met à l’épreuve l’argument grammatical de 1921. Elle ne fournit pas à elle seule une date plancher de détachement.
 
 ## Quelles pièces pourraient trancher ?

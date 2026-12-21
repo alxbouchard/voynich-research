@@ -67,7 +67,7 @@ Sur 31 des 41 anneaux, les raccords appris dans les paragraphes favorisent l’o
 
 [Les lignes que Baresch dit avoir jointes en 1639](research/2026-12-15-prague-rome/RAPPORT.md) · [Que voulait-on cacher ? Deux lectures du latin](research/2026-12-15-prague-rome/LECTURE_353V.md) · [Archive audit in English](research/2026-12-15-prague-rome/METHODS.md)
 
-[Sur la trace de deux envois, de Prague à Rome](research/2026-12-15-prague-rome/2026-12-21-moretus/README.md) · [Les livres de Marci à Żagań](research/2026-12-15-prague-rome/2026-12-21-moretus/ZAGAN.md) · [Une date à vérifier à Olomouc](research/2026-12-15-prague-rome/2026-12-21-moretus/OLOMOUC.md) · [Sources and checks](research/2026-12-15-prague-rome/2026-12-21-moretus/METHODS.md)
+[Sur la trace de deux envois, de Prague à Rome](research/2026-12-15-prague-rome/2026-12-21-moretus/README.md) · [Les livres de Marci à Żagań](research/2026-12-15-prague-rome/2026-12-21-moretus/ZAGAN.md) · [Une date à vérifier à Olomouc](research/2026-12-15-prague-rome/2026-12-21-moretus/OLOMOUC.md) · [Sources and checks](research/2026-12-15-prague-rome/2026-12-21-moretus/METHODS.md) · [Deux livres à Gdańsk, le testament de Marci et l’inventaire de Rome](research/2026-12-15-prague-rome/2026-12-21-moretus/registre/paris/README.md)
 
 [Le livre et l’homme qui, disait-on, pouvait seul le lire](research/2026-12-15-deux-couronnes/LIVRE_ET_INTERPRETE.md) · [Phrase de la lettre de Marci, à Yale](https://collections.library.yale.edu/iiif/2/1170955/893,1526,2100,236/1680,/0/default.jpg) · [Les trois questions avant de reprendre](research/2026-12-15-deux-couronnes/DECISIONS.md)
 

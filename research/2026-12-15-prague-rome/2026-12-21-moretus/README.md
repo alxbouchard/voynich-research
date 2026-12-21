@@ -68,6 +68,8 @@ En suivant le même correspondant sous le nom *Theodor Moret*, j’ai retrouvé 
 
 On peut ici relier l’annonce à une table qui en précise le sujet. Cela montre l’intérêt d’examiner aussi les dernières vues d’un document et les fonds d’autres savants. Cela n’identifie pas les courriers de juin 1664 et n’impose aucune forme matérielle aux lignes annoncées en 1639.
 
+**[Rectification après lecture de la réponse et de l’imprimé](registre/paris/COMETES.md).** Sur la vue 3, Gottignies demande la communication à Hevelius d’observations de la comète. La table visible à la vue 4 concerne avril. Le dessin que Hevelius dit avoir utilisé couvre **le 2 février au 11 mars**. La table ne suffit donc pas à identifier ce qui a circulé. [Dossier de Paris](registre/paris/README.md).
+
 ## 3. À quelle date le livre de Marci a-t-il pu partir ?
 
 La [notice de Yale, boîte A](https://ead-pdfs.library.yale.edu/13090.pdf#page=5) conserve les possibilités 1666 et 1665. La [table de l’édition de Prague](https://filosofia.flu.cas.cz/upload/__files/Obsah_Marci.pdf) donne le 19 août 1666 pour sa lettre 61, p. 580. Je n’ai pas lu son apparat critique. [Zandbergen](https://www.voynich.nu/letters.html) et la liste de Neal retiennent août 1665. Le [10 septembre 1665](https://web.archive.org/web/20211028114807id_/https://archimede.imss.fi.it/kircher/562/large/114r.jpg), Marci écrit notamment à propos d’argent et d’autres livres. Je n’y ai pas identifié de reçu pour celui-ci. Le désaccord a déjà fait l’objet de [discussions en 2009](https://www.as.up.krakow.pl/jvs/JVSvolIII2009.htm) sous le nom de *two-books problem*.
