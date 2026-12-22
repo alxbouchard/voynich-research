@@ -1,0 +1,31 @@
+{
+  "checks": {
+    "actual_double_marker_geometry": false,
+    "detection_at_least_80": false,
+    "every_false_rate_at_most_05": false,
+    "external_expert_validation": false,
+    "independent_lots_sufficient": false
+  },
+  "decision": "stop_external_calibration",
+  "exact_sensitivity": {
+    "A_A": "589/1876875",
+    "N_N": "1/1287000",
+    "S_A": "0",
+    "S_N": "0",
+    "copy2_N": "15249237/178928750",
+    "copy6_N": "636/715",
+    "informed_A": "589/1876875",
+    "regular_A": "0",
+    "regular_N": "0"
+  },
+  "strict": {
+    "blocks": 116,
+    "false_N": 4,
+    "found_A": 7,
+    "label_A": 58,
+    "localized": 108,
+    "sources": 14,
+    "ties": 3
+  },
+  "voynich_scored": false
+}

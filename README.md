@@ -1,5 +1,15 @@
 # Voynich : carnet de recherche et expériences
 
+## Round 15 · Deux recettes, un même but ? · 22 décembre 2026
+
+**Les titres masqués, la méthode retrouve 108 séparations sur 116. Elle reconnaît seulement 7 des 58 préparations qui offrent une autre solution au même problème.** Dans 14 recueils historiques, répéter les mots du début suffit à la tromper. Nous nous sommes arrêtés avant de l’appliquer au texte du Voynich.
+
+[Rapport français](research/2026-12-22-round-15/README.md) · [PDF illustré, 2 pages](research/2026-12-22-round-15/Voynich-Round-15-FR.pdf) · [Sources et contrôles](research/2026-12-22-round-15/SOURCES.md) · [Dossier de reproduction](sources/README.md#round-15)
+
+**Finding a boundary did not establish a shared purpose.** The external controls failed. The meaning of the Voynich stars remains open. [English summary](research/2026-12-22-round-15/SUMMARY_EN.md) · [Chart](research/2026-12-22-round-15/results_en.png) · [Methods](research/2026-12-22-round-15/METHODS_EN.md)
+
+Les travaux intermédiaires restent dans des propositions distinctes. Voir notamment [le round 14](https://github.com/alxbouchard/voynich-research/pull/44) et [l’étude des étoiles](https://github.com/alxbouchard/voynich-research/pull/45).
+
 ## Round 8 bis · 20 décembre 2026
 
 **We tested the revised cutoff on 800 fresh simulated books.** It detected 198 of 200 first-word edits at book level, with no false alarms in 600 matched controls. The 43 pairs of Voynich passages fell well outside the expected range for this specific procedure. A recurring formula and a separately chosen preceding word remain compatible. No word meaning has been verified.

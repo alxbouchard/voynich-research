@@ -2,6 +2,10 @@
 
 [Proposer un test avec des critères de décision](../.github/ISSUE_TEMPLATE/discriminating-test.md) · [Aider à retrouver une source](../sources/README.md) · [Consignes de contribution](../CONTRIBUTING.md)
 
+## 22 décembre 2026 · Mêmes buts et nouvelles préparations
+
+[Round 15](../research/2026-12-22-round-15/README.md) · [Épreuves de copie](../research/2026-12-22-round-15/results/lots.csv). Sur les textes lisibles, retrouver le départ d’une recette ne suffit pas à identifier son but. Le test manque 51 alternatives sur 58. Remplacer les deux premiers mots retenus par ceux du début précédent entraîne 8,52 % de lots positifs sur des sujets initialement différents. Avec six mots, le taux atteint 88,95 %. Arrêt avant le Voynich. Changer seulement le seuil ne permet pas d’atteindre les deux exigences. Pour reprendre la question, il faudrait une prédiction indépendante du vocabulaire commun, des passages nouveaux où les repères ont un rôle documenté et une validation indépendante des indications. La fonction des étoiles reste inconnue.
+
 ## 20 décembre 2026 · Décision après le Round 8 bis
 
 Le [nouveau lot](../research/2026-12-20-round-8b/README.md) permet une application exploratoire du test de retouche du premier mot. Les 43 paires sur 17 bifeuillets du groupe B s’écartent du procédé précis simulé. Les deux explications concurrentes proches de zéro restent possibles. Les deux lots et le score historique sont désormais connus. Arrêt de cette piste avec ce matériel. La distinction entre un mot choisi séparément et une formule répétée demanderait une prédiction différente avec des témoins qui permettent de les départager et des observations nouvelles.
