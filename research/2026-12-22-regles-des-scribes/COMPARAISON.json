@@ -1,0 +1,1586 @@
+{
+ "graines": [
+  3001,
+  3020
+ ],
+ "tailles": {
+  "procede A": {
+   "lignes": 1557,
+   "mots": 11194
+  },
+  "procede B": {
+   "lignes": 2477,
+   "mots": 23039
+  },
+  "timm": {
+   "lignes": 1200,
+   "mots": 10832
+  },
+  "pline": {
+   "lignes": 1019,
+   "mots": 8954
+  },
+  "ZL A": {
+   "lignes": 1524,
+   "mots": 11235
+  },
+  "ZL B": {
+   "lignes": 2326,
+   "mots": 22430
+  },
+  "IT A": {
+   "lignes": 1524,
+   "mots": 11038
+  },
+  "IT B": {
+   "lignes": 2325,
+   "mots": 22119
+  }
+ },
+ "decisions_par_main": {
+  "q ouvre le mot, o le suit": {
+   "1": "suivie",
+   "2": "suivie",
+   "3": "suivie",
+   "4": "pas assez de feuilles",
+   "5": "pas assez de feuilles",
+   "commune aux mains 1, 2 et 3": true
+  },
+  "n et m ferment le mot": {
+   "1": "suivie",
+   "2": "suivie",
+   "3": "suivie",
+   "4": "pas assez de feuilles",
+   "5": "pas assez de feuilles",
+   "commune aux mains 1, 2 et 3": true
+  },
+  "ordre fixe des signes dans le mot": {
+   "1": "suivie",
+   "2": "suivie",
+   "3": "suivie",
+   "4": "pas assez de feuilles",
+   "5": "pas assez de feuilles",
+   "commune aux mains 1, 2 et 3": true
+  },
+  "la fin d'un mot règle le début du suivant": {
+   "1": "suivie",
+   "2": "suivie",
+   "3": "suivie",
+   "4": "pas assez de feuilles",
+   "5": "pas assez de feuilles",
+   "commune aux mains 1, 2 et 3": true
+  },
+  "ce raccord s'affaiblit au retour à la ligne": {
+   "1": "suivie",
+   "2": "suivie",
+   "3": "suivie",
+   "4": "pas assez de feuilles",
+   "5": "pas assez de feuilles",
+   "commune aux mains 1, 2 et 3": true
+  },
+  "ce raccord s'affaiblit au passage d'un dessin": {
+   "1": "suivie",
+   "2": "suivie",
+   "3": "pas assez de feuilles",
+   "4": "pas assez de feuilles",
+   "5": "pas assez de feuilles",
+   "commune aux mains 1, 2 et 3": false
+  },
+  "q plus fréquent après y": {
+   "1": "suivie",
+   "2": "suivie",
+   "3": "suivie",
+   "4": "pas assez de feuilles",
+   "5": "pas assez de feuilles",
+   "commune aux mains 1, 2 et 3": true
+  },
+  "d, y et s ouvrent les lignes": {
+   "1": "suivie",
+   "2": "suivie",
+   "3": "suivie",
+   "4": "pas assez de feuilles",
+   "5": "pas assez de feuilles",
+   "commune aux mains 1, 2 et 3": true
+  },
+  "premier mot de la ligne plus long": {
+   "1": "suivie",
+   "2": "suivie",
+   "3": "suivie",
+   "4": "pas assez de feuilles",
+   "5": "pas assez de feuilles",
+   "commune aux mains 1, 2 et 3": true
+  },
+  "dernier mot de la ligne plus court": {
+   "1": "non montrée",
+   "2": "suivie",
+   "3": "suivie",
+   "4": "pas assez de feuilles",
+   "5": "pas assez de feuilles",
+   "commune aux mains 1, 2 et 3": false
+  },
+  "deux lignes de suite évitent le même premier signe": {
+   "1": "suivie",
+   "2": "suivie",
+   "3": "suivie",
+   "4": "pas assez de feuilles",
+   "5": "pas assez de feuilles",
+   "commune aux mains 1, 2 et 3": true
+  },
+  "m et g finissent les lignes": {
+   "1": "suivie",
+   "2": "suivie",
+   "3": "suivie",
+   "4": "pas assez de feuilles",
+   "5": "pas assez de feuilles",
+   "commune aux mains 1, 2 et 3": true
+  },
+  "m et g plus rares quand le paragraphe s'arrête": {
+   "1": "non montrée",
+   "2": "suivie",
+   "3": "suivie",
+   "4": "pas assez de feuilles",
+   "5": "pas assez de feuilles",
+   "commune aux mains 1, 2 et 3": false
+  },
+  "p, t, k et f ouvrent les paragraphes": {
+   "1": "suivie",
+   "2": "suivie",
+   "3": "suivie",
+   "4": "pas assez de feuilles",
+   "5": "pas assez de feuilles",
+   "commune aux mains 1, 2 et 3": true
+  },
+  "p et f dans la première ligne du paragraphe": {
+   "1": "suivie",
+   "2": "suivie",
+   "3": "suivie",
+   "4": "pas assez de feuilles",
+   "5": "pas assez de feuilles",
+   "commune aux mains 1, 2 et 3": true
+  },
+  "mots voisins presque identiques": {
+   "1": "suivie",
+   "2": "non montrée",
+   "3": "suivie",
+   "4": "pas assez de feuilles",
+   "5": "pas assez de feuilles",
+   "commune aux mains 1, 2 et 3": false
+  },
+  "mots voisins identiques": {
+   "1": "non montrée",
+   "2": "non montrée",
+   "3": "suivie",
+   "4": "pas assez de feuilles",
+   "5": "pas assez de feuilles",
+   "commune aux mains 1, 2 et 3": false
+  }
+ },
+ "comparaison": {
+  "q ouvre le mot, o le suit": {
+   "timm": {
+    "meme_sens": true,
+    "valeurs": {
+     "q_au_debut": {
+      "effet": 0.9674,
+      "ic95": [
+       0.9497,
+       0.984
+      ]
+     },
+     "o_apres_q": {
+      "effet": 1.0,
+      "ic95": [
+       1.0,
+       1.0
+      ]
+     }
+    }
+   },
+   "pline": {
+    "meme_sens": null,
+    "valeurs": {
+     "q_au_debut": null,
+     "o_apres_q": null
+    }
+   },
+   "procédé A": {
+    "meme_sens": 4,
+    "tirages": 20,
+    "meme_force": false,
+    "valeurs": {
+     "q_au_debut": {
+      "min": 0.8689,
+      "mediane": 0.8923,
+      "max": 0.9066,
+      "manuscrit_ZL": 0.992,
+      "manuscrit_IT": 0.992
+     },
+     "o_apres_q": {
+      "min": 0.9299,
+      "mediane": 0.9445,
+      "max": 0.9617,
+      "manuscrit_ZL": 0.9759,
+      "manuscrit_IT": 0.976
+     }
+    }
+   },
+   "procédé B": {
+    "meme_sens": 14,
+    "tirages": 20,
+    "meme_force": false,
+    "valeurs": {
+     "q_au_debut": {
+      "min": 0.8884,
+      "mediane": 0.911,
+      "max": 0.9243,
+      "manuscrit_ZL": 0.9948,
+      "manuscrit_IT": 0.9946
+     },
+     "o_apres_q": {
+      "min": 0.9991,
+      "mediane": 1.0,
+      "max": 1.0,
+      "manuscrit_ZL": 0.9793,
+      "manuscrit_IT": 0.9773
+     }
+    }
+   }
+  },
+  "n et m ferment le mot": {
+   "timm": {
+    "meme_sens": false,
+    "valeurs": {
+     "n_a_la_fin": {
+      "effet": 0.8107,
+      "ic95": [
+       0.7631,
+       0.8566
+      ]
+     },
+     "m_a_la_fin": {
+      "effet": 0.774,
+      "ic95": [
+       0.7279,
+       0.8251
+      ]
+     }
+    }
+   },
+   "pline": {
+    "meme_sens": null,
+    "valeurs": {
+     "n_a_la_fin": null,
+     "m_a_la_fin": null
+    }
+   },
+   "procédé A": {
+    "meme_sens": 20,
+    "tirages": 20,
+    "meme_force": false,
+    "valeurs": {
+     "n_a_la_fin": {
+      "min": 0.9754,
+      "mediane": 0.9837,
+      "max": 0.9872,
+      "manuscrit_ZL": 0.9903,
+      "manuscrit_IT": 0.9881
+     },
+     "m_a_la_fin": {
+      "min": 0.9505,
+      "mediane": 0.9737,
+      "max": 0.9859,
+      "manuscrit_ZL": 0.9703,
+      "manuscrit_IT": 0.9538
+     }
+    }
+   },
+   "procédé B": {
+    "meme_sens": 20,
+    "tirages": 20,
+    "meme_force": false,
+    "valeurs": {
+     "n_a_la_fin": {
+      "min": 0.983,
+      "mediane": 0.9863,
+      "max": 0.9902,
+      "manuscrit_ZL": 0.9891,
+      "manuscrit_IT": 0.9933
+     },
+     "m_a_la_fin": {
+      "min": 0.9711,
+      "mediane": 0.9813,
+      "max": 0.9877,
+      "manuscrit_ZL": 0.9646,
+      "manuscrit_IT": 0.963
+     }
+    }
+   }
+  },
+  "ordre fixe des signes dans le mot": {
+   "timm": {
+    "meme_sens": true,
+    "valeurs": {
+     "ordre_des_signes": {
+      "effet": 0.8397,
+      "ic95": [
+       0.8269,
+       0.8536
+      ]
+     }
+    }
+   },
+   "pline": {
+    "meme_sens": null,
+    "valeurs": {
+     "ordre_des_signes": {
+      "effet": 0.6267,
+      "ic95": [
+       0.6225,
+       0.631
+      ]
+     }
+    }
+   },
+   "procédé A": {
+    "meme_sens": 20,
+    "tirages": 20,
+    "meme_force": true,
+    "valeurs": {
+     "ordre_des_signes": {
+      "min": 0.8482,
+      "mediane": 0.8526,
+      "max": 0.8549,
+      "manuscrit_ZL": 0.8505,
+      "manuscrit_IT": 0.85
+     }
+    }
+   },
+   "procédé B": {
+    "meme_sens": 20,
+    "tirages": 20,
+    "meme_force": false,
+    "valeurs": {
+     "ordre_des_signes": {
+      "min": 0.8745,
+      "mediane": 0.878,
+      "max": 0.8826,
+      "manuscrit_ZL": 0.8919,
+      "manuscrit_IT": 0.8914
+     }
+    }
+   }
+  },
+  "la fin d'un mot règle le début du suivant": {
+   "timm": {
+    "meme_sens": true,
+    "valeurs": {
+     "raccord_dans_la_ligne": {
+      "effet": 0.5212,
+      "ic95": [
+       0.5089,
+       0.5332
+      ]
+     }
+    }
+   },
+   "pline": {
+    "meme_sens": true,
+    "valeurs": {
+     "raccord_dans_la_ligne": {
+      "effet": 0.5414,
+      "ic95": [
+       0.5197,
+       0.5634
+      ]
+     }
+    }
+   },
+   "procédé A": {
+    "meme_sens": 20,
+    "tirages": 20,
+    "meme_force": false,
+    "valeurs": {
+     "raccord_dans_la_ligne": {
+      "min": 0.5584,
+      "mediane": 0.5747,
+      "max": 0.5898,
+      "manuscrit_ZL": 0.6009,
+      "manuscrit_IT": 0.6029
+     }
+    }
+   },
+   "procédé B": {
+    "meme_sens": 20,
+    "tirages": 20,
+    "meme_force": false,
+    "valeurs": {
+     "raccord_dans_la_ligne": {
+      "min": 0.6006,
+      "mediane": 0.6099,
+      "max": 0.6184,
+      "manuscrit_ZL": 0.6419,
+      "manuscrit_IT": 0.6566
+     }
+    }
+   }
+  },
+  "ce raccord s'affaiblit au retour à la ligne": {
+   "timm": {
+    "meme_sens": false,
+    "valeurs": {
+     "raccord_au_retour": {
+      "effet": 0.4827,
+      "ic95": [
+       0.4529,
+       0.5119
+      ]
+     }
+    }
+   },
+   "pline": {
+    "meme_sens": false,
+    "valeurs": {
+     "raccord_au_retour": {
+      "effet": 0.5124,
+      "ic95": [
+       0.4715,
+       0.551
+      ]
+     }
+    }
+   },
+   "procédé A": {
+    "meme_sens": 20,
+    "tirages": 20,
+    "meme_force": true,
+    "valeurs": {
+     "raccord_au_retour": {
+      "min": 0.467,
+      "mediane": 0.4929,
+      "max": 0.5369,
+      "manuscrit_ZL": 0.51,
+      "manuscrit_IT": 0.4883
+     }
+    }
+   },
+   "procédé B": {
+    "meme_sens": 20,
+    "tirages": 20,
+    "meme_force": true,
+    "valeurs": {
+     "raccord_au_retour": {
+      "min": 0.4827,
+      "mediane": 0.5051,
+      "max": 0.5362,
+      "manuscrit_ZL": 0.5,
+      "manuscrit_IT": 0.4956
+     }
+    }
+   }
+  },
+  "ce raccord s'affaiblit au passage d'un dessin": {
+   "timm": {
+    "meme_sens": null,
+    "valeurs": {
+     "raccord_au_dessin": null
+    }
+   },
+   "pline": {
+    "meme_sens": null,
+    "valeurs": {
+     "raccord_au_dessin": null
+    }
+   },
+   "procédé A": {
+    "meme_sens": null,
+    "valeurs": null
+   },
+   "procédé B": {
+    "meme_sens": null,
+    "valeurs": null
+   }
+  },
+  "q plus fréquent après y": {
+   "timm": {
+    "meme_sens": false,
+    "valeurs": {
+     "q_apres_y": {
+      "effet": -0.0034,
+      "ic95": [
+       -0.0131,
+       0.0066
+      ]
+     }
+    }
+   },
+   "pline": {
+    "meme_sens": null,
+    "valeurs": {
+     "q_apres_y": null
+    }
+   },
+   "procédé A": {
+    "meme_sens": 20,
+    "tirages": 20,
+    "meme_force": false,
+    "valeurs": {
+     "q_apres_y": {
+      "min": 0.1155,
+      "mediane": 0.133,
+      "max": 0.1533,
+      "manuscrit_ZL": 0.0853,
+      "manuscrit_IT": 0.0833
+     }
+    }
+   },
+   "procédé B": {
+    "meme_sens": 20,
+    "tirages": 20,
+    "meme_force": false,
+    "valeurs": {
+     "q_apres_y": {
+      "min": 0.2072,
+      "mediane": 0.2181,
+      "max": 0.2275,
+      "manuscrit_ZL": 0.2473,
+      "manuscrit_IT": 0.2479
+     }
+    }
+   }
+  },
+  "d, y et s ouvrent les lignes": {
+   "timm": {
+    "meme_sens": false,
+    "valeurs": {
+     "debut_de_ligne_dys": {
+      "effet": -0.0246,
+      "ic95": [
+       -0.0551,
+       0.0093
+      ]
+     }
+    }
+   },
+   "pline": {
+    "meme_sens": null,
+    "valeurs": {
+     "debut_de_ligne_dys": null
+    }
+   },
+   "procédé A": {
+    "meme_sens": 20,
+    "tirages": 20,
+    "meme_force": false,
+    "valeurs": {
+     "debut_de_ligne_dys": {
+      "min": 0.2869,
+      "mediane": 0.3229,
+      "max": 0.3487,
+      "manuscrit_ZL": 0.2079,
+      "manuscrit_IT": 0.2014
+     }
+    }
+   },
+   "procédé B": {
+    "meme_sens": 20,
+    "tirages": 20,
+    "meme_force": true,
+    "valeurs": {
+     "debut_de_ligne_dys": {
+      "min": 0.4141,
+      "mediane": 0.4337,
+      "max": 0.4708,
+      "manuscrit_ZL": 0.4192,
+      "manuscrit_IT": 0.4164
+     }
+    }
+   }
+  },
+  "premier mot de la ligne plus long": {
+   "timm": {
+    "meme_sens": true,
+    "valeurs": {
+     "premier_mot_longueur": {
+      "effet": 0.3062,
+      "ic95": [
+       0.1988,
+       0.4066
+      ]
+     }
+    }
+   },
+   "pline": {
+    "meme_sens": true,
+    "valeurs": {
+     "premier_mot_longueur": {
+      "effet": 1.0682,
+      "ic95": [
+       0.8574,
+       1.2714
+      ]
+     }
+    }
+   },
+   "procédé A": {
+    "meme_sens": 20,
+    "tirages": 20,
+    "meme_force": false,
+    "valeurs": {
+     "premier_mot_longueur": {
+      "min": 0.239,
+      "mediane": 0.3587,
+      "max": 0.4217,
+      "manuscrit_ZL": 0.5339,
+      "manuscrit_IT": 0.4965
+     }
+    }
+   },
+   "procédé B": {
+    "meme_sens": 19,
+    "tirages": 20,
+    "meme_force": false,
+    "valeurs": {
+     "premier_mot_longueur": {
+      "min": -0.0197,
+      "mediane": 0.1447,
+      "max": 0.2326,
+      "manuscrit_ZL": 0.3835,
+      "manuscrit_IT": 0.3912
+     }
+    }
+   }
+  },
+  "dernier mot de la ligne plus court": {
+   "timm": {
+    "meme_sens": true,
+    "valeurs": {
+     "dernier_mot_longueur": {
+      "effet": -0.4984,
+      "ic95": [
+       -0.5858,
+       -0.4126
+      ]
+     }
+    }
+   },
+   "pline": {
+    "meme_sens": false,
+    "valeurs": {
+     "dernier_mot_longueur": {
+      "effet": 0.2034,
+      "ic95": [
+       -0.0383,
+       0.4814
+      ]
+     }
+    }
+   },
+   "procédé A": {
+    "meme_sens": 0,
+    "tirages": 20,
+    "meme_force": true,
+    "valeurs": {
+     "dernier_mot_longueur": {
+      "min": 0.1111,
+      "mediane": 0.1641,
+      "max": 0.2711,
+      "manuscrit_ZL": 0.1635,
+      "manuscrit_IT": -0.0114
+     }
+    }
+   },
+   "procédé B": {
+    "meme_sens": 0,
+    "tirages": 20,
+    "meme_force": false,
+    "valeurs": {
+     "dernier_mot_longueur": {
+      "min": 0.1506,
+      "mediane": 0.2112,
+      "max": 0.2968,
+      "manuscrit_ZL": -0.3149,
+      "manuscrit_IT": -0.4684
+     }
+    }
+   }
+  },
+  "deux lignes de suite évitent le même premier signe": {
+   "timm": {
+    "meme_sens": false,
+    "valeurs": {
+     "meme_debut_deux_lignes": {
+      "effet": 1.0301,
+      "ic95": [
+       0.9179,
+       1.1466
+      ]
+     }
+    }
+   },
+   "pline": {
+    "meme_sens": false,
+    "valeurs": {
+     "meme_debut_deux_lignes": {
+      "effet": 1.04,
+      "ic95": [
+       0.8304,
+       1.247
+      ]
+     }
+    }
+   },
+   "procédé A": {
+    "meme_sens": 7,
+    "tirages": 20,
+    "meme_force": false,
+    "valeurs": {
+     "meme_debut_deux_lignes": {
+      "min": 0.9449,
+      "mediane": 1.0316,
+      "max": 1.1077,
+      "manuscrit_ZL": 0.4012,
+      "manuscrit_IT": 0.3943
+     }
+    }
+   },
+   "procédé B": {
+    "meme_sens": 10,
+    "tirages": 20,
+    "meme_force": false,
+    "valeurs": {
+     "meme_debut_deux_lignes": {
+      "min": 0.9086,
+      "mediane": 1.006,
+      "max": 1.0987,
+      "manuscrit_ZL": 0.6677,
+      "manuscrit_IT": 0.6731
+     }
+    }
+   }
+  },
+  "m et g finissent les lignes": {
+   "timm": {
+    "meme_sens": true,
+    "valeurs": {
+     "fin_de_ligne_mg": {
+      "effet": 0.3094,
+      "ic95": [
+       0.2817,
+       0.3373
+      ]
+     }
+    }
+   },
+   "pline": {
+    "meme_sens": null,
+    "valeurs": {
+     "fin_de_ligne_mg": null
+    }
+   },
+   "procédé A": {
+    "meme_sens": 20,
+    "tirages": 20,
+    "meme_force": false,
+    "valeurs": {
+     "fin_de_ligne_mg": {
+      "min": 0.1768,
+      "mediane": 0.1938,
+      "max": 0.2142,
+      "manuscrit_ZL": 0.1278,
+      "manuscrit_IT": 0.1269
+     }
+    }
+   },
+   "procédé B": {
+    "meme_sens": 20,
+    "tirages": 20,
+    "meme_force": true,
+    "valeurs": {
+     "fin_de_ligne_mg": {
+      "min": 0.1984,
+      "mediane": 0.2244,
+      "max": 0.2411,
+      "manuscrit_ZL": 0.2201,
+      "manuscrit_IT": 0.2216
+     }
+    }
+   }
+  },
+  "m et g plus rares quand le paragraphe s'arrête": {
+   "timm": {
+    "meme_sens": null,
+    "valeurs": {
+     "suite_ou_cloture_mg": null
+    }
+   },
+   "pline": {
+    "meme_sens": null,
+    "valeurs": {
+     "suite_ou_cloture_mg": null
+    }
+   },
+   "procédé A": {
+    "meme_sens": 14,
+    "tirages": 20,
+    "meme_force": true,
+    "valeurs": {
+     "suite_ou_cloture_mg": {
+      "min": -0.0538,
+      "mediane": 0.0257,
+      "max": 0.0634,
+      "manuscrit_ZL": 0.0176,
+      "manuscrit_IT": 0.0048
+     }
+    }
+   },
+   "procédé B": {
+    "meme_sens": 14,
+    "tirages": 20,
+    "meme_force": false,
+    "valeurs": {
+     "suite_ou_cloture_mg": {
+      "min": -0.0439,
+      "mediane": 0.0146,
+      "max": 0.0323,
+      "manuscrit_ZL": 0.1457,
+      "manuscrit_IT": 0.1416
+     }
+    }
+   }
+  },
+  "p, t, k et f ouvrent les paragraphes": {
+   "timm": {
+    "meme_sens": null,
+    "valeurs": {
+     "debut_de_paragraphe_ptkf": null
+    }
+   },
+   "pline": {
+    "meme_sens": null,
+    "valeurs": {
+     "debut_de_paragraphe_ptkf": null
+    }
+   },
+   "procédé A": {
+    "meme_sens": 20,
+    "tirages": 20,
+    "meme_force": false,
+    "valeurs": {
+     "debut_de_paragraphe_ptkf": {
+      "min": 0.8308,
+      "mediane": 0.8614,
+      "max": 0.8839,
+      "manuscrit_ZL": 0.7614,
+      "manuscrit_IT": 0.7648
+     }
+    }
+   },
+   "procédé B": {
+    "meme_sens": 20,
+    "tirages": 20,
+    "meme_force": false,
+    "valeurs": {
+     "debut_de_paragraphe_ptkf": {
+      "min": 0.8334,
+      "mediane": 0.8499,
+      "max": 0.8697,
+      "manuscrit_ZL": 0.79,
+      "manuscrit_IT": 0.7924
+     }
+    }
+   }
+  },
+  "p et f dans la première ligne du paragraphe": {
+   "timm": {
+    "meme_sens": null,
+    "valeurs": {
+     "premiere_ligne_pf": null
+    }
+   },
+   "pline": {
+    "meme_sens": null,
+    "valeurs": {
+     "premiere_ligne_pf": null
+    }
+   },
+   "procédé A": {
+    "meme_sens": 20,
+    "tirages": 20,
+    "meme_force": false,
+    "valeurs": {
+     "premiere_ligne_pf": {
+      "min": 0.0215,
+      "mediane": 0.0353,
+      "max": 0.0449,
+      "manuscrit_ZL": 0.1813,
+      "manuscrit_IT": 0.1806
+     }
+    }
+   },
+   "procédé B": {
+    "meme_sens": 20,
+    "tirages": 20,
+    "meme_force": false,
+    "valeurs": {
+     "premiere_ligne_pf": {
+      "min": 0.0091,
+      "mediane": 0.0206,
+      "max": 0.0289,
+      "manuscrit_ZL": 0.1701,
+      "manuscrit_IT": 0.1704
+     }
+    }
+   }
+  },
+  "mots voisins presque identiques": {
+   "timm": {
+    "meme_sens": true,
+    "valeurs": {
+     "voisins_proches": {
+      "effet": 1.4829,
+      "ic95": [
+       1.3922,
+       1.5741
+      ]
+     }
+    }
+   },
+   "pline": {
+    "meme_sens": false,
+    "valeurs": {
+     "voisins_proches": {
+      "effet": 0.794,
+      "ic95": [
+       0.5056,
+       1.1301
+      ]
+     }
+    }
+   },
+   "procédé A": {
+    "meme_sens": 20,
+    "tirages": 20,
+    "meme_force": true,
+    "valeurs": {
+     "voisins_proches": {
+      "min": 1.1949,
+      "mediane": 1.3671,
+      "max": 1.5697,
+      "manuscrit_ZL": 1.3523,
+      "manuscrit_IT": 1.4827
+     }
+    }
+   },
+   "procédé B": {
+    "meme_sens": 20,
+    "tirages": 20,
+    "meme_force": false,
+    "valeurs": {
+     "voisins_proches": {
+      "min": 1.3695,
+      "mediane": 1.4736,
+      "max": 1.618,
+      "manuscrit_ZL": 1.2758,
+      "manuscrit_IT": 1.2557
+     }
+    }
+   }
+  },
+  "mots voisins identiques": {
+   "timm": {
+    "meme_sens": false,
+    "valeurs": {
+     "voisins_identiques": {
+      "effet": 0.8005,
+      "ic95": [
+       0.6542,
+       0.945
+      ]
+     }
+    }
+   },
+   "pline": {
+    "meme_sens": false,
+    "valeurs": {
+     "voisins_identiques": {
+      "effet": 0.0,
+      "ic95": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "procédé A": {
+    "meme_sens": 12,
+    "tirages": 20,
+    "meme_force": false,
+    "valeurs": {
+     "voisins_identiques": {
+      "min": 0.699,
+      "mediane": 1.0425,
+      "max": 1.2303,
+      "manuscrit_ZL": 1.3208,
+      "manuscrit_IT": 1.348
+     }
+    }
+   },
+   "procédé B": {
+    "meme_sens": 13,
+    "tirages": 20,
+    "meme_force": false,
+    "valeurs": {
+     "voisins_identiques": {
+      "min": 0.7376,
+      "mediane": 1.032,
+      "max": 1.2734,
+      "manuscrit_ZL": 1.3772,
+      "manuscrit_IT": 1.3186
+     }
+    }
+   }
+  }
+ },
+ "manuscrit_par_moities": {
+  "ZL A": {
+   "q_au_debut": {
+    "effet": 0.992,
+    "ic95": [
+     0.9881,
+     0.9959
+    ]
+   },
+   "o_apres_q": {
+    "effet": 0.9759,
+    "ic95": [
+     0.9633,
+     0.9879
+    ]
+   },
+   "n_a_la_fin": {
+    "effet": 0.9903,
+    "ic95": [
+     0.9849,
+     0.9954
+    ]
+   },
+   "m_a_la_fin": {
+    "effet": 0.9703,
+    "ic95": [
+     0.952,
+     0.9839
+    ]
+   },
+   "ordre_des_signes": {
+    "effet": 0.8505,
+    "ic95": [
+     0.8441,
+     0.8592
+    ]
+   },
+   "raccord_dans_la_ligne": {
+    "effet": 0.6009,
+    "ic95": [
+     0.5872,
+     0.6146
+    ]
+   },
+   "raccord_au_retour": {
+    "effet": 0.51,
+    "ic95": [
+     0.4699,
+     0.5489
+    ]
+   },
+   "raccord_au_dessin": {
+    "effet": 0.5364,
+    "ic95": [
+     0.4741,
+     0.5944
+    ]
+   },
+   "q_apres_y": {
+    "effet": 0.0853,
+    "ic95": [
+     0.0605,
+     0.1072
+    ]
+   },
+   "debut_de_ligne_dys": {
+    "effet": 0.2079,
+    "ic95": [
+     0.149,
+     0.2591
+    ]
+   },
+   "premier_mot_longueur": {
+    "effet": 0.5339,
+    "ic95": [
+     0.4244,
+     0.6689
+    ]
+   },
+   "dernier_mot_longueur": {
+    "effet": 0.1635,
+    "ic95": [
+     0.0583,
+     0.2937
+    ]
+   },
+   "meme_debut_deux_lignes": {
+    "effet": 0.4012,
+    "ic95": [
+     0.2911,
+     0.5156
+    ]
+   },
+   "fin_de_ligne_mg": {
+    "effet": 0.1278,
+    "ic95": [
+     0.0952,
+     0.1585
+    ]
+   },
+   "suite_ou_cloture_mg": {
+    "effet": 0.0176,
+    "ic95": [
+     -0.0685,
+     0.0938
+    ]
+   },
+   "debut_de_paragraphe_ptkf": {
+    "effet": 0.7614,
+    "ic95": [
+     0.6985,
+     0.8287
+    ]
+   },
+   "premiere_ligne_pf": {
+    "effet": 0.1813,
+    "ic95": [
+     0.154,
+     0.2132
+    ]
+   },
+   "voisins_proches": {
+    "effet": 1.3523,
+    "ic95": [
+     1.2426,
+     1.4798
+    ]
+   },
+   "voisins_identiques": {
+    "effet": 1.3208,
+    "ic95": [
+     0.9554,
+     1.7238
+    ]
+   }
+  },
+  "ZL B": {
+   "q_au_debut": {
+    "effet": 0.9948,
+    "ic95": [
+     0.992,
+     0.997
+    ]
+   },
+   "o_apres_q": {
+    "effet": 0.9793,
+    "ic95": [
+     0.9741,
+     0.9843
+    ]
+   },
+   "n_a_la_fin": {
+    "effet": 0.9891,
+    "ic95": [
+     0.9852,
+     0.993
+    ]
+   },
+   "m_a_la_fin": {
+    "effet": 0.9646,
+    "ic95": [
+     0.954,
+     0.9768
+    ]
+   },
+   "ordre_des_signes": {
+    "effet": 0.8919,
+    "ic95": [
+     0.8819,
+     0.9014
+    ]
+   },
+   "raccord_dans_la_ligne": {
+    "effet": 0.6419,
+    "ic95": [
+     0.6318,
+     0.6518
+    ]
+   },
+   "raccord_au_retour": {
+    "effet": 0.5,
+    "ic95": [
+     0.4839,
+     0.5158
+    ]
+   },
+   "raccord_au_dessin": {
+    "effet": 0.4898,
+    "ic95": [
+     0.3976,
+     0.5781
+    ]
+   },
+   "q_apres_y": {
+    "effet": 0.2473,
+    "ic95": [
+     0.2038,
+     0.286
+    ]
+   },
+   "debut_de_ligne_dys": {
+    "effet": 0.4192,
+    "ic95": [
+     0.3525,
+     0.4754
+    ]
+   },
+   "premier_mot_longueur": {
+    "effet": 0.3835,
+    "ic95": [
+     0.2837,
+     0.5105
+    ]
+   },
+   "dernier_mot_longueur": {
+    "effet": -0.3149,
+    "ic95": [
+     -0.4259,
+     -0.1952
+    ]
+   },
+   "meme_debut_deux_lignes": {
+    "effet": 0.6677,
+    "ic95": [
+     0.5547,
+     0.7731
+    ]
+   },
+   "fin_de_ligne_mg": {
+    "effet": 0.2201,
+    "ic95": [
+     0.1689,
+     0.2695
+    ]
+   },
+   "suite_ou_cloture_mg": {
+    "effet": 0.1457,
+    "ic95": [
+     0.1002,
+     0.1936
+    ]
+   },
+   "debut_de_paragraphe_ptkf": {
+    "effet": 0.79,
+    "ic95": [
+     0.7259,
+     0.8398
+    ]
+   },
+   "premiere_ligne_pf": {
+    "effet": 0.1701,
+    "ic95": [
+     0.1448,
+     0.2056
+    ]
+   },
+   "voisins_proches": {
+    "effet": 1.2758,
+    "ic95": [
+     1.125,
+     1.4385
+    ]
+   },
+   "voisins_identiques": {
+    "effet": 1.3772,
+    "ic95": [
+     1.1567,
+     1.6389
+    ]
+   }
+  },
+  "IT A": {
+   "q_au_debut": {
+    "effet": 0.992,
+    "ic95": [
+     0.9876,
+     0.9963
+    ]
+   },
+   "o_apres_q": {
+    "effet": 0.976,
+    "ic95": [
+     0.9605,
+     0.9907
+    ]
+   },
+   "n_a_la_fin": {
+    "effet": 0.9881,
+    "ic95": [
+     0.9814,
+     0.9939
+    ]
+   },
+   "m_a_la_fin": {
+    "effet": 0.9538,
+    "ic95": [
+     0.9284,
+     0.977
+    ]
+   },
+   "ordre_des_signes": {
+    "effet": 0.85,
+    "ic95": [
+     0.8433,
+     0.8585
+    ]
+   },
+   "raccord_dans_la_ligne": {
+    "effet": 0.6029,
+    "ic95": [
+     0.5874,
+     0.6178
+    ]
+   },
+   "raccord_au_retour": {
+    "effet": 0.4883,
+    "ic95": [
+     0.4477,
+     0.5275
+    ]
+   },
+   "raccord_au_dessin": {
+    "effet": 0.5445,
+    "ic95": [
+     0.4863,
+     0.5971
+    ]
+   },
+   "q_apres_y": {
+    "effet": 0.0833,
+    "ic95": [
+     0.0578,
+     0.1056
+    ]
+   },
+   "debut_de_ligne_dys": {
+    "effet": 0.2014,
+    "ic95": [
+     0.1452,
+     0.2506
+    ]
+   },
+   "premier_mot_longueur": {
+    "effet": 0.4965,
+    "ic95": [
+     0.3821,
+     0.6388
+    ]
+   },
+   "dernier_mot_longueur": {
+    "effet": -0.0114,
+    "ic95": [
+     -0.1469,
+     0.1369
+    ]
+   },
+   "meme_debut_deux_lignes": {
+    "effet": 0.3943,
+    "ic95": [
+     0.286,
+     0.5096
+    ]
+   },
+   "fin_de_ligne_mg": {
+    "effet": 0.1269,
+    "ic95": [
+     0.0941,
+     0.1576
+    ]
+   },
+   "suite_ou_cloture_mg": {
+    "effet": 0.0048,
+    "ic95": [
+     -0.0743,
+     0.0721
+    ]
+   },
+   "debut_de_paragraphe_ptkf": {
+    "effet": 0.7648,
+    "ic95": [
+     0.7041,
+     0.8289
+    ]
+   },
+   "premiere_ligne_pf": {
+    "effet": 0.1806,
+    "ic95": [
+     0.1527,
+     0.2132
+    ]
+   },
+   "voisins_proches": {
+    "effet": 1.4827,
+    "ic95": [
+     1.3389,
+     1.6282
+    ]
+   },
+   "voisins_identiques": {
+    "effet": 1.348,
+    "ic95": [
+     1.0227,
+     1.727
+    ]
+   }
+  },
+  "IT B": {
+   "q_au_debut": {
+    "effet": 0.9946,
+    "ic95": [
+     0.9908,
+     0.9977
+    ]
+   },
+   "o_apres_q": {
+    "effet": 0.9773,
+    "ic95": [
+     0.9724,
+     0.982
+    ]
+   },
+   "n_a_la_fin": {
+    "effet": 0.9933,
+    "ic95": [
+     0.9898,
+     0.9959
+    ]
+   },
+   "m_a_la_fin": {
+    "effet": 0.963,
+    "ic95": [
+     0.9524,
+     0.9751
+    ]
+   },
+   "ordre_des_signes": {
+    "effet": 0.8914,
+    "ic95": [
+     0.8802,
+     0.9014
+    ]
+   },
+   "raccord_dans_la_ligne": {
+    "effet": 0.6566,
+    "ic95": [
+     0.6441,
+     0.6674
+    ]
+   },
+   "raccord_au_retour": {
+    "effet": 0.4956,
+    "ic95": [
+     0.4823,
+     0.5087
+    ]
+   },
+   "raccord_au_dessin": {
+    "effet": 0.5,
+    "ic95": [
+     0.3846,
+     0.6
+    ]
+   },
+   "q_apres_y": {
+    "effet": 0.2479,
+    "ic95": [
+     0.2039,
+     0.2862
+    ]
+   },
+   "debut_de_ligne_dys": {
+    "effet": 0.4164,
+    "ic95": [
+     0.3482,
+     0.4733
+    ]
+   },
+   "premier_mot_longueur": {
+    "effet": 0.3912,
+    "ic95": [
+     0.3064,
+     0.4863
+    ]
+   },
+   "dernier_mot_longueur": {
+    "effet": -0.4684,
+    "ic95": [
+     -0.602,
+     -0.33
+    ]
+   },
+   "meme_debut_deux_lignes": {
+    "effet": 0.6731,
+    "ic95": [
+     0.5699,
+     0.7778
+    ]
+   },
+   "fin_de_ligne_mg": {
+    "effet": 0.2216,
+    "ic95": [
+     0.1701,
+     0.2709
+    ]
+   },
+   "suite_ou_cloture_mg": {
+    "effet": 0.1416,
+    "ic95": [
+     0.0944,
+     0.1893
+    ]
+   },
+   "debut_de_paragraphe_ptkf": {
+    "effet": 0.7924,
+    "ic95": [
+     0.7281,
+     0.8398
+    ]
+   },
+   "premiere_ligne_pf": {
+    "effet": 0.1704,
+    "ic95": [
+     0.1446,
+     0.2071
+    ]
+   },
+   "voisins_proches": {
+    "effet": 1.2557,
+    "ic95": [
+     1.1011,
+     1.433
+    ]
+   },
+   "voisins_identiques": {
+    "effet": 1.3186,
+    "ic95": [
+     1.1246,
+     1.5433
+    ]
+   }
+  }
+ }
+}
