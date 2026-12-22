@@ -2,18 +2,20 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
-## 22 décembre 2026 UTC · Études 68, 78, 79 et 83 · Errata sur le texte de Timm et Schinner
+## 22 décembre 2026 UTC · Études 68, 75, 76, 78, 79 et 83 · Errata sur le texte de Timm et Schinner
 
-Le fichier de ce texte, écrit par un générateur sans message, commence par 35 lignes de commentaires et annonce des pages de 29 lignes. Ces études lisaient les commentaires comme du texte et comptaient 30 lignes par page. Chaque rapport reçoit un erratum daté, après le passage concerné (pour l’étude 78, après le premier des trois tableaux). Rien d’autre n’y change : ni le texte d’origine, ni les tableaux, ni les scripts, ni les sorties. Passages concernés, à la révision [`718162a`](https://github.com/alxbouchard/voynich-research/tree/718162ac949b85c81b750e18c725ccce730adf2b) :
+Le fichier de ce texte, écrit par un générateur sans message, commence par 35 lignes de commentaires et annonce des pages de 29 lignes. Ces études lisaient les commentaires comme du texte. Elles comptaient aussi 30 lignes par page, sauf la 75, qui coupe ce texte en blocs de dix lignes. Cinq rapports reçoivent un erratum daté, et celui de l’étude 75 une réserve. Rien d’autre n’y change : ni le texte d’origine, ni les tableaux, ni les scripts, ni les sorties. Passages concernés, à la révision [`718162a`](https://github.com/alxbouchard/voynich-research/tree/718162ac949b85c81b750e18c725ccce730adf2b) :
 
 - Étude 68, `research/2026-12-08-message-ou-generateur/RAPPORT.md`, lignes 77 et 81. Le générateur répète un mot deux fois de suite un peu moins souvent que le hasard (0,95 % contre 1,17 %), et non aussi souvent.
+- Étude 75, `research/2026-12-15-transposition/RAPPORT.md`, lignes 5, 46, 52 et 57. Réserve : le solveur n’a pas été relancé sans ces commentaires, car les textes latins et italiens dont il se sert ne sont pas dans le dépôt. On ne sait donc pas si le gain du générateur, mesuré face au même texte aux signes redistribués, égale toujours celui du Voynich. Les lignes sur cette étude dans `DECOUVERTES.md` et `docs/PISTES.md` reçoivent la même réserve.
+- Étude 76, `research/2026-12-16-repertoire/RAPPORT.md`, lignes 26, 43 et 60. Les répétitions immédiates de ce texte passent de 0,89 à 0,79 fois le hasard. Le Voynich va de 1,04 à 1,16, donc deux passages tiennent moins bien : la phrase « il se comporte comme le texte du générateur sans message » et la ligne « compatible avec toutes les mesures » du récapitulatif. Le rapport signalait déjà les commentaires, mais pas les mauvaises pages.
 - Étude 78, `research/2026-12-18-listes-et-nombres/RAPPORT.md`, lignes 5, 18, 22, 33 et 46. Dans le texte du générateur, le nombre de mots identiques à celui du dessous vaut 1,28 fois celui attendu par hasard, et non 1,61 fois. L’excès des pages B (1,68 et 1,70) n’est donc plus « égal à celui du générateur ». La ligne de cette étude dans `DECOUVERTES.md` reçoit la même précision.
 - Étude 79, `research/2026-12-19-fabrication/RAPPORT.md`, ligne 51. Ce texte passe toujours 6 mesures sur 11, mais pas les mêmes.
 - Étude 83, `research/2027-01-02-signes-interchangeables/RAPPORT.md`, ligne 27. Dans ce texte, la dépendance entre mots voisins vaut 0,079 avant la fusion des signes et 0,059 après, et non 0,143 et 0,107. Elle baisse encore.
 
-Aucun verdict ne change. Les règles de décision des études 68, 78 et 79 ne font pas intervenir ce texte, et celle de l’étude 83 donne le même résultat. Les [valeurs avant et après correction](../research/2026-12-21-espaces-douteux/TIMM.json) viennent des fonctions d’origine. Avec l’ancienne façon de lire le fichier, elles redonnent les valeurs publiées que ces errata corrigent. Les fichiers `RAPPORT.md`, `METHODS.md`, `timm.py` et `TIMM.json` de l’étude 162 sont complétés en conséquence.
+Aucun verdict ne change. Les règles de décision des études 68, 76, 78 et 79 ne font pas intervenir ce texte, et celle de l’étude 83 donne le même résultat. Dans l’étude 75, ce texte sert à expliquer le gain, pas à rendre le verdict. Les [valeurs avant et après correction](../research/2026-12-21-espaces-douteux/TIMM.json) viennent des fonctions d’origine. Avec l’ancienne façon de lire le fichier, elles redonnent les valeurs publiées que ces errata corrigent. Les fichiers `RAPPORT.md`, `METHODS.md`, `timm.py` et `TIMM.json` de l’étude 162 sont complétés en conséquence.
 
-Les études 75, 76 et 77 lisent aussi ces commentaires comme du texte et n’ont pas reçu d’erratum. Le rapport de la 76 les signale déjà, mais pas les mauvaises pages. Avec les vraies, les répétitions immédiates de ce texte passent de 0,89 à 0,79 fois le hasard. Le Voynich va de 1,04 à 1,16, donc la phrase de ce rapport « il se comporte comme le texte du générateur sans message » (ligne 43) tient moins bien. Les chiffres de la 77 bougent à peine. L’étude 75 et le solveur de la 68 coupent ce texte par blocs de dix lignes, sans pages. Ils n’ont pas été relancés, donc leurs résultats pour ce texte ne sont pas revérifiés. Le bilan général ne change pas.
+L’étude 77 fait les deux mêmes erreurs, mais ses chiffres pour ce texte bougent à peine. Elle n’a donc pas reçu d’erratum. Le solveur de la 68 lit ce texte comme la 75 et n’a pas été relancé non plus : ses résultats pour ce texte ne sont pas revérifiés. Le bilan général ne change pas.
 
 ## 22 décembre 2026 UTC · Étude 162 · Correction de la conclusion
 
@@ -26,7 +28,7 @@ Passages remplacés, à la révision [`5f4022a`](https://github.com/alxbouchard/
 - `METHODS.md`, lignes 28 à 30 : la formule écrite n’était pas celle du programme, qui était juste.
 - Les autres passages sont listés dans le rapport et la méthode.
 
-D’autres études lisent le texte de Timm et Schinner avec ses commentaires. Cette correction n’a pas modifié leurs rapports. Les études 68, 78, 79 et 83 ont ensuite reçu un erratum (entrée ci-dessus).
+D’autres études lisent le texte de Timm et Schinner avec ses commentaires. Cette correction n’a pas modifié leurs rapports. Les études 68, 76, 78, 79 et 83 ont ensuite reçu un erratum, et l’étude 75 une réserve (entrée ci-dessus).
 
 - L’étude 83 (`research/2027-01-02-signes-interchangeables/fusion.py`, lignes 84 et 85, et `RAPPORT.md`, ligne 27). Avec les vraies pages, ses chiffres pour ce texte changent, mais pas sa conclusion.
 - Les études 68, 75, 76, 77, 78 et 79. Le rapport de l’étude 76 le signalait déjà pour son propre calcul. Les mesures des études 68, 76, 77, 78 et 79 ont été refaites avec les vraies pages. Elles changent pour ce texte, mais pas les verdicts sur le manuscrit. Les solveurs des études 68 et 75 n’ont pas été relancés.

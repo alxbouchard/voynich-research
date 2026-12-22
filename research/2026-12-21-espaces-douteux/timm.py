@@ -7,9 +7,9 @@ celle-ci lisent ces commentaires comme du texte et coupent toutes les 30 lignes,
 2. F avec des pages de 29 lignes décalées de 0 à 28 lignes. Si les vraies limites sont les bonnes, F doit y être au plus bas, ou presque.
 3. La mesure de l'étude 83, avant et après la fusion des signes, avec les deux lectures, sur vingt graines.
 4. Les études 68, 76, 77, 78 et 79 lisent aussi ces commentaires. Leurs propres fonctions, avec les deux lectures. L'ancienne doit redonner
-   les valeurs publiées. Le solveur de l'étude 68 n'est pas relancé. L'indice de sens des études 77 et 79 dépend de l'ordre d'un ensemble
-   Python : il n'est pas repris, sauf pour savoir s'il tombe dans l'intervalle de l'étude 79.
-5. Pour les errata des études 78, 79 et 83, les lignes complètes de ce texte, avec les deux lectures. L'étude 79 utilise 30 mélanges et la
+   les valeurs publiées. Les solveurs des études 68 et 75 ne sont pas relancés. L'indice de sens des études 77 et 79 dépend de l'ordre d'un
+   ensemble Python : il n'est pas repris, sauf pour savoir s'il tombe dans l'intervalle de l'étude 79.
+5. Pour les errata des études 76, 78, 79 et 83, les lignes complètes de ce texte, avec les deux lectures. L'étude 79 utilise 30 mélanges et la
    graine 1. On refait ses mesures avec 500 mélanges, et son alignement vertical, arrondi comme chez elle, avec 200 graines de 30 mélanges.
    Pour l'étude 83, on refait d'abord ses tirages au hasard sur le Voynich, sans ses calculs, afin de retrouver celui qu'elle a publié.
 usage : python3 -B timm.py TIMM.json    (un processus par cœur)"""
@@ -32,9 +32,13 @@ def debut(pages, n=9000):
     return out
 
 
+def repetitions(pages):
+    return repetition.rapports(repetition.tronquer([[w for l in p for w in l] for p in pages]))
+
+
 def autre_etude(n, pages):
     if n == "68": x = mesures.mesurer(debut(pages), True); return {k: x[k] for k in ("repetition_immediate", "repetition_attendue", "ressemblance_voisins", "debut_de_ligne_bits")}
-    if n == "76": return dict(repetition_immediate_rapport=repetition.rapports(repetition.tronquer([[w for l in p for w in l] for p in pages]))["d1"]["rapport"])
+    if n == "76": return dict(repetition_immediate_rapport=repetitions(pages)["d1"]["rapport"])
     if n == "77": return dict(un_seul_morceau_change_rapport=roues.analyser(pages)["rapport"])
     if n == "78": return {k: v["rapport"] for k, v in listes.mesurer(pages).items() if isinstance(v, dict)}
     x = D.B.mesurer(pages); I = json.load(open(os.path.join(D.FAB, "INTERVALLES.json")))["B"]; dedans = [k for k in I if I[k][0] <= x[k] <= I[k][1]]
@@ -54,6 +58,7 @@ def tirage_83():
 
 
 def ligne_complete(n, pages):
+    if n == "76": return repetitions(pages)
     if n == "78": return listes.mesurer(pages)
     if n == "83": return fusion.etudier(pages, False, tirage_83())
     p = [[[w for w in l if w] for l in q] for q in pages]
@@ -78,7 +83,7 @@ def tache(a):
 
 
 def main():
-    T = [("lignes_completes", (n, l), None) for n in ("79", "78", "83") for l in LECTURES] + [("predicteurs", l, None) for l in LECTURES] + [("decalages", str(d), d) for d in range(29)] + [("etude_83", l, range(g, g + 5)) for l in LECTURES for g in range(0, 20, 5)] + [("autres_etudes", n, None) for n in ("68", "76", "77", "78", "79")]
+    T = [("lignes_completes", (n, l), None) for n in ("79", "78", "83", "76") for l in LECTURES] + [("predicteurs", l, None) for l in LECTURES] + [("decalages", str(d), d) for d in range(29)] + [("etude_83", l, range(g, g + 5)) for l in LECTURES for g in range(0, 20, 5)] + [("autres_etudes", n, None) for n in ("68", "76", "77", "78", "79")]
     res = dict(predicteurs={}, decalages={}, etude_83={l: [] for l in LECTURES}, autres_etudes={}, lignes_completes={})
     with multiprocessing.Pool() as pool:
         for quoi, cle, x in pool.imap(tache, T, chunksize=1):
