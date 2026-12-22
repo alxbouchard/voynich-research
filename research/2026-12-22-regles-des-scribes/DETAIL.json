@@ -1667,6 +1667,60 @@
    ],
    "feuilles": 8
   },
+  "ZL 1 apres_dessin": {
+   "cas": 263.651,
+   "sur": 426,
+   "effet": 0.6189,
+   "ic95": [
+    0.5843,
+    0.6559
+   ],
+   "feuilles": 27
+  },
+  "ZL 2 apres_dessin": {
+   "cas": 94.304,
+   "sur": 141,
+   "effet": 0.6688,
+   "ic95": [
+    0.5974,
+    0.721
+   ],
+   "feuilles": 9
+  },
+  "ZL 3 apres_dessin": {
+   "cas": 11.409,
+   "sur": 18,
+   "effet": 0.6338,
+   "ic95": null,
+   "feuilles": 2
+  },
+  "ZL 1 apres_dessin même longueur": {
+   "cas": 153.208,
+   "sur": 240,
+   "effet": 0.6384,
+   "ic95": [
+    0.5758,
+    0.6964
+   ],
+   "feuilles": 27
+  },
+  "ZL 2 apres_dessin même longueur": {
+   "cas": 54.75,
+   "sur": 85,
+   "effet": 0.6441,
+   "ic95": [
+    0.5804,
+    0.6981
+   ],
+   "feuilles": 8
+  },
+  "ZL 3 apres_dessin même longueur": {
+   "cas": 5.417,
+   "sur": 9,
+   "effet": 0.6019,
+   "ic95": null,
+   "feuilles": 2
+  },
   "IT 1 debut_ligne": {
    "cas": 792.526,
    "sur": 1162,
@@ -1847,6 +1901,60 @@
    ],
    "feuilles": 8
   },
+  "IT 1 apres_dessin": {
+   "cas": 267.607,
+   "sur": 446,
+   "effet": 0.6,
+   "ic95": [
+    0.5629,
+    0.6369
+   ],
+   "feuilles": 27
+  },
+  "IT 2 apres_dessin": {
+   "cas": 87.657,
+   "sur": 132,
+   "effet": 0.6641,
+   "ic95": [
+    0.5926,
+    0.7277
+   ],
+   "feuilles": 8
+  },
+  "IT 3 apres_dessin": {
+   "cas": 11.373,
+   "sur": 18,
+   "effet": 0.6318,
+   "ic95": null,
+   "feuilles": 2
+  },
+  "IT 1 apres_dessin même longueur": {
+   "cas": 151.175,
+   "sur": 249,
+   "effet": 0.6071,
+   "ic95": [
+    0.5502,
+    0.6596
+   ],
+   "feuilles": 25
+  },
+  "IT 2 apres_dessin même longueur": {
+   "cas": 53.708,
+   "sur": 84,
+   "effet": 0.6394,
+   "ic95": [
+    0.5699,
+    0.7019
+   ],
+   "feuilles": 8
+  },
+  "IT 3 apres_dessin même longueur": {
+   "cas": 6.417,
+   "sur": 13,
+   "effet": 0.4936,
+   "ic95": null,
+   "feuilles": 2
+  },
   "ZL mélangé 1 debut_ligne": {
    "cas": 573.838,
    "sur": 1162,
@@ -2026,6 +2134,400 @@
     0.5162
    ],
    "feuilles": 8
+  },
+  "ZL mélangé 1 apres_dessin": {
+   "cas": 205.803,
+   "sur": 426,
+   "effet": 0.4831,
+   "ic95": [
+    0.4494,
+    0.5171
+   ],
+   "feuilles": 27
+  },
+  "ZL mélangé 2 apres_dessin": {
+   "cas": 78.396,
+   "sur": 141,
+   "effet": 0.556,
+   "ic95": [
+    0.5108,
+    0.6129
+   ],
+   "feuilles": 9
+  },
+  "ZL mélangé 3 apres_dessin": {
+   "cas": 9.657,
+   "sur": 18,
+   "effet": 0.5365,
+   "ic95": null,
+   "feuilles": 2
+  },
+  "ZL mélangé 1 apres_dessin même longueur": {
+   "cas": 121.35,
+   "sur": 248,
+   "effet": 0.4893,
+   "ic95": [
+    0.4252,
+    0.5549
+   ],
+   "feuilles": 26
+  },
+  "ZL mélangé 2 apres_dessin même longueur": {
+   "cas": 54.375,
+   "sur": 93,
+   "effet": 0.5847,
+   "ic95": [
+    0.5061,
+    0.6789
+   ],
+   "feuilles": 9
+  },
+  "ZL mélangé 3 apres_dessin même longueur": {
+   "cas": 3.583,
+   "sur": 8,
+   "effet": 0.4479,
+   "ic95": null,
+   "feuilles": 2
+  }
+ },
+ "autour_des_dessins": {
+  "ZL 1": {
+   "dys apres_un_dessin": [
+    199,
+    427
+   ],
+   "dys debut_de_ligne": [
+    505,
+    1189
+   ],
+   "dys interieur": [
+    1213,
+    5808
+   ],
+   "ktpf apres_un_dessin": [
+    0,
+    427
+   ],
+   "ktpf debut_de_ligne": [
+    85,
+    1189
+   ],
+   "ktpf interieur": [
+    458,
+    5808
+   ],
+   "mg avant_un_dessin": [
+    10,
+    426
+   ],
+   "mg fin_de_ligne": [
+    138,
+    966
+   ],
+   "mg interieur": [
+    101,
+    5745
+   ]
+  },
+  "ZL 2": {
+   "dys apres_un_dessin": [
+    57,
+    141
+   ],
+   "dys debut_de_ligne": [
+    435,
+    947
+   ],
+   "dys interieur": [
+    802,
+    6806
+   ],
+   "ktpf apres_un_dessin": [
+    0,
+    141
+   ],
+   "ktpf debut_de_ligne": [
+    114,
+    947
+   ],
+   "ktpf interieur": [
+    365,
+    6806
+   ],
+   "mg avant_un_dessin": [
+    5,
+    140
+   ],
+   "mg fin_de_ligne": [
+    128,
+    792
+   ],
+   "mg interieur": [
+    36,
+    6806
+   ]
+  },
+  "ZL 3": {
+   "dys apres_un_dessin": [
+    7,
+    18
+   ],
+   "dys debut_de_ligne": [
+    520,
+    908
+   ],
+   "dys interieur": [
+    461,
+    7021
+   ],
+   "ktpf apres_un_dessin": [
+    0,
+    18
+   ],
+   "ktpf debut_de_ligne": [
+    69,
+    908
+   ],
+   "ktpf interieur": [
+    357,
+    7021
+   ],
+   "mg avant_un_dessin": [
+    0,
+    18
+   ],
+   "mg fin_de_ligne": [
+    194,
+    604
+   ],
+   "mg interieur": [
+    65,
+    7019
+   ]
+  },
+  "IT 1": {
+   "dys apres_un_dessin": [
+    199,
+    447
+   ],
+   "dys debut_de_ligne": [
+    501,
+    1187
+   ],
+   "dys interieur": [
+    1187,
+    5607
+   ],
+   "ktpf apres_un_dessin": [
+    0,
+    447
+   ],
+   "ktpf debut_de_ligne": [
+    82,
+    1187
+   ],
+   "ktpf interieur": [
+    409,
+    5607
+   ],
+   "mg avant_un_dessin": [
+    10,
+    447
+   ],
+   "mg fin_de_ligne": [
+    134,
+    961
+   ],
+   "mg interieur": [
+    101,
+    5546
+   ]
+  },
+  "IT 2": {
+   "dys apres_un_dessin": [
+    54,
+    132
+   ],
+   "dys debut_de_ligne": [
+    429,
+    945
+   ],
+   "dys interieur": [
+    773,
+    6672
+   ],
+   "ktpf apres_un_dessin": [
+    0,
+    132
+   ],
+   "ktpf debut_de_ligne": [
+    111,
+    945
+   ],
+   "ktpf interieur": [
+    344,
+    6672
+   ],
+   "mg avant_un_dessin": [
+    6,
+    132
+   ],
+   "mg fin_de_ligne": [
+    131,
+    791
+   ],
+   "mg interieur": [
+    35,
+    6670
+   ]
+  },
+  "IT 3": {
+   "dys apres_un_dessin": [
+    6,
+    18
+   ],
+   "dys debut_de_ligne": [
+    518,
+    907
+   ],
+   "dys interieur": [
+    444,
+    6844
+   ],
+   "ktpf apres_un_dessin": [
+    0,
+    18
+   ],
+   "ktpf debut_de_ligne": [
+    70,
+    907
+   ],
+   "ktpf interieur": [
+    329,
+    6844
+   ],
+   "mg avant_un_dessin": [
+    0,
+    18
+   ],
+   "mg fin_de_ligne": [
+    194,
+    605
+   ],
+   "mg interieur": [
+    69,
+    6839
+   ]
+  }
+ },
+ "dernier_mot": {
+  "ZL 1": {
+   "signes": {
+    "lignes": 925,
+    "ecart": 0.167
+   },
+   "signes, sans dessin": {
+    "lignes": 608,
+    "ecart": 0.05
+   },
+   "lettres_eva": {
+    "lignes": 925,
+    "ecart": -0.041
+   },
+   "lettres_eva, sans dessin": {
+    "lignes": 608,
+    "ecart": -0.164
+   }
+  },
+  "ZL 2": {
+   "signes": {
+    "lignes": 785,
+    "ecart": -0.265
+   },
+   "signes, sans dessin": {
+    "lignes": 691,
+    "ecart": -0.281
+   },
+   "lettres_eva": {
+    "lignes": 785,
+    "ecart": -0.488
+   },
+   "lettres_eva, sans dessin": {
+    "lignes": 691,
+    "ecart": -0.503
+   }
+  },
+  "ZL 3": {
+   "signes": {
+    "lignes": 600,
+    "ecart": -0.282
+   },
+   "signes, sans dessin": {
+    "lignes": 588,
+    "ecart": -0.259
+   },
+   "lettres_eva": {
+    "lignes": 600,
+    "ecart": -0.466
+   },
+   "lettres_eva, sans dessin": {
+    "lignes": 588,
+    "ecart": -0.439
+   }
+  },
+  "IT 1": {
+   "signes": {
+    "lignes": 921,
+    "ecart": 0.016
+   },
+   "signes, sans dessin": {
+    "lignes": 593,
+    "ecart": -0.109
+   },
+   "lettres_eva": {
+    "lignes": 921,
+    "ecart": -0.198
+   },
+   "lettres_eva, sans dessin": {
+    "lignes": 593,
+    "ecart": -0.352
+   }
+  },
+  "IT 2": {
+   "signes": {
+    "lignes": 790,
+    "ecart": -0.37
+   },
+   "signes, sans dessin": {
+    "lignes": 703,
+    "ecart": -0.412
+   },
+   "lettres_eva": {
+    "lignes": 790,
+    "ecart": -0.612
+   },
+   "lettres_eva, sans dessin": {
+    "lignes": 703,
+    "ecart": -0.654
+   }
+  },
+  "IT 3": {
+   "signes": {
+    "lignes": 605,
+    "ecart": -0.525
+   },
+   "signes, sans dessin": {
+    "lignes": 593,
+    "ecart": -0.501
+   },
+   "lettres_eva": {
+    "lignes": 605,
+    "ecart": -0.731
+   },
+   "lettres_eva, sans dessin": {
+    "lignes": 593,
+    "ecart": -0.704
+   }
   }
  },
  "texte_continu": {

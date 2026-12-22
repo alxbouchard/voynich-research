@@ -11,11 +11,12 @@
 3. couples_nouveaux : le raccord est-il une affaire de signes ou de couples de mots tout faits ? Même épreuve que
    regles.py, limitée aux couples de mots jamais vus ensemble chez les autres mains.
 4. lignes_de_suite : le premier signe d'une ligne aide-t-il à prévoir celui de la ligne suivante ?
-5. bord_retrouve : on cache quel mot ouvre la ligne, la ferme ou ouvre le paragraphe. La table des autres mains le
+5. bord_retrouve : on cache quel mot ouvre la ligne, la ferme, ouvre le paragraphe ou suit un dessin. La table des autres mains le
    retrouve-t-elle parmi les mots intérieurs, avec ou sans égalité de longueur ?
-6. texte_continu : en retirant le signe ajouté au début de la ligne, le raccord avec la ligne d'avant revient-il ?
-7. poeme_latin : les mêmes raccords dans un poème latin, où une ligne est un vers.
-8. grille : part des mots qui se rangent dans la grille de douze cases de l'étude 79.
+6. autour_des_dessins, dernier_mot : le mot qui suit ou précède un dessin, et la longueur du dernier mot selon le compte.
+7. texte_continu : en retirant le signe ajouté au début de la ligne, le raccord avec la ligne d'avant revient-il ?
+8. poeme_latin : les mêmes raccords dans un poème latin, où une ligne est un vers.
+9. grille : part des mots qui se rangent dans la grille de douze cases de l'étude 79.
 """
 import json, os, random, re, sys
 from collections import Counter, defaultdict
@@ -138,11 +139,19 @@ def lignes_de_suite(lignes, h, sans_egalite):
 def au_bord(lignes, h, ou, meme_longueur=False):
     """On cache lequel des mots est au bord. La table des AUTRES mains le retrouve-t-elle ? 1/2 = hasard.
     debut_ligne, fin_ligne : le mot du bord contre chaque mot intérieur de la même ligne.
-    debut_paragraphe : le premier mot du paragraphe contre le premier mot de chaque autre ligne de la page."""
+    debut_paragraphe : le premier mot du paragraphe contre le premier mot de chaque autre ligne de la page.
+    apres_dessin : le mot qui suit un dessin contre les mots intérieurs, avec la table des DÉBUTS DE LIGNE."""
     bout = -1 if ou == "fin_ligne" else 0
 
-    def cas(source):
-        if ou == "debut_paragraphe":
+    def cas(source, ou=ou):
+        if ou == "apres_dessin":
+            for L in source:
+                if not L["debut"]:
+                    reste = [w for i, w in enumerate(L["mots"][1:-1]) if L["seps"][i] != "|"]
+                    for i, sep in enumerate(L["seps"]):
+                        if sep == "|":
+                            yield L["feuille"], L["mots"][i + 1], reste
+        elif ou == "debut_paragraphe":
             pages = defaultdict(lambda: ([], []))
             for L in source:
                 if L["debut_net"]:
@@ -159,7 +168,7 @@ def au_bord(lignes, h, ou, meme_longueur=False):
     prises = {L["feuille"] for L in G}
     autres = [L for L in lignes if not R.dans(L, h) and L["main"] and L["feuille"] not in prises]
     bord, dedans = Counter(), Counter()
-    for _, w, reste in cas(autres):
+    for _, w, reste in cas(autres, "debut_ligne" if ou == "apres_dessin" else ou):
         bord[w[bout]] += 1
         dedans.update(x[bout] for x in reste)
     nb, nd = sum(bord.values()), sum(dedans.values())
@@ -175,6 +184,48 @@ def au_bord(lignes, h, ou, meme_longueur=False):
     # multiples de 2^-20 : les sommes sont exactes, donc identiques quelle que soit la version de Python
     d = {f: [round(a * 2 ** 20) / 2 ** 20, n] for f, (a, n) in d.items()}
     return R.bilan(d, R.part, R.GRAINE, ("cas", "sur"))
+
+
+def autour_des_dessins(lignes):
+    """Lignes ordinaires coupées par un dessin : [cas, sur] pour le mot qui suit, le mot qui précède et leurs repères."""
+    HAUTS, DYS, MG = {"k", "t", "p", "f"}, {"d", "y", "s"}, {"m", "g"}
+    t = defaultdict(lambda: [0, 0])
+
+    def compter(cle, signe, ens):
+        if signe not in R.DOUTEUX:
+            t[cle][1] += 1; t[cle][0] += signe in ens
+    for L in lignes:
+        if L["debut"]:
+            continue
+        for i, w in enumerate(L["mots"]):
+            avant = L["seps"][i - 1] if i else None
+            apres = L["seps"][i] if i < len(L["seps"]) else None
+            ou = ("debut_de_ligne" if L["debut_net"] else None) if i == 0 else "apres_un_dessin" if avant == "|" else "interieur" if apres else None
+            if ou:
+                compter(f"ktpf {ou}", w[0], HAUTS); compter(f"dys {ou}", w[0], DYS)
+            ou = ("fin_de_ligne" if L["retour"] and L["fin_nette"] else None) if apres is None else "avant_un_dessin" if apres == "|" else "interieur" if i else None
+            if ou:
+                compter(f"mg {ou}", w[-1], MG)
+    return dict(sorted(t.items()))
+
+
+def dernier_mot(lignes):
+    """Dernier mot moins mots intérieurs, quand le paragraphe continue : en signes (ch = 1) ou en lettres EVA (ch = 2),
+    avec ou sans les lignes coupées par un dessin. Lignes ordinaires d'au moins quatre mots."""
+    r = {}
+    for nom, taille in (("signes", len), ("lettres_eva", lambda w: sum(map(len, w)))):
+        for dessins in (True, False):
+            x = [0, 0, 0, 0]
+            for L in lignes:
+                if (L["debut"] or not L["retour"] or not L["fin_nette"] or len(L["mots"]) < 4 or R.DOUTEUX & set(L["mots"][-1])
+                        or (not dessins and "|" in L["seps"])):
+                    continue
+                x[0] += taille(L["mots"][-1]); x[1] += 1
+                for w in L["mots"][1:-1]:
+                    if not R.DOUTEUX & set(w):
+                        x[2] += taille(w); x[3] += 1
+            r[f"{nom}{'' if dessins else ', sans dessin'}"] = {"lignes": x[1], "ecart": round(x[0] / x[1] - x[2] / x[3], 3)}
+    return r
 
 
 def texte_continu(lignes, h, essais=40):
@@ -289,7 +340,9 @@ def tout():
         "lignes_de_suite": {f"{n} {h}{' sans égalité' if q else ''}": lignes_de_suite(l, h, q) for n, l in lus.items() for q in (False, True) for h in MAINS},
         "lignes_de_suite_temoin": {f"{n} {h}{' sans égalité' if q else ''}": lignes_de_suite(melanger_lignes(l), h, q) for n, l in lus.items() for q in (False, True) for h in MAINS},
         "bord_retrouve": {f"{n} {h} {o}{' même longueur' if q else ''}": au_bord(l, h, o, q) for n, l in list(lus.items()) + [("ZL mélangé", mel["ZL"])]
-                          for o in ("debut_ligne", "fin_ligne", "debut_paragraphe") for q in (False, True) for h in MAINS},
+                          for o in ("debut_ligne", "fin_ligne", "debut_paragraphe", "apres_dessin") for q in (False, True) for h in MAINS},
+        "autour_des_dessins": {f"{n} {h}": autour_des_dessins([L for L in l if R.dans(L, h)]) for n, l in lus.items() for h in MAINS},
+        "dernier_mot": {f"{n} {h}": dernier_mot([L for L in l if R.dans(L, h)]) for n, l in lus.items() for h in MAINS},
         "texte_continu": {f"{n} {h}": texte_continu(l, h) for n, l in lus.items() for h in MAINS},
         "poeme_latin": poeme(),
         "grille": {f"{n} {h}": grille([L for L in l if R.dans(L, h)]) for n, l in lus.items() for h in MAINS},
