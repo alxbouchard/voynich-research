@@ -1,0 +1,68 @@
+{
+  "study": "R14",
+  "date_utc": "2026-12-22",
+  "decision": "stop_before_manuscript",
+  "calibration_simulations": "passed_required_families",
+  "calibration_print": "insufficient",
+  "manuscript_text_scored": false,
+  "manuscript_score": null,
+  "translation_claim": false,
+  "external_confirmation": false,
+  "pre_reserve_revision": "3462acd4455452089af855317d080877ab9f1430",
+  "registered_publications": 64,
+  "printed_contributing_publications": 18,
+  "printed_natural": {
+    "cases": 35,
+    "publications": 13,
+    "reader": 31,
+    "rank": 31,
+    "proximity": 32,
+    "proximity_abstained": 2,
+    "different_from_rank": 0,
+    "largest_group": 6
+  },
+  "joined": {
+    "cases": 107,
+    "reader": 104,
+    "rank": 104
+  },
+  "exploratory_parkinson": {
+    "cases": 15,
+    "reader": 15,
+    "rank": 14,
+    "only_gain_line": 10012,
+    "novel_confirmatory_gains": 0
+  },
+  "independent_groups_needed": 14,
+  "qualifying_groups": 0,
+  "minimum_cases_per_group": 40,
+  "reserve_families": 9,
+  "reserve_lots_per_family": 1000,
+  "reserve_cases_per_family": 40000,
+  "required_R": {
+    "direct": 1000,
+    "reference": 1000,
+    "distant": 999,
+    "mechanical": 1000
+  },
+  "required_G": {
+    "reference": 1000,
+    "distant": 999
+  },
+  "negative_primary_alerts": {
+    "template": 7,
+    "picture": 11,
+    "copy": 9,
+    "twin": 4
+  },
+  "registered_reference_correct": 40000,
+  "independent_registry_same_text_correct": 19926,
+  "unfamiliar_positive_correct": 20010,
+  "unfamiliar_positive_R": 0,
+  "independent_target_registry_available": false,
+  "blocking_conditions": [
+    "no_demonstrated_advantage_in_original_paragraphs",
+    "insufficient_independent_printed_groups",
+    "no_independent_annotation_or_historical_targets"
+  ]
+}

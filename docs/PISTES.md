@@ -2,6 +2,10 @@
 
 [Proposer un test avec des critères de décision](../.github/ISSUE_TEMPLATE/discriminating-test.md) · [Aider à retrouver une source](../sources/README.md) · [Consignes de contribution](../CONTRIBUTING.md)
 
+## 22 décembre 2026 · Décision après le Round 14
+
+Le [test des deux associations](../research/2026-12-22-round-14/README.md) nécessite des sujets et attributs reconnus et une source indépendante qui fixe la bonne correspondance. Pour reprendre, établir ces éléments à l’avance dans des documents inédits comportant suffisamment d’inversions et de dates concurrentes. Deux annotations indépendantes et l’arbitrage des désaccords restent à obtenir. Le seul gain chez Parkinson provient d’un cas déjà remarqué. Les 107 paires assemblées ne remplacent pas des passages originaux. Voir les [conditions de validation](../research/2026-12-22-round-14/PROTOCOL.md).
+
 ## 20 décembre 2026 · Décision après le Round 8 bis
 
 Le [nouveau lot](../research/2026-12-20-round-8b/README.md) permet une application exploratoire du test de retouche du premier mot. Les 43 paires sur 17 bifeuillets du groupe B s’écartent du procédé précis simulé. Les deux explications concurrentes proches de zéro restent possibles. Les deux lots et le score historique sont désormais connus. Arrêt de cette piste avec ce matériel. La distinction entre un mot choisi séparément et une formule répétée demanderait une prédiction différente avec des témoins qui permettent de les départager et des observations nouvelles.

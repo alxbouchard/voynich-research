@@ -1,0 +1,47 @@
+{
+  "sha256": "07564b8aee63e9a33fbfb14d304af6124e48456c61667178b0ba916c67d83244",
+  "pages_ab": 125,
+  "pages_abc": 1,
+  "abc_avec_trois_mois": 0,
+  "mois_dans_les_deux": 18,
+  "sans_mois_ecrit_commun": [
+    21,
+    31,
+    73,
+    82,
+    125,
+    131
+  ],
+  "illustration_binomiale": [
+    {
+      "n": 6,
+      "succes_min_si_hasard": 6,
+      "risque_sous_hasard": 0.015625,
+      "puissance_si_70_pct": 0.117649
+    },
+    {
+      "n": 18,
+      "succes_min_si_hasard": 13,
+      "risque_sous_hasard": 0.048126221,
+      "puissance_si_70_pct": 0.534380098
+    },
+    {
+      "n": 40,
+      "succes_min_si_hasard": 26,
+      "risque_sous_hasard": 0.040345234,
+      "puissance_si_70_pct": 0.807448245
+    },
+    {
+      "n": 80,
+      "succes_min_si_hasard": 48,
+      "risque_sous_hasard": 0.046455941,
+      "puissance_si_70_pct": 0.978860717
+    }
+  ],
+  "notices": 615,
+  "notices_avec_mois_sauf_may": {
+    "Reed": 129,
+    "Curtis": 214,
+    "Step": 88
+  }
+}

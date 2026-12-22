@@ -30,8 +30,11 @@ def normalize(text):
 
 def entry_links(record):
     origin = "https://github.com/alxbouchard/voynich-research/"
-    return dict(record, report_url=origin + "blob/main/" + quote(record["report"]),
-                folder_url=origin + "tree/main/" + quote(record["folder"]))
+    revision = record.get("report_revision", "main")
+    if revision != "main" and not re.fullmatch("[0-9a-f]{40}", revision):
+        raise ValueError("Invalid report revision")
+    return dict(record, report_url=origin + "blob/" + revision + "/" + quote(record["report"]),
+                folder_url=origin + "tree/" + revision + "/" + quote(record["folder"]))
 
 
 def by_id(key):

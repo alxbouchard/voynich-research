@@ -1,0 +1,7 @@
+# Ouverture des réserves
+
+Le protocole `4db5b99`, les sources et les choix `486cb7e`, le plan technique `90cbc66` et le code `12101c7` précèdent les scores. La révision complète du code au premier calcul est `12101c7a784f0031bc5a163bc8ec0171d10d1ff4`. Le contrôle avant calcul couvre 157 entrées et la sélection est connue. Aucune sortie du lecteur sur ces ouvrages ni sur la réserve simulée au moment de ce gel.
+
+Dans les 200 premiers lots de chaque famille, la récupération réussit dans les quatre positifs 200 fois sur 200. Le gain exigé passe 200 fois sur 200 pour les renvois proches et distants, zéro fois dans les clauses directes que l'ordre suffit à résoudre. Le mécanisme connaissant le fait réussit aussi. Les quatre témoins privés du fait échouent tous aux inversions, nécessairement identiques. Les alertes dues au seul seuil de précision y sont respectivement 0, 1, 0 et 1. Dans l'épreuve supplémentaire où les deux renvois utilisent des termes inconnus, le lecteur tombe à 3 968 choix corrects sur 8 000 et aucune récupération robuste.
+
+Les contrôles par décompte des mots et des paires adjacentes s'abstiennent partout. Les contrastes d'apprentissage sont symétriques. Il faut donc garder le hasard de 50 %, le rang et les autres comparaisons dans le calcul. Aucune modification du lecteur, des critères, des familles ou des seuils. Les 1 000 réserves par famille et les passages imprimés sont ouverts une seule fois. Les [résultats initiaux](results/development_summary.csv) ne seront pas ajoutés aux [lots réservés](results/reserve_summary.csv).

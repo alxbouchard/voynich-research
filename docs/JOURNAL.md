@@ -2,6 +2,10 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 22 décembre 2026 UTC · Round 14 · Deux plantes, deux mois
+
+Le [plan](../research/2026-12-22-round-14/PROTOCOL.md), la [sélection](../research/2026-12-22-round-14/ORIGINS.md), les [règles de lecture](../research/2026-12-22-round-14/DESIGN.md) et le [gel après mise au point](../research/2026-12-22-round-14/FREEZE.md) précèdent les mesures réservées. Les simulations passent leurs critères obligatoires. Les [35 passages](../research/2026-12-22-round-14/results/printed_summary.csv) ne départagent pas le lecteur de l’ordre. Le seul gain chez Parkinson est le cas de découverte. [Audit après calcul](../research/2026-12-22-round-14/results/audit.json). Aucune correction du seuil et aucune application au manuscrit.
+
 ## 20 décembre 2026 UTC · Round 8 bis · Un seuil ajusté sur 800 autres livres
 
 Sur proposition d’Alex, les 800 cas ouverts du Round 8 ont servi au choix d’un seuil unique pour une seconde épreuve interne. [Engagement du protocole et du seuil](https://github.com/alxbouchard/voynich-research/commit/9c8573d03b8689249c4ee11620b3a20a9fe0bc55) · [800 prédictions masquées](https://github.com/alxbouchard/voynich-research/commit/d879a409bd1ec76276c023345a40bc7237f02b79) · [Levée et contrôles réussis](https://github.com/alxbouchard/voynich-research/commit/affa2545182cbfbf25c294ca94cb0791d97525c2) · [Comparaison au manuscrit](https://github.com/alxbouchard/voynich-research/commit/837b2b341460dfc824f2e6e3065dd21cf31400d1).
