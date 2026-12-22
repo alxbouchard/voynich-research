@@ -1,5 +1,7 @@
 # Voynich : carnet de recherche et expériences
 
+**But du projet : expliquer comment le texte du Voynich a été produit et prouver les règles que suivaient ses scribes. Le déchiffrer n’est pas le but.** [Les règles, leurs preuves et ce qui manque](docs/REGLES_DES_SCRIBES.md)
+
 ## Round 8 bis · 20 décembre 2026
 
 **We tested the revised cutoff on 800 fresh simulated books.** It detected 198 of 200 first-word edits at book level, with no false alarms in 600 matched controls. The 43 pairs of Voynich passages fell well outside the expected range for this specific procedure. A recurring formula and a separately chosen preceding word remain compatible. No word meaning has been verified.
@@ -159,7 +161,7 @@ Sur les premières lignes de paragraphe, l’écriture varie avec [l’espace qu
 
 **Documentation sur Google Drive : [ouvrir le dossier partagé](https://drive.google.com/drive/folders/1bHdug2Ng5kM1uNuCQiDq9LqFK9kDE2hm?usp=sharing).** Ce dossier a été fourni par Alex pour centraliser la documentation de recherche. Ses autorisations de partage sont gérées dans Google Drive.
 
-Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les 78 études du 12 au 16 décembre de celle de Codex. Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
+Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les 78 études du 12 au 16 décembre de celle de Codex. Les études 162 et 163, des 21 et 22 décembre, ont été faites avec Claude (Anthropic). Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
 
 ## Commencer
 
@@ -170,7 +172,7 @@ Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, 
 - [Journal et corrections](docs/JOURNAL.md) : évolution des hypothèses et traçabilité de cette migration.
 - [Veille de décembre 2026](docs/VEILLE_2026-12.md) : travaux récents des autres équipes, non reproduits ici.
 - [Pistes ouvertes](docs/PISTES.md) : tests possibles et critères de réussite.
-- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 162 études qui prolongent les phases numérotées.
+- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 163 études qui prolongent les phases numérotées.
 
 ## Ce que nous avons établi
 

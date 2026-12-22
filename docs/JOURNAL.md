@@ -2,6 +2,25 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 22 décembre 2026 UTC · But du projet, étude 163 et page « Les règles des scribes »
+
+Le responsable du dépôt précise le but : expliquer comment le texte a été produit et prouver les règles que suivaient ses scribes, non le déchiffrer. La phrase est ajoutée en tête de `AGENTS.md`, de `README.md` et de `docs/REPRISE.md`. `docs/PISTES.md` reçoit une décision datée et une note sous « Ce qui constituerait un progrès décisif ». Aucun texte antérieur n’est réécrit.
+
+L’étude 163, `research/2026-12-22-regles-des-scribes/`, recompte quinze habitudes déjà connues, scribe par scribe, avec un seul programme. Le [protocole](../research/2026-12-22-regles-des-scribes/PROTOCOLE.md) et le programme ont été déposés avant le premier calcul (commit `f49d104b`), mais les pages et les effets étaient connus. Dix habitudes sont communes aux scribes 1, 2 et 3. Le fichier `detail.py`, écrit après les résultats, est exploratoire. Un défaut trouvé en cours de route, une ligne comparée à elle-même, est décrit dans `METHODS.md`.
+
+La page [Les règles des scribes](REGLES_DES_SCRIBES.md) réunit cette étude et les précédentes. Elle juge chaque règle sur quatre preuves : elle existe, elle est partagée, elle prédit, elle résiste aux autres explications. Sept règles ont les trois premières. Aucune n’a encore la quatrième.
+
+**Relecture avant publication.** Cinq autres instances de Claude ont cherché des erreurs dans la page et dans l’étude, puis deux autres ont essayé de réfuter leurs critiques. Aucun humain indépendant n’a relu. Corrections principales :
+
+- Le texte du procédé de l’étude 79 et celui de Timm et Schinner semblaient retrouver plusieurs règles. En fait, on les leur avait données.
+- Le mot qui suit un `l` servait d’exemple d’habitude commune. Là, au contraire, les scribes s’opposent.
+- `p` et `f` ne prennent pas simplement la place de `k` et `t` : `t` ne recule pas, et le compte ne tombe juste que chez le scribe 2.
+- L’épreuve « elle prédit » n’était prévue au protocole que pour deux règles. Pour les autres, elle a été ajoutée après coup, et la page le dit.
+
+Trois objections ont demandé un calcul, ajouté à `detail.py` : un autre découpage des signes, les mots peut-être coupés en deux et les paragraphes choisis par les transcripteurs. Les règles tiennent dans les trois cas.
+
+`docs/BILAN.md` compte maintenant 163 études. `NOTICE.md` et `README.md` disent que les études 162 et 163 ont été faites avec Claude (Anthropic). `tools/check_handoff.py` contrôle aussi les liens de la page.
+
 ## 22 décembre 2026 UTC · Études 68, 75, 76, 78, 79 et 83 · Errata sur le texte de Timm et Schinner
 
 Le fichier de ce texte, écrit par un générateur sans message, commence par 35 lignes de commentaires et annonce des pages de 29 lignes. Ces études lisaient les commentaires comme du texte. Elles comptaient aussi 30 lignes par page, sauf la 75, qui coupe ce texte en blocs de dix lignes. Cinq rapports reçoivent un erratum daté, et celui de l’étude 75 une réserve. Rien d’autre n’y change : ni le texte d’origine, ni les tableaux, ni les scripts, ni les sorties. Passages concernés, à la révision [`718162a`](https://github.com/alxbouchard/voynich-research/tree/718162ac949b85c81b750e18c725ccce730adf2b) :

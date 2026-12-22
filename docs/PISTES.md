@@ -2,6 +2,10 @@
 
 [Proposer un test avec des critères de décision](../.github/ISSUE_TEMPLATE/discriminating-test.md) · [Aider à retrouver une source](../sources/README.md) · [Consignes de contribution](../CONTRIBUTING.md)
 
+## 22 décembre 2026 · But du projet et règles des scribes
+
+Le responsable du dépôt précise le but : expliquer comment le texte a été produit et prouver les règles que suivaient ses scribes, non le déchiffrer. La page [Les règles des scribes](REGLES_DES_SCRIBES.md) donne pour chaque règle ce qu’on voit, l’explication écartée et celle qui reste possible. Sept règles ont trois preuves sur quatre. Aucune n’a encore la quatrième. Cinq épreuves y sont proposées. Les quatre premières demandent une prédiction écrite d’avance et assez de cas pour conclure dans les deux sens. La cinquième dira seulement ce qu’un vrai texte peut faire. Les décisions ci-dessous restent valables.
+
 ## 20 décembre 2026 · Décision après le Round 8 bis
 
 Le [nouveau lot](../research/2026-12-20-round-8b/README.md) permet une application exploratoire du test de retouche du premier mot. Les 43 paires sur 17 bifeuillets du groupe B s’écartent du procédé précis simulé. Les deux explications concurrentes proches de zéro restent possibles. Les deux lots et le score historique sont désormais connus. Arrêt de cette piste avec ce matériel. La distinction entre un mot choisi séparément et une formule répétée demanderait une prédiction différente avec des témoins qui permettent de les départager et des observations nouvelles.
@@ -173,5 +177,7 @@ L'étude [fabrication](../research/2026-12-19-fabrication/RAPPORT.md) reproduit 
 ## Ce qui constituerait un progrès décisif
 
 Une règle courte et stable devrait produire des lectures sur des pages qui n'ont pas servi à la choisir, expliquer les variantes et les erreurs de copie, conserver une grammaire cohérente sur des passages entiers et obtenir des confirmations externes. Un exemple isolé ou un taux de mots reconnus ne suffit pas.
+
+**Note du 22 décembre 2026.** Ce critère vaut pour une lecture du texte. Pour le but du projet, un progrès décisif serait une règle de scribe qui obtient les quatre preuves de la page [Les règles des scribes](REGLES_DES_SCRIBES.md), ou un procédé d’écriture qui produit toutes ces règles sans qu’on les lui donne.
 
 Le projet n'affirme pas avoir testé tout ce qui est possible. Les échecs ne s'étendent qu'aux familles, corpus, budgets et conventions réellement exécutés.
