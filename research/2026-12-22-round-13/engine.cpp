@@ -457,6 +457,7 @@ void verify_controls(const Text& t,Engine& solver){
     require(solver.evaluate(pa,a).credits==solver.evaluate(pb,b).credits,"twins");
     cout<<"PASS truth, weights, holdout, layout, masks, counts, shuffle, presentation, equal profiles, twins\n";
 }
+#ifndef ROUND13_NO_CLI
 int main(int argc,char** argv){
     try{
         Text t; Engine solver;
@@ -487,3 +488,4 @@ int main(int argc,char** argv){
         }
     }catch(const exception& e){cerr<<e.what()<<'\n';return 1;}
 }
+#endif
