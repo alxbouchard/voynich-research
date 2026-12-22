@@ -23,6 +23,7 @@ DRIVE = re.compile(r"https://drive\.google\.com/file/d/([a-zA-Z0-9_-]+)/view")
 SUPPLEMENTS = {
     "P51-extension": "voynich_phase51_longbudget/fin_deux_essais/RAPPORT.md",
     "Prague-Rome": "research/2026-12-15-prague-rome/RAPPORT.md",
+    "S112-marges": "research/2026-12-22-conventions/README.md",
     "S161-pilot": "research/2026-12-16-retour-a-lencrier/pilot/DECISIONS.md",
     "S161-model": "research/2026-12-16-physique-de-la-plume/README.md",
     "S161-model-followup": "research/2026-12-16-physique-de-la-plume/suite/README.md",

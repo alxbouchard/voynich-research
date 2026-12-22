@@ -30,6 +30,20 @@ class Navigation(unittest.TestCase):
         with self.assertRaises(ValueError):
             guide.by_id("P99999")
 
+    def test_s112_margin_supplement(self):
+        row = guide.by_id("S112-marges")
+        self.assertEqual(row["report"], "research/2026-12-22-conventions/README.md")
+        self.assertIn(row["report"], guide.by_id("S112")["supplements"])
+        self.assertFalse(row["unresolved_programs"])
+        self.assertIn(row["folder"] + "/PLAN.md", row["documents"])
+        summary = data(row["folder"] + "/tables/summary.json")
+        for name, cases, pages in (("main", 40, 15), ("nearest", 23, 13)):
+            result = summary[name]
+            self.assertTrue(result["control"] and result["eligible"])
+            self.assertEqual(result["description"], "running")
+            self.assertEqual((result["AC"]["all"]["C"], result["AC"]["all"]["pages"]),
+                             (cases, pages))
+
     def test_round7_record_and_frozen_inputs(self):
         row = guide.by_id("R7")
         self.assertEqual(row["report"], "research/2026-12-20-round-7/README.md")
