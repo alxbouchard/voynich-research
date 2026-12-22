@@ -1,0 +1,28 @@
+{
+  "id": "R13",
+  "decision": "stop_calibration",
+  "manuscript_text_scored": false,
+  "manuscript_information_content": "undetermined",
+  "claim_tested": "added predictive value of word order over frequency, layout, chance and within-line shuffles",
+  "unit": "simulated set of 21 choices weighted over 18 units",
+  "reserved_sets_per_family": 1000,
+  "required_positive_detections": {
+    "R_direct": 999,
+    "R_varied": 766,
+    "P_explicit": 9
+  },
+  "failed_required_controls": ["R_varied", "P_explicit"],
+  "negative_detections": {
+    "N_copy": 0, "N_formulas": 0, "N_position": 0, "N_palette": 0, "N_uses": 0
+  },
+  "picture_conditioned_stencil_detections": 1000,
+  "printed_series": 3,
+  "printed_main_pairs": 57,
+  "printed_status": "descriptive_only",
+  "independent_replication": false,
+  "previously_exposed_controls": true,
+  "report": "README.md",
+  "positive_and_negative_controls": "results/reserved_summary.csv",
+  "printed_controls": "results/printed_summary.csv",
+  "scope": "The result applies to this detection method. It does not decide whether the manuscript conveys meaning."
+}

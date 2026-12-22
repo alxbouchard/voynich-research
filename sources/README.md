@@ -2,6 +2,22 @@
 
 [Accueil](../README.md) · [Reprise scientifique](../docs/REPRISE.md) · [Agents](../AGENTS.md) · [Contribuer](../CONTRIBUTING.md) · [Bibliographie](../docs/SOURCES.md) · [Crédits](../NOTICE.md)
 
+<a id="round-13"></a>
+
+## Round 13 · 22 December 2026 UTC
+
+[Download the verification kit](Voynich-Round-13-2026-12-22.zip) · [Rapport français](../research/2026-12-22-round-13/README.md) · [English summary](../research/2026-12-22-round-13/SUMMARY_EN.md) · [Instructions](../research/2026-12-22-round-13/METHODS_EN.md#reproduction) · [Sources](../research/2026-12-22-round-13/ORIGINS.md)
+
+SHA-256 of the ZIP, 792,789 bytes
+
+```text
+8e96ecb614db8739f61b821023625f8100d5507552c4d2f4001bdfcccc8d992d
+```
+
+Après extraction, dans `Voynich-Round-13`, exécuter `python3 -B audit.py --manifest` pour vérifier les tableaux hors ligne, puis `python3 -B replay.py` pour refaire les simulations avec un compilateur C++17. Les [treize archives botaniques](../research/2026-12-22-round-13/controls/archives.json) restent externes. L’expérience s’arrête sur les témoins.
+
+The kit includes all numerical outputs and the scripts. Open the English methods file for the opt-in acquisition step and a complete replay using the illustrated editions. No manuscript prediction was run.
+
 <a id="round-8b"></a>
 
 ## Round 8B · 20 December 2026
@@ -89,7 +105,7 @@ Les deux dernières commandes consultent les références et préparent la liste
 
 | Registre | Ce qu’il contient | Clés et précautions |
 |---|---|---|
-| [research.json](research.json) | 51 phases, 161 études, 5 notes antérieures et les dossiers R7, R8 et R8B | `id`, `report`, `report_sha256`. Les numéros P et S sont distincts. |
+| [research.json](research.json) | 51 phases, 161 études, 5 notes antérieures et les dossiers R7, R8, R8B et R13 | `id`, `report`, `report_sha256`. Les numéros P et S sont distincts. |
 | [documents.csv](documents.csv) | Protocoles, sources, notices, manifestes et méthodes repérés par leur nom | `ids` séparés par des espaces, `path`, `bytes`, `sha256`. Une ligne peut relever de plusieurs études. |
 | [links.csv](links.csv) | 4 529 occurrences de liens Markdown correspondant à 2 700 URL distinctes | `cited_in` et `line` indiquent le contexte. Les URL citées ne sont pas toutes vérifiées. Les liens privés, Drive et certains paramètres sont exclus. |
 | [references.csv](references.csv) | 22 697 couples fichier–URL dans 364 fichiers JSON, CSV et TSV, soit 13 823 URL distinctes | `first` est un pointeur JSON RFC 6901 ou `RnCm`, en comptant lignes logiques et colonnes à partir de 1, en-têtes compris. `occurrences` donne le nombre de fois que la valeur est citée dans ce fichier. |

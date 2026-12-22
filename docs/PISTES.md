@@ -2,6 +2,10 @@
 
 [Proposer un test avec des critères de décision](../.github/ISSUE_TEMPLATE/discriminating-test.md) · [Aider à retrouver une source](../sources/README.md) · [Consignes de contribution](../CONTRIBUTING.md)
 
+## 22 décembre 2026 · Décision après le Round 13
+
+Le [test du dessin caché](../research/2026-12-22-round-13/README.md) s’arrête sur ses contrôles. Un changement de seuil ne distingue pas les deux phrases qui ont les mêmes profils. Pour rouvrir cette question, apporter des dessins et des notices avec rattachement indépendant des attributs, des inversions vérifiées à vocabulaire constant, et une démonstration sur des sources inédites que le remaniement détruit bien la relation. Sur le Voynich, une seule paire satisfait les préconditions observables de la question forte. L’inversion entre organes reste à établir.
+
 ## 20 décembre 2026 · Décision après le Round 8 bis
 
 Le [nouveau lot](../research/2026-12-20-round-8b/README.md) permet une application exploratoire du test de retouche du premier mot. Les 43 paires sur 17 bifeuillets du groupe B s’écartent du procédé précis simulé. Les deux explications concurrentes proches de zéro restent possibles. Les deux lots et le score historique sont désormais connus. Arrêt de cette piste avec ce matériel. La distinction entre un mot choisi séparément et une formule répétée demanderait une prédiction différente avec des témoins qui permettent de les départager et des observations nouvelles.

@@ -2,6 +2,10 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 22 décembre 2026 UTC · Round 13 · Validation avant le manuscrit
+
+Le [protocole](../research/2026-12-22-round-13/PROTOCOL.md) et le [seuil fixé sur la construction](../research/2026-12-22-round-13/FREEZE.md) précèdent les résultats réservés. Deux épreuves positives échouent. L’inventaire de Step a récupéré deux fichiers à suffixe avant le calcul des prédictions, sans changer les 21 premières paires. La [mesure de conservation des couples](../research/2026-12-22-round-13/results/retention.csv) explique après coup la faiblesse du contrôle. [Chronologie et limites](../research/2026-12-22-round-13/ORIGINS.md). Aucun ajustement ni application au Voynich.
+
 ## 20 décembre 2026 UTC · Round 8 bis · Un seuil ajusté sur 800 autres livres
 
 Sur proposition d’Alex, les 800 cas ouverts du Round 8 ont servi au choix d’un seuil unique pour une seconde épreuve interne. [Engagement du protocole et du seuil](https://github.com/alxbouchard/voynich-research/commit/9c8573d03b8689249c4ee11620b3a20a9fe0bc55) · [800 prédictions masquées](https://github.com/alxbouchard/voynich-research/commit/d879a409bd1ec76276c023345a40bc7237f02b79) · [Levée et contrôles réussis](https://github.com/alxbouchard/voynich-research/commit/affa2545182cbfbf25c294ca94cb0791d97525c2) · [Comparaison au manuscrit](https://github.com/alxbouchard/voynich-research/commit/837b2b341460dfc824f2e6e3065dd21cf31400d1).
