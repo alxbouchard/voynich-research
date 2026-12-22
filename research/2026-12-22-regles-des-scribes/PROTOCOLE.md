@@ -48,3 +48,13 @@ Ce n'est pas la découverte de règles nouvelles. Les pages sont déjà ouvertes
 La cause d'une habitude, l'intention du scribe, l'existence d'un message ou d'une langue. Une règle commune à trois mains peut venir d'un apprentissage partagé, d'un modèle recopié, du système d'écriture lui-même ou du découpage choisi par les transcripteurs.
 
 Correction faite avant le calcul : la première version de ce protocole comptait 9 feuilles pour la main 3 au lieu de 8, parce qu'une même feuille y était comptée deux fois.
+
+## Complément · comparaison avec les procédés
+
+Ajouté le 22 décembre 2026 après la lecture des résultats par main, avant tout calcul sur les textes de comparaison avec ce programme. Les bilans antérieurs de ces procédés étaient connus.
+
+- **Textes.** Procédé de copie de l'étude 79, version 4 : 20 tirages avec les réglages de B sur les pages B, 20 tirages avec ceux de A sur les pages A (graines 3001 à 3020). Texte publié de Timm et Schinner, en pages de 29 lignes. Livre 16 de Pline, en pages de 30 lignes, où un signe est une lettre et où les lignes sont celles de l'édition.
+- **Même sens.** Pour le procédé, nombre de tirages, sur 20, du côté attendu. Pour les deux textes uniques, la condition du tableau, avec un intervalle qui retire au sort des pages.
+- **Même force.** Pour le procédé seulement : la valeur du manuscrit (ZL) tombe entre le plus petit et le plus grand des 20 tirages.
+- **Ne s'applique pas.** Paragraphes et dessins pour Timm et Schinner, dessins pour le procédé, règles attachées à un signe du Voynich pour Pline.
+- Un procédé qui reproduit une habitude montre qu'elle peut naître sans message. Il ne montre pas que les scribes travaillaient ainsi. Plusieurs de ces habitudes ont d'ailleurs été mises à la main dans le procédé.
