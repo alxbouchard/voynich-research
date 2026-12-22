@@ -1,0 +1,182 @@
+{
+ "predicteurs": {
+  "pages_de_29_lignes": {
+   "pages": 42,
+   "mots": 10832,
+   "F": 0.085678,
+   "J1": 0.073262,
+   "J2": 0.12411,
+   "H1": 0.129862,
+   "H2": 0.162897,
+   "LEX": 0.038788
+  },
+  "pages_de_30_lignes_avec_commentaires": {
+   "pages": 42,
+   "mots": 10902,
+   "F": 0.133342,
+   "J1": 0.090885,
+   "J2": 0.14588,
+   "H1": 0.183669,
+   "H2": 0.220896,
+   "LEX": 0.075015
+  }
+ },
+ "decalages": {
+  "0": 0.087399,
+  "1": 0.091229,
+  "2": 0.103796,
+  "3": 0.116815,
+  "4": 0.124061,
+  "5": 0.127793,
+  "6": 0.131831,
+  "7": 0.125324,
+  "8": 0.134824,
+  "9": 0.129424,
+  "10": 0.132749,
+  "11": 0.138805,
+  "12": 0.14125,
+  "13": 0.137085,
+  "14": 0.131669,
+  "15": 0.132575,
+  "16": 0.131332,
+  "17": 0.129696,
+  "18": 0.133299,
+  "19": 0.135624,
+  "20": 0.13406,
+  "21": 0.121719,
+  "22": 0.118277,
+  "23": 0.111121,
+  "24": 0.113458,
+  "25": 0.110479,
+  "26": 0.101114,
+  "27": 0.090771,
+  "28": 0.079118
+ },
+ "etude_83": {
+  "pages_de_29_lignes": {
+   "dependance_avant": [
+    0.0831,
+    0.0703,
+    0.0912
+   ],
+   "dependance_apres": [
+    0.0592,
+    0.0509,
+    0.0682
+   ],
+   "rapport": [
+    0.7155,
+    0.58,
+    0.83
+   ]
+  },
+  "pages_de_30_lignes_avec_commentaires": {
+   "dependance_avant": [
+    0.1335,
+    0.1218,
+    0.1432
+   ],
+   "dependance_apres": [
+    0.115,
+    0.103,
+    0.1236
+   ],
+   "rapport": [
+    0.863,
+    0.78,
+    0.96
+   ]
+  }
+ },
+ "autres_etudes": {
+  "68": {
+   "pages_de_29_lignes": {
+    "repetition_immediate": 0.0095,
+    "repetition_attendue": 0.0117,
+    "ressemblance_voisins": 0.0132,
+    "debut_de_ligne_bits": 0.0584
+   },
+   "pages_de_30_lignes_avec_commentaires": {
+    "repetition_immediate": 0.0095,
+    "repetition_attendue": 0.0104,
+    "ressemblance_voisins": 0.0202,
+    "debut_de_ligne_bits": 0.0691
+   }
+  },
+  "76": {
+   "pages_de_29_lignes": {
+    "repetition_immediate_rapport": 0.793
+   },
+   "pages_de_30_lignes_avec_commentaires": {
+    "repetition_immediate_rapport": 0.89
+   }
+  },
+  "77": {
+   "pages_de_29_lignes": {
+    "un_seul_morceau_change_rapport": 1.042
+   },
+   "pages_de_30_lignes_avec_commentaires": {
+    "un_seul_morceau_change_rapport": 1.054
+   }
+  },
+  "78": {
+   "pages_de_29_lignes": {
+    "chaines_debuts_de_ligne": 1.19,
+    "alignement_vertical": 1.28,
+    "suites_repetees": 1.36
+   },
+   "pages_de_30_lignes_avec_commentaires": {
+    "chaines_debuts_de_ligne": 1.37,
+    "alignement_vertical": 1.61,
+    "suites_repetees": 1.69
+   }
+  },
+  "79": {
+   "pages_de_29_lignes": {
+    "repetition_immediate_rapport": 0.808,
+    "ressemblance_voisins_ecart": 0.0202,
+    "debut_de_ligne_bits": 0.062,
+    "fin_de_ligne_bits": 0.143,
+    "alignement_vertical_rapport": 1.326,
+    "suites_repetees_rapport": 1.44,
+    "types_par_mot": 0.2057,
+    "part_mots_uniques": 0.5395,
+    "longueur_moyenne": 4.705,
+    "entropie_signe_suivant_bits": 2.138,
+    "mesures_dans_l_intervalle_des_pages_B": 7,
+    "sur": 11,
+    "lesquelles": [
+     "ressemblance_voisins_ecart",
+     "alignement_vertical_rapport",
+     "sens_ordre_des_mots_ecart",
+     "types_par_mot",
+     "part_mots_uniques",
+     "longueur_moyenne",
+     "entropie_signe_suivant_bits"
+    ]
+   },
+   "pages_de_30_lignes_avec_commentaires": {
+    "repetition_immediate_rapport": 0.883,
+    "ressemblance_voisins_ecart": 0.0257,
+    "debut_de_ligne_bits": 0.07,
+    "fin_de_ligne_bits": 0.1438,
+    "alignement_vertical_rapport": 1.545,
+    "suites_repetees_rapport": 1.634,
+    "types_par_mot": 0.209,
+    "part_mots_uniques": 0.5461,
+    "longueur_moyenne": 4.76,
+    "entropie_signe_suivant_bits": 2.2,
+    "mesures_dans_l_intervalle_des_pages_B": 6,
+    "sur": 11,
+    "lesquelles": [
+     "alignement_vertical_rapport",
+     "sens_ordre_des_mots_ecart",
+     "types_par_mot",
+     "part_mots_uniques",
+     "longueur_moyenne",
+     "entropie_signe_suivant_bits"
+    ]
+   }
+  }
+ }
+}

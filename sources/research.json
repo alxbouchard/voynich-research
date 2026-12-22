@@ -2221,9 +2221,9 @@
     "title": "Le Voynich enchaîne-t-il ses mots plus que le texte fabriqué ?",
     "report": "research/2026-12-21-espaces-douteux/RAPPORT.md",
     "folder": "research/2026-12-21-espaces-douteux",
-    "observation": "Exploratoire, après coup. Dans les pages B, le mot précédent fait gagner 0,212 bit par mot en ZL et 0,186 en IT, contre 0,112 à 0,156 pour six tirages du procédé de copie. La règle écrite avant le calcul ne retient pas l’écart, car IT ne la passe pas. Avec les espaces douteux de ZL recollés des deux côtés, le manuscrit (0,139) tombe dans la plage du procédé (0,122 à 0,186).",
+    "observation": "Exploratoire, après coup, corrigé le 22 décembre. La règle écrite avant le calcul, qui portait sur le lien total entre mots voisins, ne retient pas l’écart avec le procédé de copie. Hors des couples où un mot a pu être coupé en deux, le manuscrit garde dans les pages B de 0,08 à 0,10 bit par mot, et les douze réglages publiés du procédé de 0,01 à 0,05 en moyenne. L’écart se trouve en grande partie entre mots d’au moins cinq caractères. Il disparaît si la version 7 du procédé accorde toujours le début d’un mot à la fin du précédent, même si le lien s’y répartit autrement. La force de ce lien ne suffit donc pas à séparer le manuscrit d’un texte fabriqué, et n’indique ni n’exclut une langue.",
     "numbering": "title",
-    "report_sha256": "9d5d531c91ab0f30e026f1a394f8495644c36f63881776fe4e80d32d1938e287"
+    "report_sha256": "d6ec6f89b80a9b5160e1528b93a163b2412c6a9aa807e51fdb3a639d629fc46b"
   },
   {
     "id": "P51-extension",
