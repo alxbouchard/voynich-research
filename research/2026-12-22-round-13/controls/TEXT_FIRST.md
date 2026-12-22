@@ -1,0 +1,7 @@
+# Prose-only inspection log
+
+22 December 2026 UTC. The synthetic test bank had already failed. The HTML bodies were processed and the [textual contexts](mention_context.csv) assigned before computing the RGB readings. The first route parses the page structure to choose the correct images but never opens the image bytes for measurement. The archives were hashed. Some source titles, descriptions and figures were already publicly recognizable, so this is separation of measurement channels by the same analyst. There is no independent reader.
+
+The [literal screen](../results/prose.csv) recognizes blue, blues or bluish as separate words. The contextual note distinguishes colour directly attached to a bloom, an alternative variety or stage, another plant, a name or simile, and an organ other than a flower. Some pages describe several species. These judgements are descriptive and have no role in fitting or selecting the primary pairs. The text may describe a colour outside the measured hue interval. Conversely an artist's blue pigment may occur without such a word. Missing literal mentions are not evidence of missing meaning.
+
+One Curtis entry spans plates 119 and 120. Both were excluded as the text is shared. In Step a unique, single-species scientific name must connect the text section with its image. Entries without a unique link are listed. Step 30 contains twelve words after processing and fails the 32-word minimum. The collective Clements material has 25 non-cover figures for 181 plate links. Brown is inventoried as an image-only eligibility screen.
