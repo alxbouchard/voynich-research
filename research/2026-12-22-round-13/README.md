@@ -1,6 +1,6 @@
 # Round 13 · Le texte peut-il révéler un détail caché du dessin ?
 
-22 décembre 2026 UTC · [English summary](SUMMARY_EN.md) · [Méthode et reproduction](METHODS_EN.md) · [Sources](ORIGINS.md) · [Protocole](PROTOCOL.md) · [Seuil figé](FREEZE.md)
+22 décembre 2026 UTC · [English summary](SUMMARY_EN.md) · [Méthode et reproduction](METHODS_EN.md) · [Sources](ORIGINS.md) · [Protocole](PROTOCOL.md) · [Seuil figé](FREEZE.md) · [Décision pour les agents](decision.json)
 
 **J’arrête cette méthode avant le Voynich.** Elle échoue sur des descriptions dont nous connaissons le sens et réussit sur une imitation commandée par la couleur. Le Round 13 ne dit donc pas si le manuscrit contient un message. Aucun score de prédiction n’a été calculé sur son texte.
 

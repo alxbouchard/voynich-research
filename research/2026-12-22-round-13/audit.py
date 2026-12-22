@@ -196,6 +196,17 @@ def run(out):
     counterexample()
     print('Synthetic controls:',synthetic(out),'distinct book seeds. Counts and intervals checked.')
     printed(out)
+    decision=json.loads((ROOT/'decision.json').read_text())
+    test(decision['decision']=='stop_calibration' and decision['manuscript_text_scored'] is False,'scope')
+    test(decision['manuscript_information_content']=='undetermined','overclaim')
+    summary=table(out/'reserved_summary.csv','family')
+    for key,role in [('required_positive_detections','positive'),('negative_detections','negative')]:
+        test(decision[key]=={k:int(v['detected']) for k,v in summary.items() if v['role']==role},'detection table')
+    test(set(decision['failed_required_controls'])=={k for k,r in summary.items() if r['verdict']=='fail'},'failed controls')
+    test(int(summary['M_palette']['detected'])==decision['picture_conditioned_stencil_detections'],'stencil')
+    test(all(int(x['lots'])==decision['reserved_sets_per_family'] for x in summary.values()),'lots')
+    data=[x for x in read(out/'printed_summary.csv') if x['sample']=='main']
+    test(len(data)==decision['printed_series'] and sum(int(r['rows']) for r in data)==decision['printed_main_pairs'],'printed')
     print('Decision: calibration failed. No manuscript prediction.')
 if __name__=='__main__':
     p=ArgumentParser();p.add_argument('--out',type=Path,default=ROOT/'results')
