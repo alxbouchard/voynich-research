@@ -11,8 +11,11 @@
 3. couples_nouveaux : le raccord est-il une affaire de signes ou de couples de mots tout faits ? Même épreuve que
    regles.py, limitée aux couples de mots jamais vus ensemble chez les autres mains.
 4. lignes_de_suite : le premier signe d'une ligne aide-t-il à prévoir celui de la ligne suivante ?
-5. poeme_latin : les mêmes raccords dans un poème latin, où une ligne est un vers.
-6. grille : part des mots qui se rangent dans la grille de douze cases de l'étude 79.
+5. bord_retrouve : on cache quel mot ouvre la ligne, la ferme ou ouvre le paragraphe. La table des autres mains le
+   retrouve-t-elle parmi les mots intérieurs, avec ou sans égalité de longueur ?
+6. texte_continu : en retirant le signe ajouté au début de la ligne, le raccord avec la ligne d'avant revient-il ?
+7. poeme_latin : les mêmes raccords dans un poème latin, où une ligne est un vers.
+8. grille : part des mots qui se rangent dans la grille de douze cases de l'étude 79.
 """
 import json, os, random, re, sys
 from collections import Counter, defaultdict
@@ -23,6 +26,7 @@ import regles as R          # noqa: E402
 import comparer as C        # noqa: E402
 
 MAINS = "123"
+AJOUT = {"d", "y", "s", "t"}
 E_MIN, FORT, FAIBLE = 20, 1.25, 0.80      # effectif attendu minimal, seuils d'attraction et d'évitement
 CASES = (("q", "s", "d"), ("o", "y"), ("l", "r"), ("t", "k", "p", "f"), ("ch", "sh"), ("cth", "ckh", "cph", "cfh"),
          ("e", "ee", "eee"), ("s", "d"), ("o", "a"), ("i", "ii", "iii"), ("d", "l", "r", "m", "n"), ("y",))
@@ -131,6 +135,90 @@ def lignes_de_suite(lignes, h, sans_egalite):
     return dict(R.bilan(d, R.part, R.GRAINE, ("cas", "sur")), appris_sur=t[3])
 
 
+def au_bord(lignes, h, ou, meme_longueur=False):
+    """On cache lequel des mots est au bord. La table des AUTRES mains le retrouve-t-elle ? 1/2 = hasard.
+    debut_ligne, fin_ligne : le mot du bord contre chaque mot intérieur de la même ligne.
+    debut_paragraphe : le premier mot du paragraphe contre le premier mot de chaque autre ligne de la page."""
+    bout = -1 if ou == "fin_ligne" else 0
+
+    def cas(source):
+        if ou == "debut_paragraphe":
+            pages = defaultdict(lambda: ([], []))
+            for L in source:
+                if L["debut_net"]:
+                    pages[L["page"], L["feuille"]][0 if L["debut"] else 1].append(L["mots"][0])
+            for (_, f), (bord, reste) in pages.items():
+                for w in bord:
+                    yield f, w, reste
+        else:
+            for L in source:
+                if L["debut"] or not (L["debut_net"] if ou == "debut_ligne" else L["retour"] and L["fin_nette"]):
+                    continue
+                yield L["feuille"], L["mots"][bout], L["mots"][1:-1]
+    G = [L for L in lignes if R.dans(L, h)]
+    prises = {L["feuille"] for L in G}
+    autres = [L for L in lignes if not R.dans(L, h) and L["main"] and L["feuille"] not in prises]
+    bord, dedans = Counter(), Counter()
+    for _, w, reste in cas(autres):
+        bord[w[bout]] += 1
+        dedans.update(x[bout] for x in reste)
+    nb, nd = sum(bord.values()), sum(dedans.values())
+    note = lambda x: ((bord[x] + 0.5) / (nb + 1)) / ((dedans[x] + 0.5) / (nd + 1))
+    d = defaultdict(lambda: [0, 0])
+    for f, w, reste in cas(G):
+        reste = [x for x in reste if x[bout] not in R.DOUTEUX and (not meme_longueur or len(x) == len(w))]
+        if w[bout] in R.DOUTEUX or not reste:
+            continue
+        v = note(w[bout])
+        d[f][1] += 1
+        d[f][0] += sum(1 if v > note(x[bout]) else 0.5 if v == note(x[bout]) else 0 for x in reste) / len(reste)
+    # multiples de 2^-20 : les sommes sont exactes, donc identiques quelle que soit la version de Python
+    d = {f: [round(a * 2 ** 20) / 2 ** 20, n] for f, (a, n) in d.items()}
+    return R.bilan(d, R.part, R.GRAINE, ("cas", "sur"))
+
+
+def texte_continu(lignes, h, essais=40):
+    """Le texte était-il continu, puis coupé en lignes et marqué d'un signe au début ? Si oui, retirer ce signe devrait
+    faire réapparaître le raccord avec la fin de la ligne précédente. Un premier signe d, y, s ou t est retiré quand le
+    reste du mot existe à l'intérieur des lignes des AUTRES mains.
+    Témoin positif : un raccord pris au hasard dans la ligne, traité comme une fausse coupure (signe ajouté devant le
+    second mot et finale m, aussi souvent que dans le manuscrit), puis passé dans la même épreuve."""
+    G = [L for L in lignes if R.dans(L, h)]
+    prises = {L["feuille"] for L in G}
+    autres = [L for L in lignes if not R.dans(L, h) and L["main"] and L["feuille"] not in prises]
+    t, connus = R.table_jonction(autres), {w for L in autres for w in L["mots"][1:-1]}
+    ajoute = lambda w: w[0] in AJOUT and len(w) > 1 and w[1:] in connus
+    vrais, marques, finales, sources = [], [], 0, []
+    for A, B in zip(lignes, lignes[1:]):
+        if not (R.dans(A, h) and A["retour"] and A["fin_nette"] and B["debut_net"]):
+            continue
+        a, w = A["mots"][-1][-1], B["mots"][0]
+        if a in R.DOUTEUX or R.DOUTEUX & set(w):
+            continue
+        vrais.append((A, len(A["mots"]) - 1, a, w)); sources.append(A)
+        finales += a in ("m", "g")
+        marques.append(w[0] if ajoute(w) else None)
+    epreuve = lambda c, retire: R.deux_choix([(L, i, a, w[1] if retire and ajoute(w) else w[0]) for L, i, a, w in c], t)
+    alea, temoins = random.Random(R.GRAINE), []
+    for _ in range(essais):
+        c = []
+        for L in sources:
+            j = [i for i, s in enumerate(L["seps"]) if s == "." and not R.DOUTEUX & (set(L["mots"][i]) | set(L["mots"][i + 1]))]
+            if not j:
+                continue
+            i = alea.choice(j)
+            m = alea.choice(marques)
+            a = "m" if alea.random() < finales / len(vrais) else L["mots"][i][-1]
+            c.append((L, i, a, ((m,) if m else ()) + L["mots"][i + 1]))
+        d = epreuve(c, True)
+        temoins.append(sum(x[0] for x in d.values()) / sum(x[1] for x in d.values()))
+    temoins.sort()
+    return {"retours": len(vrais), "signes_retires": sum(m is not None for m in marques),
+            "tel_quel": R.bilan(epreuve(vrais, False), R.part, R.GRAINE, ("cas", "sur")),
+            "signe_retire": R.bilan(epreuve(vrais, True), R.part, R.GRAINE, ("cas", "sur")),
+            "temoin_positif": {"essais": essais, "min": round(temoins[0], 4), "mediane": round(temoins[essais // 2], 4), "max": round(temoins[-1], 4)}}
+
+
 def macer():
     """Poème latin déjà présent dans le dépôt : une ligne = un vers, une page = une notice, un signe = une lettre."""
     C.charger_procede()
@@ -200,6 +288,9 @@ def tout():
         "couples_nouveaux": {f"{n} {h}": couples_nouveaux(l, h) for n, l in lus.items() for h in MAINS},
         "lignes_de_suite": {f"{n} {h}{' sans égalité' if q else ''}": lignes_de_suite(l, h, q) for n, l in lus.items() for q in (False, True) for h in MAINS},
         "lignes_de_suite_temoin": {f"{n} {h}{' sans égalité' if q else ''}": lignes_de_suite(melanger_lignes(l), h, q) for n, l in lus.items() for q in (False, True) for h in MAINS},
+        "bord_retrouve": {f"{n} {h} {o}{' même longueur' if q else ''}": au_bord(l, h, o, q) for n, l in list(lus.items()) + [("ZL mélangé", mel["ZL"])]
+                          for o in ("debut_ligne", "fin_ligne", "debut_paragraphe") for q in (False, True) for h in MAINS},
+        "texte_continu": {f"{n} {h}": texte_continu(l, h) for n, l in lus.items() for h in MAINS},
         "poeme_latin": poeme(),
         "grille": {f"{n} {h}": grille([L for L in l if R.dans(L, h)]) for n, l in lus.items() for h in MAINS},
     }
