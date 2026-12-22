@@ -12,6 +12,10 @@ Le texte latin César et ses dérivés normalisés restent sous CC BY-SA 4.0 sel
 
 Les sources intégrales non autorisées à la redistribution de certains décodeurs ne sont pas ajoutées. Les scripts d'acquisition conservent leurs versions et empreintes. Les traductions revendiquées par des projets tiers ne sont pas redistribuées comme résultats de ce projet.
 
+### Round 13 · Contrôles botaniques
+
+Les [éditions de Reed, Curtis, Step, Clements et Brown](research/2026-12-22-round-13/ORIGINS.md) ont été consultées via Project Gutenberg. Les fichiers d’origine et les notices extraites ne sont pas repris dans l’archive. Consulter chaque édition pour ses crédits et ses conditions. Les exemples artificiels du Round 13 ont été écrits pour l’expérience. L’inventaire de faisabilité renvoie aux photographies de la Beinecke Library et aux crédits des transcriptions déjà cités dans le projet.
+
 ### Matériaux des phases 37 à 51
 
 Les [témoins littéraires de phase 37](voynich_phase37/SOURCES.json) sont les fichiers intégraux de Project Gutenberg, avec leurs mentions et leurs conditions originales. [Arthur Conan Doyle, *The Adventures of Sherlock Holmes*](voynich_phase37/sources/doyle.txt) · [Miguel de Cervantes, *Don Quijote*](voynich_phase37/sources/cervantes.txt) · [Jules Verne, *Le tour du monde en quatre-vingts jours*](voynich_phase37/sources/verne.txt).

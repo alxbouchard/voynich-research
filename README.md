@@ -1,5 +1,13 @@
 # Voynich : carnet de recherche et expériences
 
+## Round 13 · Peut-on retrouver la couleur du dessin ? · 22 décembre 2026 UTC
+
+[Rapport français](research/2026-12-22-round-13/README.md) · [English summary](research/2026-12-22-round-13/SUMMARY_EN.md) · [Méthode](research/2026-12-22-round-13/METHODS_EN.md) · [Archive vérifiable](sources/README.md#round-13)
+
+**Arrêt à la validation.** Une description explicite de fleur donne 85,2 % de bons choix en simulation. Après mélange, le lecteur réussit encore 84,0 % des choix. Seuls 9 lots sur 1 000 passent tous les contrôles. Une imitation guidée par le dessin passe 1 000 fois sur 1 000. Aucun score du texte du Voynich. La question du sens reste ouverte.
+
+**English.** The controls exposed both a missed relation and a mechanical imitation that passed. The reader was withheld from the manuscript. See [the six illustrated cases](research/2026-12-22-round-13/validation-en.png).
+
 ## Round 8 bis · 20 décembre 2026
 
 **We tested the revised cutoff on 800 fresh simulated books.** It detected 198 of 200 first-word edits at book level, with no false alarms in 600 matched controls. The 43 pairs of Voynich passages fell well outside the expected range for this specific procedure. A recurring formula and a separately chosen preceding word remain compatible. No word meaning has been verified.

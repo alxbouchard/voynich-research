@@ -69,6 +69,35 @@ class Navigation(unittest.TestCase):
         self.assertEqual(hashlib.sha256(package.read_bytes()).hexdigest(),
                          "789c9352b1ed8f1c4e1bc4c9a54f5e0b433714abae0c74556bc9ee5336d2442a")
 
+    def test_round13_stopped_before_manuscript(self):
+        row = guide.by_id("R13")
+        self.assertIn("R13", {r["id"] for r in guide.search("round 13")})
+        self.assertFalse(row["unresolved_programs"])
+        folder = row["folder"]
+        self.assertEqual(folder, "research/2026-12-22-round-13")
+        self.assertIn("/blob/e3147c7bee742977cb7e5addb14778491c3b58d8/", row["report_url"])
+        self.assertIn("/tree/e3147c7bee742977cb7e5addb14778491c3b58d8/", row["folder_url"])
+        with self.assertRaises(ValueError):
+            guide.entry_links(dict(row, report_revision="../unsafe"))
+        self.assertIn(folder + "/PROTOCOL.md", row["documents"])
+        outcome = data(folder + "/decision.json")
+        self.assertEqual(outcome["decision"], "stop_calibration")
+        self.assertIs(outcome["manuscript_text_scored"], False)
+        self.assertEqual(outcome["required_positive_detections"],
+                         {"R_direct": 999, "R_varied": 766, "P_explicit": 9})
+        self.assertEqual(outcome["picture_conditioned_stencil_detections"], 1000)
+        self.assertEqual(outcome["printed_main_pairs"], 57)
+        manifest = ROOT / folder / "MANIFEST.sha256"
+        self.assertEqual(hashlib.sha256(manifest.read_bytes()).hexdigest(),
+                         "f71ead9146df935bfc469859456bfd6940cdb98a77647e2638759cf7f82509fa")
+        for line in manifest.read_text("ascii").splitlines():
+            value, name = line.split(maxsplit=1)
+            self.assertEqual(hashlib.sha256((ROOT / folder / name).read_bytes()).hexdigest(),
+                             value, name)
+        package = ROOT / "sources/Voynich-Round-13-2026-12-22.zip"
+        self.assertEqual(hashlib.sha256(package.read_bytes()).hexdigest(),
+                         "8e96ecb614db8739f61b821023625f8100d5507552c4d2f4001bdfcccc8d992d")
+
     def test_round8b_disjoint_sets_and_decision(self):
         row = guide.by_id("R8B")
         self.assertIn("R8B", {r["id"] for r in guide.search("round 8 bis")})
