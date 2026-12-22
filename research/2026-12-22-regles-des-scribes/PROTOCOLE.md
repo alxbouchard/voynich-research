@@ -13,7 +13,7 @@ Ce n'est pas la découverte de règles nouvelles. Les pages sont déjà ouvertes
 - Transcriptions ZL (`ZL3b-n.txt`) et IT (`IT2a-n.txt`). Elles décrivent le même manuscrit et ne font pas deux échantillons.
 - Lignes ordinaires des paragraphes (type `P0`). Mains de Lisa Fagin Davis et groupes A et B de Currier, tels qu'ils figurent dans les fichiers.
 - `ch`, `sh`, `cth`, `ckh`, `cph` et `cfh` comptent pour un signe. Première lecture proposée quand le transcripteur hésite. Un mot au bord illisible est écarté des mesures qui utilisent ce bord. Les espaces douteux séparent les mots, mais ne servent pas à mesurer le passage d'un mot au suivant.
-- L'unité d'incertitude est la feuille pliée. Intervalle à 95 % en retirant au sort des feuilles entières, 1 000 fois. **Moins de quatre feuilles : abstention.** Avant tout calcul d'effet, le décompte donne 27 feuilles pour la main 1, 12 pour la main 2, 9 pour la main 3, 2 pour la main 4 et 2 pour la main 5. Les mains 4 et 5 ne pourront donc pas être jugées.
+- L'unité d'incertitude est la feuille pliée. Intervalle à 95 % en retirant au sort des feuilles entières, 1 000 fois. **Moins de quatre feuilles : abstention.** Avant tout calcul d'effet, le décompte donne 27 feuilles pour la main 1, 12 pour la main 2, 8 pour la main 3, 2 pour la main 4 et 2 pour la main 5. Les mains 4 et 5 ne pourront donc pas être jugées.
 
 ## Règles et sens attendu
 
@@ -46,3 +46,5 @@ Ce n'est pas la découverte de règles nouvelles. Les pages sont déjà ouvertes
 ## Ce que ce recomptage ne peut pas montrer
 
 La cause d'une habitude, l'intention du scribe, l'existence d'un message ou d'une langue. Une règle commune à trois mains peut venir d'un apprentissage partagé, d'un modèle recopié, du système d'écriture lui-même ou du découpage choisi par les transcripteurs.
+
+Correction faite avant le calcul : la première version de ce protocole comptait 9 feuilles pour la main 3 au lieu de 8, parce qu'une même feuille y était comptée deux fois.
