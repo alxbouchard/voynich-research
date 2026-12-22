@@ -20,6 +20,24 @@ else:
 
 
 class Navigation(unittest.TestCase):
+    def test_round15_external_stop(self):
+        row = guide.by_id("R15")
+        self.assertIn("R15", {r["id"] for r in guide.search("round 15")})
+        self.assertFalse(row["unresolved_programs"])
+        folder = row["folder"]
+        self.assertEqual(folder, "research/2026-12-22-round-15")
+        result = data(folder + "/results/verdict.json")
+        self.assertFalse(result["voynich_scored"])
+        self.assertEqual(result["decision"], "stop_external_calibration")
+        self.assertFalse(any(result["checks"].values()))
+        self.assertEqual(result["strict"], dict(sources=14, blocks=116, label_A=58,
+                                                found_A=7, false_N=4, localized=108, ties=3))
+        for name, expected in [
+                (folder + "/PROTOCOL.md", "67a5b58db6ecda69676bb9f31ed739ce7ef22d7ccf3832cb6537e2cbe49c283d"),
+                (folder + "/data/sample.jsonl", "2094ed9c26b56e291f59db13e49903a525d3f6134100ab734f28dcc3ff1db136"),
+                ("sources/Voynich-Round-15-2026-12-22.zip", "0a7b5754e9c836f64256247aeee43ee62f5095a0af425d3eab117be93df52eac")]:
+            self.assertEqual(hashlib.sha256((ROOT / name).read_bytes()).hexdigest(), expected)
+
     def test_different_series_and_shared_reports(self):
         self.assertNotEqual(guide.by_id("p1")["report"], guide.by_id("S1")["report"])
         self.assertIn("64", guide.by_id("P26")["observation"])
