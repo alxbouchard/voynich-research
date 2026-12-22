@@ -1,5 +1,13 @@
 # Voynich : carnet de recherche et expériences
 
+## Round 14 · Quelle plante fleurit en avril ? · 22 décembre 2026 UTC
+
+[Rapport français](research/2026-12-22-round-14/README.md) · [English summary](research/2026-12-22-round-14/SUMMARY_EN.md) · [Graphique](research/2026-12-22-round-14/validation-fr.png) · [Méthode et vérification](research/2026-12-22-round-14/METHODS_EN.md) · [Archive](sources/README.md#round-14)
+
+**Arrêt avant le Voynich.** Parmi 64 publications, 13 donnent 35 passages originaux qui permettent de relier deux plantes à deux mois. Le lecteur et la règle de l’ordre font exactement les quatre mêmes erreurs. La proximité obtient 32/35 contre 31/35 pour le lecteur. La simulation montre qu’un mécanisme peut transmettre un fait et qu’un vrai message peut échapper au lecteur. Aucun score du manuscrit.
+
+**English.** The reader tied mention order on every original passage. A rule given the right fact could transmit it perfectly. A reader unfamiliar with the convention performed near chance. [Results and limitations](research/2026-12-22-round-14/SUMMARY_EN.md).
+
 ## Round 8 bis · 20 décembre 2026
 
 **We tested the revised cutoff on 800 fresh simulated books.** It detected 198 of 200 first-word edits at book level, with no false alarms in 600 matched controls. The 43 pairs of Voynich passages fell well outside the expected range for this specific procedure. A recurring formula and a separately chosen preceding word remain compatible. No word meaning has been verified.

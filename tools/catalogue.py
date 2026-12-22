@@ -29,6 +29,7 @@ SUPPLEMENTS = {
     "R7": "research/2026-12-20-round-7/README.md",
     "R8": "research/2026-12-20-round-8/README.md",
     "R8B": "research/2026-12-20-round-8b/README.md",
+    "R14": "research/2026-12-22-round-14/README.md",
 }
 # Anchor the inferred numbering without depending on Git history at run time.
 FIRST_161 = "c138f9f3a9e3e8af1a7b6524c9cc7c4aba19d25396f476d3ff0e32bd1bb2c3ae"
@@ -124,6 +125,9 @@ def reports():
         title = next(line[2:] for line in read(report).splitlines() if line.startswith("# "))
         entries.append(dict(id=label, title=title, report=report,
                             folder=PurePosixPath(report).parent.as_posix(), group="supplement"))
+        if label == "R14":
+            # Keep report links usable while the study is under review.
+            entries[-1]["report_revision"] = "a0d6778951bdc175aa3313d943f5919ef1d77dcd"
     for entry in entries:
         if entry["id"] == "P51-extension":
             entry["folder"] = "voynich_phase51_longbudget"

@@ -12,6 +12,10 @@ Le texte latin César et ses dérivés normalisés restent sous CC BY-SA 4.0 sel
 
 Les sources intégrales non autorisées à la redistribution de certains décodeurs ne sont pas ajoutées. Les scripts d'acquisition conservent leurs versions et empreintes. Les traductions revendiquées par des projets tiers ne sont pas redistribuées comme résultats de ce projet.
 
+### Round 14 · Livres et notices de jardinage
+
+Les [64 éditions de Project Gutenberg](research/2026-12-22-round-14/controls/sources.csv) sont décrites avec leurs identifiants, crédits, URL et empreintes. Les textes et images restent chez les fournisseurs. [Provenance et conditions](research/2026-12-22-round-14/ORIGINS.md). Les phrases expérimentales ont été construites pour le test. Les dates artificielles ne sont pas des faits botaniques. La note de préparation conserve l’inventaire antérieur de Reed.
+
 ### Matériaux des phases 37 à 51
 
 Les [témoins littéraires de phase 37](voynich_phase37/SOURCES.json) sont les fichiers intégraux de Project Gutenberg, avec leurs mentions et leurs conditions originales. [Arthur Conan Doyle, *The Adventures of Sherlock Holmes*](voynich_phase37/sources/doyle.txt) · [Miguel de Cervantes, *Don Quijote*](voynich_phase37/sources/cervantes.txt) · [Jules Verne, *Le tour du monde en quatre-vingts jours*](voynich_phase37/sources/verne.txt).

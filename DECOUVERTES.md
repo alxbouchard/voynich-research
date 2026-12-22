@@ -2,6 +2,8 @@
 
 [Reprendre l’enquête](docs/REPRISE.md) · [Catalogue JSON](sources/research.json) · [Données et scans](sources/README.md) · [Proposer une contribution](CONTRIBUTING.md)
 
+**22 décembre 2026 · [Round 14 · Deux plantes et deux mois](research/2026-12-22-round-14/README.md).** Le mois de plantation peut tromper un lecteur qui cherche la floraison. Dans 35 passages d’origine, les mêmes quatre erreurs reviennent avec la règle de l’ordre. [Erreurs et désaccords](research/2026-12-22-round-14/results/discordances.csv). Aucun test sur le manuscrit.
+
 **20 décembre 2026 · [Round 8 bis · Le premier mot à l’épreuve du manuscrit](research/2026-12-20-round-8b/README.md).** Les [800 nouvelles simulations](research/2026-12-20-round-8b/results/scores.csv) autorisent l’examen des 43 paires. Les deux scores historiques sont proches de zéro et sous les plages attendues pour la retouche du premier mot. Une division différente à f80v.20 explique l’écart entre les deux valeurs. [Détail des paires](research/2026-12-20-round-8b/results/pairs.csv) · [Retrait des cahiers](research/2026-12-20-round-8b/results/by_quire.csv).
 
 **20 décembre 2026 · [Round 8 · La trace du premier mot](research/2026-12-20-round-8/README.md).** Si un scribe recopie quatre mots et retouche le premier, on peut chercher le début qu’il a conservé avant une suite de trois mots. Sur 800 livres simulés, les 200 positifs devancent les 600 autres. Le seuil prédéfini donne néanmoins 15 et 14 fausses alertes dans deux groupes qui en autorisaient 10 chacun. [Décision](research/2026-12-20-round-8/results/verdict.json) · [Graphique](research/2026-12-20-round-8/scores.png). Aucun calcul de ce score sur le manuscrit.
