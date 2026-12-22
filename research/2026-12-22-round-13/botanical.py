@@ -84,7 +84,7 @@ def entries(n,root):
         data=[]
         for fig in root.xpath('//div[@class="figcenter"][img]'):
             img=fig.xpath('img/@src')[0]
-            m=re.fullmatch(r'images/i_(\d+)\.jpg',img)
+            m=re.fullmatch(r'images/i_(\d+)([ab]?)\.jpg',img)
             if not m:continue
             plate=int(m[1]); capt=fig.xpath('p[@class="caption"]')
             key=''
@@ -92,11 +92,11 @@ def entries(n,root):
                 br=capt[0].xpath('br')
                 if len(br)>=1:
                     key=namekey(br[0].tail or '')
-            data.append((plate,img,key))
-        counts=Counter(key for _,_,key in data)
-        for plate,img,key in data:
+            data.append((plate,m[2],img,key))
+        counts=Counter(key for _,_,_,key in data)
+        for plate,suffix,img,key in data:
             match=key and len(heads[key])==1 and counts[key]==1
-            yield combine('Step',n,1,plate,plate,img,
+            yield combine('Step',n,1,str(plate)+suffix,plate,img,
                           prose_after(heads[key][0],'Step') if match else '',
                           '' if match else 'no_unique_single_species_link')
     elif n in (47339,76618):
