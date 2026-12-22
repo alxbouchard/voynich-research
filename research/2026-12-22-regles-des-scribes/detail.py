@@ -33,6 +33,13 @@
     premiere_ligne_de_page : même question là où le transcripteur n'a rien eu à choisir, la première ligne de chaque page.
 15. epreuve_a_venir : combien de répétitions le hasard donnerait-il si l'on comparait, d'une ligne à la suivante, les mots qui
     suivent un dessin ? Le nombre observé n'est PAS calculé : l'épreuve reste à annoncer d'avance.
+16. suites_dans_le_mot : a juste avant une suite de i, n juste après ; e et ch après p ou f, et après k ou t.
+    debut_des_legendes : par quel signe commence un mot écrit seul à côté d'un dessin, contre les paragraphes de la même page ?
+    Et la table des autres mains retrouve-t-elle la légende parmi les mots de la page ? Témoin : mots redistribués dans la page.
+    dans_les_cercles : q et o au début des mots écrits en cercle, contre les paragraphes de la même main.
+    lignes_pleines : m et g ferment-ils plus souvent les lignes qui ont plus de mots, ou plus de signes, que la médiane de leur page ?
+17. avec_les_seuls_signes : les épreuves 4 et 5 quand la table des autres mains ne distingue plus que les signes de la règle et les
+    autres. hautes_du_dernier_cahier : le repère qui manquait à l'étude 146, la part de p et f dans les lignes ordinaires de ses pages.
 """
 import json, math, os, random, re, sys
 from collections import Counter, defaultdict
@@ -49,6 +56,8 @@ E_MIN, FORT, FAIBLE = 20, 1.25, 0.80      # effectif attendu minimal, seuils d'a
 CASES = (("q", "s", "d"), ("o", "y"), ("l", "r"), ("t", "k", "p", "f"), ("ch", "sh"), ("cth", "ckh", "cph", "cfh"),
          ("e", "ee", "eee"), ("s", "d"), ("o", "a"), ("i", "ii", "iii"), ("d", "l", "r", "m", "n"), ("y",))
 GROUPE = re.compile(r"cth|ckh|cph|cfh|ch|sh|iii|ii|eee|ee|[a-z]")
+LEGENDES = {"La", "Lc", "Lf", "Ln", "Lp", "Ls", "Lt", "Lz"}     # légendes placées près d'un élément dessiné (IVTFF_format.txt)
+CERCLES = {"Cc", "Ca"}                                          # textes écrits en cercle
 DECOUPAGES = {"lettres une à une": re.compile(r"[a-z]|[*?]"),
               "suites de i et de e en un signe": re.compile(r"cth|ckh|cph|cfh|ch|sh|i+[nrlm]|e+|[a-z]|[*?]"),
               "qo, ol, dy, ain et semblables en un signe": re.compile(r"qo|cth|ckh|cph|cfh|ch|sh|a?i+[nrlm]|[ao][lrmn]|dy|e+|[a-z]|[*?]")}
@@ -151,10 +160,11 @@ def premiers_signes(lignes):
                 yield A, k, a, b
 
 
-def lignes_de_suite(lignes, h, sans_egalite):
+def lignes_de_suite(lignes, h, sans_egalite, egalite_seule=False):
     """Le premier signe d'une ligne aide-t-il à prévoir celui de la suivante, avec une table des AUTRES mains ?
     Deux couples de la même page, sans ligne commune. `sans_egalite` écarte tout essai où l'un des quatre
-    rapprochements, vrai ou échangé, met deux fois le même signe : on ne teste plus le seul évitement."""
+    rapprochements, vrai ou échangé, met deux fois le même signe : on ne teste plus le seul évitement.
+    `egalite_seule`, au contraire : la table ne sait plus que « même signe » ou « signe différent »."""
     G = [L for L in lignes if R.dans(L, h)]
     prises = {L["feuille"] for L in G}
     autres = [L for L in lignes if not R.dans(L, h) and L["main"] and L["feuille"] not in prises]
@@ -163,7 +173,12 @@ def lignes_de_suite(lignes, h, sans_egalite):
         if not (sans_egalite and a == b):
             c[a, b] += 1; f[a] += 1; g[b] += 1
     t = (c, f, g, sum(f.values()))
-    d, attente, essais = defaultdict(lambda: [0, 0]), {}, 0
+    note = lambda x, y: R.note(t, x, y)
+    if egalite_seule:
+        vus, attendus = sum(n for (x, y), n in c.items() if x == y), sum(f[x] * g[x] for x in f) / t[3]
+        bits = [math.log2((t[3] - vus + 1) / (t[3] - attendus + 1)), math.log2((vus + 1) / (attendus + 1))]
+        note = lambda x, y: bits[x == y]
+    d, attente = defaultdict(lambda: [0, 0]), {}
     for L, k, a, b in premiers_signes(G):
         if sans_egalite and a == b:
             continue
@@ -174,7 +189,7 @@ def lignes_de_suite(lignes, h, sans_egalite):
         if sans_egalite and (q[1] == b or a == q[2]):
             continue
         del attente[L["page"]]
-        s = R.note(t, q[1], q[2]) + R.note(t, a, b) - R.note(t, q[1], b) - R.note(t, a, q[2])
+        s = note(q[1], q[2]) + note(a, b) - note(q[1], b) - note(a, q[2])
         x = d[L["feuille"]]; x[1] += 1; x[0] += 1 if s > 1e-12 else 0 if s < -1e-12 else 0.5
     return dict(R.bilan(d, R.part, R.GRAINE, ("cas", "sur")), appris_sur=t[3])
 
@@ -614,6 +629,269 @@ def premiere_ligne_de_page(lignes):
     return R.bilan(d, R.part, R.GRAINE, ("cas", "sur"))
 
 
+def compte_des_suites(lignes):
+    """Part des suites de i précédées de a, suivies de n ; part de e, puis de ch ou sh, juste après p ou f et après k ou t ;
+    part de e après les formes traversées ; part d'un second e après ke ou te. Mots sans signe illisible. « première ligne » : la première ligne des paragraphes seulement.
+    « mots en pch, en kech » : part des mots où p ou f précède ch ou sh, puis où ke ou te le précède (premier mot de ligne exclu)."""
+    d = defaultdict(lambda: defaultdict(lambda: [0, 0]))
+    for L in lignes:
+        for rang, w in enumerate(L["mots"]):
+            if R.DOUTEUX & set(w):
+                continue
+            if rang:
+                ou = ", première ligne" if L["debut"] else ", autres lignes"
+                for nom, oui in (("mots en pch", any(a in {"p", "f"} and b in {"ch", "sh"} for a, b in zip(w, w[1:]))),
+                                 ("mots en kech", any(a in {"k", "t"} and b == "e" and c in {"ch", "sh"} for a, b, c in zip(w, w[1:], w[2:])))):
+                    x = d[nom + ou][L["feuille"]]; x[0] += oui; x[1] += 1
+            for i, s in enumerate(w):
+                avant, apres = w[i - 1] if i else None, w[i + 1] if i + 1 < len(w) else None
+                cas = []
+                if s == "i" and avant != "i":
+                    cas.append(("a avant i", avant == "a"))
+                if s == "i" and apres != "i":
+                    cas.append(("n après i", apres == "n"))
+                if s in {"p", "f", "k", "t"}:
+                    nom = "p ou f" if s in {"p", "f"} else "k ou t"
+                    cas += [("e après " + nom, apres == "e"), ("ch ou sh après " + nom, apres in {"ch", "sh"})]
+                    if L["debut"]:
+                        cas.append(("e après " + nom + ", première ligne", apres == "e"))
+                if s in {"cph", "cfh", "ckh", "cth"}:
+                    cas.append(("e après " + ("cph ou cfh" if s in {"cph", "cfh"} else "ckh ou cth"), apres == "e"))
+                if s == "e" and avant in {"k", "t"}:
+                    cas.append(("second e après ke ou te", apres == "e"))
+                for nom, oui in cas:
+                    x = d[nom][L["feuille"]]; x[0] += oui; x[1] += 1
+    return d
+
+
+def suites_dans_le_mot(lignes):
+    return {nom: R.bilan(v, R.part, R.GRAINE, ("cas", "sur")) for nom, v in sorted(compte_des_suites(lignes).items())}
+
+
+def suites_au_hasard(lignes, tirages=20):
+    """Témoin : les mêmes parts quand les signes de chaque mot sont tirés dans un ordre quelconque, en moyenne sur vingt tirages."""
+    alea, v = random.Random(R.GRAINE), defaultdict(list)
+    for _ in range(tirages):
+        for nom, d in compte_des_suites([dict(L, mots=[tuple(alea.sample(tuple(w), len(w))) for w in L["mots"]]) for L in lignes]).items():
+            v[nom].append(R.part([sum(x[i] for x in d.values()) for i in (0, 1)]))
+    return {nom: round(sum(x) / len(x), 4) for nom, x in sorted(v.items())}
+
+
+def textes(nom, codes=None):
+    """Autres textes de la page (légendes, cercles), ou tous les textes, lus par le même programme que les paragraphes."""
+    with open(os.path.join(R.RACINE, R.FICHIERS[nom]), encoding="utf-8") as f:
+        texte = f.read().splitlines()
+    garde = []
+    for l in texte:
+        m = R.LOCUS.match(l)
+        if not m:
+            garde.append(l)
+        elif codes is None or m.group(4) in codes:
+            garde.append(l.replace(f",{m.group(3)}{m.group(4)}>", ",@P0>", 1))
+    return R.lire_texte("\n".join(garde))
+
+
+def comparable(w):
+    return len(w) > 1 and w[0] not in R.DOUTEUX
+
+
+def pres_des_dessins(nom, lignes):
+    """Légendes d'un seul mot, mots des paragraphes, mots écrits en cercle : [page, feuille, main, mot]. Partout, des mots d'au moins deux
+    signes au premier signe lisible. Pour les paragraphes : le mot ouvre-t-il une ligne ordinaire, ferme-t-il le paragraphe ?
+    « occupées » : les feuilles pliées où une main a écrit quoi que ce soit."""
+    leg = [[L["page"], L["feuille"], L["main"], L["mots"][0]] for L in textes(nom, LEGENDES) if len(L["mots"]) == 1 and comparable(L["mots"][0])]
+    mots = [[L["page"], L["feuille"], L["main"], w, i == 0 and L["debut_net"] and not L["debut"], 0 < i == len(L["mots"]) - 1 and L["fin"] and L["fin_nette"]]
+            for L in lignes for i, w in enumerate(L["mots"]) if comparable(w)]
+    cercles = [[L["page"], L["feuille"], L["main"], w] for L in textes(nom, CERCLES) for w in L["mots"] if comparable(w)]
+    occupees = defaultdict(set)
+    for L in textes(nom):
+        occupees[L["main"]].add(L["feuille"])
+    return leg, mots, cercles, occupees
+
+
+def par_page(source):
+    page = defaultdict(list)
+    for x in source:
+        page[x[0]].append(x[3])
+    return page
+
+
+def legende_retrouvee(h, leg, source, contre, occupees, egale=False):
+    """On cache lequel est la légende : la table des premiers signes chez les AUTRES mains la retrouve-t-elle ? 1/2 = hasard. Par feuille.
+    La table est apprise hors des feuilles où la main testée a écrit quoi que ce soit."""
+    page = par_page(source)
+    autres = lambda s: Counter(x[3][0] for x in s if x[2] and x[2] != h and x[1] not in occupees[h])
+    bord, dedans = autres(leg), autres(contre)
+    nb, nd = sum(bord.values()), sum(dedans.values())
+    note = {x: ((bord[x] + 0.5) / (nb + 1)) / ((dedans[x] + 0.5) / (nd + 1)) for x in {y[3][0] for y in leg + source}}
+    d = defaultdict(lambda: [0, 0])
+    for p, f, m, w in leg:
+        reste = [note[x[0]] for x in page.get(p, ()) if not egale or len(x) == len(w)] if m == h else []
+        if reste:
+            v = note[w[0]]
+            d[f][0] += sum(1 if v > x else 0.5 if v == x else 0 for x in reste) / len(reste); d[f][1] += 1
+    return {f: [round(a * 2 ** 20) / 2 ** 20, n] for f, (a, n) in d.items()}
+
+
+def debut_des_legendes(nom, lignes):
+    """Les légendes d'un seul mot contre les mots des paragraphes de la page, ses débuts de ligne, ses fins de paragraphe et ses mots en cercle.
+    Puis le premier mot des légendes de plusieurs mots contre les suivants, et les mots seuls qui ne sont près d'aucun dessin."""
+    leg, mots, cercles, occupees = pres_des_dessins(nom, lignes)
+    reperes = {"paragraphes": mots, "débuts de ligne": [x for x in mots if x[4]], "fins de paragraphe": [x for x in mots if x[5]], "cercles": cercles}
+    debuts = {"o": lambda w: w[0] == "o", "q": lambda w: w[0] == "q", "o ou qo": lambda w: w[0] == "o" or tuple(w[:2]) == ("q", "o"),
+              "ok ou ot": lambda w: w[0] == "o" and w[1] in {"k", "t"}}
+    compte = lambda ws: {s: [sum(map(vrai, ws)), len(ws)] for s, vrai in debuts.items()}
+    libres = defaultdict(list)
+    for L in textes(nom, {"L0"}):
+        if len(L["mots"]) == 1 and comparable(L["mots"][0]):
+            libres[f"{L['page']}, main {L['main']}"].append(L["mots"][0])
+    sortie = {"sans dessin proche": {p: compte(ws) for p, ws in sorted(libres.items())}}
+    for h in "124":
+        moi = [x for x in leg if x[2] == h]
+        longues = [L["mots"] for L in textes(nom, LEGENDES) if L["main"] == h and len(L["mots"]) > 1]
+        sortie[h] = compte([x[3] for x in moi])
+        sortie[h]["plusieurs mots, le premier"] = compte([m[0] for m in longues if comparable(m[0])])
+        sortie[h]["plusieurs mots, les suivants"] = compte([w for m in longues for w in m[1:] if comparable(w)])
+        for nr, source in reperes.items():
+            page = par_page(source)
+            avec = [x for x in moi if x[0] in page]
+            if not avec:
+                continue
+            for s, vrai in debuts.items():
+                d, vues = defaultdict(lambda: [0, 0, 0, 0]), set()
+                for p, f, _, w in avec:
+                    d[f][0] += vrai(w); d[f][1] += 1
+                    if p not in vues:
+                        vues.add(p); d[f][2] += sum(map(vrai, page[p])); d[f][3] += len(page[p])
+                b = R.bilan(d, R.ecart, R.GRAINE, ("cas", "sur", "cas_repere", "sur_repere"))
+                plusieurs = [R.ecart(x) for x in d.values() if x[1] > 1]      # feuilles qui ont plus d'une légende
+                b["feuilles_en_hausse"], b["feuilles_en_baisse"] = sum(x > 0 for x in plusieurs), sum(x < 0 for x in plusieurs)
+                b["feuilles_de_plusieurs_legendes"] = len(plusieurs)
+                sortie[h][f"{s} contre {nr}"] = b
+            if nr == "fins de paragraphe":
+                continue
+            if nr == "paragraphes":                         # la table ne sait plus que « o », « q » ou « autre signe »
+                court = lambda s: [x[:3] + [(x[3][0] if x[3][0] in {"o", "q"} else "-",)] for x in s]
+                d = legende_retrouvee(h, court(leg), court(source), court(source), occupees)
+                sortie[h]["retrouvée contre paragraphes, o et q seuls"] = R.bilan(d, R.part, R.GRAINE, ("cas", "sur"))
+            for egale in (False, True):
+                d = legende_retrouvee(h, leg, source, mots if nr == "cercles" else source, occupees, egale)
+                sortie[h][f"retrouvée contre {nr}{', même longueur' if egale else ''}"] = R.bilan(d, R.part, R.GRAINE, ("cas", "sur"))
+    return sortie
+
+
+def legendes_redistribuees(nom, lignes, tirages=99):
+    """Témoin : les mots de chaque page sont redistribués au hasard entre légendes, paragraphes et cercles. Moyenne et bornes de « retrouvée »,
+    puis nombre de tirages qui font au moins aussi bien que le manuscrit, pour « retrouvée », pour l'excès de o et pour le manque de q."""
+    leg, mots, cercles, occupees = pres_des_dessins(nom, lignes)
+    cas = (("1", "paragraphes", mots), ("2", "paragraphes", mots), ("4", "paragraphes", mots), ("4", "cercles", cercles))
+
+    def mesures(h, source):
+        page = par_page(source)
+        a = [x[3][0] for x in leg if x[2] == h and x[0] in page]
+        b = [w[0] for p in sorted({x[0] for x in leg if x[2] == h} & set(page)) for w in page[p]]
+        s, n = map(sum, zip(*legende_retrouvee(h, leg, source, mots, occupees).values()))
+        return s / n, a.count("o") / len(a) - b.count("o") / len(b), b.count("q") / len(b) - a.count("q") / len(a)
+
+    vrai, alea, pages, v = {(h, nr): mesures(h, s) for h, nr, s in cas}, random.Random(R.GRAINE), defaultdict(list), defaultdict(list)
+    for x in leg + mots + cercles:
+        pages[x[0]].append(x)
+    for _ in range(tirages):
+        for p in sorted(pages):
+            tas = [x[3] for x in pages[p]]
+            alea.shuffle(tas)
+            for x, w in zip(pages[p], tas):
+                x[3] = w
+        for h, nr, s in cas:
+            v[h, nr].append(mesures(h, s))
+    return {f"{h} contre {nr}": {"moyenne": round(sum(x[0] for x in v[h, nr]) / tirages, 4), "minimum": round(min(x[0] for x in v[h, nr]), 4),
+                                 "maximum": round(max(x[0] for x in v[h, nr]), 4), "tirages": tirages,
+                                 "font_aussi_bien": {q: sum(x[i] >= vrai[h, nr][i] for x in v[h, nr]) for i, q in enumerate(("retrouvée", "o", "q"))}}
+            for h, nr, _ in cas}
+
+
+def dans_les_cercles(nom, lignes):
+    """Mots écrits en cercle contre paragraphes de la même main : part de ceux qui commencent par q, par o, et par q après un mot fini par y."""
+    sortie = {}
+    for h in "124":
+        for ou, source in (("cercles", textes(nom, CERCLES)), ("paragraphes", lignes)):
+            d = {k: defaultdict(lambda: [0, 0]) for k in ("q", "o", "q après y")}
+            for L in source:
+                for i, w in enumerate(L["mots"] if L["main"] == h else ()):
+                    if comparable(w):
+                        for k, garde, oui in (("q", True, w[0] == "q"), ("o", True, w[0] == "o"), ("q après y", i and L["mots"][i - 1][-1] == "y", w[0] == "q")):
+                            if garde:
+                                x = d[k][L["feuille"]]; x[0] += oui; x[1] += 1
+            sortie[f"main {h}, {ou}"] = {k: R.bilan(x, R.part, R.GRAINE, ("cas", "sur")) for k, x in d.items()}
+    return sortie
+
+
+def lignes_pleines(lignes):
+    """Lignes suivies d'une autre ligne du paragraphe : m ou g au bout, selon le nombre de mots. Puis, à page égale (poids ab/(a+b)), les lignes
+    plus longues que la médiane contre les plus courtes ; celles qui sont à la médiane sont écartées. Longueur comptée en mots, puis en signes
+    et espaces. « suite ou fin » : à nombre de mots égal, les lignes suivies d'une autre moins les dernières lignes du paragraphe, puis
+    leurs longueurs moyennes en signes et espaces."""
+    d, pages = defaultdict(lambda: defaultdict(lambda: [0, 0])), defaultdict(list)
+    fins, dernier, tailles = defaultdict(lambda: defaultdict(lambda: [0, 0, 0, 0])), defaultdict(lambda: [0, 0, 0, 0]), defaultdict(list)
+    for L in lignes:
+        z = L["mots"][-1][-1]
+        if L["fin_nette"] and z not in R.DOUTEUX and len(L["mots"]) >= 3 and (L["retour"] or L["fin"]):
+            n, oui = len(L["mots"]), z in {"m", "g"}
+            nom = "3 à 8 mots" if n < 9 else "9 à 11 mots" if n < 12 else "12 mots et plus"
+            x = fins[nom][L["feuille"]]; i = 0 if L["retour"] else 2
+            x[i] += oui; x[i + 1] += 1
+            tailles[nom, i].append(sum(map(len, L["mots"])) + n - 1)
+            if L["retour"]:
+                x = d[nom][L["feuille"]]; x[0] += oui; x[1] += 1
+                pages[L["page"], L["feuille"]].append((oui, n, tailles[nom, i][-1]))
+                x = dernier[L["feuille"]]; i = 0 if oui else 2
+                x[i] += len(L["mots"][-1]); x[i + 1] += 1
+    sortie = {nom: R.bilan(v, R.part, R.GRAINE, ("cas", "sur")) for nom, v in sorted(d.items())}
+    for i, quoi in ((1, "mots"), (2, "signes et espaces")):
+        e, gardees = defaultdict(lambda: [0.0, 0.0]), 0
+        for (_, f), v in pages.items():
+            rang = sorted(x[i] for x in v); med = (rang[(len(v) - 1) // 2] + rang[len(v) // 2]) / 2
+            plus, moins = [x[0] for x in v if x[i] > med], [x[0] for x in v if x[i] < med]
+            if plus and moins:
+                poids = len(plus) * len(moins) / (len(plus) + len(moins)); gardees += len(plus) + len(moins)
+                e[f][0] += poids * (sum(plus) / len(plus) - sum(moins) / len(moins)); e[f][1] += poids
+        b = R.bilan({f: [round(x * 2 ** 20) / 2 ** 20 for x in v] for f, v in e.items()}, R.part, R.GRAINE, ("somme", "poids"))
+        sortie["à page égale, en " + quoi] = dict({k: b[k] for k in ("effet", "ic95", "feuilles")}, lignes_gardees=gardees, lignes=sum(map(len, pages.values())))
+    sortie["signes du dernier mot, en m ou g moins les autres"] = R.bilan(dernier, R.ecart, R.GRAINE, ("signes", "mots", "signes_repere", "mots_repere"))
+    for nom in ("3 à 8 mots", "9 à 11 mots"):       # au-delà, trop peu de dernières lignes
+        sortie["suite ou fin, " + nom] = R.bilan(fins[nom], R.ecart, R.GRAINE, ("cas", "sur", "cas_repere", "sur_repere"))
+        sortie["suite ou fin, " + nom]["signes_et_espaces"] = [round(sum(tailles[nom, i]) / len(tailles[nom, i]), 1) for i in (0, 2)]
+    return sortie
+
+
+def avec_les_seuls_signes(lignes, h):
+    """Les épreuves de bord_retrouve et de paragraphe_retrouve avec les seuls signes de chaque règle : tous les autres comptent pour
+    un même signe. Puis lignes_de_suite, où seul compte « même signe » ou « signe différent »."""
+    def reduit(ens, bout):
+        nom = lambda s: s if s in R.DOUTEUX else "x" if s in ens else "-"
+        return [dict(L, mots=[(nom(w[0]),) + w[1:] if bout == 0 else w[:-1] + (nom(w[-1]),) for w in L["mots"]]) for L in lignes]
+    return {"d, y ou s ouvre la ligne": au_bord(reduit({"d", "y", "s"}, 0), h, "debut_ligne"),
+            "m ou g ferme la ligne": au_bord(reduit({"m", "g"}, -1), h, "fin_ligne"),
+            "p, t, k ou f ouvre le paragraphe": au_bord(reduit({"p", "t", "k", "f"}, 0), h, "debut_paragraphe"),
+            "m ou g ne ferme pas le paragraphe": paragraphe_retrouve(reduit({"m", "g"}, -1), h, "dernier_mot"),
+            "deux lignes de suite, même signe ou non": lignes_de_suite(lignes, h, False, egalite_seule=True)}
+
+
+def hautes_du_dernier_cahier(lignes):
+    """Sur les 21 pages de l'étude 146, et comme elle : premier mot de ligne exclu, mots lisibles portant une seule des lettres k, t, p, f
+    et aucune forme traversée. Part de p et f dans les lignes ordinaires, puis dans les premières lignes de paragraphe."""
+    with open(os.path.join(R.RACINE, "research/2026-12-15-blanc-au-dessus/resultats/pages.csv"), encoding="utf-8") as f:
+        pages = {x.split(",")[1] for x in f.read().splitlines()[1:]}
+    d = {q: defaultdict(lambda: [0, 0]) for q in ("lignes ordinaires", "premières lignes de paragraphe")}
+    for L in lignes:
+        for w in L["mots"][1:] if L["page"] in pages else ():
+            hautes = [s for s in w if s in {"k", "t", "p", "f"}]
+            if len(hautes) == 1 and not {"ckh", "cth", "cph", "cfh", *R.DOUTEUX} & set(w):
+                x = d["premières lignes de paragraphe" if L["debut"] else "lignes ordinaires"][L["feuille"]]
+                x[0] += hautes[0] in {"p", "f"}; x[1] += 1
+    return {"pages": len(pages), **{q: R.bilan(v, R.part, R.GRAINE, ("cas", "sur")) for q, v in d.items()}}
+
+
 def epreuve_a_venir(lignes):
     """Lignes ordinaires de suite coupées par UN dessin : nombre de paires et répétitions ATTENDUES du premier signe qui suit le
     dessin si l'on remettait ces lignes dans un ordre quelconque. Le nombre observé n'est ni calculé ni enregistré."""
@@ -684,6 +962,14 @@ def tout():
         "sans_mots_coupes": {f"{n} {h}": sans_mots_coupes(l, h) for n, l in lus.items() for h in MAINS},
         "apres_ligne_courte": {f"{n} {h}": apres_ligne_courte([L for L in l if R.dans(L, h)]) for n, l in lus.items() for h in MAINS},
         "premiere_ligne_de_page": {f"{n} {h}": premiere_ligne_de_page([L for L in l if R.dans(L, h)]) for n, l in lus.items() for h in MAINS},
+        "suites_dans_le_mot": {f"{n} {h}": suites_dans_le_mot([L for L in l if R.dans(L, h)]) for n, l in lus.items() for h in "12345"},
+        "suites_temoin_signes_melanges": {f"{n} {h}": suites_au_hasard([L for L in l if R.dans(L, h)]) for n, l in lus.items() for h in MAINS},
+        "debut_des_legendes": {n: debut_des_legendes(n, l) for n, l in lus.items()},
+        "debut_des_legendes_temoin": {n: legendes_redistribuees(n, l) for n, l in lus.items()},
+        "dans_les_cercles": {n: dans_les_cercles(n, l) for n, l in lus.items()},
+        "lignes_pleines": {f"{n} {h}": lignes_pleines([L for L in l if R.dans(L, h)]) for n, l in lus.items() for h in MAINS},
+        "avec_les_seuls_signes": {f"{n} {h}": avec_les_seuls_signes(l, h) for n, l in lus.items() for h in MAINS},
+        "hautes_du_dernier_cahier": {n: hautes_du_dernier_cahier(l) for n, l in lus.items()},
         "epreuve_a_venir": {f"{n} {h}": epreuve_a_venir([L for L in l if R.dans(L, h)]) for n, l in lus.items() for h in MAINS},
     }
 

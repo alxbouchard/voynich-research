@@ -19,6 +19,29 @@ La page [Les règles des scribes](REGLES_DES_SCRIBES.md) réunit cette étude et
 
 Trois objections ont demandé un calcul, ajouté à `detail.py` : un autre découpage des signes, les mots peut-être coupés en deux et les paragraphes choisis par les transcripteurs. Les règles tiennent dans les trois cas.
 
+**Ajout du même jour.** La page publiée au commit `2432f242` donnait neuf règles. Une nouvelle lecture des études a montré des oublis. La règle 10 est ajoutée : un mot écrit seul près d’un dessin commence souvent par `o`, presque jamais par `q`. Elle vient de la [phase 23](../voynich_phase23/RAPPORT.md), dont le plan était écrit avant le calcul, sur des pages déjà connues, et d’un compte par scribe ajouté à `detail.py`. Elle s’approche des trois preuves, mais repose sur trop peu de feuilles. Le nombre de règles à trois preuves reste donc sept.
+
+Autres ajouts :
+
+- règle 1 : les suites de `i` et les deux familles de signes ([fiche 15](https://github.com/alxbouchard/voynich-research/issues/15#issuecomment-7837718654)) ;
+- règle 2 : le sens des cercles (étude 159) ;
+- règle 4 : l’essai de l’étude 84 ;
+- règles 5 et 9 : la longueur des lignes ;
+- règle 8 : la rareté de `e` après `p` et `f`, et l’idée d’une abréviation (étude 145) ;
+- les étoiles rouges et claires (étude 111) et trois procédés écartés (études 87 et 102, phase 47).
+
+Phrases publiées au commit `2432f242` et corrigées :
+
+- règle 1 : `m` ferme le mot 95 fois sur 100 dans IT, et non « au moins 96 » ;
+- règle 6 : un poème latin n’écarte l’effet du vers que pour les scribes 1 et 2 ;
+- règle 7 : la grande lettre ajoutée n’est pas « ce qui prédit le mieux ». Dans l’étude 81, un mélange de cette idée et du mot choisi tel quel fait un peu mieux ;
+- règle 8 : le blanc au-dessus n’explique sans doute qu’une partie de `p` et `f`, et un simple échange reste possible pour `cph` et `cfh` ;
+- « le scribe 3 marque le plus les bords de ligne » : vrai pour les règles 4 et 5, faux pour la 6 ;
+- « les bords du dessin ressemblent à ceux d’un espace ordinaire » : inexact, car le mot qui suit un dessin commence autrement ;
+- tableau : sauf pour la règle 8, les épreuves ajoutées lisent tous les signes placés au bord, pas seulement ceux de la règle. Avec ceux-ci seuls, elles réussissent souvent moins, mais toujours mieux que le hasard.
+
+Sept autres instances de Claude ont relu ces ajouts en trois fois avant leur publication. Leurs 102 remarques signalaient des erreurs, des formules trop fortes et des phrases peu claires. Aucun humain indépendant n’a relu.
+
 `docs/BILAN.md` compte maintenant 163 études. `NOTICE.md` et `README.md` disent que les études 162 et 163 ont été faites avec Claude (Anthropic). `tools/check_handoff.py` contrôle aussi les liens de la page.
 
 ## 22 décembre 2026 UTC · Études 68, 75, 76, 78, 79 et 83 · Errata sur le texte de Timm et Schinner

@@ -4,7 +4,7 @@
 
 ## 22 décembre 2026 · But du projet et règles des scribes
 
-Le responsable du dépôt précise le but : expliquer comment le texte a été produit et prouver les règles que suivaient ses scribes, non le déchiffrer. La page [Les règles des scribes](REGLES_DES_SCRIBES.md) donne pour chaque règle ce qu’on voit, l’explication écartée et celle qui reste possible. Sept règles ont trois preuves sur quatre. Aucune n’a encore la quatrième. Cinq épreuves y sont proposées. Les quatre premières demandent une prédiction écrite d’avance et assez de cas pour conclure dans les deux sens. La cinquième dira seulement ce qu’un vrai texte peut faire. Les décisions ci-dessous restent valables.
+Le responsable du dépôt précise le but : expliquer comment le texte a été produit et prouver les règles que suivaient ses scribes, non le déchiffrer. La page [Les règles des scribes](REGLES_DES_SCRIBES.md) donne pour chaque règle ce qu’on voit, l’explication écartée et celle qui reste possible. Sept règles sur dix ont trois preuves sur quatre. Aucune n’a encore la quatrième. Cinq épreuves y sont proposées. Les quatre premières demandent une prédiction écrite d’avance et assez de cas pour conclure dans les deux sens. La cinquième dira seulement ce qu’un vrai texte peut faire. Les décisions ci-dessous restent valables.
 
 ## 20 décembre 2026 · Décision après le Round 8 bis
 

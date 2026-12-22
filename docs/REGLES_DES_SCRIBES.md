@@ -2,7 +2,7 @@
 
 **Le but du projet.** Expliquer comment le texte du Voynich a été produit, et prouver les règles que suivaient ses scribes. Le déchiffrer n’est pas le but.
 
-**Où on en est, le 22 décembre 2026.** On sait en partie ce que faisaient les scribes. On ne sait pas encore pourquoi. Sept règles ont trois preuves sur quatre :
+**Où on en est, le 22 décembre 2026.** On sait en partie ce que faisaient les scribes. On ne sait pas encore pourquoi. Sept règles sur dix ont trois preuves sur quatre (pour les règles 4 à 8, la troisième reste à confirmer) :
 
 - dans le mot, chaque signe a sa place (règle 1) ;
 - la fin d’un mot oriente le début du suivant (2) ;
@@ -10,11 +10,15 @@
 - deux lignes de suite évitent de s’ouvrir par le même signe (6) ;
 - le paragraphe s’ouvre le plus souvent par `p`, `t`, `k` ou `f` (7), et `p` et `f` se concentrent dans sa première ligne (8).
 
+Restent les règles 3, 9 et 10 :
+
+- le lien entre deux mots s’arrête au bout de la ligne (3) : deux preuves sur trois, car il n’y a rien à prédire ;
+- `m` et `g` se font rares en fin de paragraphe (9) : vu chez deux scribes seulement ;
+- près d’un dessin, un mot écrit seul commence souvent par `o`, presque jamais par `q` (10) : proche des trois preuves, mais sur trop peu de feuilles.
+
 **Ce qui manque.** La quatrième preuve. Pour chaque règle, une explication concurrente est écartée, mais une autre reste possible.
 
-**La suite.** Cinq épreuves, juste après le tableau.
-
-**Pour lire cette page.** Deux transcriptions, ZL et IT, recopient le manuscrit signe par signe. `q`, `m` ou `ch` y sont des noms de signes, pas des sons. `p`, `t`, `k` et `f` sont les « grandes lettres ». Les scribes sont les « mains » reconnues par Lisa Fagin Davis. Les 4 et 5 ont trop peu de pages pour être jugés. Les pages A et B sont deux façons d’écrire distinguées par Prescott Currier.
+**Pour lire cette page.** Deux transcriptions, ZL et IT, recopient le manuscrit signe par signe. `q`, `m` ou `ch` y sont des noms de signes, pas des sons. `p`, `t`, `k` et `f` sont les « grandes lettres ». Lisa Fagin Davis distingue cinq « mains » : ce sont nos cinq scribes. Les 4 et 5 ont trop peu de paragraphes pour être jugés. Le 4 ne compte que pour ses textes en cercle (règle 2) et ses légendes (règle 10). Prescott Currier distingue deux façons d’écrire, celle des pages A et celle des pages B. Une « feuille », pliée en deux, fait en général quatre pages.
 
 ## Aucune règle n’a encore ses quatre preuves
 
@@ -23,7 +27,9 @@
 3. **Elle prédit.** On cache une partie du texte. Les habitudes des *autres* scribes la retrouvent mieux que le hasard.
 4. **Elle résiste.** On a testé les autres explications, et elles échouent.
 
-Les neuf règles existent. Toutes sont partagées, sauf la 9, qu’on ne voit que chez les scribes 2 et 3. Le tableau donne la troisième preuve, puis ce qui manque à la quatrième. « Prédit » : sur 100 choix entre deux possibilités, combien tombent juste, du scribe le plus bas au plus haut. Le hasard donnerait 50.
+Les dix règles existent. Huit sont partagées. La 9 ne se voit que chez les scribes 2 et 3. La 10 se voit chez les scribes 1, 2 et 4, mais sur trois, cinq et une feuilles. L’étude en demande quatre par scribe, et le livre n’en a pas plus.
+
+Le tableau donne la troisième preuve, puis ce qui manque à la quatrième. « Prédit » : sur 100 choix entre deux possibilités, combien tombent juste, du scribe le plus bas au plus haut (2 et 3 pour la règle 9 ; 1, 2 et 4 pour la 10). Le hasard donnerait 50.
 
 | Règle | Prédit | Reste à savoir |
 |---|---|---|
@@ -34,35 +40,39 @@ Les neuf règles existent. Toutes sont partagées, sauf la 9, qu’on ne voit qu
 | 5. `m` et `g` viennent surtout en bout de ligne | 58 à 65 * | Faute de place ? |
 | 6. Deux lignes de suite évitent le même début | 57 à 62 * | L’œil, un ordre ou le contenu ? |
 | 7. Le paragraphe s’ouvre souvent par `p`, `t`, `k` ou `f` | 93 à 94 * | Lettre ajoutée, ou mots à part ? |
-| 8. `p` et `f` se concentrent en première ligne | 82 à 85 * | À cause du blanc au-dessus ? |
+| 8. `p` et `f` se concentrent en première ligne | 82 à 85 * | En partie le blanc au-dessus ? |
 | 9. `m` et `g` se font rares en fin de paragraphe | 57 à 66 * | Parce que la ligne est courte ? |
+| 10. Près d’un dessin, un mot seul commence souvent par `o` | 70 à 82 * | Des mots à part, ou une mise en page ? |
 
-\* Épreuve ajoutée après les premiers résultats, donc à confirmer. Au bord de la ligne ou du paragraphe, elle répète en grande partie la deuxième preuve. Celles des règles 1 et 2 étaient prévues au protocole. La règle 3 dit qu’un lien disparaît : il n’y a rien à prédire, et trois preuves lui suffiront.
+\* Épreuve ajoutée après les premiers résultats, donc à confirmer. Elle répète en grande partie la deuxième preuve. Sauf pour la règle 8, elle lit tous les signes placés au bord (de la ligne, du paragraphe ou de la légende), pas seulement ceux de la règle. Avec ceux-ci seuls, elle réussit encore 55 à 91 fois sur 100. Seules les épreuves des règles 1 et 2 étaient prévues au protocole. La règle 3 dit qu’un lien disparaît : il n’y a rien à prédire, et trois preuves lui suffiront.
 
 ## Les prochaines épreuves
 
 1. **Le signe du dessus** (règle 6). Quand un dessin coupe la ligne, la suite forme un second bord gauche. Le scribe y évite-t-il aussi le signe du dessus ? Un oui parlerait pour l’œil. Un non, plutôt pour un ordre propre aux débuts de ligne. Le scribe 1 a assez de cas : 187 paires de lignes. Le résultat n’a pas été regardé.
 2. **La place à droite** (règles 5 et 9). Mesurer sur les photos, sur beaucoup de lignes et aussi en fin de paragraphe, si `m` et `g` viennent quand la place manque.
-3. **La place au-dessus** (règle 8). Refaire chez les scribes 1 et 2 la mesure que l’étude 146 a faite dans le dernier cahier, en annonçant ce qu’on attend devant `ch` et ailleurs.
+3. **La place au-dessus** (règle 8). Refaire chez les scribes 1 et 2 la mesure que l’étude 146 a faite dans le dernier cahier, en annonçant ce qu’on attend devant `ch` et ailleurs. Mesurer aussi si l’espace est plus grand entre deux paragraphes qu’entre deux lignes ordinaires.
 4. **Un autre découpage des signes** (règle 1). Recompter avec la transcription v101, qui découpe l’écriture autrement.
 5. **De vrais textes écrits ligne par ligne** (règles 3 et 6). Listes, recettes et poèmes du XVe siècle. Cette épreuve dira seulement si un vrai texte peut suivre ces règles.
 
-Les règles 2, 4 et 7 n’ont pas encore d’épreuve prévue.
+Les règles 2, 4, 7 et 10 n’ont pas encore d’épreuve prévue.
 
 ## Règle par règle
 
-Sauf mention contraire, les chiffres viennent de l’[étude 163](../research/2026-12-22-regles-des-scribes/RAPPORT.md). « 42 à 57 % » : du scribe le plus bas au plus haut.
+Sauf mention contraire, les chiffres viennent de l’[étude 163](../research/2026-12-22-regles-des-scribes/RAPPORT.md) et de la transcription ZL. Avec IT, presque tous les pourcentages sont les mêmes à deux points près. « 42 à 57 % » : du scribe le plus bas au plus haut.
 
 ### 1. Chaque signe a sa place dans le mot
 
-- **On voit.** `q` ouvre le mot, `n` et `m` le ferment, au moins 96 fois sur 100. Les autres signes ont aussi un ordre habituel. Appris chez les autres scribes, il est respecté 83 à 89 fois sur 100. Le hasard donnerait 50, les lettres du latin 63.
+- **On voit.** `q` ouvre le mot, `n` et `m` le ferment, au moins 95 fois sur 100. Les autres signes ont aussi un ordre habituel. Appris chez les autres scribes, il est respecté 83 à 89 fois sur 100. Le hasard donnerait 50, les lettres du latin 63.
+- **Exemple.** Les petits traits notés `i` viennent après un `a` 90 à 97 fois sur 100, et un `n` les ferme 83 à 90 fois. D’où les finales `ain` et `aiin`, si fréquentes.
+- **Deux familles alternent.** `a`, `e`, `o`, `y` et `n` d’un côté, tous les autres signes de l’autre. Si `ee` ou `iii` comptent pour un seul signe, on change de famille 82 à 86 fois sur 100 dans le mot ([fiche 15](https://github.com/alxbouchard/voynich-research/issues/15#issuecomment-7837718654)). À elle seule, la place habituelle de chaque signe donnerait 60. Ce n’est pas propre au manuscrit : compté lettre par lettre, il tombe à 81, et un poème latin et sept textes inventés sur 38 le dépassent ([même fiche](https://github.com/alxbouchard/voynich-research/issues/15#issuecomment-7837741288)).
 - **Écarté.** Un effet de notre façon de compter. Si `qo` ou `ain` comptent comme un seul signe, l’ordre tient aussi bien (81 à 88).
 - **Encore possible.** Les transcripteurs ont décidé ce qui forme un signe. Un autre découpage de l’écriture donnerait peut-être moins d’ordre.
 
 ### 2. La fin d’un mot oriente le début du suivant
 
 - **On voit.** On prend deux couples de mots voisins sur une page, et on cache qui suit qui. Les habitudes des autres scribes les retrouvent 60 à 65 fois sur 100, contre 50 au hasard.
-- **Exemple.** Après un mot en `y`, un mot sur trois commence par `q` chez les scribes 2 et 3, un sur six chez le 1. Après les autres fins, c’est moins d’un sur dix.
+- **Exemple.** Après un mot fini par `y`, un mot sur trois commence par `q` chez les scribes 2 et 3, un sur six chez le 1. Après les autres fins, c’est moins d’un sur dix.
+- **Même en cercle.** Chez le scribe 4, des textes tournent autour des dessins. Entre le sens donné par les transcriptions et le sens inverse, les habitudes des autres scribes choisissent le premier pour 32 à 38 cercles sur 41, selon les espaces douteux ([étude 159](../research/2026-12-15-le-debut-du-cercle/RAPPORT.md)). Le hasard en donnerait une vingtaine. Mais ces cercles tiennent sur quatre feuilles.
 - **Écarté.** Le vocabulaire de la page, puisque les deux couples en viennent. Des couples appris par cœur : le lien existe aussi entre deux mots jamais vus ensemble. Des mots coupés en deux, comme `or aiin` : sans eux, il reste 58 à 63.
 - **Encore possible.** Une langue ou un code. Un poème latin montre un lien aussi fort (64), en partie à cause du vers. La prose latine de Pline en a moins (54).
 - **Il manque.** Une prédiction qui sépare une langue ou un code d’une simple habitude d’écriture. Et vérifier sur les photos que les blancs entre les mots sont au bon endroit.
@@ -77,46 +87,56 @@ Sauf mention contraire, les chiffres viennent de l’[étude 163](../research/20
 
 - **On voit.** Ces signes ouvrent 42 à 57 % des lignes, sans compter la première du paragraphe. À l’intérieur de la ligne, ils n’ouvrent que 7 à 22 % des mots.
 - **Écarté.** La longueur des mots. À longueur égale, l’écart reste.
-- **Encore possible.** Le scribe ajoutait un signe devant le mot. Ou le mot commençait déjà ainsi, choisi par le scribe ou imposé par le texte. Un mélange des deux prédit le mieux ([étude 81](../research/2026-12-26-debuts-de-ligne/RAPPORT.md)). Reste à compter la part de chacun.
+- **Encore possible.** Le scribe ajoutait un signe devant le mot. Ou le mot commençait déjà ainsi, choisi par le scribe ou imposé par le texte. Un mélange des deux prédit le mieux ([étude 81](../research/2026-12-26-debuts-de-ligne/RAPPORT.md)). L’[étude 84](../research/2026-12-12-initiales-masquees/RAPPORT.md) a ôté le premier signe de la ligne pour mieux prévoir le mot suivant : résultat partagé. Et cet essai manque souvent un vrai ajout. Il ne tranche donc pas. Reste à compter combien de ces signes ont été ajoutés.
 
 ### 5. `m` et `g` viennent surtout en bout de ligne
 
 - **On voit.** `m` ou `g` termine 14 à 30 % des lignes, sans compter la dernière du paragraphe. À l’intérieur de la ligne, c’est moins de 2 % des mots.
 - **Un pari réussi.** Dans le dernier cahier, sur des mots longs que les deux transcriptions lisent pareil, on a caché le signe qui suit `da` et annoncé `m` en bout de ligne. C’était juste [25 fois sur 34](../research/2026-11-18-dam-en-fin-de-ligne/RAPPORT.md). Ailleurs, `m` n’était là que 8 fois sur 212.
 - **Écarté.** La longueur des mots. À longueur égale, le hasard mettrait `m` en bout de ligne [74 fois, on l’y voit 179 fois](https://github.com/alxbouchard/voynich-research/issues/17#issuecomment-7855102212).
-- **Encore possible.** Le manque de place à droite. Deux essais ([fiche 17](https://github.com/alxbouchard/voynich-research/issues/17#issuecomment-7855102212), [fiche 21](https://github.com/alxbouchard/voynich-research/issues/21#issuecomment-7869645306)) avaient trop peu de lignes pour en juger.
+- **Encore possible.** Le manque de place à droite. Deux essais ([fiche 17](https://github.com/alxbouchard/voynich-research/issues/17#issuecomment-7855102212), [fiche 21](https://github.com/alxbouchard/voynich-research/issues/21#issuecomment-7869645306)) avaient trop peu de lignes pour en juger. Nos comptes ne tranchent pas non plus. Chez le scribe 3, les lignes qui ont le plus de mots finissent plus souvent par `m` ou `g` (10 points de plus), mais pas celles qui ont le plus de signes. Et compter n’est pas mesurer la place.
 
 ### 6. Deux lignes de suite évitent le même début
 
 - **On voit.** Deux lignes de suite s’ouvrent par le même signe 54 fois au lieu de 132 chez le scribe 1, 64 au lieu de 118 chez le 2, 75 au lieu de 96 chez le 3. Chez le 3, l’effet est faible dans le dernier cahier. Il paraît plus fort ailleurs, mais sur deux feuilles seulement.
 - **Vu aussi par d’autres.** Casey Handmer dit retrouver cet évitement sur des pages mises à part ([fiche 32](https://github.com/alxbouchard/voynich-research/issues/32#issuecomment-7908474881)). Nous ne l’avons pas vérifié.
-- **Écarté.** Une suite naturelle de la copie ou des vers. Deux textes écrits par un programme sans message, et un poème latin, n’évitent rien de tel.
-- **Encore possible.** Le scribe évitait à l’œil le signe du dessus. Ou il suivait un ordre : après une ligne en `o`, la suivante s’ouvre par `q` [119 fois, contre 69 dans l’autre sens](https://github.com/alxbouchard/voynich-research/issues/32#issuecomment-7885670170). Ou le contenu l’imposait.
+- **Écarté.** Un simple effet de la copie : deux programmes qui recopient des mots et les retouchent, sans message, n’évitent rien de tel. Un effet du vers aussi, d’après un poème latin, mais seulement pour les scribes 1 et 2.
+- **Encore possible.** Le scribe évitait à l’œil le signe du dessus. Ou il suivait un ordre : après une ligne ouverte par `o`, la suivante s’ouvre par `q` [119 fois, contre 69 dans l’autre sens](https://github.com/alxbouchard/voynich-research/issues/32#issuecomment-7885670170). Ou le contenu l’imposait.
 
 ### 7. Le paragraphe s’ouvre le plus souvent par `p`, `t`, `k` ou `f`
 
 - **On voit.** C’est le cas de 84 à 89 % des paragraphes, contre 7 à 12 % des autres lignes.
 - **Écarté.** Un choix des transcripteurs. Ils décident où commence un paragraphe, peut-être en voyant la grande lettre. Mais la première ligne de chaque page, que personne n’a eu à choisir, s’ouvre ainsi dans 87 à 96 % des cas.
-- **Encore possible.** Une grande lettre ajoutée devant un mot ordinaire : c’est ce qui prédit le mieux ([étude 81](../research/2026-12-26-debuts-de-ligne/RAPPORT.md)). Mais le reste devrait alors être un mot connu aussi souvent qu’ailleurs. Il l’est moins : 62 fois sur 100 au lieu de 68 dans les pages B, 54 au lieu de 67 dans les pages A. L’étude 81 disait sa règle remplie. Une de ses deux conditions ne l’est pas.
+- **Encore possible.** Une grande lettre ajoutée devant un mot ordinaire : cela prédit bien mieux qu’un mot choisi tel quel ([étude 81](../research/2026-12-26-debuts-de-ligne/RAPPORT.md)). Mais, cette lettre ôtée, le reste devrait se retrouver ailleurs dans le livre aussi souvent qu’un mot ordinaire : 84 fois sur 100 dans les pages B, 76 dans les pages A. On ne l’y retrouve que 62 et 54 fois. L’ajout n’explique donc pas tout.
 - **Il manque.** Tester deux autres idées : la grande lettre remplace le premier signe, ou ces mots forment une liste à part.
 
 ### 8. `p` et `f` se concentrent dans la première ligne
 
 - **On voit.** Même sans compter le premier mot, 17 à 21 % des mots de la première ligne contiennent `p` ou `f`. Dans les autres lignes, c’est 1 %.
-- **Écarté.** De simples `k` et `t` écrits plus haut. Devant `ch`, `p` et `f` s’ajoutent à eux au lieu de les remplacer. Ailleurs, `k` recule, mais pas `t`. Ce partage a été trouvé après coup.
-- **Encore possible.** Le blanc au-dessus compte. Dans le dernier cahier, sur la première ligne des paragraphes, `p` et `f` font 14 % des grandes lettres sous du texte et 31 % sous du blanc ([étude 146](../research/2026-12-15-blanc-au-dessus/RAPPORT.md)).
+- **Écarté.** De simples `k` et `t` écrits plus haut. Après `k` ou `t`, `e` vient 23 à 39 fois sur 100. Après un `p` ou un `f` simple, moins d’une fois sur 100. Et devant `ch`, la première ligne gagne des `p` et des `f` sans vraiment perdre de `k` ni de `t`. Ailleurs, elle perd des `k`, mais pas de `t`. Cette distinction a été faite après coup. Pour les formes croisées `cph` et `cfh`, un simple échange avec `ckh` et `cth` reste possible : `e` les suit aussi souvent, et le total des quatre ne bouge guère.
+- **Encore possible, sans doute en partie.** Le blanc au-dessus. Dans le dernier cahier, `p` et `f` font 31 % des grandes lettres de la première ligne quand il y a du blanc au-dessus, et 14 % quand il y a du texte ([étude 146](../research/2026-12-15-blanc-au-dessus/RAPPORT.md)). Mais dans les autres lignes, qui ont aussi du texte au-dessus, c’est 2 %.
+- **Autre possibilité, avec trois obstacles.** Une abréviation : Lisa Fagin Davis propose de lire `p` comme `ke` et `f` comme `te` ([étude 145](../research/2026-12-15-lettres-abregees/RAPPORT.md)). Mais `te` n’est pas plus rare dans la première ligne. `ke` l’est, mais les autres `k` le sont au moins autant. Les formes longues de `pch` et `fch`, `kech` et `tech`, n’existent presque pas ailleurs : un mot sur 200 au plus. Et un autre `e` suit `ke` ou `te` environ une fois sur deux, alors que `pe` et `fe` sont presque absents.
 
 ### 9. `m` et `g` se font rares à la fin du paragraphe
 
 - **On voit.** Chez le scribe 2, 6,5 % des paragraphes finissent par `m` ou `g`, contre 15,5 % des autres lignes. Chez le 3, c’est 7,8 % contre 30,4 %. Chez le 1, pas de différence.
 - **Écarté.** La longueur du dernier mot. À longueur égale, il reste [16 points d’écart](https://github.com/alxbouchard/voynich-research/issues/21#issuecomment-7869559909) dans les pages B.
-- **Encore possible.** La dernière ligne est souvent courte, et `m` pourrait marquer une ligne pleine. Entre lignes presque pleines, l’écart diminue et devient incertain ([proposition 41](https://github.com/alxbouchard/voynich-research/pull/41)).
+- **Encore possible.** La dernière ligne est souvent courte, et `m` pourrait marquer une ligne pleine. Entre lignes presque pleines, l’écart diminue et devient incertain ([proposition 41](https://github.com/alxbouchard/voynich-research/pull/41)). À nombre de mots égal (9 à 11), il reste un écart chez le scribe 3 : 11 % contre 28 % dans ZL, 17 % contre 29 % dans IT. Mais ces fins de paragraphe sont aussi plus courtes : 53 signes contre 61, espaces compris. Le scribe 2 a trop peu de cas.
+
+### 10. Près d’un dessin, un mot seul commence souvent par `o`
+
+- **On voit.** Ces mots seuls sont les légendes des pots et des morceaux de plantes, des bains, des étoiles et du zodiaque. On les compare aux paragraphes de la même page. `o` ouvre 52 % des légendes chez le scribe 1, 63 % chez le 2 et 69 % chez le 4, contre 16 à 23 % des mots de paragraphe. `q` fait l’inverse : 3 % au plus, contre 13 à 29 %.
+- **Vrai sur les neuf feuilles comparables.** Elles ont des paragraphes et plusieurs légendes. Une seule est du scribe 4, car la plupart de ses légendes n’ont pas de paragraphe sur leur page. Mais `o` les ouvre aussi plus souvent que ses mots écrits en cercle : 76 % contre 42 %, sur quatre feuilles.
+- **Un test fixé d’avance, sur des pages déjà connues.** La [phase 23](../voynich_phase23/RAPPORT.md) avait retrouvé cet écart d’un cahier à l’autre, entre mots de même page et de même longueur.
+- **Écarté.** Un simple début de ligne : sur ces pages, `o` n’ouvre que 7 à 12 % des lignes ordinaires des scribes 1 et 2. Un mot ordinaire privé de son `q` : même en comptant `qo` avec `o`, les légendes restent devant sur les neuf feuilles (52 à 71 % contre 34 à 45 %).
+- **Encore possible.** Des mots d’une autre sorte, des noms par exemple. Ou une façon d’ouvrir une légende : quand elle a plusieurs mots, `o` ouvre le premier 51 fois sur 73, les suivants 14 fois sur 85. La phase 23 montre qu’une telle convention, sans aucun message, suffit à créer cet écart. Ou, en partie, un effet de fin : sur ces pages, le dernier mot d’un paragraphe commence aussi par `o` une fois sur trois (scribes 1 et 2). `q`, lui, est rare aussi dans les textes en cercle.
+- **Une liste à part.** Dans la marge du f66r, quinze mots seuls ne sont rattachés à aucun dessin : la règle ne dit rien d’eux. Aucun ne commence par `o`, quatre commencent par `q`. C’est une seule page, du scribe 5.
 
 ## Ce qui change d’un scribe à l’autre
 
-- **La force.** Le scribe 3 marque le plus les bords de ligne, le scribe 1 le moins.
+- **La force.** Le scribe 3 suit le plus les règles 4 et 5, le scribe 1 la règle 6.
 - **Les mots en `edy`.** Le scribe 1 n’en écrit presque jamais (0,2 % de ses mots), les scribes 2 et 3 souvent (20 et 13 %). Mais la personne ne fait pas tout. Le scribe 2 en écrit 13 % dans les plantes et 26 % dans les bains. Et le seul feuillet A du scribe 3 n’en a presque pas (0,8 %).
-- **`k` après `l`.** Après un mot en `l`, les scribes 2 et 3 recherchent un mot en `k` (2,5 et 2,9 fois le hasard), le scribe 1 l’évite (0,6). C’est le seul des 37 raccords mesurables où ils s’opposent. Mais chez les scribes 2 et 3, la transcription ZL doute là de près d’un espace sur deux : c’était peut-être un seul mot.
+- **`k` après `l`.** Après un mot fini par `l`, les scribes 2 et 3 recherchent un mot commencé par `k` (2,5 et 2,9 fois le hasard), le scribe 1 l’évite (0,6). C’est le seul des 37 enchaînements mesurables où ils s’opposent. Mais chez les scribes 2 et 3, la transcription ZL doute là de près d’un espace sur deux : c’était peut-être un seul mot.
 
 Le scribe 1 n’a écrit que des pages A, les deux autres presque seulement des pages B. On ne peut donc pas dire si ces différences viennent de la personne, du groupe ou du sujet.
 
@@ -124,36 +144,49 @@ Le scribe 1 n’a écrit que des pages A, les deux autres presque seulement des 
 
 - **La main s’adapte à la place.** Dans le dernier cahier, la barre d’un `k` ou d’un `t` est plus haute là où il y a du blanc au-dessus, dans 88 comparaisons sur 110 ([étude 146](../research/2026-12-15-blanc-au-dessus/RAPPORT.md)).
 - **Après un dessin, le mot commence autrement.** Hors premières lignes de paragraphe, aucun des 586 mots placés là ne commence par une grande lettre. MarcoP avait [signalé cette rareté en 2019](https://github.com/alxbouchard/voynich-research/issues/23#issuecomment-7892401224).
-- **Rien ne montre un mot coupé par un dessin.** Les bords du dessin ressemblent à ceux d’un espace ordinaire. Une coupure sur quatre reste possible ([étude 92](../research/2026-12-14-autour-des-tiges/RAPPORT.md)).
+- **Rien ne montre un mot coupé par un dessin.** Aux deux bords du dessin, les signes sont en général ceux d’une fin et d’un début de mot, pas ceux d’un milieu. Mais il reste possible qu’un dessin sur quatre coupe un mot ([étude 92](../research/2026-12-14-autour-des-tiges/RAPPORT.md)).
 - **Un mot revient sous lui-même.** Dans les pages B, un mot revient au même rang de la ligne suivante 1,7 fois plus que par hasard ([étude 78](../research/2026-12-18-listes-et-nombres/RAPPORT.md)). C’est l’inverse de la règle 6, mesurée seulement au bord gauche.
 - **Répéter un mot ne gêne pas.** Le même mot revient deux fois de suite au moins aussi souvent que par hasard. Quarante-sept extraits latins et italiens l’évitent presque toujours ([étude 76](../research/2026-12-16-repertoire/RAPPORT.md)).
 - **Un faible lien passe d’une ligne à l’autre.** Le dernier mot d’une ligne et le premier de la suivante finissent par le même signe 1,1 fois plus que par hasard. C’est trop peu pour remettre les lignes dans l’ordre ([étude 155](../research/2026-12-15-fins-de-ligne/RAPPORT.md)).
 - **Le travail se faisait peut-être par feuille pliée.** Les deux moitiés d’une même feuille partagent plus de mots que deux feuillets voisins ([proposition 41](https://github.com/alxbouchard/voynich-research/pull/41)).
 - **L’écriture dérive en descendant la page.** Dans le dernier cahier, parmi les mots en `dy` ou `ey`, la part de `dy` passe de 62 % en haut à 49 % en bas ([fiche 14](https://github.com/alxbouchard/voynich-research/issues/14#issuecomment-7833573739)).
+- **Les étoiles de la marge alternent.** Dans le dernier cahier, un centre rouge, puis un clair, et ainsi de suite. La page f103r suit un autre ordre. Sur les 22 autres, 17 n’ont aucune faute. Des assistants IA ont relevé les couleurs sur photo. On ne sait pas si le peintre était le scribe ([étude 111](../research/2026-12-14-rouge-et-lune/RAPPORT.md)).
 
 ## Ce qui ne prouve pas une règle
 
 - **Un premier mot plus long.** Un mot long déborde et passe à la ligne : la prose latine fait pareil. Un signe ajouté en tête de ligne (règle 4) allonge aussi le mot. Rien ne sépare encore ces deux causes.
-- **Des voisins presque identiques.** Les scribes 1 et 3 en ont plus que par hasard. Un roman français en a encore plus, quatre autres textes ordinaires en ont moins. Ce n’est pas une preuve de copie ([proposition 41](https://github.com/alxbouchard/voynich-research/pull/41)).
-- **Un nombre de signes fixe par groupe de lignes.** Vu sur une page, avec une seule façon de transcrire. Pas retrouvé dans 32 autres paragraphes ([étude 154](../research/2026-12-15-le-compte-des-lignes/RAPPORT.md)).
+- **Des voisins presque identiques.** Les scribes 1 et 3 en ont plus que par hasard. Sur une même ligne, un roman français en a encore plus, quatre autres textes ordinaires en ont moins. Ce n’est pas une preuve de copie ([proposition 41](https://github.com/alxbouchard/voynich-research/pull/41)).
+- **Un nombre de signes fixe par groupe de lignes.** Vu sur une page, dans ZL et dans IT. Deux autres façons de transcrire ne le montrent pas, et 32 autres paragraphes non plus ([étude 154](../research/2026-12-15-le-compte-des-lignes/RAPPORT.md)).
 
 ## Aucun procédé essayé ne suffit
 
-Le plus ressemblant recopie des mots proches et les retouche ([étude 79](../research/2026-12-19-fabrication/RAPPORT.md)). Mais on lui a donné les règles 1 à 5 et la 7 : il part de vrais mots du manuscrit, et on lui a dicté le lien entre voisins et les signes des bords. Il rate la règle 6 et, dans les pages B, la 9. Pour la 8, il va dans le bon sens, mais cinq à huit fois trop faiblement. Le texte publié par Timm et Schinner vient d’un autre programme. Il n’a presque pas de lien entre voisins, pas de signes propres au début de ligne et aucun évitement.
+Le plus ressemblant recopie des mots proches et les retouche ([étude 79](../research/2026-12-19-fabrication/RAPPORT.md)). Mais on lui a donné les règles 1 à 5 et la 7 : il part de vrais mots du manuscrit, et on lui a dicté le lien entre voisins et les signes des bords. Il rate la règle 6 et, dans les pages B, la 9. Pour la 8, il va dans le bon sens, mais cinq à huit fois trop faiblement. Il n’écrit pas de légendes, donc la 10 n’est pas testée. Le texte publié par Timm et Schinner vient d’un autre programme. Il n’a presque pas de lien entre voisins, pas de signes propres au début de ligne et aucun évitement.
 
-Quatre autres sont écartés, dans la forme essayée :
+Sept autres sont écartés, dans la forme essayée :
 
 - tourner cran par cran une roue de fins de mots ([étude 77](../research/2026-12-17-roues-combinatoires/RAPPORT.md)) ;
 - remplir une table en colonnes, ou une liste où reviennent les mêmes formules ([étude 78](../research/2026-12-18-listes-et-nombres/RAPPORT.md)) ;
 - coller souvent le début d’un mot à la fin de son voisin ([étude 133](../research/2026-12-15-sens-de-copie/RAPPORT.md)) ;
-- recopier quatre mots en retouchant le premier ([Round 8 bis](../research/2026-12-20-round-8b/README.md)).
+- recopier quatre mots en retouchant le premier ([Round 8 bis](../research/2026-12-20-round-8b/README.md)) ;
+- noter la même chose par plusieurs signes, pris à tour de rôle sans exception ([étude 102](../research/2026-12-14-rotation-des-signes/RAPPORT.md)) ;
+- chiffrer avec un cadran que les signes ramènent eux-mêmes au même repère à chaque bout de ligne, sous ses formes simples ([étude 87](../research/2026-12-13-retour-au-repere/RAPPORT.md)). Un cadran remis au repère à la main n’est pas exclu ;
+- chiffrer avec la table publiée du « Naibbe », un chiffre moderne fait pour ressembler au Voynich ([phase 47](../voynich_phase47/RAPPORT.md)).
 
-**Une bonne explication devra produire les neuf règles à la fois, sans qu’on les lui donne une par une.**
+**Une bonne explication devra produire les dix règles à la fois, sans qu’on les lui donne une par une.**
 
 ## Sources
 
-Comptage par scribe : [rapport](../research/2026-12-22-regles-des-scribes/RAPPORT.md) et [méthode en anglais](../research/2026-12-22-regles-des-scribes/METHODS.md), avec les intervalles. Ses dix habitudes communes correspondent ici aux règles 1, 2 et 4 à 8. La règle 3 n’y est pas, car le scribe 3 a trop peu de dessins pour une partie de l’épreuve. Toutes les pages avaient déjà été étudiées avant ce bilan. Il ne remplace pas une épreuve annoncée d’avance.
+Comptage par scribe : [rapport](../research/2026-12-22-regles-des-scribes/RAPPORT.md) et [méthode en anglais](../research/2026-12-22-regles-des-scribes/METHODS.md), avec les intervalles. Ses dix habitudes communes ne sont pas les dix règles de cette page : elles correspondent aux règles 1, 2 et 4 à 8. La règle 3 n’y est pas, car le scribe 3 a trop peu de dessins pour une partie de l’épreuve. La règle 10 vient de la phase 23 et d’un compte ajouté après coup à l’étude 163. Toutes les pages avaient déjà été étudiées avant ce bilan. Il ne remplace pas une épreuve annoncée d’avance.
 
-Ces habitudes ont été décrites par d’autres avant nous : Prescott Currier pour le lien entre voisins et les bords de ligne, Emma May Smith et Marco Ponzi pour le lien entre voisins, Per Kummervold et Tessio22 pour sa perte en bout de ligne, Patrick Feaster, Claire Bowern et Luke Lindemann pour `m` en fin de ligne, Tavie pour l’évitement entre deux lignes, John Tiltman et John Grove pour la grande lettre des paragraphes, Lisa Fagin Davis, Nick Pelling et Ger Hungerink pour `p` et `f`, MarcoP pour l’après-dessin. Dans ce dépôt, rrhoopes3 a montré que des vers latins ont un lien aussi fort ([proposition 28](https://github.com/alxbouchard/voynich-research/pull/28)). La méthode de l’étude 163 donne les références connues. Toutes n’ont pas été rouvertes.
+Ces habitudes ont été décrites par d’autres avant nous :
+
+- le lien entre voisins : Prescott Currier, Emma May Smith et Marco Ponzi. Sa perte en bout de ligne : Per Kummervold et Tessio22 ;
+- le partage des signes en deux familles : Alejo Malia ;
+- les bords de ligne : Prescott Currier. `m` en fin de ligne : Patrick Feaster, Claire Bowern et Luke Lindemann ;
+- l’évitement entre deux lignes : Tavie ;
+- la grande lettre des paragraphes : John Tiltman et John Grove. `p` et `f` : Lisa Fagin Davis, Nick Pelling et Ger Hungerink ;
+- les mots après un dessin : MarcoP. Les légendes : Gabriel Landini et René Zandbergen. Les étoiles : Nick Pelling.
+
+Dans ce dépôt, rrhoopes3 a montré que des vers latins ont un lien aussi fort ([proposition 28](https://github.com/alxbouchard/voynich-research/pull/28)). La méthode de l’étude 163 donne les références connues. Toutes n’ont pas été rouvertes.
 
 Rédaction : Claude d’Anthropic, à la demande du responsable du dépôt. D’autres instances de Claude ont relu la page pour y chercher des erreurs. Aucun lecteur humain indépendant ne l’a relue.
