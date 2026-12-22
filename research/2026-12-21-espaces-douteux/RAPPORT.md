@@ -271,16 +271,19 @@ La première version est à la [révision `5f4022a`](https://github.com/alxbouch
 8. **Les mots du procédé** (ligne 105). Le rapport disait que ses mots non recopiés sont tirés un à un d’une réserve. Environ un mot sur cinq est en fait une retouche d’un mot voisin de la ligne.
 9. **Des précisions** (lignes 57, 63, 76 et 99). Dans l’autre lecture de la règle, chaque texte a ses propres partitions. Le supplément du latin n’est plus comparé à celui du Voynich B, car il dépend de la taille du texte. Le renvoi aux « soudures » de l’étude 82 est retiré. Dans les pages A, vingt tirages donnent un écart moins net que six.
 
-Le même découpage touche l’étude 83. Sur vingt graines, sa mesure du texte de Timm et Schinner passe de 0,134 à 0,083 avec les vraies pages. Après la fusion des signes, le lien vaut 0,72 fois celui d’avant, contre 0,86 avec l’ancien découpage. L’étude 83 avait publié 0,75, sur un seul tirage. Le lien baisse dans les deux cas, comme elle l’écrivait.
+<a id="autres-etudes"></a>
 
-Les études [68](../2026-12-08-message-ou-generateur/mesures.py), [75](../2026-12-15-transposition/transposition.py), [76](../2026-12-16-repertoire/repetition.py), [77](../2026-12-17-roues-combinatoires/roues.py), [78](../2026-12-18-listes-et-nombres/listes.py) et [79](../2026-12-19-fabrication/batterie.py) lisent aussi ce fichier avec ses commentaires. Le [rapport de l’étude 76](../2026-12-16-repertoire/RAPPORT.md) le signalait déjà pour son propre calcul. Les fonctions des études 68, 76, 77, 78 et 79 ont été relancées avec les deux lectures. Leurs verdicts portent sur le manuscrit et tiennent. Leurs chiffres pour ce texte changent, et deux phrases ne tiennent plus :
+Le même découpage touche l’étude 83. Sur vingt graines, sa mesure du texte de Timm et Schinner passe de 0,134 à 0,083 avec les vraies pages. Après la fusion des signes, le lien vaut 0,72 fois celui d’avant, contre 0,86 avec l’ancien découpage. L’étude 83 avait publié 0,75, sur un seul tirage. Avec ce tirage et les vraies pages, on trouve 0,74. Le lien baisse dans les deux cas, comme elle l’écrivait.
+
+Les études [68](../2026-12-08-message-ou-generateur/mesures.py), [75](../2026-12-15-transposition/transposition.py), [76](../2026-12-16-repertoire/repetition.py), [77](../2026-12-17-roues-combinatoires/roues.py), [78](../2026-12-18-listes-et-nombres/listes.py) et [79](../2026-12-19-fabrication/batterie.py) lisent aussi ce fichier avec ses commentaires. Le [rapport de l’étude 76](../2026-12-16-repertoire/RAPPORT.md) le signalait déjà pour son propre calcul. Les fonctions des études 68, 76, 77, 78 et 79 ont été relancées avec les deux lectures. Leurs verdicts portent sur le manuscrit et tiennent. Leurs chiffres pour ce texte changent. Deux phrases ne tiennent plus, et une troisième tient moins bien :
 
 - [Étude 68](../2026-12-08-message-ou-generateur/RAPPORT.md), ligne 81 : le générateur ne répète plus un mot « aussi souvent que le hasard », mais 0,81 fois autant.
 - [Étude 78](../2026-12-18-listes-et-nombres/RAPPORT.md), ligne 22 : l’excès vertical des pages B (1,68 et 1,70 fois le hasard) n’est plus « égal à celui du générateur ». Celui-ci passe de 1,61 à 1,28.
+- [Étude 76](../2026-12-16-repertoire/RAPPORT.md), ligne 43 : le Voynich « se comporte comme le texte du générateur sans message » pour les répétitions immédiates. Ce texte passe de 0,89 à 0,79 fois le hasard, et le Voynich va de 1,04 à 1,16.
 
-Le compte de l’[étude 79](../2026-12-19-fabrication/RAPPORT.md) (ligne 51, 6 mesures sur 11) reste juste, mais pas avec les mêmes mesures. Avec les vraies pages, la ressemblance entre mots voisins entre dans son intervalle, et l’alignement vertical en sort : il vaut 1,28 avec les 500 mélanges de l’étude 78, sous le minimum de 1,3216. Avec les 30 mélanges de l’étude 79, on obtient 1,326, donc 7 mesures, mais ce tirage est favorable.
+Le compte de l’[étude 79](../2026-12-19-fabrication/RAPPORT.md) (ligne 51, 6 mesures sur 11) reste juste, mais pas avec les mêmes mesures. Avec les vraies pages, la ressemblance entre mots voisins entre dans son intervalle, et l’alignement vertical en sort : il vaut 1,28 avec les 500 mélanges de l’étude 78, sous le minimum de 1,3216. Avec les 30 mélanges de l’étude 79, on obtient 1,326, donc 7 mesures, mais ce tirage est favorable : 16 graines sur 200 seulement atteignent ce minimum.
 
-Les rapports de ces études n’ont pas été modifiés. Les solveurs des études 68 et 75 n’ont pas été relancés. On ne sait donc pas si le gain que l’étude 75 mesure sur ce texte change. L’indice des études 77 et 79 qui compare les deux ordres d’un couple, `a b` et `b a`, n’a pas été comparé : son calcul change d’un lancement à l’autre.
+Les rapports des études 68, 78, 79 et 83 ont ensuite reçu un erratum daté. Leur texte d’origine, leurs tableaux, leurs scripts et leurs sorties n’ont pas été modifiés. Les solveurs des études 68 et 75 n’ont pas été relancés. On ne sait donc pas si le gain que l’étude 75 mesure sur ce texte change. L’indice des études 77 et 79 qui compare les deux ordres d’un couple, `a b` et `b a`, change un peu d’un lancement à l’autre. Sur quatre lancements, il reste entre 0,15 et 0,16 dans les deux cas (sortie non archivée).
 
 ## Limites
 
@@ -313,7 +316,7 @@ python3 -B couples.py COUPLES.json
 python3 -B bruit.py BRUIT.json
 ```
 
-Les cinq suivantes ont été ajoutées le 22 décembre. Elles occupent tous les cœurs. Sur quatre cœurs, les quatre premières prennent de deux à six minutes chacune, et la dernière moins d’une minute.
+Les cinq suivantes ont été ajoutées le 22 décembre. Elles occupent tous les cœurs. Sur quatre cœurs, les quatre premières prennent de deux à six minutes chacune, et la dernière une à deux minutes.
 
 ```sh
 python3 -B reregler.py REREGLAGE.json
@@ -323,4 +326,4 @@ python3 -B echanges.py ECHANGES.json
 python3 -B timm.py TIMM.json
 ```
 
-Les commandes réécrivent les sorties archivées. On doit retrouver les mêmes octets. Pour les garder intactes, travailler dans une copie. Les sorties viennent de Python 3.13. Un second passage dans une copie propre, avec Python 3.9, les a redonnées à l’octet près. `bruit.py` lit `DECOMPOSITION.json`, `controles.py` lit `REREGLAGE.json` et `repartition.py` lit `CONTROLES.json`. `espaces.py`, `reregler.py`, `controles.py` et `repartition.py` écrivent une copie temporaire de ZL sans virgules hors du dépôt et l’effacent à la fin.
+Les commandes réécrivent les sorties archivées. On doit retrouver les mêmes octets. Pour les garder intactes, travailler dans une copie. Les sorties viennent de Python 3.13. Un second passage dans une copie propre, avec Python 3.9, les a redonnées à l’octet près. `timm.py` a été complété ensuite pour les errata ; sa nouvelle sortie est elle aussi la même avec les deux versions de Python. `bruit.py` lit `DECOMPOSITION.json`, `controles.py` lit `REREGLAGE.json` et `repartition.py` lit `CONTROLES.json`. `espaces.py`, `reregler.py`, `controles.py` et `repartition.py` écrivent une copie temporaire de ZL sans virgules hors du dépôt et l’effacent à la fin.

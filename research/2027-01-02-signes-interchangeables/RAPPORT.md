@@ -35,6 +35,8 @@ Les trois conditions fixées d'avance :
 
 [Détail](RESULTATS.json)
 
+**Erratum du 22 décembre 2026** (date réelle, contrairement à [celles de cette étude](../../docs/JOURNAL.md#correction-sur-les-dates-des-études-de-décembre)). La conclusion ne change pas. Le fichier du texte de Timm et Schinner commence par 35 lignes de commentaires et annonce des pages de 29 lignes. Cette étude lisait ces commentaires comme du texte et comptait 30 lignes par page. Or ce texte recopie ses mots à l'intérieur d'une page, et la mesure apprend sur une page sur deux pour prédire les autres. Deux morceaux d'une même page pouvaient donc servir l'un à apprendre, l'autre à tester, ce qui contribuait à gonfler la dépendance. Avec les vraies pages et le même tirage au hasard, la ligne de ce texte dans le tableau devient : 2 228 → 1 448 formes, dépendance 0,079 avant et 0,059 après, rapport 0,74. En moyenne sur vingt tirages, la dépendance passe de 0,134 à 0,083 avant la fusion et de 0,115 à 0,059 après, et le rapport de 0,86 à 0,72. La dépendance de ce texte baisse encore après la fusion, donc la troisième condition donne le même résultat. [Explication](../2026-12-21-espaces-douteux/RAPPORT.md#autres-etudes) · [Valeurs avant et après correction](../2026-12-21-espaces-douteux/TIMM.json)
+
 ## Lecture
 
 - **Les signes interchangeables existent bien.** Les traiter comme un seul signe rend le mot suivant plus prévisible, ce que ne fait pas une fusion au hasard.

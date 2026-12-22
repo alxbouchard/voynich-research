@@ -82,6 +82,8 @@ Les langues et leurs versions chiffrées évitent de répéter un mot deux fois 
 
 **Réserve ajoutée le 2 janvier 2027.** La mesure d'ordre des mots de `mesures.py` (information mutuelle entre mots voisins, moins la même sur un texte mélangé) s'est révélée peu fiable sur des textes courts : voir l'[étude des signes interchangeables](../2027-01-02-signes-interchangeables/RAPPORT.md). Les deux autres mesures de cette section ne sont pas concernées.
 
+**Erratum du 22 décembre 2026** (date réelle, contrairement à [celle de la réserve ci-dessus](../../docs/JOURNAL.md#correction-sur-les-dates-des-études-de-décembre)). La conclusion ne change pas. Le fichier du texte de Timm et Schinner commence par 35 lignes de commentaires et annonce des pages de 29 lignes. Pour le tableau ci-dessus, cette étude lisait ces commentaires comme du texte et comptait 30 lignes par page. Avec les vraies pages, la ligne « Générateur de Timm » devient 0,95 %, 1,17 %, +0,013 et 0,06. Ce générateur répète donc un mot deux fois de suite un peu moins souvent que le hasard (0,95 % contre 1,17 %), et non « aussi souvent ». Pour le Voynich, la phrase reste juste. Le solveur lisait aussi ces commentaires. Il n'a pas été relancé sur ce texte, donc ses résultats pour le générateur, plus haut, ne sont pas revérifiés. Les critères de l'étude ne s'en servent pas. [Explication](../2026-12-21-espaces-douteux/RAPPORT.md#autres-etudes) · [Valeurs avant et après correction](../2026-12-21-espaces-douteux/TIMM.json)
+
 ## Ce que cet essai n'établit pas
 
 - Un seul découpage automatique a été essayé. Il donne trois à quatre fois plus de symboles que Naibbe, signe que le Voynich n'a pas la structure de ce chiffre.

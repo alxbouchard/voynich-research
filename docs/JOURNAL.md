@@ -2,6 +2,19 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 22 décembre 2026 UTC · Études 68, 78, 79 et 83 · Errata sur le texte de Timm et Schinner
+
+Le fichier de ce texte, écrit par un générateur sans message, commence par 35 lignes de commentaires et annonce des pages de 29 lignes. Ces études lisaient les commentaires comme du texte et comptaient 30 lignes par page. Chaque rapport reçoit un erratum daté, après le passage concerné (pour l’étude 78, après le premier des trois tableaux). Rien d’autre n’y change : ni le texte d’origine, ni les tableaux, ni les scripts, ni les sorties. Passages concernés, à la révision [`718162a`](https://github.com/alxbouchard/voynich-research/tree/718162ac949b85c81b750e18c725ccce730adf2b) :
+
+- Étude 68, `research/2026-12-08-message-ou-generateur/RAPPORT.md`, lignes 77 et 81. Le générateur répète un mot deux fois de suite un peu moins souvent que le hasard (0,95 % contre 1,17 %), et non aussi souvent.
+- Étude 78, `research/2026-12-18-listes-et-nombres/RAPPORT.md`, lignes 5, 18, 22, 33 et 46. Dans le texte du générateur, le nombre de mots identiques à celui du dessous vaut 1,28 fois celui attendu par hasard, et non 1,61 fois. L’excès des pages B (1,68 et 1,70) n’est donc plus « égal à celui du générateur ». La ligne de cette étude dans `DECOUVERTES.md` reçoit la même précision.
+- Étude 79, `research/2026-12-19-fabrication/RAPPORT.md`, ligne 51. Ce texte passe toujours 6 mesures sur 11, mais pas les mêmes.
+- Étude 83, `research/2027-01-02-signes-interchangeables/RAPPORT.md`, ligne 27. Dans ce texte, la dépendance entre mots voisins vaut 0,079 avant la fusion des signes et 0,059 après, et non 0,143 et 0,107. Elle baisse encore.
+
+Aucun verdict ne change. Les règles de décision des études 68, 78 et 79 ne font pas intervenir ce texte, et celle de l’étude 83 donne le même résultat. Les [valeurs avant et après correction](../research/2026-12-21-espaces-douteux/TIMM.json) viennent des fonctions d’origine. Avec l’ancienne façon de lire le fichier, elles redonnent les valeurs publiées que ces errata corrigent. Les fichiers `RAPPORT.md`, `METHODS.md`, `timm.py` et `TIMM.json` de l’étude 162 sont complétés en conséquence.
+
+Les études 75, 76 et 77 lisent aussi ces commentaires comme du texte et n’ont pas reçu d’erratum. Le rapport de la 76 les signale déjà, mais pas les mauvaises pages. Avec les vraies, les répétitions immédiates de ce texte passent de 0,89 à 0,79 fois le hasard. Le Voynich va de 1,04 à 1,16, donc la phrase de ce rapport « il se comporte comme le texte du générateur sans message » (ligne 43) tient moins bien. Les chiffres de la 77 bougent à peine. L’étude 75 et le solveur de la 68 coupent ce texte par blocs de dix lignes, sans pages. Ils n’ont pas été relancés, donc leurs résultats pour ce texte ne sont pas revérifiés. Le bilan général ne change pas.
+
 ## 22 décembre 2026 UTC · Étude 162 · Correction de la conclusion
 
 L’étude 162 disait que l’écart entre le Voynich B et le procédé de copie se ferme quand on recolle les espaces douteux de ZL. Cela ne vaut que pour le total, et surtout face à la version 7 du procédé. Les versions 6 et 7 du procédé tirent plus des trois quarts de leur lien entre mots voisins de couples où un mot a pu être coupé en deux. Sur les autres couples, le manuscrit garde dans les pages B de 0,08 à 0,10 bit par mot, et le procédé de 0,01 à 0,05 en moyenne avec ses douze réglages publiés. Cet écart vient en grande partie des couples de deux mots longs, d’au moins cinq caractères chacun. Si la version 7 applique toujours sa règle d’accord entre mots voisins, au lieu de 28 fois sur 100, elle rejoint le manuscrit sur la somme de tous les autres couples, mais pas sur l’apport des couples de deux mots longs. Son lien entre mots longs et fréquents est alors aussi fort que dans le manuscrit. Mais elle a environ deux fois moins de ces couples, et son lien est trop fort quand un des deux mots est plus court. Ce réglage a été choisi après coup. La force de ce lien ne suffit donc pas à séparer le manuscrit d’un texte fabriqué.
@@ -13,7 +26,7 @@ Passages remplacés, à la révision [`5f4022a`](https://github.com/alxbouchard/
 - `METHODS.md`, lignes 28 à 30 : la formule écrite n’était pas celle du programme, qui était juste.
 - Les autres passages sont listés dans le rapport et la méthode.
 
-D’autres études lisent le texte de Timm et Schinner avec ses commentaires. Leurs rapports n’ont pas été modifiés.
+D’autres études lisent le texte de Timm et Schinner avec ses commentaires. Cette correction n’a pas modifié leurs rapports. Les études 68, 78, 79 et 83 ont ensuite reçu un erratum (entrée ci-dessus).
 
 - L’étude 83 (`research/2027-01-02-signes-interchangeables/fusion.py`, lignes 84 et 85, et `RAPPORT.md`, ligne 27). Avec les vraies pages, ses chiffres pour ce texte changent, mais pas sa conclusion.
 - Les études 68, 75, 76, 77, 78 et 79. Le rapport de l’étude 76 le signalait déjà pour son propre calcul. Les mesures des études 68, 76, 77, 78 et 79 ont été refaites avec les vraies pages. Elles changent pour ce texte, mais pas les verdicts sur le manuscrit. Les solveurs des études 68 et 75 n’ont pas été relancés.

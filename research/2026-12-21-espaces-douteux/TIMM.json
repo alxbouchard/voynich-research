@@ -178,5 +178,137 @@
     ]
    }
   }
+ },
+ "lignes_completes": {
+  "79": {
+   "pages_de_29_lignes": {
+    "melanges": 500,
+    "repetition_immediate_rapport": 0.795,
+    "ressemblance_voisins_ecart": 0.0198,
+    "debut_de_ligne_bits": 0.0621,
+    "fin_de_ligne_bits": 0.1431,
+    "alignement_vertical_rapport": 1.285,
+    "suites_repetees_rapport": 1.365,
+    "types_par_mot": 0.2057,
+    "part_mots_uniques": 0.5395,
+    "longueur_moyenne": 4.705,
+    "entropie_signe_suivant_bits": 2.138,
+    "mesures_dans_l_intervalle_des_pages_B": 6,
+    "sur": 11,
+    "lesquelles": [
+     "ressemblance_voisins_ecart",
+     "sens_ordre_des_mots_ecart",
+     "types_par_mot",
+     "part_mots_uniques",
+     "longueur_moyenne",
+     "entropie_signe_suivant_bits"
+    ],
+    "alignement_vertical_30_melanges": {
+     "graines": "1 à 200",
+     "graine_1": 1.326,
+     "moyenne": 1.281,
+     "min": 1.215,
+     "max": 1.366,
+     "minimum_de_l_intervalle": 1.3216,
+     "graines_au_moins_egales_au_minimum": 16
+    }
+   },
+   "pages_de_30_lignes_avec_commentaires": {
+    "melanges": 500,
+    "repetition_immediate_rapport": 0.894,
+    "ressemblance_voisins_ecart": 0.0257,
+    "debut_de_ligne_bits": 0.0701,
+    "fin_de_ligne_bits": 0.1436,
+    "alignement_vertical_rapport": 1.595,
+    "suites_repetees_rapport": 1.718,
+    "types_par_mot": 0.209,
+    "part_mots_uniques": 0.5461,
+    "longueur_moyenne": 4.76,
+    "entropie_signe_suivant_bits": 2.2,
+    "mesures_dans_l_intervalle_des_pages_B": 6,
+    "sur": 11,
+    "lesquelles": [
+     "alignement_vertical_rapport",
+     "sens_ordre_des_mots_ecart",
+     "types_par_mot",
+     "part_mots_uniques",
+     "longueur_moyenne",
+     "entropie_signe_suivant_bits"
+    ],
+    "alignement_vertical_30_melanges": {
+     "graines": "1 à 200",
+     "graine_1": 1.545,
+     "moyenne": 1.605,
+     "min": 1.505,
+     "max": 1.713,
+     "minimum_de_l_intervalle": 1.3216,
+     "graines_au_moins_egales_au_minimum": 200
+    }
+   }
+  },
+  "78": {
+   "pages_de_29_lignes": {
+    "mots": 10832,
+    "lignes": 1200,
+    "chaines_debuts_de_ligne": {
+     "paires": 1158,
+     "observe": 0.0268,
+     "hasard": 0.0224,
+     "rapport": 1.19,
+     "p": 0.2335
+    },
+    "alignement_vertical": {
+     "observe": 90,
+     "hasard": 70.44,
+     "rapport": 1.28,
+     "p": 0.016
+    },
+    "suites_repetees": {
+     "observe": 0.0192,
+     "hasard": 0.0141,
+     "rapport": 1.36,
+     "p": 0.0348
+    }
+   },
+   "pages_de_30_lignes_avec_commentaires": {
+    "mots": 10902,
+    "lignes": 1235,
+    "chaines_debuts_de_ligne": {
+     "paires": 1193,
+     "observe": 0.0277,
+     "hasard": 0.0201,
+     "rapport": 1.37,
+     "p": 0.0858
+    },
+    "alignement_vertical": {
+     "observe": 100,
+     "hasard": 62.24,
+     "rapport": 1.61,
+     "p": 0.002
+    },
+    "suites_repetees": {
+     "observe": 0.0211,
+     "hasard": 0.0125,
+     "rapport": 1.69,
+     "p": 0.005
+    }
+   }
+  },
+  "83": {
+   "pages_de_29_lignes": {
+    "formes_avant": 2228,
+    "formes_apres": 1448,
+    "dependance_avant": 0.0791,
+    "dependance_apres": 0.0585,
+    "rapport": 0.74
+   },
+   "pages_de_30_lignes_avec_commentaires": {
+    "formes_avant": 2278,
+    "formes_apres": 1484,
+    "dependance_avant": 0.1425,
+    "dependance_apres": 0.1072,
+    "rapport": 0.75
+   }
+  }
  }
 }
