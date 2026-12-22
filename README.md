@@ -32,6 +32,10 @@ Le classement se trompe sur 13 des 35 pseudo-textes témoins. Nous gardons deux 
 
 ## Explorer les recherches antérieures
 
+[Cinq habitudes de plume](research/2026-12-22-conventions/README.md) · [Les cinq planches illustrées](research/2026-12-22-conventions/Voynich-conventions-2026-12-22.pdf) · [Methods and data](research/2026-12-22-conventions/METHODS.md)
+
+Sur le feuillet 111r, onze étoiles jalonnent trente lignes d’un seul paragraphe dans les deux transcriptions. Le contrôle de la marge explique comment repérer cette différence de mise en page et où elle cesse d’être fiable.
+
 Pour reprendre le travail, commencer par [les conclusions, limites et critères de reprise](docs/REPRISE.md). [Instructions pour agents IA](AGENTS.md) · [Contribuer](CONTRIBUTING.md) · [Sources et fichiers à récupérer](sources/README.md) · [Index du Drive](https://docs.google.com/spreadsheets/d/1WkTmqKtmMefAdOCzk-jrXB_nlGRB61rrqXzjY0KlGt4/edit) · [217 travaux filtrables](https://docs.google.com/spreadsheets/d/1WkTmqKtmMefAdOCzk-jrXB_nlGRB61rrqXzjY0KlGt4/edit#gid=164180734)
 
 **Archive de lecture antérieure au Round 7** · [Dossier de lecture de 1,56 Mo](https://raw.githubusercontent.com/alxbouchard/voynich-research/main/sources/Voynich_reprise_217_76b96cd.zip) · [Copie Drive](https://drive.google.com/file/d/1eBTsj3h_FbT_bkw25G4fz72NrpY6xYjO/view) · [Empreinte et version](sources/reading_kit.json). Extraire puis ouvrir `START_HERE.md`. Les 215 rapports couvrent 217 entrées. Les images et le code restent accessibles par les liens vers GitHub.
