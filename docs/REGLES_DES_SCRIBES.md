@@ -52,7 +52,7 @@ Le tableau donne la troisième preuve, puis ce qui manque à la quatrième. « 
 
 À faire :
 
-1. **La place à droite** (règles 5 et 9). Mesurer sur les photos, sur beaucoup de lignes et aussi en fin de paragraphe, si `m` et `g` viennent quand la place manque.
+1. **La place à droite** (règle 5). `m` et `g` viennent-ils quand la place manque ? On le mesure sur les photos, chez les scribes 1, 2 et 3 réunis : la place au bord droit, les lignes qui s’arrêtent bien avant, et l’endroit où finit la ligne. La règle 9 ne sera pas tranchée. Le [protocole](../research/2026-12-23-place-a-droite/PROTOCOLE.md) est publié. Le résultat n’a pas été regardé.
 2. **La place au-dessus** (règle 8). Refaire chez les scribes 1 et 2 la mesure que l’étude 146 a faite dans le dernier cahier, en annonçant ce qu’on attend devant `ch` et ailleurs. Mesurer aussi si l’espace est plus grand entre deux paragraphes qu’entre deux lignes ordinaires.
 3. **Un autre découpage des signes** (règle 1). Recompter avec la transcription v101, qui découpe l’écriture autrement.
 4. **Un ordre entre les débuts de ligne.** Chez les scribes 1 et 2, on passe de `y` à `d`, de `d` à `q` et de `q` à `y` plus souvent que dans l’autre sens. C’est une piste, choisie après avoir regardé, et elle n’explique presque rien de la règle 6 chez le scribe 1. Voir si le scribe 3 fait de même, avec un protocole publié d’avance. L’étude 163 a déjà publié un score global de l’ordre de ses lignes, mais pas ces passages.
