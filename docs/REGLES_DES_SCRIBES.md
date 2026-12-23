@@ -37,7 +37,7 @@ Le tableau donne la troisième preuve, puis ce qui manque à la quatrième. « 
 | 2. La fin d’un mot oriente le suivant | 60 à 65 | Habitude, langue ou code ? |
 | 3. Ce lien s’arrête au bout de la ligne | — | Texte composé ligne par ligne ? |
 | 4. La ligne s’ouvre souvent par `d`, `y` ou `s` | 69 à 81 * | Signe ajouté, ou mot choisi ? |
-| 5. `m` et `g` viennent surtout en bout de ligne | 58 à 65 * | Faute de place ? |
+| 5. `m` et `g` viennent surtout en bout de ligne | 58 à 65 * | Faute de place, en partie ? Fin changée, ou mot choisi ? |
 | 6. Deux lignes de suite évitent le même début | 57 à 62 * | L’œil, un ordre ou le contenu ? |
 | 7. Le paragraphe s’ouvre souvent par `p`, `t`, `k` ou `f` | 93 à 94 * | Lettre ajoutée, ou mots à part ? |
 | 8. `p` et `f` se concentrent en première ligne | 82 à 85 * | En partie le blanc au-dessus ? |
@@ -48,17 +48,20 @@ Le tableau donne la troisième preuve, puis ce qui manque à la quatrième. « 
 
 ## Les prochaines épreuves
 
-**Faite le 23 décembre : le signe du dessus** (règle 6). Le scribe 1 l’évitait-il ailleurs qu’au début de la ligne ? Au milieu, aucun évitement ne se voit. Après un dessin, l’épreuve ne tranche pas. La règle ne change pas ([étude 164](../research/2026-12-23-signe-du-dessus/RAPPORT.md)).
+Déjà faites, le 23 décembre, avec un protocole publié avant le calcul :
+
+- **Le signe du dessus** (règle 6). Le scribe 1 l’évitait-il ailleurs qu’au début de la ligne ? Au milieu, aucun évitement ne se voit. Après un dessin, l’épreuve ne tranche pas. La règle ne change pas ([étude 164](../research/2026-12-23-signe-du-dessus/RAPPORT.md)).
+- **La place à droite** (règle 5). `m` et `g` viennent-ils faute de place ? L’épreuve ne tranche pas. Mais la place n’explique pas tout : ces deux signes ferment aussi des paragraphes là où elle abondait. La règle ne change pas ([étude 165](../research/2026-12-23-place-a-droite/RAPPORT.md)).
 
 À faire :
 
-1. **La place à droite** (règle 5). `m` et `g` viennent-ils quand la place manque ? On le mesure sur les photos, chez les scribes 1, 2 et 3 réunis : la place au bord droit, les lignes qui s’arrêtent bien avant, et l’endroit où finit la ligne. La règle 9 ne sera pas tranchée. Le [protocole](../research/2026-12-23-place-a-droite/PROTOCOLE.md) est publié. Le résultat n’a pas été regardé.
+1. **D’où viennent les mots en `m` et `g`** (règle 5). Au bout de la ligne, le scribe changeait-il la fin d’un mot ordinaire, prenait-il un mot qui se termine déjà ainsi, ou les deux ? Sans leur fin, ces mots ressemblent-ils plus aux mots en `m` ou `g` de l’intérieur des lignes, ou à tous les autres ? Dans le premier cas, le mot finissait sans doute déjà ainsi. Dans le second, la fin a sans doute été changée. Si ces deux groupes se ressemblent trop, l’épreuve ne pourra pas répondre. Deux essais anciens n’ont pas tranché : [prévoir le mot d’avant](../research/2026-11-18-dam-en-fin-de-ligne/voisin/RAPPORT.md) (84 cas), et comparer [le même mot au milieu et au bout](../research/2026-11-18-dam-en-fin-de-ligne/photo/RAPPORT.md) (21 cas).
 2. **La place au-dessus** (règle 8). Refaire chez les scribes 1 et 2 la mesure que l’étude 146 a faite dans le dernier cahier, en annonçant ce qu’on attend devant `ch` et ailleurs. Mesurer aussi si l’espace est plus grand entre deux paragraphes qu’entre deux lignes ordinaires.
 3. **Un autre découpage des signes** (règle 1). Recompter avec la transcription v101, qui découpe l’écriture autrement.
 4. **Un ordre entre les débuts de ligne.** Chez les scribes 1 et 2, on passe de `y` à `d`, de `d` à `q` et de `q` à `y` plus souvent que dans l’autre sens. C’est une piste, choisie après avoir regardé, et elle n’explique presque rien de la règle 6 chez le scribe 1. Voir si le scribe 3 fait de même, avec un protocole publié d’avance. L’étude 163 a déjà publié un score global de l’ordre de ses lignes, mais pas ces passages.
 5. **De vrais textes écrits ligne par ligne** (règles 3 et 6). Listes, recettes et poèmes du XVe siècle. Cette épreuve dira seulement si un vrai texte peut suivre ces règles.
 
-Les règles 2, 4, 7 et 10 n’ont pas encore d’épreuve prévue.
+Les règles 2, 4, 7, 9 et 10 n’ont pas encore d’épreuve prévue.
 
 ## Règle par règle
 
@@ -98,7 +101,9 @@ Sauf mention contraire, les chiffres viennent de l’[étude 163](../research/20
 - **On voit.** `m` ou `g` termine 14 à 30 % des lignes, sans compter la dernière du paragraphe. À l’intérieur de la ligne, c’est moins de 2 % des mots.
 - **Un pari réussi.** Dans le dernier cahier, sur des mots longs que les deux transcriptions lisent pareil, on a caché le signe qui suit `da` et annoncé `m` en bout de ligne. C’était juste [25 fois sur 34](../research/2026-11-18-dam-en-fin-de-ligne/RAPPORT.md). Ailleurs, `m` n’était là que 8 fois sur 212.
 - **Écarté.** La longueur des mots. À longueur égale, le hasard mettrait `m` en bout de ligne [74 fois, on l’y voit 179 fois](https://github.com/alxbouchard/voynich-research/issues/17#issuecomment-7855102212).
-- **Encore possible.** Le manque de place à droite. Deux essais ([fiche 17](https://github.com/alxbouchard/voynich-research/issues/17#issuecomment-7855102212), [fiche 21](https://github.com/alxbouchard/voynich-research/issues/21#issuecomment-7869645306)) avaient trop peu de lignes pour en juger. Nos comptes ne tranchent pas non plus. Chez le scribe 3, les lignes qui ont le plus de mots finissent plus souvent par `m` ou `g` (10 points de plus), mais pas celles qui ont le plus de signes. Et compter n’est pas mesurer la place.
+- **La place n’explique pas tout.** Quand un paragraphe s’arrête au moins huit signes avant les lignes voisines, le mot entier tenait le plus souvent. `m` ou `g` y termine pourtant 15 % des lignes chez le scribe 1 et 8 % chez le 3, neuf à dix fois plus que les mots à l’intérieur des lignes. Chez le 2, il y a trop peu de cas ([étude 165](../research/2026-12-23-place-a-droite/RAPPORT.md), en partie comptée après coup).
+- **Encore possible.** Que la place en explique une partie. Une épreuve publiée avant le calcul n’a pas tranché. Au bord, ces mots avaient autant de place que les autres. Loin du bord, au milieu des paragraphes, il y a trop peu de lignes pour savoir. Restent aussi une forme réservée au bout de la ligne, un signe qui annonce la suite comme notre trait d’union, un mot allongé pour remplir la ligne, ou un mot qui se terminait déjà ainsi.
+- **Peu probable.** Que `m` soit le plus souvent un `iin` raccourci : si le scribe écrivait les mots sans les choisir, 3 lignes sur 100 au plus finiraient par un mot en `iin` ou `in` trop long pour tenir entier, ou 8 si le mot raccourci pouvait encore dépasser un peu le bord. Or `m` en ferme 10 à 29. Et que la place explique la plupart de ces fins chez le scribe 1 : il en met autant en fin de paragraphe, où il restait en général de la place.
 
 ### 6. Deux lignes de suite évitent le même début
 
@@ -127,7 +132,7 @@ Sauf mention contraire, les chiffres viennent de l’[étude 163](../research/20
 
 - **On voit.** Chez le scribe 2, 6,5 % des paragraphes finissent par `m` ou `g`, contre 15,5 % des autres lignes. Chez le 3, c’est 7,8 % contre 30,4 %. Chez le 1, pas de différence.
 - **Écarté.** La longueur du dernier mot. À longueur égale, il reste [16 points d’écart](https://github.com/alxbouchard/voynich-research/issues/21#issuecomment-7869559909) dans les pages B.
-- **Encore possible.** La dernière ligne est souvent courte, et `m` pourrait marquer une ligne pleine. Entre lignes presque pleines, l’écart diminue et devient incertain ([proposition 41](https://github.com/alxbouchard/voynich-research/pull/41)). À nombre de mots égal (9 à 11), il reste un écart chez le scribe 3 : 11 % contre 28 % dans ZL, 17 % contre 29 % dans IT. Mais ces fins de paragraphe sont aussi plus courtes : 53 signes contre 61, espaces compris. Le scribe 2 a trop peu de cas.
+- **Encore possible.** La dernière ligne est presque toujours courte. `m` pourrait marquer une ligne pleine, ou venir en partie faute de place. Les lignes courtes au milieu d’un paragraphe ne tranchent pas : chez les scribes 2 et 3, 5 finissent par `m` ou `g` pour 13 attendues, mais 17 pour 19 si l’on ajoute celles qui s’arrêtent un tiers de signe plus près du bord ([étude 165](../research/2026-12-23-place-a-droite/RAPPORT.md)). Entre lignes presque pleines, l’écart diminue et devient incertain ([proposition 41](https://github.com/alxbouchard/voynich-research/pull/41)). À nombre de mots égal (9 à 11), il reste un écart chez le scribe 3 : 11 % contre 28 % dans ZL, 17 % contre 29 % dans IT. Mais ces fins de paragraphe sont aussi plus courtes : 53 signes contre 61, espaces compris. Le scribe 2 a trop peu de cas.
 
 ### 10. Près d’un dessin, un mot seul commence souvent par `o`
 
@@ -148,6 +153,7 @@ Le scribe 1 n’a écrit que des pages A, les deux autres presque seulement des 
 
 ## D’autres observations, plus fragiles
 
+- **Les lignes s’arrêtent au bord avec régularité.** Dans les paragraphes sans dessin, dernière ligne à part, 75 à 82 lignes sur 100 finissent presque au même endroit que leurs voisines : à 40 pixels au plus, un peu plus d’un signe. Les mêmes mots, écrits à la suite, en donneraient 40 à 45 ([étude 165](../research/2026-12-23-place-a-droite/RAPPORT.md)). Les scribes ajustaient donc leurs lignes. Ils serraient un peu le dernier blanc, mais cela n’y suffit pas. On ne sait pas encore comment ils faisaient.
 - **La main s’adapte à la place.** Dans le dernier cahier, la barre d’un `k` ou d’un `t` est plus haute là où il y a du blanc au-dessus, dans 88 comparaisons sur 110 ([étude 146](../research/2026-12-15-blanc-au-dessus/RAPPORT.md)).
 - **Après un dessin, le mot commence autrement.** Hors premières lignes de paragraphe, aucun des 586 mots placés là ne commence par une grande lettre. MarcoP avait [signalé cette rareté en 2019](https://github.com/alxbouchard/voynich-research/issues/23#issuecomment-7892401224).
 - **Rien ne montre un mot coupé par un dessin.** Aux deux bords du dessin, les signes sont en général ceux d’une fin et d’un début de mot, pas ceux d’un milieu. Mais il reste possible qu’un dessin sur quatre coupe un mot ([étude 92](../research/2026-12-14-autour-des-tiges/RAPPORT.md)).

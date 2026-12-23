@@ -2,6 +2,38 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 23 décembre 2026 UTC · Étude 165, « `m` et `g` viennent-ils faute de place ? »
+
+Deuxième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md) : `m` et `g` ferment-ils les lignes parce que le mot ne tenait plus ?
+
+- **Avant le calcul.** Le [protocole](../research/2026-12-23-place-a-droite/PROTOCOLE.md), l’étalonnage et deux programmes ont été publiés sur une branche au commit `8c5560ab`. D’autres instances de Claude avaient critiqué cinq versions, sur des copies aux fins de ligne mélangées. Les pages étaient connues. Le lien entre la place et `m` ou `g` ne l’était que par un petit essai, dans la fiche 21, et par des indices déjà publiés, cités dans le protocole.
+- **Résultat.** L’épreuve ne tranche pas : la faute de place n’est ni écartée comme cause principale, ni appuyée. Au bord, les mots en `m` ou `g` avaient autant de place que les autres : le score est de 47,7 dans ZL et de 47,6 dans IT, et 50 voudrait dire « aucune différence ». Leurs lignes vont un peu plus loin que les autres (44,7 et 44,5). Loin du bord, 12 lignes finissent ainsi pour 17,2 attendues dans ZL, 13 pour 17,4 dans IT : trop peu de lignes pour savoir. Un second programme donne les mêmes comptes et les mêmes réponses. La règle 5 garde trois preuves sur quatre, dont une à confirmer.
+- **Un résultat fragile.** Une ligne est « loin du bord » si elle s’arrête 50 à 150 pixels avant ses deux voisines. Avec 40 au lieu de 50, la faute de place aurait été écartée comme cause principale. À l’inverse, sans les 21 lignes qui, sur des photos, s’arrêtent près d’un dessin, `m` et `g` seraient rares loin du bord, et la conclusion resterait la même. La limite de 50 avait été fixée d’avance, et la réponse ne change pas.
+- **Ajouté après coup**, dans `apres_coup.py` : l’effet d’une feuille retirée ou d’une autre limite, la comparaison à nombre de signes égal, l’écart entre le scribe 1 et les deux autres, les fins de paragraphe à plus de 300 pixels du bord, les mots placés devant un dessin, les lignes courtes du scribe 1 visibles sur des photos, et des scribes simulés, pour voir lesquels donnent nos trois réponses.
+- **Ce que ces essais montrent.** La faute de place n’explique pas tout. Parmi les paragraphes qui s’arrêtent à plus de 300 pixels du bord, 15 % finissent par `m` ou `g` chez le scribe 1 et 8 % chez le 3. C’est neuf à dix fois plus que les mots à l’intérieur des lignes. Chez le scribe 1, un dessin est souvent plus près que le bord. Mais là où des photos montrent de la place, 6 lignes sur 38 finissent encore ainsi.
+- **Pas fait.** Le protocole annonçait que l’essai d’elenuvarova, sur la même question, serait ouvert après la publication. Cette session n’a pas eu accès à son dépôt.
+
+**Relecture avant publication.** Onze autres instances de Claude, en trois tours, ont cherché des erreurs dans le résultat. Plusieurs ont refait des comptes avec leurs propres programmes, et trouvent les mêmes. Aucun humain indépendant n’a relu. Corrections du premier tour :
+
+- La première version donnait une piste : loin du bord, le scribe 1 écrirait `m` et `g` comme ailleurs, les scribes 2 et 3 peu, que le paragraphe finisse ou non. En fin de paragraphe, c’était déjà connu (règle 9). Au milieu, cela ne tient pas : l’écart n’est plus net à 40 ou 60 pixels, et 21 des 23 lignes du scribe 1 visibles sur des photos s’arrêtent près d’un dessin.
+- Elle tirait des scribes simulés que `m` ne remplace pas `iin`. Avec l’autre façon de les simuler, ces scribes ne le disent plus. La conclusion repose maintenant sur deux comptes publiés avant le calcul.
+- Elle disait, comme le protocole, que 17 fins étaient attendues « si la place ne comptait pas ». Ces 17 supposent des lignes semblables au reste de la page. Même sans faute de place, on en attendrait moins.
+- Elle disait qu’un scribe qui raccourcit seulement les mots longs aurait « autant de place ». Le protocole disait le contraire.
+- Elle ne disait pas que `m` et `g` ferment des paragraphes très loin du bord.
+
+Corrections du second tour :
+
+- La deuxième version prenait 300 pixels pour « la place d’au moins huit signes ». Chez le scribe 1, un dessin est plus près dans 31 des 55 lignes visibles. La conclusion tient sans elles.
+- Elle comptait les mots placés devant un dessin sur moins de lignes que le reste du tableau, et en tirait un argument contre la faute de place. Sur les mêmes lignes, le scribe 1 met `m` ou `g` presque deux fois plus souvent devant un dessin qu’ailleurs dans la ligne, mais cinq fois moins qu’au bout. Ce fait ne tranche pas.
+- Elle ne disait pas que la réponse « loin du bord » change sans les lignes qui s’arrêtent près d’un dessin.
+
+Corrections du troisième tour :
+
+- La troisième version disait qu’un mot raccourci d’un signe expliquerait au plus la moitié des fins en `m` et `g` du scribe 3. Elle supposait que le mot raccourci ne dépassait plus du tout le bord. S’il pouvait encore dépasser de 40 pixels, ce compte n’écarte rien.
+- Elle disait que 21 lignes étaient arrêtées par un dessin. Les photos montrent seulement qu’il est proche. Dans 7 cas, il est plus à droite que la fin de la voisine la moins avancée.
+
+La page des règles reçoit ce résultat aux règles 5 et 9, dans la liste des épreuves et dans les observations. `docs/PISTES.md` reçoit une décision datée. Les guides comptent maintenant 165 études.
+
 ## 23 décembre 2026 UTC · Étude 164, « Où s’applique la règle 6 ? »
 
 Première épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md) : où le scribe 1 évitait-il le signe du dessus ? Au début de la ligne surtout, aussi en reprenant après un dessin, ou partout ?

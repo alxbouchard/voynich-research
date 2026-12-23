@@ -2,6 +2,14 @@
 
 [Proposer un test avec des critères de décision](../.github/ISSUE_TEMPLATE/discriminating-test.md) · [Aider à retrouver une source](../sources/README.md) · [Consignes de contribution](../CONTRIBUTING.md)
 
+## 23 décembre 2026 · Décision après l’étude 165
+
+L’épreuve de [la place à droite](../research/2026-12-23-place-a-droite/RAPPORT.md) est faite, avec un protocole publié avant le calcul. Elle ne tranche pas : la faute de place explique peut-être une partie des fins en `m` et `g`. Elle n’explique pas tout, car ces signes ferment aussi des paragraphes qui s’arrêtent très loin du bord. La règle 5 ne change pas.
+
+On arrête de mesurer la place au bout des lignes avec cette carte. Loin du bord, au milieu des paragraphes, 95 lignes ont servi. Celles que la carte ne situe pas en ajouteraient peut-être une trentaine, sans doute trop peu. Avec si peu de lignes, la réponse « loin du bord » change selon la limite choisie, et selon qu’on garde ou non celles qui s’arrêtent près d’un dessin. La limite fixée d’avance, 50 pixels avant les deux lignes voisines, ne bougera pas.
+
+Il faut une autre sorte de preuve : savoir d’où viennent les mots en `m` et `g`. Avant de juger le manuscrit, cette épreuve devra montrer, sur des copies où la réponse est connue, qu’elle distingue une fin changée d’un mot qui se terminait déjà ainsi. L’[étude 147](../research/2026-12-15-contrepartie/RAPPORT.md), sur les grandes lettres, s’est arrêtée à un contrôle de ce genre.
+
 ## 23 décembre 2026 · Décision après l’étude 164
 
 L’épreuve du [signe du dessus](../research/2026-12-23-signe-du-dessus/RAPPORT.md) est faite, avec un protocole publié avant le calcul. Au milieu de la ligne du scribe 1, aucun évitement ne se voit. Après un dessin, l’épreuve ne tranche pas. La règle 6 ne change pas.

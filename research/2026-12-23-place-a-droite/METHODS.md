@@ -1,6 +1,10 @@
 # Do `m` and `g` close the lines because room runs out?
 
-**Fixed before computing, 23 December 2026 UTC.** [Protocol, in French](PROTOCOLE.md) · [Program](place.py) · [Second program](recompte.py) · [Calibration](ETALONNAGE.json) · [Rules of the scribes, in French](../../docs/REGLES_DES_SCRIBES.md)
+**Fixed before computing, 23 December 2026 UTC.** [Report, in French](RAPPORT.md) · [Protocol, in French](PROTOCOLE.md) · [Program](place.py) · [Second program](recompte.py) · [Calibration](ETALONNAGE.json) · [Results](RESULTAT.json) · [Rules of the scribes, in French](../../docs/REGLES_DES_SCRIBES.md)
+
+**Result.** Undecided: a shortage of room **remains possible**. It is neither set aside as the main cause nor supported. At the edge, words in `m` or `g` had as much room as the others: the common score is 47.7 [44.2, 51.4] in ZL and 47.6 [44.3, 51.4] in IT, where 50 means no difference. Their lines do not stop earlier, they reach slightly further: 44.7 [40.8, 48.2] and 44.5 [40.7, 48.0]. Far from the edge the lines are too few: 12 end in `m` or `g` for 17.2 expected in ZL, 13 for 17.4 in IT, which gives rates of 69.8 [36.9, 105.4] and 74.5 [38.4, 110.0]. This answer was announced as the most likely one, and it is no evidence for a shortage. Rule 5 keeps three proofs out of four, the third still to be confirmed.
+
+This note was first published in commit `8c5560ab`, before the computation. The result above, the sections *Results* and *Added after the result*, the links to later files, the commands that check them and their duration were added afterwards. The credit line now also names the computation, and the command that ran `mesurer` now checks its output instead. Nothing else changed.
 
 ## Question
 
@@ -239,14 +243,209 @@ Five rounds, on shuffled copies, each by other instances of Claude.
 - **Fourth round.** "Yes" to question 1 and "less" to question 2 used to be enough to support a shortage. A scribe who avoids the lines stopped by a drawing would have passed for one in up to 18 % of cases: the support now needs "less" and "earlier". The calibration was extended to the cases where the test does worst.
 - **Fifth round.** The rule did not change. The texts now say what "supported" means, what answer is expected, and how well the lengths of the words are known. A scribe who fills the line with less than a full sign can also give "less" and "earlier": three such cases joined the calibration.
 
+## Results
+
+The protocol was committed at 10:59:26 UTC on 23 December 2026, pushed, and compared with the online files. The first computation started at 10:59:37 UTC.
+
+| | Text | Lines | In `m` or `g`, compared | Expected | Value | Margin | Answer |
+|---|---|---:|---:|---:|---:|---|---|
+| 1. Rate, far from the edge | ZL | 95 | 12 | 17.2 | 69.8 | 36.9 to 105.4 | undecided |
+| | IT | 95 | 13 | 17.4 | 74.5 | 38.4 to 110.0 | |
+| 2. Score of the room | ZL | 1,842 | 373 | | 47.7 | 44.2 to 51.4 | as much |
+| | IT | 1,848 | 378 | | 47.6 | 44.3 to 51.4 | |
+| 3. Score of the end | ZL | 2,076 | 423 | | 44.7 | 40.8 to 48.2 | further |
+| | IT | 2,079 | 427 | | 44.5 | 40.7 to 48.0 | |
+
+No hand says "less" or "more" by itself. With these three answers a shortage **remains possible**. It is neither set aside nor supported.
+
+The 17.2 endings expected far from the edge are those of lines that would end like the rest of their page. Fewer are expected even if room makes no difference, because words in `m` or `g` are wider, so that their lines reach further, and because short lines have fewer words. The simulated scribes who start from these two facts have a mean rate of 83 or 58 (see *Which scribes give these three answers?*), that is 10 to 14 endings. Finding 12 is no sign of a shortage.
+
+**Recount.** The second program gives the same counts, rates, scores and answers: 736 values compared, none missing. For the margins that decide, no bound differs by more than 0.4 for the rate and 0.2 for a score. Both programs give the same output with Python 3.9 and 3.13.
+
+| By hand | Text | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|---|
+| Rate, far from the edge | ZL | 7 for 4.3, 162.0 [67.5, 307.4] | 2 for 5.8, 34.4 [0.0, 63.0] | 3 for 7.0, 42.6 [10.8, 91.9] |
+| | IT | 7 for 4.3, 162.0 [67.5, 307.4] | 3 for 6.1, 49.5 [0.0, 88.0] | 3 for 7.1, 42.5 [10.8, 92.4] |
+| Rate, last lines of paragraphs (rule 9) | ZL | 20 for 18.4, 108.6 [57.5, 170.4] | 5 for 11.5, 43.5 [12.2, 74.8] | 22 for 79.4, 27.7 [17.8, 35.3] |
+| | IT | 20 for 18.0, 110.8 [59.9, 171.9] | 5 for 11.8, 42.5 [11.9, 72.9] | 23 for 79.9, 28.8 [18.2, 37.3] |
+| Rate before a drawing | ZL | 15 for 77.3, 19.4 [11.6, 31.8] | 6 for 32.8, 18.3 [0.0, 29.5] | 0 for 4.3 |
+| | IT | 15 for 81.7, 18.4 [11.2, 29.3] | 7 for 32.4, 21.6 [0.0, 32.0] | 0 for 4.3 |
+| Score of the room | ZL | 44.6 [38.0, 51.5] | 52.3 [46.7, 59.7] | 46.2 [40.0, 50.4] |
+| | IT | 44.6 [38.0, 51.9] | 51.7 [46.8, 59.5] | 46.6 [40.8, 50.6] |
+| The same, one sheet removed | ZL | 42.9 to 46.3 | 50.2 to 53.6 | 45.3 to 49.0 |
+| | IT | 42.9 to 46.3 | 49.6 to 52.9 | 45.4 to 49.0 |
+| Score of the end | ZL | 44.5 [37.6, 50.8] | 42.6 [34.5, 49.7] | 47.0 [42.5, 51.2] |
+| | IT | 43.7 [36.9, 50.5] | 42.6 [34.1, 49.2] | 47.4 [43.1, 51.3] |
+| Share of `m` or `g`, tight, middle and loose third | ZL | 12.3, 13.7, 16.2 % | 13.3, 17.6, 13.9 % | 23.5, 34.8, 30.0 % |
+| | IT | 12.6, 13.3, 16.5 % | 14.5, 17.4, 15.2 % | 24.3, 34.7, 30.0 % |
+| Last gap, `m` or `g` minus others, pixels | ZL | −0.4 [−5.0, 2.3] | 1.9 [−0.4, 5.5] | −1.0 [−3.7, 1.4] |
+| | IT | −0.3 [−5.0, 2.5] | 2.0 [−0.3, 5.8] | −1.0 [−3.7, 1.3] |
+
+| Three hands together | ZL | IT |
+|---|---|---|
+| Rate, setback of 40 to 150 pixels | 26 for 25.1, 103.7 [76.0, 133.6] | 27 for 25.3, 106.5 [77.7, 135.8] |
+| Rate, 60 to 150 | 7 for 10.1, 69.2 [31.6, 115.6] | 8 for 10.3, 77.9 [36.2, 120.9] |
+| Rate, 50 or more | 13 for 19.1, 68.0 [34.8, 102.8] | 14 for 19.3, 72.4 [35.4, 107.8] |
+| Rate, landmarks at most 100 pixels apart | 9 for 15.1, 59.7 [24.3, 100.1] | 10 for 15.4, 64.9 [24.9, 105.9] |
+| Rate, hands 2 and 3 only | 5 for 12.9, 38.9 [8.9, 66.4] | 6 for 13.1, 45.7 [8.9, 78.0] |
+| Room, `am` against `ar` and `al` | 38.5 [30.3, 47.3] | 37.8 [28.4, 47.2] |
+| Room, `m` alone | 47.2 [42.8, 51.7] | 46.8 [43.0, 51.2] |
+| Room, edge of the whole page | 51.4 [47.6, 54.5] | 50.7 [47.1, 53.7] |
+
+The scores of each hand for the last three rows, and the range of the score of the end with one sheet removed, are only in [RESULTAT.json](RESULTAT.json). With the edge of the whole page, hand 3 alone has its whole margin below 50: 46.7 [42.5, 49.5] in ZL and 46.7 [42.7, 49.5] in IT.
+
+- **Answer 1 is fragile, both ways.** With 40 instead of 50 pixels it would be "no", and a shortage would be set aside as the main cause. Of the 44 lines that stop 40 to 50 pixels early, 14 end in `m` or `g` in both texts. The limit had been set in advance, so that the full word, 30 to 40 pixels longer, would still have ended before both neighbours. It is not moved afterwards. With 60, or with every line that stops 50 pixels early or more, answer 1 stays undecided. The other way, it becomes "yes" without the lines that stop near a drawing. See below, *Another limit* and *Short lines of hand 1 on photographs*.
+- **Hand 1 differs from hands 2 and 3 at the end of paragraphs.** Inside them, it depends on the limit. See below, *Hand 1 against hands 2 and 3*.
+- **Last lines that reach the edge.** Of these, 2 of 13, 2 of 5 and 1 of 10 end in `m` or `g`, in both texts. They are too few to tell whether the end of a paragraph matters by itself.
+- **The last gap** is not narrower before a word in `m` or `g`. Every margin contains 0.
+- **Lines left out.** `m` or `g` closes 12.8, 16.0 and 30.0 % of the returning lines whose last space is sure in ZL, and 16.9, 12.6 and 33.3 % when it is doubtful. The map lacks the last word of 20.6, 24.7 and 7.2 % of the returning lines in `m` or `g`, against 17.2, 32.5 and 4.6 % of the others.
+
+## Added after the result
+
+These trials are exploratory. They change no answer. [Program](apres_coup.py) · [Output](APRES_COUP.json) · [Lines seen on photographs](PHOTOS.csv)
+
+### One sheet fewer
+
+A shortage remains possible whichever of the 46 sheets is removed. The three answers stay the same for 45 of them. Without sheet G4 (f52 and f53, hand 1), answer 1 becomes "yes".
+
+### Another limit
+
+If "far from the edge" began at 30, 35, 40 or 45 pixels, answer 1 would be "no", with rates of 86.3 to 103.7 in ZL and 88.8 to 106.5 in IT. At 50, 55, 60, 65 or 70 it is undecided. From 75 on, too few sheets are left.
+
+### Last words of equal length
+
+Each page is split by the number of signs of the last word, counted in ZL for both texts, and only words of the same number are compared.
+
+| | ZL | IT |
+|---|---|---|
+| Score of the room | 48.0 [42.1, 53.6] | 47.5 [41.8, 53.2] |
+| Score of the end | 46.0 [41.9, 51.2] | 46.5 [42.4, 51.5] |
+| Room, `am` against `ar` and `al` | 47.9 [36.2, 59.7] | 45.2 [30.7, 58.5] |
+| Width of the last word, `m` or `g` minus others, pixels | 12.0 [7.7, 16.8] | 11.5 [6.8, 17.0] |
+
+- With as many signs, a last word in `m` or `g` is about 12 pixels wider than the others. This is more than enough to explain why its line reaches slightly further. Without a shortage, and with `m` and `g` more common in lines of many words, simulated words 12 pixels wider give a score of the end of 37.3, and words 5 pixels wider give 44.0, close to the 44.7 found here.
+- Words in `am` had more room than words in `ar` or `al`, but they have more signs: 4.24 against 3.73, 4.59 against 3.72 and 4.57 against 4.29 (ZL). At equal length no clear difference shows. But only 98 of the 230 words in `am` can still be compared in ZL, 105 of 229 in IT, and the margin still holds the first value.
+- Hand by hand, the score of the room at equal length is 50.5, 53.0 and 40.4 in ZL, 48.6, 52.9 and 41.0 in IT. In hand 3 the whole margin is below 50 ([33.3, 47.0] and [34.4, 46.9]): these words had more room than other words of the same length.
+
+### Hand 1 against hands 2 and 3
+
+The rates of single hands and of hands 2 and 3 together had been planned as descriptive measures. The contrast was picked after seeing them. The margin comes from drawing sheets, as in the protocol. "Far from the edge" starts at 50 pixels, then at 40 and 60, the two other limits planned for the common rate. The table is for ZL. IT gives the same picture, with 28 endings for 91.7 expected at the end of paragraphs in hands 2 and 3.
+
+| Lines far from the edge | From | Hand 1 | Hands 2 and 3 | Difference of the rates | Shuffles |
+|---|---:|---|---|---|---:|
+| The paragraph goes on | 40 | 9 for 5.9, 152.5 | 17 for 19.2, 88.7 | 63.9 [−17.5, 164.6] | 8.5 % |
+| | 50 | 7 for 4.3, 162.0 | 5 for 12.9, 38.9 | 123.1 [25.3, 271.0] | 2.1 % |
+| | 60 | 4 for 2.6, 155.1 | 3 for 7.5, 39.8 | 115.3 [−0.8, 282.8] | 6.5 % |
+| The paragraph ends | 40 | 20 for 18.4, 108.6 | 27 for 90.1, 30.0 | 78.7 [26.7, 139.9] | 0.3 % |
+| | 50 | 20 for 18.4, 108.6 | 27 for 90.9, 29.7 | 78.9 [26.9, 141.2] | 0.7 % |
+| | 60 | 19 for 18.4, 103.4 | 27 for 90.1, 30.0 | 73.5 [25.4, 129.8] | 1.0 % |
+
+*Shuffles*: the endings of the lines compared are shuffled within each page and hand, 4,000 times. The column gives the share of shuffles with at least this difference, hand 1 being the higher. This supposes that the setback changes nothing in any hand, which rule 9 contradicts. It does not test whether the hands are alike.
+
+- **At the end of paragraphs, the hands differ whatever the limit.** This is rule 9, already known. In hand 1 the whole margin of the rate is above 50 (57.5 to 170.4 in ZL).
+- **Inside paragraphs, the limit decides.** From 50 pixels the rate of hands 2 and 3 is 38.9 [8.9, 66.4] in ZL and 45.7 [8.9, 78.0] in IT, which would be "yes" to question 1. From 40 it is 88.7 [61.4, 115.9] and 92.2 [62.3, 119.6], which would be "no".
+- **So it is not known whether rule 9 comes from the short last line.** The last lines of hands 2 and 3 that reach the edge are too few to check it: 3 of 15 end in `m` or `g`.
+- Hand 1 wrote only Currier A pages and the other two almost only B pages, so the difference may come from the person, the group or the subject.
+
+### Very far from the edge
+
+Last lines of paragraphs that stop more than 300 pixels before both neighbours. This leaves room for eight signs at least, unless a drawing is nearer. Do they still end in `m` or `g`? The margins come from drawing sheets.
+
+| | Text | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|---|
+| Last words in `m` or `g` | ZL | 17 of 115 | 2 of 47 | 18 of 240 |
+| | IT | 17 of 115 | 2 of 47 | 19 of 242 |
+| In 100 | ZL | 14.8 [6.7, 23.6] | 4.3 [0.0, 10.8] | 7.5 [4.6, 9.8] |
+| | IT | 14.8 [6.7, 23.6] | 4.3 [0.0, 10.8] | 7.9 [4.9, 10.4] |
+| Words inside lines | ZL | 148 of 9,022, 1.6 % | 47 of 9,180, 0.5 % | 82 of 10,840, 0.8 % |
+| | IT | 149 of 8,847, 1.7 % | 45 of 9,057, 0.5 % | 82 of 10,645, 0.8 % |
+| Times more common than inside | ZL | 9.0 [5.0, 15.7] | 8.3 [0.0, 23.3] | 9.9 [4.6, 18.0] |
+| | IT | 8.8 [4.9, 15.2] | 8.6 [0.0, 25.0] | 10.2 [4.8, 17.4] |
+
+- **A shortage does not explain every ending.** In hand 3 no word needed shortening there: its 18 endings, all in `m`, lie in the last quire (12 pages, 6 sheets), where nothing is drawn to the right of the text. The transliteration alone confirms that these lines are short: they hold 0.29 to 0.81 times as many signs as the median returning line of their page (checked apart, not printed by the program). At f112r.26, three words, `chedam` ends 1,237 pixels before both neighbours. So the end of the line, or of the paragraph, can bring `m` and `g` by itself.
+- **In hand 1 a drawing is often nearer than the edge.** Of the 115 lines, 55 show on photographs (see below), and 31 of them have a drawing within 300 pixels. Two of their eight endings, f3r.20 and f88r.11, stop within 40 pixels of a plant. The other six had more than 130 pixels free. Where at least 100 were free, 6 of 38 lines still end in `m` or `g`, and 5 of 23 where more than 300 were.
+- With 200 or 400 pixels the shares are close: 14.6, 6.7 and 7.6 in 100, then 13.0, 4.9 and 7.7 (ZL). The figures of hand 2 rest on two to four words.
+- The endings of all last lines were known before the test (see *Known beforehand*). Only the split by setback is new.
+
+### Before a drawing
+
+Words inside the line, in all paragraph lines. The counts given in *Known beforehand* leave out the lines that open a paragraph and, for the words inside, the first word of each line.
+
+| Words in `m` or `g` | Text | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|---|
+| Followed by a drawing | ZL | 15 of 520, 2.9 % | 6 of 166, 3.6 % | 0 of 23 |
+| | IT | 15 of 546, 2.7 % | 7 of 157, 4.5 % | 0 of 23 |
+| The others | ZL | 133 of 8,502, 1.6 % | 41 of 9,014, 0.5 % | 82 of 10,817, 0.8 % |
+| | IT | 134 of 8,301, 1.6 % | 38 of 8,900, 0.4 % | 82 of 10,622, 0.8 % |
+| Times more common before a drawing | ZL | 1.8 [1.1, 3.9] | 7.9 [0.0, 17.4] | |
+| | IT | 1.7 [1.1, 3.4] | 10.4 [0.0, 24.5] | |
+
+- **This does not decide**, although *Known beforehand* took it as an argument against a shortage. In hand 1, `m` and `g` are almost twice as common before a drawing as elsewhere inside the line, and five times rarer than at the end of the line (rate 19.4 [11.6, 31.8], see *Results*). Room was short there too, but less often than at the end of the line: the last gap is 5.1 pixels narrower instead of 10.0, and on the gauge used for the short lines 39 such words in 100 were cramped, with a margin of 4 to 65 (checked apart). A shortage would therefore also give something in between.
+- Hand 2 has six such words in ZL, too few to tell.
+
+### Short lines of hand 1 on photographs
+
+Was there room to the right of the short lines? [PHOTOS.csv](PHOTOS.csv) lists those of hand 1 that show on the images kept in this repository: page and line, inside (`milieu`) or at the end (`fin`) of a paragraph, setback, image, position and scale, then the distance in pixels of the map from the end of the line to the first drawing on its right, blank if there is none within 600. One instance of Claude read them twice, in two random orders. A second one looked again at the lines inside paragraphs and at those in `m` or `g`. The last word shows on the image, so the reading was not blind, and some images are small.
+
+- **Inside paragraphs, nearly all of them stop near a drawing.** Of 42 short lines, 23 show, and 21 stop within 120 pixels of a drawing. In 7 of these 21, both readings put the drawing further right than the end of the shorter neighbour, so it may not be what stopped the line. The five in `m` or `g` are all among these 21, on four sheets, for 1.6 expected. The protocol had seen six short lines, of which five stop at a drawing.
+- **Without these 21 lines, answer 1 becomes "yes"**: 7 endings for 15.6 expected in ZL, 44.9 [17.6, 69.5], and 8 for 15.9 in IT, 50.5 [18.0, 78.7]. Far from the edge, `m` and `g` would then be rare, as a shortage predicts. The other two answers stay the same, so a shortage remains possible and is not supported. Without only the 12 lines within 60 pixels of a drawing, the answers are the same. The lines that do not show cannot be sorted, and the choice was made after the result.
+- **At the end of paragraphs, there was usually room.** Of the 144 lines compared, 77 show, and 11 of these end in `m` or `g`. Of the 11, 9 had at least 100 pixels free, nearly three signs. Where at least 100 pixels were free, 9 of 56 lines end so, for 6.4 expected. With more than 150, 8 of 47, for 4.8. Where a drawing stands within 120 pixels, 2 of 24, for 2.5.
+- Nine short lines of hand 2 show too, and two stop near a drawing (one reading, not listed).
+
+### Does `m` stand for `iin`?
+
+The counts given above in *Calibration* and *Known beforehand*, published before the computation, speak against it as the usual case.
+
+- If words come without choice, at most 3.3, 2.4 and 3.3 lines in 100 can end with a word in `iin` or `in` that fits only when shortened. `m` closes 10.2, 14.0 and 28.6. If the shortened word could still pass the edge by 40 pixels, the maximum would be 6.5, 6.5 and 7.8 (a reviewer's trial, run again, not printed by the program).
+- At the end of the line, words in `n` lose 3.9 and 11.2 points in hands 2 and 3, less than half of what `m` and `g` gain, and in hand 1 they are more common there.
+- If any word of three signs or more could lose one sign, the maximum is 17.6, 16.1 and 15.0, or 36.7, 37.0 and 35.9 if the word could still pass the edge by 40 pixels (run apart). `m` or `g` closes 13.6, 15.5 and 30.4 lines in 100, so this count excludes nothing.
+
+### Which scribes give these three answers?
+
+Simulated scribes, as in the calibration (500 runs each), but starting from two known facts: words in `m` or `g` are 5 pixels wider, as in the calibration, or 12, as measured above, and they are more common in lines with many words. One short line in two is cramped. The number of pixels saved is net of this extra width.
+
+Each case is played under two readings of the page. In the calibration the word on the page is the *full* word: it passed the edge, `m` or `g` shortens it, and its line ends earlier. It can as well be the word *already shortened*: the full word would have gone 20, 30 or 40 pixels further, and the line ends where it ends on the page. The table gives the share of runs that return "undecided", "as much" and "further" together, from the lowest to the highest over four choices of words (any length, then three, four and five signs or more).
+
+| Shortage explains | Words wider by | Word on the page | 20 pixels saved | 30 | 40 |
+|---|---:|---|---:|---:|---:|
+| every ending | 5 or 12 | full | 0 % | 0 % | 0 % |
+| | | already shortened | 0 to 7.0 % | 0 to 7.4 % | 0 to 7.0 % |
+| one ending in two | 5 | full | 0.4 to 6.8 % | 0 % | 0 % |
+| | | already shortened | 1.0 to 28.8 % | 0.6 to 31.6 % | 0.4 to 29.8 % |
+| | 12 | full | 4.0 to 19.8 % | 0 to 2.6 % | 0 % |
+| | | already shortened | 0.8 to 12.2 % | 0.2 to 14.6 % | 0.2 to 17.0 % |
+| one ending in four | 5 | full | 6.2 to 17.2 % | 1.6 to 5.8 % | 0.2 to 0.6 % |
+| | | already shortened | 21.2 to 32.8 % | 19.2 to 29.8 % | 15.6 to 28.6 % |
+| | 12 | full | 14.8 to 25.6 % | 12.8 to 29.4 % | 7.6 to 21.4 % |
+| | | already shortened | 12.4 to 18.4 % | 12.6 to 18.6 % | 12.0 to 20.4 % |
+| none | 5 | | 20.6 % | | |
+| | 12 | | 21.0 % | | |
+
+- **These simulations do not decide.** If the word on the page is the full word, saving 30 or 40 pixels in one ending out of two almost never gives these answers. If it is the word already shortened, it can give them more often than no shortage at all. The first reading suits the lines that end otherwise, the second those that do end in `m` or `g`. As the endings are dealt out again among all the lines of the page, neither suits them all.
+- **"Further" does not exclude a shortage.** Under the second reading, 93 to 100 % of the runs with one ending in two return it. The full word would have passed to the next line: shortened, it closes a line that is longer than most.
+- **If a shortage explained every ending, these three answers would be rare**, 7.4 % at most.
+- **Without a shortage, the mean rate is not 100.** It is 83 when these words are 5 pixels wider and 58 when they are 12 pixels wider, that is 14 or 10 endings for 17.2 expected.
+- **A shortage can be set aside wrongly more often than announced.** Behind one ending in two, it is set aside in up to 30 % of runs (full word, four signs or more, 40 pixels saved, 12 pixels wider). The 19 % given in the protocol came from cases that left out the two known facts.
+- These shares say how often such a scribe would give our answers, not how likely this scribe is.
+
+### Regular line ends
+
+In the copy described in *What the test cannot see*, a narrower last gap decides whether a word stays on the line, not where the line ends. If the last gap could shrink to nothing, and the line then ended at its full width, 44, 45 and 50 lines in 100 would end within 40 pixels of the edge, against 75, 76 and 82 in the manuscript (run apart). A narrower last gap is therefore not enough to align the lines.
+
+### Missing from the protocol
+
+- **Not read.** The [test by elenuvarova](https://github.com/elenuvarova/voynich-analysis) on the same question was to be opened once the protocol was public. It was not: this session has no access to that repository. Nothing here takes it into account.
+- **Not cited.** [Study 135](../2026-12-15-place-restante/RAPPORT.md) was known when the protocol was written. It asks whether dropping an `e` at the end of the line explains why `ee` is rarer before `dy` than before `y`: at most 24.4 % of the difference, where both transliterations agree. It measures neither the room left nor `m` and `g`.
+
 ## Reproduce
 
-Python 3.9 or later, standard library only, no network. Run from the repository root. The first command takes about eight minutes.
+Python 3.9 or later, standard library only, no network. Run from the repository root. The first command takes about eight minutes, the last fifteen to twenty.
 
 ```sh
 python3 -B research/2026-12-23-place-a-droite/place.py etalonner --verifier
-python3 -B research/2026-12-23-place-a-droite/place.py mesurer
+python3 -B research/2026-12-23-place-a-droite/place.py mesurer --verifier
 python3 -B research/2026-12-23-place-a-droite/recompte.py
+python3 -B research/2026-12-23-place-a-droite/apres_coup.py --verifier
 ```
 
 `recompte.py` was written by other instances from this note and the protocol, without opening `place.py`. They were also shown the names of the keys of `RESULTAT.json`, with every number and answer masked. The two programs share only the reader of study 163 and the map. If counts, rates and scores agree to 0.1 and no bound of the margins that decide differs by more than 0.5 for a score or 3 for a rate, which random draws can explain, the margins and answers of `place.py` stand. If an answer still differs because a bound falls next to a limit, both answers will be given. Otherwise the error will be sought and both results published. The second program applies the same limits to the secondary margins, or 10 % of the bound if that is larger than 3, for the rate of a single hand or of fewer lines than question 1. For the share of cramped lines it allows 1 for the value and, for each bound, 5 or 10 % of the bound if that is larger. A difference there is printed, but does not call the answers into question.
@@ -257,4 +456,4 @@ These figures were checked apart and are not printed by the programs: the reason
 
 ## Credits
 
-Positions: Ryan Allen and named contributors, CC BY 4.0. Transliterations: ZL by René Zandbergen and Gabriel Landini, IT by Takeshi Takahashi, with the contributors named in their headers ([credits](../../NOTICE.md)). Protocol, programs and texts: Claude (Anthropic), an AI assistant. No human has reviewed them.
+Positions: Ryan Allen and named contributors, CC BY 4.0. Transliterations: ZL by René Zandbergen and Gabriel Landini, IT by Takeshi Takahashi, with the contributors named in their headers ([credits](../../NOTICE.md)). Protocol, programs, computation and texts: Claude (Anthropic), an AI assistant. No human has reviewed them.
