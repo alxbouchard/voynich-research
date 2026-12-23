@@ -48,7 +48,7 @@ Le tableau donne la troisième preuve, puis ce qui manque à la quatrième. « 
 
 ## Les prochaines épreuves
 
-1. **Le signe du dessus** (règle 6). Quand un dessin coupe la ligne, la suite forme un second bord gauche. Le scribe y évite-t-il aussi le signe du dessus ? Un oui parlerait pour l’œil. Un non, plutôt pour un ordre propre aux débuts de ligne. Le scribe 1 a assez de cas : 187 paires de lignes. Le résultat n’a pas été regardé.
+1. **Le signe du dessus** (règle 6). Où le scribe l’évitait-il : au début de la ligne surtout, aussi en reprenant après un dessin, ou partout ? La réponse dira où, pas encore pourquoi. Le [protocole](../research/2026-12-23-signe-du-dessus/PROTOCOLE.md) est publié. Le résultat n’a pas été regardé.
 2. **La place à droite** (règles 5 et 9). Mesurer sur les photos, sur beaucoup de lignes et aussi en fin de paragraphe, si `m` et `g` viennent quand la place manque.
 3. **La place au-dessus** (règle 8). Refaire chez les scribes 1 et 2 la mesure que l’étude 146 a faite dans le dernier cahier, en annonçant ce qu’on attend devant `ch` et ailleurs. Mesurer aussi si l’espace est plus grand entre deux paragraphes qu’entre deux lignes ordinaires.
 4. **Un autre découpage des signes** (règle 1). Recompter avec la transcription v101, qui découpe l’écriture autrement.
