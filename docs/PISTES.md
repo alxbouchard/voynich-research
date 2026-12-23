@@ -2,6 +2,14 @@
 
 [Proposer un test avec des critères de décision](../.github/ISSUE_TEMPLATE/discriminating-test.md) · [Aider à retrouver une source](../sources/README.md) · [Consignes de contribution](../CONTRIBUTING.md)
 
+## 23 décembre 2026 · Décision après l’étude 164
+
+L’épreuve du [signe du dessus](../research/2026-12-23-signe-du-dessus/RAPPORT.md) est faite, avec un protocole publié avant le calcul. Au milieu de la ligne du scribe 1, aucun évitement ne se voit. Après un dessin, l’épreuve ne tranche pas. La règle 6 ne change pas.
+
+On arrête de compter les lignes coupées par un dessin. Chez le scribe 1, plus des trois quarts des paires de lignes ont servi, le reste ne donnerait pas une réponse sûre, et les limites fixées d’avance ne bougeront pas. Pour savoir si le scribe évitait aussi après un dessin, il faudra une autre sorte de preuve.
+
+Un ordre entre les débuts de ligne (`y`, `d`, `q`, puis `y`) a été vu chez les scribes 1 et 2. C’est une piste : elle a été choisie après avoir regardé, et n’explique presque rien de la règle 6 chez le scribe 1. Avant de compter ces passages chez le scribe 3, il faut un protocole publié. Il devra dire que l’étude 163 a déjà donné un score global de l’ordre de ses lignes.
+
 ## 22 décembre 2026 · But du projet et règles des scribes
 
 Le responsable du dépôt précise le but : expliquer comment le texte a été produit et prouver les règles que suivaient ses scribes, non le déchiffrer. La page [Les règles des scribes](REGLES_DES_SCRIBES.md) donne pour chaque règle ce qu’on voit, l’explication écartée et celle qui reste possible. Sept règles sur dix ont trois preuves sur quatre. Aucune n’a encore la quatrième. Cinq épreuves y sont proposées. Les quatre premières demandent une prédiction écrite d’avance et assez de cas pour conclure dans les deux sens. La cinquième dira seulement ce qu’un vrai texte peut faire. Les décisions ci-dessous restent valables.

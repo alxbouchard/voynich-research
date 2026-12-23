@@ -1,8 +1,10 @@
 # Where does rule 6 apply?
 
-**Fixed before computing, 23 December 2026 UTC.** [Protocol, in French](PROTOCOLE.md) · [Program](dessus.py) · [Second program](recompte.py) · [Calibration](ETALONNAGE.json) · [Rules of the scribes, in French](../../docs/REGLES_DES_SCRIBES.md)
+**Fixed before computing, 23 December 2026 UTC.** [Report, in French](RAPPORT.md) · [Protocol, in French](PROTOCOLE.md) · [Program](dessus.py) · [Second program](recompte.py) · [Calibration](ETALONNAGE.json) · [Results](RESULTAT.json) · [Rules of the scribes, in French](../../docs/REGLES_DES_SCRIBES.md)
 
-**Result.** Not computed when this note was published.
+**Result.** Mid-line, no avoidance of the sign above shows in hand 1: 246 repeats for 232.9 expected in ZL, 217 for 210.6 in IT. After a drawing the test is undecided: 31 for 37.2 and 33 for 39.7. By the rules fixed in advance, "everywhere" is ruled out. Two answers remain, "at every start" and "mostly at the start of the line". Rule 6 stays as it is.
+
+This note was first published in commit `b6409cf2`, before the computation. The result above, the sections *Results* and *Added after the result*, the links to later files and the commands that check them were added afterwards. The credit line now also names the computation, the command that ran `mesurer` now checks its output instead, and the last line gives both durations. Nothing else changed.
 
 ## Question
 
@@ -125,14 +127,89 @@ In the manuscript, the start of the line scores 0.36 in ZL and 0.35 in IT. The s
 - The positions come from a map, not from a new measurement of the photographs.
 - One manuscript, one scribe for the main answer, 23 folded sheets after a drawing in ZL and 24 in IT.
 
-Protocol, programs and reviews: Claude (Anthropic), an AI assistant. No human has reviewed them.
+## Results
+
+The protocol was committed at 00:12:38 UTC on 23 December 2026, pushed, and compared with the online files. The first computation started at 00:12:51 UTC.
+
+| Hand 1 | Text | Pairs | Seen | Expected | Score | Margin | Verdict |
+|---|---|---:|---:|---:|---:|---|---|
+| Start of the same lines (control) | ZL | 186 | 5 | 21.6 | 0.23 | 0.05 to 0.46 | avoids |
+| | IT | 189 | 5 | 22.2 | 0.23 | 0.05 to 0.43 | |
+| After a drawing | ZL | 187 | 31 | 37.2 | 0.83 | 0.61 to 1.06 | undecided |
+| | IT | 189 | 33 | 39.7 | 0.83 | 0.64 to 1.01 | |
+| Mid-line, under another word | ZL | 1,452 | 246 | 232.9 | 1.06 | 0.96 to 1.19 | does not avoid |
+| | IT | 1,307 | 217 | 210.6 | 1.03 | 0.93 to 1.16 | |
+
+No note goes with either verdict.
+
+**Recounts.** The second program found the same counts for the seven measures it repeats: the two places in hand 1, the well-aligned pairs, the shifted words, and hands 2 and 3. No bound differed by more than 0.006. It does not repeat the control, the reading order, the chance of rule 6, the shuffles or the table by sign. After the computation another instance rewrote both the reader and all these counts without importing anything from the repository, and found the same numbers. That third program is not archived here.
+
+| Secondary measure | ZL: seen / expected, score | IT: seen / expected, score |
+|---|---|---|
+| After a drawing, well-aligned pairs (undecided) | 21 / 24.3, 0.86 [0.55, 1.15] | 20 / 22.5, 0.89 [0.59, 1.16] |
+| After a drawing, chance of rule 6 | 31 / 38.7, 0.80 [0.64, 0.93] | 33 / 39.4, 0.84 [0.69, 0.97] |
+| Mid-line, shifted words | 443 / 386.7, 1.15 [1.03, 1.27] | 407 / 348.0, 1.17 [1.04, 1.31] |
+| Start of the line, then after the drawing | 51 / 42.5, 1.20 [0.91, 1.49] | 51 / 43.9, 1.16 [0.91, 1.41] |
+| After the drawing, then start of the next line | 28 / 37.8, 0.74 [0.48, 1.04] | 30 / 39.2, 0.77 [0.50, 1.06] |
+| Hand 2, after a drawing | 11 / 8.3, 1.33 [0.94, 1.86] | 9 / 6.9, 1.31 [0.83, 2.22] |
+| Hand 2, mid-line | 315 / 276.8, 1.14 [0.93, 1.33] | 285 / 255.7, 1.11 [0.91, 1.30] |
+| Hand 3, mid-line | 351 / 340.1, 1.03 [0.95, 1.15] | 318 / 300.0, 1.06 [0.97, 1.17] |
+
+- The well-aligned pairs are undecided too, so they do not contradict the main verdict.
+- With the chance of rule 6, the whole margin after a drawing is below 1 in both texts. Taken as the main measure, it would have read "avoids". The protocol had made it descriptive, so the verdict stays undecided.
+- Share of shuffles with no more repeats than the manuscript: 0.085 in ZL and 0.065 in IT after a drawing, 0.849 and 0.699 mid-line.
+- Shifted words repeat more than chance in both texts. Neighbouring lines share signs, which can hide a weak avoidance, as stated in advance. The ratio of aligned to shifted words, kept for the answer "everywhere", is 0.92 in ZL (0.80 to 1.07) and 0.88 in IT (0.76 to 1.03).
+- Reading order: neither margin excludes 1. Ten lines written to the right of a numbered stray sign (one on f11v, nine on f49v) have no line start under the rules of study 163. They are left out of the first of the two measures, which this note did not say before the computation.
+
+Hand 1 by sign, repeats seen / expected by the chance of the page. The start of the line covers all lines, not only the cut ones. It comes from the calibration.
+
+| Sign | Start of the line, ZL | IT | After a drawing, ZL | IT | Mid-line, ZL | IT |
+|---|---:|---:|---:|---:|---:|---:|
+| `o` | 1 / 39.2 | 1 / 39.5 | 3 / 5.7 | 5 / 7.8 | 41 / 45.0 | 34 / 38.8 |
+| `y` | 20 / 31.6 | 18 / 29.9 | 7 / 7.2 | 6 / 6.8 | 3 / 4.0 | 3 / 4.0 |
+| `d` | 15 / 29.2 | 15 / 29.6 | 9 / 10.6 | 9 / 10.9 | 55 / 44.6 | 51 / 42.3 |
+| `q` | 1 / 23.6 | 1 / 23.5 | 0 / 0.2 | 0 / 0 | 19 / 19.3 | 17 / 17.7 |
+| `sh` | 5 / 7.8 | 5 / 7.8 | 2 / 1.1 | 2 / 1.0 | 11 / 11.0 | 10 / 9.8 |
+| `s` | 11 / 6.2 | 9 / 5.6 | 2 / 2.2 | 2 / 2.5 | 5 / 3.2 | 4 / 2.8 |
+| `ch` | 0 / 5.8 | 0 / 5.8 | 8 / 9.8 | 9 / 10.4 | 90 / 92.6 | 78 / 83.0 |
+| others | 1 / 5.1 | 2 / 4.7 | 0 / 0.3 | 0 / 0.3 | 22 / 13.0 | 20 / 12.2 |
+
+## Added after the result
+
+These trials are exploratory. They change no verdict. [Program](apres_coup.py) · [Output](APRES_COUP.json)
+
+### After a drawing
+
+- **The published pair of f53r.** Without it there are 30 repeats for 36.7 in ZL (0.59 to 1.05) and 32 for 39.2 in IT (0.62 to 0.999). Still undecided.
+- **The eight pairs left out in advance.** They are f11v 4–6 and f49v 30–32, 38–40, 40–42, 42–44, 44–46, 46–48 and 48–50. They hold 6 repeats where the page gives about 3. With them ZL has 37 for 40.4 (0.68 to 1.14) and IT 39 for 43.0 (0.70 to 1.11). This would read "does not avoid", and leave one answer, "mostly at the start of the line". With them the chance of rule 6 no longer reads "avoids" in both texts (0.69 to 0.98 and 0.73 to 1.02). The exclusion was published before the computation, so the verdict stands.
+- **One sheet fewer.** The verdict stays undecided for 22 of the 24 sheets. Without sheet O1 (f87 and f90) it becomes "avoids". Without G3 (f51 and f54) it becomes "does not avoid".
+- **How strong an avoidance is excluded?** A simulated scribe who avoids as at the start of the line makes 20.1 repeats on average in each text. None of 1,000 trials reaches both 31 in ZL and 33 in IT. The force of `ch` is poorly known. If this scribe spares `ch`, the average is 27.6 and 28.2, and 105 trials do as well as the manuscript. But `o`, repeated once for 39.2 expected at the start of the line, repeats 3 times for 5.7 here (5 for 7.8 in IT). No trial of either scribe repeats `o` that often. An avoidance as strong as at the start of the line is therefore excluded. Only a weaker one remains possible.
+- **What is left to count.** For hand 1, 57 pairs in ZL and 63 in IT: the eight above, and 49 and 55 where both lines hold a drawing and at least one holds several. The signs of the latter were not compared. Adding them would not give a safe answer: the eight pairs alone change the verdict, and the calibration above splits a scribe who avoids once in two between the three verdicts.
+
+### Mid-line
+
+- **One sheet fewer.** The verdict never changes.
+- **Which avoidance would be missed?** The calibration above ignores the resemblance between neighbouring lines. Here every repeat is made more likely by one constant factor, set so that a scribe who avoids nothing scores 1.16, as the shifted words do. Over 200 trials each, the verdict is then "does not avoid" 90.5 % of the time for a scribe who avoids once in four, 57.5 % once in three and 1 % once in two ("avoids" in 97 %). So the result rules out an avoidance once in two, not once in four. This share depends on the resemblance assumed, and the margin of the shifted words runs from 1.03 to 1.27 in ZL. The published calibration had given 11.5 % for once in four.
+
+### A direction between line openings
+
+While preparing the test we saw that some openings follow one another more often in one direction than in the other: `y` then `d`, `d` then `q`, `q` then `y`. This was before the protocol was committed, and the protocol does not mention it. In ZL, hand 1 goes this way 109 times and the other way 59 times, hand 2 112 and 60 (108 and 58, 112 and 60 in IT). In ZL, 19 of the 27 sheets of hand 1 lean this way and 5 the other way, 10 and 1 of the 12 sheets of hand 2.
+
+- **Only the direction is unequal.** `d` is not the most frequent opening after `y` in hand 1, nor `y` after `q` in either hand. A symmetric avoidance has no preferred direction.
+- **It was picked after looking.** Seven frequent signs give 70 such cycles of three. In hand 1 the clearest is `q`, `y`, `o` (a difference of 72 in ZL and 70 in IT), and this one comes second with 50. In hand 2 it comes first with 52. If no direction were preferred, the order of the lines of a whole sheet could be reversed. Over 4,999 such random reversals, one of the 70 cycles is as clear in 4.9 % and 4.6 % of draws for hand 1 (ZL and IT), in 0.5 % and 1.0 % for hand 2.
+- **Rank explains little of it.** Openings change with the rank of the line in its paragraph. Exchanging them between lines of the same rank gives a mean difference of 8.2 in hand 1 (both texts), 1.5 and 2.4 in hand 2 (exact values).
+- **It explains almost nothing of rule 6 in hand 1.** There, `y`, `d` and `q` follow one another 168 times for 161 by chance, while 54 repeats are seen for 148.5. In hand 2 it is 172 for 134.
+- **Hand 3.** These passages were neither counted nor displayed. Only the signs present on each page were read: chance would give about 90 passages between the three signs, both directions together. The line order of hand 3 is not new, though. [Study 163](../2026-12-22-regles-des-scribes/METHODS.md) published an aggregate score for it, with and without equal signs ("From one line to the next", `lignes_de_suite` in its `DETAIL.json`). A later test on hand 3 would not be fully blind.
+
+Protocol, programs, computation and reviews: Claude (Anthropic), an AI assistant. No human has reviewed them.
 
 ## Reproduction
 
 ```sh
 python3 -B research/2026-12-23-signe-du-dessus/dessus.py etalonner --verifier
-python3 -B research/2026-12-23-signe-du-dessus/dessus.py mesurer
+python3 -B research/2026-12-23-signe-du-dessus/dessus.py mesurer --verifier
 python3 -B research/2026-12-23-signe-du-dessus/recompte.py
+python3 -B research/2026-12-23-signe-du-dessus/apres_coup.py --verifier
 ```
 
-Standard library only, Python 3.9 or later, no network. The first command takes about a minute.
+Standard library only, Python 3.9 or later, no network. The first and last commands take about a minute each.

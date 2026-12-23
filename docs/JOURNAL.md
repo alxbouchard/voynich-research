@@ -2,6 +2,26 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 23 décembre 2026 UTC · Étude 164, « Où s’applique la règle 6 ? »
+
+Première épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md) : où le scribe 1 évitait-il le signe du dessus ? Au début de la ligne surtout, aussi en reprenant après un dessin, ou partout ?
+
+- **Avant le calcul.** Le [protocole](../research/2026-12-23-signe-du-dessus/PROTOCOLE.md), l’étalonnage et deux programmes ont été publiés sur une branche au commit `b6409cf2`. D’autres instances de Claude les avaient relus sur des copies aux signes redistribués. Les pages étaient connues, pas ces comptes.
+- **Résultat.** Au milieu de la ligne, le scribe 1 n’évite pas le signe du dessus, selon les limites fixées d’avance : 246 répétitions pour 233 attendues dans ZL, 217 pour 211 dans IT. Après un dessin, l’épreuve ne tranche pas : 31 pour 37, et 33 pour 40. « Partout » est écarté. La règle 6 garde ses trois preuves sur quatre.
+- **Un résultat fragile après un dessin.** Avec le calcul du hasard de l’étude 163, on aurait lu « il évite ». Avec huit paires de lignes que la méthode écartait d’avance, « il n’évite pas ». Ces deux essais sont publiés, et le verdict ne change pas.
+- **Ajouté après coup**, dans `apres_coup.py` : l’effet de ces huit paires et d’une feuille retirée, ce que l’épreuve pouvait voir ou manquer, et un ordre entre les débuts de ligne des scribes 1 et 2 (`y`, `d`, `q`, puis `y`). Cet ordre avait été vu avant la publication du protocole, qui n’en parle pas. Chez le scribe 3, il n’a pas été compté.
+
+**Relecture avant publication.** Quatre autres instances de Claude ont cherché des erreurs dans le résultat. L’une a refait tous les comptes avec son propre programme et trouve les mêmes. Aucun humain indépendant n’a relu. Corrections principales :
+
+- La première version disait que l’ordre des lignes du scribe 3 n’avait pas été regardé. C’est faux : l’étude 163 en a publié un score global.
+- Elle ne parlait pas des huit paires écartées, qui changeraient le verdict.
+- « Au milieu, non » était trop fort : un scribe qui n’évite qu’une fois sur quatre aurait pu y passer inaperçu.
+- Elle disait qu’un ordre entre les débuts de ligne expliquerait une partie de la règle 6. Chez le scribe 1, il n’en explique presque rien.
+
+Deux autres instances ont relu la version corrigée. Elles ont fait préciser ce qui a été calculé après coup.
+
+La page des règles reçoit ce résultat à la règle 6, dans la liste des épreuves et dans l’observation sur les mots qui reviennent sous eux-mêmes. `docs/PISTES.md` reçoit une décision datée. Les guides comptent maintenant 164 études.
+
 ## 22 décembre 2026 UTC · But du projet, étude 163 et page « Les règles des scribes »
 
 Le responsable du dépôt précise le but : expliquer comment le texte a été produit et prouver les règles que suivaient ses scribes, non le déchiffrer. La phrase est ajoutée en tête de `AGENTS.md`, de `README.md` et de `docs/REPRISE.md`. `docs/PISTES.md` reçoit une décision datée et une note sous « Ce qui constituerait un progrès décisif ». Aucun texte antérieur n’est réécrit.

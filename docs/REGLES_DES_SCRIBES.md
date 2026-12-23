@@ -2,7 +2,7 @@
 
 **Le but du projet.** Expliquer comment le texte du Voynich a été produit, et prouver les règles que suivaient ses scribes. Le déchiffrer n’est pas le but.
 
-**Où on en est, le 22 décembre 2026.** On sait en partie ce que faisaient les scribes. On ne sait pas encore pourquoi. Sept règles sur dix ont trois preuves sur quatre (pour les règles 4 à 8, la troisième reste à confirmer) :
+**Où on en est, le 23 décembre 2026.** On sait en partie ce que faisaient les scribes. On ne sait pas encore pourquoi. Sept règles sur dix ont trois preuves sur quatre (pour les règles 4 à 8, la troisième reste à confirmer) :
 
 - dans le mot, chaque signe a sa place (règle 1) ;
 - la fin d’un mot oriente le début du suivant (2) ;
@@ -48,10 +48,14 @@ Le tableau donne la troisième preuve, puis ce qui manque à la quatrième. « 
 
 ## Les prochaines épreuves
 
-1. **Le signe du dessus** (règle 6). Où le scribe l’évitait-il : au début de la ligne surtout, aussi en reprenant après un dessin, ou partout ? La réponse dira où, pas encore pourquoi. Le [protocole](../research/2026-12-23-signe-du-dessus/PROTOCOLE.md) est publié. Le résultat n’a pas été regardé.
-2. **La place à droite** (règles 5 et 9). Mesurer sur les photos, sur beaucoup de lignes et aussi en fin de paragraphe, si `m` et `g` viennent quand la place manque.
-3. **La place au-dessus** (règle 8). Refaire chez les scribes 1 et 2 la mesure que l’étude 146 a faite dans le dernier cahier, en annonçant ce qu’on attend devant `ch` et ailleurs. Mesurer aussi si l’espace est plus grand entre deux paragraphes qu’entre deux lignes ordinaires.
-4. **Un autre découpage des signes** (règle 1). Recompter avec la transcription v101, qui découpe l’écriture autrement.
+**Faite le 23 décembre : le signe du dessus** (règle 6). Le scribe 1 l’évitait-il ailleurs qu’au début de la ligne ? Au milieu, aucun évitement ne se voit. Après un dessin, l’épreuve ne tranche pas. La règle ne change pas ([étude 164](../research/2026-12-23-signe-du-dessus/RAPPORT.md)).
+
+À faire :
+
+1. **La place à droite** (règles 5 et 9). Mesurer sur les photos, sur beaucoup de lignes et aussi en fin de paragraphe, si `m` et `g` viennent quand la place manque.
+2. **La place au-dessus** (règle 8). Refaire chez les scribes 1 et 2 la mesure que l’étude 146 a faite dans le dernier cahier, en annonçant ce qu’on attend devant `ch` et ailleurs. Mesurer aussi si l’espace est plus grand entre deux paragraphes qu’entre deux lignes ordinaires.
+3. **Un autre découpage des signes** (règle 1). Recompter avec la transcription v101, qui découpe l’écriture autrement.
+4. **Un ordre entre les débuts de ligne.** Chez les scribes 1 et 2, on passe de `y` à `d`, de `d` à `q` et de `q` à `y` plus souvent que dans l’autre sens. C’est une piste, choisie après avoir regardé, et elle n’explique presque rien de la règle 6 chez le scribe 1. Voir si le scribe 3 fait de même, avec un protocole publié d’avance. L’étude 163 a déjà publié un score global de l’ordre de ses lignes, mais pas ces passages.
 5. **De vrais textes écrits ligne par ligne** (règles 3 et 6). Listes, recettes et poèmes du XVe siècle. Cette épreuve dira seulement si un vrai texte peut suivre ces règles.
 
 Les règles 2, 4, 7 et 10 n’ont pas encore d’épreuve prévue.
@@ -101,7 +105,9 @@ Sauf mention contraire, les chiffres viennent de l’[étude 163](../research/20
 - **On voit.** Deux lignes de suite s’ouvrent par le même signe 54 fois au lieu de 132 chez le scribe 1, 64 au lieu de 118 chez le 2, 75 au lieu de 96 chez le 3. Chez le 3, l’effet est faible dans le dernier cahier. Il paraît plus fort ailleurs, mais sur deux feuilles seulement.
 - **Vu aussi par d’autres.** Casey Handmer dit retrouver cet évitement sur des pages mises à part ([fiche 32](https://github.com/alxbouchard/voynich-research/issues/32#issuecomment-7908474881)). Nous ne l’avons pas vérifié.
 - **Écarté.** Un simple effet de la copie : deux programmes qui recopient des mots et les retouchent, sans message, n’évitent rien de tel. Un effet du vers aussi, d’après un poème latin, mais seulement pour les scribes 1 et 2.
-- **Encore possible.** Le scribe évitait à l’œil le signe du dessus. Ou il suivait un ordre : après une ligne ouverte par `o`, la suivante s’ouvre par `q` [119 fois, contre 69 dans l’autre sens](https://github.com/alxbouchard/voynich-research/issues/32#issuecomment-7885670170). Ou le contenu l’imposait.
+- **Pas partout aussi fort.** Au milieu de la ligne du scribe 1, aucun évitement ne se voit : un mot y commence comme le mot juste au-dessus 246 fois, pour 233 au hasard ([étude 164](../research/2026-12-23-signe-du-dessus/RAPPORT.md), protocole publié avant le calcul). Un scribe qui n’évite qu’une fois sur quatre aurait pu passer inaperçu (calcul ajouté après coup).
+- **Après un dessin, on ne sait pas.** Quand deux lignes de suite reprennent à droite d’un dessin, c’est par le même signe 31 fois, pour 37 au hasard. S’il y a un évitement, il est plus faible qu’au début de la ligne (calcul ajouté après coup). Avec le hasard calculé comme au premier point, ce serait 39, et on lirait « il évite ». Avec huit paires de lignes de plus, « il n’évite pas ».
+- **Encore possible.** En commençant sa ligne, et peut-être en reprenant après un dessin, le scribe évitait à l’œil le signe du dessus. Ou il y était seulement plus libre : au milieu, la fin du mot d’avant oriente le premier signe (règle 2). Ou il suivait un ordre : après une ligne ouverte par `o`, la suivante s’ouvre par `q` [119 fois, contre 69 dans l’autre sens](https://github.com/alxbouchard/voynich-research/issues/32#issuecomment-7885670170). Ou le contenu l’imposait.
 
 ### 7. Le paragraphe s’ouvre le plus souvent par `p`, `t`, `k` ou `f`
 
@@ -145,7 +151,7 @@ Le scribe 1 n’a écrit que des pages A, les deux autres presque seulement des 
 - **La main s’adapte à la place.** Dans le dernier cahier, la barre d’un `k` ou d’un `t` est plus haute là où il y a du blanc au-dessus, dans 88 comparaisons sur 110 ([étude 146](../research/2026-12-15-blanc-au-dessus/RAPPORT.md)).
 - **Après un dessin, le mot commence autrement.** Hors premières lignes de paragraphe, aucun des 586 mots placés là ne commence par une grande lettre. MarcoP avait [signalé cette rareté en 2019](https://github.com/alxbouchard/voynich-research/issues/23#issuecomment-7892401224).
 - **Rien ne montre un mot coupé par un dessin.** Aux deux bords du dessin, les signes sont en général ceux d’une fin et d’un début de mot, pas ceux d’un milieu. Mais il reste possible qu’un dessin sur quatre coupe un mot ([étude 92](../research/2026-12-14-autour-des-tiges/RAPPORT.md)).
-- **Un mot revient sous lui-même.** Dans les pages B, un mot revient au même rang de la ligne suivante 1,7 fois plus que par hasard ([étude 78](../research/2026-12-18-listes-et-nombres/RAPPORT.md)). C’est l’inverse de la règle 6, mesurée seulement au bord gauche.
+- **Un mot revient sous lui-même.** Dans les pages B, un mot revient au même rang de la ligne suivante 1,7 fois plus que par hasard ([étude 78](../research/2026-12-18-listes-et-nombres/RAPPORT.md)). C’est l’inverse de la règle 6. Mais celle-ci vaut pour le début de la ligne : au milieu, aucun évitement ne se voit chez les scribes 2 et 3 non plus ([étude 164](../research/2026-12-23-signe-du-dessus/RAPPORT.md), sans verdict pour eux).
 - **Répéter un mot ne gêne pas.** Le même mot revient deux fois de suite au moins aussi souvent que par hasard. Quarante-sept extraits latins et italiens l’évitent presque toujours ([étude 76](../research/2026-12-16-repertoire/RAPPORT.md)).
 - **Un faible lien passe d’une ligne à l’autre.** Le dernier mot d’une ligne et le premier de la suivante finissent par le même signe 1,1 fois plus que par hasard. C’est trop peu pour remettre les lignes dans l’ordre ([étude 155](../research/2026-12-15-fins-de-ligne/RAPPORT.md)).
 - **Le travail se faisait peut-être par feuille pliée.** Les deux moitiés d’une même feuille partagent plus de mots que deux feuillets voisins ([proposition 41](https://github.com/alxbouchard/voynich-research/pull/41)).
