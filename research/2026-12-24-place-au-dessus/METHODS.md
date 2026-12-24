@@ -1,6 +1,10 @@
 # Do `p` and `f` go where there is room above?
 
-**Fixed before computing, 24 December 2026 UTC.** [Protocol, in French](PROTOCOLE.md) · [Program](dessus.py) · [Second program](recompte.py) · [Calibration](ETALONNAGE.json) · [Rules of the scribes, in French](../../docs/REGLES_DES_SCRIBES.md)
+**Fixed before computing, 24 December 2026 UTC.** [Report, in French](RAPPORT.md) · [Protocol, in French](PROTOCOLE.md) · [Program](dessus.py) · [Second program](recompte.py) · [Calibration](ETALONNAGE.json) · [Results](RESULTAT.json) · [Rules of the scribes, in French](../../docs/REGLES_DES_SCRIBES.md)
+
+**Result.** Yes in hands 1 and 2, but on little. In first lines, `p` and `f` have more room above them than `k` and `t` of the same line: the own surplus is 18.4 [5.6, 32.1] hundredths of an interline in hand 1 and 8.9 [2.8, 18.7] in hand 2 in ZL, 18.3 [5.4, 31.9] and 9.2 [3.3, 18.9] in IT. Under text only, hand 2 is undecided: it is room, or having nothing written just above, and this test does not tell which. Hand 1 rests on 15 lines, and two of them can each turn its answer into "undecided". In hand 2 one page of 29 can. In ordinary lines, hand 3 also says yes, 10.4 [4.1, 17.2], but a control added afterwards finds about as much surplus below the line, where room is of no use: this "yes" is not enough to show that they seek room above. Hand 2 is undecided there. In hand 3 the room of the letter could be enough to explain why `p` and `f` are so rare in ordinary lines: they are 2.6 [1.4, 4.6] times more frequent in first lines at equal room, up to 1.5 interline. Words with a tall letter before `ch` or `sh` go where there is room, 5.3 [2.1, 9.7], which is weak evidence. Questions 4 (b) and 5 are undecided. Rule 8 keeps three proofs out of four.
+
+This note was first published in commit `4c1f828e`, before the computation. The result above, the sections *Results* and *Added after the result*, the links to later files and the last command were added afterwards. The credit line now also names the computation, and the running times cover the new command. Nothing else changed.
 
 ## Question
 
@@ -245,18 +249,312 @@ For the own surplus of the control and of questions 1, 1 bis, 2 and 4, the small
 - **Heights.** One writing line serves for the height and for the room, so an error in it raises both: by 0.9 to 1.7 % per interline in simulations of hands 1 and 2, and by 3 in hand 3. The height taken from the foot of the word itself avoids it.
 - Three hands and three subjects go together, so a difference between hands may come from the subject. The surplus of one hand should not be compared with that of another: the same behaviour gives different values when the lines differ.
 
+## Results
+
+The protocol was committed at 05:34:27 UTC on 24 December 2026, pushed, and compared with the online files. The first computation started at 05:34:41 UTC. The control passed, so the rest was computed.
+
+Surpluses are in hundredths of an interline, slopes in percent of height per interline. *One sheet less*: smallest and largest own surplus when one sheet is left out.
+
+| Question | Hand | Text | Lines | Sheets | True | Borrowed | Own | Margin | Draws per 1,000 | One sheet less | Answer |
+|---|---|---|---:|---:|---:|---:|---:|---|---:|---|---|
+| Control, open pages | 3 | ZL | 154 | 6 | 30.9 | 14.8 | 16.1 | [12.4, 21.1] | 0.1 | 14.5 to 17.8 | passed |
+|  |  | IT | 155 | 6 | 31.2 | 14.9 | 16.3 | [12.7, 21.5] | 0.1 | 14.7 to 18.0 |  |
+| 1. First lines | 1 | ZL | 15 | 10 | 23.0 | 4.6 | 18.4 | [5.6, 32.1] | 2.5 | 13.7 to 20.6 | yes |
+|  |  | IT | 15 | 10 | 22.9 | 4.6 | 18.3 | [5.4, 31.9] | 2.6 | 13.5 to 20.4 |  |
+|  |  | ZL, same sheet | 13 | 8 | 20.3 | 6.8 | 13.5 | [−1.7, 28.0] | 4.4 | 7.7 to 17.0 |  |
+|  |  | IT, same sheet | 13 | 8 | 20.1 | 6.8 | 13.3 | [−2.0, 28.0] | 5.0 | 7.4 to 16.8 |  |
+|  | 2 | ZL | 49 | 11 | 13.5 | 4.6 | 8.9 | [2.8, 18.7] | 8.5 | 5.7 to 11.2 | yes |
+|  |  | IT | 50 | 11 | 13.6 | 4.4 | 9.2 | [3.3, 18.9] | 6.6 | 6.0 to 11.4 |  |
+|  |  | ZL, same sheet | 49 | 11 | 13.5 | 4.0 | 9.6 | [1.1, 21.7] | 2.1 | 5.8 to 11.5 |  |
+|  |  | IT, same sheet | 50 | 11 | 13.6 | 3.7 | 9.9 | [1.7, 21.8] | 1.1 | 6.2 to 11.9 |  |
+| 1 bis. Under text only | 2 | ZL | 30 | 8 | 3.7 | −0.9 | 4.7 | [−0.5, 8.7] | 96.4 | 2.2 to 5.8 | undecided |
+|  |  | IT | 31 | 8 | 4.0 | −0.9 | 4.9 | [−0.3, 9.0] | 82.1 | 2.6 to 6.6 |  |
+| 2. Ordinary lines | 1 | ZL | 18 | 11 | 2.7 | 0.5 | 2.1 | [−7.3, 10.0] | 252.0 | −2.0 to 4.0 | not judged |
+|  |  | IT | 23 | 14 | 2.4 | 1.2 | 1.3 | [−4.8, 6.8] | 340.0 | −0.3 to 2.2 |  |
+|  | 2 | ZL | 62 | 9 | 0.8 | −0.4 | 1.2 | [−1.7, 3.3] | 316.5 | 0.0 to 1.8 | undecided |
+|  |  | IT | 63 | 9 | 1.2 | −0.4 | 1.5 | [−1.1, 3.5] | 268.1 | 0.5 to 2.2 |  |
+|  | 3 | ZL | 56 | 8 | 11.4 | 1.0 | 10.4 | [4.1, 17.2] | 0.1 | 8.8 to 14.1 | yes |
+|  |  | IT | 57 | 8 | 10.9 | 0.8 | 10.1 | [4.1, 16.3] | 0.1 | 8.7 to 13.6 |  |
+| 4 (a). Words | 1 and 2 | ZL | 93 | 28 | 3.2 | −2.0 | 5.3 | [2.1, 9.7] | 8.4 | 4.1 to 5.9 | yes |
+|  |  | IT | 94 | 28 | 3.5 | −2.4 | 5.9 | [2.6, 10.6] | 3.6 | 4.7 to 6.8 |  |
+| 4 (b). Shape alone | 1 and 2 | ZL | 56 | 27 | −0.6 | 1.2 | −1.8 | [−8.8, 4.7] | 700.1 | −3.6 to −0.1 | undecided |
+|  |  | IT | 57 | 27 | 0.2 | 1.8 | −1.7 | [−8.3, 4.6] | 693.1 | −3.2 to 0.1 |  |
+| 5. Height, % per interline | 1 | ZL | 39 | 18 | 5.6 | −4.6 | 10.2 | [−0.1, 19.8] | 67.6 |  | undecided |
+|  | 2 | ZL | 58 | 10 | 8.4 | −1.3 | 9.7 | [−0.6, 24.8] | 12.2 |  | undecided |
+
+| Question 3 | Text | Times more | Margin | Answer |
+|---|---|---:|---|---|
+| Hand 1 | ZL | 6.17 | [1.52, 17.14] | not judged |
+|  | IT | 4.64 | [1.17, 14.36] |  |
+| Hand 2 | ZL | 4.46 | [2.45, 7.50] | not judged |
+|  | IT | 4.20 | [2.38, 6.91] |  |
+| Hand 3 | ZL | 2.56 | [1.36, 4.63] | the room of the letter could be enough |
+|  | IT | 2.51 | [1.30, 4.49] |  |
+
+`p` and `f` among the tall letters, by room, in ZL (first word of the line left out):
+
+| Room | Hand 1, first | ordinary | Hand 2, first | ordinary | Hand 3, first | ordinary |
+|---|---:|---:|---:|---:|---:|---:|
+| up to 0.85 | 0 of 5 | 2 of 478 | 0 of 16 | 17 of 1,006 | 1 of 107 | 7 of 1,002 |
+| to 1 | 0 of 5 | 10 of 895 | 1 of 23 | 17 of 960 | 4 of 137 | 13 of 1,143 |
+| to 1.2 | 0 of 9 | 16 of 885 | 5 of 42 | 32 of 1,072 | 19 of 267 | 25 of 1,280 |
+| to 1.5 | 5 of 20 | 4 of 140 | 18 of 76 | 13 of 286 | 65 of 334 | 25 of 307 |
+| less than 2 | 19 of 56 | 0 of 8 | 44 of 124 | 2 of 30 | 121 of 386 | 4 of 11 |
+| 2 | 56 of 178 | 1 of 24 | 72 of 179 | 1 of 19 | 159 of 353 | 0 of 1 |
+
+- **Questions 1 and 1 bis.** Hands 1 and 2 say "yes", and hand 2 is undecided under text only. The sentence fixed in advance applies to both: *room, or having nothing written just above: this test does not tell which*.
+- **Question 2.** Hand 3 says "yes": in lines that continue a paragraph, `p` and `f` also stand where there is more room. The control *room below the line*, added afterwards, weakens it. Hand 2 is undecided. The figures of hand 1 are given without an answer, as announced.
+- **Question 3.** In hand 3 the room of the letter *could be enough*, by a narrow margin: 4.63 for a limit of 5. Over all places `p` and `f` are 11.8 times more frequent in first lines. In the four classes compared, up to 1.5 interline, it is 5.6 times: 89 of 845 against 70 of 3,732. At equal room it is 2.56 times: 89 found, 35 expected from room alone. The figures of hands 1 and 2 are given without an answer, as announced.
+- **Question 4.** "Yes" to (a), weakly: changing the shape of the letter is not enough. The scribe chose other words, or only added `p` or `f` before `ch`. Undecided for (b).
+- **Question 5.** Undecided twice. Both margins just include 0, and in hand 1 too many draws do as well.
+- **Expected and found.** As announced: "yes" for hand 2, a surplus above 0 for hand 1, "could be enough" for hand 3, "yes" to 4 (a). Otherwise than announced: hand 1 was "probably undecided" and says "yes"; "no" was expected for 4 (b) and "yes" for 5, and all three are undecided. The same surplus before `ch` and elsewhere was expected in hand 2: with 20 lines on each side, this cannot be checked.
+
+**Recount.** The second program gives the same counts, the same surpluses and the same answers: 1,261 values compared, none different beyond what chance allows from one seed to another. 24 of them, bounds or numbers of draws, exceed the fixed tolerance. Its margin for the height in hand 1 is [0.1, 19.8] instead of [−0.1, 19.8]: too many draws do as well, and the answer does not change. Both programs give the same output with Python 3.9 and 3.13, and with processes started as on macOS.
+
+### Planned secondary measures
+
+They change no answer. Own surplus [margin], draws per 1,000, then lines, in ZL. IT is in [RESULTAT.json](RESULTAT.json).
+
+| First lines | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|
+| before `ch` | 11.8 [−15.9, 42.7], 141.9, 6 | −0.1 [−10.0, 18.3], 511.1, 20 | 11.9 [7.8, 21.3], 1.8, 74 |
+| elsewhere | 25.7 [−0.7, 42.6], 5.1, 7 | 9.1 [3.1, 15.7], 72.0, 20 | 12.2 [4.6, 18.1], 0.5, 78 |
+| `p` alone against `k`, `t` | 15.4 [4.0, 28.3], 20.6, 12 | 6.9 [0.9, 17.6], 43.9, 42 | 16.3 [12.1, 21.4], 0.1, 161 |
+| `t` against `k` | 13.0 [−7.3, 26.8], 34.1, 16 | 5.7 [−2.0, 17.1], 68.1, 44 | 4.0 [−0.4, 7.9], 26.2, 193 |
+| `cph`, `cfh` against `ckh`, `cth` | 1 line, too few | 0 lines, too few | 3 lines, too few |
+| words on the map only | 13.8 [−4.1, 32.9], 45.3, 10 | 9.1 [2.2, 20.9], 31.0, 33 | 15.5 [11.7, 20.3], 0.1, 173 |
+| without words after a drawing | 22.8 [10.6, 36.3], 0.3, 14 | 8.7 [2.4, 18.6], 10.0, 49 | 15.4 [11.9, 19.7], 0.1, 174 |
+| tails left out | 17.0 [4.5, 30.6], 2.4, 16 | 8.9 [3.0, 18.7], 4.5, 48 | 14.5 [11.0, 18.7], 0.1, 172 |
+| cap of 1.5 | 18.9 [4.8, 32.8], 0.8, 8 | 7.7 [1.0, 15.3], 5.1, 36 | 8.5 [5.9, 12.9], 0.1, 158 |
+| cap of 3 | 13.0 [2.4, 25.0], 46.5, 20 | 6.7 [−0.5, 20.5], 76.2, 57 | 18.2 [14.9, 23.3], 0.1, 177 |
+| also lines where the room does not change | 10.7 [5.0, 21.3], 0.2, 40 | 7.7 [2.2, 15.9], 8.8, 62 | 15.4 [11.7, 19.7], 0.1, 177 |
+| under text, tails alone | −3.9 [−10.4, 3.9], 892.8, 6 | 0.0 [−6.5, 5.5], 504.1, 21 | 5.4 [1.6, 9.4], 27.0, 37 |
+| under text, tails from beside | 1.4 [−0.4, 5.3], 295.7, 13 | −1.0 [−5.5, 4.9], 633.4, 31 | 1.2 [−2.0, 4.0], 317.7, 51 |
+| under text only | 7.3 [0.9, 14.2], 36.2, 9 | 4.7 [−0.5, 8.7], 96.4, 30 | 5.2 [3.3, 8.3], 12.0, 64 |
+| same sheet as lender | 13.5 [−1.7, 28.0], 4.4, 13 | 9.6 [1.1, 21.7], 2.1, 49 | 14.7 [11.6, 18.7], 0.1, 174 |
+
+| Ordinary lines | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|
+| before `ch` | 3 lines, too few | 6 lines, too few | 1.8 [−4.5, 6.4], 423.1, 8 |
+| elsewhere | −1.9 [−16.6, 8.5], 655.4, 8 | 5.5 [−0.5, 13.2], 101.8, 19 | 12.1 [6.1, 17.3], 0.4, 31 |
+| `p` alone against `k`, `t` | 6.7 [−3.6, 17.3], 41.5, 12 | 1.4 [−3.5, 4.2], 322.2, 44 | 14.0 [6.6, 22.4], 0.1, 43 |
+| `t` against `k` | 1.8 [0.5, 3.1], 12.7, 312 | 3.3 [2.0, 5.1], 0.3, 460 | 3.2 [1.7, 4.6], 0.1, 520 |
+| `cph`, `cfh` against `ckh`, `cth` | 4.5 [0.8, 8.5], 76.8, 20 | 2 lines, too few | 4 lines, too few |
+| words on the map only | 2.8 [−8.9, 11.4], 184.8, 15 | 3.1 [−1.5, 5.7], 149.3, 40 | 11.7 [5.9, 18.0], 0.1, 49 |
+| without words after a drawing | 3.2 [−6.2, 11.1], 160.0, 17 | 1.4 [−1.8, 3.8], 284.7, 61 | 10.4 [4.0, 17.3], 0.1, 55 |
+| tails left out | 5.3 [−4.0, 12.5], 34.0, 16 | 2.2 [−2.5, 5.8], 102.3, 60 | 6.8 [3.5, 11.3], 0.3, 55 |
+| cap of 1.5 | 2.1 [−7.3, 10.0], 252.0, 18 | 0.6 [−1.8, 2.6], 405.7, 62 | 10.0 [4.0, 16.2], 0.2, 56 |
+| cap of 3 | 2.1 [−7.3, 10.0], 252.0, 18 | 1.2 [−1.7, 3.3], 319.4, 62 | 10.3 [4.0, 17.0], 0.1, 56 |
+| also lines where the room does not change | 1.5 [−5.3, 8.3], 279.0, 25 | 1.2 [−1.6, 3.3], 313.9, 65 | 10.4 [4.1, 17.2], 0.1, 56 |
+| under text, tails alone | −5.8 [−11.1, 0.5], 948.4, 7 | −1.3 [−4.0, 3.2], 724.0, 44 | 5.7 [−0.4, 10.7], 6.2, 39 |
+| under text, tails from beside | 0.7 [−5.9, 5.1], 360.9, 16 | −1.5 [−7.2, 2.0], 756.5, 55 | −1.3 [−5.1, 2.9], 728.1, 49 |
+| also without text above | −7.9 [−22.0, 1.5], 901.9, 19 | 1.5 [−3.2, 4.7], 298.8, 63 | 10.4 [3.9, 18.2], 0.4, 56 |
+| without lines written lower | 1.4 [−9.0, 9.9], 341.3, 17 | −0.4 [−3.4, 2.4], 559.7, 49 | 8.0 [3.5, 14.1], 2.1, 46 |
+
+| Leans and counts | Text | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|---|
+| Lean, first lines | ZL | −3.9 [−10.5, 5.2], 40 lines | 4.4 [−1.0, 11.2], 62 lines | 15.4 [11.4, 18.9], 177 lines |
+|  | IT | −5.2 [−11.9, 3.2], 41 lines | 3.6 [−1.5, 9.5], 63 lines | 15.6 [11.5, 19.2], 178 lines |
+| Lean, ordinary lines | ZL | 6.6 [−5.8, 18.3], 26 lines | −5.7 [−12.5, 3.6], 66 lines | 12.0 [7.7, 18.0], 56 lines |
+|  | IT | 8.3 [−2.3, 18.7], 30 lines | −5.3 [−12.0, 3.6], 67 lines | 10.5 [6.1, 16.6], 57 lines |
+| Lean, top line of pages | ZL | −6.1 [−13.4, 1.2], 60 lines | −1.5 [−9.7, 5.7], 32 lines | −14.5 [−22.3, −6.4], 26 lines |
+|  | IT | −6.1 [−13.8, 1.9], 60 lines | −1.7 [−10.0, 5.5], 32 lines | −15.7 [−23.0, −7.8], 26 lines |
+| `p`, `f` among tall letters, top line of pages | ZL | 136 of 314 | 101 of 214 | 60 of 172 |
+|  | IT | 134 of 312 | 102 of 215 | 64 of 178 |
+| the same, first lines, under text | ZL | 49 of 156 | 74 of 292 | 112 of 861 |
+|  | IT | 52 of 158 | 76 of 293 | 111 of 874 |
+| the same, first lines, beyond the end | ZL | 31 of 117 | 66 of 168 | 257 of 723 |
+|  | IT | 30 of 117 | 66 of 169 | 259 of 723 |
+
+*Lean*: how much further right `p` and `f` stand than `k` and `t` of the same line, in hundredths of its length, weighted like the true surplus.
+
+| Words, hand by hand | Text | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|---|
+| 4 (a) | ZL | 6.2 [−3.8, 15.4], 46.3, 32 | 4.9 [2.7, 8.9], 37.5, 61 | 9.3 [4.3, 15.5], 0.1, 190 |
+|  | IT | 7.8 [−2.0, 16.9], 15.5, 32 | 5.1 [2.5, 9.5], 29.1, 62 | 10.0 [5.3, 17.3], 0.1, 191 |
+| 4 (b) | ZL | −3.4 [−13.5, 9.9], 767.9, 24 | −0.7 [−9.3, 5.5], 556.3, 32 | −5.2 [−12.6, −0.1], 982.0, 124 |
+|  | IT | −2.8 [−12.7, 10.0], 732.6, 24 | −0.9 [−9.3, 5.3], 575.8, 33 | −5.9 [−13.3, −1.3], 991.2, 124 |
+| Height from the foot of the word | ZL | 7.2 [−7.4, 19.0], 187.7, 39 | 8.1 [−0.6, 21.3], 25.1, 58 | 8.6 [7.1, 10.6], 0.1, 250 |
+
+- **The "yes" of question 1 depends on the settings.** By the margin and the draws alone, hand 1 keeps it in five of the seven other ways of measuring (`p` alone, words on the map, without words after a drawing, without tails, caps of 1.5 and 3, all lines) and hand 2 in four. Both lose it with the words of the map only and with a cap of 3, hand 2 also with `p` alone. The own surplus stays above 0 in all of them.
+- **No habit of standing on the right shows.** Such a habit could have misled question 1. In the top lines of pages, where the room is the same everywhere, `p` and `f` stand no further right than `k` and `t`, and further left in hand 3.
+- **`t` against `k`.** In ordinary lines, `t` has a little more room than `k`, and the whole margin is above 0 in the three hands. Nothing was to be concluded from a margin alone. *Tails*, below, looks further.
+
+## Added after the result
+
+These counts are exploratory. They change no answer. Margins use 10,000 draws for surpluses and *times more*, 2,000 for the rest (1,000 for the stop, 500 for the pairs of words). [Program](apres_coup.py) · [Output](APRES_COUP.json)
+
+Before publication, eight other instances of Claude looked for errors in the results and in the drafts, five first, then three on the corrected texts. The planned results did not change. Five things did. A sentence said that room is *probably not enough* in hands 1 and 2: it was withdrawn, see *Roomy places*. The control *room below the line* was measured in another way than the room above: it was done again, and a count with tails was added. An argument drawn from the correlation of the two rooms was wrong: it was withdrawn. The heights by letter were too large, because they averaged ratios. And a sentence of the report was false: a first line close to the text above does have `p` and `f`, but hardly any under that text.
+
+### Distance to the line above
+
+First lines are sorted by the gap between them and the line above, in the middle of the stretch that both cover: at most 1.25 ordinary interlines (*close*), or more. The limit of 1.25 was already in the program, for the ordinary lines written lower. "Beyond the end" means more than 8 pixels to the right of the end of the line just above. One letter to the left of its start, in an ordinary line of hand 1, is left out.
+
+| ZL: `k`, `t`, then `p` or `f`, % (tall letters) | Hand 1 | Hand 2 | Hands 1 and 2 | Hand 3 |
+|---|---|---|---|---|
+| First lines, under text at most 1.25 interlines away | 76, 24, 0 (17) | 82, 15, 3 (71) | 81, 17, 2 (88) | 67, 28, 5 (475) |
+| First lines, under text further away | 33, 32, 35 (139) | 42, 26, 33 (221) | 38, 28, 34 (360) | 46, 31, 23 (386) |
+| First lines, beyond the end of the line above | 30, 44, 26 (117) | 36, 24, 39 (168) | 34, 32, 34 (285) | 33, 31, 36 (723) |
+| Ordinary lines | 62, 36, 1 (2,429) | 68, 29, 2 (3,373) | 66, 32, 2 (5,802) | 67, 31, 2 (3,744) |
+
+IT differs by two points at most.
+
+- **Close to the text above, `p` and `f` are nearly absent under it and return beyond its end.** Hands 1 and 2, close lines: 2 of 88 tall letters under the text and 31 of 83 beyond, a difference of 35.1 points [24.9, 46.2]. Within single lines, 2 stand under the text where 12.2 are expected if the letters of each line were shuffled among its places (17 lines, one chance in two million). Hand 3: 24 of 475 and 130 of 421, 25.8 points [20.0, 33.0].
+- **Further away the hands differ.** From 1.25 to 2 interlines the difference is 19.5 points [10.9, 29.5] in hand 3 and 9.8 [1.3, 22.5] in hand 2, where it is 7.9 [−7.8, 27.3] beyond 2. In hand 1 it is reversed: −10.4 [−29.2, 8.9], then −19.6 [−34.0, −9.3] beyond 2. Within single lines of hands 1 and 2, from 1.25 to 2, 49 stand under the text and 48.8 are expected: a scribe who only saw whether something is written above would have avoided this text too.
+- **So the plain count under text and beyond, planned as a secondary measure, misleads in hand 1**: 49 of 156 and 31 of 117. There 54 of the 102 first lines stand more than 2 interlines lower than the line above, and 117 of the 156 letters under text have more than 1.5 interline of room.
+- **Beyond the end of the line above, the place is not empty.** There is almost always another line higher up. Of the 285 letters counted there in hands 1 and 2, the next text stands between 1.25 and 2 interlines away for 50, between 2 and 3 for 142 and further for 89. 4 have none. In hand 3: at most 1.25 for 16, then 309, 382, 15 and 1.
+- **Other limits** from 1 to 1.5, by 0.1, give the same picture: `p` and `f` are 0 to 11 % of the tall letters under the text and 37 to 47 % beyond its end in hand 1, 0 to 12 % and 30 to 37 % in hand 2, 2 to 10 % and 28 to 34 % in hand 3.
+- **`t` avoids close text too, but less.** Among `k` and `t`, close lines of hands 1 and 2: 15 of 86 under the text, 30 of 52 beyond. In all, a third are `t`, as in ordinary lines: within the line, `t` stands more to the free side.
+- **The higher the letter, the rarer it is there.** In ordinary lines, for words chosen as in question 5, the box of the word rises 3.4 % [1.5, 5.5], 2.3 % [0.1, 4.9] and 2.9 % [0.9, 4.8] higher with `t` than with `k` in the same line (hands 1, 2 and 3, lines weighing `ab/(a + b)`), and with `p` or `f` 9.2 % [0.1, 15.4], 17.4 % [5.3, 29.0] and 17.8 % [12.9, 26.5].
+- **What this does not show.** The rows compare different lines, which may differ in other ways. And a scribe who left a larger gap when a `p` or `f` was going to fall under text would give the same table.
+
+### Room below the line, a control
+
+The next line was not yet written, and a tall letter gains nothing from room there. A surplus below comes from something else, for instance places where the writing is loose on both sides. Both rooms are measured in the same way, for the same letters of the same lines: those that also stand above an ordinary next line, on the same photograph. As in the protocol, each room counts only the lines where it changes. Only lines that are themselves followed by an ordinary line lend, and for the room below, the lending line and the next one must both reach every place compared. The line of the letter loses its word, the neighbouring line its words within 40 pixels, and tails are left out. The last two columns count the tails that come down from above, as in the protocol. Own surplus [margin], draws, lines.
+
+| Letters | Text | Room above | Room below | Above minus below | Room above, tails counted | The same, minus below |
+|---|---|---|---|---|---|---|
+| `p` and `f`, first lines, hand 1 | ZL | 17.2 [4.6, 32.0], 2.6, 16 | 2.2 [−1.3, 4.3], 91.8, 37 | 15.0 [1.8, 30.1] | 18.7 [5.8, 33.6], 3.1, 15 | 16.5 [2.9, 31.8] |
+|  | IT | 17.0 [4.5, 31.9], 2.8, 16 | 2.4 [−1.6, 4.6], 66.3, 37 | 14.6 [2.2, 29.4] | 18.6 [5.7, 33.3], 3.4, 15 | 16.2 [3.2, 31.6] |
+| `p` and `f`, first lines, hand 2 | ZL | 9.3 [2.7, 19.2], 3.0, 47 | 1.6 [−1.5, 4.6], 143.3, 57 | 7.7 [−1.5, 19.5] | 9.5 [2.9, 19.2], 5.3, 48 | 7.8 [−1.7, 20.1] |
+|  | IT | 9.5 [3.2, 19.3], 2.8, 48 | 1.3 [−1.6, 3.7], 189.1, 58 | 8.2 [−0.3, 19.8] | 9.6 [3.4, 19.2], 4.6, 49 | 8.4 [−0.2, 19.8] |
+| `p` and `f`, first lines, hand 3 | ZL | 15.2 [11.1, 19.4], 0.1, 159 | −0.1 [−2.4, 2.0], 561.6, 161 | 15.3 [12.2, 19.1] | 16.0 [12.0, 20.4], 0.1, 161 | 16.1 [12.8, 20.3] |
+|  | IT | 15.4 [11.4, 19.6], 0.1, 160 | −0.2 [−2.4, 2.0], 586.0, 162 | 15.6 [12.5, 19.5] | 16.2 [12.3, 20.8], 0.1, 162 | 16.4 [13.0, 20.7] |
+| `p` and `f`, ordinary lines, hand 3 | ZL | 4.3 [1.7, 6.6], 7.8, 37 | 7.3 [3.4, 11.4], 0.1, 37 | −3.0 [−7.1, 1.0] | 9.6 [4.1, 13.7], 0.4, 38 | 2.2 [−3.3, 6.8] |
+|  | IT | 4.2 [1.8, 6.1], 7.0, 38 | 6.9 [3.1, 10.7], 0.1, 38 | −2.7 [−6.9, 1.7] | 9.1 [4.0, 13.0], 0.2, 39 | 2.2 [−3.5, 7.5] |
+| `p` alone, ordinary lines, hand 3 | ZL | 6.4 [2.5, 9.9], 0.8, 28 | 5.8 [3.4, 7.8], 1.9, 29 | 0.6 [−3.8, 4.9] | 11.8 [4.8, 17.6], 0.1, 29 | 5.9 [−0.8, 11.7] |
+|  | IT | 6.6 [2.7, 10.1], 0.6, 28 | 5.3 [2.8, 7.5], 3.0, 30 | 1.3 [−3.6, 6.3] | 11.9 [4.9, 17.7], 0.1, 29 | 6.6 [−0.6, 13.0] |
+
+- **First lines.** Below the line, the surplus is close to 0 in the three hands, and none would pass the rule of question 1. The difference is clear in hands 1 and 3. In hand 2 its margin still includes 0.
+- **Ordinary lines of hand 3.** There is about as much surplus below as above, and by the rule of question 2 the room below says "yes" too. With tails counted, as in question 2, the surplus above is 9.6 [4.1, 13.7] on these lines, 2.2 [−3.3, 6.8] more than below. The "yes" of question 2 is therefore not enough to show that `p` and `f` seek room above. This control does not refute it either: the surplus below could partly be an echo of the one above. The correlation of the two rooms from one tall letter of a line to another (−0.18) does not tell, because both are measured from that line: an error in its height raises one room and lowers the other.
+
+### One line, one page or one sheet fewer
+
+They leave the sum but can still lend.
+
+- **Hand 1.** 10 of the 15 lines are above 0 and 5 below. The answer becomes "undecided" without f20r line 5 (15.9 [0.4, 31.5], 43.5 draws with the same sheet) or without f23r line 4 (13.7 [1.8, 25.2], 72.9 draws). Each is the only line of its page. The other 13 leave the answer as it is.
+- **Hand 2.** 30 of the 49 lines are above 0 and 19 below. None of them changes the answer alone. One page of 29 does, f82v with three lines: 5.7 [1.8, 10.0], 64.9 draws. So does its sheet, f77 and f82.
+
+### Other ways of counting
+
+**Question 2, hand 3** (own surplus [margin], draws, lines).
+
+| | ZL | IT |
+|---|---|---|
+| `p` alone (53 letters compared) | 14.0 [6.6, 22.4], 0.1, 43 | 13.9 [6.6, 22.3], 0.1, 43 |
+| `f` alone (17 and 18 letters) | −1.3 [−9.6, 7.3], 612.3, 17 | −1.3 [−8.9, 6.9], 605.9, 18 |
+| `p` and `f`, tails left out | 6.8 [3.5, 11.3], 0.3, 55 | 6.8 [3.7, 10.8], 0.8, 56 |
+| `p` alone, tails left out | 10.2 [6.1, 15.6], 0.1, 43 | 10.3 [6.2, 15.6], 0.1, 43 |
+
+**Question 3, hand 3, other classes of room** (upper bounds; places beyond the last one are not compared).
+
+| Classes | ZL | IT | Answer |
+|---|---|---|---|
+| 0.85, 1, 1.2, 1.5 (protocol) | 2.56 [1.36, 4.63] | 2.51 [1.30, 4.49] | could be enough |
+| 0.8 to 1.5, by 0.1 | 1.92 [0.89, 5.85] | 1.84 [0.86, 5.22] | undecided |
+| 0.75 to 1.5, by 0.15 | 2.34 [1.08, 5.98] | 2.26 [1.05, 5.77] | undecided |
+| 0.75 to 1.5, by 0.25 | 2.70 [1.44, 5.18] | 2.65 [1.40, 5.00] | undecided |
+| 0.9, 1.2, 1.5 | 2.60 [1.37, 4.70] | 2.53 [1.31, 4.55] | could be enough |
+| 1, 1.5 | 4.20 [2.33, 7.20] | 4.08 [2.28, 6.93] | undecided |
+| 0.85, 1, 1.2, 1.4 | 2.73 [1.43, 4.31] | 2.65 [1.38, 4.15] | could be enough |
+| 0.85, 1, 1.2, 1.5, 1.7 | 1.46 [0.86, 5.20] | 1.44 [0.85, 5.11] | undecided |
+
+"Not enough" never comes out.
+
+**Question 4 (a), hands 1 and 2** (own surplus [margin], draws, lines, ZL).
+
+| | Hands 1 and 2 |
+|---|---|
+| As in the protocol | 5.3 [2.1, 9.7], 8.4, 93 |
+| `p`, `f` before `ch` or `sh` against all other words | 8.0 [3.5, 15.0], 2.5, 66 |
+| `k`, `t` before `ch` or `sh` against all other words | 0.2 [−6.3, 6.4], 476.6, 57 |
+| All words with `ch` or `sh` against the others | −1.4 [−5.4, 2.8], 811.3, 125 |
+| Words on the map only | 1.8 [−2.7, 7.3], 255.3, 69 |
+| Same sheet as lender | 3.4 [0.0, 7.4], 35.3, 88 |
+| Under text only | −1.8 [−5.1, 1.2], 838.1, 66 |
+
+The surplus comes from the words where `p` or `f` stands before `ch` or `sh`. Those with `k` or `t` there show none. This "yes" is weak evidence.
+
+**Roomy places in ordinary lines.** Tall letters under the text of the line just above, with more than 1.5 interline of room. *Expected*: as many `p` and `f` as in the first lines of the same hand at equal measured room, by steps of 0.1. *Simulated*: how many the scribes of the calibration would write there, on average and in the middle 95 trials of 100, if they followed room alone, or room from a threshold.
+
+| Under text, more than 1.5 interline of room | Text | `p` or `f` | Expected | Room alone, simulated | Threshold, simulated |
+|---|---|---:|---:|---|---|
+| Hand 1 | ZL | 0 of 5 | 2.3 | 0.6 [0, 2] | 1.1 [0, 3] |
+|  | IT | 0 of 6 | 2.4 |  |  |
+| Hand 2 | ZL | 2 of 33 | 12.5 | 3.1 [1, 6] | 5.5 [2, 10] |
+|  | IT | 2 of 34 | 13.2 |  |  |
+| Hand 3 | ZL | 4 of 11 | 2.9 | 1.0 [0, 4] | 2.6 [0, 6] |
+|  | IT | 4 of 11 | 2.8 |  |  |
+
+- **These counts do not show that room is not enough in hands 1 and 2.** In ordinary lines, a large measured room is often an error. A scribe who follows room alone would leave almost as few `p` and `f` there. For the same reason the table of rooms above must not be read by itself: beyond 1.5, `p` and `f` are 4 of 81 tall letters in the ordinary lines of these hands, and 191 of 537 in their first lines. That table also counts places without text just above, 27 more letters in hand 1 and 16 in hand 2, with one `p` or `f` each.
+- **Seven of these 81 letters can be seen on photographs already in this repository, and none has the room that the map gives.** A painted leaf hangs just above f49v line 24. Painted roots reach f102v2 lines 19 and 20. Words that the map lacks stand above f23r line 10. Text is close above f49v lines 26 and 32 and f75v line 10. The look was not blind. The other 74 were not checked.
+
+### The sharp stop
+
+Paragraphs whose first two lines follow each other: 217, 141 and 291 (hands 1, 2 and 3). The first word of each line is left out. *Equal rank*: words of the same number, counted from the start of the paragraph, that are still on the first line in one paragraph and already on the second in another. A rank counts if each sort has at least 5 words there. Its weight is the smaller of the two numbers. *Top of pages*: the paragraph opens with the first `P0` line of its page (112, 44 and 31). Margins come from sheets.
+
+| Words with `p`, `f`, `cph` or `cfh`, % | Text | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|---|
+| last two words of the first line | ZL | 19.3 [14.9, 23.7] | 20.2 [13.2, 28.1] | 22.3 [16.5, 28.5] |
+|  | IT | 16.6 [12.3, 20.7] | 21.6 [14.6, 29.2] | 20.3 [14.4, 27.3] |
+| words 2 and 3 of the next line | ZL | 1.2 [0.2, 2.1] | 1.4 [0.0, 2.8] | 0.5 [0.0, 1.0] |
+|  | IT | 1.4 [0.5, 2.5] | 1.1 [0.0, 2.6] | 0.7 [0.0, 1.4] |
+| equal rank, first line | ZL | 15.1 [11.7, 19.5] | 18.5 [12.3, 24.4] | 17.6 [10.3, 24.2] |
+|  | IT | 14.5 [11.2, 18.4] | 17.2 [10.7, 23.1] | 15.6 [9.1, 23.1] |
+| equal rank, next line | ZL | 0.8 [0.1, 1.5] | 0.6 [0.0, 1.8] | 0.9 [0.1, 1.5] |
+|  | IT | 1.3 [0.4, 2.4] | 0.8 [0.0, 2.9] | 0.8 [0.3, 1.2] |
+| last two words of the first line, top of pages | ZL | 22.0 [15.3, 28.6] | 25.0 [16.7, 33.3] | 14.5 [4.8, 28.3] |
+|  | IT | 19.2 [13.4, 25.4] | 27.3 [18.2, 35.9] | 16.1 [5.9, 30.4] |
+| words 2 and 3 of the next line, top of pages | ZL | 1.3 [0.0, 3.0] | 0.0 [0.0, 0.0] | 1.6 [0.0, 5.2] |
+|  | IT | 1.8 [0.4, 3.6] | 0.0 [0.0, 0.0] | 1.6 [0.0, 5.2] |
+| equal rank, first line, top of pages | ZL | 14.9 [9.8, 22.5] | 21.7 [11.1, 31.4] | 0.0 [0.0, 1.9] |
+|  | IT | 16.1 [10.3, 22.1] | 21.6 [11.1, 30.6] | 0.0 [0.0, 5.2] |
+| equal rank, next line, top of pages | ZL | 1.2 [0.0, 2.7] | 0.0 [0.0, 0.0] | 0.0 [0.0, 0.0] |
+|  | IT | 2.6 [0.5, 4.8] | 0.0 [0.0, 0.0] | 0.0 [0.0, 0.0] |
+
+- **With `p` and `f` alone**, the last two words of the first line have them in 12.3, 18.1 and 20.8 % of the cases, and words 2 and 3 of the next line in 0.0, 1.4 and 0.3 %.
+- **Not the progress of the paragraph.** At equal rank, `p` and `f` depend on the line where the word stands.
+- **Not the choice of the transcribers**, who decide where a paragraph starts, sometimes from these very letters. At the top of a page there is nothing to decide, and the stop is there too. In hand 3 the 31 top paragraphs have too few ranks in common to be compared at equal rank.
+- **The first line is cut by the margin, not by the text.** It ends where the second one does. This is measured where a third line continues the paragraph and the first two stand on one photograph (209, 131 and 234 cases), in signs of 37, 32 and 31 pixels. The median difference is 0.0, 0.3 and 0.1 sign, and 59, 49 and 68 % of the differences are at most one sign.
+- **What follows.** A text fixed beforehand and copied letter for letter with other line ends would not show this. These letters were chosen by someone who knew on which line they fell: the scribe, or the author of a model copied line for line. Whether the words have a meaning is another matter.
+
+### Tails
+
+`t` and `cth` have a loop on the left. `k` and `ckh` have a plain leg there. In ordinary lines, under text, first word left out: how often does the tail of a `q`, `y`, `m`, `g` or `j` of the line above come down on the left half of the letter, from 35 pixels left of its middle to 5 right of it? The index compares with all other letters of the same line: 100 means as often as they. A line with `a` letters studied and `b` others weighs `ab/(a + b)`, and margins come from sheets. Signs stand at even steps inside their word, whether the map places it or not. The control zone lies 40 to 80 pixels to the right.
+
+| Tail over the left half, 100 = other letters of the line | Text | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|---|
+| `t` | ZL | 56 [39, 71], 869 letters | 50 [38, 63], 980 letters | 59 [47, 79], 1,163 letters |
+|  | IT | 55 [38, 70], 872 letters | 48 [35, 60], 979 letters | 58 [44, 78], 1,170 letters |
+| `cth` | ZL | 48 [31, 66], 441 letters | 38 [18, 68], 141 letters | 52 [27, 94], 98 letters |
+|  | IT | 50 [33, 69], 449 letters | 37 [17, 68], 146 letters | 60 [28, 113], 98 letters |
+| `k` | ZL | 95 [79, 112], 1,502 letters | 84 [74, 93], 2,296 letters | 98 [89, 113], 2,506 letters |
+|  | IT | 96 [79, 113], 1,509 letters | 85 [74, 94], 2,314 letters | 99 [90, 114], 2,512 letters |
+| `ckh` | ZL | 81 [52, 108], 245 letters | 94 [79, 118], 251 letters | 75 [54, 114], 186 letters |
+|  | IT | 73 [45, 99], 255 letters | 97 [80, 121], 250 letters | 73 [52, 109], 191 letters |
+| `t`, control zone further right | ZL | 92 [72, 114] | 95 [87, 104] | 104 [89, 119] |
+| `k`, control zone further right | ZL | 112 [96, 127] | 95 [85, 103] | 90 [84, 94] |
+
+- **`t` and `cth` are about half as often under a tail as the other letters, `k` and `ckh` nearly as often.** With the words on the map only, `t` gives 55, 48 and 59.
+- **`k` and `t` together** give 80 [68, 91], 73 [65, 81] and 85 [79, 100]. If `k` were simply written, or read, in place of `t`, this would stay at 100.
+- **Same word with `k` or with `t`**, such as `okaiin` and `otaiin`: 479 pairs, each within one hand and weighing `ab/(a + b)`, 2,199 words with `t`, 4,204 with `k`. A tail comes down on the left half of 7.6 % of the `t` and of 13.5 % of the `k` (difference −5.9 [−7.6, −4.2]). From 35 to 75 pixels to the left, then from 75 to 115, tails are more frequent with `t` (+3.6 [2.1, 5.5] and +3.0 [1.0, 5.1]). Perhaps the word was moved, rather than changed.
+- **On photographs already in this repository**, eight `k` of hand 1 that computed positions put under a tail all have a plain left leg: f1v.4 `chokeo`, f2r.12 `okol` (first word, not in the count), f4r.4 `okaiin`, f7r.4 `kchos`, f7r.8 `keey`, f7r.9 `kchod`, f9v.10 `kyty`, f49v.50 `chokeeoky`. In f1v.4, f2r.12 and f49v.50 the tail really falls over the letter before, in f7r.8 over the right loop. The look was not blind.
+- **Hands 4 and 5 are kept for a test.** Only their lines and tall letters were counted, without looking at tails: 22 and 76 ordinary lines, on two sheets each. This may be too little to decide.
+- **Earlier work.** Three web searches found no such measure. Related pages were seen only as extracts from a search engine: [posts by Jorge Stolfi](https://www.ic.unicamp.br/~stolfi/voynich/Notes/075/report/posts.txt), two threads on voynich.ninja ([3178](https://www.voynich.ninja/printthread.php?tid=3178), [5943](https://www.voynich.ninja/printthread.php?tid=5943)) and a [paper of 2022](https://ceur-ws.org/Vol-3313/paper13.pdf).
+
 ## Reproduce
 
-Python 3.9 or later, standard library only, no network. Run from the repository root. The first command takes about a minute and a half, the others less than one.
+Python 3.9 or later, standard library only, no network. Run from the repository root. The first command takes about a minute and a half, the others about one or less.
 
 ```sh
 python3 -B research/2026-12-24-place-au-dessus/dessus.py etalonner --verifier
 python3 -B research/2026-12-24-place-au-dessus/dessus.py mesurer --verifier
 python3 -B research/2026-12-24-place-au-dessus/recompte.py
+python3 -B research/2026-12-24-place-au-dessus/apres_coup.py --verifier
 ```
 
 `dessus.py` draws with `random.Random(20261224 + hand)` for each hand and `random.Random(20261224)` for the control, question 4 and the leans, sheets being sorted by name. `recompte.py` was written from this page alone by another instance of Claude, which had not seen `dessus.py`. Three of its limits and its rule for an answer that falls at a limit were then brought in line with the final page by the author of `dessus.py`. It draws lots with another seed and compares all its values with `RESULTAT.json`, which gives surpluses with one decimal and *times more* with two. Counts must be equal, and values within 0.1 (0.01 for *times more*). Bounds of margins must agree within 0.5 for a surplus or a lean, 1 for a height and 5 % for *times more*, and draws within 5 per 1,000. Where chance alone can move them further from one seed to another, four standard deviations of the difference between two runs are allowed, taken for a bound on its rank among the sorted values. Every answer must be the same. If one differs only because a bound or a number of draws falls on either side of a limit within these tolerances, the answer of `dessus.py` is kept and the report says so.
 
 ## Credits
 
-Positions: Ryan Allen and named contributors, CC BY 4.0. Transliterations: ZL by René Zandbergen and Gabriel Landini, IT by Takeshi Takahashi, with the contributors named in their headers ([credits](../../NOTICE.md)). Protocol, programs and texts: Claude (Anthropic), an AI assistant. No human has reviewed them.
+Positions: Ryan Allen and named contributors, CC BY 4.0. Transliterations: ZL by René Zandbergen and Gabriel Landini, IT by Takeshi Takahashi, with the contributors named in their headers ([credits](../../NOTICE.md)). Protocol, programs, computation and texts: Claude (Anthropic), an AI assistant. No human has reviewed them.

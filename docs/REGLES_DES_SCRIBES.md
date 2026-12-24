@@ -2,7 +2,7 @@
 
 **Le but du projet.** Expliquer comment le texte du Voynich a été produit, et prouver les règles que suivaient ses scribes. Le déchiffrer n’est pas le but.
 
-**Où on en est, le 23 décembre 2026.** On sait en partie ce que faisaient les scribes. On ne sait pas encore pourquoi. Sept règles sur dix ont trois preuves sur quatre (pour les règles 4 à 8, la troisième reste à confirmer) :
+**Où on en est, le 24 décembre 2026.** On sait en partie ce que faisaient les scribes. On ne sait pas encore pourquoi. Sept règles sur dix ont trois preuves sur quatre (pour les règles 4 à 8, la troisième reste à confirmer) :
 
 - dans le mot, chaque signe a sa place (règle 1) ;
 - la fin d’un mot oriente le début du suivant (2) ;
@@ -16,7 +16,7 @@ Restent les règles 3, 9 et 10 :
 - `m` et `g` se font rares en fin de paragraphe (9) : vu chez deux scribes seulement ;
 - près d’un dessin, un mot écrit seul commence souvent par `o`, presque jamais par `q` (10) : proche des trois preuves, mais sur trop peu de feuilles.
 
-**Ce qui manque.** La quatrième preuve. Pour chaque règle, une explication concurrente est écartée, mais une autre reste possible.
+**Ce qui manque.** La quatrième preuve. Pour chaque règle, une explication concurrente est écartée, mais une autre reste possible. Pour la règle 8, c’est la place au-dessus, et elle a gagné un appui : dans la première ligne du paragraphe, `p` et `f` en ont plus que `k` et `t`, chez les scribes 1, 2 et 3. On ne sait ni si elle suffit à expliquer la règle, ni ce qui vient d’abord, la lettre ou la place.
 
 **Pour lire cette page.** Deux transcriptions, ZL et IT, recopient le manuscrit signe par signe. `q`, `m` ou `ch` y sont des noms de signes, pas des sons. `p`, `t`, `k` et `f` sont les « grandes lettres ». Lisa Fagin Davis distingue cinq « mains » : ce sont nos cinq scribes. Les 4 et 5 ont trop peu de paragraphes pour être jugés. Le 4 ne compte que pour ses textes en cercle (règle 2) et ses légendes (règle 10). Prescott Currier distingue deux façons d’écrire, celle des pages A et celle des pages B. Une « feuille », pliée en deux, fait en général quatre pages.
 
@@ -40,7 +40,7 @@ Le tableau donne la troisième preuve, puis ce qui manque à la quatrième. « 
 | 5. `m` et `g` viennent surtout en bout de ligne | 58 à 65 * | Faute de place, en partie ? Fin changée, ou mot choisi ? |
 | 6. Deux lignes de suite évitent le même début | 57 à 62 * | L’œil, un ordre ou le contenu ? |
 | 7. Le paragraphe s’ouvre souvent par `p`, `t`, `k` ou `f` | 93 à 94 * | Lettre ajoutée, ou mots à part ? |
-| 8. `p` et `f` se concentrent en première ligne | 82 à 85 * | En partie le blanc au-dessus ? |
+| 8. `p` et `f` se concentrent en première ligne | 82 à 85 * | La place au-dessus en est-elle la cause ? Suffit-elle ? |
 | 9. `m` et `g` se font rares en fin de paragraphe | 57 à 66 * | Parce que la ligne est courte ? |
 | 10. Près d’un dessin, un mot seul commence souvent par `o` | 70 à 82 * | Des mots à part, ou une mise en page ? |
 
@@ -48,18 +48,20 @@ Le tableau donne la troisième preuve, puis ce qui manque à la quatrième. « 
 
 ## Les prochaines épreuves
 
-Déjà faites, le 23 décembre, avec un protocole publié avant le calcul :
+Déjà faites, les 23 et 24 décembre, avec un protocole publié avant le calcul :
 
 - **Le signe du dessus** (règle 6). Le scribe 1 l’évitait-il ailleurs qu’au début de la ligne ? Au milieu, aucun évitement ne se voit. Après un dessin, l’épreuve ne tranche pas. La règle ne change pas ([étude 164](../research/2026-12-23-signe-du-dessus/RAPPORT.md)).
 - **La place à droite** (règle 5). `m` et `g` viennent-ils faute de place ? L’épreuve ne tranche pas. Mais la place n’explique pas tout : ces deux signes ferment aussi des paragraphes là où elle abondait. La règle ne change pas ([étude 165](../research/2026-12-23-place-a-droite/RAPPORT.md)).
+- **La place au-dessus** (règle 8). `p` et `f` vont-ils là où il y a de la place au-dessus ? Oui, dans la première ligne des paragraphes, chez les scribes 1 et 2 comme chez le 3. Mais chez le 1 comme chez le 2, il suffit d’ôter une certaine page pour que la réponse devienne *indécise*. La règle garde trois preuves sur quatre ([étude 166](../research/2026-12-24-place-au-dessus/RAPPORT.md)).
 
 À faire :
 
 1. **D’où viennent les mots en `m` et `g`** (règle 5). Au bout de la ligne, le scribe changeait-il la fin d’un mot ordinaire, prenait-il un mot qui se termine déjà ainsi, ou les deux ? Sans leur fin, ces mots ressemblent-ils plus aux mots en `m` ou `g` de l’intérieur des lignes, ou à tous les autres ? Dans le premier cas, le mot finissait sans doute déjà ainsi. Dans le second, la fin a sans doute été changée. Si ces deux groupes se ressemblent trop, l’épreuve ne pourra pas répondre. Deux essais anciens n’ont pas tranché : [prévoir le mot d’avant](../research/2026-11-18-dam-en-fin-de-ligne/voisin/RAPPORT.md) (84 cas), et comparer [le même mot au milieu et au bout](../research/2026-11-18-dam-en-fin-de-ligne/photo/RAPPORT.md) (21 cas).
-2. **La place au-dessus** (règle 8). `p` et `f` vont-ils là où il y a de la place au-dessus ? On le mesure chez les scribes 1 et 2 dans la première ligne des paragraphes, puis dans les autres lignes. On regarde aussi si le mot change, et si les lettres montent plus haut. Le [protocole](../research/2026-12-24-place-au-dessus/PROTOCOLE.md) est publié. Le résultat n’a pas été regardé.
-3. **Un autre découpage des signes** (règle 1). Recompter avec la transcription v101, qui découpe l’écriture autrement.
-4. **Un ordre entre les débuts de ligne.** Chez les scribes 1 et 2, on passe de `y` à `d`, de `d` à `q` et de `q` à `y` plus souvent que dans l’autre sens. C’est une piste, choisie après avoir regardé, et elle n’explique presque rien de la règle 6 chez le scribe 1. Voir si le scribe 3 fait de même, avec un protocole publié d’avance. L’étude 163 a déjà publié un score global de l’ordre de ses lignes, mais pas ces passages.
-5. **De vrais textes écrits ligne par ligne** (règles 3 et 6). Listes, recettes et poèmes du XVe siècle. Cette épreuve dira seulement si un vrai texte peut suivre ces règles.
+2. **Les dessins au-dessus** (règle 8). Quand c’est un dessin, et non du texte, qui prend la place, `p` et `f` l’évitent-ils aussi, et seulement s’il est proche ? Si oui, c’est la place qui compte, et pas seulement le texte du dessus. Il faut regarder les photos.
+3. **Les queues du dessus.** Chez les scribes 1, 2 et 3, la queue d’un `y` ou d’un `q` de la ligne du dessus tombe moins souvent sur la boucle d’un `t` que sur les autres lettres. C’est une piste, vue après coup. Voir si les scribes 4 et 5, pris ensemble, font de même, avec un protocole publié d’avance. Leurs pages n’ont jamais été regardées pour cela, mais n’offrent que 98 lignes, sur quatre feuilles. Il faudra d’abord vérifier que l’épreuve peut trancher.
+4. **Un autre découpage des signes** (règle 1). Recompter avec la transcription v101, qui découpe l’écriture autrement.
+5. **Un ordre entre les débuts de ligne.** Chez les scribes 1 et 2, on passe de `y` à `d`, de `d` à `q` et de `q` à `y` plus souvent que dans l’autre sens. C’est une piste, choisie après avoir regardé, et elle n’explique presque rien de la règle 6 chez le scribe 1. Voir si le scribe 3 fait de même, avec un protocole publié d’avance. L’étude 163 a déjà publié un score global de l’ordre de ses lignes, mais pas ces passages.
+6. **De vrais textes écrits ligne par ligne** (règles 3 et 6). Listes, recettes et poèmes du XVe siècle. Cette épreuve dira seulement si un vrai texte peut suivre ces règles.
 
 Les règles 2, 4, 7, 9 et 10 n’ont pas encore d’épreuve prévue.
 
@@ -123,9 +125,11 @@ Sauf mention contraire, les chiffres viennent de l’[étude 163](../research/20
 
 ### 8. `p` et `f` se concentrent dans la première ligne
 
-- **On voit.** Même sans compter le premier mot, 17 à 21 % des mots de la première ligne contiennent `p` ou `f`. Dans les autres lignes, c’est 1 %.
+- **On voit.** Même sans compter le premier mot, 17 à 21 % des mots de la première ligne contiennent `p` ou `f`, `cph` et `cfh` compris. Dans les autres lignes, c’est 1 %.
+- **L’arrêt est net, là où la marge coupe.** Dans les deux derniers mots de la première ligne, `p` ou `f` vient encore 19 à 22 fois sur 100. Dans les deuxième et troisième mots de la ligne suivante, une fois. Celui qui a choisi ces lettres savait donc sur quelle ligne elles tombaient : c’est le scribe, ou l’auteur d’un modèle recopié ligne pour ligne. C’est compté après coup ([étude 166](../research/2026-12-24-place-au-dessus/RAPPORT.md)).
 - **Écarté.** De simples `k` et `t` écrits plus haut. Après `k` ou `t`, `e` vient 23 à 39 fois sur 100. Après un `p` ou un `f` simple, moins d’une fois sur 100. Et devant `ch`, la première ligne gagne des `p` et des `f` sans vraiment perdre de `k` ni de `t`. Ailleurs, elle perd des `k`, mais pas de `t`. Cette distinction a été faite après coup. Pour les formes croisées `cph` et `cfh`, un simple échange avec `ckh` et `cth` reste possible : `e` les suit aussi souvent, et le total des quatre ne bouge guère.
-- **Encore possible, sans doute en partie.** Le blanc au-dessus. Dans le dernier cahier, `p` et `f` font 31 % des grandes lettres de la première ligne quand il y a du blanc au-dessus, et 14 % quand il y a du texte ([étude 146](../research/2026-12-15-blanc-au-dessus/RAPPORT.md)). Mais dans les autres lignes, qui ont aussi du texte au-dessus, c’est 2 %.
+- **Encore possible, sans doute en partie.** La place au-dessus. Dans la première ligne, `p` et `f` ont plus de place au-dessus d’eux que `k` et `t`, chez les scribes 1, 2 ([étude 166](../research/2026-12-24-place-au-dessus/RAPPORT.md)) et 3 ([étude 146](../research/2026-12-15-blanc-au-dessus/RAPPORT.md)). Chez le 1, cela repose sur 15 lignes, dont 5 vont dans l’autre sens. Chez les scribes 1 et 2, c’est la place, ou le fait de n’avoir rien au-dessus : on ne sait pas lequel. On ne sait pas non plus ce qui vient d’abord : la lettre suivait la place, ou le scribe descendait un peu sa ligne quand un `p` allait tomber sous du texte.
+- **La place suffit-elle ?** Chez le scribe 3, celle au-dessus de la lettre pourrait suffire à expliquer que `p` et `f` soient si rares dans les autres lignes. C’est possible, pas montré : dans ces lignes, ils ont aussi plus de place au-dessus d’eux, mais à peu près autant au-dessous, où elle ne sert à rien (compté après coup). Chez les scribes 1 et 2, on ne peut pas trancher ([étude 166](../research/2026-12-24-place-au-dessus/RAPPORT.md)).
 - **Autre possibilité, avec trois obstacles.** Une abréviation : Lisa Fagin Davis propose de lire `p` comme `ke` et `f` comme `te` ([étude 145](../research/2026-12-15-lettres-abregees/RAPPORT.md)). Mais `te` n’est pas plus rare dans la première ligne. `ke` l’est, mais les autres `k` le sont au moins autant. Les formes longues de `pch` et `fch`, `kech` et `tech`, n’existent presque pas ailleurs : un mot sur 200 au plus. Et un autre `e` suit `ke` ou `te` environ une fois sur deux, alors que `pe` et `fe` sont presque absents.
 
 ### 9. `m` et `g` se font rares à la fin du paragraphe
@@ -154,7 +158,8 @@ Le scribe 1 n’a écrit que des pages A, les deux autres presque seulement des 
 ## D’autres observations, plus fragiles
 
 - **Les lignes s’arrêtent au bord avec régularité.** Dans les paragraphes sans dessin, dernière ligne à part, 75 à 82 lignes sur 100 finissent presque au même endroit que leurs voisines : à 40 pixels au plus, un peu plus d’un signe. Les mêmes mots, écrits à la suite, en donneraient 40 à 45 ([étude 165](../research/2026-12-23-place-a-droite/RAPPORT.md)). Les scribes ajustaient donc leurs lignes. Ils serraient un peu le dernier blanc, mais cela n’y suffit pas. On ne sait pas encore comment ils faisaient.
-- **La main s’adapte à la place.** Dans le dernier cahier, la barre d’un `k` ou d’un `t` est plus haute là où il y a du blanc au-dessus, dans 88 comparaisons sur 110 ([étude 146](../research/2026-12-15-blanc-au-dessus/RAPPORT.md)).
+- **La main s’adapte à la place.** Dans le dernier cahier, la barre d’un `k` ou d’un `t` est plus haute là où il y a du blanc au-dessus, dans 88 comparaisons sur 110 ([étude 146](../research/2026-12-15-blanc-au-dessus/RAPPORT.md)). Chez les scribes 1 et 2, une épreuve publiée avant le calcul ne tranche pas ([étude 166](../research/2026-12-24-place-au-dessus/RAPPORT.md)).
+- **`t` semble éviter les queues du dessus.** `y`, `q`, `m` et `g` ont une queue qui descend vers la ligne suivante. Chez les scribes 1, 2 et 3, elle tombe presque deux fois moins souvent sur la boucle gauche d’un `t` que sur les autres lettres de la ligne. `k`, qui n’a pas cette boucle, l’évite à peine. C’est compté après coup ([étude 166](../research/2026-12-24-place-au-dessus/RAPPORT.md)).
 - **Après un dessin, le mot commence autrement.** Hors premières lignes de paragraphe, aucun des 586 mots placés là ne commence par une grande lettre. MarcoP avait [signalé cette rareté en 2019](https://github.com/alxbouchard/voynich-research/issues/23#issuecomment-7892401224).
 - **Rien ne montre un mot coupé par un dessin.** Aux deux bords du dessin, les signes sont en général ceux d’une fin et d’un début de mot, pas ceux d’un milieu. Mais il reste possible qu’un dessin sur quatre coupe un mot ([étude 92](../research/2026-12-14-autour-des-tiges/RAPPORT.md)).
 - **Un mot revient sous lui-même.** Dans les pages B, un mot revient au même rang de la ligne suivante 1,7 fois plus que par hasard ([étude 78](../research/2026-12-18-listes-et-nombres/RAPPORT.md)). C’est l’inverse de la règle 6. Mais celle-ci vaut pour le début de la ligne : au milieu, aucun évitement ne se voit chez les scribes 2 et 3 non plus ([étude 164](../research/2026-12-23-signe-du-dessus/RAPPORT.md), sans verdict pour eux).

@@ -1,0 +1,2375 @@
+{
+ "fichiers lus": {
+  "voynich_20261028/data/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "voynich_20261028/data/IT2a-n.txt": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+  "research/2026-12-12-unites-de-lecture/references/allen-2026-11-22/register.json.gz": "9db9364fcbf166c7720b25fcb2d1f9fde1e8709529d7fe3dbb989f1a3d61e5ab",
+  "research/2026-12-15-blanc-au-dessus/resultats/observations.csv": "21baa2045632b00bd540cd9978e169f1de65c201430fc3ed241d504fe30d4561"
+ },
+ "contrôle, scribe 3": {
+  "p et f contre k et t": {
+   "ZL": {
+    "lignes": 154,
+    "feuilles": 6,
+    "propre": 16.1,
+    "fourchette": [
+     12.4,
+     21.1
+    ],
+    "vrai": 30.9,
+    "emprunté": 14.8,
+    "tirages aussi bons sur 1000": 0.1,
+    "sans une feuille, de": [
+     14.5,
+     17.8
+    ]
+   },
+   "IT": {
+    "lignes": 155,
+    "feuilles": 6,
+    "propre": 16.3,
+    "fourchette": [
+     12.7,
+     21.5
+    ],
+    "vrai": 31.2,
+    "emprunté": 14.9,
+    "tirages aussi bons sur 1000": 0.1,
+    "sans une feuille, de": [
+     14.7,
+     18.0
+    ]
+   }
+  },
+  "emprunter à la même feuille": {
+   "ZL": {
+    "lignes": 154,
+    "feuilles": 6,
+    "propre": 15.4,
+    "fourchette": [
+     12.1,
+     20.2
+    ],
+    "vrai": 30.9,
+    "emprunté": 15.5,
+    "tirages aussi bons sur 1000": 0.1,
+    "sans une feuille, de": [
+     13.9,
+     17.0
+    ]
+   },
+   "IT": {
+    "lignes": 155,
+    "feuilles": 6,
+    "propre": 15.7,
+    "fourchette": [
+     12.4,
+     20.7
+    ],
+    "vrai": 31.2,
+    "emprunté": 15.6,
+    "tirages aussi bons sur 1000": 0.1,
+    "sans une feuille, de": [
+     14.1,
+     17.2
+    ]
+   }
+  },
+  "réussi": true,
+  "sous le texte seulement": {
+   "ZL": {
+    "lignes": 58,
+    "feuilles": 6,
+    "propre": 5.5,
+    "fourchette": [
+     3.6,
+     8.0
+    ],
+    "vrai": 5.4,
+    "emprunté": -0.1,
+    "tirages aussi bons sur 1000": 12.3,
+    "sans une feuille, de": [
+     4.5,
+     6.2
+    ]
+   },
+   "IT": {
+    "lignes": 58,
+    "feuilles": 6,
+    "propre": 5.7,
+    "fourchette": [
+     3.7,
+     8.3
+    ],
+    "vrai": 5.6,
+    "emprunté": -0.1,
+    "tirages aussi bons sur 1000": 11.0,
+    "sans une feuille, de": [
+     4.7,
+     6.4
+    ]
+   }
+  },
+  "devant ch, puis ailleurs": [
+   {
+    "lignes": 64,
+    "feuilles": 6,
+    "propre": 11.8,
+    "fourchette": [
+     7.7,
+     23.2
+    ],
+    "vrai": 30.3,
+    "emprunté": 18.5,
+    "tirages aussi bons sur 1000": 4.5,
+    "sans une feuille, de": [
+     10.0,
+     17.4
+    ]
+   },
+   {
+    "lignes": 72,
+    "feuilles": 6,
+    "propre": 12.5,
+    "fourchette": [
+     4.4,
+     19.3
+    ],
+    "vrai": 33.1,
+    "emprunté": 20.6,
+    "tirages aussi bons sur 1000": 0.3,
+    "sans une feuille, de": [
+     10.4,
+     16.9
+    ]
+   }
+  ],
+  "les mots en k, t, p ou f devant ch ou sh": {
+   "ZL": {
+    "lignes": 167,
+    "feuilles": 6,
+    "propre": 10.2,
+    "fourchette": [
+     5.7,
+     15.9
+    ],
+    "vrai": 13.3,
+    "emprunté": 3.1,
+    "tirages aussi bons sur 1000": 0.1,
+    "sans une feuille, de": [
+     8.4,
+     11.9
+    ]
+   },
+   "IT": {
+    "lignes": 168,
+    "feuilles": 6,
+    "propre": 11.1,
+    "fourchette": [
+     6.9,
+     18.9
+    ],
+    "vrai": 13.6,
+    "emprunté": 2.5,
+    "tirages aussi bons sur 1000": 0.1,
+    "sans une feuille, de": [
+     8.6,
+     12.3
+    ]
+   }
+  },
+  "les autres mots contre ceux en kch et tch, sans les mots en p ou f": {
+   "ZL": {
+    "lignes": 107,
+    "feuilles": 6,
+    "propre": -5.6,
+    "fourchette": [
+     -11.1,
+     -0.8
+    ],
+    "vrai": -2.6,
+    "emprunté": 3.0,
+    "tirages aussi bons sur 1000": 981.6,
+    "sans une feuille, de": [
+     -7.1,
+     -4.0
+    ]
+   },
+   "IT": {
+    "lignes": 107,
+    "feuilles": 6,
+    "propre": -6.6,
+    "fourchette": [
+     -13.5,
+     -1.6
+    ],
+    "vrai": -1.8,
+    "emprunté": 4.8,
+    "tirages aussi bons sur 1000": 993.8,
+    "sans une feuille, de": [
+     -7.5,
+     -4.6
+    ]
+   }
+  },
+  "hauteur": {
+   "lignes": 226,
+   "feuilles": 6,
+   "propre": 11.0,
+   "fourchette": [
+    10.1,
+    12.5
+   ],
+   "vrai": 19.5,
+   "emprunté": 8.5,
+   "tirages aussi bons sur 1000": 0.1
+  },
+  "hauteur, depuis le bas du mot": {
+   "lignes": 226,
+   "feuilles": 6,
+   "propre": 8.2,
+   "fourchette": [
+    7.1,
+    10.0
+   ],
+   "vrai": 12.6,
+   "emprunté": 4.4,
+   "tirages aussi bons sur 1000": 0.1
+  }
+ },
+ "1. premières lignes": {
+  "scribe 1": {
+   "ZL": {
+    "lignes": 15,
+    "feuilles": 10,
+    "propre": 18.4,
+    "fourchette": [
+     5.6,
+     32.1
+    ],
+    "vrai": 23.0,
+    "emprunté": 4.6,
+    "tirages aussi bons sur 1000": 2.5,
+    "sans une feuille, de": [
+     13.7,
+     20.6
+    ]
+   },
+   "IT": {
+    "lignes": 15,
+    "feuilles": 10,
+    "propre": 18.3,
+    "fourchette": [
+     5.4,
+     31.9
+    ],
+    "vrai": 22.9,
+    "emprunté": 4.6,
+    "tirages aussi bons sur 1000": 2.6,
+    "sans une feuille, de": [
+     13.5,
+     20.4
+    ]
+   },
+   "emprunter à la même feuille": {
+    "ZL": {
+     "lignes": 13,
+     "feuilles": 8,
+     "propre": 13.5,
+     "fourchette": [
+      -1.7,
+      28.0
+     ],
+     "vrai": 20.3,
+     "emprunté": 6.8,
+     "tirages aussi bons sur 1000": 4.4,
+     "sans une feuille, de": [
+      7.7,
+      17.0
+     ]
+    },
+    "IT": {
+     "lignes": 13,
+     "feuilles": 8,
+     "propre": 13.3,
+     "fourchette": [
+      -2.0,
+      28.0
+     ],
+     "vrai": 20.1,
+     "emprunté": 6.8,
+     "tirages aussi bons sur 1000": 5.0,
+     "sans une feuille, de": [
+      7.4,
+      16.8
+     ]
+    }
+   },
+   "réponse": "oui"
+  },
+  "scribe 2": {
+   "ZL": {
+    "lignes": 49,
+    "feuilles": 11,
+    "propre": 8.9,
+    "fourchette": [
+     2.8,
+     18.7
+    ],
+    "vrai": 13.5,
+    "emprunté": 4.6,
+    "tirages aussi bons sur 1000": 8.5,
+    "sans une feuille, de": [
+     5.7,
+     11.2
+    ]
+   },
+   "IT": {
+    "lignes": 50,
+    "feuilles": 11,
+    "propre": 9.2,
+    "fourchette": [
+     3.3,
+     18.9
+    ],
+    "vrai": 13.6,
+    "emprunté": 4.4,
+    "tirages aussi bons sur 1000": 6.6,
+    "sans une feuille, de": [
+     6.0,
+     11.4
+    ]
+   },
+   "emprunter à la même feuille": {
+    "ZL": {
+     "lignes": 49,
+     "feuilles": 11,
+     "propre": 9.6,
+     "fourchette": [
+      1.1,
+      21.7
+     ],
+     "vrai": 13.5,
+     "emprunté": 4.0,
+     "tirages aussi bons sur 1000": 2.1,
+     "sans une feuille, de": [
+      5.8,
+      11.5
+     ]
+    },
+    "IT": {
+     "lignes": 50,
+     "feuilles": 11,
+     "propre": 9.9,
+     "fourchette": [
+      1.7,
+      21.8
+     ],
+     "vrai": 13.6,
+     "emprunté": 3.7,
+     "tirages aussi bons sur 1000": 1.1,
+     "sans une feuille, de": [
+      6.2,
+      11.9
+     ]
+    }
+   },
+   "réponse": "oui"
+  }
+ },
+ "1 bis. premières lignes, sous le texte seulement": {
+  "scribe 2": {
+   "ZL": {
+    "lignes": 30,
+    "feuilles": 8,
+    "propre": 4.7,
+    "fourchette": [
+     -0.5,
+     8.7
+    ],
+    "vrai": 3.7,
+    "emprunté": -0.9,
+    "tirages aussi bons sur 1000": 96.4,
+    "sans une feuille, de": [
+     2.2,
+     5.8
+    ]
+   },
+   "IT": {
+    "lignes": 31,
+    "feuilles": 8,
+    "propre": 4.9,
+    "fourchette": [
+     -0.3,
+     9.0
+    ],
+    "vrai": 4.0,
+    "emprunté": -0.9,
+    "tirages aussi bons sur 1000": 82.1,
+    "sans une feuille, de": [
+     2.6,
+     6.6
+    ]
+   },
+   "réponse": "indécis"
+  }
+ },
+ "2. lignes ordinaires": {
+  "scribe 1": {
+   "ZL": {
+    "lignes": 18,
+    "feuilles": 11,
+    "propre": 2.1,
+    "fourchette": [
+     -7.3,
+     10.0
+    ],
+    "vrai": 2.7,
+    "emprunté": 0.5,
+    "tirages aussi bons sur 1000": 252.0,
+    "sans une feuille, de": [
+     -2.0,
+     4.0
+    ]
+   },
+   "IT": {
+    "lignes": 23,
+    "feuilles": 14,
+    "propre": 1.3,
+    "fourchette": [
+     -4.8,
+     6.8
+    ],
+    "vrai": 2.4,
+    "emprunté": 1.2,
+    "tirages aussi bons sur 1000": 340.0,
+    "sans une feuille, de": [
+     -0.3,
+     2.2
+    ]
+   },
+   "réponse": "non jugé : on ne pourrait pas trancher"
+  },
+  "scribe 2": {
+   "ZL": {
+    "lignes": 62,
+    "feuilles": 9,
+    "propre": 1.2,
+    "fourchette": [
+     -1.7,
+     3.3
+    ],
+    "vrai": 0.8,
+    "emprunté": -0.4,
+    "tirages aussi bons sur 1000": 316.5,
+    "sans une feuille, de": [
+     0.0,
+     1.8
+    ]
+   },
+   "IT": {
+    "lignes": 63,
+    "feuilles": 9,
+    "propre": 1.5,
+    "fourchette": [
+     -1.1,
+     3.5
+    ],
+    "vrai": 1.2,
+    "emprunté": -0.4,
+    "tirages aussi bons sur 1000": 268.1,
+    "sans une feuille, de": [
+     0.5,
+     2.2
+    ]
+   },
+   "réponse": "indécis"
+  },
+  "scribe 3": {
+   "ZL": {
+    "lignes": 56,
+    "feuilles": 8,
+    "propre": 10.4,
+    "fourchette": [
+     4.1,
+     17.2
+    ],
+    "vrai": 11.4,
+    "emprunté": 1.0,
+    "tirages aussi bons sur 1000": 0.1,
+    "sans une feuille, de": [
+     8.8,
+     14.1
+    ]
+   },
+   "IT": {
+    "lignes": 57,
+    "feuilles": 8,
+    "propre": 10.1,
+    "fourchette": [
+     4.1,
+     16.3
+    ],
+    "vrai": 10.9,
+    "emprunté": 0.8,
+    "tirages aussi bons sur 1000": 0.1,
+    "sans une feuille, de": [
+     8.7,
+     13.6
+    ]
+   },
+   "réponse": "oui"
+  }
+ },
+ "3. à place égale": {
+  "scribe 1": {
+   "ZL": {
+    "feuilles": 27,
+    "premières lignes, [p et f, grandes lettres] par classe de place": [
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      5,
+      20
+     ],
+     [
+      19,
+      56
+     ],
+     [
+      56,
+      178
+     ]
+    ],
+    "lignes ordinaires, de même": [
+     [
+      2,
+      478
+     ],
+     [
+      10,
+      895
+     ],
+     [
+      16,
+      885
+     ],
+     [
+      4,
+      140
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      24
+     ]
+    ],
+    "fois plus": 6.17,
+    "fourchette": [
+     1.52,
+     17.14
+    ]
+   },
+   "IT": {
+    "feuilles": 27,
+    "premières lignes, [p et f, grandes lettres] par classe de place": [
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      5,
+      20
+     ],
+     [
+      19,
+      54
+     ],
+     [
+      58,
+      182
+     ]
+    ],
+    "lignes ordinaires, de même": [
+     [
+      3,
+      482
+     ],
+     [
+      10,
+      895
+     ],
+     [
+      16,
+      888
+     ],
+     [
+      6,
+      145
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      24
+     ]
+    ],
+    "fois plus": 4.64,
+    "fourchette": [
+     1.17,
+     14.36
+    ]
+   },
+   "réponse": "non jugé : on ne pourrait pas trancher"
+  },
+  "scribe 2": {
+   "ZL": {
+    "feuilles": 12,
+    "premières lignes, [p et f, grandes lettres] par classe de place": [
+     [
+      0,
+      16
+     ],
+     [
+      1,
+      23
+     ],
+     [
+      5,
+      42
+     ],
+     [
+      18,
+      76
+     ],
+     [
+      44,
+      124
+     ],
+     [
+      72,
+      179
+     ]
+    ],
+    "lignes ordinaires, de même": [
+     [
+      17,
+      1006
+     ],
+     [
+      17,
+      960
+     ],
+     [
+      32,
+      1072
+     ],
+     [
+      13,
+      286
+     ],
+     [
+      2,
+      30
+     ],
+     [
+      1,
+      19
+     ]
+    ],
+    "fois plus": 4.46,
+    "fourchette": [
+     2.45,
+     7.5
+    ]
+   },
+   "IT": {
+    "feuilles": 12,
+    "premières lignes, [p et f, grandes lettres] par classe de place": [
+     [
+      0,
+      17
+     ],
+     [
+      1,
+      22
+     ],
+     [
+      5,
+      40
+     ],
+     [
+      19,
+      79
+     ],
+     [
+      44,
+      124
+     ],
+     [
+      73,
+      180
+     ]
+    ],
+    "lignes ordinaires, de même": [
+     [
+      17,
+      1015
+     ],
+     [
+      17,
+      962
+     ],
+     [
+      32,
+      1075
+     ],
+     [
+      15,
+      290
+     ],
+     [
+      2,
+      31
+     ],
+     [
+      1,
+      19
+     ]
+    ],
+    "fois plus": 4.2,
+    "fourchette": [
+     2.38,
+     6.91
+    ]
+   },
+   "réponse": "non jugé : on ne pourrait pas trancher"
+  },
+  "scribe 3": {
+   "ZL": {
+    "feuilles": 8,
+    "premières lignes, [p et f, grandes lettres] par classe de place": [
+     [
+      1,
+      107
+     ],
+     [
+      4,
+      137
+     ],
+     [
+      19,
+      267
+     ],
+     [
+      65,
+      334
+     ],
+     [
+      121,
+      386
+     ],
+     [
+      159,
+      353
+     ]
+    ],
+    "lignes ordinaires, de même": [
+     [
+      7,
+      1002
+     ],
+     [
+      13,
+      1143
+     ],
+     [
+      25,
+      1280
+     ],
+     [
+      25,
+      307
+     ],
+     [
+      4,
+      11
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "fois plus": 2.56,
+    "fourchette": [
+     1.36,
+     4.63
+    ]
+   },
+   "IT": {
+    "feuilles": 8,
+    "premières lignes, [p et f, grandes lettres] par classe de place": [
+     [
+      1,
+      109
+     ],
+     [
+      4,
+      138
+     ],
+     [
+      19,
+      272
+     ],
+     [
+      64,
+      336
+     ],
+     [
+      122,
+      388
+     ],
+     [
+      160,
+      354
+     ]
+    ],
+    "lignes ordinaires, de même": [
+     [
+      7,
+      1006
+     ],
+     [
+      15,
+      1143
+     ],
+     [
+      25,
+      1290
+     ],
+     [
+      25,
+      308
+     ],
+     [
+      4,
+      11
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "fois plus": 2.51,
+    "fourchette": [
+     1.3,
+     4.49
+    ]
+   },
+   "réponse": "la place de la lettre pourrait suffire"
+  }
+ },
+ "4. les mots, scribes 1 et 2 réunis": {
+  "les mots en k, t, p ou f devant ch ou sh": {
+   "ZL": {
+    "lignes": 93,
+    "feuilles": 28,
+    "propre": 5.3,
+    "fourchette": [
+     2.1,
+     9.7
+    ],
+    "vrai": 3.2,
+    "emprunté": -2.0,
+    "tirages aussi bons sur 1000": 8.4,
+    "sans une feuille, de": [
+     4.1,
+     5.9
+    ]
+   },
+   "IT": {
+    "lignes": 94,
+    "feuilles": 28,
+    "propre": 5.9,
+    "fourchette": [
+     2.6,
+     10.6
+    ],
+    "vrai": 3.5,
+    "emprunté": -2.4,
+    "tirages aussi bons sur 1000": 3.6,
+    "sans une feuille, de": [
+     4.7,
+     6.8
+    ]
+   },
+   "réponse": "oui"
+  },
+  "les autres mots contre ceux en kch et tch, sans les mots en p ou f": {
+   "ZL": {
+    "lignes": 56,
+    "feuilles": 27,
+    "propre": -1.8,
+    "fourchette": [
+     -8.8,
+     4.7
+    ],
+    "vrai": -0.6,
+    "emprunté": 1.2,
+    "tirages aussi bons sur 1000": 700.1,
+    "sans une feuille, de": [
+     -3.6,
+     -0.1
+    ]
+   },
+   "IT": {
+    "lignes": 57,
+    "feuilles": 27,
+    "propre": -1.7,
+    "fourchette": [
+     -8.3,
+     4.6
+    ],
+    "vrai": 0.2,
+    "emprunté": 1.8,
+    "tirages aussi bons sur 1000": 693.1,
+    "sans une feuille, de": [
+     -3.2,
+     0.1
+    ]
+   },
+   "réponse": "indécis"
+  }
+ },
+ "5. la hauteur": {
+  "scribe 1": {
+   "ZL": {
+    "lignes": 39,
+    "feuilles": 18,
+    "propre": 10.2,
+    "fourchette": [
+     -0.1,
+     19.8
+    ],
+    "vrai": 5.6,
+    "emprunté": -4.6,
+    "tirages aussi bons sur 1000": 67.6
+   },
+   "réponse": "indécis"
+  },
+  "scribe 2": {
+   "ZL": {
+    "lignes": 58,
+    "feuilles": 10,
+    "propre": 9.7,
+    "fourchette": [
+     -0.6,
+     24.8
+    ],
+    "vrai": 8.4,
+    "emprunté": -1.3,
+    "tirages aussi bons sur 1000": 12.2
+   },
+   "réponse": "indécis"
+  }
+ },
+ "autres mesures": {
+  "scribe 1": {
+   "premières lignes": {
+    "[surplus propre, fourchette, tirages sur 1000, lignes]": {
+     "devant ch": [
+      11.8,
+      [
+       -15.9,
+       42.7
+      ],
+      141.9,
+      6
+     ],
+     "ailleurs": [
+      25.7,
+      [
+       -0.7,
+       42.6
+      ],
+      5.1,
+      7
+     ],
+     "p seul contre k et t": [
+      15.4,
+      [
+       4.0,
+       28.3
+      ],
+      20.6,
+      12
+     ],
+     "t contre k": [
+      13.0,
+      [
+       -7.3,
+       26.8
+      ],
+      34.1,
+      16
+     ],
+     "cph et cfh contre ckh et cth": [
+      null,
+      null,
+      null,
+      1
+     ],
+     "mots situés seulement": [
+      13.8,
+      [
+       -4.1,
+       32.9
+      ],
+      45.3,
+      10
+     ],
+     "sans les mots qui suivent un dessin": [
+      22.8,
+      [
+       10.6,
+       36.3
+      ],
+      0.3,
+      14
+     ],
+     "sans compter les queues": [
+      17.0,
+      [
+       4.5,
+       30.6
+      ],
+      2.4,
+      16
+     ],
+     "plafond 1,5": [
+      18.9,
+      [
+       4.8,
+       32.8
+      ],
+      0.8,
+      8
+     ],
+     "plafond 3": [
+      13.0,
+      [
+       2.4,
+       25.0
+      ],
+      46.5,
+      20
+     ],
+     "même les lignes où la place ne change pas": [
+      10.7,
+      [
+       5.0,
+       21.3
+      ],
+      0.2,
+      40
+     ],
+     "sous le texte, queues seules": [
+      -3.9,
+      [
+       -10.4,
+       3.9
+      ],
+      892.8,
+      6
+     ],
+     "sous le texte, queues d'à côté": [
+      1.4,
+      [
+       -0.4,
+       5.3
+      ],
+      295.7,
+      13
+     ],
+     "sous le texte seulement": [
+      7.3,
+      [
+       0.9,
+       14.2
+      ],
+      36.2,
+      9
+     ],
+     "emprunter à la même feuille": [
+      13.5,
+      [
+       -1.7,
+       28.0
+      ],
+      4.4,
+      13
+     ]
+    },
+    "p et f plus à droite que k et t": {
+     "ZL": {
+      "lignes": 40,
+      "écart": -3.9,
+      "fourchette": [
+       -10.5,
+       5.2
+      ]
+     },
+     "IT": {
+      "lignes": 41,
+      "écart": -5.2,
+      "fourchette": [
+       -11.9,
+       3.2
+      ]
+     }
+    },
+    "selon la fin de la ligne du dessus, [p et f, grandes lettres]": {
+     "ZL": {
+      "sous le texte": [
+       49,
+       156
+      ],
+      "au-delà de la fin": [
+       31,
+       117
+      ]
+     },
+     "IT": {
+      "sous le texte": [
+       52,
+       158
+      ],
+      "au-delà de la fin": [
+       30,
+       117
+      ]
+     }
+    }
+   },
+   "lignes ordinaires": {
+    "[surplus propre, fourchette, tirages sur 1000, lignes]": {
+     "devant ch": [
+      null,
+      null,
+      null,
+      3
+     ],
+     "ailleurs": [
+      -1.9,
+      [
+       -16.6,
+       8.5
+      ],
+      655.4,
+      8
+     ],
+     "p seul contre k et t": [
+      6.7,
+      [
+       -3.6,
+       17.3
+      ],
+      41.5,
+      12
+     ],
+     "t contre k": [
+      1.8,
+      [
+       0.5,
+       3.1
+      ],
+      12.7,
+      312
+     ],
+     "cph et cfh contre ckh et cth": [
+      4.5,
+      [
+       0.8,
+       8.5
+      ],
+      76.8,
+      20
+     ],
+     "mots situés seulement": [
+      2.8,
+      [
+       -8.9,
+       11.4
+      ],
+      184.8,
+      15
+     ],
+     "sans les mots qui suivent un dessin": [
+      3.2,
+      [
+       -6.2,
+       11.1
+      ],
+      160.0,
+      17
+     ],
+     "sans compter les queues": [
+      5.3,
+      [
+       -4.0,
+       12.5
+      ],
+      34.0,
+      16
+     ],
+     "plafond 1,5": [
+      2.1,
+      [
+       -7.3,
+       10.0
+      ],
+      252.0,
+      18
+     ],
+     "plafond 3": [
+      2.1,
+      [
+       -7.3,
+       10.0
+      ],
+      252.0,
+      18
+     ],
+     "même les lignes où la place ne change pas": [
+      1.5,
+      [
+       -5.3,
+       8.3
+      ],
+      279.0,
+      25
+     ],
+     "sous le texte, queues seules": [
+      -5.8,
+      [
+       -11.1,
+       0.5
+      ],
+      948.4,
+      7
+     ],
+     "sous le texte, queues d'à côté": [
+      0.7,
+      [
+       -5.9,
+       5.1
+      ],
+      360.9,
+      16
+     ],
+     "même sans texte au-dessus": [
+      -7.9,
+      [
+       -22.0,
+       1.5
+      ],
+      901.9,
+      19
+     ],
+     "sans les lignes écrites plus bas": [
+      1.4,
+      [
+       -9.0,
+       9.9
+      ],
+      341.3,
+      17
+     ]
+    },
+    "p et f plus à droite que k et t": {
+     "ZL": {
+      "lignes": 26,
+      "écart": 6.6,
+      "fourchette": [
+       -5.8,
+       18.3
+      ]
+     },
+     "IT": {
+      "lignes": 30,
+      "écart": 8.3,
+      "fourchette": [
+       -2.3,
+       18.7
+      ]
+     }
+    }
+   },
+   "lignes du haut de la page": {
+    "ZL": {
+     "[p et f, grandes lettres]": [
+      136,
+      314
+     ],
+     "p et f plus à droite que k et t": {
+      "lignes": 60,
+      "écart": -6.1,
+      "fourchette": [
+       -13.4,
+       1.2
+      ]
+     }
+    },
+    "IT": {
+     "[p et f, grandes lettres]": [
+      134,
+      312
+     ],
+     "p et f plus à droite que k et t": {
+      "lignes": 60,
+      "écart": -6.1,
+      "fourchette": [
+       -13.8,
+       1.9
+      ]
+     }
+    }
+   },
+   "les mots, ce scribe seul": {
+    "les mots en k, t, p ou f devant ch ou sh": {
+     "ZL": {
+      "lignes": 32,
+      "feuilles": 16,
+      "propre": 6.2,
+      "fourchette": [
+       -3.8,
+       15.4
+      ],
+      "vrai": 10.9,
+      "emprunté": 4.7,
+      "tirages aussi bons sur 1000": 46.3,
+      "sans une feuille, de": [
+       1.9,
+       7.8
+      ]
+     },
+     "IT": {
+      "lignes": 32,
+      "feuilles": 16,
+      "propre": 7.8,
+      "fourchette": [
+       -2.0,
+       16.9
+      ],
+      "vrai": 10.7,
+      "emprunté": 2.8,
+      "tirages aussi bons sur 1000": 15.5,
+      "sans une feuille, de": [
+       3.7,
+       9.4
+      ]
+     }
+    },
+    "les autres mots contre ceux en kch et tch, sans les mots en p ou f": {
+     "ZL": {
+      "lignes": 24,
+      "feuilles": 16,
+      "propre": -3.4,
+      "fourchette": [
+       -13.5,
+       9.9
+      ],
+      "vrai": -12.5,
+      "emprunté": -9.1,
+      "tirages aussi bons sur 1000": 767.9,
+      "sans une feuille, de": [
+       -6.1,
+       1.0
+      ]
+     },
+     "IT": {
+      "lignes": 24,
+      "feuilles": 16,
+      "propre": -2.8,
+      "fourchette": [
+       -12.7,
+       10.0
+      ],
+      "vrai": -10.6,
+      "emprunté": -7.8,
+      "tirages aussi bons sur 1000": 732.6,
+      "sans une feuille, de": [
+       -5.3,
+       1.8
+      ]
+     }
+    }
+   },
+   "la hauteur, depuis le bas du mot": {
+    "lignes": 39,
+    "feuilles": 18,
+    "propre": 7.2,
+    "fourchette": [
+     -7.4,
+     19.0
+    ],
+    "vrai": 4.9,
+    "emprunté": -2.3,
+    "tirages aussi bons sur 1000": 187.7
+   }
+  },
+  "scribe 2": {
+   "premières lignes": {
+    "[surplus propre, fourchette, tirages sur 1000, lignes]": {
+     "devant ch": [
+      -0.1,
+      [
+       -10.0,
+       18.3
+      ],
+      511.1,
+      20
+     ],
+     "ailleurs": [
+      9.1,
+      [
+       3.1,
+       15.7
+      ],
+      72.0,
+      20
+     ],
+     "p seul contre k et t": [
+      6.9,
+      [
+       0.9,
+       17.6
+      ],
+      43.9,
+      42
+     ],
+     "t contre k": [
+      5.7,
+      [
+       -2.0,
+       17.1
+      ],
+      68.1,
+      44
+     ],
+     "cph et cfh contre ckh et cth": [
+      null,
+      null,
+      null,
+      0
+     ],
+     "mots situés seulement": [
+      9.1,
+      [
+       2.2,
+       20.9
+      ],
+      31.0,
+      33
+     ],
+     "sans les mots qui suivent un dessin": [
+      8.7,
+      [
+       2.4,
+       18.6
+      ],
+      10.0,
+      49
+     ],
+     "sans compter les queues": [
+      8.9,
+      [
+       3.0,
+       18.7
+      ],
+      4.5,
+      48
+     ],
+     "plafond 1,5": [
+      7.7,
+      [
+       1.0,
+       15.3
+      ],
+      5.1,
+      36
+     ],
+     "plafond 3": [
+      6.7,
+      [
+       -0.5,
+       20.5
+      ],
+      76.2,
+      57
+     ],
+     "même les lignes où la place ne change pas": [
+      7.7,
+      [
+       2.2,
+       15.9
+      ],
+      8.8,
+      62
+     ],
+     "sous le texte, queues seules": [
+      0.0,
+      [
+       -6.5,
+       5.5
+      ],
+      504.1,
+      21
+     ],
+     "sous le texte, queues d'à côté": [
+      -1.0,
+      [
+       -5.5,
+       4.9
+      ],
+      633.4,
+      31
+     ],
+     "sous le texte seulement": [
+      4.7,
+      [
+       -0.5,
+       8.7
+      ],
+      96.4,
+      30
+     ],
+     "emprunter à la même feuille": [
+      9.6,
+      [
+       1.1,
+       21.7
+      ],
+      2.1,
+      49
+     ]
+    },
+    "p et f plus à droite que k et t": {
+     "ZL": {
+      "lignes": 62,
+      "écart": 4.4,
+      "fourchette": [
+       -1.0,
+       11.2
+      ]
+     },
+     "IT": {
+      "lignes": 63,
+      "écart": 3.6,
+      "fourchette": [
+       -1.5,
+       9.5
+      ]
+     }
+    },
+    "selon la fin de la ligne du dessus, [p et f, grandes lettres]": {
+     "ZL": {
+      "sous le texte": [
+       74,
+       292
+      ],
+      "au-delà de la fin": [
+       66,
+       168
+      ]
+     },
+     "IT": {
+      "sous le texte": [
+       76,
+       293
+      ],
+      "au-delà de la fin": [
+       66,
+       169
+      ]
+     }
+    }
+   },
+   "lignes ordinaires": {
+    "[surplus propre, fourchette, tirages sur 1000, lignes]": {
+     "devant ch": [
+      null,
+      null,
+      null,
+      6
+     ],
+     "ailleurs": [
+      5.5,
+      [
+       -0.5,
+       13.2
+      ],
+      101.8,
+      19
+     ],
+     "p seul contre k et t": [
+      1.4,
+      [
+       -3.5,
+       4.2
+      ],
+      322.2,
+      44
+     ],
+     "t contre k": [
+      3.3,
+      [
+       2.0,
+       5.1
+      ],
+      0.3,
+      460
+     ],
+     "cph et cfh contre ckh et cth": [
+      null,
+      null,
+      null,
+      2
+     ],
+     "mots situés seulement": [
+      3.1,
+      [
+       -1.5,
+       5.7
+      ],
+      149.3,
+      40
+     ],
+     "sans les mots qui suivent un dessin": [
+      1.4,
+      [
+       -1.8,
+       3.8
+      ],
+      284.7,
+      61
+     ],
+     "sans compter les queues": [
+      2.2,
+      [
+       -2.5,
+       5.8
+      ],
+      102.3,
+      60
+     ],
+     "plafond 1,5": [
+      0.6,
+      [
+       -1.8,
+       2.6
+      ],
+      405.7,
+      62
+     ],
+     "plafond 3": [
+      1.2,
+      [
+       -1.7,
+       3.3
+      ],
+      319.4,
+      62
+     ],
+     "même les lignes où la place ne change pas": [
+      1.2,
+      [
+       -1.6,
+       3.3
+      ],
+      313.9,
+      65
+     ],
+     "sous le texte, queues seules": [
+      -1.3,
+      [
+       -4.0,
+       3.2
+      ],
+      724.0,
+      44
+     ],
+     "sous le texte, queues d'à côté": [
+      -1.5,
+      [
+       -7.2,
+       2.0
+      ],
+      756.5,
+      55
+     ],
+     "même sans texte au-dessus": [
+      1.5,
+      [
+       -3.2,
+       4.7
+      ],
+      298.8,
+      63
+     ],
+     "sans les lignes écrites plus bas": [
+      -0.4,
+      [
+       -3.4,
+       2.4
+      ],
+      559.7,
+      49
+     ]
+    },
+    "p et f plus à droite que k et t": {
+     "ZL": {
+      "lignes": 66,
+      "écart": -5.7,
+      "fourchette": [
+       -12.5,
+       3.6
+      ]
+     },
+     "IT": {
+      "lignes": 67,
+      "écart": -5.3,
+      "fourchette": [
+       -12.0,
+       3.6
+      ]
+     }
+    }
+   },
+   "lignes du haut de la page": {
+    "ZL": {
+     "[p et f, grandes lettres]": [
+      101,
+      214
+     ],
+     "p et f plus à droite que k et t": {
+      "lignes": 32,
+      "écart": -1.5,
+      "fourchette": [
+       -9.7,
+       5.7
+      ]
+     }
+    },
+    "IT": {
+     "[p et f, grandes lettres]": [
+      102,
+      215
+     ],
+     "p et f plus à droite que k et t": {
+      "lignes": 32,
+      "écart": -1.7,
+      "fourchette": [
+       -10.0,
+       5.5
+      ]
+     }
+    }
+   },
+   "les mots, ce scribe seul": {
+    "les mots en k, t, p ou f devant ch ou sh": {
+     "ZL": {
+      "lignes": 61,
+      "feuilles": 12,
+      "propre": 4.9,
+      "fourchette": [
+       2.7,
+       8.9
+      ],
+      "vrai": -0.1,
+      "emprunté": -5.0,
+      "tirages aussi bons sur 1000": 37.5,
+      "sans une feuille, de": [
+       4.1,
+       5.8
+      ]
+     },
+     "IT": {
+      "lignes": 62,
+      "feuilles": 12,
+      "propre": 5.1,
+      "fourchette": [
+       2.5,
+       9.5
+      ],
+      "vrai": 0.3,
+      "emprunté": -4.8,
+      "tirages aussi bons sur 1000": 29.1,
+      "sans une feuille, de": [
+       4.4,
+       6.2
+      ]
+     }
+    },
+    "les autres mots contre ceux en kch et tch, sans les mots en p ou f": {
+     "ZL": {
+      "lignes": 32,
+      "feuilles": 11,
+      "propre": -0.7,
+      "fourchette": [
+       -9.3,
+       5.5
+      ],
+      "vrai": 7.6,
+      "emprunté": 8.3,
+      "tirages aussi bons sur 1000": 556.3,
+      "sans une feuille, de": [
+       -3.8,
+       2.1
+      ]
+     },
+     "IT": {
+      "lignes": 33,
+      "feuilles": 11,
+      "propre": -0.9,
+      "fourchette": [
+       -9.3,
+       5.3
+      ],
+      "vrai": 7.4,
+      "emprunté": 8.4,
+      "tirages aussi bons sur 1000": 575.8,
+      "sans une feuille, de": [
+       -3.6,
+       1.9
+      ]
+     }
+    }
+   },
+   "la hauteur, depuis le bas du mot": {
+    "lignes": 58,
+    "feuilles": 10,
+    "propre": 8.1,
+    "fourchette": [
+     -0.6,
+     21.3
+    ],
+    "vrai": 5.8,
+    "emprunté": -2.3,
+    "tirages aussi bons sur 1000": 25.1
+   }
+  },
+  "scribe 3": {
+   "premières lignes": {
+    "[surplus propre, fourchette, tirages sur 1000, lignes]": {
+     "devant ch": [
+      11.9,
+      [
+       7.8,
+       21.3
+      ],
+      1.8,
+      74
+     ],
+     "ailleurs": [
+      12.2,
+      [
+       4.6,
+       18.1
+      ],
+      0.5,
+      78
+     ],
+     "p seul contre k et t": [
+      16.3,
+      [
+       12.1,
+       21.4
+      ],
+      0.1,
+      161
+     ],
+     "t contre k": [
+      4.0,
+      [
+       -0.4,
+       7.9
+      ],
+      26.2,
+      193
+     ],
+     "cph et cfh contre ckh et cth": [
+      null,
+      null,
+      null,
+      3
+     ],
+     "mots situés seulement": [
+      15.5,
+      [
+       11.7,
+       20.3
+      ],
+      0.1,
+      173
+     ],
+     "sans les mots qui suivent un dessin": [
+      15.4,
+      [
+       11.9,
+       19.7
+      ],
+      0.1,
+      174
+     ],
+     "sans compter les queues": [
+      14.5,
+      [
+       11.0,
+       18.7
+      ],
+      0.1,
+      172
+     ],
+     "plafond 1,5": [
+      8.5,
+      [
+       5.9,
+       12.9
+      ],
+      0.1,
+      158
+     ],
+     "plafond 3": [
+      18.2,
+      [
+       14.9,
+       23.3
+      ],
+      0.1,
+      177
+     ],
+     "même les lignes où la place ne change pas": [
+      15.4,
+      [
+       11.7,
+       19.7
+      ],
+      0.1,
+      177
+     ],
+     "sous le texte, queues seules": [
+      5.4,
+      [
+       1.6,
+       9.4
+      ],
+      27.0,
+      37
+     ],
+     "sous le texte, queues d'à côté": [
+      1.2,
+      [
+       -2.0,
+       4.0
+      ],
+      317.7,
+      51
+     ],
+     "sous le texte seulement": [
+      5.2,
+      [
+       3.3,
+       8.3
+      ],
+      12.0,
+      64
+     ],
+     "emprunter à la même feuille": [
+      14.7,
+      [
+       11.6,
+       18.7
+      ],
+      0.1,
+      174
+     ]
+    },
+    "p et f plus à droite que k et t": {
+     "ZL": {
+      "lignes": 177,
+      "écart": 15.4,
+      "fourchette": [
+       11.4,
+       18.9
+      ]
+     },
+     "IT": {
+      "lignes": 178,
+      "écart": 15.6,
+      "fourchette": [
+       11.5,
+       19.2
+      ]
+     }
+    },
+    "selon la fin de la ligne du dessus, [p et f, grandes lettres]": {
+     "ZL": {
+      "sous le texte": [
+       112,
+       861
+      ],
+      "au-delà de la fin": [
+       257,
+       723
+      ]
+     },
+     "IT": {
+      "sous le texte": [
+       111,
+       874
+      ],
+      "au-delà de la fin": [
+       259,
+       723
+      ]
+     }
+    }
+   },
+   "lignes ordinaires": {
+    "[surplus propre, fourchette, tirages sur 1000, lignes]": {
+     "devant ch": [
+      1.8,
+      [
+       -4.5,
+       6.4
+      ],
+      423.1,
+      8
+     ],
+     "ailleurs": [
+      12.1,
+      [
+       6.1,
+       17.3
+      ],
+      0.4,
+      31
+     ],
+     "p seul contre k et t": [
+      14.0,
+      [
+       6.6,
+       22.4
+      ],
+      0.1,
+      43
+     ],
+     "t contre k": [
+      3.2,
+      [
+       1.7,
+       4.6
+      ],
+      0.1,
+      520
+     ],
+     "cph et cfh contre ckh et cth": [
+      null,
+      null,
+      null,
+      4
+     ],
+     "mots situés seulement": [
+      11.7,
+      [
+       5.9,
+       18.0
+      ],
+      0.1,
+      49
+     ],
+     "sans les mots qui suivent un dessin": [
+      10.4,
+      [
+       4.0,
+       17.3
+      ],
+      0.1,
+      55
+     ],
+     "sans compter les queues": [
+      6.8,
+      [
+       3.5,
+       11.3
+      ],
+      0.3,
+      55
+     ],
+     "plafond 1,5": [
+      10.0,
+      [
+       4.0,
+       16.2
+      ],
+      0.2,
+      56
+     ],
+     "plafond 3": [
+      10.3,
+      [
+       4.0,
+       17.0
+      ],
+      0.1,
+      56
+     ],
+     "même les lignes où la place ne change pas": [
+      10.4,
+      [
+       4.1,
+       17.2
+      ],
+      0.1,
+      56
+     ],
+     "sous le texte, queues seules": [
+      5.7,
+      [
+       -0.4,
+       10.7
+      ],
+      6.2,
+      39
+     ],
+     "sous le texte, queues d'à côté": [
+      -1.3,
+      [
+       -5.1,
+       2.9
+      ],
+      728.1,
+      49
+     ],
+     "même sans texte au-dessus": [
+      10.4,
+      [
+       3.9,
+       18.2
+      ],
+      0.4,
+      56
+     ],
+     "sans les lignes écrites plus bas": [
+      8.0,
+      [
+       3.5,
+       14.1
+      ],
+      2.1,
+      46
+     ]
+    },
+    "p et f plus à droite que k et t": {
+     "ZL": {
+      "lignes": 56,
+      "écart": 12.0,
+      "fourchette": [
+       7.7,
+       18.0
+      ]
+     },
+     "IT": {
+      "lignes": 57,
+      "écart": 10.5,
+      "fourchette": [
+       6.1,
+       16.6
+      ]
+     }
+    }
+   },
+   "lignes du haut de la page": {
+    "ZL": {
+     "[p et f, grandes lettres]": [
+      60,
+      172
+     ],
+     "p et f plus à droite que k et t": {
+      "lignes": 26,
+      "écart": -14.5,
+      "fourchette": [
+       -22.3,
+       -6.4
+      ]
+     }
+    },
+    "IT": {
+     "[p et f, grandes lettres]": [
+      64,
+      178
+     ],
+     "p et f plus à droite que k et t": {
+      "lignes": 26,
+      "écart": -15.7,
+      "fourchette": [
+       -23.0,
+       -7.8
+      ]
+     }
+    }
+   },
+   "les mots, ce scribe seul": {
+    "les mots en k, t, p ou f devant ch ou sh": {
+     "ZL": {
+      "lignes": 190,
+      "feuilles": 8,
+      "propre": 9.3,
+      "fourchette": [
+       4.3,
+       15.5
+      ],
+      "vrai": 12.1,
+      "emprunté": 2.8,
+      "tirages aussi bons sur 1000": 0.1,
+      "sans une feuille, de": [
+       7.6,
+       11.8
+      ]
+     },
+     "IT": {
+      "lignes": 191,
+      "feuilles": 8,
+      "propre": 10.0,
+      "fourchette": [
+       5.3,
+       17.3
+      ],
+      "vrai": 12.0,
+      "emprunté": 2.0,
+      "tirages aussi bons sur 1000": 0.1,
+      "sans une feuille, de": [
+       7.7,
+       12.1
+      ]
+     }
+    },
+    "les autres mots contre ceux en kch et tch, sans les mots en p ou f": {
+     "ZL": {
+      "lignes": 124,
+      "feuilles": 7,
+      "propre": -5.2,
+      "fourchette": [
+       -12.6,
+       -0.1
+      ],
+      "vrai": -1.8,
+      "emprunté": 3.4,
+      "tirages aussi bons sur 1000": 982.0,
+      "sans une feuille, de": [
+       -8.2,
+       -3.9
+      ]
+     },
+     "IT": {
+      "lignes": 124,
+      "feuilles": 7,
+      "propre": -5.9,
+      "fourchette": [
+       -13.3,
+       -1.3
+      ],
+      "vrai": -0.5,
+      "emprunté": 5.4,
+      "tirages aussi bons sur 1000": 991.2,
+      "sans une feuille, de": [
+       -8.1,
+       -4.2
+      ]
+     }
+    }
+   },
+   "la hauteur, depuis le bas du mot": {
+    "lignes": 250,
+    "feuilles": 8,
+    "propre": 8.6,
+    "fourchette": [
+     7.1,
+     10.6
+    ],
+    "vrai": 12.9,
+    "emprunté": 4.4,
+    "tirages aussi bons sur 1000": 0.1
+   },
+   "la hauteur, toutes ses premières lignes": {
+    "lignes": 250,
+    "feuilles": 8,
+    "propre": 11.0,
+    "fourchette": [
+     9.7,
+     12.7
+    ],
+    "vrai": 18.6,
+    "emprunté": 7.6,
+    "tirages aussi bons sur 1000": 0.1
+   },
+   "premières lignes, toutes": {
+    "ZL": {
+     "lignes": 174,
+     "feuilles": 8,
+     "propre": 15.4,
+     "fourchette": [
+      11.9,
+      19.6
+     ],
+     "vrai": 30.7,
+     "emprunté": 15.3,
+     "tirages aussi bons sur 1000": 0.1,
+     "sans une feuille, de": [
+      13.9,
+      16.7
+     ]
+    },
+    "IT": {
+     "lignes": 175,
+     "feuilles": 8,
+     "propre": 15.6,
+     "fourchette": [
+      12.1,
+      20.1
+     ],
+     "vrai": 31.0,
+     "emprunté": 15.4,
+     "tirages aussi bons sur 1000": 0.1,
+     "sans une feuille, de": [
+      14.1,
+      17.0
+     ]
+    }
+   }
+  }
+ }
+}

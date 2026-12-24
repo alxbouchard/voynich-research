@@ -2,6 +2,19 @@
 
 [Proposer un test avec des critères de décision](../.github/ISSUE_TEMPLATE/discriminating-test.md) · [Aider à retrouver une source](../sources/README.md) · [Consignes de contribution](../CONTRIBUTING.md)
 
+## 24 décembre 2026 · Décision après l’étude 166
+
+L’épreuve de [la place au-dessus](../research/2026-12-24-place-au-dessus/RAPPORT.md) est faite, avec un protocole publié avant le calcul. Dans la première ligne des paragraphes, `p` et `f` ont plus de place au-dessus d’eux que `k` et `t`, chez les scribes 1 et 2 comme chez le 3. La règle 8 garde trois preuves sur quatre.
+
+On arrête de mesurer la place au-dessus avec la carte de Ryan Allen. Toutes les premières lignes des scribes 1, 2 et 3 qui pouvaient répondre ont servi. Les limites fixées d’avance ne bougeront pas, même là où la réponse est *indécise*.
+
+Deux questions restent ouvertes, et demandent des photos :
+
+- **Est-ce la place, ou le fait de n’avoir rien d’écrit au-dessus ?** Il faut des endroits où un dessin prend la place, sans texte. La carte ne montre pas les dessins.
+- **La place suffit-elle ?** Chez le scribe 3, peut-être. Chez les 1 et 2, cette mesure ne peut pas répondre : dans leurs autres lignes, les endroits larges sont rares et mal mesurés. Sept ont été regardés sur des photos, aucun n’avait la place annoncée. Il faut mesurer sur les photos.
+
+Une piste est née après coup : `t` semble éviter les queues de la ligne du dessus. Pour la juger, il faut un protocole publié d’avance et des pages jamais regardées pour cela. Il reste celles des scribes 4 et 5, 98 lignes sur quatre feuilles pliées : peut-être trop peu pour trancher. On n’y a compté que les lignes et les grandes lettres. Il faut d’abord calculer si elles peuvent suffire.
+
 ## 23 décembre 2026 · Décision après l’étude 165
 
 L’épreuve de [la place à droite](../research/2026-12-23-place-a-droite/RAPPORT.md) est faite, avec un protocole publié avant le calcul. Elle ne tranche pas : la faute de place explique peut-être une partie des fins en `m` et `g`. Elle n’explique pas tout, car ces signes ferment aussi des paragraphes qui s’arrêtent très loin du bord. La règle 5 ne change pas.

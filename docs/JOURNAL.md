@@ -2,6 +2,32 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 24 décembre 2026 UTC · Étude 166, « `p` et `f` vont-ils là où il y a de la place au-dessus ? »
+
+Troisième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md) : `p` et `f` se pressent dans la première ligne des paragraphes. Est-ce parce qu’il y reste de la place au-dessus ?
+
+- **Avant le calcul.** Le [protocole](../research/2026-12-24-place-au-dessus/PROTOCOLE.md), l’étalonnage et deux programmes ont été publiés sur une branche au commit `4c1f828e`. D’autres instances de Claude les avaient critiqués, sur des copies aux mots mélangés. Les pages étaient connues. La réponse l’était pour les premières lignes du scribe 3, qui servent de contrôle. Le protocole raconte deux fuites : l’une a dévoilé en partie la question 5, l’autre laissait deviner un petit surplus chez le scribe 1.
+- **Résultat.** Oui dans la première ligne, chez les scribes 1 et 2 : `p` et `f` y ont plus de place au-dessus d’eux que `k` et `t` de la même ligne. Habitude de position retirée, il reste 18,4 centièmes d’interligne [5,6 à 32,1] chez le 1 et 8,9 [2,8 à 18,7] chez le 2 dans ZL, 18,3 et 9,2 dans IT. Sous du texte seulement, l’épreuve reste indécise chez le 2 : c’est la place, ou le fait de n’avoir rien au-dessus, on ne sait pas lequel. Chez le scribe 3, la place au-dessus de la lettre pourrait suffire à expliquer que `p` et `f` soient si rares dans ses autres lignes. Un second programme donne les mêmes comptes et les mêmes réponses. La règle 8 garde trois preuves sur quatre.
+- **Dix réponses.** Quatre *oui*, une *la place de la lettre pourrait suffire*, cinq *indécis*. Trois attentes étaient fausses : *sans doute indécis* pour le scribe 1, *non* à la question 4 (b), *oui* à la question 5.
+- **Un résultat fragile.** Chez le scribe 1, le *oui* repose sur quinze lignes, dont cinq vont dans l’autre sens. Il suffit de retirer la f20r.5 ou la f23r.4 pour que la réponse devienne *indécise*. Chez le scribe 2, il suffit de retirer la page f82v et ses trois lignes.
+- **Un *oui* qui ne suffit pas.** Dans les autres lignes du scribe 3, la réponse est *oui* aussi. Mais un témoin ajouté après coup, la place au-dessous de la ligne, y trouve à peu près autant de surplus, alors que la place n’y sert à rien. Dans les premières lignes, ce témoin reste près de zéro chez les trois scribes.
+- **Ajouté après coup**, dans `apres_coup.py` : l’effet d’une ligne, d’une page ou d’une feuille retirée, la place au-dessous, les grandes lettres selon la distance du texte au-dessus, la hauteur des mots selon leur grande lettre, d’autres façons de compter aux questions 2, 3 et 4, les endroits larges des autres lignes, l’arrêt de `p` et `f` au bout de la première ligne, et les queues qui tombent sur les `k` et les `t`.
+- **Ce que ces essais montrent.** Sous un texte proche, `p` et `f` sont presque absents de la première ligne : 2 grandes lettres sur 88 chez les scribes 1 et 2. Ils reviennent quand ce texte s’éloigne ou s’arrête. Et ils s’arrêtent net au bout de la ligne, là où la marge la coupe : celui qui les a choisis savait sur quelle ligne ils tombaient.
+- **Une piste.** Une queue venue du dessus tombe presque deux fois moins souvent sur la boucle gauche d’un `t` que sur les autres lettres. Les `k` écrits là seraient-ils des `t` mal lus ? Huit `k` du scribe 1 que le calcul place sous une queue ont été regardés sur des photos du dépôt, sans le faire à l’aveugle : tous ont une jambe gauche simple.
+- **Des endroits larges qui ne le sont pas.** Dans les autres lignes des scribes 1 et 2, la carte voit plus d’un interligne et demi de place au-dessus de 81 grandes lettres. Sept se voient sur des photos du dépôt. Aucune n’a cette place : elle est prise par une feuille ou une racine peinte, un texte plus proche ou des mots absents de la carte. Les 74 autres n’ont pas été regardées.
+- **Gardé pour plus tard.** Chez les scribes 4 et 5, on n’a compté que les lignes et les grandes lettres, sans regarder les queues : ces pages attendent une épreuve.
+
+**Relecture.** Huit autres instances de Claude ont cherché des erreurs dans le résultat et dans les textes avant leur publication : cinq d’abord, puis trois sur les textes corrigés. Le calcul prévu n’a pas changé. Ce qui a été corrigé :
+
+- Un brouillon disait que la place ne suffit « sans doute pas » chez les scribes 1 et 2. Le protocole s’interdisait cette réponse, et un scribe simulé qui ne suit que la place donnerait presque les mêmes comptes. La phrase est retirée.
+- Le témoin de la place au-dessous n’était pas mesuré comme la place au-dessus. Il est refait, et c’est lui qui affaiblit le *oui* du scribe 3 dans les autres lignes. Un brouillon en concluait que ce *oui* « ne prouve rien » : c’était trop dire. Et un argument tiré de la corrélation des deux places était faux.
+- Les hauteurs selon la lettre étaient un peu gonflées par la façon de faire la moyenne. Elles sont refaites.
+- Une phrase du rapport était fausse. Une première ligne serrée a bien des `p` et des `f`, mais presque aucun sous le texte proche.
+
+Aucun lecteur humain indépendant n’a relu ce travail.
+
+La page des règles reçoit ce résultat à la règle 8, dans la liste des épreuves et dans les observations. `docs/PISTES.md` reçoit une décision datée. Les guides comptent maintenant 166 études.
+
 ## 23 décembre 2026 UTC · Étude 165, « `m` et `g` viennent-ils faute de place ? »
 
 Deuxième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md) : `m` et `g` ferment-ils les lignes parce que le mot ne tenait plus ?
