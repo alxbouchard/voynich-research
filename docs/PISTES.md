@@ -2,6 +2,20 @@
 
 [Proposer un test avec des critères de décision](../.github/ISSUE_TEMPLATE/discriminating-test.md) · [Aider à retrouver une source](../sources/README.md) · [Consignes de contribution](../CONTRIBUTING.md)
 
+## 24 décembre 2026 · Décision après l’étude 168
+
+L’épreuve du [dernier mot de la ligne](../research/2026-12-24-dernier-mot/RAPPORT.md) est faite, avec un protocole publié avant le calcul. Pour les trois scribes réunis, le mot en `m` ou `g` est *à sa place* : son premier signe dépend encore du mot d’avant et de la page, presque autant qu’à l’intérieur des lignes. Un mot tout prêt, pris sans regarder, n’explique donc pas la plupart de ces fins. La règle 5 garde trois preuves sur quatre.
+
+On arrête cette épreuve : toutes les lignes que le protocole retenait, chez les scribes 1, 2 et 3, ont servi. Il laissait de côté la première et la dernière ligne de chaque paragraphe. Les limites fixées d’avance ne bougeront pas, même là où la réponse est *indécise*. L’épreuve ne remplit qu’à moitié ce que demandait la décision du 23 décembre, après l’étude 165. Sur des copies où la réponse est connue, elle distingue une fin changée d’un mot tout prêt pris sans regarder, mais pas d’un mot tout prêt bien choisi.
+
+Trois questions restent ouvertes. Chacune demande un protocole publié d’avance :
+
+- **Fin changée, ou mot choisi ?** Le meilleur témoin serait un même passage écrit deux fois : une fois avec un mot en `m` ou `g` au bout de la ligne, une fois avec un autre mot, ailleurs dans la ligne. Les paragraphes n’en ont pas d’assez long : 18 passages de quatre mots dans ZL, 16 dans IT, aucun de cinq. Il faut une autre sorte de preuve.
+- **Des petits mots collés ?** Au bout des lignes du scribe 3, `am`, `ar` ou `al` semble souvent collé au mot d’avant, comme dans `alam` ou `aral` (vu après coup). Les photos pourraient dire s’il manque un blanc. Cette étude ne les a pas regardées, et il ne faut pas le faire avant le protocole.
+- **Pourquoi tous les derniers mots commencent-ils autrement ?** Qu’ils finissent ou non par `m` ou `g`, ils commencent deux fois moins souvent que prévu par `q`, `ch` ou `sh`, et deux fois plus par `a`, `d`, `l` ou `r` (vu après coup).
+
+Les scribes 4 et 5 n’offrent pas de pages neuves pour cette règle : leurs fins de ligne en `m` ou `g` ont [déjà été comptées](https://github.com/alxbouchard/voynich-research/issues/21#issuecomment-7868358367).
+
 ## 24 décembre 2026 · Décision après l’étude 167
 
 L’épreuve du [signe en tête de ligne](../research/2026-12-24-signe-ajoute/RAPPORT.md) est faite, avec un protocole publié avant le calcul. Elle lit un signe ajouté devant un mot ordinaire, le plus souvent `y` ou `d` : *surtout* chez le scribe 1, *oui* chez le 2, de justesse. Chez le 3, elle n’a pas tranché. Un premier signe changé explique moins d’un tiers des lignes en trop chez les trois. Ces réponses gardent un doute, car d’autres gestes peuvent donner le même mot. La règle 4 garde trois preuves sur quatre.

@@ -1,6 +1,12 @@
 # `m` or `g` at the end of the line: did the place change the ending, or the word?
 
-**Fixed before computing, 24 December 2026 UTC.** [Protocol, in French](PROTOCOLE.md) · [Program](fin.py) · [Second program](recompte.py) · [Calibration](ETALONNAGE.json) · [Rules of the scribes, in French](../../docs/REGLES_DES_SCRIBES.md)
+**Fixed before computing, 24 December 2026 UTC.** [Report, in French](RAPPORT.md) · [Protocol, in French](PROTOCOLE.md) · [Program](fin.py) · [Second program](recompte.py) · [Calibration](ETALONNAGE.json) · [Results](RESULTAT.json) · [Added afterwards](APRES_COUP.json) · [Rules of the scribes, in French](../../docs/REGLES_DES_SCRIBES.md)
+
+**Result.** *Mot à sa place*, "a word in its place", for the three hands together. Their last words in `m` or `g` keep 94 % [80, 108] of the link with the word before in ZL and 89 % [76, 102] in IT, then 96 % [77, 116] and 94 % [76, 113] of the link with the page. So most of these words were not ready-made ones, taken without regard to their place. Hands 1 and 2 alone give the same answer, but one sheet can undo it: it becomes *undecided* if any one of 11 sheets (of 27) is left out in hand 1, or any one of 6 sheets (of 12) in hand 2. Hand 3 is *in its place* with the word before, and *undecided* with the page. Before `am`, *r, l ou n* gets *surtout* in hands 1 and 2 and is *undecided* in hand 3, while *y* and *mot entier* get *non* in the three hands. The *non* for *y* is weak (checked afterwards): at the end of the line, this test recognises only four words in `y` out of ten.
+
+This answer is narrow (checked afterwards). A simulated scribe who only compares, at each place, two real last words in `m` or `g`, and keeps the one that suits best the word before and the page, gets it 42 times in 100. With three words, it is 97 times. These words also begin otherwise than those inside the lines, as the other last words do. So nothing here tells a changed ending from a word in `m` or `g` that suited the place. Rule 5 keeps three proofs out of four, the third one still to be confirmed.
+
+This note was first published in commit `f56b29cf`, before the computation. The result above, the sections *Results* and *Added after the result*, the links to later files and the last command were added afterwards. The running times cover the new command, and the credits now name the authors of the transliterations and the source of the Latin poem. Nothing else changed. Five sentences that need a correction are listed under *Corrections to the text above*.
 
 ## Question
 
@@ -288,6 +294,357 @@ No page is untouched. Only the count of question 1 is new. ZL and IT transcribe 
 
 Rule 5 keeps three proofs out of four whatever the answer. The third one remains to be confirmed.
 
+## Results
+
+The protocol was committed as [`f56b29cf`](https://github.com/alxbouchard/voynich-research/commit/f56b29cf849a0fd0e7ab589568b64e7a76edf018) at 21:05:42 UTC on 24 December 2026, pushed, and compared with the online files. The first computation started at 21:05:58 UTC. The two programs agree on the 925 values, and on every answer. Python 3.9 and 3.13 write the same file.
+
+**Question 1.** Part of the link, in %, value [margin]. 100 means "tied to its place like the inner words". An answer needs ZL and IT together.
+
+| | Text | Word before: `m` or `g` | the others | Page: `m` or `g` | the others |
+|---|---|---|---|---|---|
+| **three hands** | ZL | 94.3 [80.5, 108.2] | 98.0 [88.6, 107.4] | 96.4 [77.2, 115.7] | 84.8 [73.7, 95.8] |
+|  | IT | 89.3 [76.3, 102.3] | 97.9 [87.7, 108.2] | 94.1 [75.5, 112.7] | 84.8 [71.5, 98.1] |
+|  | ZL, sure spaces | 91.0 [74.9, 107.2] | 96.3 [83.7, 108.9] | 97.3 [75.1, 119.6] | 86.1 [76.3, 95.8] |
+| | *answer* | *à sa place* | | *à sa place* | together: *mot à sa place* |
+| hand 1 | ZL | 84.8 [53.1, 116.5] | 91.0 [71.5, 110.4] | 112.8 [77.9, 147.8] | 78.4 [61.2, 95.7] |
+|  | IT | 96.5 [60.5, 132.5] | 92.6 [73.6, 111.6] | 102.2 [52.0, 152.4] | 79.3 [59.5, 99.0] |
+|  | ZL, sure spaces | 80.6 [45.1, 116.1] | 82.4 [58.1, 106.7] | 103.7 [50.3, 157.1] | 72.9 [57.6, 88.1] |
+| | *answer* | *à sa place* | | *à sa place* | together: *mot à sa place* |
+| hand 2 | ZL | 93.5 [56.8, 130.1] | 108.1 [94.5, 121.7] | 97.6 [58.5, 136.8] | 91.8 [67.2, 116.4] |
+|  | IT | 81.7 [54.5, 108.9] | 105.2 [89.0, 121.4] | 98.8 [67.3, 130.3] | 89.9 [57.6, 122.2] |
+|  | ZL, sure spaces | 86.1 [45.1, 127.2] | 109.8 [91.6, 128.0] | 105.5 [72.1, 138.9] | 98.0 [66.6, 129.4] |
+| | *answer* | *à sa place* | | *à sa place* | together: *mot à sa place* |
+| hand 3 | ZL | 99.0 [76.4, 121.7] | 89.0 [63.1, 115.0] | 80.5 [25.4, 135.7] | 83.8 [46.0, 121.7] |
+|  | IT | 92.3 [67.5, 117.1] | 90.6 [60.4, 120.8] | 83.6 [48.7, 118.4] | 85.4 [55.4, 115.3] |
+|  | ZL, sure spaces | 97.7 [69.9, 125.5] | 88.1 [51.5, 124.7] | 84.6 [32.6, 136.5] | 89.3 [59.9, 118.8] |
+| | *answer* | *à sa place* | | *indécis* | together: *indécis* |
+
+No hand gets the contrary of the common answer. For hand 3, two lines of the table of the protocol remain possible: *mot à sa place*, or *mot accordé à son voisin*.
+
+**Question 2.** In % of the last words in `am`.
+
+| Before `am` | Text | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|---|
+| *r, l ou n* | ZL | 71.2 [55.4, 87.0] | 71.3 [60.8, 81.8] | 53.3 [29.0, 77.5] |
+|  | IT | 78.8 [59.9, 97.8] | 70.8 [63.7, 77.9] | 58.7 [34.6, 82.8] |
+|  | ZL, sure spaces | 68.3 [51.9, 84.7] | 67.4 [53.9, 80.9] | 52.2 [26.8, 77.5] |
+| | *answer* | *surtout* | *surtout* | *indécis* |
+| *y* | ZL | 9.4 [−5.8, 24.5] | 5.9 [−3.1, 14.9] | 13.8 [4.3, 23.2] |
+|  | IT | 9.3 [−1.2, 19.8] | 3.9 [−5.1, 13.0] | 12.5 [4.7, 20.3] |
+|  | ZL, sure spaces | 9.6 [−6.7, 25.8] | 6.3 [−3.3, 16.0] | 15.3 [4.8, 25.8] |
+| | *answer* | *non* | *non* | *non* |
+| *mot entier* | ZL | 7.0 [−2.2, 16.3] | 10.7 [3.3, 18.1] | 17.1 [6.8, 27.4] |
+|  | IT | 2.8 [−2.2, 7.8] | 10.0 [0.7, 19.3] | 11.9 [3.3, 20.5] |
+|  | ZL, sure spaces | 7.7 [−1.8, 17.3] | 10.6 [3.1, 18.2] | 16.3 [6.4, 26.1] |
+| | *answer* | *non* | *non* | *non* |
+| *autre* | ZL | 12.4 [−5.7, 30.5] | 12.1 [1.8, 22.5] | 15.9 [−0.8, 32.6] |
+|  | IT | 9.1 [−6.0, 24.2] | 15.3 [2.5, 28.2] | 16.9 [−3.3, 37.2] |
+|  | ZL, sure spaces | 14.4 [−4.3, 33.0] | 15.6 [3.2, 28.1] | 16.2 [−2.3, 34.8] |
+| | *answer* | *non* | *non* | *indécis* |
+
+**What was announced.** *Mot à sa place* for the three hands together: found. For each hand, *oui* or *surtout* for *r, l ou n*: found in hands 1 and 2, undecided in hand 3, which proves us neither right nor wrong.
+
+**One sheet less.** The sheets that change an answer when they are taken out altogether:
+
+- three hands, word before: none.
+- hand 1, word before: C1 (*indécis*), C2 (*indécis*), D3 (*indécis*), F2 (*indécis*), S1 (*indécis*).
+- hand 2, word before: G2 (*indécis*), M1 (*indécis*), M3 (*indécis*), M5 (*indécis*), N1 (*indécis*).
+- hand 3, word before: none.
+- three hands, page: none.
+- hand 1, page: A1 (*indécis*), C1 (*indécis*), C2 (*indécis*), D1 (*indécis*), D3 (*indécis*), G3 (*indécis*), O1 (*indécis*), O2 (*indécis*), Q1 (*indécis*).
+- hand 2, page: F3 (*indécis*), M1 (*indécis*), M3 (*indécis*), N1 (*indécis*).
+- hand 3, page: none.
+- hand 1, before `am`: O1 (*autre: indécis*), S2 (*autre: indécis*).
+- hand 2, before `am`: M2 (*autre: indécis*), M4 (*autre: indécis*).
+- hand 3, before `am`: T2 (*autre: non*).
+
+So the answer *mot à sa place* of hand 1 alone does not survive the loss of any one of 11 sheets out of 27, nor that of hand 2 the loss of any one of 6 sheets out of 12. It then becomes *undecided*, never the contrary.
+
+**How many words.** The lines followed, their sheets, and the inner words are in [RESULTAT.json](RESULTAT.json).
+
+| | Text | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---:|---:|---:|
+| Last words: all, those in `m` or `g`, those in `am` | ZL | 846, 122, 65 | 761, 122, 96 | 585, 190, 157 |
+| Last words: all, those in `m` or `g`, those in `am` | IT | 845, 119, 64 | 769, 127, 102 | 592, 191, 156 |
+
+### Figures without an answer
+
+**By kind of word**, rounded to whole numbers. Here and below, whole numbers come from the one-decimal values of the output files, so a few are off by one.
+
+| Last words, three hands | Words (ZL; IT) | Word before (ZL; IT) | Page (ZL; IT) |
+|---|---|---|---|
+| in `am` | 318; 322 | 91 [76, 106]; 89 [75, 102] | 83 [58, 108]; 89 [67, 110] |
+| other words in `m` | 67; 87 | 133 [89, 177]; 103 [55, 150] | 151 [93, 209]; 117 [67, 167] |
+| in `g` | 49; 28 | 96 [39, 152]; 100 [46, 153] | 140 [87, 192]; 123 [60, 186] |
+
+**First signs in `q`.** Words that begin with `q` / all words.
+
+| Begin with `q` | Text | Hand 1: after `y`; after another ending | Hand 2 | Hand 3 |
+|---|---|---|---|---|
+| inner words | ZL | 269/1558 (17 %); 281/3502 (8 %) | 1156/3102 (37 %); 245/3298 (7 %) | 884/2718 (33 %); 354/4045 (9 %) |
+|  | IT | 271/1547 (18 %); 275/3445 (8 %) | 1155/3111 (37 %); 244/3285 (7 %) | 884/2726 (32 %); 353/4022 (9 %) |
+| other last words | ZL | 22/221 (10 %); 21/503 (4 %) | 82/336 (24 %); 6/303 (2 %) | 42/167 (25 %); 8/228 (4 %) |
+|  | IT | 20/215 (9 %); 23/511 (5 %) | 81/336 (24 %); 8/306 (3 %) | 41/160 (26 %); 8/241 (3 %) |
+| last words in `m` or `g` | ZL | 4/30 (13 %); 6/92 (7 %) | 6/54 (11 %); 3/68 (4 %) | 14/56 (25 %); 2/134 (1 %) |
+|  | IT | 4/27 (15 %); 6/92 (7 %) | 7/56 (12 %); 3/71 (4 %) | 14/57 (25 %); 2/134 (1 %) |
+
+**Rare first signs.** Share of the words with a rare first sign, in %. In brackets, the number of words with an almost absent one. ZL, then IT.
+
+| First sign rare, in % (almost absent, words) | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|
+| inner words | 14 (25); 14 (22) | 20 (20); 20 (27) | 13 (17); 13 (19) |
+| last words in `m` or `g` | 25 (0); 25 (0) | 36 (0); 37 (0) | 19 (2); 20 (3) |
+| other last words | 21 (6); 21 (4) | 33 (1); 33 (1) | 21 (1); 21 (2) |
+
+All the last words have more rare first signs than the inner words, and very few almost absent ones.
+
+**Endings by place.** In %, inside the line · second to last · last of a line that is followed · last of a paragraph.
+
+| Ending | Text | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|---|
+| *words* | ZL | 4,408 · 974 · 846 · 169 | 5,620 · 899 · 761 · 130 | 5,908 · 870 · 585 · 288 |
+|  | IT | 4,337 · 994 · 845 · 184 | 5,585 · 925 · 769 · 141 | 5,877 · 886 · 592 · 297 |
+| `ain`, `an` | ZL | 13.1 · 17.7 · 21.9 · 25.4 | 14.7 · 18.8 · 11.7 · 10.0 | 20.4 · 24.4 · 8.9 · 23.3 |
+|  | IT | 13.1 · 18.2 · 21.4 · 25.5 | 14.7 · 19.1 · 11.4 · 10.6 | 20.6 · 25.6 · 9.5 · 23.2 |
+| `ar` | ZL | 4.6 · 5.9 · 5.6 · 1.8 | 8.8 · 10.3 · 4.2 · 3.8 | 10.9 · 13.2 · 4.8 · 4.2 |
+|  | IT | 4.3 · 6.2 · 5.6 · 2.7 | 8.5 · 10.3 · 4.4 · 5.0 | 10.5 · 12.8 · 4.9 · 3.7 |
+| `al` | ZL | 2.6 · 4.1 · 6.5 · 1.8 | 6.2 · 5.9 · 5.7 · 3.8 | 7.7 · 8.0 · 9.1 · 4.5 |
+|  | IT | 2.7 · 3.7 · 6.4 · 2.2 | 6.2 · 6.1 · 5.5 · 5.0 | 7.6 · 8.4 · 8.8 · 4.7 |
+| `or`, `ol`, `on` | ZL | 31.8 · 26.5 · 8.0 · 10.7 | 14.3 · 10.3 · 10.9 · 13.8 | 10.5 · 7.2 · 4.6 · 8.0 |
+|  | IT | 32.4 · 27.8 · 8.2 · 10.3 | 14.9 · 10.6 · 10.7 · 12.8 | 10.9 · 7.6 · 4.7 · 7.4 |
+| `y` | ZL | 34.1 · 32.1 · 32.0 · 39.6 | 50.4 · 50.1 · 43.9 · 59.2 | 41.8 · 38.5 · 30.8 · 46.2 |
+|  | IT | 34.4 · 31.0 · 32.7 · 37.5 | 50.4 · 49.4 · 43.7 · 56.7 | 42.0 · 37.7 · 30.7 · 45.5 |
+| `am` | ZL | 1.0 · 1.5 · 7.7 · 6.5 | 0.4 · 1.2 · 12.6 · 5.4 | 0.6 · 2.1 · 26.8 · 7.6 |
+|  | IT | 1.0 · 1.8 · 7.6 · 6.5 | 0.5 · 1.2 · 13.3 · 5.0 | 0.7 · 2.1 · 26.4 · 8.8 |
+| other `m`, `g` | ZL | 0.7 · 1.4 · 6.7 · 7.1 | 0.1 · 0.0 · 3.4 · 1.5 | 0.2 · 0.1 · 5.6 · 0.3 |
+|  | IT | 0.8 · 1.3 · 6.5 · 7.1 | 0.0 · 0.0 · 3.3 · 1.4 | 0.2 · 0.1 · 5.9 · 0.7 |
+| others | ZL | 12.0 · 10.8 · 11.6 · 7.1 | 5.1 · 3.3 · 7.6 · 2.3 | 7.9 · 6.4 · 9.4 · 5.9 |
+|  | IT | 11.3 · 10.0 · 11.7 · 8.2 | 4.9 · 3.4 · 7.8 · 3.5 | 7.6 · 5.8 · 9.1 · 6.1 |
+
+**The most frequent last words** in `m` or `g`, in ZL: at the end / inside. For those in `am` or `om`, three more counts of inner words: the same beginning and vowel, then `r`, `l` or `n` / the same beginning, then `y` / the same beginning alone.
+
+- Hand 1: `dam` 16/11/380/31/0; `am` 7/1/84/0/0; `dom` 4/0/74/31/0; `om` 4/3/146/0/0; `otam` 3/3/26/12/1; `cheom` 2/3/91/69/0; `chom` 2/6/352/78/0; `cthom` 2/3/66/58/0; `kam` 2/0/23/13/0; `qokam` 2/1/21/16/3; `ram` 2/0/3/1/0; `sam` 2/0/26/1/0.
+- Hand 2: `okam` 9/3/174/20/1; `dam` 8/4/254/42/0; `am` 7/2/263/0/0; `otam` 7/7/122/20/2; `qokam` 7/2/374/40/1; `olkam` 4/0/49/10/0; `cham` 3/1/13/13/0; `lom` 3/0/14/0/0; `ram` 3/0/19/0/0; `tam` 3/0/30/5/0; `aim` 2/0/263/0/0; `dag` 2/1.
+- Hand 3: `am` 18/6/507/0/0; `alam` 8/1/8/2/102; `otam` 8/4/229/17/5; `qokam` 8/1/264/24/3; `okam` 7/3/244/8/0; `dam` 6/0/144/9/0; `om` 5/1/173/0/0; `oram` 4/0/10/0/67; `qotam` 4/2/76/8/1; `aram` 3/1/8/1/132; `dalam` 3/0/3/4/22; `lkam` 3/0/72/2/0.
+
+## Added after the result
+
+These counts are exploratory. They change no answer. Two values in a cell are ZL, then IT. Margins come from leaving out one folded sheet at a time, as in the protocol. Under *Compared with the closest words only* and in the second table of *First signs*, the sheets of the three hands make a single series, so the margins are slightly wider. [Program](apres_coup.py) · [Output](APRES_COUP.json)
+
+Four other instances of the same assistant tried to break the result, each on its own: on the measure, on other gestures that could give the same answer, on the examples, and on what this project already knew. A fifth one then wrote its own program from this note alone, found the values of question 1 again, and checked their serious findings. No answer turned out wrong. Their work led to most of the counts below, and to the corrections that follow.
+
+Five more read the texts. One of them computed the counts that this section held at that time again, from the note alone: the 1,135 values that did not come from random draws were all found again, and its own draws led to the same conclusions. The others found sentences that were false or said too much, a slip in this program (one value of the Latin poem moved by 0.1 point), and the weakness of the *non* for *y*. All this is corrected here. The counts that came from these readings (*Question 2, tried on other last words*, the second table of *First signs*, the draws that only look at the word before, the page in *Real verse*, and the passages with one word left free) were first made with the readers' own programs, then again with `apres_coup.py`. Both agree, up to chance for the random draws. Two more then read the corrected texts, before publication. No independent human has reviewed this work.
+
+### Corrections to the text above
+
+It was fixed before computing, and is kept as it was. Five sentences now need a correction.
+
+- *Mot à sa place* was explained by "the beginning is the one expected here". This is too strong. The beginnings are tied to their place almost as much as those of the inner words, but they are not the same beginnings (see *First signs*).
+- "If its beginning changed, it reads *not in its place*": only if it changed in most words. When it changes in about a quarter of them, the answer is mostly *undecided* (see *More simulated scribes*).
+- "A quarter of these words, perhaps a third, may have been taken to finish the line." With the margins found, about a quarter, if the others are tied to their place like the inner words. It can be a little more if the others were chosen with care: with a third of the words taken at random, and the best placed of three elsewhere, the answer is still *mot à sa place* about 20 times in 100, against about 70 with a quarter (a reviewer's test, done again with another program).
+- "They could also be all the words of one hand." With the word before as the clue, the last words are *in their place* in each hand taken alone. So this is not the case here.
+- "A single gesture that touches the ending is recognised" (question 2). This was tried with inner words only. At the end of the line, most of the words in `y` are missed (see *Question 2, tried on other last words*). So the *non* for *y* does not show that they give less than a third of the words in `am`.
+
+### A simple count
+
+The same clues, without the model of the notes. A first sign is *favoured* at a place if its ratio `a` is above 1 there. Below: out of 100 words, those whose first sign is favoured by their place. In brackets, the mean of the same count if the first signs of the group were dealt at random among its places, hand by hand.
+
+| | Clue | Three hands | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|---|---|
+| inner words | word before | 65 (44); 65 (45) | 65 (51); 64 (51) | 68 (43); 68 (44) | 62 (41); 63 (42) |
+|  | page | 62 (48); 61 (47) | 61 (45); 60 (45) | 65 (49); 64 (49) | 60 (48); 59 (46) |
+| last words in `m` or `g` | word before | 64 (44); 64 (44) | 62 (47); 62 (48) | 67 (45); 65 (45) | 63 (41); 64 (41) |
+|  | page | 61 (46); 61 (46) | 64 (42); 64 (44) | 70 (52); 69 (51) | 54 (45); 53 (43) |
+| other last words | word before | 67 (46); 67 (46) | 64 (49); 64 (49) | 72 (44); 72 (45) | 64 (41); 65 (42) |
+|  | page | 59 (45); 58 (45) | 53 (40); 54 (42) | 65 (48); 64 (48) | 60 (48); 57 (45) |
+
+**Compared with the closest words only.** Each last word in `m` or `g` is now compared with the other such words of its page (for the word before), or of its sheet (for the page): 1 if its first sign is favoured at its place, 0 if not, minus the share of these other words whose first sign is favoured there. A word alone on its page or sheet is left out. The mean, in points:
+
+- word before: 17.9 [11.5, 24.4]; 15.8 [9.4, 22.3], against 20.2 and 19.6 in the table above. The habits of the page do not explain this link;
+- page: 3.1 [−0.1, 6.3]; 4.0 [0.7, 7.4], against 14.9 and 15.0. The clue called *page* is mostly a clue of the folded sheet.
+
+For the other last words: 20.5 [17.1, 24.0]; 20.2 [16.4, 24.0] and 2.4 [0.8, 3.9]; 2.6 [0.7, 4.4].
+
+### First signs
+
+Out of 100 last words, those that begin with these signs. In brackets, those that would be expected from the word before: for each last word, the share of these signs among the inner words of the hand's other sheets that follow the same last sign.
+
+| Begin with | | Three hands | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|---|---|
+| `q`, `ch` or `sh` | in `m` or `g` | 21 (48); 20 (48) | 25 (48); 23 (48) | 15 (50); 16 (50) | 22 (47); 21 (47) |
+|  | the others | 24 (49); 24 (48) | 24 (48); 24 (47) | 24 (50); 24 (50) | 26 (48); 24 (48) |
+| `q` | in `m` or `g` | 8 (16); 8 (15) | 8 (11); 8 (11) | 7 (20); 8 (20) | 8 (16); 8 (16) |
+|  | the others | 10 (17); 10 (17) | 6 (11); 6 (11) | 14 (23); 14 (22) | 13 (19); 12 (18) |
+| `ch` or `sh` | in `m` or `g` | 12 (32); 12 (33) | 16 (37); 14 (38) | 7 (30); 8 (30) | 13 (31); 13 (31) |
+|  | the others | 14 (32); 14 (32) | 18 (36); 18 (36) | 11 (28); 10 (28) | 13 (30); 12 (30) |
+| `a`, `d`, `l` or `r` | in `m` or `g` | 41 (17); 42 (17) | 37 (15); 39 (15) | 40 (15); 43 (15) | 44 (19); 43 (19) |
+|  | the others | 38 (16); 38 (16) | 36 (15); 36 (15) | 38 (16); 38 (15) | 42 (19); 44 (19) |
+
+So the last words are not simply the words expected there with another ending: about 27 in 100 of those in `m` or `g`, and 24 in 100 of the others, begin otherwise (at least 23 and 21 with the margins, a reviewer's count done again). For the rest, this count cannot tell. Fewer than expected begin with `q`, `ch` or `sh`, and more with `a`, `d`, `l` or `r`. The last words in `m` or `g` share this with the other last words.
+
+Part of the gap comes from the reference, which is all the inner words. Take only the last words in `am` or `om`, and compare them with the only inner words whose ending could have become `am` or `om`: those in the same vowel, then `r`, `l` or `n`. The gap is half as wide, and it stays (about 14 in 100 begin otherwise, at least 10 with the margin):
+
+| Out of 100 last words in `am` or `om`, begin with | Seen | Expected, all the inner words | Expected, those in `r`, `l` or `n` | Gap with these |
+|---|---|---|---|---|
+| `q`, `ch` or `sh` | 21; 20 | 48; 48 | 35; 35 | −14 [−18, −10]; −15 [−20, −10] |
+| `a`, `d`, `l` or `r` | 41; 42 | 17; 17 | 28; 27 | +12 [7, 18]; +15 [10, 20] |
+
+The measure of question 1 does not see it, on purpose: it takes the first signs of the group as they are.
+
+### Endings by place, with margins
+
+Differences between two places, in points. The places are those of the table *Endings by place*, and the same words are left out. *Before a drawing* is any of these words with a drawing right after it, but the last of its line; the first word of a line is never one of them. This column is given if the hand has more than 100 such words. Here too, `ain` includes `an`.
+
+| Ending | Hand | Last − second to last | Last of the paragraph − last | Before a drawing − second to last |
+|---|---|---|---|---|
+| `ain`, `ar`, `al` | 1 | 6 [0, 12]; 5 [−1, 11] | −5 [−14, 4]; −3 [−11, 5] | −2 [−7, 3]; −1 [−6, 4] |
+|  | 2 | −14 [−20, −6]; −14 [−21, −7] | −4 [−13, 5]; −1 [−10, 9] | −21 [−31, −10]; −20 [−28, −13] |
+|  | 3 | −23 [−29, −17]; −24 [−28, −19] | 9 [4, 14]; 8 [2, 15] | – |
+| `ain` | 1 | 4 [−1, 9]; 3 [−2, 8] | 4 [−4, 11]; 4 [−3, 11] | −1 [−7, 5]; 0 [−6, 6] |
+|  | 2 | −7 [−10, −4]; −8 [−11, −4] | −2 [−7, 4]; −1 [−6, 4] | −15 [−18, −12]; −14 [−17, −10] |
+|  | 3 | −16 [−20, −11]; −16 [−20, −12] | 14 [10, 19]; 14 [9, 19] | – |
+| `ar` | 1 | 0 [−2, 2]; −1 [−3, 2] | −4 [−6, −2]; −3 [−5, 0] | −2 [−5, 2]; −2 [−5, 1] |
+|  | 2 | −6 [−11, −1]; −6 [−10, −2] | 0 [−4, 3]; 0 [−4, 5] | −5 [−14, 3]; −7 [−14, 0] |
+|  | 3 | −8 [−13, −4]; −8 [−12, −4] | −1 [−4, 2]; −1 [−4, 2] | – |
+| `al` | 1 | 2 [0, 5]; 3 [0, 5] | −5 [−8, −2]; −4 [−7, −1] | 1 [−2, 3]; 1 [−1, 3] |
+|  | 2 | 0 [−2, 2]; −1 [−2, 1] | −2 [−6, 2]; 0 [−4, 3] | −1 [−5, 3]; 0 [−5, 5] |
+|  | 3 | 1 [−2, 4]; 0 [−2, 3] | −4 [−8, −1]; −4 [−8, 0] | – |
+| `or`, `ol`, `on` | 1 | −18 [−22, −15]; −20 [−23, −17] | 3 [−4, 9]; 2 [−5, 9] | −17 [−20, −13]; −17 [−21, −13] |
+|  | 2 | 1 [−3, 4]; 0 [−4, 4] | 3 [−5, 11]; 2 [−5, 9] | 1 [−7, 8]; −3 [−10, 4] |
+|  | 3 | −3 [−6, 1]; −3 [−6, 0] | 3 [0, 7]; 3 [0, 5] | – |
+| `y` | 1 | 0 [−5, 5]; 2 [−3, 7] | 8 [−2, 17]; 5 [−4, 14] | 13 [7, 20]; 13 [7, 19] |
+|  | 2 | −6 [−11, −1]; −6 [−10, −1] | 15 [0, 31]; 13 [0, 26] | 6 [−8, 20]; 8 [−6, 21] |
+|  | 3 | −8 [−14, −2]; −7 [−13, −1] | 15 [7, 23]; 15 [6, 24] | – |
+| `am` | 1 | 6 [3, 9]; 6 [2, 9] | −1 [−8, 5]; −1 [−7, 5] | 0 [−2, 2]; 0 [−2, 2] |
+|  | 2 | 11 [6, 17]; 12 [6, 18] | −7 [−12, −2]; −8 [−13, −4] | 3 [−3, 9]; 2 [−4, 8] |
+|  | 3 | 25 [21, 29]; 24 [21, 28] | −19 [−23, −15]; −18 [−22, −13] | – |
+| other `m`, `g` | 1 | 5 [3, 8]; 5 [3, 7] | 0 [−5, 5]; 1 [−4, 5] | 0 [−2, 1]; 0 [−1, 1] |
+|  | 2 | 3 [1, 5]; 3 [1, 5] | −2 [−5, 2]; −2 [−5, 1] | 0 [0, 0]; 1 [−1, 3] |
+|  | 3 | 6 [4, 7]; 6 [4, 7] | −5 [−8, −3]; −5 [−7, −4] | – |
+
+If `am` took the place of `ain`, `ar` or `al`, these endings should be missing where `am` comes, and come back where it does not.
+
+- **Hand 3.** `ain` (mostly `aiin`) and `ar` go down when `am` goes up. At the end of a paragraph, `am` goes down and `ain` comes back. `ar` does not. Part of this is automatic: when `m` and `g` take 32 places in 100, every other ending loses about a third of its share. `ain` would go from 24 to 17, `ar` from 13 to 9, and `y` from 39 to 27. In fact `ain` goes to 9, `ar` to 5, and `y` to 31 only. So `ain` and `ar` are missing, and `y` is not. This fits `am` in place of `ain`, but it is no more than a clue.
+- **Hand 2.** `ain` and `ar` go down as well, and more than the automatic part (19 to 12 instead of 16, 10 to 4 instead of 9), but do not come back at the end of a paragraph. `ain` is rarer still before a drawing, where `am` is less frequent than at the end of the line (4 % of the words, against 13 %).
+- **Hand 1.** `ain`, `ar` and `al` are not missing. `or` and `ol` are, but they are missing just as much before a drawing, where `am` stays rare (2 % of the words). Nothing shows where its words in `m` come from.
+
+The line ends have other habits of their own, so none of this is a proof. Question 2 has the same weakness: words in `am` that always ended so give the same answer (see *Witness*).
+
+### Question 2, tried on other last words
+
+The calibration only used inner words. Here, the real last words that end neither in `m` nor in `g` are put into `am`, so that what stands before is known. *y* should be read for the first group, *r, l ou n* for the second, *mot entier* for the third. Then, known mixtures of the first two: as many words as the hand has last words in `am`, drawn 100 times. ZL, then IT; the answers need both.
+
+| Real last words, put into `am` | Read, in % | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|---|
+| in `y`, `y` replaced | *y* | 41; 37 | 44; 44 | 37; 40 |
+|  | *r, l ou n* | 36; 40 | 27; 28 | 35; 32 |
+| in `ar`, `al`, `ain`, `r`, `l` or `n` replaced | *r, l ou n* | 91; 94 | 94; 93 | 78; 77 |
+| all, `am` put after them | *mot entier* | 97; 96 | 98; 97 | 95; 96 |
+
+| Known mixtures | Answer | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|---|
+| 40 % from `y`, 60 % from `r`, `l` or `n` | *non* for *y* | 58 | 84 | 63 |
+| | *surtout* for *r, l ou n* | 66 | 90 | 37 |
+| 60 % from `y`, 40 % from `r`, `l` or `n` | *non* for *y* | 16 | 18 | 4 |
+| | *surtout* for *r, l ou n* | 13 | 14 | 1 |
+
+A whole word is recognised, and so is a word in `ar`, `al` or `ain`. A word in `y` is not: about 40 % are read as *y*, against 89 to 96 % in the calibration. Many of the last words in `y` are short (`dy`, `oly`, `oky`), and `dam` made from `dy` looks like an old `dar`. So the *non* for *y* is weak. *Surtout* for *r, l ou n* holds better: when only 40 % of the words come from them, it is seldom given.
+
+### Small words joined
+
+Some last words look like two words written without a space: `alam`, `oram`, `aral`, `dalam`. A *known word* is an inner word of the same hand and transcription that ends with `r` or `l` and has at least two signs. A *small run* is `a`, any number of `i`, then `r`, `l`, `n` or `m`. The two are *joined* when a usable word is made of a known word followed by a small run. They are *apart* when the small run is a usable word by itself and stands right after a known word, without a drawing between them. The first word of a line is never counted as joined, nor as a small run, but it can be the known word of a pair. A joined word counts even right after a drawing. Joined, out of all; no margin is given under 20 pairs.
+
+| Joined, out of all | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|
+| elsewhere in the line | 32/57, 56 % [35, 77]; 33/58, 57 % [35, 79] | 62/209, 30 % [18, 41]; 66/197, 34 % [23, 44] | 109/381, 29 % [20, 37]; 119/391, 30 % [22, 39] |
+| of these, `am` | 1/1, 100 %; 0/2, 0 % | 0/3, 0 %; 1/3, 33 % | 6/11, 55 %; 8/11, 73 % |
+| of these, `ar`, `al`, `ain`… | 31/56, 55 % [32, 78]; 33/56, 59 % [36, 82] | 62/206, 30 % [19, 41]; 65/194, 34 % [23, 44] | 103/370, 28 % [20, 36]; 111/380, 29 % [21, 37] |
+| last word | 11/23, 48 % [25, 71]; 10/24, 42 % [21, 63] | 25/45, 56 % [38, 73]; 27/48, 56 % [39, 73] | 56/69, 81 % [70, 92]; 47/63, 75 % [65, 84] |
+| of these, `am` | 2/5, 40 %; 2/6, 33 % | 11/18, 61 %; 12/19, 63 % | 37/44, 84 % [69, 99]; 31/39, 79 % [66, 93] |
+| of these, `ar`, `al`, `ain`… | 9/18, 50 %; 8/18, 44 % | 14/27, 52 % [33, 71]; 15/29, 52 % [33, 71] | 19/25, 76 % [55, 97]; 16/24, 67 % [52, 81] |
+| last word of the paragraph | 2/3, 67 %; 1/2, 50 % | 5/7, 71 %; 5/8, 62 % | 17/19, 89 %; 21/22, 95 % [84, 107] |
+| of these, `am` | 0/1, 0 %; 0/1, 0 % | 1/1, 100 %; 1/1, 100 % | 4/4, 100 %; 5/5, 100 % |
+| of these, `ar`, `al`, `ain`… | 2/2, 100 %; 1/1, 100 % | 4/6, 67 %; 4/7, 57 % | 13/15, 87 %; 16/17, 94 % |
+
+In hand 3, the small run is joined far more often at the end of the line. Lack of space is probably not the reason: it is joined just as often at the end of a paragraph, where the line is almost always short. With a space put into all these joined words, and into those that open a line, everything being computed again, question 1 does not change for the three hands together:
+
+| | Word before | Page | *r, l ou n* | *mot entier* |
+|---|---|---|---|---|
+| three hands | 102 [89, 115]; 98 [86, 111] | 108 [90, 126]; 97 [77, 117] |  |  |
+| hand 1 | 88 [53, 122]; 94 [59, 129] | 117 [80, 154]; 99 [48, 150] | 73 [56, 89]; 82 [61, 104] | 6 [−1, 12]; 0 [−1, 1] |
+| hand 2 | 103 [71, 136]; 97 [71, 122] | 98 [57, 138]; 95 [59, 131] | 80 [70, 90]; 78 [69, 87] | 3 [0, 7]; 4 [−3, 10] |
+| hand 3 | 107 [89, 125]; 101 [77, 124] | 110 [75, 146]; 98 [60, 135] | 74 [59, 88]; 72 [55, 88] | 1 [−1, 3]; 1 [−1, 2] |
+
+Hand 3 would then be *in its place* with both clues, and *r, l ou n* would be *surtout* before its `am`. Hand 1 would be *undecided* with the page. The official answers stay as they are.
+
+### How firm the answer is
+
+The three hands together, then two of them, with other weights or without some last words. The bottom of every margin stays above 50 (the lowest is 51.1).
+
+| Last words in `m` or `g` | Word before | Page |
+|---|---|---|
+| three hands, weights 40, 200 and 100 instead of 20, 100 and 50 | 95 [81, 109]; 90 [77, 103] | 97 [78, 116]; 94 [76, 111] |
+| three hands, weights 10, 50 and 25 | 94 [80, 107]; 88 [75, 101] | 96 [76, 116]; 94 [74, 114] |
+| three hands, without `dam` and `am` | 100 [85, 114]; 94 [78, 110] | 98 [79, 118]; 100 [81, 120] |
+| three hands, without the words that begin with `q` | 90 [74, 106]; 83 [69, 98] | 95 [76, 115]; 93 [73, 113] |
+| three hands, words in `m` only | 95 [80, 110]; 89 [75, 102] | 92 [70, 115]; 93 [74, 112] |
+| three hands, words of five signs or more | 99 [76, 123]; 88 [67, 109] | 86 [51, 120]; 82 [51, 112] |
+| three hands, words of two to four signs | 92 [72, 112]; 88 [68, 107] | 106 [81, 131]; 109 [79, 139] |
+| two hands, without hand 1 | 97 [80, 113]; 88 [73, 103] | 89 [62, 116]; 91 [71, 111] |
+| two hands, without hand 2 | 95 [79, 110]; 93 [76, 111] | 96 [71, 121]; 92 [66, 117] |
+| two hands, without hand 3 | 90 [67, 113]; 86 [68, 105] | 105 [82, 128]; 100 [74, 126] |
+
+### More simulated scribes
+
+The middle value for the three hands together, and the reading of the two clues together. The *best placed* word is the one that suits best the two clues, except in the two lines that say otherwise.
+
+| What the simulated scribe does | Word before | Page | Reading of the three hands, in % |
+|---|---|---|---|
+| keeps the best placed of two inner words in `m` or `g` (40 books) | 89; 89 | 106; 104 | *mot à sa place* 80, *indécis* 20 |
+| keeps the best placed of two real last words, at the real places (100 draws) | 70; 72 | 90; 88 | *indécis* 58, *mot à sa place* 42 |
+| keeps the best placed of three real last words, at the real places (100 draws) | 107; 109 | 136; 134 | *mot à sa place* 97, *mot choisi pour sa place* 3 |
+| the same, looking only at the word before | 135; 138 | 10; 7 | *mot accordé à son voisin* 90, *indécis* 10 |
+| the same, with words of the same sheet only | 135; 136 | 90; 80 | *indécis* 53, *mot à sa place* 47 |
+| replaces `r`, `l` or `n`, and changes the beginning of 23 % of the words too (40 books) | 71; 74 | 83; 79 | *indécis* 70, *mot à sa place* 30 |
+| *the manuscript, on the same 418 lines* | 91; 89 | 97; 91 | *mot à sa place* |
+
+- *Two inner words*: the gesture of the calibration called *the best placed of three words*, with two. As there, the word that is kept has the highest product of the ratios `a` of the two clues in ZL. With 40 books, 80 % can stand for about 64 to 91 %; a reviewer found 89 % with 240 books. Hands 1, 2 and 3 alone then read *mot à sa place* 18, 8, 10 times in 100.
+- *Two or three real last words, at the real places*: only the lines that both transcriptions read as followed and as ending with `m` or `g`. For each of these places, two or three of the *other* such words of the same hand are drawn, and the one with the highest product of the ratios `a` (two clues, or the word before alone; two transcriptions) is set there. In one line, the words are drawn from the same folded sheet only, and a word alone on its sheet stays. The other last words stay. There is no check on doubtful spaces here.
+- *The beginning changed too*: `r`, `l` or `n` is replaced as in the calibration. Then, six times in ten, a first sign `q` is dropped, or a first sign `ch` or `sh` becomes `d`, `a` or `l`, in the words of three signs or more.
+
+So a light choice is enough to read *mot à sa place*, if it follows the habits of the page as well as the word before. If the scribe only listens to the word before, the reading is *mot accordé à son voisin*, unless the words come from the same sheet. In the calibration, the best placed of three *inner* words in `m` or `g` read *mot choisi pour sa place* 70 times in 100, and *mot à sa place* 30 times. With real last words, it is 3 and 97. So the absence of the reading *mot choisi pour sa place* says nothing against a choice.
+
+### Real verse
+
+Can words have endings of their own at the end of the line, and still suit their place, when nobody changed them? A medieval poem in Latin, *Macer floridus*, from [the copy already in this repository](../2026-11-18-opcheor-paralleles/latin/SOURCE.md), was read as if it were the manuscript: a verse is a line, a letter is a sign, a plant is a page, and four plants in a row are a folded sheet. Accents are removed. The first verse of each plant is left aside. The endings of one to three letters were kept if at least 25 last words have them, in longer words, and if they are at least three times as frequent there as in the inner words (one being added to their number inside): `-das`, `-em`, `-eto`, `-gat`, `-jus`, `-lis`, `-lit`, `-rem`, `-res`, `-rum`, `-sta`, `-ti`, `-to`, `-vum`. Of the 2,115 last words, 597 have one of them. They keep 136 [128, 145] % of the link with the word before, and the other last words 126 [121, 132] %. Nobody changed these endings: the words were chosen.
+
+Two limits. The page cannot be tried here: the inner words of the poem keep only 15 % of the link that is foreseen with it, and the two parts are 116 [−64, 295] and 14 [−80, 107]. And the contrast is weaker: these endings close 28 % of its last words and 7 % of its inner words, against 20 and 1 % for `m` or `g` in the manuscript (ZL).
+
+### Reviewers' checks
+
+Their programs are not in this folder.
+
+- **Chance.** When the last words in `m` or `g` of a hand are dealt at random among their places, 10,000 times, their first signs never suit the word before as well as in the manuscript, in any of the three hands.
+- **Another measure.** Counting only the pairs "last sign, first sign" that the inner words favour or avoid, the last words in `m` or `g` keep 92 % [78, 107] of the link in ZL and 89 % [75, 103] in IT.
+- **Moved to another line of the same sheet**, these words keep most of the link with the page (80 to 84 % in ZL, 77 or 78 % in IT, with two programs), and almost nothing of the link with the word before (5 to 14 %).
+- **Other beginnings: changed, or other words?** If a scribe changed first signs at random until the last words began as they do, the part of the link would fall to about 50 for the word before and 60 for the page, and the answer would be *undecided* 100 times in 100. If other words were taken, tied to their place, it would stay near 100. So the last words are more likely another mixture of words than inner words with a changed beginning.
+- **A changed beginning in fewer words.** In 10 to 12 % of them, the answer stays *mot à sa place* 76 to 79 times in 100. In 21 to 24 %, 21 to 29 times.
+- **A line broken on purpose after a word in `m`** is not the main explanation. Such lines would differ from their neighbours by about 1.7, 2.7 and 3.7 words (hands 1, 2, 3). They differ by 0.9, 1.2 and 1.7, like the other lines (1.2, 1.2 and 1.7).
+- **The same two words, then the same beginning,** with `r`, `l` or `n` inside the line and `m` at its end: 11 cases in ZL and 13 in IT, for about 5 expected by chance. This is a little more than chance, and a well-chosen word would do the same.
+
+### Words and their relatives
+
+**Different words.** Out of all the last words, 61 % of those in `m` or `g` are not among the inner words of the same hand (ZL), against 31 % of the others. If the words next to a drawing are counted as inside too, 59 and 30 % (a reviewer's count).
+
+| Last words: all, different, not among the inner words (ZL; IT) | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|
+| in `m` or `g` | 122, 86, 72; 119, 82, 65 | 122, 70, 76; 127, 73, 78 | 190, 108, 116; 191, 104, 104 |
+| the others | 724, 400, 225; 726, 388, 217 | 639, 317, 172; 642, 318, 168 | 395, 278, 152; 401, 271, 149 |
+
+- **Relatives on the page.** The last words in `am` or `om` (379 and 394) whose beginning and vowel also stand on another line of the page, inside, before `r`, `l` or `n` (`qokam`, `qokar`): 47 (43); 50 (44) %. In brackets, the mean if these words were dealt at random among the line ends of the hand. Such pairs prove very little.
+- **An old bet.** [Study 59](../2026-11-18-dam-en-fin-de-ligne/RAPPORT.md) had bet that long words in `da`… would end with `m` at the end of the lines of the last quire, and seldom inside. Its count left out the words in `dain`, `daiin`… With them (folios 103 to 116, any hand, in the paragraphs, words that ZL and IT read alike once matched as in the calibration, made of at least one sign, `da`, any number of `i`, then `r`, `l`, `n` or `m`; the first word of the line is left out), `m` comes 26 of 52 times at the end of the line, and 9 of 416 inside. Without the last lines of paragraphs, it comes 25 of 37 times. Words where something else follows `da` (`chdaly`, `okeedaram`) are left out. After `da`, at the end: `m` 26, `in` 8, `iin` 7, `l` 5, `r` 3, `iiin` 1, `im` 1, `n` 1. Inside: `iin` 127, `r` 113, `in` 82, `l` 68, `ir` 14, `m` 9, `iiin` 3. The habit is clear, but it was already known, and no threshold had been fixed.
+- **No long passage comes twice.** To see a word change at the end of a line, one would need the same passage twice, with a word in `m` or `g` at the end of a line on one side, and another word there, not at the end of a line, on the other. In the paragraphs, all hands, each passage taken within one page and without doubtful signs, with this word left free: 18 and 16 passages of four words, none of five. Four words are too few to be sure that they are the same passage. Word for word, the last one included, and with the spaces as they are: 163 and 134 sequences of three words stand at least twice, 1 and 2 of four words, none of five. In 10 and 7 of the sequences of three words, the copies are not all cut at the same place by the end of a line (a copy may not be cut at all). This happens in none of the longer ones. With the spaces left aside, the longest sequence cut at two places has 23 signs, in both transcriptions: `olchedy / qokain olshey qokain` at f75v.46 and `ol chedy qokain olshey qokain /` at f80v.31 (`/` marks the end of a line). Both words at the end of a line kept their ending there. Outside the paragraphs, the circle of f57v repeats the same series of 17 single signs four times.
+
 ## Reproduce
 
 Python 3.9 or later, standard library only, no network, from the root of the repository.
@@ -296,10 +653,11 @@ Python 3.9 or later, standard library only, no network, from the root of the rep
 python3 -B research/2026-12-24-dernier-mot/fin.py etalonner --verifier
 python3 -B research/2026-12-24-dernier-mot/fin.py mesurer --verifier
 python3 -B research/2026-12-24-dernier-mot/recompte.py
+python3 -B research/2026-12-24-dernier-mot/apres_coup.py --verifier
 ```
 
-The calibration takes about five minutes on four cores, and must print `ETALONNAGE.json identique`. The other two commands need `RESULTAT.json`, which `fin.py mesurer` writes in less than a minute. `recompte.py` recomputes everything from this note alone, with its own reader and its own search for the mixture, then compares.
+The calibration takes about five minutes on four cores, and must print `ETALONNAGE.json identique`. The next two commands take less than a minute each and compare with `RESULTAT.json`, which `fin.py mesurer` writes. The last one takes about a minute on four cores and must print `APRES_COUP.json identique`. `recompte.py` recomputes everything from this note alone, with its own reader and its own search for the mixture, then compares.
 
 ## Credits
 
-Programs and texts: Claude (Anthropic), an AI assistant. The second program was written by another instance of Claude, which saw this note and copies of the text whose last words had been replaced by simulated ones, not the first program. Others criticised the plan, the first program and the texts: they are the *reviewers* of this note. No human has reviewed them. Text: ZL and IT transcriptions, see [NOTICE](../../NOTICE.md).
+Programs and texts: Claude (Anthropic), an AI assistant. The second program was written by another instance of Claude, which saw this note and copies of the text whose last words had been replaced by simulated ones, not the first program. Others criticised the plan, the first program and the texts: they are the *reviewers* of this note. No human has reviewed them. Transliterations: ZL by René Zandbergen and Gabriel Landini, IT by Takeshi Takahashi, with the contributors named in their headers ([credits](../../NOTICE.md)). Latin poem: *Macer floridus* (*De viribus herbarum*), from Latin Wikisource and *Corpus Corporum*, University of Zurich, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) ([source and changes](../2026-11-18-opcheor-paralleles/latin/SOURCE.md)).
