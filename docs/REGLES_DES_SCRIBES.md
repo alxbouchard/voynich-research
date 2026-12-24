@@ -56,7 +56,7 @@ Déjà faites, le 23 décembre, avec un protocole publié avant le calcul :
 À faire :
 
 1. **D’où viennent les mots en `m` et `g`** (règle 5). Au bout de la ligne, le scribe changeait-il la fin d’un mot ordinaire, prenait-il un mot qui se termine déjà ainsi, ou les deux ? Sans leur fin, ces mots ressemblent-ils plus aux mots en `m` ou `g` de l’intérieur des lignes, ou à tous les autres ? Dans le premier cas, le mot finissait sans doute déjà ainsi. Dans le second, la fin a sans doute été changée. Si ces deux groupes se ressemblent trop, l’épreuve ne pourra pas répondre. Deux essais anciens n’ont pas tranché : [prévoir le mot d’avant](../research/2026-11-18-dam-en-fin-de-ligne/voisin/RAPPORT.md) (84 cas), et comparer [le même mot au milieu et au bout](../research/2026-11-18-dam-en-fin-de-ligne/photo/RAPPORT.md) (21 cas).
-2. **La place au-dessus** (règle 8). Refaire chez les scribes 1 et 2 la mesure que l’étude 146 a faite dans le dernier cahier, en annonçant ce qu’on attend devant `ch` et ailleurs. Mesurer aussi si l’espace est plus grand entre deux paragraphes qu’entre deux lignes ordinaires.
+2. **La place au-dessus** (règle 8). `p` et `f` vont-ils là où il y a de la place au-dessus ? On le mesure chez les scribes 1 et 2 dans la première ligne des paragraphes, puis dans les autres lignes. On regarde aussi si le mot change, et si les lettres montent plus haut. Le [protocole](../research/2026-12-24-place-au-dessus/PROTOCOLE.md) est publié. Le résultat n’a pas été regardé.
 3. **Un autre découpage des signes** (règle 1). Recompter avec la transcription v101, qui découpe l’écriture autrement.
 4. **Un ordre entre les débuts de ligne.** Chez les scribes 1 et 2, on passe de `y` à `d`, de `d` à `q` et de `q` à `y` plus souvent que dans l’autre sens. C’est une piste, choisie après avoir regardé, et elle n’explique presque rien de la règle 6 chez le scribe 1. Voir si le scribe 3 fait de même, avec un protocole publié d’avance. L’étude 163 a déjà publié un score global de l’ordre de ses lignes, mais pas ces passages.
 5. **De vrais textes écrits ligne par ligne** (règles 3 et 6). Listes, recettes et poèmes du XVe siècle. Cette épreuve dira seulement si un vrai texte peut suivre ces règles.
@@ -196,7 +196,7 @@ Ces habitudes ont été décrites par d’autres avant nous :
 - le partage des signes en deux familles : Alejo Malia ;
 - les bords de ligne : Prescott Currier. `m` en fin de ligne : Patrick Feaster, Claire Bowern et Luke Lindemann ;
 - l’évitement entre deux lignes : Tavie ;
-- la grande lettre des paragraphes : John Tiltman et John Grove. `p` et `f` : Lisa Fagin Davis, Nick Pelling et Ger Hungerink ;
+- la grande lettre des paragraphes : John Tiltman et John Grove. `p` et `f` : John Tiltman, Prescott Currier, Lisa Fagin Davis, Nick Pelling et Ger Hungerink ;
 - les mots après un dessin : MarcoP. Les légendes : Gabriel Landini et René Zandbergen. Les étoiles : Nick Pelling.
 
 Dans ce dépôt, rrhoopes3 a montré que des vers latins ont un lien aussi fort ([proposition 28](https://github.com/alxbouchard/voynich-research/pull/28)). La méthode de l’étude 163 donne les références connues. Toutes n’ont pas été rouvertes.
