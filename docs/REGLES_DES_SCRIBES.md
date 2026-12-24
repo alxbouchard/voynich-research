@@ -37,7 +37,7 @@ Le tableau donne la troisième preuve, puis ce qui manque à la quatrième. « 
 | 2. La fin d’un mot oriente le suivant | 60 à 65 | Habitude, langue ou code ? |
 | 3. Ce lien s’arrête au bout de la ligne | — | Texte composé ligne par ligne ? |
 | 4. La ligne s’ouvre souvent par `d`, `y` ou `s` | 69 à 81 * | Signe ajouté en tête, omis ailleurs, ou mots à part ? |
-| 5. `m` et `g` viennent surtout en bout de ligne | 58 à 65 * | Faute de place, en partie ? Fin changée, ou mot choisi ? |
+| 5. `m` et `g` viennent surtout en bout de ligne | 58 à 65 * | Faute de place, en partie ? Fin changée, ou mot tout prêt ? |
 | 6. Deux lignes de suite évitent le même début | 57 à 62 * | L’œil, un ordre ou le contenu ? |
 | 7. Le paragraphe s’ouvre souvent par `p`, `t`, `k` ou `f` | 93 à 94 * | Lettre ajoutée, ou mots à part ? |
 | 8. `p` et `f` se concentrent en première ligne | 82 à 85 * | La place au-dessus en est-elle la cause ? Suffit-elle ? |
@@ -57,7 +57,7 @@ Déjà faites, les 23 et 24 décembre, avec un protocole publié avant le calcul
 
 À faire :
 
-1. **D’où viennent les mots en `m` et `g`** (règle 5). Au bout de la ligne, le scribe changeait-il la fin d’un mot ordinaire, prenait-il un mot qui se termine déjà ainsi, ou les deux ? Sans leur fin, ces mots ressemblent-ils plus aux mots en `m` ou `g` de l’intérieur des lignes, ou à tous les autres ? Dans le premier cas, le mot finissait sans doute déjà ainsi. Dans le second, la fin a sans doute été changée. Si ces deux groupes se ressemblent trop, l’épreuve ne pourra pas répondre. Deux essais anciens n’ont pas tranché : [prévoir le mot d’avant](../research/2026-11-18-dam-en-fin-de-ligne/voisin/RAPPORT.md) (84 cas), et comparer [le même mot au milieu et au bout](../research/2026-11-18-dam-en-fin-de-ligne/photo/RAPPORT.md) (21 cas).
+1. **Le dernier mot de la ligne** (règle 5). Quand il finit par `m` ou `g`, est-ce le mot qui devait venir là, changé seulement à la fin, ou un mot tout prêt, pris pour finir la ligne ? On regarde si son premier signe suit encore le mot d’avant et les habitudes de la page, comme à l’intérieur des lignes. Nous avions annoncé ici une autre épreuve. Elle ne pouvait pas répondre, et le protocole dit pourquoi. Le [protocole](../research/2026-12-24-dernier-mot/PROTOCOLE.md) est publié. Le calcul n’est pas encore lancé.
 2. **Les dessins au-dessus** (règle 8). Quand c’est un dessin, et non du texte, qui prend la place, `p` et `f` l’évitent-ils aussi, et seulement s’il est proche ? Si oui, c’est la place qui compte, et pas seulement le texte du dessus. Il faut regarder les photos.
 3. **Les queues du dessus.** Chez les scribes 1, 2 et 3, la queue d’un `y` ou d’un `q` de la ligne du dessus tombe moins souvent sur la boucle d’un `t` que sur les autres lettres. C’est une piste, vue après coup. Voir si les scribes 4 et 5, pris ensemble, font de même, avec un protocole publié d’avance. Leurs pages n’ont jamais été regardées pour cela, mais n’offrent que 98 lignes, sur quatre feuilles. Il faudra d’abord vérifier que l’épreuve peut trancher.
 4. **Un autre découpage des signes** (règle 1). Recompter avec la transcription v101, qui découpe l’écriture autrement.
