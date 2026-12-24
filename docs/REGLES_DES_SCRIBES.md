@@ -16,7 +16,7 @@ Restent les règles 3, 9 et 10 :
 - `m` et `g` se font rares en fin de paragraphe (9) : vu chez deux scribes seulement ;
 - près d’un dessin, un mot écrit seul commence souvent par `o`, presque jamais par `q` (10) : proche des trois preuves, mais sur trop peu de feuilles.
 
-**Ce qui manque.** La quatrième preuve. Pour chaque règle, une explication concurrente est écartée, mais une autre reste possible. Pour la règle 8, c’est la place au-dessus, et elle a gagné un appui : dans la première ligne du paragraphe, `p` et `f` en ont plus que `k` et `t`, chez les scribes 1, 2 et 3. On ne sait ni si elle suffit à expliquer la règle, ni ce qui vient d’abord, la lettre ou la place.
+**Ce qui manque.** La quatrième preuve. Pour chaque règle, une explication concurrente est écartée, mais une autre reste possible. Pour la règle 4, une épreuve répond que le signe était souvent ajouté devant un mot ordinaire, chez les scribes 1 et 2. Elle ne tranche pas chez le 3. Et elle n’écarte ni un geste voisin qui donne le même mot, ni un signe omis ailleurs, ni une liste de mots réservée aux débuts de ligne. Pour la règle 8, l’autre explication est la place au-dessus, et elle a gagné un appui : dans la première ligne du paragraphe, `p` et `f` en ont plus que `k` et `t`, chez les scribes 1, 2 et 3. On ne sait ni si elle suffit à expliquer la règle, ni ce qui vient d’abord, la lettre ou la place.
 
 **Pour lire cette page.** Deux transcriptions, ZL et IT, recopient le manuscrit signe par signe. `q`, `m` ou `ch` y sont des noms de signes, pas des sons. `p`, `t`, `k` et `f` sont les « grandes lettres ». Lisa Fagin Davis distingue cinq « mains » : ce sont nos cinq scribes. Les 4 et 5 ont trop peu de paragraphes pour être jugés. Le 4 ne compte que pour ses textes en cercle (règle 2) et ses légendes (règle 10). Prescott Currier distingue deux façons d’écrire, celle des pages A et celle des pages B. Une « feuille », pliée en deux, fait en général quatre pages.
 
@@ -36,7 +36,7 @@ Le tableau donne la troisième preuve, puis ce qui manque à la quatrième. « 
 | 1. Chaque signe a sa place dans le mot | 83 à 89 | Ordre du scribe, ou du découpage en signes ? |
 | 2. La fin d’un mot oriente le suivant | 60 à 65 | Habitude, langue ou code ? |
 | 3. Ce lien s’arrête au bout de la ligne | — | Texte composé ligne par ligne ? |
-| 4. La ligne s’ouvre souvent par `d`, `y` ou `s` | 69 à 81 * | Signe ajouté, ou mot choisi ? |
+| 4. La ligne s’ouvre souvent par `d`, `y` ou `s` | 69 à 81 * | Signe ajouté en tête, omis ailleurs, ou mots à part ? |
 | 5. `m` et `g` viennent surtout en bout de ligne | 58 à 65 * | Faute de place, en partie ? Fin changée, ou mot choisi ? |
 | 6. Deux lignes de suite évitent le même début | 57 à 62 * | L’œil, un ordre ou le contenu ? |
 | 7. Le paragraphe s’ouvre souvent par `p`, `t`, `k` ou `f` | 93 à 94 * | Lettre ajoutée, ou mots à part ? |
@@ -53,18 +53,18 @@ Déjà faites, les 23 et 24 décembre, avec un protocole publié avant le calcul
 - **Le signe du dessus** (règle 6). Le scribe 1 l’évitait-il ailleurs qu’au début de la ligne ? Au milieu, aucun évitement ne se voit. Après un dessin, l’épreuve ne tranche pas. La règle ne change pas ([étude 164](../research/2026-12-23-signe-du-dessus/RAPPORT.md)).
 - **La place à droite** (règle 5). `m` et `g` viennent-ils faute de place ? L’épreuve ne tranche pas. Mais la place n’explique pas tout : ces deux signes ferment aussi des paragraphes là où elle abondait. La règle ne change pas ([étude 165](../research/2026-12-23-place-a-droite/RAPPORT.md)).
 - **La place au-dessus** (règle 8). `p` et `f` vont-ils là où il y a de la place au-dessus ? Oui, dans la première ligne des paragraphes, chez les scribes 1 et 2 comme chez le 3. Mais chez le 1 comme chez le 2, il suffit d’ôter une certaine page pour que la réponse devienne *indécise*. La règle garde trois preuves sur quatre ([étude 166](../research/2026-12-24-place-au-dessus/RAPPORT.md)).
+- **Le signe en tête de ligne** (règle 4). `d`, `y` et `s` ouvrent bien plus de lignes que prévu. Était-ce un signe ajouté devant un mot ordinaire ? *Surtout* chez le scribe 1, *oui* chez le 2, mais de justesse. Chez le 3, l’épreuve ne tranche pas. Était-ce un premier signe changé ? *Non* chez les trois : moins d’un tiers des lignes en trop, pas « jamais ». Toutes ces réponses nettes gardent un doute : d’autres gestes peuvent donner le même mot. La règle garde trois preuves sur quatre ([étude 167](../research/2026-12-24-signe-ajoute/RAPPORT.md)).
 
 À faire :
 
-1. **Le signe en tête de ligne** (règle 4). `d`, `y` et `s` étaient-ils ajoutés devant un mot ordinaire, mis à la place de son premier signe, ou le mot commençait-il déjà ainsi ? On estime, dans le surplus de lignes ouvertes ainsi, la part de chaque explication chez les scribes 1, 2 et 3. Le [protocole](../research/2026-12-24-signe-ajoute/PROTOCOLE.md) est publié. Le calcul n’est pas encore lancé.
-2. **D’où viennent les mots en `m` et `g`** (règle 5). Au bout de la ligne, le scribe changeait-il la fin d’un mot ordinaire, prenait-il un mot qui se termine déjà ainsi, ou les deux ? Sans leur fin, ces mots ressemblent-ils plus aux mots en `m` ou `g` de l’intérieur des lignes, ou à tous les autres ? Dans le premier cas, le mot finissait sans doute déjà ainsi. Dans le second, la fin a sans doute été changée. Si ces deux groupes se ressemblent trop, l’épreuve ne pourra pas répondre. Deux essais anciens n’ont pas tranché : [prévoir le mot d’avant](../research/2026-11-18-dam-en-fin-de-ligne/voisin/RAPPORT.md) (84 cas), et comparer [le même mot au milieu et au bout](../research/2026-11-18-dam-en-fin-de-ligne/photo/RAPPORT.md) (21 cas).
-3. **Les dessins au-dessus** (règle 8). Quand c’est un dessin, et non du texte, qui prend la place, `p` et `f` l’évitent-ils aussi, et seulement s’il est proche ? Si oui, c’est la place qui compte, et pas seulement le texte du dessus. Il faut regarder les photos.
-4. **Les queues du dessus.** Chez les scribes 1, 2 et 3, la queue d’un `y` ou d’un `q` de la ligne du dessus tombe moins souvent sur la boucle d’un `t` que sur les autres lettres. C’est une piste, vue après coup. Voir si les scribes 4 et 5, pris ensemble, font de même, avec un protocole publié d’avance. Leurs pages n’ont jamais été regardées pour cela, mais n’offrent que 98 lignes, sur quatre feuilles. Il faudra d’abord vérifier que l’épreuve peut trancher.
-5. **Un autre découpage des signes** (règle 1). Recompter avec la transcription v101, qui découpe l’écriture autrement.
-6. **Un ordre entre les débuts de ligne.** Chez les scribes 1 et 2, on passe de `y` à `d`, de `d` à `q` et de `q` à `y` plus souvent que dans l’autre sens. C’est une piste, choisie après avoir regardé, et elle n’explique presque rien de la règle 6 chez le scribe 1. Voir si le scribe 3 fait de même, avec un protocole publié d’avance. L’étude 163 a déjà publié un score global de l’ordre de ses lignes, mais pas ces passages.
-7. **De vrais textes écrits ligne par ligne** (règles 3 et 6). Listes, recettes et poèmes du XVe siècle. Cette épreuve dira seulement si un vrai texte peut suivre ces règles.
+1. **D’où viennent les mots en `m` et `g`** (règle 5). Au bout de la ligne, le scribe changeait-il la fin d’un mot ordinaire, prenait-il un mot qui se termine déjà ainsi, ou les deux ? Sans leur fin, ces mots ressemblent-ils plus aux mots en `m` ou `g` de l’intérieur des lignes, ou à tous les autres ? Dans le premier cas, le mot finissait sans doute déjà ainsi. Dans le second, la fin a sans doute été changée. Si ces deux groupes se ressemblent trop, l’épreuve ne pourra pas répondre. Deux essais anciens n’ont pas tranché : [prévoir le mot d’avant](../research/2026-11-18-dam-en-fin-de-ligne/voisin/RAPPORT.md) (84 cas), et comparer [le même mot au milieu et au bout](../research/2026-11-18-dam-en-fin-de-ligne/photo/RAPPORT.md) (21 cas).
+2. **Les dessins au-dessus** (règle 8). Quand c’est un dessin, et non du texte, qui prend la place, `p` et `f` l’évitent-ils aussi, et seulement s’il est proche ? Si oui, c’est la place qui compte, et pas seulement le texte du dessus. Il faut regarder les photos.
+3. **Les queues du dessus.** Chez les scribes 1, 2 et 3, la queue d’un `y` ou d’un `q` de la ligne du dessus tombe moins souvent sur la boucle d’un `t` que sur les autres lettres. C’est une piste, vue après coup. Voir si les scribes 4 et 5, pris ensemble, font de même, avec un protocole publié d’avance. Leurs pages n’ont jamais été regardées pour cela, mais n’offrent que 98 lignes, sur quatre feuilles. Il faudra d’abord vérifier que l’épreuve peut trancher.
+4. **Un autre découpage des signes** (règle 1). Recompter avec la transcription v101, qui découpe l’écriture autrement.
+5. **Un ordre entre les débuts de ligne.** Chez les scribes 1 et 2, on passe de `y` à `d`, de `d` à `q` et de `q` à `y` plus souvent que dans l’autre sens. C’est une piste, choisie après avoir regardé, et elle n’explique presque rien de la règle 6 chez le scribe 1. Voir si le scribe 3 fait de même, avec un protocole publié d’avance. L’étude 163 a déjà publié un score global de l’ordre de ses lignes, mais pas ces passages.
+6. **De vrais textes écrits ligne par ligne** (règles 3 et 6). Listes, recettes et poèmes du XVe siècle. Cette épreuve dira seulement si un vrai texte peut suivre ces règles.
 
-Les règles 2, 7, 9 et 10 n’ont pas encore d’épreuve prévue.
+Les règles 2, 7, 9 et 10 n’ont pas encore d’épreuve prévue. Pour la règle 4, trois questions attendent un protocole ([pistes](PISTES.md)).
 
 ## Règle par règle
 
@@ -90,14 +90,35 @@ Sauf mention contraire, les chiffres viennent de l’[étude 163](../research/20
 ### 3. Ce lien s’arrête au bout de la ligne
 
 - **On voit.** D’une ligne à la suivante, la même épreuve retombe au hasard : 49 à 51 fois sur 100. Chez les scribes 1 et 2, elle retombe aussi quand un dessin coupe la ligne (50 et 53, peu de cas).
-- **Écarté.** Un texte continu, coupé à la marge, où le scribe ajoutait un signe en tête de ligne. C’est exclu sous cette forme chez les scribes 2 et 3, peu probable chez le 1.
+- **Écarté.** Un texte continu, coupé à la marge, même si un signe était ajouté en tête de ligne (règle 4). C’est exclu sous cette forme chez les scribes 2 et 3, peu probable chez le 1.
 - **Encore possible.** Un texte composé ligne par ligne : dans un poème latin aussi, le lien disparaît presque d’un vers au suivant (52). Ou un scribe qui accordait seulement deux mots écrits côte à côte, ce qui expliquerait aussi la coupure par un dessin.
 
 ### 4. La ligne s’ouvre souvent par `d`, `y` ou `s`
 
 - **On voit.** Ces signes ouvrent 42 à 57 % des lignes, sans compter la première du paragraphe. À l’intérieur de la ligne, ils n’ouvrent que 7 à 22 % des mots.
 - **Écarté.** La longueur des mots. À longueur égale, l’écart reste.
-- **Encore possible.** Le scribe ajoutait un signe devant le mot. Ou le mot commençait déjà ainsi, choisi par le scribe ou imposé par le texte. Un mélange des deux prédit le mieux ([étude 81](../research/2026-12-26-debuts-de-ligne/RAPPORT.md)). L’[étude 84](../research/2026-12-12-initiales-masquees/RAPPORT.md) a ôté le premier signe de la ligne pour mieux prévoir le mot suivant : résultat partagé. Et cet essai manque souvent un vrai ajout. Il ne tranche donc pas. Reste à compter combien de ces signes ont été ajoutés.
+- **Compté.** En tête de ligne, un mot en `ch` ou `sh` porte un `d`, un `y` ou un `s` de plus 58 à 72 fois sur 100. À l’intérieur, 1 à 4 fois. Dans les paragraphes, `ychor` ouvre 15 lignes et n’est jamais ailleurs ; `chor` en ouvre 9 et se lit 199 fois ailleurs (compté après coup).
+- **Éprouvé.** Les lignes en trop sont celles que ces signes ouvrent en plus de l’ordinaire. Une épreuve publiée avant le calcul les partage entre trois explications ([étude 167](../research/2026-12-24-signe-ajoute/RAPPORT.md)). *Surtout* veut dire plus de la moitié, *oui* plus d’un tiers, *non* moins d’un tiers, marge d’erreur comprise. Sinon, c’est *indécis*. Voici les réponses, puis les parts lues dans ZL et dans IT :
+
+| % des lignes en trop | Signe ajouté | Premier signe changé | Mot déjà ainsi |
+|---|---|---|---|
+| Scribe 1 | *surtout* : 70 et 68 | *non* : 9 et 10 | *indécis* : 22 et 22 |
+| Scribe 2 | *oui* : 50 et 55 | *non* : 1 et 1 | *indécis* : 48 et 44 |
+| Scribe 3 | *indécis* : 44 et 46 | *non* : 1 et 1 | *oui* : 55 et 53 |
+
+- **Des réserves.** Le *oui* du scribe 2 tient à peu : il devient *indécis* si l’on ôte une seule feuille (trois sur douze ont cet effet), ou deux mots (vérifié après coup). Une vérification prévue échoue chez les scribes 1 et 2 : derrière le signe, on ne retrouve que la moitié des mots en `ch` ou `sh` qui manquent en tête de ligne. Et toutes les réponses nettes gardent un doute, car des gestes voisins donnent le même mot :
+
+| Si le geste était | L’épreuve lit | Réponses en doute |
+|---|---|---|
+| un signe ajouté devant un mot en `a`, `k`, `t` ou `o` (`aiin` devient `daiin`) | *déjà ainsi* ou *changé* | le *oui* du scribe 3 |
+| `y` mis à la place de `o` ou `qo` (`okeey` devient `ykeey`) | *déjà ainsi* | le *oui* du scribe 3, les trois *non* |
+| un signe changé devant `ch` ou `sh`, ou dans un mot en `l` (`lchedy` devient `dchedy`) | *ajouté* | *surtout* et *oui* des scribes 1 et 2, les trois *non* |
+
+- **Un seul de ces gestes, dans un cas défavorable mais pas le pire** (calculé après coup). *Ajouté* garderait au moins *oui* chez les scribes 1 et 2, et les trois *non* tiendraient. Le *oui* du scribe 3 deviendrait *indécis* pour les deux premiers gestes. Un scribe qui aurait choisi ses mots exprès tromperait bien plus l’épreuve.
+- **Celui qui a mis ces signes savait où la ligne commençait.** Ce peut être le scribe, l’auteur d’un modèle recopié ligne pour ligne, ou quelqu’un qui les aurait ajoutés ensuite.
+- **Peu probable** (compté après coup, devant `ch` ou `sh` seulement). Que ce signe soit la fin d’un mot coupé au bout de la ligne d’avant : cette ligne finirait alors, le plus souvent, par un signe qui ne ferme presque jamais un mot, et c’est rare. Pour le `d` du scribe 1, ce compte ne dit presque rien. Ou que ce soit un mot repris d’un début de ligne juste au-dessus, au premier signe près : c’est rare aussi.
+- **Encore possible.** Une marque, un ornement, un petit mot d’un seul signe collé au suivant, ou une liste de mots réservée aux débuts de ligne. Le signe pouvait aussi être omis ailleurs, plutôt qu’ajouté en tête. Les mots lus *déjà ainsi*, comme `daiin` chez le scribe 3, ont pu être choisis par le scribe ou imposés par le texte, s’ils étaient vraiment déjà ainsi.
+- **Avant cette épreuve.** Un mélange de signes ajoutés et de mots déjà ainsi prédisait déjà le mieux ([étude 81](../research/2026-12-26-debuts-de-ligne/RAPPORT.md)). L’[étude 84](../research/2026-12-12-initiales-masquees/RAPPORT.md) a ôté le premier signe de la ligne pour mieux prévoir le mot suivant : résultat partagé. Et cet essai manque souvent un vrai ajout.
 
 ### 5. `m` et `g` viennent surtout en bout de ligne
 
@@ -172,7 +193,7 @@ Le scribe 1 n’a écrit que des pages A, les deux autres presque seulement des 
 
 ## Ce qui ne prouve pas une règle
 
-- **Un premier mot plus long.** Un mot long déborde et passe à la ligne : la prose latine fait pareil. Un signe ajouté en tête de ligne (règle 4) allonge aussi le mot. Rien ne sépare encore ces deux causes.
+- **Un premier mot plus long.** Un mot long déborde et passe à la ligne : la prose latine fait pareil. Un signe ajouté en tête de ligne (règle 4) allonge aussi le mot. Il expliquerait environ un tiers de l’allongement chez les scribes 1 et 2. Chez le 3, la marge est trop large pour le dire ([étude 167, compté après coup](../research/2026-12-24-signe-ajoute/METHODS.md#per-100-lines)).
 - **Des voisins presque identiques.** Les scribes 1 et 3 en ont plus que par hasard. Sur une même ligne, un roman français en a encore plus, quatre autres textes ordinaires en ont moins. Ce n’est pas une preuve de copie ([proposition 41](https://github.com/alxbouchard/voynich-research/pull/41)).
 - **Un nombre de signes fixe par groupe de lignes.** Vu sur une page, dans ZL et dans IT. Deux autres façons de transcrire ne le montrent pas, et 32 autres paragraphes non plus ([étude 154](../research/2026-12-15-le-compte-des-lignes/RAPPORT.md)).
 

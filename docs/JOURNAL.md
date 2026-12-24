@@ -2,6 +2,27 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 24 décembre 2026 UTC · Étude 167, « En tête de ligne, `d`, `y` et `s` étaient-ils ajoutés ? »
+
+Quatrième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md) : `d`, `y` et `s` ouvrent bien plus de lignes que prévu. Le scribe ajoutait-il un signe devant un mot, changeait-il le premier signe, ou prenait-il un mot qui commençait déjà ainsi ?
+
+- **Avant le calcul.** Le [protocole](../research/2026-12-24-signe-ajoute/PROTOCOLE.md), l’étalonnage sur des scribes simulés et deux programmes ont été publiés sur une branche au commit `ad0af0f0`. Les pages étaient connues. D’autres instances de Claude avaient critiqué le plan et écrit le second programme sans voir le premier.
+- **Résultat.** Un signe ajouté explique *surtout* les lignes en trop du scribe 1 (69,5 % dans ZL, 68,4 dans IT). Chez le 2, c’est *oui* (50,4 et 55,1). Chez le 3, l’épreuve ne tranche pas (43,9 et 46,4), et les mots lus *déjà ainsi* reçoivent *oui* (55,4 et 52,8). Un premier signe changé : *non* chez les trois, c’est-à-dire moins d’un tiers. Ces réponses gardent les réserves du protocole : d’autres gestes peuvent donner le même mot. Les deux programmes s’accordent sur les 2 408 valeurs, à 0,1 près. La règle 4 garde trois preuves sur quatre.
+- **Par signe, les trois scribes réunis.** Dans les lignes en trop, `y` est *surtout* lu *ajouté*. Pour `d`, c’est *oui*. `s` ouvre *surtout* des mots lus *déjà ainsi*. Après un dessin, chez le scribe 1, ce sont plutôt des mots lus *déjà ainsi* (*oui*).
+- **Neuf attentes, huit remplies**, dont deux par un simple *indécis*. Nous attendions *oui* ou *surtout* pour *ajouté* chez les trois scribes. Ce n’est pas le cas chez le 3.
+- **Un *oui* qui tient à peu.** Chez le scribe 2, il devient *indécis* si l’on ôte une seule feuille pliée (trois sur douze ont cet effet), ou les seuls mots `dshedy` et `dchedy`.
+- **Une vérification qui échoue.** Les mots en `ch` ou `sh` qui manquent en tête de ligne devaient se retrouver derrière un signe lu *ajouté*. Chez les scribes 1 et 2, on n’en retrouve que la moitié. Chez le 3, les totaux sont proches, mais pas le détail.
+- **Ajouté après coup**, dans `apres_coup.py` : l’effet d’une feuille ou de quelques mots retirés, d’autres mots pris pour ordinaires, un cas défavorable pour chaque réserve du protocole, la même mesure pour d’autres signes et à d’autres places de la ligne, le bilan des mots de tête, un compte sans modèle, le mot coupé, le mot repris des lignes du dessus, le deuxième mot, quatre mots en exemple, et l’erreur de l’épreuve sur des scribes simulés.
+- **Ce que ces essais montrent.** Un mot en `ch` ou `sh` porte un `d`, un `y` ou un `s` de plus 58 à 72 fois sur 100 en tête de ligne, 1 à 4 fois à l’intérieur. Un signe lu *ajouté* ouvre 17, 17 et 22 lignes sur 100 chez les scribes 1, 2 et 3. Dans les paragraphes, `ychor` ouvre 15 lignes et n’est jamais ailleurs, alors que `chor` en ouvre 9 et se lit 199 fois ailleurs. Les parts restent approchées : chez des scribes simulés qui mettent le signe surtout devant `ch` ou `sh`, l’épreuve lit en moyenne jusqu’à 6 points de moins ou 10 points de plus que la vérité. Avec d’autres gestes, l’erreur peut être bien plus grande.
+- **Des pistes.** La même épreuve dit *oui* aussi pour un `t` ajouté chez le scribe 2. Après `daiin`, `dain`, `saiin` ou `sain` en tête de ligne, et après d’autres premiers mots sans `ch` ni `sh` au début, le deuxième commence par `ch` ou `sh` plus souvent que d’habitude. Un signe posé devant un texte déjà fixé n’explique pas cela. Et `cth`, `ckh`, `cph` et `cfh` sont trois à quatre fois plus rares que prévu dans le premier mot.
+- **Une erreur corrigée dans la méthode publiée.** Elle disait que `aiin` revient 459 fois dans ZL et 425 dans IT « dans tout le manuscrit ». C’est seulement dans les paragraphes.
+
+**Relecture.** Six autres instances de Claude ont cherché à casser le résultat, puis huit ont relu les textes. Deux d’entre elles ont refait les comptes d’après la méthode seule. Elles retrouvent les nombres publiés, à deux valeurs près, corrigées depuis. Aucune réponse n’a changé. Mais deux comptes d’après coup étaient gonflés, les cas défavorables étaient trop doux, et plusieurs phrases allaient trop loin. Tout cela a été corrigé avant la publication.
+
+Aucun lecteur humain indépendant n’a relu ce travail.
+
+La page des règles reçoit ce résultat à la règle 4, dans le tableau, dans la liste des épreuves et dans « Ce qui ne prouve pas une règle ». `docs/PISTES.md` reçoit une décision datée. Les guides comptent maintenant 167 études.
+
 ## 24 décembre 2026 UTC · Étude 166, « `p` et `f` vont-ils là où il y a de la place au-dessus ? »
 
 Troisième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md) : `p` et `f` se pressent dans la première ligne des paragraphes. Est-ce parce qu’il y reste de la place au-dessus ?

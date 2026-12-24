@@ -1,6 +1,10 @@
 # An added sign at the start of the line?
 
-**Fixed before computing, 24 December 2026 UTC.** [Protocol, in French](PROTOCOLE.md) · [Program](ajoute.py) · [Second program](recompte.py) · [Calibration](ETALONNAGE.json) · [Rules of the scribes, in French](../../docs/REGLES_DES_SCRIBES.md)
+**Fixed before computing, 24 December 2026 UTC.** [Report, in French](RAPPORT.md) · [Protocol, in French](PROTOCOLE.md) · [Program](ajoute.py) · [Second program](recompte.py) · [Calibration](ETALONNAGE.json) · [Results](RESULTAT.json) · [Added afterwards](APRES_COUP.json) · [Rules of the scribes, in French](../../docs/REGLES_DES_SCRIBES.md)
+
+**Result.** Partly added. "Added" gets *surtout* in hand 1: 69.5 % of the surplus [54.8, 84.2] in ZL, 68.4 [54.3, 82.5] in IT. It gets *oui* in hand 2, 50.4 [38.3, 62.5] and 55.1 [42.9, 67.3], but by little (checked afterwards): without one of three folded sheets, or without the two words `dshedy` and `dchedy`, this answer becomes "undecided". It stays undecided in hand 3, 43.9 [29.1, 58.7] and 46.4 [32.5, 60.3], where "already so" gets *oui* (55.4 and 52.8). "Changed" gets *non* in the three hands: less than a third of the surplus, not "never". By sign, in the three hands together, `y` is mostly read as added (*surtout*), `d` gets *oui* to "added", and `s` mostly opens words read as already so. After a drawing, in hand 1, "already so" gets *oui* and "added" is undecided. All these clear answers keep the reserves of the protocol: other gestures can give the same words. The signs read as added stand before `ch` or `sh` 60 to 76 times in 100. The shares are approximate: on simulated scribes who put the signs mostly there, the test read, on average, up to 6 points too few or 10 too many. Eight of the nine expected answers came out, two of them as "undecided". The ninth, "added" in hand 3, did not. Rule 4 keeps three proofs out of four.
+
+This note was first published in commit `ad0af0f0`, before the computation. The result above, the sections *Results* and *Added after the result*, the links to later files and the last command were added afterwards. The running times cover the new command, and the credits now name the authors of the transliterations. One sentence was corrected, in *What was known before*: the 459 and 425 cases of `aiin` are those of the paragraphs, not of the whole manuscript. Nothing else changed.
 
 ## Question
 
@@ -264,7 +268,7 @@ So a *non* to "added" will be read as "less than a third of the surplus, leaving
 - [Pull request 36](https://github.com/alxbouchard/voynich-research/pull/36), an open draft, points both ways after a drawing, so question 3 is partly known.
   - Its main result: before the same ending in `k…` or `t…`, the share of `y` against `o` goes from 20.0 to 47.4 % in ZL and from 25.7 to 44.0 % in IT (48 and 62 matched words). This looks like `y` in place of `o`. No word starts with `k`, `t`, `p` or `f` there (0 in 599 and 0 in 621).
   - A later, exploratory comparison leaves out every word with one of these four signs. It takes the same string in `ch` or `sh` with and without `d`, `y` or `s` before it, on the same folded sheet. The weighted share of the longer form goes from 2.2 to 34.5 % in ZL and from 4.6 to 34.0 % in IT (43 and 50 matched words). This looks like an added sign.
-- [Issue 54](https://github.com/alxbouchard/voynich-research/issues/54) lists a few words at line starts in the herbal pages: `daiin` 60 times out of 459, `dain` 12 out of 92, `ydaiin` 6 out of 10, `sol` 5 out of 14. It concludes that `daiin` and `dain` open the line at about the rate of the other words there. In the whole manuscript, `aiin` never opens a line, in 459 cases in ZL and 425 in IT.
+- [Issue 54](https://github.com/alxbouchard/voynich-research/issues/54) lists a few words at line starts in the herbal pages: `daiin` 60 times out of 459, `dain` 12 out of 92, `ydaiin` 6 out of 10, `sol` 5 out of 14. It concludes that `daiin` and `dain` open the line at about the rate of the other words there. In the paragraphs, `aiin` never opens a line, in 459 cases in ZL and 425 in IT.
 
 To prepare this test we used only the inside of lines and percentages already published. We neither counted nor looked at what follows these three signs at line starts, apart from the figures and examples above. The result files of study 84 already hold close counts (known rests and known whole words among the openings in `d`, `y` or `s`): we did not use them.
 
@@ -284,6 +288,328 @@ Prescott Currier (1976) noted that `ch` and `sh` are rare at the start of lines,
 
 Rule 4 keeps three proofs out of four whatever the answer.
 
+## Results
+
+The protocol was committed at 12:49:51 UTC on 24 December 2026, pushed, and compared with the online files. The first computation started at 12:50:04 UTC. The two programs agree on the 2,408 values, within 0.1.
+
+In % of the surplus, value [margin]. *Unknown rests* and *Words already known* are the two warnings, *Counted* what the decision took from them. An answer needs ZL and IT together. Here and below, whole numbers are rounded from the one-decimal values of the output files, so some are off by one.
+
+| | Text | Openings | Surplus | Added | Changed | Already so | Unknown rests | Words already known | Counted |
+|---|---|---:|---:|---|---|---|---|---|---|
+| hand 1 | ZL | 476 | 282.5 | 69.5 [54.8, 84.2] | 9.0 [2.7, 15.2] | 21.5 [4.3, 38.8] | −6.6 [−12.2, −0.9] | −4.1 [−10.9, 2.8] | 0.0 + 0.0 |
+|  | IT | 476 | 268.9 | 68.4 [54.3, 82.5] | 9.9 [2.9, 16.9] | 21.7 [3.8, 39.6] | −5.6 [−10.7, −0.5] | −6.3 [−13.1, 0.4] | 0.0 + 0.0 |
+|  | ZL, sure spaces | 455 | 269.0 | 67.6 [52.9, 82.3] | 9.0 [3.0, 15.1] | 23.4 [6.1, 40.6] | −7.4 [−13.2, −1.6] | −5.7 [−11.3, −0.1] | 0.0 + 0.0 |
+| | *answer* | | | **mostly** | **no** | undecided | | | |
+| hand 2 | ZL | 408 | 310.0 | 50.4 [38.3, 62.5] | 1.4 [−0.7, 3.5] | 48.2 [36.1, 60.3] | 1.3 [−4.8, 7.4] | 6.0 [−1.2, 13.3] | 0.0 + 0.0 |
+|  | IT | 411 | 307.6 | 55.1 [42.9, 67.3] | 0.7 [−0.8, 2.1] | 44.2 [31.8, 56.6] | 1.2 [−4.5, 6.9] | 9.4 [1.5, 17.2] | 0.0 + 0.0 |
+|  | ZL, sure spaces | 386 | 291.9 | 49.2 [36.5, 61.9] | 2.4 [−1.3, 6.1] | 48.4 [36.2, 60.7] | 1.8 [−5.5, 9.1] | 6.6 [−1.0, 14.2] | 0.0 + 0.0 |
+| | *answer* | | | **yes** | **no** | undecided | | | |
+| hand 3 | ZL | 481 | 430.7 | 43.9 [29.1, 58.7] | 0.7 [−1.1, 2.4] | 55.4 [40.4, 70.5] | 6.7 [0.9, 12.6] | 0.1 [−1.2, 1.4] | 0.0 + 0.0 |
+|  | IT | 506 | 451.4 | 46.4 [32.5, 60.3] | 0.8 [−1.3, 2.9] | 52.8 [38.7, 66.9] | 6.0 [0.7, 11.2] | 1.5 [−0.3, 3.3] | 0.0 + 0.0 |
+|  | ZL, sure spaces | 450 | 402.6 | 43.8 [28.2, 59.5] | 1.4 [−1.1, 3.9] | 54.8 [39.4, 70.1] | 6.4 [−0.6, 13.4] | 0.1 [−1.7, 1.9] | 0.0 + 0.0 |
+| | *answer* | | | undecided | **no** | **yes** | | | |
+| `d` | ZL | 555 | 325.9 | 62.1 [47.2, 77.1] | 2.2 [−0.3, 4.7] | 35.7 [20.4, 51.0] | −2.8 [−6.9, 1.3] | 6.5 [−0.4, 13.3] | 0.0 + 0.0 |
+|  | IT | 555 | 318.9 | 64.8 [49.7, 79.9] | 1.7 [−0.9, 4.3] | 33.5 [17.8, 49.2] | −3.4 [−7.2, 0.3] | 6.1 [−0.5, 12.6] | 0.0 + 0.0 |
+|  | ZL, sure spaces | 531 | 315.2 | 59.1 [45.0, 73.2] | 2.4 [−0.3, 5.0] | 38.5 [24.1, 53.0] | −3.9 [−8.0, 0.2] | 6.0 [−1.0, 12.9] | 0.0 + 0.0 |
+| | *answer* | | | **yes** | **no** | undecided | | | |
+| `y` | ZL | 465 | 385.6 | 66.6 [59.0, 74.2] | 1.3 [−0.6, 3.2] | 32.1 [24.3, 39.8] | 4.1 [−0.4, 8.7] | −2.3 [−5.7, 1.1] | 0.0 + 0.0 |
+|  | IT | 489 | 402.3 | 64.8 [57.3, 72.4] | 0.5 [−0.5, 1.5] | 34.7 [27.1, 42.2] | 6.7 [1.6, 11.7] | −0.8 [−4.4, 2.9] | 0.0 + 0.0 |
+|  | ZL, sure spaces | 442 | 362.1 | 65.2 [57.6, 72.8] | 2.2 [−0.4, 4.8] | 32.6 [25.1, 40.0] | 5.2 [−0.3, 10.7] | −2.5 [−5.7, 0.8] | 0.0 + 0.0 |
+| | *answer* | | | **mostly** | **no** | undecided | | | |
+| `s` | ZL | 345 | 311.7 | 26.4 [19.0, 33.8] | 6.5 [1.0, 12.1] | 67.1 [58.2, 75.9] | 2.5 [−1.3, 6.2] | −0.7 [−4.2, 2.8] | 0.0 + 0.0 |
+|  | IT | 349 | 306.7 | 31.2 [22.8, 39.5] | 8.1 [2.0, 14.2] | 60.8 [51.4, 70.2] | −0.1 [−3.7, 3.5] | 1.7 [−2.9, 6.2] | 0.0 + 0.0 |
+|  | ZL, sure spaces | 318 | 286.1 | 27.8 [19.3, 36.3] | 7.5 [1.7, 13.3] | 64.7 [55.5, 73.9] | 1.6 [−3.0, 6.3] | −0.8 [−4.3, 2.6] | 0.0 + 0.0 |
+| | *answer* | | | undecided | **no** | **mostly** | | | |
+| after a drawing, hand 1 | ZL | 143 | 94.6 | 22.7 [6.2, 39.1] | 13.8 [−0.5, 28.2] | 63.5 [42.2, 84.8] | −4.4 [−13.8, 4.9] | −3.4 [−10.1, 3.4] | 0.0 + 0.0 |
+|  | IT | 152 | 93.4 | 15.5 [1.8, 29.2] | 14.0 [0.7, 27.3] | 70.5 [51.0, 89.9] | 2.8 [−5.5, 11.1] | −1.2 [−6.8, 4.3] | 0.0 + 0.0 |
+|  | ZL, sure spaces | 138 | 91.5 | 23.1 [7.5, 38.8] | 15.4 [−0.8, 31.6] | 61.5 [38.8, 84.2] | −5.3 [−14.8, 4.2] | −2.6 [−10.5, 5.3] | 0.0 + 0.0 |
+| | *answer* | | | undecided | **no** | **yes** | | | |
+
+Known rests, in % of the openings, seen (expected), ZL / IT: hand 1 91 (87) / 91 (88); hand 2 89 (90) / 89 (90); hand 3 84 (90) / 85 (90); `d` 91 (90) / 92 (90); `y` 83 (86) / 81 (86); `s` 90 (92) / 93 (93); after a drawing, hand 1 92 (89) / 89 (90).
+
+Words already known, in % of those read as added or changed, seen (expected), ZL / IT: hand 1 36 (40) / 35 (40); hand 2 43 (36) / 47 (36); hand 3 20 (20) / 23 (20); `d` 43 (37) / 41 (35); `y` 24 (26) / 26 (27); `s` 34 (36) / 39 (36); after a drawing, hand 1 47 (51) / 46 (48).
+
+After a drawing, hand 2, without an answer: ZL, 55 openings, surplus 39.4, added 27 [−10, 64], changed 4 [−10, 17], already so 70 [40, 99]; IT, 52 openings, surplus 36.6, added 33 [−6, 72], changed 2 [−5, 10], already so 65 [30, 100].
+
+**Each sign in each hand.**
+
+| Hand | Sign | Text | Added | Changed | Already so |
+|---|---|---|---|---|---|
+| 1 | `d` | ZL | 90 [28, 152] | 3 [−4, 9] | 7 [−53, 68] |
+|  |  | IT | 90 [27, 152] | 3 [−4, 10] | 7 [−56, 70] |
+|  | `y` | ZL | 82 [69, 95] | 3 [−2, 8] | 14 [1, 28] |
+|  |  | IT | 82 [68, 95] | 0 [0, 0] | 18 [5, 32] |
+|  | `s` | ZL | 17 [0, 34] | 30 [2, 57] | 54 [27, 80] |
+|  |  | IT | 16 [−3, 34] | 40 [10, 70] | 44 [16, 73] |
+| 2 | `d` | ZL | 76 [44, 108] | 2 [−2, 7] | 22 [−11, 54] |
+|  |  | IT | 77 [48, 106] | 0 [0, 0] | 23 [−6, 52] |
+|  | `y` | ZL | 46 [19, 74] | 0 [−3, 3] | 54 [28, 79] |
+|  |  | IT | 44 [14, 74] | 2 [−3, 8] | 54 [24, 84] |
+|  | `s` | ZL | 33 [25, 42] | 1 [−2, 5] | 65 [54, 77] |
+|  |  | IT | 46 [32, 60] | 0 [0, 0] | 54 [40, 68] |
+| 3 | `d` | ZL | 42 [17, 67] | 2 [−3, 7] | 56 [31, 82] |
+|  |  | IT | 47 [22, 72] | 2 [−4, 8] | 51 [25, 77] |
+|  | `y` | ZL | 62 [53, 72] | 0 [0, 0] | 38 [28, 47] |
+|  |  | IT | 62 [51, 72] | 0 [0, 0] | 38 [28, 49] |
+|  | `s` | ZL | 24 [4, 44] | 0 [0, 0] | 76 [56, 96] |
+|  |  | IT | 24 [10, 39] | 0 [0, 0] | 76 [61, 90] |
+
+**Missing and found again**, in % of the surplus: missing / behind an added sign / gap ± half-margin (ZL, then IT).
+
+| First sign | Text | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|---|
+| `a` | ZL | 7 / 1 / 6 ± 3 | 14 / 6 / 8 ± 7 | 18 / 4 / 13 ± 6 |
+|  | IT | 6 / 1 / 5 ± 2 | 12 / 4 / 8 ± 6 | 17 / 4 / 12 ± 6 |
+| `ch`, `sh` | ZL | 97 / 50 / 46 ± 16 | 65 / 32 / 32 ± 12 | 40 / 33 / 6 ± 18 |
+|  | IT | 100 / 51 / 49 ± 18 | 66 / 33 / 33 ± 13 | 40 / 35 / 5 ± 19 |
+| `cth`, `ckh`, `cph`, `cfh` | ZL | 34 / 0 / 34 ± 10 | 1 / 0 / 1 ± 2 | 0 / 0 / 0 ± 1 |
+|  | IT | 37 / 0 / 37 ± 11 | 1 / 0 / 1 ± 1 | 0 / 0 / 0 ± 1 |
+| `k`, `t` | ZL | 5 / 6 / 0 ± 18 | −11 / 1 / −12 ± 12 | −4 / 1 / −5 ± 9 |
+|  | IT | 3 / 4 / −1 ± 18 | −12 / 1 / −13 ± 12 | −3 / 1 / −5 ± 8 |
+| `p`, `f` | ZL | 0 / 0 / 0 ± 1 | −9 / 0 / −9 ± 5 | −2 / 0 / −2 ± 2 |
+|  | IT | 0 / 0 / 0 ± 1 | −8 / 0 / −8 ± 6 | −2 / 0 / −2 ± 2 |
+| `o` | ZL | −24 / 6 / −30 ± 25 | 43 / 10 / 33 ± 17 | 16 / 4 / 13 ± 9 |
+|  | IT | −26 / 6 / −32 ± 26 | 43 / 15 / 28 ± 20 | 16 / 4 / 12 ± 10 |
+| `q` | ZL | −22 / 0 / −23 ± 24 | −2 / 0 / −2 ± 13 | 20 / 0 / 20 ± 6 |
+|  | IT | −23 / 0 / −24 ± 25 | −2 / 0 / −2 ± 14 | 20 / 0 / 20 ± 7 |
+| `l`, `r` | ZL | 0 / 0 / 0 ± 3 | −1 / 0 / −1 ± 12 | 11 / 0 / 11 ± 8 |
+|  | IT | 0 / 0 / 0 ± 4 | −1 / 0 / −1 ± 12 | 12 / 0 / 12 ± 8 |
+| `e` | ZL | 2 / 0 / 2 ± 1 | 1 / 0 / 1 ± 1 | 0 / 0 / 0 ± 1 |
+|  | IT | 2 / 1 / 1 ± 2 | 1 / 0 / 1 ± 1 | 0 / 0 / 0 ± 1 |
+| `a`, `k`, `t` together | ZL | 12 / 7 / 5 ± 19 | 3 / 6 / −4 ± 12 | 14 / 6 / 8 ± 9 |
+|  | IT | 9 / 5 / 3 ± 18 | 0 / 5 / −5 ± 11 | 14 / 6 / 8 ± 7 |
+| `d`, `y`, `s` | ZL | −100 / 5 / −105 ± 3 | −100 / 1 / −101 ± 1 | −100 / 1 / −101 ± 1 |
+|  | IT | −100 / 5 / −105 ± 3 | −100 / 0 / −100 ± 1 | −100 / 1 / −101 ± 2 |
+
+**Most frequent opening words** (ZL): word, times at line starts / inside lines / its rest inside lines, then the average chances in %, added – changed – already so.
+
+- Hand 1: `daiin` 53/241/46, 1–0–99; `dain` 13/42/6, 0–0–99; `dar` 13/33/15, 2–0–97; `ychor` 13/0/121, 97–1–2; `dchor` 11/7/121, 50–0–50; `dor` 11/28/60, 10–1–88; `dol` 8/39/68, 10–2–88; `sor` 8/5/60, 4–25–72; `sol` 7/3/68, 4–44–52; `dchey` 6/2/69, 65–1–34; `soiin` 6/2/12, 4–9–87; `ycheey` 6/0/33, 98–1–1; `ycheor` 6/0/39, 98–0–1; `ychol` 6/1/224, 95–1–4; `ykeey` 6/14/18, 15–1–84; `doiin` 5/4/12, 14–1–86; `dsho` 5/3/53, 54–0–45; `dshor` 5/3/26, 36–0–64; `saiin` 5/15/46, 2–22–76; `ychey` 5/1/69, 89–1–11; `ydaiin` 5/3/241, 91–0–9; `dcheey` 4/0/33, 93–1–6; `dchol` 4/3/224, 79–0–21; `dchy` 4/13/78, 25–1–74; `sar` 4/4/15, 1–9–90.
+- Hand 2: `daiin` 31/87/101, 8–0–92; `sol` 20/10/225, 16–1–83; `dshedy` 19/0/216, 98–0–1; `saiin` 19/17/101, 7–0–92; `dain` 13/31/25, 4–0–96; `sor` 13/5/118, 21–0–79; `sar` 12/8/76, 6–0–93; `dar` 11/74/76, 6–0–94; `sain` 11/13/25, 1–0–99; `dchedy` 10/2/217, 87–1–12; `sal` 6/7/32, 3–0–97; `ykaiin` 6/12/20, 4–0–96; `dair` 5/4/10, 18–1–82; `dol` 5/24/225, 37–1–62; `schedy` 5/1/217, 66–1–33; `ychedy` 5/2/217, 72–0–28; `yshedy` 5/0/216, 95–0–5; `ykar` 4/13/28, 4–0–96; `ysheey` 4/1/41, 65–0–35; `yshey` 4/1/81, 66–0–34; `dal` 3/54/32, 4–0–96; `dcheol` 3/0/31, 100–0–0; `dchey` 3/1/87, 84–1–15; `dsheol` 3/0/28, 100–0–0; `dshey` 3/0/81, 98–0–2.
+- Hand 3: `daiin` 57/62/166, 7–0–93; `saiin` 28/10/166, 8–0–92; `sain` 20/3/49, 2–0–98; `dain` 19/23/49, 3–0–97; `sar` 14/6/132, 6–0–94; `dair` 12/12/29, 5–0–95; `dar` 11/22/132, 10–0–90; `ycheey` 9/1/76, 80–0–20; `ycheo` 7/0/26, 96–0–4; `dshedy` 6/0/65, 99–1–0; `sor` 6/1/67, 14–0–86; `dchedy` 5/2/154, 68–1–31; `dsheey` 5/0/38, 100–0–0; `sair` 5/2/29, 4–0–96; `soiin` 5/0/7, 19–0–81; `yshey` 5/0/69, 96–0–4; `dor` 4/0/67, 50–2–48; `sol` 4/2/90, 9–0–91; `ycheeo` 4/0/13, 96–0–4; `ycheol` 4/0/47, 98–0–2; `ykaiin` 4/8/28, 14–0–86; `ykeey` 4/10/18, 9–0–91; `ytar` 4/5/9, 5–0–95; `dcheey` 3/0/76, 98–1–1; `dcheol` 3/0/47, 99–1–0.
+
+**Single signs** (ZL): times at line starts / inside lines.
+
+- Hand 1: `y` 11/49, `o` 8/44, `s` 4/139, `l` 2/24, `sh` 1/8, `a` 0/1, `c` 0/1, `ch` 0/1, `cth` 0/2, `d` 0/22, `e` 0/1, `g` 0/1, `m` 0/1, `r` 0/41, `t` 0/6.
+- Hand 2: `y` 19/42, `s` 5/45, `d` 2/5, `o` 2/28, `l` 1/26, `r` 1/34, `a` 0/1, `ch` 0/2, `sh` 0/3, `t` 0/1.
+- Hand 3: `y` 32/37, `o` 8/27, `s` 3/30, `a` 0/4, `ch` 0/2, `d` 0/1, `e` 0/1, `k` 0/1, `l` 0/82, `r` 0/31, `sh` 0/2.
+
+- **The warnings.** None passes 10. The highest is 9.4 (words already known, hand 2, IT). The check on sure spaces withdraws nothing.
+- **Expected and found.** "Changed" is *non* in the three hands, as expected. "Already so" was expected *oui* or undecided: it is undecided in hands 1 and 2, and *oui* in hand 3. "Added" was expected *oui* or *surtout* in the three hands: it is undecided in hand 3, so the test did not settle it there. Nothing had been announced for questions 2 and 3.
+- **Reserves.** By the table of the protocol, all these clear answers keep a doubt about gestures that give the same words. See *Unfavourable cases* below.
+- **Missing and found again.** If a sign was put before ordinary words, the words that are missing at line starts should be found behind it. For words in `ch` and `sh` in ZL, 273, 200 and 171 are missing in hands 1, 2 and 3, and 142, 101 and 143 are found behind a sign read as added (IT: 268, 204 and 180 missing, 136, 102 and 156 found). So this check fails in hands 1 and 2. In hand 3 the totals come close, but not the detail: see *The balance of first words*. For words in `a`, 20, 43 and 76 are missing and 4, 17 and 18 found: this is the blind spot announced in the protocol. For words in `o`, 134 and 71 are missing in hands 2 and 3, and 31 and 17 found.
+
+## Added after the result
+
+These counts are exploratory. They change no answer. Two values in a cell are ZL, then IT. Margins come from leaving out one folded sheet at a time, as in the protocol. [Program](apres_coup.py) · [Output](APRES_COUP.json)
+
+Six other instances of the same assistant then tried to break the result. Five worked apart: on the measure, on the counts below, on other ways to produce such line starts, on the examples, and on what this project already knew. The sixth wrote its own program from this note alone, found the published values again, and checked what the five had found. Five more then read the texts: the numbers, the reasoning, the wording, the repository. The fifth of them recomputed the counts below from this note alone: 2,182 values, with two differences, both on `chor` in IT, now corrected. Three more read the corrected texts a last time. No answer turned out wrong. Their work changed what follows:
+
+- Leaving `daiin` and similar words out of the line starts only, or counting a word once per sheet while still expecting as many, raised the share by itself. Both counts were redone.
+- The unfavourable cases first counted some words twice, then covered too few words. They were redone. A check built on the verifier's own reader gives the same values, within 0.2.
+- The two controls, the second kind of simulated scribe, the count of second words after `daiin` and similar words, and the check for copied line starts were added.
+- Several sentences said more than the counts.
+
+Some of their own checks are quoted below as a reviewer's. Their programs are not in this folder. One of these checks: when sheets are drawn at random with replacement, hand 1 gets *surtout* in 77 % of the draws and *oui* in 23 %, and hand 2 gets *oui* in 61 % and "undecided" in 39 %. Another reviewer, with another program, found 79 and 21 %, then 60 and 40 %. No independent human has reviewed this work.
+
+### How firm the answers are
+
+Answers to added · changed · already so, then the share read as added. Words that are left out are removed from line starts and from inside the lines.
+
+| | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|
+| As in the protocol | mostly · no · undecided<br>69.5 [54.8, 84.2]; 68.4 [54.3, 82.5] | yes · no · undecided<br>50.4 [38.3, 62.5]; 55.1 [42.9, 67.3] | undecided · no · yes<br>43.9 [29.1, 58.7]; 46.4 [32.5, 60.3] |
+| Without `dshedy`, `dchedy` | mostly · no · undecided<br>69.5 [54.8, 84.2]; 68.4 [54.3, 82.5] | undecided · no · yes<br>43.3 [32.2, 54.3]; 49.1 [37.0, 61.2] | undecided · no · yes<br>42.5 [28.1, 56.9]; 45.0 [31.4, 58.5] |
+| Without `daiin` | mostly · no · undecided<br>68.9 [58.0, 79.7]; 66.3 [56.0, 76.5] | yes · no · undecided<br>52.9 [40.7, 65.1]; 58.2 [45.5, 70.8] | undecided · no · yes<br>48.8 [33.0, 64.6]; 50.6 [36.9, 64.4] |
+| Without `daiin`, `dain`, `saiin`, `sain` | mostly · no · undecided<br>71.0 [60.0, 81.9]; 68.5 [58.7, 78.4] | yes · no · undecided<br>60.6 [48.2, 73.1]; 64.7 [51.2, 78.2] | yes · no · undecided<br>60.1 [48.9, 71.4]; 61.7 [51.5, 71.9] |
+| Weight 50 instead of 200 | mostly · no · undecided<br>69.6 [55.0, 84.2]; 69.2 [55.3, 83.1] | yes · no · undecided<br>50.6 [38.8, 62.4]; 55.3 [43.6, 67.0] | undecided · no · yes<br>42.8 [28.5, 57.2]; 45.1 [32.2, 58.1] |
+| Weight 100 | mostly · no · undecided<br>69.3 [54.6, 83.9]; 68.5 [54.6, 82.5] | yes · no · undecided<br>50.1 [38.2, 62.0]; 54.9 [42.9, 67.0] | undecided · no · yes<br>43.1 [28.5, 57.7]; 45.4 [32.0, 58.8] |
+| Weight 500 | mostly · no · undecided<br>71.1 [56.1, 86.0]; 69.4 [54.8, 84.0] | yes · no · undecided<br>51.7 [39.3, 64.1]; 56.2 [43.8, 68.6] | undecided · no · yes<br>46.0 [30.8, 61.2]; 48.9 [34.2, 63.5] |
+| Weight 1,000 | mostly · no · undecided<br>73.1 [57.7, 88.5]; 71.0 [55.9, 86.2] | yes · no · undecided<br>53.3 [40.7, 65.8]; 57.4 [45.0, 69.8] | undecided · no · yes<br>47.9 [32.2, 63.5]; 51.0 [35.9, 66.2] |
+| Lists learned without the words in `d`, `y`, `s` | mostly · no · undecided<br>67.6 [52.3, 82.9]; 67.1 [53.3, 80.9] | undecided · no · undecided<br>50.6 [38.2, 63.0]; 55.6 [42.9, 68.3] | undecided · no · yes<br>43.5 [28.7, 58.2]; 45.7 [31.4, 59.9] |
+| Ordinary words: the 2nd of the lines only | mostly · no · no<br>65.9 [54.9, 76.9]; 64.2 [54.0, 74.3] | yes · no · undecided<br>64.4 [56.2, 72.5]; 62.8 [55.0, 70.6] | mostly · no · undecided<br>68.2 [58.3, 78.0]; 71.3 [60.7, 82.0] |
+| Ordinary words: the 2nd and 3rd | yes · no · undecided<br>59.2 [47.7, 70.6]; 57.2 [47.6, 66.8] | yes · no · undecided<br>57.9 [48.9, 67.0]; 56.8 [47.8, 65.8] | yes · no · undecided<br>52.3 [38.7, 65.9]; 49.3 [34.2, 64.3] |
+| Ordinary words: from the 4th on | mostly · no · no<br>86.1 [62.4, 109.8]; 85.6 [60.8, 110.4] | undecided · no · undecided<br>53.9 [39.8, 68.1]; 57.3 [44.4, 70.3] | undecided · no · yes<br>46.2 [31.3, 61.0]; 49.4 [35.1, 63.7] |
+
+- **Without one folded sheet** (its line starts are removed, but it still helps to know the ordinary words). Hand 1: the answers are the same for each of the 27 sheets. Hand 2: "added" becomes undecided without the sheet of f33 and f40, without the one of f85r1 and f86v3 to f86v6, or without f115r. The share hardly moves, but the warning on words already known passes 10 in IT. Hand 3: "added" becomes *oui* without the sheet of f107 and f112. "Changed" is always *non*.
+- **The same word counted once per sheet** (opening words only; `a` and `b` are computed again). 190, 135 and 175 lines are then read as added, instead of 196, 156 and 189 (IT: 176, 140 and 187 instead of 184, 170 and 210). So the gesture does not rest on a few words repeated on the same sheet. In hand 2, two words still matter: without `dshedy` and `dchedy`, "added" is undecided.
+- **Leaving words out moves the share by itself.** In two reviewers' simulations, taking out `daiin`, `dain`, `saiin` and `sain` raised the share read as added by 1 to 9 points. The higher shares without them do not make the answers firmer.
+- **The shares do not rank the hands.** They depend on which words are called ordinary: from 59 to 86 % in hand 1, 50 to 64 in hand 2 and 44 to 68 in hand 3 (ZL). The answers change too.
+
+### Unfavourable cases of the reserves
+
+What the parts would be if a gesture that the test cannot see had made the words described below the table: one gesture at a time, then the last two together. This is not the extreme case. A scribe who chose such words on purpose could mislead the test far more: see the calibration in the protocol.
+
+| | | Added | Changed | Already so | Answers |
+|---|---|---|---|---|---|
+| Missing words in `a`, `k`, `t` or `o` had received a sign | hand 1 | 77 [68, 86]; 71 [59, 84] | 9 [3, 15]; 10 [3, 17] | 14 [4, 24]; 19 [3, 34] | mostly · no · undecided |
+|  | hand 2 | 76 [64, 87]; 77 [66, 88] | 1 [−1, 4]; 1 [−1, 2] | 23 [11, 35]; 22 [12, 32] | mostly · no · undecided |
+|  | hand 3 | 68 [53, 83]; 68 [56, 81] | 1 [−1, 2]; 1 [−1, 3] | 31 [16, 47]; 31 [17, 44] | mostly · no · undecided |
+| Surplus words in `yk` or `yt` had another first sign | hand 1 | 64 [50, 78]; 64 [50, 78] | 21 [13, 30]; 22 [12, 32] | 14 [−2, 31]; 14 [−3, 31] | mostly · no · no |
+|  | hand 2 | 49 [38, 61]; 54 [42, 66] | 14 [4, 24]; 13 [3, 23] | 36 [24, 50]; 33 [21, 44] | yes · no · undecided |
+|  | hand 3 | 43 [28, 57]; 45 [31, 59] | 11 [6, 15]; 10 [6, 14] | 47 [30, 64]; 44 [28, 61] | undecided · no · undecided |
+| Missing words such as `kchor` or `lchedy` had been changed | hand 1 | 62 [50, 74]; 61 [48, 74] | 16 [7, 26]; 18 [8, 28] | 22 [4, 39]; 22 [4, 40] | yes · no · undecided |
+|  | hand 2 | 48 [36, 60]; 53 [42, 65] | 3 [0, 7]; 2 [0, 5] | 48 [36, 60]; 44 [32, 57] | yes · no · undecided |
+|  | hand 3 | 41 [25, 56]; 43 [28, 58] | 4 [2, 6]; 4 [1, 7] | 55 [40, 70]; 53 [39, 67] | undecided · no · yes |
+| The last two together | hand 1 | 56 [45, 68]; 56 [44, 69] | 29 [18, 40]; 30 [18, 42] | 14 [−2, 31]; 14 [−3, 31] | yes · undecided · no |
+|  | hand 2 | 47 [36, 59]; 52 [41, 64] | 16 [6, 26]; 15 [5, 25] | 36 [24, 50]; 33 [21, 44] | yes · no · undecided |
+|  | hand 3 | 39 [24, 55]; 42 [26, 57] | 14 [10, 18]; 14 [10, 18] | 47 [30, 64]; 44 [28, 61] | undecided · no · undecided |
+
+- **Missing words in `a`, `k`, `t` or `o`.** For each of these four signs, take the smaller of two numbers: the words missing at line starts, and the surplus of the words where the sign follows `d`, `y` or `s`. Take away those already read as added. What is left, if any, is moved to "added".
+- **Surplus words in `yk` or `yt`** are moved to "changed", and those read as added are taken back.
+- **Missing words such as `kchor` or `lchedy`:** a sign other than `d`, `y` or `s`, then `ch` or `sh`. For each such sign, as many words as are missing at line starts are moved from "added" to "changed".
+
+With one gesture at a time, "changed" stays *non* in the three hands, and "added" keeps at least *oui* in hands 1 and 2, but "already so" loses its *oui* in hand 3 in the first two cases. With the last two together, "changed" is undecided in hand 1.
+
+### The same word, without any model
+
+Words in `ch` or `sh` that the hand also writes inside its lines. How often do they carry one more `d`, `y` or `s`?
+
+| With one more `d`, `y` or `s` | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|
+| At the start of the line | 171 of 296, 57.8 % ± 10.6; 170 of 292, 58.2 % ± 10.0 | 105 of 153, 68.6 % ± 7.2; 111 of 154, 72.1 % ± 7.7 | 133 of 189, 70.4 % ± 8.9; 152 of 211, 72.0 % ± 7.8 |
+| Inside the line | 61 of 1,894, 3.2 % ± 1.4; 71 of 1,858, 3.8 % ± 1.3 | 27 of 1,838, 1.5 % ± 0.9; 30 of 1,831, 1.6 % ± 1.0 | 13 of 1,966, 0.7 % ± 0.5; 17 of 1,944, 0.9 % ± 0.7 |
+
+Four words chosen as examples, in the paragraphs of all the hands:
+
+| | Opens a line | Is elsewhere |
+|---|---:|---:|
+| `ychor` | 15; 16 | 0; 0 |
+| `chor` | 9; 10 | 199; 207 |
+| `dshedy` | 27; 27 | 3; 4 |
+| `shedy` | 7; 7 | 401; 395 |
+
+### Per 100 lines
+
+| Per 100 lines | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|
+| *Lines* | 1,133; 1,136 | 914; 924 | 856; 891 |
+| Signs read as added | 17.3 ± 3.1; 16.2 ± 3.0 | 17.1 ± 3.4; 18.3 ± 3.5 | 22.1 ± 8.8; 23.5 ± 8.6 |
+| Words read as already so, beyond the ordinary share | 5.4 ± 5.3; 5.1 ± 5.1 | 16.4 ± 5.8; 14.7 ± 5.6 | 27.9 ± 8.2; 26.7 ± 7.9 |
+| *Extra signs* in the first word | 49.0 ± 14.1; 49.5 ± 14.2 | 55.0 ± 13.5; 54.6 ± 12.6 | 33.4 ± 10.2; 30.6 ± 9.6 |
+| The same, without the signs read as added | 31.6 ± 15.0; 33.3 ± 15.3 | 37.9 ± 15.2; 36.3 ± 15.2 | 11.3 ± 13.3; 7.0 ± 12.2 |
+
+*Lines*: those whose first word is usable. *Extra signs*: the length of the first word, in signs, minus the mean length of the inner words of its page.
+
+The gesture is common in the three hands, but these numbers do not rank them. With only the 2nd words of the lines as ordinary words, 20, 24 and 35 signs per 100 lines are read as added (IT: 19, 23 and 37). The added signs explain about a third of the extra length of the first word in hands 1 and 2. In hand 3 the margin is too wide to tell.
+
+### The balance of first words
+
+How many first words of each sort, and how many if first words were like the inner words of their page. The margin is that of the difference. *Tall letter further on*: `k`, `t`, `p`, `f`, `cth`, `ckh`, `cph` or `cfh` later in the word. *Another sign*: neither `d`, `y`, `s` nor `ch`, `sh`.
+
+| First words, seen (expected) ± half-margin | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|
+| `ch`, `sh`, no tall letter further on: as they are | 108 (331) ± 41; 109 (327) ± 40 | 51 (180) ± 52; 48 (182) ± 56 | 68 (181) ± 32; 68 (185) ± 34 |
+| – behind `d`, `y`, `s` | 167 (16) ± 34; 165 (19) ± 33 | 109 (4) ± 39; 113 (4) ± 42 | 156 (2) ± 75; 180 (2) ± 87 |
+| – behind another sign | 51 (49) ± 22; 47 (46) ± 21 | 80 (31) ± 15; 79 (31) ± 19 | 35 (25) ± 21; 39 (27) ± 29 |
+| – in all | 326 (396) ± 32; 321 (392) ± 32 | 240 (215) ± 39; 240 (217) ± 39 | 259 (208) ± 66; 287 (215) ± 80 |
+| `ch`, `sh`, a tall letter further on: as they are | 43 (93) ± 17; 43 (93) ± 16 | 5 (76) ± 25; 6 (76) ± 25 | 8 (66) ± 18; 6 (69) ± 18 |
+| – behind `d`, `y`, `s` | 18 (0) ± 9; 20 (0) ± 10 | 14 (0) ± 9; 12 (0) ± 10 | 12 (0) ± 8; 11 (0) ± 6 |
+| – behind another sign | 10 (1) ± 6; 12 (1) ± 6 | 2 (2) ± 4; 1 (2) ± 3 | 0 (1) ± 1; 0 (1) ± 1 |
+| – in all | 71 (94) ± 12; 75 (95) ± 14 | 21 (79) ± 24; 19 (78) ± 25 | 20 (66) ± 21; 17 (70) ± 20 |
+| `daiin`, `dain`, `saiin`, `sain` | 72 (64) ± 28; 69 (68) ± 26 | 74 (22) ± 34; 71 (24) ± 32 | 124 (12) ± 66; 121 (13) ± 63 |
+| `a…` | 1 (21) ± 10; 1 (17) ± 8 | 2 (45) ± 16; 2 (39) ± 15 | 3 (79) ± 29; 2 (78) ± 27 |
+| `o…` | 226 (158) ± 47; 229 (160) ± 44 | 77 (211) ± 57; 82 (215) ± 57 | 139 (210) ± 31; 148 (220) ± 39 |
+| `q…` | 180 (117) ± 48; 181 (118) ± 49 | 208 (202) ± 36; 210 (204) ± 38 | 69 (156) ± 36; 70 (162) ± 40 |
+| `l…` | 7 (6) ± 9; 7 (7) ± 9 | 40 (33) ± 28; 39 (34) ± 28 | 14 (52) ± 37; 14 (58) ± 40 |
+| `d` before `ch`, `sh` | 83 (14) ± 18; 83 (15) ± 18 | 67 (2) ± 26; 69 (2) ± 27 | 62 (1) ± 35; 62 (1) ± 35 |
+| `d` before `k`, `t` | 0 (0) ± 0; 0 (0) ± 0 | 0 (0) ± 1; 0 (0) ± 1 | 2 (0) ± 4; 2 (0) ± 4 |
+| `d` before `a` | 91 (91) ± 35; 85 (94) ± 32 | 77 (42) ± 30; 74 (42) ± 28 | 109 (23) ± 46; 102 (24) ± 46 |
+| `d` before `o` | 28 (22) ± 8; 36 (22) ± 10 | 10 (7) ± 9; 12 (8) ± 10 | 6 (2) ± 3; 11 (2) ± 6 |
+| `y` before `ch`, `sh` | 87 (1) ± 31; 85 (1) ± 28 | 41 (1) ± 22; 43 (2) ± 26 | 97 (1) ± 48; 120 (2) ± 62 |
+| `y` before `k`, `t` | 71 (35) ± 19; 71 (38) ± 20 | 60 (21) ± 18; 60 (22) ± 18 | 58 (15) ± 11; 59 (16) ± 11 |
+| `y` before `a` | 3 (0) ± 4; 2 (0) ± 3 | 2 (0) ± 3; 3 (0) ± 3 | 4 (0) ± 4; 5 (0) ± 5 |
+| `y` before `o` | 12 (1) ± 8; 11 (0) ± 7 | 1 (0) ± 2; 1 (0) ± 2 | 2 (0) ± 3; 1 (0) ± 2 |
+| `s` before `ch`, `sh` | 15 (2) ± 7; 17 (3) ± 8 | 15 (1) ± 10; 13 (1) ± 8 | 9 (0) ± 9; 9 (0) ± 9 |
+| `s` before `k`, `t` | 0 (0) ± 1; 0 (1) ± 1 | 0 (0) ± 0; 0 (0) ± 0 | 1 (0) ± 2; 1 (0) ± 2 |
+| `s` before `a` | 18 (6) ± 9; 16 (8) ± 8 | 59 (10) ± 32; 51 (12) ± 27 | 80 (4) ± 56; 82 (4) ± 56 |
+| `s` before `o` | 42 (4) ± 12; 45 (6) ± 12 | 66 (3) ± 40; 74 (3) ± 47 | 36 (1) ± 24; 34 (1) ± 21 |
+| `t` before `ch`, `sh` | 21 (17) ± 12; 20 (15) ± 12 | 34 (3) ± 14; 32 (3) ± 14 | 16 (2) ± 8; 17 (2) ± 8 |
+| `o` before `ch`, `sh` | 27 (0) ± 14; 27 (1) ± 14 | 5 (1) ± 6; 6 (1) ± 7 | 7 (1) ± 6; 9 (1) ± 10 |
+| `p` before `ch`, `sh` | 0 (1) ± 1; 0 (1) ± 1 | 15 (3) ± 13; 12 (3) ± 12 | 4 (1) ± 4; 4 (1) ± 3 |
+| `cth`, `ckh`, `cph`, `cfh`, anywhere in the word | 34 (137) ± 22; 34 (139) ± 24 | 17 (52) ± 15; 18 (52) ± 16 | 11 (34) ± 15; 10 (36) ± 14 |
+| `t`, `k`, `p`, `f` just before `ch`, `sh`, anywhere | 209 (130) ± 28; 214 (132) ± 32 | 93 (37) ± 33; 90 (40) ± 35 | 45 (42) ± 15; 47 (45) ± 13 |
+
+- **Words in `ch` or `sh` without a tall letter further on** are all there in hands 2 and 3, bare or behind a sign. In hand 1, 70 ± 32 of 396 are not found. In hand 2 a third of those found are behind another sign: `t` (33 of 80 in ZL), `l` (25) or `p` (14).
+- **Those with a tall letter further on,** such as `chckhy`, seldom open the line in hands 2 and 3, even behind a sign: there is a choice of words too. In hand 1, 71 of the 94 expected are found.
+- **The sign fits the next one.** The surplus is mostly `y` before `ch`, `sh`, `k` and `t`, `d` before `ch` and `sh` (before `a` too in hands 2 and 3), and `s` before `o` and `a`.
+- **Crossed tall letters** (`cth`, `ckh`, `cph`, `cfh`) are three to four times rarer than expected in the first word. This is a lead, not a result.
+
+### Two controls
+
+**Other places.** The same reading for words in `d`, `y` or `s` that do not open the line and have no drawing beside them. There is no surplus to explain there, so the share is that of these words (their number in brackets).
+
+| Read as added, % of the words in `d`, `y` or `s` at this place | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|
+| First word of the line | 41 ± 6 (476); 39 ± 6 (476) | 38 ± 9 (408); 41 ± 9 (411) | 39 ± 13 (481); 41 ± 12 (506) |
+| Second word | 9 ± 8 (126); 7 ± 6 (146) | 8 ± 10 (65); 1 ± 6 (68) | 13 ± 13 (39); 14 ± 20 (42) |
+| Last word | 3 ± 2 (379); 3 ± 2 (404) | 1 ± 2 (159); 2 ± 2 (166) | 8 ± 11 (87); 4 ± 7 (89) |
+
+**Other signs.** The whole rule of the protocol, for the other signs that open at least 20 lines beyond their ordinary share.
+
+| Hand | Sign | Openings (surplus) | Added | Answers |
+|---|---|---|---|---|
+| 1 | `t` | 64 (34); 61 (34) | 16 [−11, 44]; 28 [−15, 70] | undecided · undecided · undecided |
+| 1 | `o` | 226 (68); 229 (69) | 85 [31, 140]; 79 [28, 129] | undecided · undecided · undecided |
+| 1 | `q` | 180 (63); 181 (63) | 3 [−4, 10]; 2 [−5, 8] | no · no · mostly |
+| 2 | `t` | 80 (63); 81 (64) | 54 [38, 71]; 58 [42, 74] | yes · no · undecided |
+| 2 | `p` | 31 (28); 27 (24) | 91 [43, 138]; 91 [30, 152] | undecided · no · undecided |
+| 3 | `t` | 56 (43); 54 (39) | 55 [−5, 115]; 47 [−8, 103] | undecided · undecided · undecided |
+
+The gesture may not be limited to `d`, `y` and `s`: `t` gets *oui* in hand 2 and is undecided in hands 1 and 3. These `t` and `p` do not look like unmarked starts of paragraphs. A reviewer found that none of the 111 lines that they open in hand 2 follows a short line (under three quarters of the median length of the lines of the page, in signs), while 64 of the 103 marked first lines do.
+
+### The leaning of the test
+
+Simulated books where a part of the surplus is a sign put before a word of the page and the rest is already so. The cells give the mean share read as added. In the first rows the sign is put only before `ch` or `sh`, for true shares of 30 to 70 % (20 books each). In the last row the simulated scribe does what we read: each sign added as often, before the same sorts of words. The cell then gives the true share first (40 books each). It is 73 and not 69.5 in hand 1 because the simulated surplus of each sign is the one published by study 163.
+
+| True share | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|
+| Only before `ch`, `sh`: 30 % | 38; 36 | 38; 38 | 40; 38 |
+| Only before `ch`, `sh`: 40 % | 45; 43 | 50; 49 | 50; 48 |
+| Only before `ch`, `sh`: 50 % | 58; 56 | 57; 57 | 59; 57 |
+| Only before `ch`, `sh`: 60 % | 65; 64 | 66; 66 | 69; 67 |
+| Only before `ch`, `sh`: 70 % | 77; 76 | 76; 75 | 78; 76 |
+| As we read it | 73 %: 68; 67 | 51 %: 49; 47 | 45 %: 48; 46 |
+
+The leaning depends on the gesture. If the signs were put only before `ch` or `sh`, our readings would stand for true shares of about 64, 45 and 36 % in hands 1, 2 and 3. If the scribes did what we read, the test is on average within 6 points of the truth, mostly below it. One book alone can be further off: by up to 16 points in a reviewer's run. Other gestures mislead the test far more: see the calibration in the protocol.
+
+### Not the end of a word cut at the margin
+
+If the opening sign were the end of a word cut at the end of the line above, that line would often end with a sign that rarely ends a word (less than 5 % of its uses inside lines). The line above is the one numbered just before, if its last word is readable. *Cut word* tells how often this would be: among the inner words that end with this sign, the share whose sign just before it rarely ends a word.
+
+| Before a line opened by | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|
+| `d` and `ch` or `sh` | 3 of 83 (cut word: 16 %); 3 of 83 (cut word: 16 %) | 2 of 66 (cut word: 94 %); 2 of 68 (cut word: 94 %) | 3 of 62 (cut word: 96 %); 1 of 62 (cut word: 96 %) |
+| `y` and `ch` or `sh` | 7 of 85 (cut word: 96 %); 8 of 84 (cut word: 95 %) | 0 of 41 (cut word: 99 %); 0 of 43 (cut word: 98 %) | 2 of 96 (cut word: 98 %); 2 of 119 (cut word: 52 %) |
+| `s` and `ch` or `sh` | 0 of 15 (cut word: 40 %); 1 of 17 (cut word: 42 %) | 1 of 15 (cut word: 91 %); 1 of 13 (cut word: 89 %) | 0 of 9 (cut word: 92 %); 0 of 9 (cut word: 92 %) |
+| another sign, % | 4.9; 5.3 | 3.8; 3.7 | 5.4; 2.1 |
+
+For `y`, and for `d` in hands 2 and 3, this explanation is very unlikely. For `d` in hand 1 the count could hardly tell. The 52 % for `y` in hand 3 comes from the limit of 5 %: there, `d` ends a word in 4.75 % of its uses in ZL and in 5.02 % in IT.
+
+### Not copied from the line starts just above
+
+Lines opened by `d`, `y` or `s` before `ch` or `sh`. In how many is the rest of the word already the first word of one of the three lines above on the page, with or without its first sign? The control takes the fourth to the sixth line above.
+
+| | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|
+| Lines | 185; 185 | 123; 125 | 168; 191 |
+| The rest is in one of the three lines above | 4; 4 | 8; 7 | 4; 7 |
+| Control: the 4th to the 6th line above | 6; 7 | 7; 8 | 9; 10 |
+
+Such copies are rare, and no more frequent than with lines further up. At f75r.42 to 45, the example of the report, a copy is possible.
+
+### Leads, not results
+
+- **The second word.** After a first word without `ch` or `sh` in its first two signs, the second word begins with `ch` or `sh` more often than after the same word inside the lines. Only first words found there at least three times are counted, with a second word that is an inner word. A sign put before a fixed text does not explain this.
+
+| Second words in `ch` or `sh`, seen (expected), lines | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|
+| After all these first words | 184 (110), 353; 194 (122), 374 | 192 (142), 401; 195 (150), 410 | 148 (103), 308; 151 (107), 320 |
+| After `daiin`, `dain`, `saiin`, `sain` | 32 (21), 69; 31 (19), 66 | 47 (33), 72; 45 (32), 69 | 80 (51), 122; 75 (50), 120 |
+
+- **A sign that stands alone.** In 13, 26 and 34 ordinary lines of hands 1, 2 and 3 in ZL (9, 17 and 9 in IT, 28 in both), a `d`, a `y` or a `s` opens the line and is separated from the next word, a usable one, as in f79r.20 `y.shal` and f83v.25 `y.shey`. ZL marks this space as doubtful in 59 of these 73 lines. The measure leaves them aside.
+
+**Not done.** Nobody looked at a photograph for this study. Is there a gap after the opening sign, or does it stand out into the margin? This is left for a test with its own protocol.
+
 ## Reproduce
 
 Python 3.9 or later, standard library only, no network, from the root of the repository.
@@ -292,10 +618,11 @@ Python 3.9 or later, standard library only, no network, from the root of the rep
 python3 -B research/2026-12-24-signe-ajoute/ajoute.py etalonner --verifier
 python3 -B research/2026-12-24-signe-ajoute/ajoute.py mesurer --verifier
 python3 -B research/2026-12-24-signe-ajoute/recompte.py
+python3 -B research/2026-12-24-signe-ajoute/apres_coup.py --verifier
 ```
 
-The calibration takes four to ten minutes on four cores, and must print `ETALONNAGE.json identique`. The other two commands take a few seconds and need `RESULTAT.json`, which `ajoute.py mesurer` writes. `recompte.py` recomputes everything from this note alone, with its own reader and its own search for the mixture (nested bisections instead of expectation-maximisation), then compares.
+The calibration takes four to ten minutes on four cores, and must print `ETALONNAGE.json identique`. The next two commands take a few seconds and need `RESULTAT.json`, which `ajoute.py mesurer` writes. The last one takes one or two minutes on four cores and must print `APRES_COUP.json identique`. `recompte.py` recomputes everything from this note alone, with its own reader and its own search for the mixture (nested bisections instead of expectation-maximisation), then compares.
 
 ## Credits
 
-Programs and texts: Claude (Anthropic), an AI assistant. The second program was written by five other instances of Claude, one after the other. They saw this note and a copy of the text in which the opening words had been replaced by simulated ones, not the first program. Others criticised the plan and the first program. No human has reviewed them. Text: ZL and IT transcriptions, see [NOTICE](../../NOTICE.md).
+Programs and texts: Claude (Anthropic), an AI assistant. The second program was written by five other instances of Claude, one after the other. They saw this note and a copy of the text in which the opening words had been replaced by simulated ones, not the first program. Others criticised the plan and the first program. No human has reviewed them. Transliterations: ZL by René Zandbergen and Gabriel Landini, IT by Takeshi Takahashi, with the contributors named in their headers ([credits](../../NOTICE.md)).

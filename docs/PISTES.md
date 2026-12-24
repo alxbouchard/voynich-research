@@ -2,6 +2,18 @@
 
 [Proposer un test avec des critères de décision](../.github/ISSUE_TEMPLATE/discriminating-test.md) · [Aider à retrouver une source](../sources/README.md) · [Consignes de contribution](../CONTRIBUTING.md)
 
+## 24 décembre 2026 · Décision après l’étude 167
+
+L’épreuve du [signe en tête de ligne](../research/2026-12-24-signe-ajoute/RAPPORT.md) est faite, avec un protocole publié avant le calcul. Elle lit un signe ajouté devant un mot ordinaire, le plus souvent `y` ou `d` : *surtout* chez le scribe 1, *oui* chez le 2, de justesse. Chez le 3, elle n’a pas tranché. Un premier signe changé explique moins d’un tiers des lignes en trop chez les trois. Ces réponses gardent un doute, car d’autres gestes peuvent donner le même mot. La règle 4 garde trois preuves sur quatre.
+
+On arrête cette épreuve : toutes les lignes des scribes 1, 2 et 3 ont servi. Les limites fixées d’avance ne bougeront pas, même là où la réponse est *indécise*.
+
+Trois questions restent ouvertes. Chacune demande un protocole publié d’avance :
+
+- **Le signe se voit-il à part ?** Sur les photos, y a-t-il un blanc après lui, ou sort-il dans la marge ? Personne ne l’a regardé pour cette étude, et il ne faut pas le faire avant le protocole.
+- **D’autres signes ?** Après coup, un `t` ajouté reçoit aussi *oui* chez le scribe 2.
+- **Pourquoi des mots comme `daiin` ?** Chez les scribes 2 et 3, ils ouvrent beaucoup trop de lignes. Après eux, et après d’autres premiers mots sans `ch` ni `sh` au début, le deuxième commence souvent par `ch` ou `sh`, chez les trois scribes (vu après coup). Un petit mot entier jouait peut-être le même rôle que le signe ajouté.
+
 ## 24 décembre 2026 · Décision après l’étude 166
 
 L’épreuve de [la place au-dessus](../research/2026-12-24-place-au-dessus/RAPPORT.md) est faite, avec un protocole publié avant le calcul. Dans la première ligne des paragraphes, `p` et `f` ont plus de place au-dessus d’eux que `k` et `t`, chez les scribes 1 et 2 comme chez le 3. La règle 8 garde trois preuves sur quatre.
