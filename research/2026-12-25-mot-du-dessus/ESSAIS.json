@@ -1,0 +1,343 @@
+{
+ "passages, sens habituel et autre sens": {
+  "ZL": {
+   "1": [
+    440,
+    337
+   ],
+   "2": [
+    367,
+    274
+   ],
+   "3": [
+    256,
+    220
+   ],
+   "ensemble": [
+    1063,
+    831
+   ]
+  },
+  "IT": {
+   "1": [
+    468,
+    360
+   ],
+   "2": [
+    369,
+    266
+   ],
+   "3": [
+    238,
+    207
+   ],
+   "ensemble": [
+    1075,
+    833
+   ]
+  }
+ },
+ "part qu'il faudrait": {
+  "ZL": {
+   "1": 0.234,
+   "2": 0.253,
+   "3": 0.141,
+   "ensemble": 0.218
+  },
+  "IT": {
+   "1": 0.231,
+   "2": 0.279,
+   "3": 0.13,
+   "ensemble": 0.225
+  }
+ },
+ "passages de l'épreuve": {
+  "ZL": {
+   "1": 373,
+   "2": 328,
+   "3": 224,
+   "ensemble": 925
+  },
+  "IT": {
+   "1": 395,
+   "2": 326,
+   "3": 203,
+   "ensemble": 924
+  }
+ },
+ "lignes mélangées, ZL": {
+  "réponse": "non",
+  "hasard_du_oui": 1.0,
+  "hasard_du_non": 0.0001,
+  "part": 0.0123,
+  "de": -0.0061,
+  "à": 0.0315,
+  "feuilles": 46,
+  "passages": 921,
+  "restes identiques": 15,
+  "restes identiques attendus": 16.1
+ },
+ "lignes mélangées, IT": {
+  "réponse": "non",
+  "hasard_du_oui": 1.0,
+  "hasard_du_non": 0.0,
+  "part": 0.0086,
+  "de": -0.0115,
+  "à": 0.027,
+  "feuilles": 46,
+  "passages": 930,
+  "restes identiques": 17,
+  "restes identiques attendus": 18.2
+ },
+ "livres fabriqués, sur 400": {
+  "reste intact": {
+   "0": {
+    "non": 400,
+    "part moyenne": -0.0034,
+    "restes identiques": 16.6,
+    "mesure de l'étude 174, scribes 1 et 2": [
+     -2.1,
+     -2.6
+    ]
+   },
+   "0.25": {
+    "non": 312,
+    "indécis": 87,
+    "oui": 1,
+    "part moyenne": 0.0496,
+    "restes identiques": 69.9,
+    "mesure de l'étude 174, scribes 1 et 2": [
+     -0.7,
+     -1.0
+    ]
+   },
+   "0.5": {
+    "oui": 192,
+    "indécis": 208,
+    "part moyenne": 0.1033,
+    "restes identiques": 122.8,
+    "mesure de l'étude 174, scribes 1 et 2": [
+     0.7,
+     0.7
+    ]
+   },
+   "0.75": {
+    "oui": 400,
+    "part moyenne": 0.1559,
+    "restes identiques": 176.1,
+    "mesure de l'étude 174, scribes 1 et 2": [
+     1.9,
+     2.0
+    ]
+   },
+   "1": {
+    "oui": 400,
+    "part moyenne": 0.2106,
+    "restes identiques": 230.7,
+    "mesure de l'étude 174, scribes 1 et 2": [
+     3.2,
+     3.5
+    ]
+   }
+  },
+  "reste retouché une fois sur deux": {
+   "0": {
+    "non": 400,
+    "part moyenne": -0.0041,
+    "restes identiques": 16.7,
+    "mesure de l'étude 174, scribes 1 et 2": [
+     -2.0,
+     -2.7
+    ]
+   },
+   "0.25": {
+    "non": 369,
+    "indécis": 31,
+    "part moyenne": 0.0418,
+    "restes identiques": 45.0,
+    "mesure de l'étude 174, scribes 1 et 2": [
+     -0.7,
+     -1.3
+    ]
+   },
+   "0.5": {
+    "indécis": 352,
+    "oui": 46,
+    "non": 2,
+    "part moyenne": 0.0874,
+    "restes identiques": 73.0,
+    "mesure de l'étude 174, scribes 1 et 2": [
+     0.2,
+     0.2
+    ]
+   },
+   "0.75": {
+    "oui": 387,
+    "indécis": 13,
+    "part moyenne": 0.1314,
+    "restes identiques": 100.7,
+    "mesure de l'étude 174, scribes 1 et 2": [
+     1.5,
+     1.2
+    ]
+   },
+   "1": {
+    "oui": 400,
+    "part moyenne": 0.1783,
+    "restes identiques": 128.4,
+    "mesure de l'étude 174, scribes 1 et 2": [
+     2.6,
+     2.9
+    ]
+   }
+  }
+ },
+ "vrais textes et programme de copie": {
+  "Divine Comédie, vers": {
+   "réponse": "non",
+   "hasard_du_oui": 1.0,
+   "hasard_du_non": 0.0,
+   "part": 0.0004,
+   "de": -0.0022,
+   "à": 0.003,
+   "feuilles": 100,
+   "passages": 13190,
+   "restes identiques": 276,
+   "restes identiques attendus": 272.8
+  },
+  "Divine Comédie, vers, recoupé trois mots plus loin": {
+   "réponse": "non",
+   "hasard_du_oui": 1.0,
+   "hasard_du_non": 0.0,
+   "part": -0.001,
+   "de": -0.0039,
+   "à": 0.002,
+   "feuilles": 100,
+   "passages": 13003,
+   "restes identiques": 220,
+   "restes identiques attendus": 213.7
+  },
+  "Macer, poème latin sur les plantes": {
+   "réponse": "non",
+   "hasard_du_oui": 1.0,
+   "hasard_du_non": 0.0,
+   "part": -0.0033,
+   "de": -0.01,
+   "à": 0.003,
+   "feuilles": 74,
+   "passages": 1856,
+   "restes identiques": 1,
+   "restes identiques attendus": 4.4
+  },
+  "Macer, poème latin sur les plantes, recoupé trois mots plus loin": {
+   "réponse": "non",
+   "hasard_du_oui": 1.0,
+   "hasard_du_non": 0.0,
+   "part": -0.0081,
+   "de": -0.0156,
+   "à": -0.0007,
+   "feuilles": 75,
+   "passages": 1828,
+   "restes identiques": 0,
+   "restes identiques attendus": 1.5
+  },
+  "Programme de copie (étude 79), pages A": {
+   "réponse": "non",
+   "hasard_du_oui": 1.0,
+   "hasard_du_non": 0.0,
+   "part": 0.0113,
+   "de": -0.0032,
+   "à": 0.0274,
+   "feuilles": 28,
+   "passages": 875,
+   "restes identiques": 9,
+   "restes identiques attendus": 10.7
+  },
+  "Programme de copie (étude 79), pages B": {
+   "réponse": "non",
+   "hasard_du_oui": 1.0,
+   "hasard_du_non": 0.0,
+   "part": 0.0035,
+   "de": -0.0061,
+   "à": 0.0144,
+   "feuilles": 20,
+   "passages": 1298,
+   "restes identiques": 7,
+   "restes identiques attendus": 14.5
+  }
+ },
+ "Nuremberg": {
+  "N1": {
+   "réponse": "non",
+   "hasard_du_oui": 1.0,
+   "hasard_du_non": 0.0,
+   "part": 0.0061,
+   "de": 0.0017,
+   "à": 0.0104,
+   "feuilles": 378,
+   "passages": 4425,
+   "restes identiques": 4,
+   "restes identiques attendus": 2.3
+  },
+  "N2": {
+   "réponse": "non",
+   "hasard_du_oui": 1.0,
+   "hasard_du_non": 0.0,
+   "part": 0.0003,
+   "de": -0.0116,
+   "à": 0.0121,
+   "feuilles": 52,
+   "passages": 527,
+   "restes identiques": 1,
+   "restes identiques attendus": 0.6
+  },
+  "N6": {
+   "réponse": "non",
+   "hasard_du_oui": 1.0,
+   "hasard_du_non": 0.0,
+   "part": 0.0101,
+   "de": -0.0052,
+   "à": 0.0256,
+   "feuilles": 32,
+   "passages": 305,
+   "restes identiques": 0,
+   "restes identiques attendus": 0.0
+  },
+  "N7": {
+   "réponse": "non",
+   "hasard_du_oui": 1.0,
+   "hasard_du_non": 0.0,
+   "part": -0.001,
+   "de": -0.0061,
+   "à": 0.0041,
+   "feuilles": 210,
+   "passages": 3317,
+   "restes identiques": 8,
+   "restes identiques attendus": 11.4
+  },
+  "N8": {
+   "réponse": "non",
+   "hasard_du_oui": 1.0,
+   "hasard_du_non": 0.0,
+   "part": 0.0044,
+   "de": -0.0059,
+   "à": 0.0138,
+   "feuilles": 60,
+   "passages": 937,
+   "restes identiques": 1,
+   "restes identiques attendus": 1.8
+  },
+  "N9": {
+   "réponse": "non",
+   "hasard_du_oui": 1.0,
+   "hasard_du_non": 0.0,
+   "part": 0.0025,
+   "de": -0.0005,
+   "à": 0.0054,
+   "feuilles": 389,
+   "passages": 9280,
+   "restes identiques": 27,
+   "restes identiques attendus": 20.5
+  }
+ }
+}
