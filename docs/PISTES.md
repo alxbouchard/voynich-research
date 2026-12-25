@@ -2,13 +2,22 @@
 
 [Proposer un test avec des critères de décision](../.github/ISSUE_TEMPLATE/discriminating-test.md) · [Aider à retrouver une source](../sources/README.md) · [Consignes de contribution](../CONTRIBUTING.md)
 
+## 25 décembre 2026 · Décision après l’étude 175
+
+L’épreuve du [mot du dessus](../research/2026-12-25-mot-du-dessus/RAPPORT.md) est faite, avec un protocole publié avant le calcul. Le premier mot d’une ligne est-il tiré de celui du dessus, en n’en changeant que le début ? *Non* : 3 passages sur 100, quand il en faudrait 22 pour créer l’ordre de la règle 11.
+
+On arrête cette mesure : toutes les lignes lisibles des scribes 1, 2 et 3 ont servi. Deux questions restent :
+
+- **Habitude ou contenu ?** L’ordre des débuts peut venir d’une habitude apprise pour les varier, ou d’un contenu placé en tête. Nous n’avons pas encore d’épreuve capable de les séparer.
+- **Un autre mot de la ligne du dessus ?** Le premier mot ressemble un peu plus à la ligne du dessus qu’aux autres lignes de la page. L’air de famille de deux lignes proches peut suffire. Une épreuve devrait d’abord retirer cet air de famille.
+
 ## 25 décembre 2026 · Décision après l’étude 174
 
 L’épreuve de [l’ordre des débuts de ligne](../research/2026-12-25-ordre-des-debuts/RAPPORT.md) est faite, avec un protocole publié avant le calcul. Le scribe 3 suit-il le même ordre que les scribes 1 et 2 ? *Oui*, comme prévu, mais ce *oui* est fragile. C’est une onzième règle, avec trois preuves sur quatre.
 
 On arrête de mesurer cet ordre sur les premiers signes : toutes les lignes lisibles des scribes 1, 2 et 3 ont servi. Deux questions restent. Chacune demande un protocole publié d’avance :
 
-- **Le premier mot d’une ligne est-il tiré de celui du dessus ?** Si le scribe ajoutait ou ôtait un signe (`okeey` donnerait `qokeey`), le reste du mot passerait aussi d’une ligne à l’autre. Ce reste n’a pas été compté. Seule la ressemblance globale des premiers mots l’a été, chez les scribes 1 et 2 : elle est nulle en moyenne, mais la règle 6 la fait baisser. Elle ne dit donc rien.
+- **Le premier mot d’une ligne est-il tiré de celui du dessus ?** Si le scribe ajoutait ou ôtait un signe (`okeey` donnerait `qokeey`), le reste du mot passerait aussi d’une ligne à l’autre. L’[étude 175](../research/2026-12-25-mot-du-dessus/RAPPORT.md) a posé la question ensuite : *non*. Cette page disait que ce reste n’avait pas été compté. C’était faux pour une partie des mots : l’[étude 167](../research/2026-12-24-signe-ajoute/METHODS.md#not-copied-from-the-line-starts-just-above) l’avait fait, sans rien voir.
 - **Où l’ordre s’arrête-t-il dans la ligne ?** Chez les scribes 1 et 2, on le voit au premier mot, moins au deuxième, plus au troisième (vu après coup). Le deuxième mot du scribe 3 n’a pas été regardé : il reste en réserve.
 
 ## 25 décembre 2026 · Décision après l’étude 173

@@ -2334,6 +2334,15 @@
     "report_sha256": "09603e2c069ba79e50bdeb8542a9d029c8ee37ccbc357f505b19706fce42a80b"
   },
   {
+    "id": "S175",
+    "title": "Le premier mot d’une ligne est-il tiré de celui du dessus ?",
+    "report": "research/2026-12-25-mot-du-dessus/RAPPORT.md",
+    "folder": "research/2026-12-25-mot-du-dessus",
+    "observation": "Protocole publié avant le calcul. Si le scribe reprenait le premier mot du dessus en n’en changeant que le début, `okeey` puis `qokeey`, le reste passerait d’une ligne à l’autre. *Non*, comme prévu : 3 passages sur 100 (de 1 à 5), quand il en faudrait 22 pour créer l’ordre des débuts de ligne. Le reste est identique 20 fois sur 925, et le hasard en donne 16. La règle 11 perd une explication. Il reste un air de famille entre lignes proches, dans un sens comme dans l’autre.",
+    "numbering": "title",
+    "report_sha256": "f6db873ec87dceb306bb98f865c689926694272396ec476bc14cdc3e8be4eba8"
+  },
+  {
     "id": "P51-extension",
     "title": "Phase 51 en pause après les deux entraînements engagés",
     "report": "voynich_phase51_longbudget/fin_deux_essais/RAPPORT.md",

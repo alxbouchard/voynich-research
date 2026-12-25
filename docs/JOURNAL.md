@@ -2,6 +2,17 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 25 décembre 2026 UTC · Étude 175, « Le premier mot d’une ligne est-il tiré de celui du dessus ? »
+
+Onzième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md), née de l’étude 174. Faite à la demande du responsable du dépôt.
+
+- **Avant le calcul.** Le [protocole](../research/2026-12-25-mot-du-dessus/PROTOCOLE.md), deux programmes, des essais et des textes de comparaison ont été publiés sur une branche au commit `31a42d91`. Il annonçait *non*, sans certitude.
+- **Résultat.** *Non* : le reste du premier mot vient du dessus dans 3 passages sur 100 (de 1 à 5), pour une limite de 8. Il en faudrait 22 pour créer l’ordre de la règle 11. Le second programme retrouve les 532 valeurs. La réponse ne change pas si l’on ôte une feuille, n’importe laquelle.
+- **Corrigé.** La page des règles et les pistes disaient que ce reste n’avait pas été compté. L’étude 167 l’avait fait pour une partie des mots, que l’épreuve laisse de côté.
+- **Suite.** La règle 11 garde trois preuves sur quatre et perd une explication. On arrête cette mesure ([décision](PISTES.md)).
+
+Les guides comptent maintenant 175 études.
+
 ## 25 décembre 2026 UTC · Étude 174, « D’une ligne à la suivante, le scribe 3 suit-il le même ordre que les scribes 1 et 2 ? »
 
 Dixième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md), née d’une piste de l’étude 164.

@@ -1,6 +1,8 @@
 # Methods · Is the first word of a line made from the one above?
 
-**Published before the answer was computed.** [Protocol, in French](PROTOCOLE.md) · [Program](dessus.py) · [Second program](recompte.py) · [Trials](ESSAIS.json)
+**Published before the answer was computed.** [Report, in French](RAPPORT.md) · [Results](RESULTAT.json) · [Protocol, in French](PROTOCOLE.md) · [Program](dessus.py) · [Second program](recompte.py) · [Trials](ESSAIS.json) · [Later calculations](apres_coup.py) and [their output](APRES_COUP.json)
+
+**Result.** *No*: P = 0.030 (0.012 to 0.047), under the limit of 0.08 in all of the 20,000 draws. Apart from this line, the links above, [Results](#results) and the last command, this page is the one published in commit `31a42d91`.
 
 ## Idea
 
@@ -93,6 +95,62 @@ They are printed with P and its 5 % to 95 % bounds, and nothing is concluded fro
 - **Hands and sheets.** The hands are those of Lisa Fagin Davis, not proven here. ZL and IT describe the same pages: they are not two proofs.
 - **One author.** The same AI assistant wrote both programs. The second reads the files, computes the measure and draws the sheets with its own code. It was written from this page, but not by another person.
 
+## Results
+
+Counts are averaged over ZL and IT, except in the rows of one transcription. "Identical rests" are the passages where step 3 of the measure gives 1.
+
+| Passages read | Number | P | 5 % to 95 % | Identical rests | Same, by chance |
+|---|---:|---:|---:|---:|---:|
+| **The test: usual way, three hands** | 924.5 | 0.030 | 0.012 to 0.047 | 20 | 15.8 |
+| the same, hand 1 alone | 384 | 0.025 | 0.001 to 0.047 | 6.5 | 6.5 |
+| the same, hand 2 alone | 327 | 0.044 | 0.003 to 0.084 | 9.5 | 5.9 |
+| the same, hand 3 alone | 213.5 | 0.018 | −0.025 to 0.052 | 4 | 3.4 |
+| the same, ZL alone | 925 | 0.030 | 0.012 to 0.047 | 20 | 15.4 |
+| the same, IT alone | 924 | 0.030 | 0.010 to 0.048 | 20 | 16.3 |
+| Usual way, with those already counted by study 167 | 1,069 | 0.039 | 0.025 to 0.052 | 21.5 | 18.3 |
+| The other way, three hands | 832 | 0.050 | 0.029 to 0.070 | 31.5 | 18.2 |
+| the same, hand 1 alone | 348.5 | 0.030 | −0.003 to 0.065 | 10 | 6.7 |
+| the same, hand 2 alone | 270 | 0.069 | 0.032 to 0.110 | 10 | 5.8 |
+| the same, hand 3 alone | 213.5 | 0.059 | 0.023 to 0.105 | 11.5 | 5.7 |
+| All passages where the first sign changes | 2,140 | 0.041 | 0.029 to 0.052 | 60 | 42.1 |
+| The same, any word of the line above | 2,141.5 | 0.067 | 0.046 to 0.087 | 392 | 346.7 |
+| `o` then `q` | 118.5 | 0.053 | −0.004 to 0.107 | 3 | 2.9 |
+| `q` then `o` | 66.5 | 0.113 | 0.016 to 0.218 | 7 | 2.1 |
+| `d` then `q` | 112 | 0.034 | −0.035 to 0.095 | 0 | 0.3 |
+| `q` then `d` | 59.5 | 0.037 | −0.063 to 0.116 | 0 | 0.3 |
+| `q` then `y` | 67 | 0.109 | 0.049 to 0.179 | 3 | 1.6 |
+| `y` then `q` | 31 | −0.053 | −0.138 to 0.035 | 0 | 0.5 |
+| `y` then `d` | 103 | 0.032 | −0.019 to 0.085 | 2.5 | 1.3 |
+| `d` then `y` | 67.5 | 0.086 | 0.020 to 0.163 | 2 | 2.3 |
+
+- **The answer is no**, for the three hands together. The second program finds the same values: 532 compared, none different, with a tolerance of 0.006 for the bounds and 0.01 for the shares of draws, because the two programs do not draw the same sheets.
+- **Hand 2 alone** would leave a small doubt: its upper bound is 0.084, just above the limit. It would need 0.25 to 0.28.
+- **At most, about a quarter.** If all of P came from the gesture, its upper bound (0.047) would be what our fabricated books give for a quarter of the order (0.050, or 0.042 with one more change).
+- **It does not follow the order.** P is not larger in the usual way than in the other one.
+- **The wider reading** (any word of the line above) gives 0.067. It was not tested against anything, and nothing is concluded from it.
+
+### Added after seeing the answer
+
+Program: `apres_coup.py`. The second program does not recount these numbers.
+
+**Is the small resemblance tied to the line just above?** All passages where the first sign changes, for two lines of the same paragraph one to five lines apart. The control words are six lines away or more, so that the distances can be compared with one another.
+
+| Distance | Number | P | 5 % to 95 % | Identical rests | Same, by chance |
+|---|---:|---:|---:|---:|---:|
+| 1 line apart | 2,139 | 0.044 | 0.031 to 0.056 | 60 | 44.2 |
+| 2 lines apart | 1,389 | 0.027 | 0.011 to 0.043 | 41 | 36.6 |
+| 3 lines apart | 1,052.5 | 0.011 | −0.004 to 0.025 | 23 | 22.8 |
+| 4 lines apart | 782.5 | 0.024 | 0.004 to 0.044 | 19 | 20.5 |
+| 5 lines apart | 608.5 | −0.003 | −0.020 to 0.015 | 8 | 13.5 |
+
+It fades within a few lines. This looks like the family likeness of neighbouring lines met in studies [171](../2026-12-25-ligne-par-ligne/METHODS.md) and [174](../2026-12-25-ordre-des-debuts/METHODS.md#added-after-seeing-the-answer), not like a copy of the word just above.
+
+**Identical rests only.** Usual way, one line apart, same control: 21.5 seen, 21.1 expected, P = 0.000 (−0.009 to 0.009).
+
+**Usual way minus the other way**, with the same sheets drawn on both sides: −0.011 (−0.037 to 0.013).
+
+**One sheet left out**, each of the 46 in turn. P goes from 0.025 (without M5) to 0.033 (without M4), the highest upper bound is 0.050, and the answer stays *no* every time.
+
 ## Reproduce
 
 From the root of the repository, with Python 3.9 or later and no other library:
@@ -101,9 +159,10 @@ From the root of the repository, with Python 3.9 or later and no other library:
 python3 -B research/2026-12-25-mot-du-dessus/dessus.py --essais
 python3 -B research/2026-12-25-mot-du-dessus/dessus.py
 python3 -B research/2026-12-25-mot-du-dessus/recompte.py
+python3 -B research/2026-12-25-mot-du-dessus/apres_coup.py
 ```
 
-The first command takes about half a minute on four cores and rewrites `ESSAIS.json`. The second runs the test in a few seconds and writes `RESULTAT.json`. The third compares. The Nuremberg lines need the archive described in the notes of [study 169](../2026-12-25-scribes-de-nuremberg/METHODS.md): `dessus.py --nuremberg labels.zip`.
+The first command takes about half a minute on four cores and rewrites `ESSAIS.json`. The second runs the test in a few seconds and writes `RESULTAT.json`. The third compares. The fourth, added after the answer, takes a few seconds. The Nuremberg lines need the archive described in the notes of [study 169](../2026-12-25-scribes-de-nuremberg/METHODS.md): `dessus.py --nuremberg labels.zip`.
 
 The *Divine Comedy* and Macer's *De viribus herbarum* were already in this repository. The Nuremberg letterbooks are not copied here. Credits are in [NOTICE.md](../../NOTICE.md).
 
