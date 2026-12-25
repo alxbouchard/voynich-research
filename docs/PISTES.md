@@ -2,6 +2,15 @@
 
 [Proposer un test avec des critères de décision](../.github/ISSUE_TEMPLATE/discriminating-test.md) · [Aider à retrouver une source](../sources/README.md) · [Consignes de contribution](../CONTRIBUTING.md)
 
+## 25 décembre 2026 · Décision après l’étude 170
+
+L’épreuve du [petit `dy`](../research/2026-12-25-petit-dy/RAPPORT.md) est faite, avec un protocole publié avant de lire les mots. Au bout des lignes des scribes 1 et 2, ce `dy` n’est pas, en général, la fin d’un mot coupé : il vient après un mot complet.
+
+On arrête de compter les mots placés avant ce `dy` : ils sont tous connus maintenant. Deux questions restent :
+
+- **Un petit mot à part, ou un bout ajouté au mot d’avant ?** Un compte ajouté après coup penche un peu vers le petit mot. Pour trancher, il faudrait regarder les photos : le blanc est-il aussi large qu’entre deux mots ? L’écriture est-elle plus serrée ?
+- **Les mots en `dy` d’un seul tenant.** Au bout des lignes, bien plus de mots ont `y`, `l`, `n`, `r` ou `s` juste avant leur `dy` (`oldy`) : 23 à 38 sur 100, contre 1 à 16 à l’intérieur. `dy` pourrait donc aussi s’y coller à un mot complet. C’est vu en préparant l’épreuve, pas éprouvé.
+
 ## 25 décembre 2026 · Décision après l’étude 169
 
 L’épreuve des [scribes de Nuremberg](../research/2026-12-25-scribes-de-nuremberg/RAPPORT.md) est faite, avec un protocole publié avant d’ouvrir les registres. Chez ces six scribes, remplir des lignes de prose n’a pas suffi à produire les règles 3, 4 et 6. Pour la 5, la réponse est *non retrouvée*, mais on ne peut pas encore conclure. Les règles 1, 2 et 7 se retrouvent chez eux : un scribe ordinaire peut les suivre. Aucune règle ne gagne sa quatrième preuve.

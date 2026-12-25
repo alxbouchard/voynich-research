@@ -2,6 +2,18 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 25 décembre 2026 UTC · Étude 170, « Au bout des lignes, le petit `dy` fait-il partie du mot d’avant ? »
+
+Septième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md), à côté de la règle 5. Écrit seul, `dy` est trois fois plus fréquent au bout des lignes que par hasard ([fiche 56](https://github.com/alxbouchard/voynich-research/issues/56)). Est-ce la fin d’un mot coupé (`che dy` pour `chedy`), ou vient-il après un mot complet ?
+
+- **Avant le calcul.** Le [protocole](../research/2026-12-25-petit-dy/PROTOCOLE.md), deux programmes et des essais dont on connaît la réponse ont été publiés sur une branche au commit `d495e52c`. Les mots placés avant ce `dy` ont été lus ensuite. Au moins quatre étaient déjà cités dans le dépôt.
+- **Résultat.** *Surtout entier*, comme annoncé, pour les scribes 1 et 2 réunis et pour chacun : en général, ce `dy` n’est pas la fin d’un mot coupé. Un seul mot sur 42 dans ZL, et 3 sur 73 dans IT, finissent par `e`, `o`, `ch` ou `sh`, comme le font la plupart des mots coupés. La réponse reste la même sans les quatre mots déjà cités et quelle que soit la feuille qu’on ôte. Le second programme ne trouve aucun écart.
+- **Ajouté après coup**, dans `apres_coup.py` : le mot placé avant ce `dy` commence plutôt comme un avant-dernier mot de ligne. C’est un indice faible pour un petit mot à part.
+- **Relecture.** Une autre instance de Claude a refait les comptes avec son propre programme : mêmes cas, mêmes nombres. Elle a fait corriger des phrases trop fortes. L’indice ci-dessus s’appuyait aussi sur la rareté de `m` et `g` avant ce `dy`, qui ne prouve rien. Et le rapport ne disait pas que la réponse vaut seulement pour les scribes 1 et 2.
+- **Suite.** On ne sait pas à quoi servait ce `dy`. Le blanc est celui des transcripteurs, pas une mesure sur photo ([décision](PISTES.md)).
+
+La page des règles reçoit ce résultat dans la liste des épreuves et dans « D’autres observations ». Aucune des dix règles ne change. Les guides comptent maintenant 170 études.
+
 ## 25 décembre 2026 UTC · Étude 169, « Suffit-il de remplir des lignes de prose pour faire apparaître nos règles ? »
 
 Sixième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md). Quatre règles touchent la ligne (3 à 6). Est-ce simplement ce qui arrive quand un scribe remplit des lignes ? Nous comptons huit règles chez six scribes de Nuremberg, qui écrivaient en allemand le courrier de la ville entre 1408 et 1423.

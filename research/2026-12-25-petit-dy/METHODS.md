@@ -1,6 +1,8 @@
 # Methods · A lone `dy` at the line end: was it part of the word before?
 
-**Published before the deciding words are opened.** [Protocol, in French](PROTOCOLE.md) · [Program](dy.py) · [Second program](recompte.py) · [Trials with a known answer](ESSAIS.json)
+**Published before the deciding words were opened.** [Report, in French](RAPPORT.md) · [Protocol, in French](PROTOCOLE.md) · [Program](dy.py) · [Second program](recompte.py) · [Added afterwards](apres_coup.py) · [Trials with a known answer](ESSAIS.json) · [Results](RESULTAT.json) · [Counts added afterwards](APRES_COUP.json)
+
+**Result.** *Mostly whole* (*surtout entier*), for scribes 1 and 2 together and for each of them. In general, this `dy` was not the end of a split word: it came after a complete word. Nothing is said about scribe 3. Details are in [Results](#results). Apart from these lines, that section and the end of *Commands*, this page is the one published in commit `d495e52c`.
 
 ## What was seen before publication
 
@@ -91,6 +93,83 @@ Words that end in `dy` without a space are not the same at line ends. There, 38 
 - The question bears on 2 lines out of 100, and on two scribes.
 - Claude (Anthropic) wrote and checked this study. No human has reviewed it.
 
+## Results
+
+*Added after the computation.*
+
+**Order of events, 25 December 2026, UTC.** The protocol was committed as [`d495e52c`](https://github.com/alxbouchard/voynich-research/commit/d495e52c19773afb48411157e281620aea2ca80b) at 05:12:30, pushed, and compared with the online files. Then `dy.py` ran from a clone of that commit, from 05:12:50 to 05:13:09. The second program ended at 05:13:19.
+
+**Answer: *mostly whole* (*surtout entier*)** for scribes 1 and 2 together, for scribe 1 and for scribe 2. This is what we expected. Share of split words, in %, with its margin:
+
+| Calculation | Scribes 1 and 2 | Scribe 1 | Scribe 2 |
+|---|---:|---:|---:|
+| ZL, last sign | 0.0 [0.0, 5.2] | 1.1 [0.0, 12.2] | 0.0 [0.0, 0.0] |
+| ZL, `n`, `y` or `m` | 0.0 [0.0, 14.2] | 0.0 [0.0, 9.6] | 3.3 [0.0, 31.3] |
+| IT, last sign | 0.0 [0.0, 6.0] | 1.1 [0.0, 9.9] | 0.0 [0.0, 7.9] |
+| IT, `n`, `y` or `m` | 1.5 [0.0, 20.9] | 0.0 [0.0, 10.5] | 10.4 [0.0, 37.4] |
+| ZL, cases (sheets) | 42 (25) | 23 (17) | 19 (8) |
+| IT, cases (sheets) | 73 (32) | 43 (22) | 30 (10) |
+
+The answer stays the same without the four words already quoted, and without any one of the sheets (32 for the two scribes together, 22 and 10 for each). The second program finds the same words, cases, shares and answers. Its margins come from other random draws and agree within the tolerance set in `recompte.py`.
+
+A margin of [0.0, 0.0] does not mean certainty. All 19 words of scribe 2 in ZL end like whole words, so no draw can give anything else. With so few words, a share of 10 % (likelihood) to 18 % (exact binomial bound) is still possible.
+
+A simpler view of the same words, by their last sign:
+
+| Words that end in `e`, `o`, `ch` or `sh` | Before this `dy` | Split by us, inside, % | Split by us, line ends, % | Whole, % |
+|---|---:|---:|---:|---:|
+| ZL, scribe 1 | 1 of 23 | 81.3 | 57.8 | 2.7 |
+| ZL, scribe 2 | 0 of 19 | 95.7 | 73.3 | 0.0 |
+| IT, scribe 1 | 2 of 43 | 81.6 | 58.2 | 3.2 |
+| IT, scribe 2 | 1 of 30 | 95.3 | 74.1 | 0.0 |
+
+**Announced, without a decision.** Scribes 1 and 2 together. A star marks an *undecided* result.
+
+| Scribes 1 and 2, share of split words, in % | Cases | Last sign | `n`, `y` or `m` | Seen elsewhere |
+|---|---:|---:|---:|---:|
+| ZL, line end, sure space (the decision) | 42 | 0.0 [0.0, 5.2] | 0.0 [0.0, 14.2] | 0.0 [0.0, 0.0] |
+| IT, line end (the decision) | 73 | 0.0 [0.0, 6.0] | 1.5 [0.0, 20.9] | 0.0 [0.0, 0.0] |
+| ZL, the same, split words taken at line ends | 42 | 0.0 [0.0, 5.9] | 0.0 [0.0, 15.5] | 0.0 [0.0, 3.2] |
+| IT, the same, split words taken at line ends | 73 | 0.0 [0.0, 7.4] | 2.0 [0.0, 22.7] | 0.0 [0.0, 0.0] |
+| ZL, line end, doubtful space | 23 | 0.0 [0.0, 0.0] | 0.0 [0.0, 0.0] | 0.0 [0.0, 0.0] |
+| ZL, inside, sure space | 96 | 1.1 [0.0, 4.9] | 0.0 [0.0, 15.7] | 1.6 [0.0, 10.1] |
+| IT, inside | 118 | 0.5 [0.0, 3.3] | 0.3 [0.0, 16.2] | 0.1 [0.0, 4.8] |
+| ZL, inside, doubtful space | 34 | 0.0 [0.0, 10.8] | 22.0 [0.0, 55.4] * | 4.1 [0.0, 20.6] |
+
+So the word before a lone `dy` is mostly whole inside the lines too, after a sure space. The line end has more of these `dy`. Whether they are of the same kind was not tested. Scribe 3 has too few cases, 3 in ZL (`qokar`, `qofain`, `chcphy`) and 9 in IT (`qokar`, `okey`, `qofain`, `dal`, `alo`, `oty`, `oteey`, `okal`, `chcfhy`).
+
+### Added after the result
+
+`apres_coup.py` writes `APRES_COUP.json`. These counts explain; they decide nothing. They were chosen after the words had been read.
+
+**The word before this `dy` begins rather like a next-to-last word.** Lines of three words or more, in a paragraph that continues. Lines that end in `dy` are left out of the two references. Margins: 2,000 draws of sheets.
+
+| Scribes 1 and 2, out of 100 | Text | Before this `dy` | Last words | Next-to-last words |
+|---|---|---:|---:|---:|
+| end in `m` or `g` | ZL | 2.4 [0.0, 8.6] | 14.9 [11.7, 18.7] | 2.1 [0.9, 3.7] |
+| end in `m` or `g` | IT | 2.7 [0.0, 9.1] | 15.1 [11.9, 19.0] | 2.0 [0.9, 3.5] |
+| begin with `q`, `ch` or `sh` | ZL | 42.9 [27.8, 58.5] | 24.2 [21.4, 26.8] | 39.2 [34.4, 44.3] |
+| begin with `q`, `ch` or `sh` | IT | 42.5 [29.7, 54.5] | 24.4 [21.7, 27.0] | 39.2 [34.3, 44.2] |
+| end in `dy` | ZL | 14.3 [3.1, 23.4] | 12.3 [9.4, 15.0] | 18.0 [11.4, 24.2] |
+| end in `dy` | IT | 16.4 [9.1, 23.8] | 12.0 [9.2, 14.6] | 17.9 [11.4, 24.0] |
+| begin with `a`, `d`, `l` or `r` | ZL | 33.3 [18.4, 48.9] | 32.6 [29.7, 35.6] | 22.7 [20.1, 25.5] |
+| begin with `a`, `d`, `l` or `r` | IT | 24.7 [13.8, 36.2] | 32.8 [29.6, 36.2] | 22.2 [19.7, 25.0] |
+| *number of words* | ZL | 42 | 2046 | 1973 |
+| *number of words* | IT | 73 | 2050 | 1974 |
+
+If this `dy` were a piece added to the last word of the line, the word before it would be that last word. Last words begin with `q`, `ch` or `sh` less often than next-to-last words. On this count the word before this `dy` looks like a next-to-last word, which points to a small word of its own.
+
+The clue is weak. The method of this study, applied to all first signs, gives the share of these words that begin like last words: 0 [0, 76] % in ZL, undecided, and 0 [0, 28] % in IT. The rarity of `m` and `g` proves nothing: before a `dy` joined to a word at a line end, they stand 0 times in 252 (ZL) and once in 245 (IT). The other two traits do not decide. The cases of ZL are also cases of IT, so the two editions are not two proofs.
+
+**Not just any small word comes to the line end.** Words of one or two signs, scribes 1 to 3 together. In brackets, the number expected if the words of each line were shuffled. A dash: fewer than five expected.
+
+| Word | `am` | `dy` | `d` | `al` | `cthy` | `y` | `s` | `ol` | `ar` | `shy` | `or` | `r` | `chy` | `l` | `o` | `cho` | `sho` |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| ZL, seen (expected) | 45 (5.5) | 72 (22.6) | 10 (5.0) | 27 (15.3) | 23 (12.4) | 31 (19.7) | 30 (28.3) | 37 (43.5) | 21 (24.4) | 7 (10.0) | 15 (28.9) | 6 (11.5) | 6 (13.9) | 1 (12.2) | 1 (10.6) | 1 (6.9) | 0 (12.6) |
+| IT, seen (expected) | 46 (5.5) | 82 (22.5) | – | 32 (15.0) | 24 (13.4) | 16 (10.7) | 32 (21.8) | 42 (43.3) | 19 (21.7) | 7 (10.5) | 13 (26.8) | 5 (6.5) | 6 (13.5) | – | – | 1 (6.0) | 0 (13.0) |
+
+**What stays open.** What this `dy` was for. Whether the space is really there: the photographs were not used. Whether `dy` was also joined to complete words at line ends (see *Seen while preparing*).
+
 ## Commands
 
 Python 3.9 or later, standard library only, no network, about one minute on four cores. From this folder:
@@ -100,9 +179,10 @@ python3 -B dy.py --essais        # known answers
 python3 -B recompte.py --essais  # second program, references only
 ```
 
-Once this page is published, and only then:
+Once this page was published, and only then:
 
 ```sh
 python3 -B dy.py                 # RESULTAT.json
 python3 -B recompte.py
+python3 -B apres_coup.py --verifier   # added afterwards: recounts and compares with APRES_COUP.json
 ```
