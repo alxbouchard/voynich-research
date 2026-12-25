@@ -2,6 +2,19 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 25 décembre 2026 UTC · Étude 176, « La recette : quelques gestes simples suffisent-ils pour écrire comme les scribes ? »
+
+Douzième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md). Faite à la demande du responsable du dépôt.
+
+- **Avant l’épreuve.** Le [protocole](../research/2026-12-25-recette/PROTOCOLE.md), la recette, deux programmes et des essais ont été publiés sur une branche au commit `af34f20f`. La moitié des feuilles des scribes 1 et 2, et toutes celles des 3, 4 et 5, étaient fermées.
+- **La recette.** Elle retrouve 9 règles sur 11 chez le scribe 1, 11 sur 11 chez le 2 et 8 sur 10 chez le 3. Six lui ont été dictées. Des cinq autres, deux sortent chez les trois scribes, deux chez une partie d’entre eux. La 11 n’est pas vraiment expliquée.
+- **`q` surtout sous un signe court.** *Oui* chez les scribes 4 et 5, de justesse (3 lignes sur 41 contre 10 sur 41, hasard 3 sur 100), et *oui* chez le 3. Chez les 4 et 5, c’est fragile : 13 lignes en `q` seulement.
+- **L’accord entre deux mots vient-il surtout des habitudes du mot ?** *Indécis* : 55 % dans ZL, 49,7 % dans IT, pour une limite de 50. Le protocole annonçait *oui*.
+- **Recompté.** Le second programme retrouve les 146 valeurs de ces deux épreuves. Il ne recompte pas la note de la recette.
+- **Suite.** Aucune règle ne gagne de preuve. On arrête ces deux mesures ([décision](PISTES.md)).
+
+Les guides comptent maintenant 176 études.
+
 ## 25 décembre 2026 UTC · Étude 175, « Le premier mot d’une ligne est-il tiré de celui du dessus ? »
 
 Onzième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md), née de l’étude 174. Faite à la demande du responsable du dépôt.

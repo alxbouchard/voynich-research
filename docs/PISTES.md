@@ -2,6 +2,17 @@
 
 [Proposer un test avec des critères de décision](../.github/ISSUE_TEMPLATE/discriminating-test.md) · [Aider à retrouver une source](../sources/README.md) · [Consignes de contribution](../CONTRIBUTING.md)
 
+## 25 décembre 2026 · Décision après l’étude 176
+
+[La recette](../research/2026-12-25-recette/RAPPORT.md) est faite, avec un protocole publié avant l’épreuve. Un scribe imaginaire à quatre gestes retrouve 9 règles sur 11 chez le scribe 1, 11 sur 11 chez le 2 et 8 sur 10 chez le 3. Mais on lui en a dicté six.
+
+On arrête les deux épreuves qui l’accompagnaient : toutes les lignes lisibles des cinq scribes ont servi pour `q` sous un signe court, et toutes celles des scribes 1 à 3 pour l’accord entre deux mots. Quatre questions restent :
+
+- **D’où viennent les mots ?** La recette les prend dans le manuscrit. C’est le plus gros trou.
+- **Qu’est-ce qui fait le reste de l’ordre des débuts ?** (règle 11). Les deux évitements connus en donnent environ 30 % (compté après coup).
+- **Un geste de copie suffirait-il pour les mots répétés du scribe 3 ?** Il ne devrait pas casser les autres règles. Un programme qui recopie et retouche ([étude 79](../research/2026-12-19-fabrication/RAPPORT.md)) en rate deux ou trois.
+- **Les dosages sont-ils propres à chaque scribe ?** Les compter sur une moitié de ses feuilles, puis juger sur l’autre. Tout a déjà été vu : cela mesurerait leur stabilité, sans prouver qui écrivait.
+
 ## 25 décembre 2026 · Décision après l’étude 175
 
 L’épreuve du [mot du dessus](../research/2026-12-25-mot-du-dessus/RAPPORT.md) est faite, avec un protocole publié avant le calcul. Le premier mot d’une ligne est-il tiré de celui du dessus, en n’en changeant que le début ? *Non* : 3 passages sur 100, quand il en faudrait 22 pour créer l’ordre de la règle 11.
