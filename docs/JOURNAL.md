@@ -2,6 +2,16 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 25 décembre 2026 UTC · Étude 172 · Correction : la différence entre les dessins était déjà connue
+
+L’étude 172 ne citait pas [Koen Gheuens et Cary Rapaport](https://herculeaf.wordpress.com/2024/04/17/can-we-sort-plants-in-herbal-a-and-herbal-b-based-on-images-alone/), qui avaient montré cette différence en avril 2024 avec bien plus de critères. Nous n’avions pas cherché de travail antérieur avant le test. Correction faite avec l’accord du responsable du dépôt.
+
+- **Pages corrigées**, par rapport au commit `370c3728` : le [rapport](../research/2026-12-25-dessins-et-scribes/RAPPORT.md) (après la ligne 14), la [méthode](../research/2026-12-25-dessins-et-scribes/METHODS.md) (après la ligne 26), la page [Les règles des scribes](REGLES_DES_SCRIBES.md) (ligne 68) et l’[index](../DECOUVERTES.md) (ligne 125).
+- **Effet.** Les comptes ne changent pas. Mais le test retrouve une partie d’un résultat connu, il n’ouvre pas une piste nouvelle.
+- **Ajouté.** Leur exception du huitième cahier : le scribe 5 y écrit à côté de plantes du genre A. Et une vérification faite après coup : sans une des seize feuilles, l’écart garde le même sens, mais le hasard passe notre limite neuf fois sur seize.
+
+Aucune des dix règles ne change.
+
 ## 25 décembre 2026 UTC · Étude 173, « En allant à la ligne, le scribe tenait-il déjà le mot suivant ? »
 
 Neuvième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md), à côté de la règle 3.

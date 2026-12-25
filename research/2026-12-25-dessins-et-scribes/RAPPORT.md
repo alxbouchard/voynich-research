@@ -13,6 +13,8 @@ Lisa Fagin Davis distingue cinq mains dans le Voynich. Mais écrire et dessiner 
 
 C’est une piste, pas une règle de plus.
 
+**Correction du 25 décembre 2026.** Cette différence était déjà connue, et la [première version](https://github.com/alxbouchard/voynich-research/blob/36e7b57ca6ff4c5f257369774922d451291231b5/research/2026-12-25-dessins-et-scribes/RAPPORT.md) de ce rapport ne le disait pas. [Koen Gheuens et Cary Rapaport](https://herculeaf.wordpress.com/2024/04/17/can-we-sort-plants-in-herbal-a-and-herbal-b-based-on-images-alone/) l’ont montrée en avril 2024. Ils ont examiné près de cent critères, sans compter la couleur, et gardé les plus parlants. Le plus souvent, le dessin seul suffit alors à dire si une plante est sur une page A ou sur une page B. Dans nos quatre cahiers, les pages A sont du scribe 1, les pages B des scribes 2 et 5. Notre test ne retrouve donc qu’une petite partie de leur résultat. Chez les scribes 2 et 5, nos fleurs couvrent dix de leurs onze pages à « marguerites », et onze autres pages. Nous aurions dû chercher leur travail avant.
+
 ## Comment nous avons fait
 
 1. **Un premier regard**, sur deux pages de chacune des 16 feuilles. Il n’était pas à l’aveugle : l’écriture et les numéros se voyaient. Parmi six traits, les fleurs, les racines et la place du texte différaient.
@@ -27,6 +29,8 @@ Texte et dessins semblent organisés ensemble, feuille par feuille. Trois explic
 - une même personne dessinait toujours pour le même scribe ;
 - une seule personne dessinait tout, mais à deux moments ou d’après deux modèles.
 
+**Le dessin ne suit pas toujours celui qui écrit** (ajouté avec la correction, d’après Gheuens et Rapaport). Dans le cahier H, le huitième, le scribe 5 écrit la variété B à côté de deux plantes du genre A, f57r et f66v. Dans le cahier F, il écrit à côté de marguerites du genre B, sur le f48. Cela gêne les deux premières explications.
+
 Un seul cas devient moins probable : des dessins faits d’un trait, puis des feuilles données au hasard aux scribes.
 
 **On ne peut pas compter les personnes.** Cela ne prouve pas non plus les cinq mains.
@@ -37,6 +41,7 @@ Un seul cas devient moins probable : des dessins faits d’un trait, puis des f
 - **Le découpage.** L’assistant qui a découpé les images connaissait les pages et la question. Quelques bouts de lettres restaient visibles.
 - **Les mêmes feuilles.** Les pages du test sont nouvelles, mais pas leurs feuilles. Ce n’est pas une confirmation indépendante.
 - **Peu de feuilles.** Dix pour le scribe 1, cinq pour le 2, une seule pour le 5.
+- **Une feuille de moins.** Si l’on ôte une des seize feuilles, l’écart reste du même côté. Mais neuf fois sur seize, le hasard fait alors aussi bien plus de 2,5 fois sur 100, notre limite (compté avec la correction).
 - **Deux différences à la fois.** Dans ces cahiers, le scribe 1 écrit la variété de texte A, et les scribes 2 et 5 la variété B. On ne peut pas les séparer.
 
 ## Vérifier
