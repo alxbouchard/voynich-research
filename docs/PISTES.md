@@ -2,13 +2,23 @@
 
 [Proposer un test avec des critères de décision](../.github/ISSUE_TEMPLATE/discriminating-test.md) · [Aider à retrouver une source](../sources/README.md) · [Consignes de contribution](../CONTRIBUTING.md)
 
+## 25 décembre 2026 · Décision après l’étude 178
+
+[La ressemblance des mots voisins](../research/2026-12-25-paragraphe/RAPPORT.md) passe d’un paragraphe à l’autre : protocole publié avant la pesée. Une petite part s’arrête peut-être au paragraphe, entre 0 et 31 %. Le scribe n’y change pas d’habitudes.
+
+On arrête cette mesure : toutes les pages des scribes 1 à 3 ont servi. Cela n’exclut pas un vrai contenu, car des recettes de cuisine répondent pareil. Trois questions restent :
+
+- **La ressemblance s’arrête-t-elle avec la page ?** Dans l’herbier, tourner la feuille, c’est changer de plante. Dans les pages sans plante, c’est seulement changer de page. Si elle s’arrête plus nettement dans l’herbier, c’est un indice de sujet. Si elle s’arrête partout pareil, c’est la page qui compte pour la main. Un indice va dans ce sens : dans le dernier cahier, une habitude au moins repart en haut de la page suivante, 14 fois sur 19 ([fiche 14](https://github.com/alxbouchard/voynich-research/issues/14#issuecomment-7833573739)). La ressemblance, elle, n’est pas encore comptée. Les scribes ne sont pas les mêmes dans les deux cas, ou presque : il faudra d’abord vérifier que l’épreuve peut trancher.
+- **Comment le scribe sentait-il la longueur du mot ?**
+- **D’où viennent les habitudes de signes ?**
+
 ## 25 décembre 2026 · Décision après l’étude 177
 
 [Les mots inventés](../research/2026-12-25-mots-inventes/RAPPORT.md) : protocole publié avant l’épreuve. Chez les scribes 1, 2 et 3, les mots ne sont presque jamais recopiés tels quels dans la page. Ils ne reviennent pas non plus comme ceux de trois textes en latin et en italien. Une main qui retient deux signes invente un vocabulaire proche du leur. La recette de l’étude 176 peut donc se passer des mots du manuscrit, pas de ses habitudes de signes.
 
 On arrête ces mesures : toutes les feuilles des scribes 1 à 3 ont servi. Trois questions restent :
 
-- **D’où vient la ressemblance des mots voisins ?** Compté après coup, elle semble venir d’habitudes qui changent au fil de la page. Changent-elles peu à peu, comme une main, ou d’un coup avec le paragraphe, comme un sujet ? Nous n’avons pas encore compté de part et d’autre d’un changement de paragraphe. C’est la suite la plus utile : elle peut donner raison à un vrai texte aussi bien qu’à une main qui invente.
+- **D’où vient la ressemblance des mots voisins ?** Compté après coup, elle semble venir d’habitudes qui changent au fil de la page. Changent-elles peu à peu, comme une main, ou d’un coup avec le paragraphe, comme un sujet ? Nous n’avons pas encore compté de part et d’autre d’un changement de paragraphe. C’est la suite la plus utile : elle peut donner raison à un vrai texte aussi bien qu’à une main qui invente. (Fait depuis : [étude 178](../research/2026-12-25-paragraphe/RAPPORT.md).)
 - **Comment le scribe sentait-il la longueur du mot ?** Notre main écrit deux à quatre fois trop de mots de neuf signes ou plus (compté après coup).
 - **D’où viennent les habitudes de signes ?** La main les apprend dans le manuscrit. Rien ici ne les explique.
 

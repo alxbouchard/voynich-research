@@ -2,6 +2,19 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 25 décembre 2026 UTC · Étude 178, « La ressemblance des mots voisins s’arrête-t-elle avec le paragraphe ? »
+
+Quatorzième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md), née de l’étude 177. Faite à la demande du responsable du dépôt.
+
+- **Avant l’épreuve.** Le [protocole](../research/2026-12-25-paragraphe/PROTOCOLE.md), deux programmes et des essais sur des textes connus ont été publiés sur une branche au commit `43c85aa3`. Il annonçait « elle passe » pour les trois scribes réunis.
+- **Résultat.** *Elle passe*. Par rapport à des lignes d’autres feuilles, les mots se ressemblent 63 % de plus dans le même paragraphe et 53 % dans le voisin (ZL), 64 et 56 % (IT). Le scribe 1, seul, reste *indécis*.
+- **Le scribe change-t-il d’habitudes au paragraphe ?** On ne voit rien de tel.
+- **Ce que cela n’exclut pas.** Un vrai contenu : les recettes de Dresde, versées dans les mêmes pages, répondent pareil 36 fois sur 40.
+- **Recompté.** Le second programme retrouve les 180 valeurs. Sans la feuille S1, la réponse deviendrait « elle s’arrête en partie ». Les 46 autres feuilles n’y changent rien.
+- **Suite.** Aucune règle ne gagne de preuve. On arrête cette mesure ([décision](PISTES.md)).
+
+Les guides comptent maintenant 178 études.
+
 ## 25 décembre 2026 UTC · Étude 177, « Les mots sont-ils inventés au fil de la plume ? »
 
 Treizième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md). Faite à la demande du responsable du dépôt.

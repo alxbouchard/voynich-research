@@ -1,6 +1,6 @@
 # Methods · Does the likeness of nearby words stop with the paragraph?
 
-**Published before any weighing of the manuscript.** [Protocol, in French](PROTOCOLE.md) · [Program](paragraphe.py) · [Second program](recompte.py) · [Trials](ESSAIS.json)
+**Published before any weighing of the manuscript**, except this line, the two sections of results and the last command. [Protocol, in French](PROTOCOLE.md) · [Program](paragraphe.py) · [Second program](recompte.py) · [Trials](ESSAIS.json) · [Results](RESULTAT.json) · [Report, in French](RAPPORT.md)
 
 ## Idea
 
@@ -82,6 +82,72 @@ In all texts where the likeness truly stops, the second dial never pointed the w
 
 Other settings were tried on these texts before fixing the measure: whole words, pieces of 2 and 4 signs, other weights, distances up to 3, 4 or 40 lines, first lines left out. They gave the same picture, with less power or without clear gain.
 
+## Results
+
+One run, after publication (commit `43c85aa3`). Values ZL / IT. One sheet holds two hands and counts once for each.
+
+| | Pooled | Hand 1 | Hand 2 | Hand 3 | False boundaries |
+|---|---:|---:|---:|---:|---:|
+| Comparisons | 5,922 / 5,959 | 1,491 / 1,507 | 2,335 / 2,363 | 2,096 / 2,089 | 2,683 / 2,633 |
+| Sheets | 46 / 47 | 26 / 27 | 12 / 12 | 8 / 8 | 46 / 46 |
+| Same paragraph | 1.63 / 1.64 | 1.73 / 1.71 | 1.50 / 1.51 | 1.71 / 1.73 | 1.79 / 1.84 |
+| Other paragraph | 1.53 / 1.56 | 1.59 / 1.61 | 1.46 / 1.45 | 1.56 / 1.64 | 1.86 / 1.82 |
+| R (words) | 1.070 / 1.052 | 1.090 / 1.062 | 1.032 / 1.044 | 1.095 / 1.054 | 0.962 / 1.013 |
+| 95 % | 1.01–1.13 / 0.98–1.13 | 0.89–1.33 / 0.86–1.31 | 0.97–1.10 / 0.93–1.17 | 0.99–1.21 / 0.91–1.22 | 0.85–1.08 / 0.90–1.15 |
+| P, more than half crosses | 0.21 ± 0.10 / 0.24 ± 0.12 | 0.22 ± 0.33 / 0.26 ± 0.38 | 0.20 ± 0.09 / 0.19 ± 0.09 | 0.21 ± 0.19 / 0.27 ± 0.25 | 0.47 ± 0.22 / 0.40 ± 0.22 |
+| R (habits) | 1.008 / 1.004 | 1.025 / 1.020 | 0.997 / 0.996 | 1.006 / 1.002 | 0.985 / 0.991 |
+| 95 % | 0.99–1.02 / 0.99–1.02 | 0.98–1.07 / 0.97–1.07 | 0.97–1.02 / 0.97–1.02 | 0.98–1.03 / 0.98–1.02 | 0.96–1.01 / 0.97–1.01 |
+| **Answer** | **it crosses** | *undecided* | **it crosses** | **it crosses** | straight |
+
+**It crosses**, for the three hands pooled, for hand 2 and for hand 3. Hand 1 is *undecided*, its margins being too wide. In ZL alone the paragraph counts, slightly (R = 1.070, from 1.010 to 1.134); in IT it does not (1.052, from 0.980 to 1.131), and both were required. The false boundaries are straight. The habits dial does not move.
+
+We expected *it crosses* for the three hands together. We also expected hand 3 alone to be often *undecided*. It was hand 1.
+
+## After the fact
+
+[Program](apres_coup.py) · [Values](APRES_COUP.json). Chosen after seeing the answer. They prove nothing by themselves. "Stops" is 1 − (other − 1) / (same − 1), in %.
+
+| Setting | R, ZL | Stops, % (95 %) | R, IT | Stops, % (95 %) |
+|---|---:|---:|---:|---:|
+| As announced | 1.070 | 17 (3 to 31) | 1.052 | 13 (−5 to 30) |
+| Pairs of signs, equal weights (the habits dial) | 1.008 | 5 (−5 to 16) | 1.004 | 3 (−8 to 14) |
+| Whole words | 1.104 | 17 (−16 to 50) | 1.168 | 25 (−4 to 54) |
+| Pieces of 2 signs, rare ones weigh more | 1.017 | 7 (−3 to 17) | 1.029 | 11 (−2 to 24) |
+| Pieces of 4 signs | 1.111 | 20 (4 to 37) | 1.071 | 14 (−6 to 33) |
+| Pieces of 3 signs, equal weights | 1.013 | 6 (−7 to 19) | 1.002 | 1 (−13 to 14) |
+| Up to 3 lines | 1.139 | 30 (12 to 48) | 1.093 | 21 (−2 to 45) |
+| Up to 40 lines | 1.049 | 12 (−2 to 27) | 1.041 | 10 (−7 to 28) |
+| Without first lines of paragraphs | 1.057 | 14 (−4 to 31) | 1.071 | 16 (−4 to 36) |
+| Line in a paragraph of 5 lines or fewer | 1.135 | 29 (5 to 54) | 1.076 | 18 (−18 to 55) |
+| Line in a paragraph of 6 lines or more | 1.044 | 11 (−4 to 26) | 1.042 | 10 (−8 to 28) |
+| Line of the same paragraph above | 1.033 | 8 (−7 to 24) | 1.030 | 7 (−13 to 28) |
+| Line of the same paragraph below | 1.102 | 24 (9 to 38) | 1.072 | 17 (0 to 34) |
+| Distance 1 | 1.105 | 24 (−19 to 66) | 1.112 | 26 (−9 to 61) |
+| Distance 2 | 1.177 | 36 (15 to 57) | 1.092 | 21 (−12 to 55) |
+| Distance 3 to 4 | 1.020 | 5 (−20 to 30) | 1.032 | 8 (−16 to 32) |
+| Distance 5 to 8 | 1.017 | 5 (−23 to 32) | 1.015 | 4 (−24 to 31) |
+| Distance 9 to 16 | 0.960 | −13 (−42 to 16) | 1.003 | 1 (−27 to 29) |
+
+What stops, if anything does, comes from lines one or two lines away.
+
+| Books, 40 of each | Stops, %, median | Share as low as the manuscript | R (words) as low | R (habits) as low |
+|---|---:|---:|---:|---:|
+| *Macer*, by paragraph | 85 | 0 / 0 | 0 / 0 | 14 / 9 |
+| Pliny, by paragraph | 45 | 0 / 0 | 0 / 0 | 2 / 0 |
+| Pliny, two signs per letter, by paragraph | 54 | 1 / 1 | 40 / 40 | 34 / 17 |
+| Munich cookbook, by paragraph | 33 | 2 / 2 | 2 / 1 | 25 / 20 |
+| Dresden cookbook, by paragraph | 3 | 31 / 27 | 32 / 28 | 39 / 39 |
+| Habits change at each paragraph | 102 | 0 / 0 | 0 / 0 | 0 / 0 |
+| The same, σ × 0.7 | 101 | 0 / 0 | 0 / 0 | 0 / 0 |
+| Half and half | 62 | 1 / 0 | 1 / 1 | 0 / 0 |
+| Habits drift line by line | 1 | 32 / 31 | 39 / 37 | 36 / 31 |
+| 15 % copied, same paragraph | 100 | 0 / 0 | 0 / 0 | 0 / 0 |
+| 15 % copied, eight lines above | 6 | 31 / 29 | 33 / 31 | 37 / 32 |
+
+- The share that stops is well below that of Pliny, *Macer* and most books made from the Munich recipes. It fits the Dresden recipes, a slow drift, or copying over the page.
+- In none of the 120 books whose hand changes with the paragraph is the habits dial as still as in the manuscript.
+- **One sheet removed, everything recomputed**: R from 1.058 to 1.093 (ZL) and from 1.037 to 1.077 (IT). More than half crosses each time. Without sheet S1, the paragraph counts in both transcriptions and the answer becomes *it stops in part*. In the 46 other cases it does not change.
+
 ## Texts used
 
 - Pliny, *Natural History*, book 16, and the same text enciphered with the Naibbe: `voynich_20261028/controls/`. *Macer floridus*: [study 169](../2026-12-25-scribes-de-nuremberg/METHODS.md#text-and-credits).
@@ -116,4 +182,5 @@ Python 3.9 or later, standard library only. The trials need the two cookbook fil
 python3 -B research/2026-12-25-paragraphe/paragraphe.py --essais --recueils ../recettes
 python3 -B research/2026-12-25-paragraphe/paragraphe.py
 python3 -B research/2026-12-25-paragraphe/recompte.py
+python3 -B research/2026-12-25-paragraphe/apres_coup.py --recueils ../recettes
 ```
