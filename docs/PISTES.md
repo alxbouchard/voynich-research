@@ -2,6 +2,16 @@
 
 [Proposer un test avec des critères de décision](../.github/ISSUE_TEMPLATE/discriminating-test.md) · [Aider à retrouver une source](../sources/README.md) · [Consignes de contribution](../CONTRIBUTING.md)
 
+## 25 décembre 2026 · Décision après l’étude 171
+
+L’épreuve [« À chaque ligne, le scribe repart-il de zéro ? »](../research/2026-12-25-ligne-par-ligne/RAPPORT.md) est faite, avec un protocole publié avant le calcul. Réponse : *indécis*. Environ 40 % de l’habitude semble passer à la ligne suivante.
+
+On arrête cette mesure : elle a pris toutes les lignes des scribes 1, 2 et 3, et elle ne peut pas faire mieux. Les limites fixées d’avance ne bougeront pas. Trois questions restent :
+
+- **Quelque chose passe-t-il vraiment ?** Pour ces deux habitudes, la ressemblance de deux lignes proches peut suffire. Dans les paragraphes de 8 lignes ou plus, il ne passe presque rien. C’est vu après coup.
+- **L’ordre des lignes compte-t-il ?** Avec toutes les lettres fréquentes, la fin d’une ligne ressemble plus au début de la suivante qu’au début de celle du dessus, même dans un seul paragraphe. C’est un signe que le texte a été écrit dans l’ordre où nous le lisons, vu après coup.
+- **Le scribe tenait-il déjà le mot suivant ?** Les signes ne suffisent pas à le dire. La place peut-être : dans un texte suivi, un grand blanc au bout de la ligne annonce un long mot en tête de la suivante. Cette épreuve est préparée, pas encore publiée.
+
 ## 25 décembre 2026 · Décision après l’étude 170
 
 L’épreuve du [petit `dy`](../research/2026-12-25-petit-dy/RAPPORT.md) est faite, avec un protocole publié avant de lire les mots. Au bout des lignes des scribes 1 et 2, ce `dy` n’est pas, en général, la fin d’un mot coupé : il vient après un mot complet.

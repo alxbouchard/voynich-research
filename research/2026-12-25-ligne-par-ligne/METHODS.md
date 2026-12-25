@@ -1,6 +1,8 @@
 # Methods · At each new line, does the scribe start afresh?
 
-**Published before the answer is computed.** [Protocol, in French](PROTOCOLE.md) · [Program](ligne.py) · [Second program](recompte.py) · [Trials with a known answer](ESSAIS.json) · [Real texts, for comparison](temoins.py) and [their output](TEMOINS.json)
+**Published before the answer was computed.** [Report, in French](RAPPORT.md) · [Protocol, in French](PROTOCOLE.md) · [Program](ligne.py) · [Second program](recompte.py) · [Trials with a known answer](ESSAIS.json) · [Results](RESULTAT.json) · [All frequent letters](TOUTES.json) · [Real texts, for comparison](temoins.py) and [their output](TEMOINS.json) · [Added afterwards](apres_coup.py) and [its output](APRES_COUP.json)
+
+**Result.** *Undecided* (*indécis*). About 40 % of the habit seems to pass to the next line, more than by chance and less than all; we cannot say whether it is more or less than half. A check announced here turned out to be too weak, and the same weakness touches the main measure: the likeness of close lines may be enough. Details are in [Results](#results). Apart from these lines, that section and the end of *Commands*, this page is the one published in commit `693bca1c`.
 
 ## What was seen before publication
 
@@ -178,6 +180,129 @@ None of these can change the answer of the study. Unless stated, each gives a sh
 - **One sheet removed**, at line ends and inside, for each sheet of each scribe that has a pair at a line end. The sheet is removed for that scribe only. The full answer of the study is computed again, with every rule above and 2,000 draws. Only the number of sheets for each answer is published. A change can also come from the smaller number of draws. An edition where this sheet has no pair keeps its answers.
 - **The other letters.** `temoins.py --voynich` applies the measure used for the real texts to the line ends of the Voynich.
 
+## Results
+
+*Added after the computation.*
+
+**Order of events, 25 December 2026, UTC.** The protocol was committed as [`693bca1c`](https://github.com/alxbouchard/voynich-research/commit/693bca1c70b7e061e176569cb0f168cf75105d5d) at 09:26:45, pushed, and compared with the online files. Then `ligne.py` ran from a clone of that commit and ended at 09:27:16. The second program ended at 09:28:41, and `temoins.py --voynich` at 09:28:51.
+
+**Answer: *undecided* (*indécis*)**, in ZL, in IT and together. We expected *afresh* (*il repart*). Share that passes, with its margin:
+
+| | ZL | IT | Common answer |
+|---|---:|---:|---|
+| Three hands, both choices | 0.43 (0.18 to 0.78), *undecided* | 0.37 (0.16 to 0.62), *undecided* | *undecided* |
+| Hand 1 | 0.32 (−0.10 to 0.87), *undecided* | 0.18 (−0.15 to 0.52), *undecided* | *undecided* |
+| Hand 2 | 0.26 (−0.20 to 0.74), *undecided* | 0.41 (−0.05 to 1.04), *undecided* | *undecided* |
+| Hand 3 | 0.82 (0.19 to 2.08), *goes on* | 0.65 (0.21 to 1.29), *goes on* | *goes on* |
+| `ch` or `sh` | 0.40 (0.12 to 0.76), *undecided* | 0.32 (0.10 to 0.56), *undecided* | *undecided* |
+| `k` or `t` | 0.63 (−0.04 to 1.76), *undecided* | 0.73 (0.09 to 2.16), *goes on* | *undecided* |
+
+For the main answer, the gain at the line ends is 0.037 in ZL and 0.035 in IT, against 0.085 and 0.093 inside the lines. It rests on 14,592 and 14,851 pairs on 47 sheets. The answer stays *undecided* without any one of the 47 sheets. The second program finds the same 596 values, with no answer on the edge.
+
+**Announced, without a decision.** *a* afresh, *g* goes on, *u* undecided, *n* no object:
+
+| | Both, ZL | Both, IT | `ch`/`sh`, ZL | `ch`/`sh`, IT | `k`/`t`, ZL | `k`/`t`, IT |
+|---|---:|---:|---:|---:|---:|---:|
+| Near pairs, 1 to 3 words apart | 0.27 (−0.10 to 0.71) *u* | 0.23 (−0.11 to 0.63) *u* | −0.02 (−0.57 to 0.43) *a* | 0.01 (−0.46 to 0.44) *a* | 0.81 (0.24 to 2.19) *g* | 0.67 (0.10 to 1.80) *g* |
+| Far pairs, 4 to 7 | 0.52 (0.20 to 1.11) *g* | 0.44 (0.18 to 0.83) *u* | 0.55 (0.20 to 1.16) *g* | 0.42 (0.15 to 0.79) *u* | −0.17 (−8.64 to 5.35) *n* | 1.36 (−5.74 to 15.95) *n* |
+| Different words only | 0.47 (0.21 to 0.82) *u* | 0.40 (0.18 to 0.67) *u* | 0.42 (0.14 to 0.78) *u* | 0.34 (0.12 to 0.58) *u* | 0.73 (0.09 to 1.80) *g* | 0.82 (0.18 to 2.27) *g* |
+| The line above only | 0.40 (0.01 to 0.86) *u* | 0.48 (0.12 to 0.91) *u* | 0.33 (−0.14 to 0.84) *u* | 0.40 (0.01 to 0.84) *u* | 0.85 (0.00 to 2.11) *u* | 1.16 (0.33 to 3.02) *g* |
+| Without the lines two places apart | 0.40 (0.09 to 0.80) *u* | 0.38 (0.11 to 0.72) *u* | 0.40 (0.06 to 0.81) *u* | 0.35 (0.07 to 0.67) *u* | 0.41 (−0.29 to 1.43) *u* | 0.59 (−0.10 to 2.04) *u* |
+| At a drawing | 1.06 (0.23 to 2.46) *g* | 0.94 (0.02 to 2.05) *g* | 1.42 (0.50 to 3.47) *g* | 1.22 (0.29 to 2.56) *g* | −0.73 (−3.77 to 1.02) *u* | −1.04 (−9.23 to 0.90) *u* |
+| End to end | 0.40 (0.27 to 0.54) | 0.38 (0.26 to 0.51) | 0.44 (0.30 to 0.62) | 0.42 (0.29 to 0.60) | 0.36 (0.15 to 0.58) | 0.34 (0.13 to 0.55) |
+
+| Hand | `ch`/`sh`, ZL | `ch`/`sh`, IT | `k`/`t`, ZL | `k`/`t`, IT |
+|---|---:|---:|---:|---:|
+| 1 | 0.33 (−0.17 to 0.92), *undecided* | 0.16 (−0.24 to 0.45), *afresh* | 0.31 (−0.62 to 2.86), *undecided* | 0.46 (−0.78 to 7.40), *no object* |
+| 2 | 0.41 (−0.15 to 0.90), *undecided* | 0.52 (−0.15 to 1.20), *undecided* | −0.60 (−2.88 to 0.82), *undecided* | −0.15 (−2.08 to 1.90), *undecided* |
+| 3 | 0.54 (−0.00 to 1.87), *undecided* | 0.47 (0.07 to 1.19), *undecided* | 1.94 (0.64 to 5.56), *goes on* | 1.53 (0.66 to 3.93), *goes on* |
+
+All frequent letters, as in the real texts:
+
+| | Nearest word | All words | Nearest, without the lines two places apart | All, without them |
+|---|---:|---:|---:|---:|
+| Voynich, ZL | 0.46 (0.21 to 0.85) | 0.64 (0.50 to 0.82) | 0.58 (0.32 to 0.92) | 0.73 (0.55 to 0.94) |
+| Voynich, IT | 0.42 (0.23 to 0.70) | 0.59 (0.47 to 0.74) | 0.49 (0.27 to 0.77) | 0.66 (0.49 to 0.86) |
+| Nuremberg, scribe N9 | 0.67 (0.59 to 0.76) | 0.78 (0.71 to 0.88) | 0.66 (0.57 to 0.76) | 0.77 (0.68 to 0.86) |
+| Nuremberg, scribe N1 | 0.80 (0.69 to 0.93) | 0.83 (0.69 to 0.98) | 0.82 (0.70 to 0.96) | 0.86 (0.71 to 1.02) |
+| Nuremberg, scribe N7 | 0.58 (0.44 to 0.72) | 0.70 (0.55 to 0.87) | 0.58 (0.42 to 0.73) | 0.69 (0.53 to 0.85) |
+| Dante | 0.11 (−0.04 to 0.29) | −0.34 (−0.60 to −0.16) | 0.13 (−0.01 to 0.32) | −0.01 (−0.22 to 0.19) |
+| Dante, cut three words further | 0.64 (0.41 to 0.89) | 0.83 (0.53 to 1.39) | 0.64 (0.40 to 0.89) | 0.66 (0.37 to 1.12) |
+
+### Added after the result
+
+`apres_coup.py` writes `APRES_COUP.json`. These counts explain; they decide nothing.
+
+**Our check against the line above was too weak.** The line above can belong to the paragraph before; the next line never does. Lines of one paragraph may be more alike. So the count was made again with comparison lines of the same paragraph only, at the line ends and inside:
+
+| | ZL | IT |
+|---|---:|---:|
+| The two habits, line above only, as announced | 0.40 (0.01 to 0.86) | 0.48 (0.12 to 0.91) |
+| … same paragraph | 0.15 (−0.47 to 0.85) | 0.21 (−0.24 to 0.74) |
+| … same paragraph, `ch` or `sh` | 0.03 (−0.81 to 0.86) | 0.11 (−0.45 to 0.66) |
+| … same paragraph, `k` or `t` | 0.70 (−0.29 to 1.96) | 0.86 (0.04 to 2.25) |
+| The two habits, usual chance, same paragraph | 0.39 (0.03 to 0.94) | 0.26 (0.02 to 0.59) |
+| All frequent letters, nearest word, line above only | 0.51 (0.19 to 0.90) | 0.41 (0.13 to 0.76) |
+| … same paragraph | 0.51 (0.11 to 1.10) | 0.63 (0.17 to 1.22) |
+| All frequent letters, all words, line above only | 0.49 (0.21 to 0.72) | 0.37 (0.15 to 0.61) |
+| … same paragraph | 0.71 (0.34 to 1.25) | 0.59 (0.20 to 1.10) |
+
+For the two habits, the margin of the check now contains 0: we cannot say that the order of the lines matters. The answer of the study would still be *undecided*. For all frequent letters, the next line stays more alike than the line above.
+
+**The same weakness touches the main measure.** A reviewer split the line ends by the length of their paragraph, with the program of the study and its rule; the lengths were chosen after the fact. In short paragraphs, most comparison lines come from another paragraph:
+
+| Paragraphs | Comparison lines from another paragraph, % (ZL) | Share of the line ends of hands 1, 2, 3, % (ZL) | ZL | IT |
+|---|---:|---:|---:|---:|
+| 2 to 4 lines | 70 | 17, 9, 55 | 0.84 (0.16 to 1.67), *goes on* | 0.71 (0.23 to 1.25), *goes on* |
+| 5 lines or more | 14 | 83, 91, 45 | 0.29 (0.04 to 0.60), *undecided* | 0.24 (0.03 to 0.51), *undecided* |
+| 8 lines or more | 7 | 47, 59, 22 | 0.11 (−0.22 to 0.43), *afresh* | 0.12 (−0.15 to 0.39), *afresh* |
+
+In long paragraphs, where the comparison is fairest, our rule would say *afresh*. So the likeness of close lines may be enough to make the shares of the answer, and we do not know whether anything truly passes from one line to the next for these two choices. Hand 3 *goes on* in the answer; more than half of its line ends are in short paragraphs, but it still goes on in those of five lines or more, and no longer in those of eight or more.
+
+**Two words that touch, or words further apart.** Here "habit" means any link between the same two letters, whether one calls the other or avoids it. *Touching*: the last word of a line and the first of the next. *Further*: pairs with neither of these two words, three to seven words apart. The yardstick is the same kind of pairs around the cuts inside the lines.
+
+| All frequent letters | Nearest word | All words | Touching | Further |
+|---|---:|---:|---:|---:|
+| 20 prose texts, median (middle half of the texts) | 0.84 (0.62 to 1.12) | 0.85 (0.78 to 1.00) | 0.77 (0.66 to 0.93) | 0.88 (0.71 to 1.30) |
+| **Voynich, ZL** | 0.46 (0.21 to 0.85) | 0.64 (0.50 to 0.82) | 0.07 (−0.22 to 0.41) | 0.75 (0.47 to 1.14) |
+| **Voynich, IT** | 0.42 (0.23 to 0.70) | 0.59 (0.47 to 0.74) | −0.01 (−0.24 to 0.28) | 0.71 (0.44 to 1.13) |
+| … same paragraph, ZL | 0.40 (0.09 to 0.88) | 0.74 (0.52 to 1.03) | −0.05 (−0.41 to 0.31) | 1.01 (0.60 to 1.55) |
+| … same paragraph, IT | 0.46 (0.16 to 0.87) | 0.71 (0.49 to 1.00) | 0.02 (−0.26 to 0.36) | 1.11 (0.61 to 2.25) |
+| … habits chosen in each hand, ZL | 0.42 (0.25 to 0.67) | 0.61 (0.47 to 0.80) | 0.18 (−0.22 to 0.80) | 0.76 (0.43 to 1.21) |
+| … habits chosen in each hand, IT | 0.49 (0.29 to 0.74) | 0.58 (0.45 to 0.77) | 0.28 (−0.05 to 0.71) | 0.82 (0.52 to 1.31) |
+| … hand 1, ZL | 0.33 (0.14 to 0.55) | 0.64 (0.44 to 0.99) | 1.83 (−0.14 to 12.38) | 1.18 (0.60 to 3.37) |
+| … hand 1, IT | 0.35 (0.16 to 0.58) | 0.49 (0.36 to 0.74) | 0.40 (−0.20 to 1.34) | 0.71 (0.30 to 1.57) |
+| … hand 2, ZL | 0.44 (0.01 to 0.94) | 0.75 (0.48 to 1.07) | −0.12 (−0.47 to 0.43) | 0.67 (0.13 to 1.28) |
+| … hand 2, IT | 0.51 (−0.05 to 1.18) | 0.97 (0.69 to 1.48) | 0.06 (−0.28 to 0.87) | 1.34 (0.70 to 4.21) |
+| … hand 3, ZL | 0.89 (0.33 to 2.63) | 0.47 (0.12 to 0.69) | 0.53 (−0.01 to 1.32) | 0.23 (−0.32 to 0.60) |
+| … hand 3, IT | 0.83 (0.30 to 1.95) | 0.43 (0.23 to 0.57) | 0.48 (0.12 to 0.95) | 0.39 (0.04 to 0.62) |
+| Dante | 0.11 (−0.04 to 0.29) | −0.34 (−0.60 to −0.16) | 0.08 (−0.01 to 0.19) | −0.36 (−1.29 to 0.02) |
+| Macer | −0.29 (−1.15 to 0.17) | −0.20 (−3.10 to 0.97) | −0.11 (−0.49 to 0.26) | 0.19 (−0.14 to 1.03) |
+
+The 20 prose texts are the three Nuremberg scribes and the 17 cartularies of the [HOME-Alcar corpus](https://zenodo.org/records/5600884), 12th to 14th century, by Dominique Stutzmann, Paul Chaffenet and Sergio Torres Aguilar (CC BY 4.0; `Database.zip`, md5 `ae7cdbb52bdcbb3df08e890787aa249b`, not copied here). There, a page is one text region of one image with at least six lines, taken by height, and a unit is an image. A line follows another if it comes later in the edition, lies between 0.5 and 1.6 times the usual distance below, and if the line above is at least 0.8 times as wide as the median line and does not cut its last word (`¬`). Capitals count as small letters. As in the other real texts, one random cut is drawn inside each line, which adds noise: the shares of the smaller books are very uncertain, and some exceed 1 by far. In one book, *further* has no share, since no habit is found inside its lines; the figures are those of the 19 others.
+
+In the Voynich, almost nothing passes between the two words that touch, less than in each of the 20 prose texts (lowest: 0.25). For all words, one prose text of the 20 gives less than the Voynich (lowest: 0.56). Yet the first and the last word of a line are not cut off from the words beside them:
+
+| Two words that touch | ZL | IT |
+|---|---:|---:|
+| First and second word of a line | 0.92 (0.72 to 1.11) | 0.90 (0.70 to 1.11) |
+| Next to last and last word | 0.78 (0.49 to 1.08) | 0.75 (0.50 to 1.05) |
+| Last word and first word of the next line | 0.07 (−0.22 to 0.41) | −0.01 (−0.24 to 0.28) |
+
+**This is mostly the link of rule 3.** Two words that touch inside a line do not simply share a letter: the end of the first calls the start of the second. A reviewer saw it, and the program checks it: without the last two signs of the first word and the first two of the second, the link of touching words inside the lines falls from 0.089 to 0.047 in ZL and from 0.088 to 0.043 in IT, and it no longer seems lost at the line end (0.72 (−0.28 to 1.39) and 0.42 (−0.59 to 1.24), very wide margins). [Study 163](../2026-12-22-regles-des-scribes/METHODS.md) had found this loss in the three hands, with a measure made for it. The one used here is coarser: taken one by one, only hand 2 shows it. In hand 3, the further words pass less than the touching ones, the reverse of the whole. When the habits are chosen in each hand before the hands are joined, the share of the touching words is higher, and its margin overlaps that of the further words. The margin of the Voynich also overlaps that of the lowest prose text (0.25 (−0.04 to 0.63)): its rank is clear, the gap is not. For the two habits of this study, without the two touching words the share is 0.67 (0.26 to 1.32) in ZL and 0.48 (0.18 to 0.83) in IT.
+
+**In plain counts.** From one line to the next, how often two carriers have the same letter, out of 100, and how often by the usual chance:
+
+| | ZL, seen / expected | IT, seen / expected |
+|---|---:|---:|
+| `ch` or `sh` | 62.7 / 61.4 | 62.6 / 61.3 |
+| … near pairs | 61.3 / 61.4 | 61.2 / 61.1 |
+| … far pairs | 63.1 / 61.4 | 62.9 / 61.4 |
+| `k` or `t` | 57.8 / 55.7 | 58.2 / 56.1 |
+| … near pairs | 57.1 / 53.8 | 57.0 / 54.3 |
+
+**What stays open.** Whether more or less than half of the habit passes, and whether anything passes at all once the likeness of close lines is set aside. Whether the order of the lines matters for these two choices. Why a part is lost. All the lines of hands 1 to 3 have been used, so this measure cannot settle it.
+
 ## Earlier work
 
 Repetition of `k` or `t` from word to word: [Voynich Ninja, thread 3942](https://www.voynich.ninja/archive/index.php/thread-3942-2.html), where a contributor also wonders whether runs of `t` go through line breaks; [issue 12](https://github.com/alxbouchard/voynich-research/issues/12) (JohnnyToxic6986), [issue 24](https://github.com/alxbouchard/voynich-research/issues/24) (pbaylies, reporting Bystroushaak) and [issue 61](https://github.com/alxbouchard/voynich-research/issues/61) (cicada3301_kig). Place of `ch` and `sh` along the line: [Patrick Feaster, 2022](https://ceur-ws.org/Vol-3313/paper12.pdf). We have read only search extracts of the first and the last. We found no count of what passes from one line to the next for these letters.
@@ -209,4 +334,5 @@ Once this page is published, and only then:
 python3 -B ligne.py                 # RESULTAT.json
 python3 -B recompte.py
 python3 -B temoins.py --voynich     # TOUTES.json
+python3 -B apres_coup.py --verifier # added afterwards: recounts the Voynich part and compares with APRES_COUP.json
 ```

@@ -2,6 +2,20 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 25 décembre 2026 UTC · Étude 171, « À chaque ligne, le scribe repart-il de zéro ? »
+
+Huitième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md), à côté de la règle 3. À l’intérieur d’une ligne, le choix entre `k` et `t`, et entre `ch` et `sh`, dépend un peu des mots qui précèdent. Quelle part de cette habitude passe à la ligne suivante ?
+
+- **Avant le calcul.** Le [protocole](../research/2026-12-25-ligne-par-ligne/PROTOCOLE.md), deux programmes, des essais dont on connaît la réponse et de vrais textes mesurés de la même façon ont été publiés sur une branche au commit `693bca1c`. L’habitude à l’intérieur des lignes était déjà connue. Ce qui passe d’une ligne à la suivante a été compté ensuite.
+- **Résultat.** *Indécis* : 43 % dans ZL (de 18 à 78) et 37 % dans IT (de 16 à 62). Nous attendions *il repart*. Un par un, *indécis* pour les scribes 1 et 2, *il continue* pour le 3. *Indécis* aussi pour chacun des deux choix. La réponse ne change pas quelle que soit la feuille qu’on ôte. Le second programme retrouve les 596 valeurs.
+- **Un contrôle prévu était trop faible.** Pour savoir si l’ordre des lignes compte, on comparait la ligne suivante à celle du dessus. Mais celle du dessus peut appartenir au paragraphe d’avant. Dans le même paragraphe, l’écart tombe à 15 et 21 %, et la marge descend sous 0. Pour ces deux choix, on ne sait donc pas si l’ordre compte. Avec toutes les lettres fréquentes, il compte encore.
+- **La mesure principale a le même défaut.** Dans les paragraphes de 2 à 4 lignes, la part monte à 84 et 71 % ; dans ceux de 8 lignes ou plus, elle tombe à 11 et 12 %. On ne sait donc pas si quelque chose passe vraiment.
+- **Ajouté après coup**, dans `apres_coup.py` : ce contrôle refait, les deux mots qui se touchent et les mots plus éloignés, les premiers et les derniers mots de la ligne, chaque scribe, et 17 cartulaires des XIIe-XIVe siècles à côté des scribes de Nuremberg. Pour tous les mots, le Voynich se place au bas des 20 livres de prose. Pour les deux mots qui se touchent, il est sous les 20 : c’est surtout le lien de la règle 3.
+- **Relecture.** Une autre instance de Claude a contrôlé les nombres, sans trouver d’écart, et refait les comptes avec son propre programme. Elle a trouvé le défaut des petits paragraphes et reconnu la règle 3 dans ce que nous prenions pour une piste nouvelle. Le rapport a été corrigé.
+- **Suite.** Toutes les lignes des scribes 1 à 3 ont servi. On arrête cette mesure ([décision](PISTES.md)).
+
+La page des règles reçoit ce résultat dans la liste des épreuves et à la règle 3. Aucune des dix règles ne change. Les guides comptent maintenant 171 études.
+
 ## 25 décembre 2026 UTC · Étude 170, « Au bout des lignes, le petit `dy` fait-il partie du mot d’avant ? »
 
 Septième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md), à côté de la règle 5. Écrit seul, `dy` est trois fois plus fréquent au bout des lignes que par hasard ([fiche 56](https://github.com/alxbouchard/voynich-research/issues/56)). Est-ce la fin d’un mot coupé (`che dy` pour `chedy`), ou vient-il après un mot complet ?
