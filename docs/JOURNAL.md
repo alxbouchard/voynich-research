@@ -2,6 +2,17 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 25 décembre 2026 UTC · Page des règles · Exceptions et précisions
+
+La page [Les règles des scribes](REGLES_DES_SCRIBES.md) en disait parfois trop, ou pas assez. Nous avons recompté ce que des messages reçus et nos relectures avaient fait voir : [note et programme](../research/2026-12-25-precisions-des-regles/README.md), sans numéro d’étude. Fait à la demande du responsable du dépôt.
+
+- **Corrigé**, par rapport au commit `f9ffef15`. La règle 2 a une exception, les mots qui commencent par `sh` (ligne 95). À la règle 3, l’accord ne se limite pas à deux mots côte à côte (107). À la règle 5, les mots en `ey` reculent au bout de la ligne, même si `y` pris en bloc ne recule pas (147). À la règle 7, l’argument du haut des pages suppose que chaque page commence un paragraphe (164). Un mot revient sous lui-même 1,7 fois plus que par hasard dans les cinq premiers mots seulement (212).
+- **Ajouté.** Ce qui change encore au bout des lignes (règle 5), la grande lettre qui n’est pas mise à l’aveugle (7), la règle 9 sans le bas des pages, le glissement de `sh` et de `t` le long de la ligne, le haut des pages, et les noms de personnes qui ont aidé.
+- **Statut.** Tout est compté après coup, sur des pages connues. Aucune règle ne gagne ni ne perd de preuve.
+- **Contrôle.** Un second programme retrouve les 584 nombres comparés. Il avait d’abord trouvé une erreur dans le premier : la dernière ligne du scribe 2 sur f115r, prise pour un bas de page. Les marges d’erreur et le procédé de copie n’ont pas été recomptés. Aucune autre relecture.
+
+Les guides comptent toujours 173 études.
+
 ## 25 décembre 2026 UTC · Étude 172 · Correction : la différence entre les dessins était déjà connue
 
 L’étude 172 ne citait pas [Koen Gheuens et Cary Rapaport](https://herculeaf.wordpress.com/2024/04/17/can-we-sort-plants-in-herbal-a-and-herbal-b-based-on-images-alone/), qui avaient montré cette différence en avril 2024 avec bien plus de critères. Nous n’avions pas cherché de travail antérieur avant le test. Correction faite avec l’accord du responsable du dépôt.
