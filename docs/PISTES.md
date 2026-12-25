@@ -2,6 +2,18 @@
 
 [Proposer un test avec des critères de décision](../.github/ISSUE_TEMPLATE/discriminating-test.md) · [Aider à retrouver une source](../sources/README.md) · [Consignes de contribution](../CONTRIBUTING.md)
 
+## 25 décembre 2026 · Décision après l’étude 169
+
+L’épreuve des [scribes de Nuremberg](../research/2026-12-25-scribes-de-nuremberg/RAPPORT.md) est faite, avec un protocole publié avant d’ouvrir les registres. Chez ces six scribes, remplir des lignes de prose n’a pas suffi à produire les règles 3, 4 et 6. Pour la 5, la réponse est *non retrouvée*, mais on ne peut pas encore conclure. Les règles 1, 2 et 7 se retrouvent chez eux : un scribe ordinaire peut les suivre. Aucune règle ne gagne sa quatrième preuve.
+
+On arrête cette épreuve : les livres 2 à 5 ont servi. D’autres registres du même bureau existent, et nous ne les avons pas ouverts. Ils ne diraient rien d’un autre bureau.
+
+Trois questions restent ouvertes. Chacune demande un protocole publié d’avance :
+
+- **D’autres scribes de prose ?** Un autre bureau, une autre langue, un livre mis au propre. Des habitudes de ligne y existent peut-être.
+- **Des textes composés ligne par ligne ?** Deux poèmes suivent une partie de ces règles : un poème latin les règles 3 et 4, la *Divine Comédie* les règles 3 et 6. Pour la 5, la réponse dépend de la mesure. Les listes de Nuremberg, laissées de côté, ouvrent souvent leurs lignes par *Item*. Il faudrait des listes, des recettes et des vers copiés au XVe siècle, avec leurs vraies lignes.
+- **Des formes de lettres que personne n’a notées ?** Au livre 2, la longue queue de certains *n* finaux semble plus fréquente au bout des lignes. C’est une seule lecture de six pages. Si c’est vrai, ces scribes avaient aussi une forme de bout de ligne, et la règle 5 serait plus ordinaire qu’elle n’en a l’air.
+
 ## 24 décembre 2026 · Décision après l’étude 168
 
 L’épreuve du [dernier mot de la ligne](../research/2026-12-24-dernier-mot/RAPPORT.md) est faite, avec un protocole publié avant le calcul. Pour les trois scribes réunis, le mot en `m` ou `g` est *à sa place* : son premier signe dépend encore du mot d’avant et de la page, presque autant qu’à l’intérieur des lignes. Un mot tout prêt, pris sans regarder, n’explique donc pas la plupart de ces fins. La règle 5 garde trois preuves sur quatre.

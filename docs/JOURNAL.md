@@ -2,6 +2,22 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 25 décembre 2026 UTC · Étude 169, « Suffit-il de remplir des lignes de prose pour faire apparaître nos règles ? »
+
+Sixième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md). Quatre règles touchent la ligne (3 à 6). Est-ce simplement ce qui arrive quand un scribe remplit des lignes ? Nous comptons huit règles chez six scribes de Nuremberg, qui écrivaient en allemand le courrier de la ville entre 1408 et 1423.
+
+- **Avant le calcul.** Le [protocole](../research/2026-12-25-scribes-de-nuremberg/PROTOCOLE.md), deux programmes, un essai sur cent faux bureaux et des repères ont été publiés sur une branche au commit `3b3b8ee0`. Les trois registres qui décident ont été ouverts ensuite. Un quatrième, le livre 2, avait servi à écrire le programme. Il donnait déjà les réponses attendues.
+- **Résultat.** N9, le scribe jamais lu, et les six réunis répondent la même chose. Règles 1, 2 et 7 *retrouvées* (24, 11 et 91 points chez N9 ; 24, 10 et 93 chez les six). Règles 3, 4, 5 et 6 *non retrouvées* (9, 1, 3 et −5 ; 9, 1, 2 et −5). *Non retrouvée* veut dire : nettement moins marquée que dans le Voynich. Un par un, aucun scribe ne contredit les autres, mais N8, N2 et N6 ont trop peu de lignes pour la règle 6, et N6 pour la 3. La règle 8 n’a pas de réponse en un mot.
+- **Conclusion.** Les cinq conditions fixées d’avance sont remplies. Pour les règles 3, 4 et 6, nous écrivons ce qui était prévu : chez ces scribes, remplir des lignes de prose n’a pas suffi à les produire. Pour la 5, nous ne concluons pas.
+- **Une phrase du protocole était fausse.** C’est la seule qu’il permettait pour la règle 5 : « aucun signe noté n’est réservé au bout de la ligne ». Le trait qui coupe un mot l’est : 493 fois au bout des lignes, une fois à l’intérieur. Il ne ferme que 2 lignes sur 100, et la réponse des six réunis ne change pas. Mais N9 en a tracé 408 : jugée sur ses propres pages, traits compris, sa réponse devient *indécise*. En plus, une seconde mesure retrouve la règle, comme annoncé.
+- **Une autre était inexacte.** Pour la règle 8, l’écart ne disparaît pas sans majuscules ni abréviations. Il faut aussi écrire de la même façon les deux formes du *s*.
+- **Un écart entre les deux programmes.** Le protocole demandait des nombres identiques. Sur 216, 90 diffèrent, de 0,26 au plus. Les 147 réponses sont les mêmes. Neuf courriers sur 2 428 sont lus autrement : six où un accent suit une abréviation, deux avec une note finale, un barré en entier. Sur les mêmes lignes, tous les nombres sont égaux. Le premier programme décide, comme prévu, et les nombres des deux sont publiés.
+- **Ajouté après coup**, dans `apres_coup.py` : chaque registre à part, `vv` lu comme `w`, les règles 2 et 3 sur des mots jamais vus côte à côte, l’origine de l’écart de la règle 8, les signes qui préfèrent un bord, la ponctuation, *Item*, la formule qui ouvre les courriers, le bord droit de N9 et la cause de l’écart entre les programmes. Pour les six réunis, une seule réponse change : sur des mots jamais vus côte à côte, la règle 3 devient *indécise*. Un par un, quelques-unes changent aussi ([détail](../research/2026-12-25-scribes-de-nuremberg/METHODS.md#added-after-the-result)).
+- **Relecture.** Quatre autres instances de Claude ont relu les textes avant la publication. Elles ont refait les comptes, et l’une a essayé de casser la conclusion. Les tableaux étaient justes, à des arrondis près. Elles ont fait corriger une conclusion trop large pour la règle 5, une fausse cause pour la règle 8 et des « rien ne change » qui n’étaient vrais que pour les six réunis. Elles ont aussi fait ajouter la ponctuation, qui disparaît presque au bout des lignes.
+- **Suite.** C’est un seul bureau, une seule langue et des brouillons. Aucune règle ne gagne sa quatrième preuve. L’épreuve s’arrête là ([décision](PISTES.md)).
+
+La page des règles reçoit ce résultat dans « Ce qui manque », dans la liste des épreuves et aux règles 1 à 8. Les guides comptent maintenant 169 études.
+
 ## 24 décembre 2026 UTC · Étude 168, « En bout de ligne, le mot en `m` ou `g` était-il à sa place ? »
 
 Cinquième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md). `m` ou `g` ferme 14 à 30 % des lignes, et moins de 2 % des mots à l’intérieur. Au bout de la ligne, ce mot était-il à sa place, ou était-ce un mot tout prêt, pris sans regarder s’il allait bien là ?

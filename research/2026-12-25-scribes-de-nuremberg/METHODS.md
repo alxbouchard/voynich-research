@@ -1,6 +1,8 @@
 # Methods · Does filling lines of prose produce the scribal rules of the Voynich?
 
-**Published before books 3, 4 and 5 are opened.** [Protocol, in French](PROTOCOLE.md) · [Test](epreuve.py) · [Reading the letterbooks](nuremberg.py) · [Second program](recompte.py) · [Texts with a known answer](etalonnage.py) · [Announced counts](complements.py) · [Numbers printed by these programs](ETALONNAGE.json)
+**Published before books 3, 4 and 5 were opened.** [Report, in French](RAPPORT.md) · [Protocol, in French](PROTOCOLE.md) · [Test](epreuve.py) · [Reading the letterbooks](nuremberg.py) · [Second program](recompte.py) · [Texts with a known answer](etalonnage.py) · [Announced counts](complements.py) · [Added afterwards](apres_coup.py) · [Numbers before the test](ETALONNAGE.json) · [Results](RESULTAT.json) · [Counts added afterwards](APRES_COUP.json)
+
+**Result.** N9, the scribe never read before, and the six scribes together answer as expected: rules 1, 2 and 7 *found*, rules 3 to 6 *not found*. With these scribes, filling lines of prose was not enough to produce rules 3, 4 and 6 of the Voynich. For rule 5 no conclusion is drawn: the only sentence that *Decision* allowed turned out to be wrong. Details and corrections are in [Results](#results). Apart from these lines, the section *Results* and the end of *Commands*, this page is the one published in commit `3b3b8ee0`.
 
 Book 2 was read to write the programs and to choose the measures. It already gives the answers we expect. The closed books are therefore a confirmation on new lines, not a discovery. Their most useful part is scribe N9, never read before, who wrote 42 % of the lines.
 
@@ -182,6 +184,131 @@ Numbers of this section that are not in `ETALONNAGE.json` were counted apart; th
 
 `complements.py` counts, for the letters whose body has a single scribe: lines ending at the same right edge as their neighbours, against the same words run on with no adjustment; length of the first and of the last word, against inner words; words divided at the line end; abbreviated words and punctuation at the line end and inside; letters opened by a word that opens another one of the same scribe. The exact definitions are in `complements.py`. For comparison it also judges each Voynich scribe on private habits. This is a weaker test: for rule 4, scribe 1 is then *undecided* (13.1 [8.8, 17.1] in ZL) although the rule is there. Condition 3 sees it: `ouvre` gives 22.2 [20.4, 23.8].
 
+## Results
+
+*Added after the computation. Above this line, only the first lines of the page and their links were changed. Tables give the two decimals of `RESULTAT.json`.*
+
+**Order of events, 25 December 2026, UTC.** The protocol was committed as [`3b3b8ee0`](https://github.com/alxbouchard/voynich-research/commit/3b3b8ee09e5452eac31332281810b3aea3dd28d5) at 04:40:57, pushed, and compared with the online files. Books 3 to 5 were opened at 04:41:27. The reading check ended at 04:41:48, the test at 04:44:07, the second program at 04:47:56 and the announced counts at 04:50:17.
+
+**Reading.** Every threshold was met, so nothing was corrected. 2,711 files, 2,437 with an addressee. 40,324 of 40,330 lines read. 30,342 body lines out of 37,969 lines in letters. Scribes N9, N1, N7, N8, N2 and N6: 16,839, 12,025, 7,199, 1,827, 1,285 and 777 lines. No unknown tag, no malformed file.
+
+| Rule | N9, S | Six together, S | Six, V | Six, L | Answer (N9 and six; S, V, L) |
+|---|---:|---:|---:|---:|---|
+| 1 `ordre` | 23.70 [23.55, 23.84] | 23.86 [23.77, 23.96] | 25.10 [25.00, 25.20] | 20.39 [20.30, 20.49] | found |
+| 2 `voisins` | 10.95 [10.59, 11.30] | 10.33 [10.07, 10.58] | 13.68 [13.42, 13.94] | 9.63 [9.36, 9.89] | found |
+| 3 `retour` | 9.28 [8.35, 10.19] | 8.57 [7.90, 9.23] | 8.85 [8.19, 9.53] | 7.96 [7.31, 8.62] | not found |
+| 4 `favori ouvre` | 0.83 [0.69, 0.97] | 0.80 [0.67, 0.93] | 0.79 [0.66, 0.92] | 0.00 [−0.01, 0.01] | not found |
+| 5 `favori ferme` | 2.64 [2.32, 2.96] | 1.70 [1.51, 1.89] | 2.34 [2.14, 2.55] | 1.67 [1.48, 1.88] | not found |
+| 6 `meme` | −4.85 [−10.93, 0.99] | −4.63 [−8.25, −1.08] | −4.43 [−8.04, −0.87] | −2.70 [−6.04, 0.63] | not found |
+| 7 `favori paragraphe` | 91.50 [90.00, 92.90] | 93.13 [92.22, 94.00] | 92.72 [91.76, 93.63] | 74.21 [72.64, 75.74] | found |
+| 8 `favori premiere` | 13.28 [12.50, 14.07] | 13.63 [13.12, 14.16] | 13.63 [13.12, 14.15] | 0.00 [0.00, 0.00] | no verdict |
+| 8 `fois premiere` | 2.28 [2.20, 2.36] | 2.33 [2.28, 2.39] | 2.33 [2.27, 2.38] | – | no verdict |
+| 8 `premiere` | 30.86 [29.35, 32.36] | 36.66 [35.73, 37.61] | 36.29 [35.33, 37.25] | 37.48 [36.58, 38.36] | no verdict |
+
+N9 is given first, as announced: *found* for rules 1, 2 and 7, *not found* for rules 3 to 6. The six together answer the same, in all three versions. This is what was expected.
+
+- `reste`, the share of the link that crosses the line break, is 83 % [76, 90] for the six in versions S and L, 65 % [60, 70] in V. For N9: 85, 84 and 67 %. For the Voynich scribes: −15 to 14 %.
+- In version L no favourite sign is learned for rule 8, and none for rule 4 except `y` for N9, in 2 of 10 draws. The zeros come from this. Without favourite signs, `ouvre` gives 1.8 [1.5, 2.1] in this version, far below 9.4.
+
+The other five scribes, version S. A star marks an *undecided* answer. Every other answer is that of the six together.
+
+| Rule, version S | N1 | N7 | N8 | N2 | N6 |
+|---|---:|---:|---:|---:|---:|
+| 1 `ordre` | 23.91 [23.73, 24.09] | 24.31 [24.12, 24.49] | 24.22 [23.74, 24.70] | 23.07 [22.54, 23.62] | 23.54 [22.85, 24.25] |
+| 2 `voisins` | 9.35 [8.82, 9.89] | 10.14 [9.59, 10.68] | 9.61 [8.47, 10.88] | 10.16 [8.97, 11.49] | 10.38 [8.19, 12.67] |
+| 3 `retour` | 6.77 [5.48, 8.02] | 8.86 [7.25, 10.44] | 9.61 [6.56, 12.49] | 11.94 [8.61, 15.38] | 3.93 [−0.35, 7.84] * |
+| 4 `favori ouvre` | 0.39 [0.17, 0.61] | 1.53 [1.04, 2.03] | 0.45 [0.01, 0.98] | 0.02 [−0.22, 0.32] | 0.46 [0.06, 0.96] |
+| 5 `favori ferme` | 1.20 [0.87, 1.54] | 0.61 [0.34, 0.88] | 0.40 [−0.06, 0.93] | 0.77 [0.14, 1.41] | 1.13 [0.06, 2.45] |
+| 6 `meme` | −2.19 [−8.48, 4.03] | −9.96 [−19.16, −0.92] | 1.59 [−11.79, 15.70] * | −2.09 [−21.96, 15.44] * | −12.74 [−38.24, 12.83] * |
+| 7 `favori paragraphe` | 95.98 [94.79, 97.11] | 94.07 [92.11, 95.84] | 89.11 [81.68, 95.39] | 86.97 [78.49, 94.12] | 92.91 [85.05, 99.24] |
+
+In the other versions two single answers change, both for N6: rule 3 becomes *not found* in V, rule 6 *not found* in L.
+
+**The five conditions hold for rules 3, 4, 5 and 6.** (1) See the tables. (2) and (3) In version S, which decides, private habits stay far from the limits: 11.5 for rule 4, 9.4 for `ouvre`, 5.8 for rule 5. In version V one of them does not, see rule 5 below. For the six together `ouvre` is 2.5 [2.2, 2.8]. (4) and (5) See the first table.
+
+| Private habits, S | N9 | N1 | N7 | N8 | N2 | N6 |
+|---|---:|---:|---:|---:|---:|---:|
+| `favori ouvre` | 2.45 [2.06, 2.86] | 0.07 [0.02, 0.12] | 0.96 [0.57, 1.37] | 0.36 [−0.43, 1.28] | 0.28 [−0.09, 0.77] | −0.07 [−0.88, 0.88] |
+| `ouvre` | 3.31 [2.87, 3.77] | 5.42 [4.72, 6.13] | 3.96 [3.12, 4.80] | 2.96 [1.06, 4.86] | 0.72 [−1.37, 3.07] | 2.73 [0.84, 4.84] |
+| `favori ferme` | 2.67 [2.35, 2.99] | 1.19 [0.87, 1.54] | 0.61 [0.34, 0.88] | −0.03 [−0.62, 0.57] | 0.06 [−0.25, 0.43] | 0.17 [−0.72, 1.10] |
+| `ferme` | 2.72 [2.28, 3.18] | 7.25 [6.60, 7.94] | 4.76 [4.00, 5.53] | 4.10 [2.60, 5.68] | 5.71 [3.80, 7.58] | 3.78 [1.70, 6.24] |
+
+**So we write: with these scribes, filling lines of prose was not enough to produce rules 3, 4 and 6.** For rule 5, *Decision* allowed only a narrower sentence, and that sentence is wrong. The answer stays *not found*, but we draw no conclusion from it. The next three paragraphs explain why.
+
+**Rule 5, the planned sentence.** The protocol said we would write that no sign noted by the editors is reserved for line ends. One is: the dash of a divided word, `=` or `-`. On the lines used for rule 5 it closes 493 of 26,377 lines (1.9 %) and one inner word out of 234,108. Version S drops punctuation, so it cannot see the dash. Version V sees it and still answers *not found*.
+
+- For the six together the dash is too rare to matter. With the `c` of *etc.* it closes 4.1 % of the lines and 0.4 % of the inner words.
+- N9 wrote 408 of the 493 dashes. With *etc.*, 6.7 % of the lines of N9 and 0.5 % of the inner words. The program learns on the other scribes, so for N9 it learns `=` in only 2 of 10 draws. On private habits version V gives N9 6.0 [5.6, 6.5] against a limit of 5.8: *undecided*. In book 5 alone 6.6 [6.1, 7.2], *found*; in book 4 alone 4.6 [3.9, 5.2], *not found*. These three numbers were computed after the result.
+- The dash could have been noticed in book 2: 26 lines of 4,338.
+- In the Voynich, `m` and `g` close 13 to 30 % of these lines, but only 57 to 81 % of the words in `m` or `g` stand there.
+
+**Rule 5, second measure.** `ferme` reads every word ending. It does not decide. The limit made the same way is 2.6. Voynich scribes 1, 2 and 3 give 5.2, 7.9 and 14.8. On this measure rule 5 would be *found*, as announced:
+
+| `ferme` | S | V | L |
+|---|---:|---:|---:|
+| Six together | 3.98 [3.67, 4.29] | 9.97 [9.63, 10.30] | 3.88 [3.56, 4.19] |
+| N9 | 3.14 [2.64, 3.65] | 10.05 [9.55, 10.54] | 3.24 [2.73, 3.75] |
+
+With punctuation kept, Nuremberg stands above two of the three Voynich scribes. What marks these line ends is mostly what is missing there (counted after the result):
+
+- *Small words.* 35.6 % of the last words have three signs or fewer, against 45.2 % inside. Without such words 0.7 [0.2, 1.2] is left in version S.
+- *Punctuation.* `/`, `.` or `:` follows 1.8 % of the last words and 9.4 % of the inner ones. For N9, 0.4 and 8.4 %. Only N6 punctuates line ends almost as much, 16.0 and 17.6 %. The line end may have stood for a pause. Photographs were not checked.
+
+**Rule 5, abbreviations.** `*` ends 18.6 % of these lines and 16.1 % of the inner words: 2.5 points more [2.0, 3.0]. For N9, 20.8 and 19.9 %: 0.9 [0.1, 1.6]. The largest gap is that of N1, 18.7 and 12.2 %: 6.4 [5.4, 7.4].
+
+**Rule 8, another inexact sentence.** The protocol said of book 2 that without capitals and abbreviations the difference falls to 1. That number is the one of version L, which also writes long and round *s* alike. This last change is what matters, because the round *s* ends *als* and *vns*, common in opening lines. `favori premiere`, six scribes together, learned once on all the other scribes (counted after the result):
+
+| Text | Points |
+|---|---:|
+| Version S | 13.5 [13.0, 14.1] |
+| without abbreviations | 13.5 [13.0, 14.1] |
+| without capitals | 11.5 [11.1, 12.0] |
+| without either | 11.5 [11.1, 12.0] |
+| without *als*, *vns* and *rats* | 4.6 [4.2, 5.0] |
+| without these words or capitals | 0.0 |
+| Version L | 0.0 |
+| Version L, both forms of *s* kept | 11.4 [10.9, 11.9] |
+
+**The two programs.** We asked for equal effects without random draws. They are not equal: 90 of 216 differ, by 0.26 point at most (N2, `retour`, version V). The 147 answers and the conditions are the same. The cause is the reading of nine letters out of 2,428.
+
+- Six words in book 4 (1592, 1609, 1617, 1622, 1662, 1796) have a diaeresis right after an abbreviation, as in `ew<ex>r</ex>̈n`. The first program counts it as a sign of its own, the second as part of the abbreviation.
+- In 4/1880 and 4/2055, a closing note (*similiter*) is nested inside the text block. The first program takes it for the letter, the second does not.
+- 5/2810 is crossed out from end to end and its normalised text stands outside any `<ab>` element. The first program does not see the letter. The second keeps its 19 body lines.
+
+This page did not settle these cases, and none occurs in book 2. When the second program is given the lines read by the first one, the 216 effects are equal to within 10⁻⁹. As announced, the answers of the first program stand. It was not corrected. Its 216 numbers are in `RESULTAT.json` (`sans_tirage`), those of the second program in `APRES_COUP.json`.
+
+**Announced counts.** Letters whose body has a single scribe. No decision.
+
+| Announced count | N9 | N1 | N7 | N8 | N2 | N6 | six |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| same right edge, % of lines | 87.27 | 59.50 | 56.37 | 64.89 | 56.07 | 71.22 | 72.98 |
+| same words run on, % | 42.69 | 40.69 | 42.60 | 40.84 | 42.10 | 41.18 | 42.02 |
+| first word, % longer | 6.4 | 7.4 | 6.7 | 4.2 | 3.5 | 4.2 | 6.7 |
+| last word, % longer | 6.2 | 13.5 | 15.3 | 11.2 | 13.4 | 15.0 | 10.8 |
+| line ends inside a word, % | 4.32 | 1.23 | 0.50 | 1.39 | 1.33 | 3.36 | 2.54 |
+| abbreviated words at the end, % | 30.68 | 28.62 | 33.45 | 25.64 | 18.69 | 27.79 | 29.98 |
+| inside, % | 30.00 | 21.60 | 26.16 | 19.44 | 12.49 | 21.52 | 26.14 |
+| punctuation or dash at the end, % | 3.91 | 2.93 | 5.54 | 3.25 | 5.34 | 21.05 | 4.26 |
+| inside, % | 8.76 | 10.19 | 11.96 | 5.72 | 13.25 | 17.83 | 9.85 |
+| letters opened by a repeated word, % | 96.33 | 94.96 | 95.19 | 82.35 | 75.00 | 85.42 | 94.43 |
+
+*Same right edge*: a line ends within 1.4 signs of the mean of its two nearest neighbours, when these agree within 3 signs. *Run on*: the same words written one after the other, without any adjustment. [Study 165](../2026-12-23-place-a-droite/RAPPORT.md) found 75 to 82 % for Voynich scribes 1 to 3 with a similar count, against 40 to 45 % for the same words run on. N9 therefore keeps an edge as straight as theirs with no reserved sign but the dash. In the Voynich the first word is longer than the inner ones (4 to 13 %). The last word is shorter for scribes 2 and 3 (−6 to −11 %), not for scribe 1 (0 to 4 %). *Punctuation* includes the dash here. Without it the gap is wider, see rule 5.
+
+### Added after the result
+
+`apres_coup.py` writes `APRES_COUP.json`. These counts explain; they decide nothing. For the six together no answer changes, except for rule 3 on unseen word pairs.
+
+- **Book by book.** In books 3, 4 and 5 taken alone, the six together give the same answers as in all three. Single scribes have fewer lines there. N9, absent from book 3, becomes *undecided* for rule 6 in book 4 (6.1 [−4.1, 16.0]). So do N8 for rule 3 in book 3, and N1 for rule 3 in books 4 and 5 and for rule 6 in book 5. N2 is *not measurable* in books 4 and 5. No single scribe answers *found* for rules 3 to 6 in any book.
+- **`vv` read as `w`.** The weak point seen in book 2 does not matter here: `retour` is 8.7 [8.0, 9.4], still *not found*. Rule 6 becomes *not found* for N6.
+- **Rules 2 and 3 with word pairs never seen in the learning lines.** Inside lines the link falls from 10.3 to 7.0 [6.8, 7.2] for the six together, still *found*, and to 8.0 [7.7, 8.4] for N9. N8, N2 and N6 become *undecided*. Voynich scribes 1, 2 and 3: 9.0, 11.6 and 12.6 in ZL, 9.1, 13.4 and 13.9 in IT. Across lines, `retour` falls from 8.6 to 5.4 [4.8, 6.1] for the six together, on the limit of 5.1: *undecided*. For N9 it is 6.3 [5.4, 7.2], still *not found*. In the Voynich it stays between −1.3 and 0.3. With a limit made from unseen pairs too (half of 9.0), the six would still be *not found*.
+- **Pairs that cannot be decided**, because both words end alike or both begin alike, count one half. They are 18 % here and 36 to 46 % in the Voynich. Without them the right order wins 63 times out of 100 for the six together, 66 to 78 for the Voynich scribes.
+- **Signs that prefer an edge.** The final `c` learned as a favourite is that of *etc.*: 2.3 % of the lines, 0.6 % of the inner words. The capital `D` opens 2.8 % of the lines and 1.3 % of the inner words; 425 of these 746 lines begin with *Datum*. In the Voynich, `d`, `y` or `s` opens 42 to 57 % of the lines and 7 to 23 % of the inner words.
+- **What was left out.** As planned, only the bodies of the letters were counted, three lines out of four. In the rest (addresses, notes, lists and other texts without an addressee) *Item* opens its line 98 times out of 99. A list could therefore show rule 4.
+- **Rule 7.** 1,981 of 2,402 letters (82.5 %) open with a form of *lieber* or *gnediger*. The five commonest opening words open 88.5 %. The first word of a letter has a capital in 98.7 % of the cases, that of another line in 12.2 %.
+- **The straight edge of N9 is not drawn by the layout tool.** The ends of two neighbouring lines differ by 1.0 and 1.1 % of the line width (median) in books 4 and 5, against 2.5 and 2.7 % for N1 in the same books. They are exactly equal in 2 % of the cases.
+
+**What stays open.** No rule gets its fourth proof. For rules 3, 4 and 6 one explanation loses ground: that they come by themselves when a scribe fills lines of prose. For rule 5 the question is open. For rules 1, 2 and 7 ordinary scribes do the same, for reasons that may differ.
+
 ## Commands
 
 Python 3.9 or later, standard library only, no network. From this folder:
@@ -197,11 +324,12 @@ python3 -B etalonnage.py --fabriques labels.zip      # about 6 minutes of proces
 python3 -B complements.py --essai labels.zip
 ```
 
-Once this page is published, and only then:
+Once this page was published, and only then:
 
 ```sh
 python3 -B epreuve.py --entree labels.zip            # counts only, no effect shown
 python3 -B epreuve.py --livres-fermes labels.zip     # RESULTAT.json
 python3 -B recompte.py --livres 3,4,5 labels.zip
 python3 -B complements.py --livres-fermes labels.zip
+python3 -B apres_coup.py --verifier labels.zip       # added afterwards: recounts and compares with APRES_COUP.json
 ```
