@@ -148,6 +148,10 @@ L’[étude 175](research/2026-12-25-mot-du-dessus/METHODS.md#trials) relit *Mac
 
 L’[étude 176](research/2026-12-25-recette/METHODS.md#test-a) relit *Macer floridus* et la *Divine Comédie*, crédités ci-dessus, et le livre 16 de l’*Histoire naturelle* de Pline, [déjà dans le dépôt](docs/SOURCES.md). Leurs textes ne sont pas recopiés.
 
+### Étude 177
+
+L’[étude 177](research/2026-12-25-mots-inventes/METHODS.md) relit les textes de Pline, de *Macer floridus* et de Dante, crédités ci-dessus, l’échantillon de Timm et Schinner et le texte chiffré par le Naibbe, [déjà dans le dépôt](docs/SOURCES.md). Leurs textes ne sont pas recopiés.
+
 ### Restauration des sources en décembre 2026
 
 - Les phases 18 à 22 proviennent de [l’arbre conservé par la contribution de Tyler Harris, PR 9](https://github.com/alxbouchard/voynich-research/tree/7542c393ad441383c0d9957a1eee999682ba1f03). Voir les [empreintes](reproduction/phase18-22.json), la [notice de la phase 22](voynich_phase22/NOTICE.md) et le [solveur de Bradley Hauer, Ryan Hayward et Greg Kondrak, COLING 2014](voynich_phase20/vendor/hhk-decipherment/README) sous [CC BY-SA 4.0](voynich_phase20/vendor/hhk-decipherment/LICENCE).
