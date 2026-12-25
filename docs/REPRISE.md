@@ -1,6 +1,6 @@
 # Reprendre l’enquête Voynich
 
-**But du projet : expliquer comment le texte a été produit et prouver les règles que suivaient ses scribes. Le déchiffrer n’est pas le but.** [Les règles, leurs preuves et ce qui manque, au 24 décembre 2026](REGLES_DES_SCRIBES.md)
+**But du projet : expliquer comment le texte a été produit et prouver les règles que suivaient ses scribes. Le déchiffrer n’est pas le but.** [Les règles, leurs preuves et ce qui manque](REGLES_DES_SCRIBES.md)
 
 **20 décembre 2026 · [Round 8 bis](../research/2026-12-20-round-8b/README.md).** Un seuil calculé sur le premier lot réussit sur un second lot de 800 livres, avec les mêmes simulateurs. L’examen de 43 paires du groupe B écarte la retouche du premier mot au réglage testé. Le score du manuscrit est désormais connu. [Dossier des deux tours](../sources/README.md#round-8b) · [Méthode et limites](../research/2026-12-20-round-8b/METHODS_EN.md).
 
