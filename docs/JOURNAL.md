@@ -2,6 +2,16 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 25 décembre 2026 UTC · Étude 172, « Les dessins de plantes changent-ils avec le scribe ? »
+
+Question posée par le responsable du dépôt : ceux qui écrivent et ceux qui dessinent sont-ils les mêmes ? [Rapport](../research/2026-12-25-dessins-et-scribes/RAPPORT.md).
+
+- **Premier regard**, pas à l’aveugle, sur 32 pages de plantes : les fleurs, les racines et la place du texte diffèrent entre le scribe 1 et les scribes 2 et 5.
+- **Test caché**, sur les 32 autres pages des mêmes feuilles. La règle a été écrite avant, mais pas publiée. L’écart est retrouvé pour les fleurs, pas pour les racines.
+- **Limites.** Sans les fleurs douteuses, le hasard ferait aussi bien 12 fois sur 100. Des personnes différentes, ou une seule à deux moments, donneraient le même résultat.
+
+Aucune des dix règles ne change. Les guides comptent maintenant 172 études.
+
 ## 25 décembre 2026 UTC · Étude 171, « À chaque ligne, le scribe repart-il de zéro ? »
 
 Huitième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md), à côté de la règle 3. À l’intérieur d’une ligne, le choix entre `k` et `t`, et entre `ch` et `sh`, dépend un peu des mots qui précèdent. Quelle part de cette habitude passe à la ligne suivante ?

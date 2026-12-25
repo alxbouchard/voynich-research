@@ -64,6 +64,8 @@ Déjà faites, du 23 au 25 décembre, avec un protocole publié avant le calcul�
 - **Le petit `dy` du bout des lignes** (à côté de la règle 5). Est-ce la fin d’un mot coupé, comme `che dy` pour `chedy` ? En général, non : chez les scribes 1 et 2, il vient après un mot complet. Chez le 3, il y a trop peu de cas. On ne sait pas à quoi il servait. Aucune règle ne change ([étude 170](../research/2026-12-25-petit-dy/RAPPORT.md)).
 - **À chaque ligne, le scribe repart-il de zéro ?** (à côté de la règle 3). À l’intérieur d’une ligne, le choix entre `k` et `t`, et entre `ch` et `sh`, dépend un peu des mots qui précèdent. *Indécis* : environ 40 % de cette habitude semble passer à la ligne suivante, mais la ressemblance de deux lignes proches peut suffire à l’expliquer. Aucune règle ne change ([étude 171](../research/2026-12-25-ligne-par-ligne/RAPPORT.md)).
 
+À côté des règles, **une piste sur les dessins**. Dans quatre cahiers de plantes, les fleurs ne sont pas du même genre quand le scribe change. Texte et dessins semblent donc organisés ensemble, feuille par feuille. On ne sait pas combien de personnes dessinaient ([étude 172](../research/2026-12-25-dessins-et-scribes/RAPPORT.md)).
+
 À faire :
 
 1. **Les dessins au-dessus** (règle 8). Quand c’est un dessin, et non du texte, qui prend la place, `p` et `f` l’évitent-ils aussi, et seulement s’il est proche ? Si oui, c’est la place qui compte, et pas seulement le texte du dessus. Il faut regarder les photos.

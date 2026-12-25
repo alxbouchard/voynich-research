@@ -38,7 +38,7 @@ Les études 90 à 101 réutilisent les [relevés de Bystroushaak et RemoteFox](h
 
 Les [études 102 à 108](research/2026-12-14-blancs-au-hasard/BILAN.md) décrivent les transcriptions et les données de comparaison dans [les sources](docs/SOURCES.md). Elles renvoient notamment à la bibliothèque de Yale, à la Bayerische Staatsbibliothek, aux relevés calendaires d’Erik Drigsdahl et au [travail de Daniel Bourdeau sur les lettres de Milan](https://cyphersolver.com/visconti1446.html). Le diagramme du cercle des Gémeaux est une reconstruction schématique. Les archives de livres, les originaux des images et les transcriptions milanaises intégrales ne sont pas joints à ces travaux. Les essais de tables s’inspirent du [chiffre Naibbe de Michael Greshko](https://www.michaelgreshko.com/naibbe-cipher).
 
-Recherche exploratoire assistée par ChatGPT/Codex et, pour les seize études des 8 et 9 décembre, par Claude (Anthropic). Les études 162 à 171, du 21 au 25 décembre, ont aussi été faites avec Claude (Anthropic). Les contrôles internes de calcul ne constituent pas une évaluation par les pairs ou une lecture indépendante par un spécialiste humain.
+Recherche exploratoire assistée par ChatGPT/Codex et, pour les seize études des 8 et 9 décembre, par Claude (Anthropic). Les études 162 à 172, du 21 au 25 décembre, ont aussi été faites avec Claude (Anthropic). Les contrôles internes de calcul ne constituent pas une évaluation par les pairs ou une lecture indépendante par un spécialiste humain.
 
 Pour les [études 109 à 112](research/2026-12-14-deux-voix/BILAN.md), les coordonnées dérivées de [la carte de Ryan Allen](https://ryanallen.com/voynich/glyph-map.html) restent sous [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). La transformation en positions médianes est décrite dans [la méthode](research/2026-12-14-deux-voix/METHODS.md). Les autres coordonnées des centres proviennent de relevés visuels assistés par IA sur les images de Beinecke MS 408, Yale University Library. Les photos sont référencées par liens. Voir les [sources](docs/SOURCES.md) pour les éditions, les références historiques, le signalement du rapprochement lunaire et les témoins latins.
 
@@ -127,6 +127,10 @@ L’[étude 169](research/2026-12-25-scribes-de-nuremberg/METHODS.md#text-and-cr
 ### Étude 171
 
 L’[étude 171](research/2026-12-25-ligne-par-ligne/METHODS.md#added-after-the-result) compte des lettres dans 17 cartulaires des XIIe-XIVe siècles, transcrits et repérés ligne par ligne par le projet HOME-Alcar : Dominique Stutzmann, Paul Chaffenet et Sergio Torres Aguilar, [version publiée sur Zenodo](https://zenodo.org/records/5600884), sous [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Leurs textes ne sont pas recopiés. L’étude relit aussi les *Nuremberg Letterbooks*, *Macer floridus* et la *Divine Comédie*, crédités ci-dessus.
+
+### Étude 172
+
+L’[étude 172](research/2026-12-25-dessins-et-scribes/METHODS.md) décrit des photographies du MS 408 de la Beinecke Rare Book and Manuscript Library, Yale University. Aucune image n’est recopiée. Attribution des mains : Lisa Fagin Davis.
 
 ### Restauration des sources en décembre 2026
 
