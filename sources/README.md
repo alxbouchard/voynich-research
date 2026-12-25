@@ -127,6 +127,8 @@ python3 -B tools/guide.py folio f82v.44 --editions ../editions --json
 
 `folio` rapproche les identifiants IVTFF littéraux, sans réaligner les alphabets ni décider quelles lignes correspondent physiquement. Les lignes vides restent vides. Pour un dépliant comme `f70v1`, vérifier le panneau sur l’image. Trois premiers cadrages de P31 sont explicitement écartés par `wrong_region_do_not_read`. Les reprises après comparaison portent `exploratory_after_comparison`. Les aperçus IIIF ne remplacent pas les pixels d’archive.
 
+Une trace pâle peut venir du dos de la même feuille. Les deux feuilles rondes en haut de ce [détail du recto (f90r2)](https://collections.library.yale.edu/iiif/2/1006235/7049,512,578,1002/full/0/default.jpg) se devinent aussi au [verso (f90v2, que Yale intitule « 90r »)](https://collections.library.yale.edu/iiif/2/1006236/296,522,569,986/full/0/default.jpg). Un peu plus bas, la feuille de droite au recto correspond en miroir à la trace de gauche au verso. La ressemblance seule ne permet de déterminer ni l’origine des traces ni l’ordre des feuillets. Légende proposée par [sobrien032](https://github.com/alxbouchard/voynich-research/issues/27).
+
 ## Ce qui a été contrôlé sur Drive
 
 Les sept ZIP et le [fac-similé Yale](https://collections.library.yale.edu/catalog/2002046) ont été contrôlés sur les fichiers téléchargés. Les tailles, empreintes et contenus des ZIP sont consignés. Les deux fichiers de [l’inventaire TIFF](https://drive.google.com/drive/folders/1Gn8oDKJysvCLFFJiTrT9KulauvKLIvx_) ont été comparés ligne par ligne.
