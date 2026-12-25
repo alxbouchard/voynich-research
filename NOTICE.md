@@ -120,6 +120,10 @@ L’[étude 156](research/2026-12-15-formes-et-legendes/METHODS.md) reprend une 
 
 Les détails du Lion et de la lettre de Marci consultés en [étude 157](research/2026-12-15-deux-couronnes/LIVRE_ET_INTERPRETE.md) proviennent de la Beinecke Rare Book & Manuscript Library, Yale University, MS 408 et MS 408A. Les liens d’image et les empreintes des réponses sont fournis dans les notices respectives.
 
+### Étude 169
+
+L’[étude 169](research/2026-12-25-scribes-de-nuremberg/METHODS.md#text-and-credits) compte des signes dans les *Nuremberg Letterbooks* de Martin Mayr, Julian Krenz, Katharina Neumeier, Anna Bub, Simon Bürcky, Nina Brolich, Klaus Herbers, Mechthild Habermann, Peter Fleischmann, Andreas Maier et Vincent Christlein, [version 1 du 2 octobre 2024](https://doi.org/10.5281/zenodo.13881575), sous [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Leur transcription n’est pas recopiée. L’étude relit aussi deux textes déjà crédités sur cette page : le poème latin *Macer floridus* et la *Divine Comédie* de Dante.
+
 ### Restauration des sources en décembre 2026
 
 - Les phases 18 à 22 proviennent de [l’arbre conservé par la contribution de Tyler Harris, PR 9](https://github.com/alxbouchard/voynich-research/tree/7542c393ad441383c0d9957a1eee999682ba1f03). Voir les [empreintes](reproduction/phase18-22.json), la [notice de la phase 22](voynich_phase22/NOTICE.md) et le [solveur de Bradley Hauer, Ryan Hayward et Greg Kondrak, COLING 2014](voynich_phase20/vendor/hhk-decipherment/README) sous [CC BY-SA 4.0](voynich_phase20/vendor/hhk-decipherment/LICENCE).
