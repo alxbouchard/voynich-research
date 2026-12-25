@@ -1,0 +1,601 @@
+{
+ "leur propre mise en page": {
+  "recettes de Dresde": {
+   "pesées": 2266,
+   "feuilles": 160,
+   "même paragraphe": 1.5241,
+   "autre paragraphe": 1.125,
+   "rapport": 1.3548,
+   "de": 1.0873,
+   "à": 1.688,
+   "habitudes": 1.0232,
+   "habitudes, de": 0.9968,
+   "habitudes, à": 1.0504,
+   "le paragraphe compte": true,
+   "plus de la moitié passe": false,
+   "moitié": [
+    -0.137,
+    0.2094
+   ],
+   "sorte": "mots",
+   "sorte, nombre": [
+    -0.0681,
+    0.0626
+   ],
+   "réponse": "elle s'arrête",
+   "ce qui change": "mots"
+  },
+  "recettes de Munich": {
+   "pesées": 1952,
+   "feuilles": 50,
+   "même paragraphe": 1.7791,
+   "autre paragraphe": 1.6246,
+   "rapport": 1.0951,
+   "de": 0.9169,
+   "à": 1.3081,
+   "habitudes": 1.0059,
+   "habitudes, de": 0.9711,
+   "habitudes, à": 1.042,
+   "le paragraphe compte": false,
+   "plus de la moitié passe": false,
+   "moitié": [
+    0.235,
+    0.2672
+   ],
+   "sorte": "indécis",
+   "sorte, nombre": [
+    -0.0213,
+    0.0486
+   ],
+   "réponse": "indécis",
+   "ce qui change": null
+  }
+ },
+ "tous": {
+  "Pline, un chapitre par paragraphe": {
+   "réponses, sur 40": {
+    "elle s'arrête": 34,
+    "elle s'arrête en partie": 5,
+    "elle passe": 1
+   },
+   "ce qui change": {
+    "mots": 30,
+    "indécis": 9
+   },
+   "même paragraphe": 1.575,
+   "autre paragraphe": 1.324,
+   "rapport": 1.191,
+   "habitudes": 1.023,
+   "habitudes / mots": 0.13
+  },
+  "Macer, un chapitre par paragraphe": {
+   "réponses, sur 40": {
+    "elle s'arrête": 40
+   },
+   "ce qui change": {
+    "mots": 40
+   },
+   "même paragraphe": 1.339,
+   "autre paragraphe": 1.055,
+   "rapport": 1.271,
+   "habitudes": 1.011,
+   "habitudes / mots": 0.05
+  },
+  "Pline, deux signes par lettre, un chapitre par paragraphe": {
+   "réponses, sur 40": {
+    "elle s'arrête": 37,
+    "elle passe": 2,
+    "indécis": 1
+   },
+   "ce qui change": {
+    "indécis": 29,
+    "mots": 8
+   },
+   "même paragraphe": 1.05,
+   "autre paragraphe": 1.025,
+   "rapport": 1.025,
+   "habitudes": 1.005,
+   "habitudes / mots": 0.19
+  },
+  "Pline chiffré par le Naibbe, un chapitre par paragraphe": {
+   "réponses, sur 40": {
+    "indécis": 35,
+    "elle passe": 5
+   },
+   "ce qui change": {},
+   "même paragraphe": 0.97,
+   "autre paragraphe": 1.011,
+   "rapport": 0.96,
+   "habitudes": 1.0,
+   "habitudes / mots": -0.0
+  },
+  "recettes de Dresde, un chapitre par paragraphe": {
+   "réponses, sur 40": {
+    "elle passe": 36,
+    "indécis": 2,
+    "elle s'arrête en partie": 1,
+    "elle s'arrête": 1
+   },
+   "ce qui change": {
+    "mots": 2
+   },
+   "même paragraphe": 1.528,
+   "autre paragraphe": 1.497,
+   "rapport": 1.021,
+   "habitudes": 0.987,
+   "habitudes / mots": -0.66
+  },
+  "recettes de Munich, un chapitre par paragraphe": {
+   "réponses, sur 40": {
+    "elle s'arrête": 19,
+    "elle s'arrête en partie": 12,
+    "elle passe": 9
+   },
+   "ce qui change": {
+    "mots": 27,
+    "indécis": 4
+   },
+   "même paragraphe": 1.826,
+   "autre paragraphe": 1.56,
+   "rapport": 1.172,
+   "habitudes": 1.006,
+   "habitudes / mots": 0.04
+  },
+  "Pline, sans suivre les paragraphes": {
+   "réponses, sur 40": {
+    "elle passe": 40
+   },
+   "ce qui change": {},
+   "même paragraphe": 1.504,
+   "autre paragraphe": 1.511,
+   "rapport": 0.997,
+   "habitudes": 1.0,
+   "habitudes / mots": 0.05
+  },
+  "Macer, sans suivre les paragraphes": {
+   "réponses, sur 40": {
+    "elle passe": 37,
+    "indécis": 3
+   },
+   "ce qui change": {},
+   "même paragraphe": 1.308,
+   "autre paragraphe": 1.326,
+   "rapport": 0.987,
+   "habitudes": 0.997,
+   "habitudes / mots": 0.24
+  },
+  "Pline, deux signes par lettre, sans suivre les paragraphes": {
+   "réponses, sur 40": {
+    "elle passe": 36,
+    "indécis": 4
+   },
+   "ce qui change": {},
+   "même paragraphe": 1.041,
+   "autre paragraphe": 1.044,
+   "rapport": 0.997,
+   "habitudes": 1.0,
+   "habitudes / mots": 0.11
+  },
+  "Pline chiffré par le Naibbe, sans suivre les paragraphes": {
+   "réponses, sur 40": {
+    "indécis": 39,
+    "elle s'arrête": 1
+   },
+   "ce qui change": {
+    "mots": 1
+   },
+   "même paragraphe": 0.989,
+   "autre paragraphe": 0.99,
+   "rapport": 0.999,
+   "habitudes": 1.0,
+   "habitudes / mots": -0.32
+  },
+  "recettes de Dresde, sans suivre les paragraphes": {
+   "réponses, sur 40": {
+    "elle passe": 21,
+    "indécis": 18,
+    "elle s'arrête": 1
+   },
+   "ce qui change": {
+    "mots": 1
+   },
+   "même paragraphe": 1.276,
+   "autre paragraphe": 1.255,
+   "rapport": 1.019,
+   "habitudes": 1.001,
+   "habitudes / mots": 0.04
+  },
+  "recettes de Munich, sans suivre les paragraphes": {
+   "réponses, sur 40": {
+    "elle passe": 39,
+    "elle s'arrête en partie": 1
+   },
+   "ce qui change": {
+    "mots": 1
+   },
+   "même paragraphe": 2.019,
+   "autre paragraphe": 2.048,
+   "rapport": 0.989,
+   "habitudes": 0.997,
+   "habitudes / mots": 0.18
+  },
+  "mots du manuscrit, battus": {
+   "réponses, sur 40": {
+    "indécis": 36,
+    "elle s'arrête": 2,
+    "elle passe": 2
+   },
+   "ce qui change": {
+    "indécis": 1,
+    "mots": 1
+   },
+   "même paragraphe": 1.001,
+   "autre paragraphe": 1.001,
+   "rapport": 1.0,
+   "habitudes": 1.0,
+   "habitudes / mots": 1.34
+  },
+  "à chaque paragraphe": {
+   "réponses, sur 40": {
+    "elle s'arrête": 40
+   },
+   "ce qui change": {
+    "habitudes": 37,
+    "indécis": 3
+   },
+   "même paragraphe": 1.296,
+   "autre paragraphe": 0.997,
+   "rapport": 1.302,
+   "habitudes": 1.125,
+   "habitudes / mots": 0.45
+  },
+  "à chaque paragraphe, plus faible": {
+   "réponses, sur 40": {
+    "elle s'arrête": 40
+   },
+   "ce qui change": {
+    "indécis": 23,
+    "habitudes": 17
+   },
+   "même paragraphe": 1.138,
+   "autre paragraphe": 1.002,
+   "rapport": 1.135,
+   "habitudes": 1.058,
+   "habitudes / mots": 0.44
+  },
+  "moitié-moitié": {
+   "réponses, sur 40": {
+    "elle s'arrête": 38,
+    "elle passe": 1,
+    "indécis": 1
+   },
+   "ce qui change": {
+    "indécis": 24,
+    "habitudes": 14
+   },
+   "même paragraphe": 1.246,
+   "autre paragraphe": 1.098,
+   "rapport": 1.136,
+   "habitudes": 1.057,
+   "habitudes / mots": 0.44
+  },
+  "peu à peu": {
+   "réponses, sur 40": {
+    "elle passe": 37,
+    "elle s'arrête en partie": 1,
+    "indécis": 1,
+    "elle s'arrête": 1
+   },
+   "ce qui change": {
+    "indécis": 1,
+    "mots": 1
+   },
+   "même paragraphe": 1.206,
+   "autre paragraphe": 1.206,
+   "rapport": 1.001,
+   "habitudes": 0.999,
+   "habitudes / mots": -1.08
+  },
+  "recopie dans le paragraphe": {
+   "réponses, sur 40": {
+    "elle s'arrête": 40
+   },
+   "ce qui change": {
+    "mots": 40
+   },
+   "même paragraphe": 1.982,
+   "autre paragraphe": 1.002,
+   "rapport": 1.979,
+   "habitudes": 1.033,
+   "habitudes / mots": 0.05
+  },
+  "recopie dans la page": {
+   "réponses, sur 40": {
+    "elle passe": 37,
+    "indécis": 2,
+    "elle s'arrête": 1
+   },
+   "ce qui change": {
+    "indécis": 1
+   },
+   "même paragraphe": 1.451,
+   "autre paragraphe": 1.435,
+   "rapport": 1.013,
+   "habitudes": 1.0,
+   "habitudes / mots": -0.03
+  }
+ },
+ "scribe 3": {
+  "Pline, un chapitre par paragraphe": {
+   "réponses, sur 40": {
+    "elle s'arrête": 29,
+    "indécis": 11
+   },
+   "ce qui change": {
+    "indécis": 17,
+    "mots": 12
+   },
+   "même paragraphe": 1.595,
+   "autre paragraphe": 1.297,
+   "rapport": 1.232,
+   "habitudes": 1.029,
+   "habitudes / mots": 0.14
+  },
+  "Macer, un chapitre par paragraphe": {
+   "réponses, sur 40": {
+    "elle s'arrête": 36,
+    "indécis": 4
+   },
+   "ce qui change": {
+    "mots": 35,
+    "indécis": 1
+   },
+   "même paragraphe": 1.367,
+   "autre paragraphe": 1.06,
+   "rapport": 1.292,
+   "habitudes": 1.013,
+   "habitudes / mots": 0.05
+  },
+  "Pline, deux signes par lettre, un chapitre par paragraphe": {
+   "réponses, sur 40": {
+    "elle s'arrête": 21,
+    "indécis": 18,
+    "elle passe": 1
+   },
+   "ce qui change": {
+    "indécis": 16,
+    "mots": 5
+   },
+   "même paragraphe": 1.051,
+   "autre paragraphe": 1.025,
+   "rapport": 1.025,
+   "habitudes": 1.005,
+   "habitudes / mots": 0.2
+  },
+  "Pline chiffré par le Naibbe, un chapitre par paragraphe": {
+   "réponses, sur 40": {
+    "indécis": 34,
+    "elle passe": 6
+   },
+   "ce qui change": {},
+   "même paragraphe": 0.962,
+   "autre paragraphe": 1.007,
+   "rapport": 0.956,
+   "habitudes": 1.002,
+   "habitudes / mots": -0.04
+  },
+  "recettes de Dresde, un chapitre par paragraphe": {
+   "réponses, sur 40": {
+    "elle passe": 24,
+    "indécis": 15,
+    "elle s'arrête": 1
+   },
+   "ce qui change": {
+    "mots": 1
+   },
+   "même paragraphe": 1.609,
+   "autre paragraphe": 1.572,
+   "rapport": 1.026,
+   "habitudes": 0.989,
+   "habitudes / mots": -0.47
+  },
+  "recettes de Munich, un chapitre par paragraphe": {
+   "réponses, sur 40": {
+    "indécis": 23,
+    "elle passe": 7,
+    "elle s'arrête": 7,
+    "elle s'arrête en partie": 3
+   },
+   "ce qui change": {
+    "mots": 8,
+    "indécis": 2
+   },
+   "même paragraphe": 1.829,
+   "autre paragraphe": 1.599,
+   "rapport": 1.146,
+   "habitudes": 1.004,
+   "habitudes / mots": 0.03
+  },
+  "Pline, sans suivre les paragraphes": {
+   "réponses, sur 40": {
+    "elle passe": 25,
+    "indécis": 14,
+    "elle s'arrête en partie": 1
+   },
+   "ce qui change": {
+    "mots": 1
+   },
+   "même paragraphe": 1.535,
+   "autre paragraphe": 1.537,
+   "rapport": 1.002,
+   "habitudes": 1.0,
+   "habitudes / mots": 1.48
+  },
+  "Macer, sans suivre les paragraphes": {
+   "réponses, sur 40": {
+    "indécis": 21,
+    "elle passe": 19
+   },
+   "ce qui change": {},
+   "même paragraphe": 1.357,
+   "autre paragraphe": 1.374,
+   "rapport": 0.989,
+   "habitudes": 0.999,
+   "habitudes / mots": 0.05
+  },
+  "Pline, deux signes par lettre, sans suivre les paragraphes": {
+   "réponses, sur 40": {
+    "elle passe": 24,
+    "indécis": 16
+   },
+   "ce qui change": {},
+   "même paragraphe": 1.045,
+   "autre paragraphe": 1.048,
+   "rapport": 0.997,
+   "habitudes": 1.0,
+   "habitudes / mots": 0.08
+  },
+  "Pline chiffré par le Naibbe, sans suivre les paragraphes": {
+   "réponses, sur 40": {
+    "indécis": 40
+   },
+   "ce qui change": {},
+   "même paragraphe": 0.986,
+   "autre paragraphe": 0.988,
+   "rapport": 0.999,
+   "habitudes": 1.0,
+   "habitudes / mots": -0.13
+  },
+  "recettes de Dresde, sans suivre les paragraphes": {
+   "réponses, sur 40": {
+    "indécis": 29,
+    "elle passe": 9,
+    "elle s'arrête": 2
+   },
+   "ce qui change": {
+    "indécis": 2
+   },
+   "même paragraphe": 1.317,
+   "autre paragraphe": 1.288,
+   "rapport": 1.024,
+   "habitudes": 1.001,
+   "habitudes / mots": 0.03
+  },
+  "recettes de Munich, sans suivre les paragraphes": {
+   "réponses, sur 40": {
+    "elle passe": 28,
+    "indécis": 12
+   },
+   "ce qui change": {},
+   "même paragraphe": 2.107,
+   "autre paragraphe": 2.14,
+   "rapport": 0.991,
+   "habitudes": 0.997,
+   "habitudes / mots": 0.19
+  },
+  "mots du manuscrit, battus": {
+   "réponses, sur 40": {
+    "indécis": 38,
+    "elle passe": 1,
+    "elle s'arrête": 1
+   },
+   "ce qui change": {
+    "indécis": 1
+   },
+   "même paragraphe": 1.003,
+   "autre paragraphe": 1.004,
+   "rapport": 1.0,
+   "habitudes": 1.0,
+   "habitudes / mots": 0.07
+  },
+  "à chaque paragraphe": {
+   "réponses, sur 40": {
+    "elle s'arrête": 39,
+    "indécis": 1
+   },
+   "ce qui change": {
+    "habitudes": 21,
+    "indécis": 18
+   },
+   "même paragraphe": 1.209,
+   "autre paragraphe": 1.005,
+   "rapport": 1.204,
+   "habitudes": 1.094,
+   "habitudes / mots": 0.49
+  },
+  "à chaque paragraphe, plus faible": {
+   "réponses, sur 40": {
+    "elle s'arrête": 22,
+    "indécis": 18
+   },
+   "ce qui change": {
+    "indécis": 21,
+    "habitudes": 1
+   },
+   "même paragraphe": 1.103,
+   "autre paragraphe": 1.004,
+   "rapport": 1.1,
+   "habitudes": 1.046,
+   "habitudes / mots": 0.47
+  },
+  "moitié-moitié": {
+   "réponses, sur 40": {
+    "elle s'arrête": 24,
+    "indécis": 16
+   },
+   "ce qui change": {
+    "indécis": 21,
+    "habitudes": 3
+   },
+   "même paragraphe": 1.172,
+   "autre paragraphe": 1.073,
+   "rapport": 1.093,
+   "habitudes": 1.043,
+   "habitudes / mots": 0.47
+  },
+  "peu à peu": {
+   "réponses, sur 40": {
+    "indécis": 21,
+    "elle passe": 17,
+    "elle s'arrête": 2
+   },
+   "ce qui change": {
+    "indécis": 1,
+    "mots": 1
+   },
+   "même paragraphe": 1.152,
+   "autre paragraphe": 1.143,
+   "rapport": 1.009,
+   "habitudes": 1.001,
+   "habitudes / mots": 0.11
+  },
+  "recopie dans le paragraphe": {
+   "réponses, sur 40": {
+    "elle s'arrête": 40
+   },
+   "ce qui change": {
+    "mots": 40
+   },
+   "même paragraphe": 2.058,
+   "autre paragraphe": 1.003,
+   "rapport": 2.054,
+   "habitudes": 1.032,
+   "habitudes / mots": 0.04
+  },
+  "recopie dans la page": {
+   "réponses, sur 40": {
+    "indécis": 21,
+    "elle passe": 18,
+    "elle s'arrête en partie": 1
+   },
+   "ce qui change": {
+    "indécis": 1
+   },
+   "même paragraphe": 1.382,
+   "autre paragraphe": 1.377,
+   "rapport": 1.006,
+   "habitudes": 0.999,
+   "habitudes / mots": -0.33
+  }
+ }
+}
