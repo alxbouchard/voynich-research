@@ -161,7 +161,7 @@ Sur les premières lignes de paragraphe, l’écriture varie avec [l’espace qu
 
 **Documentation sur Google Drive : [ouvrir le dossier partagé](https://drive.google.com/drive/folders/1bHdug2Ng5kM1uNuCQiDq9LqFK9kDE2hm?usp=sharing).** Ce dossier a été fourni par Alex pour centraliser la documentation de recherche. Ses autorisations de partage sont gérées dans Google Drive.
 
-Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les 78 études du 12 au 16 décembre de celle de Codex. Les études 162 à 172, du 21 au 25 décembre, ont été faites avec Claude (Anthropic). Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
+Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les 78 études du 12 au 16 décembre de celle de Codex. Les études 162 à 173, du 21 au 25 décembre, ont été faites avec Claude (Anthropic). Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
 
 ## Commencer
 
@@ -172,7 +172,7 @@ Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, 
 - [Journal et corrections](docs/JOURNAL.md) : évolution des hypothèses et traçabilité de cette migration.
 - [Veille de décembre 2026](docs/VEILLE_2026-12.md) : travaux récents des autres équipes, non reproduits ici.
 - [Pistes ouvertes](docs/PISTES.md) : tests possibles et critères de réussite.
-- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 172 études qui prolongent les phases numérotées.
+- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 173 études qui prolongent les phases numérotées.
 
 ## Ce que nous avons établi
 

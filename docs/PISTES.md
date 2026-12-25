@@ -2,6 +2,10 @@
 
 [Proposer un test avec des critères de décision](../.github/ISSUE_TEMPLATE/discriminating-test.md) · [Aider à retrouver une source](../sources/README.md) · [Consignes de contribution](../CONTRIBUTING.md)
 
+## 25 décembre 2026 · Décision après l’étude 173
+
+L’[étude 173](../research/2026-12-25-mot-suivant/RAPPORT.md) ne dit pas si le scribe tenait déjà le mot suivant en allant à la ligne. **On arrête cette mesure avec la carte actuelle des mots.** Toutes les lignes lisibles des scribes 1 à 3 ont servi. Pour la rouvrir, il faudrait une carte qui donne le dernier mot des 558 lignes où il manque, ou une autre façon de savoir si le texte existait avant la page.
+
 ## 25 décembre 2026 · Décision après l’étude 171
 
 L’épreuve [« À chaque ligne, le scribe repart-il de zéro ? »](../research/2026-12-25-ligne-par-ligne/RAPPORT.md) est faite, avec un protocole publié avant le calcul. Réponse : *indécis*. Environ 40 % de l’habitude semble passer à la ligne suivante.
@@ -10,7 +14,7 @@ On arrête cette mesure : elle a pris toutes les lignes des scribes 1, 2 et 3, e
 
 - **Quelque chose passe-t-il vraiment ?** Pour ces deux habitudes, la ressemblance de deux lignes proches peut suffire. Dans les paragraphes de 8 lignes ou plus, il ne passe presque rien. C’est vu après coup.
 - **L’ordre des lignes compte-t-il ?** Avec toutes les lettres fréquentes, la fin d’une ligne ressemble plus au début de la suivante qu’au début de celle du dessus, même dans un seul paragraphe. C’est un signe que le texte a été écrit dans l’ordre où nous le lisons, vu après coup.
-- **Le scribe tenait-il déjà le mot suivant ?** Les signes ne suffisent pas à le dire. La place peut-être : dans un texte suivi, un grand blanc au bout de la ligne annonce un long mot en tête de la suivante. Cette épreuve est préparée, pas encore publiée.
+- **Le scribe tenait-il déjà le mot suivant ?** Les signes ne suffisent pas à le dire. La place peut-être : dans un texte suivi, un grand blanc au bout de la ligne annonce un long mot en tête de la suivante. L’[étude 173](../research/2026-12-25-mot-suivant/RAPPORT.md) a posé la question ensuite : *indécis*.
 
 ## 25 décembre 2026 · Décision après l’étude 170
 

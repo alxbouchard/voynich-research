@@ -2,6 +2,16 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 25 décembre 2026 UTC · Étude 173, « En allant à la ligne, le scribe tenait-il déjà le mot suivant ? »
+
+Neuvième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md), à côté de la règle 3.
+
+- **Avant le calcul.** Le [protocole](../research/2026-12-25-mot-suivant/PROTOCOLE.md), deux programmes, des essais et 23 registres du Moyen Âge ont été publiés sur une branche au commit `e3652120`. Un indice vu trop tôt y est déclaré.
+- **Résultat.** *Indécis* : lien de 0,017, de −0,028 à 0,067. Nous attendions *non*. Le second programme retrouve les 113 valeurs.
+- **Suite.** Toutes les lignes lisibles des scribes 1 à 3 ont servi. On arrête cette mesure ([décision](PISTES.md)).
+
+Aucune des dix règles ne change. Les guides comptent maintenant 173 études.
+
 ## 25 décembre 2026 UTC · Étude 172, « Les dessins de plantes changent-ils avec le scribe ? »
 
 Question posée par le responsable du dépôt : ceux qui écrivent et ceux qui dessinent sont-ils les mêmes ? [Rapport](../research/2026-12-25-dessins-et-scribes/RAPPORT.md).

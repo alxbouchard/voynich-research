@@ -1,6 +1,8 @@
 # Methods · Going to the next line, did the scribe already hold the next word?
 
-**Published before the answer is computed.** [Protocol, in French](PROTOCOLE.md) · [Program](suivant.py) · [Second program](recompte.py) · [Trials](ESSAIS.json) · [Medieval registers, for comparison](registres.py) and [their output](REGISTRES.json)
+**Published before the answer was computed.** [Report, in French](RAPPORT.md) · [Results](RESULTAT.json) · [Protocol, in French](PROTOCOLE.md) · [Program](suivant.py) · [Second program](recompte.py) · [Trials](ESSAIS.json) · [Medieval registers, for comparison](registres.py) and [their output](REGISTRES.json)
+
+**Result.** *Undecided* (*indécis*): link 0.017, margin −0.028 to 0.067. Apart from this line, the links above and [Results](#results), this page is the one published in commit `e3652120`.
 
 ## Idea
 
@@ -139,6 +141,27 @@ None of these can change the answer: the link and its margin
 - without each sheet and hand in turn (2,000 draws): how many give the same answer, and the lowest and highest link.
 
 Also the mean width of the next first word after a small, a middle and a large blank, against the mean of its page.
+
+## Results
+
+Computed after the protocol was online (commit `e3652120`). The second program finds the 113 values compared and the same answer.
+
+| | Lines | Link | Margin |
+|---|---:|---:|---:|
+| **Three hands** | 1,963 | **0.017** | −0.028 to 0.067, *undecided* |
+| Hand 1 | 584 | 0.087 | −0.008 to 0.185 |
+| Hand 2 | 543 | 0.009 | −0.065 to 0.074 |
+| Hand 3 | 836 | −0.035 | −0.101 to 0.038 |
+| First word from IT | 1,971 | 0.017 | −0.030 to 0.066 |
+| Without the opening `d`, `y`, `s` | 1,963 | 0.020 | −0.029 to 0.071 |
+| Ink width | 1,766 | 0.008 | −0.040 to 0.062 |
+| Lines not ending in `m` or `g` | 1,546 | 0.033 | −0.025 to 0.093 |
+| Without first lines of paragraphs | 1,510 | 0.015 | −0.042 to 0.075 |
+| Without last lines but one | 1,517 | 0.025 | −0.030 to 0.085 |
+
+Without each sheet and hand in turn, the answer is the same 47 times and the link lies between 0.010 and 0.025. After a blank below 0.1, of 0.1 to 0.3, and larger, the next word is −0.002, −0.014 and +0.030 mean word from the mean of its page (registers: −0.02, +0.05, +0.09).
+
+The margin holds both 0 and the mean of the registers, 0.065, the latter barely. We expected *no*. The hands give different values, but their margins overlap. All readable lines of hands 1 to 3 have been used: with this map, the measure stops here.
 
 ## Earlier work
 
