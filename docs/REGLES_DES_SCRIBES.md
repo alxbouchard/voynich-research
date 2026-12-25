@@ -2,12 +2,12 @@
 
 **Le but du projet.** Expliquer comment le texte du Voynich a été produit, et prouver les règles que suivaient ses scribes. Le déchiffrer n’est pas le but.
 
-**Où on en est, le 25 décembre 2026.** On sait en partie ce que faisaient les scribes. On ne sait pas encore pourquoi. Sept règles sur dix ont trois preuves sur quatre (pour les règles 4 à 8, la troisième reste à confirmer) :
+**Où on en est, le 25 décembre 2026.** On sait en partie ce que faisaient les scribes. On ne sait pas encore pourquoi. Huit règles sur onze ont trois preuves sur quatre (pour les règles 4 à 8, la troisième reste à confirmer ; pour la 11, elle est fragile) :
 
 - dans le mot, chaque signe a sa place (règle 1) ;
 - la fin d’un mot oriente le début du suivant (2) ;
 - la ligne s’ouvre souvent par `d`, `y` ou `s` (4), et `m` et `g` viennent surtout à son bout (5) ;
-- deux lignes de suite évitent de s’ouvrir par le même signe (6) ;
+- deux lignes de suite évitent de s’ouvrir par le même signe (6), et leurs débuts suivent un ordre : une ligne en `q` vient plutôt après une ligne en `o` ou en `d` (11) ;
 - le paragraphe s’ouvre le plus souvent par `p`, `t`, `k` ou `f` (7), et `p` et `f` se concentrent dans sa première ligne (8).
 
 Restent les règles 3, 9 et 10 :
@@ -16,11 +16,13 @@ Restent les règles 3, 9 et 10 :
 - `m` et `g` se font rares en fin de paragraphe (9) : vu chez deux scribes seulement ;
 - près d’un dessin, un mot écrit seul commence souvent par `o`, presque jamais par `q` (10) : proche des trois preuves, mais sur trop peu de feuilles.
 
-**Ajouté le 25 décembre.** Une exception à la règle 2, des précisions sur les règles 3, 5, 7 et 9, et deux observations. Tout a été compté après coup ([note](../research/2026-12-25-precisions-des-regles/README.md)). Aucune règle ne gagne ni ne perd de preuve.
+**Nouvelle, le 25 décembre : la règle 11.** Nous avions prédit que le scribe 3 la suivrait, dans un protocole publié avant le calcul. Réponse : *oui*, mais ce *oui* est fragile ([étude 174](../research/2026-12-25-ordre-des-debuts/RAPPORT.md)).
+
+**Ajouté le même jour.** Une exception à la règle 2, des précisions sur les règles 3, 5, 7 et 9, et deux observations. Tout a été compté après coup ([note](../research/2026-12-25-precisions-des-regles/README.md)), et ne donne ni n’ôte de preuve à aucune règle.
 
 **Ce qui manque.** La quatrième preuve. Pour chaque règle, une explication concurrente est écartée, mais une autre reste possible.
 
-- **Règles 3, 4 et 6, celles de la ligne.** Remplir des lignes de prose ne suffit pas toujours à les produire : chez six scribes de Nuremberg, elles ne sont pas apparues. Pour la 5, on ne peut pas encore le dire. Restent, entre autres, les habitudes d’un autre bureau ou d’une autre langue, un texte composé ligne par ligne, comme des vers, ou un geste fait au bord de la ligne.
+- **Règles 3, 4, 6 et 11, celles de la ligne.** Remplir des lignes de prose ne suffit pas toujours à les produire. Chez six scribes de Nuremberg, les 3, 4 et 6 ne sont pas apparues, et la 11 est au moins deux fois et demie plus faible. Pour la 5, on ne peut pas encore le dire. Restent, entre autres, les habitudes d’un autre bureau ou d’une autre langue, un texte composé ligne par ligne, comme des vers, ou un geste fait au bord de la ligne.
 - **Règle 4.** Une épreuve répond que le signe était souvent ajouté devant un mot ordinaire, chez les scribes 1 et 2. Elle ne tranche pas chez le 3. Et elle n’écarte ni un geste voisin qui donne le même mot, ni un signe omis ailleurs, ni une liste de mots réservée aux débuts de ligne.
 - **Règle 5.** Une épreuve répond que la plupart des mots en `m` ou `g` du bout des lignes n’étaient pas pris tout prêts, sans regarder. Elle le dit des scribes 1, 2 et 3 réunis. Un par un, c’est fragile chez les 1 et 2, et elle ne tranche pas chez le 3. Elle ne dit pas si leur fin a changé, ou s’ils allaient bien là tels quels.
 - **Règle 8.** L’autre explication est la place au-dessus, et elle a gagné un appui : dans la première ligne du paragraphe, `p` et `f` en ont plus que `k` et `t`, chez les scribes 1, 2 et 3. On ne sait ni si elle suffit à expliquer la règle, ni ce qui vient d’abord, la lettre ou la place.
@@ -34,7 +36,7 @@ Restent les règles 3, 9 et 10 :
 3. **Elle prédit.** On cache une partie du texte. Les habitudes des *autres* scribes la retrouvent mieux que le hasard.
 4. **Elle résiste.** On a testé les autres explications, et elles échouent.
 
-Les dix règles existent. Huit sont partagées. La 9 ne se voit que chez les scribes 2 et 3. La 10 se voit chez les scribes 1, 2 et 4, mais sur trois, cinq et une feuilles. L’étude en demande quatre par scribe, et le livre n’en a pas plus.
+Les onze règles existent. Neuf sont partagées. La 9 ne se voit que chez les scribes 2 et 3. La 10 se voit chez les scribes 1, 2 et 4, mais sur trois, cinq et une feuilles. L’étude en demande quatre par scribe, et le livre n’en a pas plus.
 
 Le tableau donne la troisième preuve, puis ce qui manque à la quatrième. « Prédit » : sur 100 choix entre deux possibilités, combien tombent juste, du scribe le plus bas au plus haut (2 et 3 pour la règle 9 ; 1, 2 et 4 pour la 10). Le hasard donnerait 50.
 
@@ -50,8 +52,9 @@ Le tableau donne la troisième preuve, puis ce qui manque à la quatrième. « 
 | 8. `p` et `f` se concentrent en première ligne | 82 à 85 * | La place au-dessus en est-elle la cause ? Suffit-elle ? |
 | 9. `m` et `g` se font rares en fin de paragraphe | 57 à 66 * | Parce que la ligne est courte ? |
 | 10. Près d’un dessin, un mot seul commence souvent par `o` | 70 à 82 * | Des mots à part, ou une mise en page ? |
+| 11. Les débuts de ligne se suivent dans un ordre | 53 à 57 | Habitude, geste à la marge ou contenu ? |
 
-\* Épreuve ajoutée après les premiers résultats, donc à confirmer. Elle répète en grande partie la deuxième preuve. Sauf pour la règle 8, elle lit tous les signes placés au bord (de la ligne, du paragraphe ou de la légende), pas seulement ceux de la règle. Avec ceux-ci seuls, elle réussit encore 55 à 91 fois sur 100. Seules les épreuves des règles 1 et 2 étaient prévues au protocole. La règle 3 dit qu’un lien disparaît : il n’y a rien à prédire, et trois preuves lui suffiront.
+\* Épreuve ajoutée après les premiers résultats, donc à confirmer. Elle répète en grande partie la deuxième preuve. Sauf pour la règle 8, elle lit tous les signes placés au bord (de la ligne, du paragraphe ou de la légende), pas seulement ceux de la règle. Avec ceux-ci seuls, elle réussit encore 55 à 91 fois sur 100. Seules les épreuves des règles 1, 2 et 11 étaient prévues dans un protocole. Pour la 11, la deuxième et la troisième preuve viennent du même calcul. La règle 3 dit qu’un lien disparaît : il n’y a rien à prédire, et trois preuves lui suffiront.
 
 ## Les prochaines épreuves
 
@@ -66,6 +69,7 @@ Déjà faites, du 23 au 25 décembre, avec un protocole publié avant le calcul�
 - **Le petit `dy` du bout des lignes** (à côté de la règle 5). Est-ce la fin d’un mot coupé, comme `che dy` pour `chedy` ? En général, non : chez les scribes 1 et 2, il vient après un mot complet. Chez le 3, il y a trop peu de cas. On ne sait pas à quoi il servait. Aucune règle ne change ([étude 170](../research/2026-12-25-petit-dy/RAPPORT.md)).
 - **À chaque ligne, le scribe repart-il de zéro ?** (à côté de la règle 3). À l’intérieur d’une ligne, le choix entre `k` et `t`, et entre `ch` et `sh`, dépend un peu des mots qui précèdent. *Indécis* : environ 40 % de cette habitude semble passer à la ligne suivante, mais la ressemblance de deux lignes proches peut suffire à l’expliquer. Aucune règle ne change ([étude 171](../research/2026-12-25-ligne-par-ligne/RAPPORT.md)).
 - **En allant à la ligne, le scribe tenait-il déjà le mot suivant ?** (à côté de la règle 3). Dans un texte suivi, un grand blanc au bout d’une ligne annonce un peu un mot long au début de la suivante. Ici, *indécis* : ce lien peut être nul, ou aussi fort que dans des registres du Moyen Âge. Aucune règle ne change ([étude 173](../research/2026-12-25-mot-suivant/RAPPORT.md)).
+- **Un ordre entre les débuts de ligne** (règle 11, nouvelle). Chez les scribes 1 et 2, certains débuts se suivent plus souvent dans un sens que dans l’autre. Le scribe 3 fait-il pareil ? *Oui*, comme prévu, mais ce *oui* est fragile. Nous en faisons une onzième règle, avec trois preuves sur quatre ([étude 174](../research/2026-12-25-ordre-des-debuts/RAPPORT.md)).
 
 À côté des règles, **les dessins de plantes**. Ceux des pages A et ceux des pages B ne sont pas faits de la même façon : [Koen Gheuens et Cary Rapaport](https://herculeaf.wordpress.com/2024/04/17/can-we-sort-plants-in-herbal-a-and-herbal-b-based-on-images-alone/) l’ont montré en 2024, avec de nombreux critères. Dans quatre cahiers, un petit test caché le retrouve pour les fleurs, pas pour les racines ([étude 172](../research/2026-12-25-dessins-et-scribes/RAPPORT.md)). Or le scribe change aussi entre ces pages. Texte et dessins semblent donc souvent organisés ensemble, feuille par feuille. Pas toujours : dans le huitième cahier, le scribe 5 écrit la variété B à côté de plantes du genre A. On ne sait pas combien de personnes dessinaient.
 
@@ -74,7 +78,7 @@ Déjà faites, du 23 au 25 décembre, avec un protocole publié avant le calcul�
 1. **Les dessins au-dessus** (règle 8). Quand c’est un dessin, et non du texte, qui prend la place, `p` et `f` l’évitent-ils aussi, et seulement s’il est proche ? Si oui, c’est la place qui compte, et pas seulement le texte du dessus. Il faut regarder les photos.
 2. **Les queues du dessus.** Chez les scribes 1, 2 et 3, la queue d’un `y` ou d’un `q` de la ligne du dessus tombe moins souvent sur la boucle d’un `t` que sur les autres lettres. C’est une piste, vue après coup. Voir si les scribes 4 et 5, pris ensemble, font de même, avec un protocole publié d’avance. Leurs pages n’ont jamais été regardées pour cela, mais n’offrent que 98 lignes, sur quatre feuilles. Il faudra d’abord vérifier que l’épreuve peut trancher.
 3. **Un autre découpage des signes** (règle 1). Recompter avec la transcription v101, qui découpe l’écriture autrement.
-4. **Un ordre entre les débuts de ligne.** Chez les scribes 1 et 2, on passe de `y` à `d`, de `d` à `q` et de `q` à `y` plus souvent que dans l’autre sens. C’est une piste, choisie après avoir regardé, et elle n’explique presque rien de la règle 6 chez le scribe 1. Voir si le scribe 3 fait de même, avec un protocole publié d’avance. L’étude 163 a déjà publié un score global de l’ordre de ses lignes, mais pas ces passages. [Le protocole](../research/2026-12-25-ordre-des-debuts/PROTOCOLE.md) est publié, le calcul suit.
+4. **D’où vient l’ordre des débuts de ligne ?** (règle 11). Le premier mot d’une ligne est-il tiré de celui du dessus, en ajoutant ou en ôtant un signe ? `okeey` donnerait `qokeey`. Alors le reste du mot passerait aussi d’une ligne à l’autre. Ce reste n’a pas encore été compté : il faut d’abord un protocole publié.
 5. **De vrais textes écrits ligne par ligne** (règles 3 à 6). Listes, recettes et poèmes du XVe siècle, avec leurs vraies lignes. Deux poèmes déjà comptés suivent une partie de ces règles : un poème latin la 3 et la 4, la *Divine Comédie* la 3 et la 6 ([étude 169](../research/2026-12-25-scribes-de-nuremberg/METHODS.md)). Cette épreuve dira seulement si un vrai texte peut suivre ces règles.
 
 Aucune épreuve n’est encore prévue pour les règles 9 et 10. Pour les règles 4 et 5, déjà éprouvées, des questions attendent un protocole ([pistes](PISTES.md)).
@@ -160,7 +164,7 @@ Sauf mention contraire, les chiffres viennent de l’[étude 163](../research/20
 - **Pas chez tous les scribes.** Chez six scribes de Nuremberg réunis, deux lignes de suite s’ouvrent par le même signe aussi souvent que par hasard, et même un peu plus. Remplir des lignes de prose ne suffit donc pas à produire cette règle ([étude 169](../research/2026-12-25-scribes-de-nuremberg/RAPPORT.md)).
 - **Pas partout aussi fort.** Au milieu de la ligne du scribe 1, aucun évitement ne se voit : un mot y commence comme le mot juste au-dessus 246 fois, pour 233 au hasard ([étude 164](../research/2026-12-23-signe-du-dessus/RAPPORT.md), protocole publié avant le calcul). Un scribe qui n’évite qu’une fois sur quatre aurait pu passer inaperçu (calcul ajouté après coup).
 - **Après un dessin, on ne sait pas.** Quand deux lignes de suite reprennent à droite d’un dessin, c’est par le même signe 31 fois, pour 37 au hasard. S’il y a un évitement, il est plus faible qu’au début de la ligne (calcul ajouté après coup). Avec le hasard calculé comme au premier point, ce serait 39, et on lirait « il évite ». Avec huit paires de lignes de plus, « il n’évite pas ».
-- **Encore possible.** En commençant sa ligne, et peut-être en reprenant après un dessin, le scribe évitait à l’œil le signe du dessus. Ou il y était seulement plus libre : au milieu, la fin du mot d’avant oriente le premier signe (règle 2). Ou il suivait un ordre : après une ligne ouverte par `o`, la suivante s’ouvre par `q` [119 fois, contre 69 dans l’autre sens](https://github.com/alxbouchard/voynich-research/issues/32#issuecomment-7885670170). Ou le contenu l’imposait.
+- **Encore possible.** En commençant sa ligne, et peut-être en reprenant après un dessin, le scribe évitait à l’œil le signe du dessus. Ou il y était seulement plus libre : au milieu, la fin du mot d’avant oriente le premier signe (règle 2). Ou il suivait un ordre (règle 11) : après une ligne ouverte par `o`, la suivante s’ouvre par `q` [119 fois, contre 69 dans l’autre sens](https://github.com/alxbouchard/voynich-research/issues/32#issuecomment-7885670170). Mais cet ordre n’explique presque rien de l’évitement chez le scribe 1 ([étude 164](../research/2026-12-23-signe-du-dessus/RAPPORT.md)). Ou le contenu l’imposait.
 
 ### 7. Le paragraphe s’ouvre le plus souvent par `p`, `t`, `k` ou `f`
 
@@ -197,6 +201,22 @@ Sauf mention contraire, les chiffres viennent de l’[étude 163](../research/20
 - **Encore possible.** Des mots d’une autre sorte, des noms par exemple. Ou une façon d’ouvrir une légende : quand elle a plusieurs mots, `o` ouvre le premier 51 fois sur 73, les suivants 14 fois sur 85. La phase 23 montre qu’une telle convention, sans aucun message, suffit à créer cet écart. Ou, en partie, un effet de fin : sur ces pages, le dernier mot d’un paragraphe commence aussi par `o` une fois sur trois (scribes 1 et 2). `q`, lui, est rare aussi dans les textes en cercle.
 - **Une liste à part.** Dans la marge du f66r, quinze mots seuls ne sont rattachés à aucun dessin : la règle ne dit rien d’eux. Aucun ne commence par `o`, quatre commencent par `q`. C’est une seule page, du scribe 5.
 
+### 11. Les débuts de ligne se suivent dans un ordre
+
+- **On voit.** Du premier signe d’une ligne à celui de la suivante, 53 à 57 passages sur 100 vont dans le sens habituel des autres scribes. C’est une tendance, pas une loi. Elle tient surtout aux lignes ouvertes par `q` :
+
+| Passage, contre le passage inverse | Scribe 1 | Scribe 2 | Scribe 3 |
+|---|---:|---:|---:|
+| `o` ou `d`, puis `q` | 114 contre 65 | 81 contre 49 | 37 contre 11 |
+| `q`, puis `ch` ou `sh` | 42 contre 27 | 40 contre 15 | 15 contre 5 |
+| `y`, puis `o` ou `d` | 90 contre 57 | 41 contre 27 | 55 contre 56 |
+
+- **Prédit d’avance.** L’ordre était connu chez les scribes 1 et 2. Un protocole publié avant le calcul annonçait que le 3 ferait pareil. *Oui* : chez lui, l’ordre a une force de 0,73, quand 1 voudrait dire « aussi marqué que chez les deux autres » ([étude 174](../research/2026-12-25-ordre-des-debuts/RAPPORT.md)).
+- **Des réserves.** Le scribe 3 n’a que huit feuilles : sa force peut aller de 0,28 à 1,39. La plus grande, dans le dernier cahier, ne montre aucun ordre. Un compte public laissait deviner deux passages, `o` puis `q` et `q` puis `ch`. Sans eux, la réponse devient *indécis* (vérifié après coup).
+- **Écarté.** L’évitement de la règle 6 : lu de haut en bas ou de bas en haut, il est le même. Un ordre, lui, se renverse. L’ordre des mots dans la ligne : là, c’est l’inverse, un mot en `q` vient plutôt avant un mot en `o` ou en `d` (compté après coup). Un simple remplissage de lignes : chez six scribes de Nuremberg et dans deux poèmes, l’ordre est au moins deux fois et demie plus faible. La copie de mots retouchés, sous la forme essayée : elle ne le montre pas.
+- **Encore possible.** Une habitude apprise pour varier les débuts. Un geste fait à la marge, à partir de la ligne du dessus. Ou un contenu placé en tête, comme dans une liste. Il ne vient sans doute pas de toute la ligne : chez les scribes 1 et 2, on le voit au premier mot, moins au deuxième, plus au troisième (compté après coup).
+- **Il manque.** Une épreuve qui sépare ces trois idées.
+
 ## Ce qui change d’un scribe à l’autre
 
 - **La force.** Le scribe 3 suit le plus les règles 4 et 5, le scribe 1 la règle 6.
@@ -232,7 +252,7 @@ Le scribe 1 n’a écrit que des pages A, les deux autres presque seulement des 
 
 ## Aucun procédé essayé ne suffit
 
-Le plus ressemblant recopie des mots proches et les retouche ([étude 79](../research/2026-12-19-fabrication/RAPPORT.md)). Mais on lui a donné les règles 1 à 5 et la 7 : il part de vrais mots du manuscrit, et on lui a dicté le lien entre voisins et les signes des bords. Il rate la règle 6 et, dans les pages B, la 9. Il ne montre pas non plus trois habitudes qu’on ne lui avait pas données : le lien entre `sh` et `q` (règle 2), le `k` ou le `t` repris par-dessus un mot (règle 3), et le glissement le long de la ligne. Et il écrit cinq à sept fois trop de mots à deux grandes lettres (compté après coup, [note](../research/2026-12-25-precisions-des-regles/README.md)). Pour la 8, il va dans le bon sens, mais cinq à huit fois trop faiblement. Il n’écrit pas de légendes, donc la 10 n’est pas testée. Le texte publié par Timm et Schinner vient d’un autre programme. Il n’a presque pas de lien entre voisins, pas de signes propres au début de ligne et aucun évitement.
+Le plus ressemblant recopie des mots proches et les retouche ([étude 79](../research/2026-12-19-fabrication/RAPPORT.md)). Mais on lui a donné les règles 1 à 5 et la 7 : il part de vrais mots du manuscrit, et on lui a dicté le lien entre voisins et les signes des bords. Il rate les règles 6 et 11 et, dans les pages B, la 9. Il ne montre pas non plus trois habitudes qu’on ne lui avait pas données : le lien entre `sh` et `q` (règle 2), le `k` ou le `t` repris par-dessus un mot (règle 3), et le glissement le long de la ligne. Et il écrit cinq à sept fois trop de mots à deux grandes lettres (compté après coup, [note](../research/2026-12-25-precisions-des-regles/README.md)). Pour la 8, il va dans le bon sens, mais cinq à huit fois trop faiblement. Il n’écrit pas de légendes, donc la 10 n’est pas testée. Le texte publié par Timm et Schinner vient d’un autre programme. Il n’a presque pas de lien entre voisins, pas de signes propres au début de ligne et aucun évitement.
 
 Sept autres sont écartés, dans la forme essayée :
 
@@ -244,18 +264,18 @@ Sept autres sont écartés, dans la forme essayée :
 - chiffrer avec un cadran que les signes ramènent eux-mêmes au même repère à chaque bout de ligne, sous ses formes simples ([étude 87](../research/2026-12-13-retour-au-repere/RAPPORT.md)). Un cadran remis au repère à la main n’est pas exclu ;
 - chiffrer avec la table publiée du « Naibbe », un chiffre moderne fait pour ressembler au Voynich ([phase 47](../voynich_phase47/RAPPORT.md)).
 
-**Une bonne explication devra produire les dix règles à la fois, sans qu’on les lui donne une par une.**
+**Une bonne explication devra produire les onze règles à la fois, sans qu’on les lui donne une par une.**
 
 ## Sources
 
-Comptage par scribe : [rapport](../research/2026-12-22-regles-des-scribes/RAPPORT.md) et [méthode en anglais](../research/2026-12-22-regles-des-scribes/METHODS.md), avec les intervalles. Ses dix habitudes communes ne sont pas les dix règles de cette page : elles correspondent aux règles 1, 2 et 4 à 8. La règle 3 n’y est pas, car le scribe 3 a trop peu de dessins pour une partie de l’épreuve. La règle 10 vient de la phase 23 et d’un compte ajouté après coup à l’étude 163. Toutes les pages avaient déjà été étudiées avant ce bilan. Il ne remplace pas une épreuve annoncée d’avance.
+Comptage par scribe : [rapport](../research/2026-12-22-regles-des-scribes/RAPPORT.md) et [méthode en anglais](../research/2026-12-22-regles-des-scribes/METHODS.md), avec les intervalles. Ses dix habitudes communes ne sont pas les règles de cette page : elles correspondent aux règles 1, 2 et 4 à 8. La règle 3 n’y est pas, car le scribe 3 a trop peu de dessins pour une partie de l’épreuve. La règle 10 vient de la phase 23 et d’un compte ajouté après coup à l’étude 163, la règle 11 des études 164 et 174. Toutes les pages avaient déjà été étudiées avant ce bilan. Il ne remplace pas une épreuve annoncée d’avance.
 
 Ces habitudes ont été décrites par d’autres avant nous :
 
 - le lien entre voisins : Prescott Currier, Emma May Smith et Marco Ponzi. Sa perte en bout de ligne : Per Kummervold et Tessio22. Le `q` après un mot qui commence par `sh` : Patrick Feaster ;
 - le partage des signes en deux familles : Alejo Malia ;
 - les bords de ligne : Prescott Currier. `m` en fin de ligne : Patrick Feaster, Claire Bowern et Luke Lindemann. Le glissement le long de la ligne : [Patrick Feaster](https://ceur-ws.org/Vol-3313/paper12.pdf). `ly` et `ry` en fin de ligne : des membres du forum Voynich Ninja ;
-- l’évitement entre deux lignes : Tavie ;
+- l’évitement entre deux lignes, et une partie de l’ordre de leurs débuts : Tavie. Un [autre dépôt public](https://github.com/coforfe/voynich-decipherment-tests) signale aussi cet ordre ;
 - la grande lettre des paragraphes : John Tiltman et John Grove. Les mots à deux grandes lettres, si rares : Jorge Stolfi. `p` et `f` : John Tiltman, Prescott Currier, Lisa Fagin Davis, Nick Pelling et Ger Hungerink ;
 - les lignes d’autres manuscrits, comparées à celles du Voynich : [voir l’étude 169](../research/2026-12-25-scribes-de-nuremberg/METHODS.md#earlier-comparisons-with-real-scribes) ;
 - les mots après un dessin : MarcoP. Les légendes : Gabriel Landini et René Zandbergen. Les étoiles : Nick Pelling.
@@ -266,10 +286,10 @@ Des personnes ont fait avancer cette page par leurs messages, ici ou sur X. Les 
 
 - un lien aussi fort dans des vers latins : rrhoopes3 ([proposition 28](https://github.com/alxbouchard/voynich-research/pull/28)) ;
 - le `k` ou le `t` repris d’un mot à l’autre : JohnnyToxic6986 ([fiche 12](https://github.com/alxbouchard/voynich-research/issues/12)), Bystroushaak, cité par pbaylies ([fiche 24](https://github.com/alxbouchard/voynich-research/issues/24)), et cicada3301_kig ([fiche 61](https://github.com/alxbouchard/voynich-research/issues/61)) ;
-- le lien entre une ligne et la suivante : marceloadryao ([proposition 7](https://github.com/alxbouchard/voynich-research/pull/7)). L’évitement entre leurs débuts : Casey Handmer ([fiche 32](https://github.com/alxbouchard/voynich-research/issues/32)) ;
+- le lien entre une ligne et la suivante : marceloadryao ([proposition 7](https://github.com/alxbouchard/voynich-research/pull/7)). L’évitement entre leurs débuts, et le passage de `o` à `q` : Casey Handmer ([fiche 32](https://github.com/alxbouchard/voynich-research/issues/32)) ;
 - la longueur des derniers mots : baramdol ([fiche 17](https://github.com/alxbouchard/voynich-research/issues/17)) ;
 - `m` et `g` en fin de paragraphe : aregt ([fiche 30](https://github.com/alxbouchard/voynich-research/issues/30)) ;
 - la dérive en descendant la page : VR. Les mots en `edy` selon le scribe : daisin46 ([fiche 14](https://github.com/alxbouchard/voynich-research/issues/14)) ;
 - une erreur de comptage aux fins de paragraphe, dans les fiches 55 et 63 mais pas sur cette page : emataj-bit ([fiche 55](https://github.com/alxbouchard/voynich-research/issues/55)).
 
-Rédaction : Claude d’Anthropic, à la demande du responsable du dépôt. D’autres instances de Claude ont relu la page pour y chercher des erreurs, sauf les ajouts tirés de la note du 25 décembre : leurs nombres ont été recomptés par un second programme. Aucun lecteur humain indépendant ne l’a relue.
+Rédaction : Claude d’Anthropic, à la demande du responsable du dépôt. D’autres instances de Claude ont relu la page pour y chercher des erreurs, sauf les ajouts tirés de la note du 25 décembre et la règle 11 : là, un second programme a recompté les nombres principaux. Aucun lecteur humain indépendant ne l’a relue.

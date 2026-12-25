@@ -2,6 +2,17 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 25 décembre 2026 UTC · Étude 174, « D’une ligne à la suivante, le scribe 3 suit-il le même ordre que les scribes 1 et 2 ? »
+
+Dixième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md), née d’une piste de l’étude 164.
+
+- **Avant le calcul.** Le [protocole](../research/2026-12-25-ordre-des-debuts/PROTOCOLE.md), deux programmes, des essais et des textes de comparaison ont été publiés sur une branche au commit `b2240184`. Ce qu’on savait déjà du scribe 3 y est déclaré.
+- **Résultat.** *Oui*, comme prévu : force de 0,73 (de 0,28 à 1,39), hasard 2 sur 100 pour une limite de 5. Le second programme retrouve les 190 valeurs.
+- **Fragile.** Vérifié après coup : la réponse devient *indécis* sans les deux passages qu’un compte public laissait deviner, ou si tous les passages pèsent autant.
+- **Suite.** La page des règles reçoit une onzième règle, avec trois preuves sur quatre. Toutes les lignes lisibles des scribes 1 à 3 ont servi. On arrête cette mesure ([décision](PISTES.md)).
+
+Les guides comptent maintenant 174 études.
+
 ## 25 décembre 2026 UTC · Page des règles · Exceptions et précisions
 
 La page [Les règles des scribes](REGLES_DES_SCRIBES.md) en disait parfois trop, ou pas assez. Nous avons recompté ce que des messages reçus et nos relectures avaient fait voir : [note et programme](../research/2026-12-25-precisions-des-regles/README.md), sans numéro d’étude. Fait à la demande du responsable du dépôt.

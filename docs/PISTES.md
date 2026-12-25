@@ -2,6 +2,15 @@
 
 [Proposer un test avec des critères de décision](../.github/ISSUE_TEMPLATE/discriminating-test.md) · [Aider à retrouver une source](../sources/README.md) · [Consignes de contribution](../CONTRIBUTING.md)
 
+## 25 décembre 2026 · Décision après l’étude 174
+
+L’épreuve de [l’ordre des débuts de ligne](../research/2026-12-25-ordre-des-debuts/RAPPORT.md) est faite, avec un protocole publié avant le calcul. Le scribe 3 suit-il le même ordre que les scribes 1 et 2 ? *Oui*, comme prévu, mais ce *oui* est fragile. C’est une onzième règle, avec trois preuves sur quatre.
+
+On arrête de mesurer cet ordre sur les premiers signes : toutes les lignes lisibles des scribes 1, 2 et 3 ont servi. Deux questions restent. Chacune demande un protocole publié d’avance :
+
+- **Le premier mot d’une ligne est-il tiré de celui du dessus ?** Si le scribe ajoutait ou ôtait un signe (`okeey` donnerait `qokeey`), le reste du mot passerait aussi d’une ligne à l’autre. Ce reste n’a pas été compté. Seule la ressemblance globale des premiers mots l’a été, chez les scribes 1 et 2 : elle est nulle en moyenne, mais la règle 6 la fait baisser. Elle ne dit donc rien.
+- **Où l’ordre s’arrête-t-il dans la ligne ?** Chez les scribes 1 et 2, on le voit au premier mot, moins au deuxième, plus au troisième (vu après coup). Le deuxième mot du scribe 3 n’a pas été regardé : il reste en réserve.
+
 ## 25 décembre 2026 · Décision après l’étude 173
 
 L’[étude 173](../research/2026-12-25-mot-suivant/RAPPORT.md) ne dit pas si le scribe tenait déjà le mot suivant en allant à la ligne. **On arrête cette mesure avec la carte actuelle des mots.** Toutes les lignes lisibles des scribes 1 à 3 ont servi. Pour la rouvrir, il faudrait une carte qui donne le dernier mot des 558 lignes où il manque, ou une autre façon de savoir si le texte existait avant la page.
@@ -90,7 +99,7 @@ L’épreuve du [signe du dessus](../research/2026-12-23-signe-du-dessus/RAPPORT
 
 On arrête de compter les lignes coupées par un dessin. Chez le scribe 1, plus des trois quarts des paires de lignes ont servi, le reste ne donnerait pas une réponse sûre, et les limites fixées d’avance ne bougeront pas. Pour savoir si le scribe évitait aussi après un dessin, il faudra une autre sorte de preuve.
 
-Un ordre entre les débuts de ligne (`y`, `d`, `q`, puis `y`) a été vu chez les scribes 1 et 2. C’est une piste : elle a été choisie après avoir regardé, et n’explique presque rien de la règle 6 chez le scribe 1. Avant de compter ces passages chez le scribe 3, il faut un protocole publié. Il devra dire que l’étude 163 a déjà donné un score global de l’ordre de ses lignes.
+Un ordre entre les débuts de ligne (`y`, `d`, `q`, puis `y`) a été vu chez les scribes 1 et 2. C’est une piste : elle a été choisie après avoir regardé, et n’explique presque rien de la règle 6 chez le scribe 1. Avant de compter ces passages chez le scribe 3, il faut un protocole publié. Il devra dire que l’étude 163 a déjà donné un score global de l’ordre de ses lignes. L’[étude 174](../research/2026-12-25-ordre-des-debuts/RAPPORT.md) l’a fait ensuite : *oui*, mais fragile.
 
 ## 22 décembre 2026 · But du projet et règles des scribes
 

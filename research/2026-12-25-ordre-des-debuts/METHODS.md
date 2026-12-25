@@ -1,6 +1,8 @@
 # Methods · From one line to the next, does scribe 3 follow the same order as scribes 1 and 2?
 
-**Published before the answer was computed.** [Protocol, in French](PROTOCOLE.md) · [Program](ordre.py) · [Second program](recompte.py) · [Trials](ESSAIS.json)
+**Published before the answer was computed.** [Report, in French](RAPPORT.md) · [Results](RESULTAT.json) · [Protocol, in French](PROTOCOLE.md) · [Program](ordre.py) · [Second program](recompte.py) · [Trials](ESSAIS.json) · [Later calculations](apres_coup.py) and [their output](APRES_COUP.json)
+
+**Result.** *Yes*, but fragile: strength 0.73, 6 of 256 reversals (2.3 %) against a limit of 5 %. Apart from this line, the links above and [Results](#results), this page is the one published in commit `b2240184`.
 
 ## Idea
 
@@ -95,12 +97,63 @@ Directions learned from hand 1 alone, or hand 2 alone; without the passages betw
 - Hands 4 and 5 were not looked at. They keep too few paragraph lines for this test.
 - Both programs and both texts were written by the same AI assistant. No other reader has checked them.
 
+## Results
+
+Computed after publication. *Yes*: 6 of the 256 ways of turning whole sheets give at least as much order above one fifth of the expected strength, the true pages included (0.0234). The strength of hand 3 is **0.73**. Strengths from 0.28 to 1.39 are not rejected at 5 % on either side. The second program finds the same 190 values and the same answer.
+
+| Hand 3 | Passages | Usual way | The other way | Score per 1,000 | Strength | Chance, against 0 |
+|---|---:|---:|---:|---:|---:|---:|
+| ZL | 604 | 258 | 225 | 41.9 | 0.79 | 0.008 |
+| IT | 602 | 238 | 207 | 43.5 | 0.69 | 0.004 |
+
+**Sheet by sheet** (ZL, usual way against the other): H2 36 and 24, Q2 18 and 14, T1 32 and 25, T2 29 and 27, T3 35 and 25, T4 27 and 24, T5 33 and 31, T6 48 and 55. The answer stays *yes* when any one sheet is left out (0.008 to 0.047). T6 (f108 and f111), the largest, shows no order.
+
+**The ten clearest passages of hands 1 and 2, counted in hand 3** (ZL): `o`→`q` 18 against 6, `d`→`q` 19 and 5, `q`→`y` 8 and 6, `y`→`d` 36 and 29, `q`→`ch` 7 and 1, `y`→`o` 19 and 27, `q`→`sh` 8 and 4, `o`→`s` 17 and 8, `d`→`t` 10 and 9, `d`→`sh` 6 and 10.
+
+**Further readings announced above**, chance against 0, ZL then IT: directions of hand 1 alone 0.047 and 0.004; of hand 2 alone 0.016 and 0.020; without the passages between `o` and `q` and between `q` and `ch` 0.027 and 0.043; two lines apart 0.30 and 0.25; three lines apart 0.91 and 0.96.
+
+### Added after seeing the answer
+
+These calculations test whether the answer is fragile. They cannot change it.
+
+| Same decision, other settings | Chance | Strength | Answer |
+|---|---:|---:|---|
+| As published | 0.023 | 0.73 | *yes* |
+| Without the passages between `o` and `q`, and `q` and `ch` | 0.094 | 0.75 | *undecided* |
+| 1 added to each count instead of 2 | 0.027 | 0.73 | *yes* |
+| 5 added to each count | 0.012 | 0.75 | *yes* |
+| Every passage weighs the same | 0.059 | 0.62 | *undecided* |
+| Place not removed | 0.012 | 0.74 | *yes* |
+
+**Around `q`.** First number: this way. Second: the other way. ZL; IT differs by a few units. Words inside the lines leave out the first word of each line.
+
+| | Hand 1 | Hand 2 | Hand 3 |
+|---|---:|---:|---:|
+| Line openings, `o` or `d` then `q` | 114 / 65 | 81 / 49 | 37 / 11 |
+| Neighbouring words inside the lines, `o` or `d` then `q` | 177 / 223 | 310 / 522 | 428 / 523 |
+| Line openings, `q` then `ch` or `sh` | 42 / 27 | 40 / 15 | 15 / 5 |
+| Neighbouring words inside the lines, `q` then `ch` or `sh` | 190 / 267 | 455 / 656 | 496 / 649 |
+
+Down the margin and along the line, the order is reversed.
+
+**Word by word** (hands 1 and 2 only; hand 3 was not looked at). The directions learned on line openings, applied to the second words of two consecutive lines, then to the third and fourth. Score per 1,000, with its chance:
+
+| Judged | Word 1 | Word 2 | Word 3 | Word 4 |
+|---|---:|---:|---:|---:|
+| Hand 1, ZL | 51 (0.003) | 18 (0.07) | 1 (0.46) | 14 (0.19) |
+| Hand 1, IT | 63 (0.001) | 24 (0.03) | −2 (0.57) | −8 (0.70) |
+| Hand 2, ZL | 55 (0.002) | 49 (0.002) | −10 (0.91) | 19 (0.13) |
+| Hand 2, IT | 64 (0.001) | 45 (0.002) | 1 (0.44) | 17 (0.15) |
+
+**An idea tried and dropped** (hands 1 and 2 only). The reversed order suggested that a line might repeat the one above, shifted by one word. Words do resemble those of the line above slightly more than those of other lines of the page: 0.3 to 1.8 points out of 100, with standard errors of 0.2 to 0.5. But they do so at every shift from −3 to +3, without a common peak. The same table was also read for the first word of the line above alone. The first words of two consecutive lines do not resemble one another more than others: −1.2 to 0.3 points, with standard errors of 0.6 to 0.9. This settles nothing, because rule 6 lowers that number. Whether the rest of the first word passes from one line to the next, as in `okeey` then `qokeey`, was not looked at.
+
 ## Reproduce
 
 ```sh
 python3 -B ordre.py --essais
 python3 -B ordre.py
 python3 -B recompte.py
+python3 -B apres_coup.py
 ```
 
 Python 3.9 or later, standard library only, a few seconds each. The Nuremberg rows need `labels.zip` of study 169 (see [its methods](../2026-12-25-scribes-de-nuremberg/METHODS.md)): `python3 -B ordre.py --nuremberg labels.zip`. The second program reads the two transcriptions with its own reader and shares no code with the first.
