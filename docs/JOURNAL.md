@@ -2,6 +2,20 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 25 décembre 2026 UTC · Étude 177, « Les mots sont-ils inventés au fil de la plume ? »
+
+Treizième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md). Faite à la demande du responsable du dépôt.
+
+- **Avant l’épreuve.** Le [protocole](../research/2026-12-25-mots-inventes/PROTOCOLE.md), deux programmes et des essais ont été publiés sur une branche au commit `2747ccb9`. La moitié des feuilles des scribes 1 et 2, et toutes celles du 3, étaient fermées pour ces mesures.
+- **Le scribe recopie-t-il les mots de sa page ?** *Non* chez les scribes 1, 2 et 3 : au plus 1,5, 4,4 et 0 mots sur 100, tels quels.
+- **Connaît-il ses mots d’avance ?** *Non* chez les trois. Échanger les fins des mots donne de −1 à +4 % de mots différents en plus. Dans le texte en langue qui se répète le moins, c’est 20 à 37 %.
+- **La recette peut-elle inventer ses mots ?** *Oui*. Aucune règle n’est perdue, et 12 comptes de vocabulaire sur 15 sont semblables, juste le minimum fixé.
+- **Les mots voisins se ressemblent-ils plus que cette main ne le veut ?** *Oui* chez les trois.
+- **Recompté.** Le second programme retrouve les 81 valeurs des épreuves A, B et D. Il ne refait pas les pages de la recette.
+- **Suite.** Aucune règle ne gagne de preuve. On arrête ces mesures ([décision](PISTES.md)).
+
+Les guides comptent maintenant 177 études.
+
 ## 25 décembre 2026 UTC · Étude 176, « La recette : quelques gestes simples suffisent-ils pour écrire comme les scribes ? »
 
 Douzième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md). Faite à la demande du responsable du dépôt.

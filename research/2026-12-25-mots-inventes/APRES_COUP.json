@@ -1,0 +1,1040 @@
+{
+ "une feuille ôtée": {
+  "scribe 3, ZL": {
+   "feuilles": 8,
+   "A, pire cas": [
+    "H2",
+    -1.09,
+    0.0
+   ],
+   "B, pire cas": [
+    "H2",
+    5.2
+   ]
+  },
+  "scribe 3, IT": {
+   "feuilles": 8,
+   "A, pire cas": [
+    "H2",
+    -1.12,
+    0.0
+   ],
+   "B, pire cas": [
+    "H2",
+    4.47
+   ]
+  },
+  "scribe 2, ZL": {
+   "feuilles": 6,
+   "A, pire cas": [
+    "M2",
+    1.11,
+    0.0
+   ],
+   "B, pire cas": [
+    "E2",
+    4.08
+   ]
+  },
+  "scribe 2, IT": {
+   "feuilles": 6,
+   "A, pire cas": [
+    "M2",
+    1.11,
+    0.0
+   ],
+   "B, pire cas": [
+    "G2",
+    4.27
+   ]
+  },
+  "scribe 1, ZL": {
+   "feuilles": 14,
+   "A, pire cas": [
+    "A1",
+    -0.11,
+    0.0
+   ],
+   "B, pire cas": [
+    "G1",
+    -0.31
+   ]
+  },
+  "scribe 1, IT": {
+   "feuilles": 14,
+   "A, pire cas": [
+    "D3",
+    0.04,
+    0.0
+   ],
+   "B, pire cas": [
+    "Q1",
+    -0.52
+   ]
+  }
+ },
+ "définitions": {
+  "scribe 1, ZL, ordinaires": [
+   -0.28,
+   -1.11,
+   1.22,
+   1.18
+  ],
+  "scribe 1, ZL, « q » gardé": [
+   -0.08,
+   -0.4,
+   1.19,
+   1.19
+  ],
+  "scribe 1, ZL, tous les mots de la ligne": [
+   -0.14,
+   0.04,
+   1.11,
+   1.15
+  ],
+  "scribe 2, ZL, ordinaires": [
+   0.99,
+   3.66,
+   1.19,
+   1.14
+  ],
+  "scribe 2, ZL, « q » gardé": [
+   0.95,
+   3.45,
+   1.18,
+   1.12
+  ],
+  "scribe 2, ZL, tous les mots de la ligne": [
+   1.17,
+   2.63,
+   1.23,
+   1.12
+  ],
+  "scribe 3, ZL, ordinaires": [
+   -1.53,
+   4.19,
+   1.2,
+   1.11
+  ],
+  "scribe 3, ZL, « q » gardé": [
+   -0.99,
+   3.33,
+   1.21,
+   1.13
+  ],
+  "scribe 3, ZL, tous les mots de la ligne": [
+   -0.9,
+   3.43,
+   1.29,
+   1.14
+  ]
+ },
+ "longueur des mots": {
+  "scribe 1, ZL": {
+   "1 à 3, 4 à 7, 8, 9 et plus": [
+    [
+     1181,
+     1503,
+     21,
+     9
+    ],
+    [
+     1228.9,
+     1434.2,
+     31.1,
+     19.8
+    ]
+   ],
+   "écart-type": [
+    1.45,
+    1.527
+   ],
+   "fausses pages aussi resserrées, sur 30": 0
+  },
+  "scribe 2, ZL": {
+   "1 à 3, 4 à 7, 8, 9 et plus": [
+    [
+     978,
+     2512,
+     31,
+     9
+    ],
+    [
+     1048.8,
+     2393.8,
+     50.5,
+     36.9
+    ]
+   ],
+   "écart-type": [
+    1.436,
+    1.556
+   ],
+   "fausses pages aussi resserrées, sur 30": 0
+  },
+  "scribe 3, ZL": {
+   "1 à 3, 4 à 7, 8, 9 et plus": [
+    [
+     1748,
+     5095,
+     103,
+     41
+    ],
+    [
+     1904.9,
+     4816.0,
+     150.8,
+     115.3
+    ]
+   ],
+   "écart-type": [
+    1.523,
+    1.67
+   ],
+   "fausses pages aussi resserrées, sur 30": 0
+  },
+  "scribe 1, IT": {
+   "1 à 3, 4 à 7, 8, 9 et plus": [
+    [
+     1090,
+     1488,
+     22,
+     8
+    ],
+    [
+     1136.5,
+     1417.2,
+     34.4,
+     20.0
+    ]
+   ],
+   "écart-type": [
+    1.409,
+    1.5
+   ],
+   "fausses pages aussi resserrées, sur 30": 0
+  },
+  "scribe 2, IT": {
+   "1 à 3, 4 à 7, 8, 9 et plus": [
+    [
+     870,
+     2521,
+     31,
+     10
+    ],
+    [
+     950.2,
+     2390.0,
+     53.1,
+     38.6
+    ]
+   ],
+   "écart-type": [
+    1.361,
+    1.504
+   ],
+   "fausses pages aussi resserrées, sur 30": 0
+  },
+  "scribe 3, IT": {
+   "1 à 3, 4 à 7, 8, 9 et plus": [
+    [
+     1544,
+     5132,
+     104,
+     41
+    ],
+    [
+     1703.3,
+     4850.0,
+     148.2,
+     119.5
+    ]
+   ],
+   "écart-type": [
+    1.44,
+    1.607
+   ],
+   "fausses pages aussi resserrées, sur 30": 0
+  }
+ },
+ "blocs": {
+  "scribe 1, ZL, 0": [
+   -0.3,
+   -0.67,
+   1.17,
+   1.17
+  ],
+  "scribe 1, ZL, 10": [
+   -0.32,
+   -1.0,
+   1.15,
+   1.14
+  ],
+  "scribe 1, ZL, 5": [
+   -0.41,
+   -1.11,
+   1.1,
+   1.07
+  ],
+  "scribe 1, ZL, 3": [
+   -0.2,
+   -0.86,
+   1.07,
+   1.05
+  ],
+  "scribe 2, ZL, 0": [
+   0.79,
+   3.26,
+   1.19,
+   1.15
+  ],
+  "scribe 2, ZL, 10": [
+   1.17,
+   3.87,
+   1.12,
+   1.08
+  ],
+  "scribe 2, ZL, 5": [
+   0.95,
+   4.05,
+   1.08,
+   1.04
+  ],
+  "scribe 2, ZL, 3": [
+   0.62,
+   2.98,
+   1.05,
+   1.03
+  ],
+  "scribe 3, ZL, 0": [
+   -1.53,
+   4.51,
+   1.19,
+   1.11
+  ],
+  "scribe 3, ZL, 10": [
+   -0.97,
+   4.43,
+   1.06,
+   1.03
+  ],
+  "scribe 3, ZL, 5": [
+   -0.7,
+   3.75,
+   1.03,
+   1.02
+  ],
+  "scribe 3, ZL, 3": [
+   -0.57,
+   3.52,
+   0.98,
+   1.01
+  ],
+  "scribe 1, IT, 0": [
+   -0.33,
+   -1.49,
+   1.24,
+   1.19
+  ],
+  "scribe 1, IT, 3": [
+   -0.23,
+   -1.15,
+   1.08,
+   1.04
+  ],
+  "scribe 2, IT, 0": [
+   0.79,
+   3.38,
+   1.22,
+   1.14
+  ],
+  "scribe 2, IT, 3": [
+   0.57,
+   2.98,
+   1.06,
+   1.03
+  ],
+  "scribe 3, IT, 0": [
+   -1.43,
+   3.71,
+   1.23,
+   1.13
+  ],
+  "scribe 3, IT, 3": [
+   -0.54,
+   2.25,
+   0.99,
+   1.01
+  ]
+ },
+ "favoris": {
+  "scribe 1, ZL, manuscrit": {
+   "part du texte en trop, sur 100": 0.5,
+   "trop fréquents": [],
+   "trop rares": [
+    "oty 13 pour 21",
+    "ody 3 pour 10"
+   ],
+   "les six plus fréquents": [
+    "daiin 142 pour 139",
+    "chol 107 pour 100",
+    "chor 70 pour 74",
+    "s 50 pour 50",
+    "chey 42 pour 45",
+    "chy 42 pour 42"
+   ]
+  },
+  "scribe 2, ZL, manuscrit": {
+   "part du texte en trop, sur 100": 1.8,
+   "trop fréquents": [
+    "odaiin 11 pour 4",
+    "lchedy 30 pour 19",
+    "sheol 17 pour 8",
+    "cheol 20 pour 12",
+    "okal 68 pour 57"
+   ],
+   "trop rares": [
+    "dy 17 pour 22",
+    "ol 96 pour 125",
+    "oky 28 pour 33",
+    "ody 6 pour 13",
+    "chedy 115 pour 129"
+   ],
+   "les six plus fréquents": [
+    "chedy 115 pour 129",
+    "shedy 106 pour 107",
+    "ol 96 pour 125",
+    "okaiin 92 pour 92",
+    "okeedy 85 pour 83",
+    "okedy 84 pour 80"
+   ]
+  },
+  "scribe 3, ZL, manuscrit": {
+   "part du texte en trop, sur 100": 3.2,
+   "trop fréquents": [
+    "lchedy 39 pour 21",
+    "cheeo 13 pour 5",
+    "cheol 47 pour 28",
+    "olaiin 15 pour 7",
+    "chedal 16 pour 6",
+    "odaiin 32 pour 14",
+    "okeol 20 pour 11",
+    "odain 10 pour 4",
+    "chedar 18 pour 9",
+    "chol 61 pour 46"
+   ],
+   "trop rares": [
+    "ol 110 pour 160",
+    "oty 25 pour 34",
+    "ody 4 pour 23",
+    "chedy 154 pour 178",
+    "oky 32 pour 38",
+    "oiin 9 pour 14",
+    "oeey 8 pour 17",
+    "ain 49 pour 64",
+    "cho 13 pour 16",
+    "keey 18 pour 31"
+   ],
+   "les six plus fréquents": [
+    "okeey 197 pour 191",
+    "okaiin 176 pour 163",
+    "aiin 166 pour 171",
+    "chedy 154 pour 178",
+    "okeedy 134 pour 130",
+    "ar 132 pour 139"
+   ]
+  },
+  "scribe 1, IT, manuscrit": {
+   "part du texte en trop, sur 100": 0.6,
+   "trop fréquents": [
+    "chol 108 pour 99"
+   ],
+   "trop rares": [
+    "ol 27 pour 37",
+    "oty 12 pour 20",
+    "or 26 pour 30",
+    "oky 22 pour 28",
+    "ody 4 pour 10"
+   ],
+   "les six plus fréquents": [
+    "daiin 140 pour 136",
+    "chol 108 pour 99",
+    "chor 70 pour 73",
+    "s 40 pour 40",
+    "chy 37 pour 37",
+    "cthy 37 pour 37"
+   ]
+  },
+  "scribe 2, IT, manuscrit": {
+   "part du texte en trop, sur 100": 2.4,
+   "trop fréquents": [
+    "odaiin 11 pour 4",
+    "aiiin 12 pour 5",
+    "cheol 20 pour 11",
+    "lchedy 30 pour 19",
+    "okal 65 pour 54",
+    "sheol 19 pour 11"
+   ],
+   "trop rares": [
+    "dy 16 pour 22",
+    "ol 91 pour 120",
+    "oky 27 pour 32",
+    "otey 7 pour 12",
+    "oty 17 pour 20"
+   ],
+   "les six plus fréquents": [
+    "chedy 118 pour 130",
+    "shedy 107 pour 106",
+    "okaiin 92 pour 89",
+    "ol 91 pour 120",
+    "okeedy 86 pour 81",
+    "okedy 83 pour 81"
+   ]
+  },
+  "scribe 3, IT, manuscrit": {
+   "part du texte en trop, sur 100": 3.0,
+   "trop fréquents": [
+    "odaiin 30 pour 14",
+    "odain 11 pour 3",
+    "lchedy 41 pour 23",
+    "olaiin 15 pour 7",
+    "cheol 45 pour 28",
+    "okeol 20 pour 11",
+    "chol 58 pour 44",
+    "chedal 15 pour 6",
+    "lshedy 12 pour 5",
+    "chedar 16 pour 8"
+   ],
+   "trop rares": [
+    "ol 106 pour 159",
+    "oty 24 pour 33",
+    "ody 4 pour 22",
+    "al 98 pour 111",
+    "chedy 149 pour 174",
+    "or 67 pour 76",
+    "ain 43 pour 60",
+    "oiin 8 pour 13",
+    "oeey 7 pour 15"
+   ],
+   "les six plus fréquents": [
+    "okeey 194 pour 190",
+    "okaiin 171 pour 157",
+    "aiin 163 pour 165",
+    "chedy 149 pour 174",
+    "okain 137 pour 151",
+    "okeedy 133 pour 130"
+   ]
+  },
+  "scribe 1, ZL, Pline, prose latine": {
+   "part du texte en trop, sur 100": 21.5,
+   "trop fréquents": [
+    "quidem 10 pour 1",
+    "autem 11 pour 1",
+    "uero 10 pour 1",
+    "et 93 pour 73",
+    "etiam 12 pour 2",
+    "est 28 pour 12",
+    "in 97 pour 72",
+    "non 36 pour 21",
+    "nec 23 pour 11",
+    "atque 13 pour 5"
+   ],
+   "trop rares": [
+    "que 0 pour 15",
+    "re 0 pour 11"
+   ],
+   "les six plus fréquents": [
+    "in 97 pour 72",
+    "et 93 pour 73",
+    "non 36 pour 21",
+    "est 28 pour 12",
+    "ut 23 pour 18",
+    "nec 23 pour 11"
+   ]
+  },
+  "scribe 1, ZL, Macer, poème latin": {
+   "part du texte en trop, sur 100": 32.2,
+   "trop fréquents": [
+    "dicitur 16 pour 2",
+    "saepe 20 pour 4",
+    "illius 16 pour 5",
+    "curat 17 pour 4",
+    "vino 25 pour 10",
+    "prodest 14 pour 5",
+    "semen 10 pour 2",
+    "succus 14 pour 3",
+    "ejus 34 pour 18",
+    "hanc 12 pour 4"
+   ],
+   "trop rares": [
+    "que 0 pour 20",
+    "sum 0 pour 14",
+    "jus 0 pour 10",
+    "tur 0 pour 10"
+   ],
+   "les six plus fréquents": [
+    "si 81 pour 73",
+    "et 76 pour 61",
+    "cum 60 pour 38",
+    "ejus 34 pour 18",
+    "sic 25 pour 14",
+    "vino 25 pour 10"
+   ]
+  },
+  "scribe 1, ZL, Dante, poème italien": {
+   "part du texte en trop, sur 100": 6.5,
+   "trop fréquents": [
+    "non 47 pour 27",
+    "per 47 pour 34",
+    "del 20 pour 13",
+    "tanto 10 pour 4",
+    "che 118 pour 110",
+    "il 19 pour 15",
+    "mi 35 pour 31",
+    "era 10 pour 6"
+   ],
+   "trop rares": [
+    "ta 0 pour 11",
+    "no 2 pour 11",
+    "chi 17 pour 21"
+   ],
+   "les six plus fréquents": [
+    "e 129 pour 129",
+    "che 118 pour 110",
+    "la 71 pour 73",
+    "di 59 pour 60",
+    "a 53 pour 53",
+    "per 47 pour 34"
+   ]
+  }
+ },
+ "textes connus": {
+  "scribe 1, ZL, Pline, prose latine": [
+   4.22,
+   26.62,
+   2.88,
+   0.36,
+   21.3
+  ],
+  "scribe 1, ZL, la même, deux signes par lettre": [
+   2.76,
+   24.71,
+   14.79,
+   0.15,
+   49.6
+  ],
+  "scribe 1, ZL, Macer, poème latin": [
+   4.37,
+   48.39,
+   2.06,
+   0.35,
+   33.6
+  ],
+  "scribe 1, ZL, Dante, poème italien": [
+   2.04,
+   19.68,
+   1.16,
+   0.97,
+   6.4
+  ],
+  "scribe 1, ZL, latin chiffré par le Naibbe": [
+   2.25,
+   3.87,
+   1.51,
+   1.08,
+   5.6
+  ],
+  "scribe 1, ZL, programme de Timm et Schinner": [
+   -1.35,
+   14.43,
+   1.13,
+   1.12,
+   6.8
+  ],
+  "scribe 1, ZL, procédé de l'étude 79, pages A": [
+   2.24,
+   7.5,
+   1.53,
+   1.13,
+   2.4
+  ],
+  "scribe 1, ZL, procédé de l'étude 79, pages B": [
+   1.66,
+   6.12,
+   1.47,
+   1.11,
+   2.8
+  ],
+  "scribe 2, ZL, Pline, prose latine": [
+   10.84,
+   32.24,
+   5.0,
+   0.4,
+   35.6
+  ],
+  "scribe 2, ZL, la même, deux signes par lettre": [
+   6.45,
+   29.47,
+   12.42,
+   0.22,
+   54.1
+  ],
+  "scribe 2, ZL, Macer, poème latin": [
+   11.01,
+   57.91,
+   3.65,
+   0.31,
+   48.0
+  ],
+  "scribe 2, ZL, Dante, poème italien": [
+   5.26,
+   27.22,
+   1.4,
+   0.97,
+   17.6
+  ],
+  "scribe 2, ZL, latin chiffré par le Naibbe": [
+   5.41,
+   3.3,
+   1.46,
+   1.15,
+   11.0
+  ],
+  "scribe 2, ZL, programme de Timm et Schinner": [
+   0.84,
+   16.04,
+   1.26,
+   1.2,
+   10.8
+  ],
+  "scribe 2, ZL, procédé de l'étude 79, pages A": [
+   3.93,
+   8.11,
+   2.09,
+   1.16,
+   3.3
+  ],
+  "scribe 2, ZL, procédé de l'étude 79, pages B": [
+   3.87,
+   6.67,
+   1.7,
+   1.08,
+   4.8
+  ],
+  "scribe 3, ZL, Pline, prose latine": [
+   11.44,
+   40.01,
+   5.63,
+   0.39,
+   43.2
+  ],
+  "scribe 3, ZL, la même, deux signes par lettre": [
+   6.71,
+   41.12,
+   15.14,
+   0.22,
+   60.6
+  ],
+  "scribe 3, ZL, Macer, poème latin": [
+   14.13,
+   82.82,
+   3.58,
+   0.34,
+   59.0
+  ],
+  "scribe 3, ZL, Dante, poème italien": [
+   6.23,
+   36.51,
+   1.57,
+   1.11,
+   24.8
+  ],
+  "scribe 3, ZL, latin chiffré par le Naibbe": [
+   4.87,
+   3.2,
+   1.42,
+   1.08,
+   14.6
+  ],
+  "scribe 3, ZL, programme de Timm et Schinner": [
+   2.18,
+   18.07,
+   1.38,
+   1.29,
+   10.9
+  ],
+  "scribe 3, ZL, procédé de l'étude 79, pages A": [
+   5.47,
+   10.03,
+   2.33,
+   1.14,
+   4.7
+  ],
+  "scribe 3, ZL, procédé de l'étude 79, pages B": [
+   4.1,
+   9.85,
+   1.49,
+   1.09,
+   5.3
+  ]
+ },
+ "enchaînements à savoir": {
+  "scribe 1, ZL": {
+   "différents": 904,
+   "font neuf passages sur dix": 235
+  },
+  "scribe 2, ZL": {
+   "différents": 878,
+   "font neuf passages sur dix": 192
+  },
+  "scribe 3, ZL": {
+   "différents": 1155,
+   "font neuf passages sur dix": 196
+  }
+ },
+ "code mot à mot": {
+  "scribe 1, ZL, Pline, prose latine, arrivée": [
+   2.53,
+   -1.87,
+   2.05,
+   0.53,
+   15.2
+  ],
+  "scribe 1, ZL, Pline, prose latine, désordre": [
+   4.54,
+   4.33,
+   2.53,
+   0.55,
+   22.7
+  ],
+  "scribe 1, ZL, Macer, poème latin, arrivée": [
+   3.96,
+   9.47,
+   1.57,
+   0.71,
+   21.6
+  ],
+  "scribe 1, ZL, Macer, poème latin, désordre": [
+   4.72,
+   19.4,
+   1.96,
+   0.68,
+   26.1
+  ],
+  "scribe 1, ZL, Dante, poème italien, arrivée": [
+   7.26,
+   18.99,
+   2.27,
+   0.61,
+   26.2
+  ],
+  "scribe 1, ZL, Dante, poème italien, désordre": [
+   12.41,
+   26.88,
+   3.88,
+   0.51,
+   36.5
+  ],
+  "scribe 2, ZL, Pline, prose latine, arrivée": [
+   7.09,
+   1.38,
+   2.4,
+   0.53,
+   26.5
+  ],
+  "scribe 2, ZL, Pline, prose latine, désordre": [
+   7.88,
+   6.24,
+   2.3,
+   0.37,
+   33.1
+  ],
+  "scribe 2, ZL, Macer, poème latin, arrivée": [
+   6.16,
+   15.31,
+   1.9,
+   0.57,
+   31.6
+  ],
+  "scribe 2, ZL, Macer, poème latin, désordre": [
+   10.03,
+   30.75,
+   3.18,
+   0.45,
+   43.8
+  ],
+  "scribe 2, ZL, Dante, poème italien, arrivée": [
+   12.14,
+   10.35,
+   2.24,
+   0.78,
+   28.0
+  ],
+  "scribe 2, ZL, Dante, poème italien, désordre": [
+   18.53,
+   28.23,
+   2.55,
+   0.36,
+   42.2
+  ],
+  "scribe 3, ZL, Pline, prose latine, arrivée": [
+   8.77,
+   8.27,
+   3.18,
+   0.52,
+   35.0
+  ],
+  "scribe 3, ZL, Pline, prose latine, désordre": [
+   11.49,
+   18.18,
+   2.89,
+   0.3,
+   42.4
+  ],
+  "scribe 3, ZL, Macer, poème latin, arrivée": [
+   7.03,
+   27.74,
+   1.77,
+   0.55,
+   36.6
+  ],
+  "scribe 3, ZL, Macer, poème latin, désordre": [
+   14.85,
+   50.45,
+   3.77,
+   0.33,
+   51.8
+  ],
+  "scribe 3, ZL, Dante, poème italien, arrivée": [
+   15.07,
+   23.84,
+   2.08,
+   0.66,
+   36.0
+  ],
+  "scribe 3, ZL, Dante, poème italien, désordre": [
+   28.76,
+   55.76,
+   5.93,
+   0.35,
+   58.3
+  ]
+ },
+ "habitudes de la feuille même": {
+  "scribe 1, ZL": {
+   "mots différents": [
+    856,
+    772
+   ],
+   "part des dix plus fréquents": [
+    0.213,
+    0.219
+   ]
+  },
+  "scribe 2, ZL": {
+   "mots différents": [
+    901,
+    853
+   ],
+   "part des dix plus fréquents": [
+    0.238,
+    0.252
+   ]
+  },
+  "scribe 3, ZL": {
+   "mots différents": [
+    1599,
+    1581
+   ],
+   "part des dix plus fréquents": [
+    0.203,
+    0.218
+   ]
+  }
+ },
+ "cinq mots sur cent pris tout près": {
+  "scribe 1, ZL, 0, copie exacte": [
+   1.61,
+   1.3,
+   1.21,
+   0.97
+  ],
+  "scribe 1, ZL, 0, un signe changé": [
+   -0.25,
+   -0.25,
+   0.99,
+   1.1
+  ],
+  "scribe 1, ZL, 3, copie exacte": [
+   1.0,
+   1.29,
+   1.09,
+   0.98
+  ],
+  "scribe 1, ZL, 3, un signe changé": [
+   -0.2,
+   0.05,
+   0.97,
+   1.04
+  ],
+  "scribe 2, ZL, 0, copie exacte": [
+   1.81,
+   2.42,
+   1.23,
+   0.99
+  ],
+  "scribe 2, ZL, 0, un signe changé": [
+   -0.77,
+   0.55,
+   0.98,
+   1.07
+  ],
+  "scribe 2, ZL, 3, copie exacte": [
+   1.56,
+   1.61,
+   1.1,
+   0.98
+  ],
+  "scribe 2, ZL, 3, un signe changé": [
+   0.04,
+   0.52,
+   0.98,
+   1.05
+  ],
+  "scribe 3, ZL, 0, copie exacte": [
+   2.71,
+   2.63,
+   1.34,
+   0.99
+  ],
+  "scribe 3, ZL, 0, un signe changé": [
+   -0.29,
+   0.09,
+   0.98,
+   1.08
+  ],
+  "scribe 3, ZL, 3, copie exacte": [
+   1.55,
+   1.93,
+   1.15,
+   0.98
+  ],
+  "scribe 3, ZL, 3, un signe changé": [
+   -0.43,
+   0.49,
+   0.99,
+   1.04
+  ]
+ },
+ "la page f37v": {
+  "manuscrit": {
+   "mots": 89,
+   "existent ailleurs": 70
+  },
+  "page inventée": {
+   "mots": 89,
+   "existent ailleurs": 72
+  }
+ },
+ "lecture": "[ajout page par page, ajout en tout, paires identiques, paires à un signe près, et parfois la part du texte en trop sur 100]"
+}

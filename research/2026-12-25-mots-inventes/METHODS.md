@@ -1,6 +1,8 @@
 # Methods · Are the words made up as the pen goes?
 
-**Published before the closed sheets were measured.** [Protocol, in French](PROTOCOLE.md) · [Program](inventer.py) · [Second program](recompte.py) · [Trials](ESSAIS.json)
+**Published before the closed sheets were measured.** [Report, in French](RAPPORT.md) · [Results](RESULTAT.json) · [Protocol, in French](PROTOCOLE.md) · [Program](inventer.py) · [Second program](recompte.py) · [Trials](ESSAIS.json) · [Later calculations](apres_coup.py) and [their output](APRES_COUP.json)
+
+**Result.** Test A, copying: *no* in hands 1, 2 and 3. Test B, known vocabulary: *no* in the three. Test C: *yes* for the rules, *yes* for the vocabulary, with exactly the 12 similar counts required. Test D, the echo: *yes* in the three. Apart from this line, the links above, [Results](#results), [Later calculations](#later-calculations) and the last command, this page is the one published in commit `2747ccb9`.
 
 ## Idea
 
@@ -103,6 +105,73 @@ The second program reads the transcriptions with its own reader, cuts the words 
 
 **Rehearsal.** Both programs were run in full on two fake manuscripts whose closed sheets had been rewritten. Words made up by the recipe: A *no*, B *no*, C *yes* and *yes*, D *no*. Pliny with two signs per letter and one word in five copied from the page: A *yes*, B *yes*, vocabulary *no*, D *no*.
 
+## Results
+
+One run, after publication. Closed sheets of hands 1 and 2, all sheets of hand 3. Values ZL / IT.
+
+| | Hand 1 | Hand 2 | Hand 3 |
+|---|---:|---:|---:|
+| `added` by page, % | −0.30 / −0.23 | 1.01 / 0.85 | −1.47 / −1.48 |
+| Books without copies, then with 10 % | −0.09, 2.73 / 0.03, 2.89 | 0.08, 3.96 / 0.07, 4.20 | 0.02, 4.98 / −0.03, 4.98 |
+| Books with copies that give as little | 0 / 0 | 0 / 0 | 0 / 0 |
+| Books without copies that give as much | 0.69 / 0.72 | 0.02 / 0.10 | 1.00 / 1.00 |
+| Copied words per hundred, estimate (at most) | −0.8 (1.5) / −0.9 (0.9) | 2.4 (4.4) / 1.9 (3.9) | −3.0 (−1.6) / −2.9 (−1.4) |
+| **Test A** | **no** | **no** | **no** |
+| `added` over all, % (s) | −1.09 (0.88) / −1.43 (1.09) | 3.71 (1.12) / 3.54 (1.17) | 4.11 (0.82) / 3.59 (0.89) |
+| Half of the lowest language | 9.88 / 9.79 | 13.71 / 13.22 | 18.68 / 17.84 |
+| **Test B** | **no** | **no** | **no** |
+| With one sign of memory, over all, % | 14.4 / 14.9 | 24.8 / 25.4 | 27.8 / 26.5 |
+| Identical pairs, real / expected | 1.19 / 1.25 | 1.18 / 1.21 | 1.20 / 1.21 |
+| Pairs one sign apart, real / expected | 1.18 / 1.19 | 1.14 / 1.14 | 1.12 / 1.12 |
+| **Test D** (chance 0.005 everywhere) | **yes** | **yes** | **yes** |
+
+Hands 2 and 3 have a small excess over all, 3 to 5 s: their words are slightly more regular than two signs of memory. Hand 3 repeats itself within a page slightly *less* than its habits give. We had feared the opposite.
+
+**Known texts in the same pages**, ZL: `added` by page / over all, answers A and B.
+
+| Text | Pages of hand 1 | Pages of hand 2 | Pages of hand 3 |
+|---|---|---|---|
+| Pliny, Latin prose | 4.2 / 26.7, yes, yes | 10.8 / 32.3, yes, yes | 11.5 / 39.9, yes, yes |
+| The same, two signs for each letter | 2.9 / 24.9, undecided, yes | 6.5 / 29.1, yes, yes | 7.3 / 41.5, yes, yes |
+| *Macer floridus*, Latin verse | 4.3 / 47.6, yes, yes | 11.1 / 57.6, yes, yes | 14.2 / 82.6, yes, yes |
+| Dante, Italian verse | 2.1 / 19.8, undecided, yes | 5.3 / 27.4, yes, yes | 6.3 / 37.4, yes, yes |
+| Latin enciphered with the Naibbe | 2.2 / 4.0, undecided, no | 5.1 / 3.2, undecided, no | 5.0 / 2.5, undecided, no |
+| Timm and Schinner's program | −1.6 / 14.1, no, yes | 0.9 / 15.5, no, undecided | 2.2 / 18.0, no, undecided |
+| Our copying program (study 79), pages A | 2.2 / 7.9, undecided, no | 3.8 / 8.3, undecided, no | 5.7 / 9.7, undecided, no |
+| Our copying program (study 79), pages B | 1.8 / 6.3, no, no | 3.9 / 7.6, undecided, no | 4.2 / 9.8, undecided, no |
+
+Only Latin and Italian were tried as languages. One with short and very regular words might answer *no* to test B, like the manuscript. Jorge Stolfi explored East Asian samples in 2002 (seen in search extracts only).
+
+**Rules**, of 10: 9, 10 and 7 in hands 1, 2 and 3, for the recipe and for both controls. Same failures as in study 176: rule 11 too weak in hand 1 (0.018 for 0.081); in hand 3, rules 5 (0.115 for 0.297) and 9 (0.103 for 0.226) too weak, rule 6 just too strong (0.452 for 0.222). As before, the recipe does not shorten the last word of the line, as hands 2 and 3 do.
+
+**Vocabulary.** Manuscript, recipe, one sign, borrowed words. Bold: recipe outside 0.85–1.15.
+
+| | Hand 1 | Hand 2 | Hand 3 |
+|---|---|---|---|
+| Different words | 1,100; 945; 1,134; 804 | 985; **721**; 911; 627 | 1,231; 1,068; 1,288; 915 |
+| Written once, share of them | 0.73; 0.67; 0.75; 0.53 | 0.70; 0.64; 0.71; 0.51 | 0.71; 0.68; 0.75; 0.56 |
+| Text made of words found elsewhere | 0.69; 0.71; 0.61; 0.72 | 0.72; 0.77; 0.68; 0.78 | 0.67; 0.69; 0.58; 0.69 |
+| Different words found elsewhere | 0.36; 0.36; 0.27; 0.40 | 0.36; 0.39; 0.29; 0.43 | 0.34; 0.33; 0.24; 0.37 |
+| Ten most frequent, share of the text | 0.18; 0.19; 0.17; 0.20 | 0.18; **0.25**; 0.22; 0.24 | 0.14; **0.18**; 0.16; 0.17 |
+
+Similar counts, of 15: recipe 12, one sign 11, borrowed words 6. The recipe passes at the exact threshold. Its three misses go the same way: too little variety.
+
+The second program compared 81 values: 0 different.
+
+## Later calculations
+
+Chosen after seeing the answers, in `apres_coup.py`. They try to break the result, then to understand it. They prove nothing.
+
+- **One sheet removed at a time.** No sheet changes A or B, in ZL or IT. With any sheet removed, none of 40 books with 10 % of copies gives as little as the manuscript. The highest `added` over all is −0.3, 4.3 and 5.2 %.
+- **Other definitions**, ZL. With `q` kept before `o`, or with all readable words of the line, `added` by page stays between −1.5 and 1.2 % and over all between −1.1 and 4.2 %.
+- **Favourite words.** Share of the text due to words more frequent than the habits of their page allow (over 3 standard deviations): manuscript 0.5, 1.8 and 3.2 % in ZL, 0.6, 2.4 and 3.0 % in IT. Same pages, ZL: Pliny 21 to 43 %, Macer 34 to 59 %, Dante 6 to 25 %, Naibbe 6 to 15 %, Timm and Schinner 7 to 11 %, our copying program 2 to 5 %. `ol`, `oty` and `ody` tend to be rarer than the hand gives; in hands 2 and 3, `odaiin`, `lchedy` and `cheol` are more frequent.
+- **Where the echo comes from.** With habits taken from three lines instead of the page, identical pairs fall from 1.17, 1.19, 1.19 to 1.07, 1.05, 0.98 (IT: 1.24, 1.22, 1.23 to 1.08, 1.06, 0.99), pairs one sign apart from 1.17, 1.15, 1.11 to 1.05, 1.03, 1.01 (IT: 1.19, 1.14, 1.13 to 1.04, 1.03, 1.01). Such short blocks also see less. In books where 5 % of the words are copied from at most two lines away, 43 or 44 % of the trace remains for exact copies, 40 to 71 % for copies with one sign changed. In the manuscript 20 to 41 % remains in hands 1 and 2, nothing or almost nothing in hand 3. Habits that change along the page thus explain most of the echo. Some copying remains possible in hands 1 and 2.
+- **Word length.** The hand makes words of too uneven length. Words of nine signs or more: 9, 9 and 41 in the manuscript, 20, 37 and 115 after the scissors (IT: 8, 10 and 41, for 20, 39 and 120). Words of one to three signs: 4 to 9 % fewer in the manuscript. None of 30 draws is as narrow as the real text, in any of the six sets. The narrow distribution of word lengths was described by [Jorge Stolfi in 2000](https://www.ic.unicamp.br/stolfi/voynich/00-12-21-word-length-distr/) (seen in search extracts only).
+- **A word-for-word code**: each word of Pliny, Macer or Dante gets its own made-up word, always the same. When codes are given in order of arrival, `added` over all can be as low as in the manuscript (Pliny: −1.9, 1.4 and 8.3 %). Test B does not see it. But 15 to 58 % of its text is due to words repeated too often, and pairs one sign apart are *rarer* than expected (0.30 to 0.78), the opposite of the manuscript.
+- **Habits of the same sheet**, ordinary words. Different words, manuscript → books: 856 → 772, 901 → 853, 1,599 → 1,581. A good part of the missing variety comes from learning on other sheets.
+- **How much the hand must know.** 904, 878 and 1,155 different passages from a state to a sign. 235, 192 and 196 of them make nine passages out of ten.
+- **The page shown in the report**, f37v: 72 of the 89 invented words exist elsewhere in the manuscript, 70 of the 89 real ones.
+
 ## Commands
 
 Python 3.9 or later, standard library only.
@@ -113,4 +182,5 @@ python3 -B research/2026-12-25-mots-inventes/recompte.py --essais
 python3 -B research/2026-12-25-mots-inventes/inventer.py
 python3 -B research/2026-12-25-mots-inventes/recompte.py
 python3 -B research/2026-12-25-mots-inventes/inventer.py --page f37v
+python3 -B research/2026-12-25-mots-inventes/apres_coup.py
 ```

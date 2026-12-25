@@ -2,6 +2,18 @@
 
 [Proposer un test avec des critères de décision](../.github/ISSUE_TEMPLATE/discriminating-test.md) · [Aider à retrouver une source](../sources/README.md) · [Consignes de contribution](../CONTRIBUTING.md)
 
+## 25 décembre 2026 · Décision après l’étude 177
+
+[Les mots inventés](../research/2026-12-25-mots-inventes/RAPPORT.md) : protocole publié avant l’épreuve. Chez les scribes 1, 2 et 3, les mots ne sont presque jamais recopiés tels quels dans la page. Ils ne reviennent pas non plus comme ceux de trois textes en latin et en italien. Une main qui retient deux signes invente un vocabulaire proche du leur. La recette de l’étude 176 peut donc se passer des mots du manuscrit, pas de ses habitudes de signes.
+
+On arrête ces mesures : toutes les feuilles des scribes 1 à 3 ont servi. Trois questions restent :
+
+- **D’où vient la ressemblance des mots voisins ?** Compté après coup, elle semble venir d’habitudes qui changent au fil de la page. Changent-elles peu à peu, comme une main, ou d’un coup avec le paragraphe, comme un sujet ? Nous n’avons pas encore compté de part et d’autre d’un changement de paragraphe. C’est la suite la plus utile : elle peut donner raison à un vrai texte aussi bien qu’à une main qui invente.
+- **Comment le scribe sentait-il la longueur du mot ?** Notre main écrit deux à quatre fois trop de mots de neuf signes ou plus (compté après coup).
+- **D’où viennent les habitudes de signes ?** La main les apprend dans le manuscrit. Rien ici ne les explique.
+
+Un chiffre reste possible : à l’épreuve des mots connus, du latin chiffré par le Naibbe répond comme le manuscrit. Une langue aux mots courts et très réguliers aussi : nous n’avons essayé que du latin et de l’italien.
+
 ## 25 décembre 2026 · Décision après l’étude 176
 
 [La recette](../research/2026-12-25-recette/RAPPORT.md) est faite, avec un protocole publié avant l’épreuve. Un scribe imaginaire à quatre gestes retrouve 9 règles sur 11 chez le scribe 1, 11 sur 11 chez le 2 et 8 sur 10 chez le 3. Mais on lui en a dicté six.
