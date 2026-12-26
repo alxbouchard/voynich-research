@@ -92,6 +92,13 @@ def claims(out):
     check([r['sign'] for r in h if r['want_min']<=12]==['Le','Vi','Sc'],'three')
     check(len(out['robustesse.csv'])==342 and min(r['margin'] for r in
           out['robustesse.csv'])>0, 'single deletions')
+    rows = read_csv('faces.csv')
+    check([r['sign'] for r in rows]==inversion.TWELVE, 'faces')
+    ref = read_csv('dignites.csv')
+    check(all(a['grid254r']==b['faces'] for a,b in zip(rows,ref)), 'faces grid')
+    marks = [(x,y) for a in rows for x,y in zip(a['grid254r'],a['table254v'])]
+    check(len(marks)==36 and sum(x==y for x,y in marks)==33
+          and sum(y=='?' for x,y in marks)==3, 'faces verso')
     v = [x['cells'] for x in out['poids.csv']]
     check(len(v)==120 and sorted(v)[-2:]==[67,84],'dignities')
     pair = {(x['series'],x['swap']):x['pair'] for x in out['colonnes.csv']}
