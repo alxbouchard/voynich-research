@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "scenarios": [
+    {
+      "detected": 7,
+      "median_triplets": 76.0,
+      "min_units": 20,
+      "n": 1000,
+      "passed": true,
+      "q05_q50_q95": [
+        -0.10515123261127686,
+        -0.001965935620290832,
+        0.09990156060635189
+      ],
+      "same_result_if_one_column_after_another_on_common_guides": null,
+      "scen": "independent"
+    },
+    {
+      "detected": 8,
+      "median_triplets": 60.0,
+      "min_units": 18,
+      "n": 1000,
+      "passed": true,
+      "q05_q50_q95": [
+        -0.11889269882145267,
+        0.00017287162125328103,
+        0.12376216506065688
+      ],
+      "same_result_if_one_column_after_another_on_common_guides": null,
+      "scen": "offset"
+    },
+    {
+      "detected": 7,
+      "median_triplets": 76.0,
+      "min_units": 19,
+      "n": 1000,
+      "passed": true,
+      "q05_q50_q95": [
+        -0.1122524535682731,
+        0.0031503091600462493,
+        0.10606352269975895
+      ],
+      "same_result_if_one_column_after_another_on_common_guides": null,
+      "scen": "rounded"
+    },
+    {
+      "detected": 963,
+      "median_triplets": 76.0,
+      "min_units": 20,
+      "n": 1000,
+      "passed": true,
+      "q05_q50_q95": [
+        0.17431761788067143,
+        0.2755533736764786,
+        0.36940919802341116
+      ],
+      "same_result_if_one_column_after_another_on_common_guides": true,
+      "scen": "shared"
+    }
+  ],
+  "seed": 161228
+}
