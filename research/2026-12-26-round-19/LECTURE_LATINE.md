@@ -1,0 +1,7 @@
+# Vérification descriptive des deux exemples latins
+
+Le rapprochement entre *Bulla* et *Sancta Anastasia* est apparu en regardant les images et leurs versos en regard. Pour en donner le contexte, je relève le mot *caput* dans les 35 poèmes qui précèdent les miniatures de Valence et les 16 de l’Ottoboniano. Certaines pages sont déjà connues, notamment Valence 4v, 11v, 12v, 25v et 33v. Les textes des deux témoins sont apparentés. Aucun de ces feuillets ne peut servir à confirmer à l’aveugle une prédiction née de leur lecture.
+
+**Concordance restreinte.** Relever le numéro du ou des vers comptés à partir de la première initiale du poème, hors rubrique. Chercher *caput* en tant que mot, y compris une abréviation reconnaissable avec signalement, et noter les graphies litigieuses. Séparer les autres cas grammaticaux ou mentions d’un visage, des yeux, des cheveux, etc. Cette recherche graphique ne mesure pas la fréquence des soins de la tête. Une absence signifie que je n’ai pas relevé la forme, sous réserve de relecture. Éviter de recopier les poèmes. Pointer les images et les incertitudes, sans déduire un sens ni un taux de réussite sur le Voynich.
+
+Ne pas modifier les codes de contact au vu des mots. Ne pas réutiliser ce relevé pour entraîner une procédure sur ces mêmes pages. Ce complément fournit du contexte au lecteur et une voie de vérification des exemples. Le test sur les cibles reste arrêté.

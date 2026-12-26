@@ -1,0 +1,707 @@
+{
+  "comparaison_latine": {
+    "O": {
+      "avec_caput": 5,
+      "occurrences": 6,
+      "poemes": 16
+    },
+    "V": {
+      "avec_caput": 8,
+      "occurrences": 9,
+      "poemes": 35
+    },
+    "paragraphes_rapproches": 32,
+    "positions_concordantes_sur_episodes_communs": 16,
+    "tripergula_cote_bain": {
+      "M14a": "droite",
+      "O23z": "droite",
+      "R29z": "gauche",
+      "V17z": "droite"
+    }
+  },
+  "controles_artificiels": [
+    {
+      "as_expected": true,
+      "assignments": 65536,
+      "at_least_observed": 196,
+      "classes": "HRBA",
+      "detected": true,
+      "enriched": 1.0,
+      "enumerated": true,
+      "expected_detection": true,
+      "gain": 0.75,
+      "geometry": 0.0,
+      "helped": [
+        "H",
+        "R",
+        "B"
+      ],
+      "majority": 0.25,
+      "n_pairs": [
+        8,
+        8
+      ],
+      "n_test": 16,
+      "n_train": 16,
+      "q95": 0.5,
+      "same_predictions": false,
+      "signal": true
+    },
+    {
+      "as_expected": true,
+      "assignments": 65536,
+      "at_least_observed": 65536,
+      "classes": "HRBA",
+      "detected": false,
+      "enriched": 0.0,
+      "enumerated": true,
+      "expected_detection": false,
+      "gain": -0.25,
+      "geometry": 0.0,
+      "helped": [],
+      "majority": 0.25,
+      "n_pairs": [
+        8,
+        8
+      ],
+      "n_test": 16,
+      "n_train": 16,
+      "q95": 0.0,
+      "same_predictions": true,
+      "signal": false
+    },
+    {
+      "as_expected": false,
+      "assignments": 65536,
+      "at_least_observed": 4352,
+      "classes": "RA",
+      "detected": false,
+      "enriched": 1.0,
+      "enumerated": true,
+      "expected_detection": true,
+      "gain": 0.25,
+      "geometry": 0.75,
+      "helped": [
+        "R",
+        "A"
+      ],
+      "majority": 0.5,
+      "n_pairs": [
+        8,
+        8
+      ],
+      "n_test": 16,
+      "n_train": 16,
+      "q95": 0.25,
+      "same_predictions": false,
+      "signal": true
+    },
+    {
+      "as_expected": true,
+      "assignments": 65536,
+      "at_least_observed": 41728,
+      "classes": "RA",
+      "detected": false,
+      "enriched": 0.75,
+      "enumerated": true,
+      "expected_detection": false,
+      "gain": 0.0,
+      "geometry": 0.75,
+      "helped": [],
+      "majority": 0.5,
+      "n_pairs": [
+        8,
+        8
+      ],
+      "n_test": 16,
+      "n_train": 16,
+      "q95": 0.0,
+      "same_predictions": true,
+      "signal": false
+    }
+  ],
+  "distances": {
+    "H127-1": {
+      "distance_px": 227.01,
+      "minimum_px": 54.4
+    },
+    "H139-1": {
+      "distance_px": 307.8,
+      "minimum_px": 54.4
+    },
+    "H143-1": {
+      "distance_px": 101.0,
+      "minimum_px": 54.4
+    },
+    "H145-1": {
+      "distance_px": 291.08,
+      "minimum_px": 54.4
+    },
+    "H149-1": {
+      "distance_px": 341.04,
+      "minimum_px": 54.4
+    },
+    "H151-1": {
+      "distance_px": 293.03,
+      "minimum_px": 54.4
+    },
+    "H153-1": {
+      "distance_px": 178.03,
+      "minimum_px": 54.4
+    },
+    "M08-1": {
+      "distance_px": 65.19,
+      "minimum_px": 40
+    },
+    "M10-1": {
+      "distance_px": 18.11,
+      "minimum_px": 40
+    },
+    "M11-1": {
+      "distance_px": 21.38,
+      "minimum_px": 40
+    },
+    "M20-1": {
+      "distance_px": 132.0,
+      "minimum_px": 40
+    },
+    "M33-1": {
+      "distance_px": 4.0,
+      "minimum_px": 40
+    },
+    "O12-1": {
+      "distance_px": 200.72,
+      "minimum_px": 46.4
+    },
+    "R37-1": {
+      "distance_px": 359.01,
+      "minimum_px": 55.0
+    },
+    "T048-1": {
+      "distance_px": 23.09,
+      "minimum_px": 50.56
+    },
+    "T051-1": {
+      "distance_px": 416.2,
+      "minimum_px": 50.56
+    },
+    "T052-1": {
+      "distance_px": 183.32,
+      "minimum_px": 50.56
+    },
+    "T053-1": {
+      "distance_px": 70.52,
+      "minimum_px": 50.56
+    },
+    "T054-1": {
+      "distance_px": 246.76,
+      "minimum_px": 50.56
+    },
+    "T056-1": {
+      "distance_px": 123.65,
+      "minimum_px": 50.56
+    },
+    "T063-1": {
+      "distance_px": 270.42,
+      "minimum_px": 50.56
+    },
+    "V22-1": {
+      "distance_px": 935.85,
+      "minimum_px": 98.4
+    },
+    "V29-1": {
+      "distance_px": 285.01,
+      "minimum_px": 98.4
+    },
+    "W123-1": {
+      "distance_px": 43.42,
+      "minimum_px": 79.2
+    },
+    "W124-1": {
+      "distance_px": 316.62,
+      "minimum_px": 79.2
+    },
+    "W150-1": {
+      "distance_px": 173.0,
+      "minimum_px": 79.2
+    },
+    "W175-1": {
+      "distance_px": 60.21,
+      "minimum_px": 79.2
+    },
+    "W177-1": {
+      "distance_px": 86.95,
+      "minimum_px": 79.2
+    },
+    "W178-1": {
+      "distance_px": 43.91,
+      "minimum_px": 79.2
+    },
+    "W203-1": {
+      "distance_px": 269.36,
+      "minimum_px": 79.2
+    }
+  },
+  "inventaire": {
+    "empreintes_distinctes": 886,
+    "images": 886,
+    "metadonnees": 45,
+    "ordre_relecture": 206,
+    "usages": {
+      "base": 583,
+      "detail": 37,
+      "grand": 180,
+      "verso_precedent": 86
+    },
+    "vues": 583,
+    "vues_par_type": {
+      "canevas": 177,
+      "dessins": 17,
+      "episode": 122,
+      "hors_cycle": 18,
+      "miniature": 206,
+      "presentation": 2,
+      "texte": 11,
+      "verso": 16,
+      "vide": 14
+    },
+    "vues_par_volume": {
+      "H": 33,
+      "M": 37,
+      "O": 38,
+      "R": 37,
+      "T": 177,
+      "V": 37,
+      "W": 224
+    }
+  },
+  "lectures": 145,
+  "lots": {
+    "bains": {
+      "avec_courts": {
+        "couverture": null,
+        "familles": {
+          "A": [],
+          "B": [
+            "E08",
+            "E20",
+            "EP"
+          ],
+          "H": [
+            "E10",
+            "E11",
+            "E33"
+          ],
+          "R": [
+            "E03"
+          ]
+        },
+        "marges": {
+          "A": 0,
+          "B": 3,
+          "H": 3,
+          "R": 1
+        }
+      },
+      "etats": {
+        "court": 3,
+        "doute": 15,
+        "net": 6,
+        "rejet": 29
+      },
+      "large": {
+        "couverture": {
+          "courts_a_ce_minimum": 2,
+          "doutes_min": 3,
+          "familles_necessaires": []
+        },
+        "familles": {
+          "A": [
+            "E03",
+            "E06",
+            "E11",
+            "E29"
+          ],
+          "B": [
+            "E06",
+            "E08",
+            "E10",
+            "E11",
+            "E20",
+            "E33",
+            "EP"
+          ],
+          "H": [
+            "E10",
+            "E11",
+            "E28",
+            "E33"
+          ],
+          "R": [
+            "E01",
+            "E03",
+            "E33"
+          ]
+        },
+        "marges": {
+          "A": 4,
+          "B": 7,
+          "H": 4,
+          "R": 3
+        }
+      },
+      "maximum_paires": 0,
+      "maximum_paires_par_volume": {
+        "M": 0,
+        "O": 0,
+        "R": 0,
+        "V": 0
+      },
+      "nets_par_volume": {
+        "M": {
+          "B": 2
+        },
+        "O": {
+          "R": 1
+        },
+        "R": {
+          "B": 1
+        },
+        "V": {
+          "B": 2
+        }
+      },
+      "strict": {
+        "couverture": null,
+        "familles": {
+          "A": [],
+          "B": [
+            "E08",
+            "E20",
+            "EP"
+          ],
+          "H": [],
+          "R": [
+            "E03"
+          ]
+        },
+        "marges": {
+          "A": 0,
+          "B": 3,
+          "H": 0,
+          "R": 1
+        }
+      }
+    },
+    "reserve": {
+      "avec_courts": {
+        "couverture": null,
+        "familles": {
+          "A": [
+            "W150",
+            "W203"
+          ],
+          "B": [],
+          "H": [],
+          "R": [
+            "W123",
+            "W124",
+            "W175",
+            "W177",
+            "W178"
+          ]
+        },
+        "marges": {
+          "A": 2,
+          "B": 0,
+          "H": 0,
+          "R": 5
+        }
+      },
+      "etats": {
+        "court": 3,
+        "doute": 8,
+        "net": 4,
+        "rejet": 33
+      },
+      "large": {
+        "couverture": {
+          "courts_a_ce_minimum": 0,
+          "doutes_min": 4,
+          "familles_necessaires": [
+            "W118",
+            "W150",
+            "W168",
+            "W181",
+            "W183",
+            "W203"
+          ]
+        },
+        "familles": {
+          "A": [
+            "W150",
+            "W181",
+            "W183",
+            "W203"
+          ],
+          "B": [
+            "W168",
+            "W181",
+            "W183"
+          ],
+          "H": [
+            "W118",
+            "W183"
+          ],
+          "R": [
+            "W113",
+            "W123",
+            "W124",
+            "W175",
+            "W177",
+            "W178",
+            "W186",
+            "W191"
+          ]
+        },
+        "marges": {
+          "A": 4,
+          "B": 3,
+          "H": 2,
+          "R": 8
+        }
+      },
+      "large_sans_pluie": null,
+      "maximum_paires": 2,
+      "maximum_paires_par_volume": {
+        "W": 2
+      },
+      "nets_par_volume": {
+        "W": {
+          "A": 2,
+          "R": 2
+        }
+      },
+      "strict": {
+        "couverture": null,
+        "familles": {
+          "A": [
+            "W150",
+            "W203"
+          ],
+          "B": [],
+          "H": [],
+          "R": [
+            "W124",
+            "W177"
+          ]
+        },
+        "marges": {
+          "A": 2,
+          "B": 0,
+          "H": 0,
+          "R": 2
+        }
+      }
+    },
+    "technique_amont": {
+      "avec_courts": {
+        "couverture": null,
+        "familles": {
+          "A": [],
+          "R": [
+            "H127",
+            "H139",
+            "H143",
+            "H145",
+            "H149",
+            "H151"
+          ]
+        },
+        "marges": {
+          "A": 0,
+          "R": 6
+        }
+      },
+      "etats": {
+        "double": 1,
+        "doute": 8,
+        "net": 6,
+        "rejet": 2
+      },
+      "large": {
+        "couverture": {
+          "courts_a_ce_minimum": 0,
+          "doutes_min": 2,
+          "familles_necessaires": []
+        },
+        "familles": {
+          "A": [
+            "H125",
+            "H129",
+            "H131",
+            "H141",
+            "H147",
+            "H155",
+            "H157"
+          ],
+          "R": [
+            "H125",
+            "H127",
+            "H129",
+            "H131",
+            "H139",
+            "H141",
+            "H143",
+            "H145",
+            "H147",
+            "H149",
+            "H151",
+            "H155"
+          ]
+        },
+        "marges": {
+          "A": 7,
+          "R": 12
+        }
+      },
+      "maximum_paires": 0,
+      "maximum_paires_par_volume": {
+        "H": 0
+      },
+      "nets_par_volume": {
+        "H": {
+          "R": 6
+        }
+      },
+      "strict": {
+        "couverture": null,
+        "familles": {
+          "A": [],
+          "R": [
+            "H127",
+            "H139",
+            "H143",
+            "H145",
+            "H149",
+            "H151"
+          ]
+        },
+        "marges": {
+          "A": 0,
+          "R": 6
+        }
+      }
+    },
+    "technique_reserve": {
+      "avec_courts": {
+        "couverture": null,
+        "familles": {
+          "A": [
+            "T063"
+          ],
+          "R": [
+            "T048",
+            "T051",
+            "T052",
+            "T053",
+            "T054",
+            "T056"
+          ]
+        },
+        "marges": {
+          "A": 1,
+          "R": 6
+        }
+      },
+      "etats": {
+        "court": 1,
+        "doute": 7,
+        "net": 6,
+        "rejet": 13
+      },
+      "large": {
+        "couverture": {
+          "courts_a_ce_minimum": 0,
+          "doutes_min": 1,
+          "familles_necessaires": []
+        },
+        "familles": {
+          "A": [
+            "T055",
+            "T063",
+            "T073",
+            "T074",
+            "T092",
+            "T099"
+          ],
+          "R": [
+            "T048",
+            "T051",
+            "T052",
+            "T053",
+            "T054",
+            "T055",
+            "T056",
+            "T058"
+          ]
+        },
+        "marges": {
+          "A": 6,
+          "R": 8
+        }
+      },
+      "maximum_paires": 1,
+      "maximum_paires_par_volume": {
+        "T": 1
+      },
+      "nets_par_volume": {
+        "T": {
+          "A": 1,
+          "R": 5
+        }
+      },
+      "strict": {
+        "couverture": null,
+        "familles": {
+          "A": [
+            "T063"
+          ],
+          "R": [
+            "T051",
+            "T052",
+            "T053",
+            "T054",
+            "T056"
+          ]
+        },
+        "marges": {
+          "A": 1,
+          "R": 5
+        }
+      }
+    }
+  },
+  "machines": {
+    "arret": true,
+    "maximum_attributions": 2,
+    "maximum_paires": 1,
+    "motifs_arret": [
+      "apprentissage_insuffisant",
+      "validation_insuffisante",
+      "moins_de_32_attributions"
+    ]
+  },
+  "principal": {
+    "arret": true,
+    "maximum_attributions": 4,
+    "maximum_paires": 2,
+    "motifs_arret": [
+      "apprentissage_insuffisant",
+      "validation_insuffisante",
+      "moins_de_32_attributions"
+    ]
+  },
+  "score_historique": null,
+  "yale_evalue": false
+}
