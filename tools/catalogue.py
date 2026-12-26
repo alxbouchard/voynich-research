@@ -29,6 +29,7 @@ SUPPLEMENTS = {
     "R7": "research/2026-12-20-round-7/README.md",
     "R8": "research/2026-12-20-round-8/README.md",
     "R8B": "research/2026-12-20-round-8b/README.md",
+    "R18": "research/2026-12-26-round-18/README.md",
 }
 # Anchor the inferred numbering without depending on Git history at run time.
 FIRST_161 = "c138f9f3a9e3e8af1a7b6524c9cc7c4aba19d25396f476d3ff0e32bd1bb2c3ae"
