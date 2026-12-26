@@ -165,3 +165,95 @@ def run():
     if [{k:str(v) for k,v in row.items()} for row in locked]!=csvrows(out/'choix.csv'):
         raise ValueError("selection changed")
     test(data,a.cache,out,locked)
+
+def mapping(held):
+    """Exactly exchange the two versos together among sheets in each quire x hand."""
+    groups=defaultdict(list)
+    for order,a,b in queries(held):
+        if order=='sheet':
+            if held[a]['part']!=held[b]['part']:
+                raise ValueError('different hands')
+            groups[(held[a]['match'][0],held[a]['part'])].append((a,b))
+    # Cartesian product without a list of all permutation tuples.
+    m=np.arange(len(held),dtype=np.int16)[None,:]
+    for group,g in sorted(groups.items()):
+        p = np.asarray(list(itertools.permutations(g)),dtype=np.int16)
+        m = np.tile(m,(len(p),1))
+        m[:,np.array(g).ravel()] = np.repeat(p.reshape(len(p),-1),len(m)//len(p),axis=0)
+    if len(m)!=248832 or not (m[0]==np.arange(52)).all() or not (np.sort(m,axis=1)==np.arange(52)).all():
+        raise ValueError('exchange space')
+    return m
+
+
+def disjoint(a,b):
+    return (set(a['sheets'].split()).isdisjoint(b['sheets'].split())
+            and set(a['proposed'].split()).isdisjoint(b['proposed'].split()))
+
+
+def test(data,cache,out,locked):
+    v=leaves(data,'search')
+    h=leaves(data,'held')
+    if not all(a['match']==b['match'] and a['label'][:-1]==b['label'][:-1] for a,b in zip(v,h)):
+        raise ValueError('incorrect recto-verso matching')
+    m=mapping(h)
+    visible=features(v,cache)
+    hidden=features(h,cache)
+    first,passed,totals,seen=[],[],[],set()
+    for key in KEYS:
+        items=table(data,key)
+        g=features(items,cache)
+        rv,rh=ranks(visible,g),ranks(hidden,g)
+        n=len(items)
+        starts0=starts(items,key)
+        for order in ('sheet','bound'):
+            c=np.zeros(len(m),dtype=np.int32)
+            z=np.zeros(len(m),dtype=np.int32)
+            kept=[]
+            cases=[r for r in locked if r['order']==order and r['gallery']==key]
+            for row in cases:
+                a,b,chosen=row['a'],row['b'],row['j']
+                r=four(rv,rh,a,b,a,b,chosen)
+                if (r[0],r[2])!=(row['rank1'],row['rank3']):
+                    raise ValueError('unstable ranks')
+                first.append(dict(row,versos=h[a]['label']+' '+h[b]['label'],rank2=r[1],
+                                  rank4=r[3],pass2=eligible([r[1]],n),pass4=eligible([r[3]],n),
+                                  four=eligible(r,n)))
+                if first[-1]['four']:
+                    kept.append(row)
+                for j in starts0[(10*rv[a,starts0]<=n)&(10*rv[b,starts0+2]<=n)]:
+                    # A small table for each side keeps the complete test exact and cheap.
+                    x=(10*rh[:,j+1]<=n)[m[:,a]]
+                    y=(10*rh[:,j+3]<=n)[m[:,b]]
+                    ok=x&y
+                    c += ok
+                    if j==chosen:
+                        z += ok
+                    if ok[0]:
+                        pred=items[j:j+4]
+                        passed.append(dict(gallery=key,order=order,rectos=row['rectos'],j=j,
+                                           first_choice=int(j==chosen),
+                                           yale=' '.join(t['label'] for t in [v[a],h[a],v[b],h[b]]),
+                                           candidates=' '.join(t['item'] for t in pred),
+                                           ranks=' '.join(map(str,four(rv,rh,a,b,a,b,j))),n=n))
+                        seen.add((key,a,b,j))
+            # The first arrangement is the historical order. Include it in both exact tails.
+            distinct=any(disjoint(x,y) for x,y in itertools.combinations(kept,2))
+            ge=int((z>=z[0]).sum())
+            if int(z[0])!=len(kept) or int(c[0])!=sum(r['gallery']==key and r['order']==order for r in passed):
+                raise ValueError('counts')
+            totals.append(dict(gallery=key,order=order,cases=len(cases),windows=len(starts0),
+                               visible_pass=sum(t['visible'] for t in cases),primary=int(z[0]),
+                               disjoint=int(distinct),permutations=len(m),ge_primary=ge,
+                               tail_primary=round(ge/len(m),8),mean_primary=round(float(z.mean()),8),
+                               gate=int(distinct and ge*120<=len(m)),all_hits=int(c[0]),
+                               ge_all=int((c>=c[0]).sum()),tail_all=round(float((c>=c[0]).mean()),8),
+                               mean_all=round(float(c.mean()),8)))
+    fields='gallery order rectos j first_choice yale candidates ranks n'.split()
+    write(out/'verification.csv',first)
+    write(out/'a_examiner.csv',passed,fields)
+    write(out/'bilan.csv',totals)
+    print('distinct signals',len(seen),'in',len(passed),'rows including overlaps')
+
+
+if __name__=='__main__':
+    run()
