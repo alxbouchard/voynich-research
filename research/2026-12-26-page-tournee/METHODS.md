@@ -1,6 +1,6 @@
 # Methods · When the leaf is turned, does the likeness of nearby words cross to the other side?
 
-**Published before any line of a recto was compared with its verso.** Results will be added below without changing this text. [Protocol, in French](PROTOCOLE.md) · [Program](page_tournee.py) · [Second program](recompte.py) · [Trials](ESSAIS.json)
+**Published before any line of a recto was compared with its verso.** The sections *Results* and *After the fact*, this line and the last command were added later. [Report, in French](RAPPORT.md) · [Protocol, in French](PROTOCOLE.md) · [Program](page_tournee.py) · [Second program](recompte.py) · [Trials](ESSAIS.json) · [Results](RESULTAT.json) · [After the fact](APRES_COUP.json)
 
 ## Idea
 
@@ -112,6 +112,58 @@ Comparison with and without plants, 40 pairs of simulated books (plants / withou
 
 Other settings were tried on these texts and landmarks before fixing the measure: pieces of 1, 2, 3 and 4 signs, whole words, weights with exponents 0, 0.5 and 1, distances up to 4, 8, 12, 20 and 40 lines, and 1, 3, 5, 8 and 10 heights. No true leaf was used.
 
+## Results
+
+Run once at commit `8edcf736`, then recomputed by the second program: 287 values, 0 different. Answers need both transcriptions.
+
+| | Comparisons | Sheets | Same side | Other side | R (main dial) | Share that stops | R (words) | R (habits) | Answer |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| **Plants, pooled**, ZL | 4,061 | 29 | 1.174 | 1.113 | 1.055 [1.012, 1.099] | 0.35 ± 0.25 | 1.08 [0.97, 1.21] | 1.040 [1.002, 1.080] | drops |
+| **Plants, pooled**, IT | 4,120 | 29 | 1.176 | 1.108 | 1.062 [1.018, 1.107] | 0.39 ± 0.25 | 1.07 [0.93, 1.23] | 1.047 [1.008, 1.088] | drops |
+| **Without plants, pooled**, ZL | 16,896 | 12 | 1.115 | 1.111 | 1.004 [0.986, 1.022] | 0.04 ± 0.18 | 1.00 [0.96, 1.04] | 1.004 [0.984, 1.024] | crosses |
+| **Without plants, pooled**, IT | 16,818 | 12 | 1.118 | 1.111 | 1.005 [0.988, 1.023] | 0.05 ± 0.17 | 1.00 [0.97, 1.04] | 1.006 [0.986, 1.026] | crosses |
+| Hand 1, plants, ZL | 3,421 | 24 | 1.185 | 1.104 | 1.073 [1.026, 1.123] | 0.44 ± 0.26 | 1.10 [0.96, 1.25] | 1.056 [1.014, 1.100] | drops |
+| Hand 1, plants, IT | 3,455 | 24 | 1.187 | 1.098 | 1.081 [1.033, 1.131] | 0.47 ± 0.25 | 1.08 [0.92, 1.27] | 1.065 [1.023, 1.109] | drops |
+| Hand 2, plants, ZL | 640 | 5 | 1.115 | 1.160 | 0.961 [0.907, 1.018] | -0.39 ± 0.51 | 1.01 [0.77, 1.32] | 0.959 [0.892, 1.031] | undecided |
+| Hand 2, plants, IT | 665 | 5 | 1.119 | 1.157 | 0.967 [0.875, 1.068] | -0.32 ± 1.06 | 1.00 [0.68, 1.47] | 0.960 [0.880, 1.047] | undecided |
+| Hand 3, stars, ZL | 11,788 | 7 | 1.141 | 1.145 | 0.997 [0.971, 1.024] | -0.02 ± 0.23 | 0.98 [0.93, 1.02] | 1.003 [0.975, 1.033] | crosses |
+| Hand 3, stars, IT | 11,794 | 7 | 1.143 | 1.146 | 0.998 [0.973, 1.023] | -0.02 ± 0.22 | 0.98 [0.94, 1.02] | 1.004 [0.975, 1.033] | crosses |
+| Hand 2, baths, ZL | 5,108 | 5 | 1.054 | 1.032 | 1.021 [0.981, 1.063] | 0.40 ± 0.93 | 1.06 [0.97, 1.16] | 1.006 [0.962, 1.053] | undecided |
+| Hand 2, baths, IT | 5,024 | 5 | 1.058 | 1.031 | 1.026 [0.991, 1.062] | 0.47 ± 0.79 | 1.07 [0.99, 1.17] | 1.011 [0.970, 1.054] | undecided |
+
+- **Main answer, plant pages: it drops.** Words do not surely change. Habits surely change, by little.
+- **Pages without plants: it crosses.** Neither words nor habits surely change.
+- **With or without plants**: larger share stops with plants. Difference 0.32 ± 0.31 in ZL and 0.34 ± 0.30 in IT, barely beyond the margins.
+- The drop was expected in the protocol for plant pages.
+
+## After the fact
+
+Chosen after seeing the answer. They prove nothing. All in [APRES_COUP.json](APRES_COUP.json), made by [apres_coup.py](apres_coup.py).
+
+- **A part surely crosses.** Other side, plants: 1.11 [1.06, 1.16] and 1.11 [1.06, 1.16]. Without plants: 1.11 [1.05, 1.18] and 1.11 [1.05, 1.18].
+- **One folded sheet removed.** *It drops* holds 29 times of 29, *it crosses* 12 of 12. The difference between plants and no plants holds only 19 times of 41, the change of habits 16 of 29.
+- **Hand 1 carries the drop.** 30 of its 45 leaves lean to the same side in ZL, 32 in IT. Hand 2 shows no drop on its ten plant leaves (R below 1). Hand 1 against hand 2, plants: ratio of the two R 1.12 [1.04, 1.20] and 1.12 [1.00, 1.25].
+- **Other settings.** With 1, 4, 6, 12 or 16 heights, or after merging signs that are easily confused (`a` and `o`, `ch` and `sh`, `r` and `s`, all tall letters, `m` and `g`), plants stay surely above 1 and pages without plants do not.
+- **Distance.** With plants, R is 1.06 at 1 to 4 lines, 1.05 at 5 to 8 and 1.09 at 9 to 14 (ZL). The drop is not confined to near lines.
+- **Layout.** Shuffling the real words between pages while keeping their exact rank from both ends of the line gives a mean R of 0.998 and 0.996 with plants, never above 1.020 in 40 draws.
+- **Weak point.** Against the same pages cut at a paragraph, the ratio of the two R is 1.03 [0.96, 1.10] and 1.03 [0.96, 1.11] with plants. Turning the leaf is not surely more than changing paragraph.
+
+**What changes.** Same pages of plants, 40 texts of each kind. How many drop at least as much as the manuscript (R ≥ 1.055), and among them how many have a words dial within its margin (≤ 1.23)?
+
+| Text | Drop as much, of 40 | And words change as little |
+|---|---:|---:|
+| Habits change at each side | 40 | 0 |
+| The same, σ × 0.7 | 40 | 32 |
+| Half at each side, half at each leaf | 38 | 20 |
+| Habits change at each leaf | 0 | 0 |
+| Habits drift line by line | 0 | 0 |
+| 15 % copied, same side | 23 | 0 |
+| *Macer*, by side | 0 | 0 |
+| Pliny, by side | 3 | 0 |
+| Munich cookbook, by side | 2 | 1 |
+
+The drop looks more like a hand that starts again with slightly different habits than like exact copying on the page or a known book with one subject per side. A subject with a stronger effect on everyday pairs of signs is not excluded.
+
 ## Texts used
 
 The same as in [study 178](../2026-12-25-paragraphe/METHODS.md#texts-used): Pliny, book 16, and its version enciphered with the Naibbe; *Macer floridus*; two cookbooks transcribed by Ralf René Vitasek, the *Dresdner Kochbuch* (doi:10.5281/zenodo.25392783) and the *Meißnisches Küchenbuch* (doi:10.5281/zenodo.25394364), CC BY 4.0. Their texts are not copied here. See [NOTICE](../../NOTICE.md).
@@ -138,12 +190,13 @@ The same as in [study 178](../2026-12-25-paragraphe/METHODS.md#texts-used): Plin
 
 ## Commands
 
-Standard library only, Python 3.9 or later. The trials take about 7 minutes on four cores.
+Standard library only, Python 3.9 or later. On four cores the trials take about 7 minutes and the last program 2.
 
 ```sh
 python3 -B research/2026-12-26-page-tournee/page_tournee.py --essais --recueils FOLDER
 python3 -B research/2026-12-26-page-tournee/page_tournee.py
 python3 -B research/2026-12-26-page-tournee/recompte.py
+python3 -B research/2026-12-26-page-tournee/apres_coup.py --recueils FOLDER
 ```
 
 `FOLDER` holds the two cookbooks, under the file names of their Zenodo records.

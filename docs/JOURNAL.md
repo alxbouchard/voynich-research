@@ -2,6 +2,21 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 26 décembre 2026 UTC · Étude 179, « Quand on tourne la feuille, la ressemblance des mots passe-t-elle de l’autre côté ? »
+
+Quinzième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md), née de l’étude 178. Faite à la demande du responsable du dépôt.
+
+- **Avant l’épreuve.** Le [protocole](../research/2026-12-26-page-tournee/PROTOCOLE.md), deux programmes et des essais ont été publiés sur une branche au commit `8edcf736`. Il annonçait « elle baisse » dans les pages de plantes.
+- **Pages de plantes.** *Elle baisse*. Les mots se ressemblent 17 % de plus que ceux d’autres feuilles sur la même face, et 11 % de l’autre côté (ZL), 18 et 11 % (IT). Environ un tiers s’arrête, entre 10 et 63 %. Tout vient du scribe 1.
+- **Pages sans plante.** *Elle passe* : 11 % des deux côtés (ZL), 12 et 11 % (IT).
+- **Ce qui change.** Les petites habitudes de signes, sûrement mais de peu. Les mots, pas sûrement.
+- **La plante ?** La part qui s’arrête est plus grande avec des plantes, mais cet écart est fragile, et le scribe 1 n’a ici que des plantes.
+- **Point faible.** Tourner la feuille, c’est aussi changer de paragraphe. Compté après coup, l’écart entre les deux n’est pas sûr.
+- **Recompté.** Le second programme retrouve les 287 valeurs.
+- **Suite.** Aucune règle ne gagne de preuve. On arrête cette mesure ([décision](PISTES.md)).
+
+Les guides comptent maintenant 179 études.
+
 ## 25 décembre 2026 UTC · Étude 178, « La ressemblance des mots voisins s’arrête-t-elle avec le paragraphe ? »
 
 Quatorzième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md), née de l’étude 177. Faite à la demande du responsable du dépôt.

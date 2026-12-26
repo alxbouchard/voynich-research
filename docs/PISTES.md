@@ -2,13 +2,25 @@
 
 [Proposer un test avec des critères de décision](../.github/ISSUE_TEMPLATE/discriminating-test.md) · [Aider à retrouver une source](../sources/README.md) · [Consignes de contribution](../CONTRIBUTING.md)
 
+## 26 décembre 2026 · Décision après l’étude 179
+
+[Quand on tourne la feuille](../research/2026-12-26-page-tournee/RAPPORT.md), la ressemblance des mots voisins baisse dans les pages de plantes et passe dans les autres : protocole publié avant la pesée. La baisse vient du scribe 1.
+
+Nous avions écrit qu’une baisse plus nette dans l’herbier serait un indice de sujet. C’est arrivé, mais l’indice est faible. L’écart avec les pages sans plante ne tient plus, une fois sur deux, quand on retire une feuille. Le scribe 1 n’a ici que des plantes. Et ce sont plutôt ses habitudes que ses mots qui changent.
+
+On arrête cette mesure : presque tous les feuillets à deux faces des scribes 1 à 3 ont servi. Trois questions restent :
+
+- **Les pages ont-elles été écrites sur des feuilles volantes, ou dans un cahier déjà assemblé ?** Sur une feuille dépliée, deux pages du même côté se suivent. Dans un cahier, ce sont les deux pages qui se font face. Laquelle ressemble le plus ? La [proposition 41](https://github.com/alxbouchard/voynich-research/pull/41), exploratoire, a déjà vu plus de mots communs dans une même feuille pliée qu’entre deux pages face à face. Il faudra d’abord vérifier que l’épreuve peut trancher.
+- **Comment le scribe sentait-il la longueur du mot ?**
+- **D’où viennent les habitudes de signes ?**
+
 ## 25 décembre 2026 · Décision après l’étude 178
 
 [La ressemblance des mots voisins](../research/2026-12-25-paragraphe/RAPPORT.md) passe d’un paragraphe à l’autre : protocole publié avant la pesée. Une petite part s’arrête peut-être au paragraphe, entre 0 et 31 %. Le scribe n’y change pas d’habitudes.
 
 On arrête cette mesure : toutes les pages des scribes 1 à 3 ont servi. Cela n’exclut pas un vrai contenu, car des recettes de cuisine répondent pareil. Trois questions restent :
 
-- **La ressemblance s’arrête-t-elle avec la page ?** Dans l’herbier, tourner la feuille, c’est changer de plante. Dans les pages sans plante, c’est seulement changer de page. Si elle s’arrête plus nettement dans l’herbier, c’est un indice de sujet. Si elle s’arrête partout pareil, c’est la page qui compte pour la main. Un indice va dans ce sens : dans le dernier cahier, une habitude au moins repart en haut de la page suivante, 14 fois sur 19 ([fiche 14](https://github.com/alxbouchard/voynich-research/issues/14#issuecomment-7833573739)). La ressemblance, elle, n’est pas encore comptée. Les scribes ne sont pas les mêmes dans les deux cas, ou presque : il faudra d’abord vérifier que l’épreuve peut trancher.
+- **La ressemblance s’arrête-t-elle avec la page ?** Dans l’herbier, tourner la feuille, c’est changer de plante. Dans les pages sans plante, c’est seulement changer de page. Si elle s’arrête plus nettement dans l’herbier, c’est un indice de sujet. Si elle s’arrête partout pareil, c’est la page qui compte pour la main. Un indice va dans ce sens : dans le dernier cahier, une habitude au moins repart en haut de la page suivante, 14 fois sur 19 ([fiche 14](https://github.com/alxbouchard/voynich-research/issues/14#issuecomment-7833573739)). La ressemblance, elle, n’est pas encore comptée. Les scribes ne sont pas les mêmes dans les deux cas, ou presque : il faudra d’abord vérifier que l’épreuve peut trancher. (Fait depuis : [étude 179](../research/2026-12-26-page-tournee/RAPPORT.md).)
 - **Comment le scribe sentait-il la longueur du mot ?**
 - **D’où viennent les habitudes de signes ?**
 
