@@ -134,3 +134,34 @@ def prep(where):
     if d['passed']:panel(where,sources,audit,chosen)
 
 if __name__=='__main__' and len(sys.argv)==3 and sys.argv[1]=='prep':prep(Path(sys.argv[2]))
+
+def report():
+    require_controls()
+    if not gate_file('inventory.json'):raise RuntimeError('Insufficient sites')
+    QC=rows(HERE/'audit.csv'); order=json.loads((OUT/'inventory.json').read_text())['audit']
+    if [i['central'] for i in QC]!=order or sum(r['text_both_sides']==r['figure_all_three']=='1' for r in QC)<18: raise RuntimeError('Visual control')
+    src={r['item']:r for r in rows(OUT/'images.csv')}
+    ng,T=arrays(rows(OUT/'boxes.csv'),rows(OUT/'triplets.csv'),src)
+    full=[]; stats={}
+    for name,metrics in T.items():
+        b=defaultdict(list)
+        for i,row in enumerate(ng):
+            line={k:m[i] for k,m in metrics.items()}
+            full.append(dict(method=name,central=row['central'],sheet=row['sheet'],**describe(line)))
+            if line['keep']:b[row['sheet']].append(float(line['product']))
+        stats[name]=result(b)
+        if name=='primary':
+            if stats[name]['n']<50 or stats[name]['units']<15:raise ValueError('size')
+            base={k:mean(v) for k,v in b.items()}
+            leave={q:mean(x for k,x in base.items() if k[0]!=q) for q in sorted({k[0] for k in base})}
+            sizes=[len(b[k]) for k in sorted(b)]
+    ref=simulate(np.random.default_rng(161228),'shared',sizes)[0]
+    for name,z in stats.items():print(name,{k:v for k,v in z.items() if k not in ('values','signs','test')})
+    z=stats['primary']
+    coordinated=z['score']>0 and z['p']<=.01 and min(leave.values())>0 and stats['boxes']['score']>0
+    below=z['percentiles_95'][1]<ref['q05_q50_q95'][0]
+    print('leave out one quire',leave,'positive ref',ref,'coordination',coordinated,'below reference',below)
+    table(OUT/'local.csv',full)
+    dump('test.json',dict(tests=stats,drop_one_quire=leave,reference=ref,reference_sizes=sizes,
+                             coordinated=coordinated,below_reference=below,primary='primary'))
+if __name__=='__main__' and len(sys.argv)==2 and sys.argv[1]=='report':report()
