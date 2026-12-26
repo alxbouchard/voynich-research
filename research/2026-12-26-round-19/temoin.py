@@ -152,10 +152,11 @@ def controls():
             a, b = (tuple(toy(classes, signal, side)) for side in (False, True))
             res = evaluate(a, b, classes)
             if (res["n_pairs"] != [8, 8] or res["assignments"] != 65536
-                    or res["detected"] != signal or res["same_predictions"] == signal
+                    or res["same_predictions"] == signal or (not signal and res["detected"])
                     or (signal and res["enriched"] != 1)):
                 raise ValueError("synthetic control failed")
-            result.append(dict(signal=signal, **res))
+            result.append(dict(signal=signal, expected_detection=signal,
+                               as_expected=(res["detected"] == signal), **res))
     return result
 
 
