@@ -1,0 +1,135 @@
+{
+  "accepted_pairs": 3,
+  "cases": [
+    {
+      "a": "f11r",
+      "accepted": true,
+      "b": "f11v",
+      "distance": 4.369,
+      "inliers": [
+        40,
+        39,
+        38
+      ],
+      "median": 2.258,
+      "paired": true,
+      "spread": 0.206
+    },
+    {
+      "a": "f11r",
+      "accepted": false,
+      "b": "f15v",
+      "distance": null,
+      "inliers": [
+        3,
+        3,
+        3
+      ],
+      "median": 2.537,
+      "paired": false,
+      "spread": 559.044
+    },
+    {
+      "a": "f11r",
+      "accepted": false,
+      "b": "f82v",
+      "distance": null,
+      "inliers": [
+        3,
+        2,
+        3
+      ],
+      "median": 4.06,
+      "paired": false,
+      "spread": null
+    },
+    {
+      "a": "f15r",
+      "accepted": false,
+      "b": "f11v",
+      "distance": null,
+      "inliers": [
+        4,
+        4,
+        4
+      ],
+      "median": 6.307,
+      "paired": false,
+      "spread": 0.0
+    },
+    {
+      "a": "f15r",
+      "accepted": true,
+      "b": "f15v",
+      "distance": 1.982,
+      "inliers": [
+        33,
+        34,
+        32
+      ],
+      "median": 4.041,
+      "paired": true,
+      "spread": 0.96
+    },
+    {
+      "a": "f15r",
+      "accepted": false,
+      "b": "f82v",
+      "distance": null,
+      "inliers": [
+        3,
+        3,
+        3
+      ],
+      "median": 4.186,
+      "paired": false,
+      "spread": 245.938
+    },
+    {
+      "a": "f82r",
+      "accepted": false,
+      "b": "f11v",
+      "distance": null,
+      "inliers": [
+        3,
+        3,
+        3
+      ],
+      "median": 4.345,
+      "paired": false,
+      "spread": 267.477
+    },
+    {
+      "a": "f82r",
+      "accepted": false,
+      "b": "f15v",
+      "distance": null,
+      "inliers": [
+        2,
+        2,
+        3
+      ],
+      "median": null,
+      "paired": false,
+      "spread": null
+    },
+    {
+      "a": "f82r",
+      "accepted": true,
+      "b": "f82v",
+      "distance": 2.052,
+      "inliers": [
+        13,
+        14,
+        12
+      ],
+      "median": 4.972,
+      "paired": true,
+      "spread": 0.865
+    }
+  ],
+  "correct_15": 3,
+  "gate": null,
+  "incorrectly_accepted": 0,
+  "negatives": 6
+}
