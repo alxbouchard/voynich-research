@@ -1,0 +1,7 @@
+# R16 E · Vérification numérique après résultat
+
+Le résultat de E est connu. Les 99 999 tirages restent le calcul prévu. Cette vérification ne teste ni une nouvelle règle ni une nouvelle population. Elle porte sur la même statistique, les mêmes rangs et le même ensemble de rotations indépendantes, avec le décalage nul compris. Elle précise la fraction de configurations favorables en comptant aussi les égalités. Le protocole de simulation a inclus une tolérance de 1e−12 pour les arrondis numériques.
+
+Pour chaque couronne et pour chaque rotation, le produit des rangs centrés et réduits est une somme entière divisée par une constante connue. La somme des produits suffit pour le classement, car les normes globales ne dépendent pas des rotations. Les coefficients réels sont encadrés par deux décimaux calculés par racine entière. Compter en bloc tout sous-arbre où les bornes permettent la décision. Tout cas indécidable, hormis l'égalité de chaque composante avec la référence, doit rester dans l'intervalle publié. Tester le compteur sur des produits cartésiens assez petits pour pouvoir être aussi énumérés directement, dont des séries constantes, des lectures manquantes et des égalités.
+
+Cette vérification ne traite ni le choix des 15 couronnes, ni leur dépendance, ni le doute sur le pointage. Une fréquence conditionnelle au modèle des rotations ne mesure pas la probabilité qu'un livre possède un sens.
