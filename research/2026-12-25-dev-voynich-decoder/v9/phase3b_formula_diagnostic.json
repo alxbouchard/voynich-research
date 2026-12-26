@@ -1,0 +1,85 @@
+{
+  "unbiased_hub_ablation": {
+    "none_baseline": {
+      "ZL_strict_dot": {
+        "n_pairs": 4113,
+        "obs": -0.001263,
+        "null_mean": -0.006407,
+        "excess": 0.005143,
+        "z": 3.51,
+        "p": 0.0123
+      },
+      "IT": {
+        "n_pairs": 4466,
+        "obs": -0.001883,
+        "null_mean": -0.00711,
+        "excess": 0.005227,
+        "z": 3.91,
+        "p": 0.0123
+      }
+    },
+    "exclude_daiin": {
+      "ZL_strict_dot": {
+        "n_pairs": 3638,
+        "obs": -0.001165,
+        "null_mean": -0.004225,
+        "excess": 0.00306,
+        "z": 3.2,
+        "p": 0.0123
+      },
+      "IT": {
+        "n_pairs": 3955,
+        "obs": -0.001557,
+        "null_mean": -0.004872,
+        "excess": 0.003315,
+        "z": 3.56,
+        "p": 0.0123
+      }
+    },
+    "exclude_chol_family": {
+      "ZL_strict_dot": {
+        "n_pairs": 3601,
+        "obs": -0.001632,
+        "null_mean": -0.005421,
+        "excess": 0.003789,
+        "z": 2.98,
+        "p": 0.0123
+      },
+      "IT": {
+        "n_pairs": 3883,
+        "obs": -0.001693,
+        "null_mean": -0.005836,
+        "excess": 0.004144,
+        "z": 3.52,
+        "p": 0.0123
+      }
+    },
+    "exclude_daiin_and_chol_family": {
+      "ZL_strict_dot": {
+        "n_pairs": 3186,
+        "obs": -0.001263,
+        "null_mean": -0.003014,
+        "excess": 0.001751,
+        "z": 2.64,
+        "p": 0.0123
+      },
+      "IT": {
+        "n_pairs": 3440,
+        "obs": -0.001348,
+        "null_mean": -0.003376,
+        "excess": 0.002027,
+        "z": 3.54,
+        "p": 0.0123
+      }
+    }
+  },
+  "v9_formula_exploratory": {
+    "n_sims": 10,
+    "p_trigger": 0.014,
+    "A_1_H_excess_mean": 0.006729,
+    "A_1_H_excess_sd": 0.001754,
+    "A_1_H_excess_min": 0.004038,
+    "A_1_H_excess_max": 0.009991
+  },
+  "elapsed_sec": 64.64
+}

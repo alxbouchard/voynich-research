@@ -1,0 +1,849 @@
+{
+  "status": "POST_SCORING_EXPLORATORY_FORENSICS",
+  "profiles": {
+    "ZL_full": {
+      "base_LH_bnd1": 0.003319,
+      "sec_LHI_bnd1": 0.001806,
+      "no_short_le2": 0.000777,
+      "bnd2_2char": -0.000629,
+      "all3_LHI_noshort_bnd2": -0.001037,
+      "n_pairs_base": 25066,
+      "n_pairs_all3": 18641
+    },
+    "ZL_full_strict_dot": {
+      "base_LH_bnd1": 0.00123,
+      "sec_LHI_bnd1": 0.000474,
+      "no_short_le2": 0.00011,
+      "bnd2_2char": -0.001231,
+      "all3_LHI_noshort_bnd2": -0.001144,
+      "n_pairs_base": 23097,
+      "n_pairs_all3": 17866
+    },
+    "IT": {
+      "base_LH_bnd1": 0.002658,
+      "sec_LHI_bnd1": 0.001069,
+      "no_short_le2": 0.001583,
+      "bnd2_2char": -0.000171,
+      "all3_LHI_noshort_bnd2": -0.00077,
+      "n_pairs_base": 24890,
+      "n_pairs_all3": 19321
+    },
+    "IT_strict_dot": {
+      "base_LH_bnd1": 0.002658,
+      "sec_LHI_bnd1": 0.001069,
+      "no_short_le2": 0.001583,
+      "bnd2_2char": -0.000171,
+      "all3_LHI_noshort_bnd2": -0.00077,
+      "n_pairs_base": 24890,
+      "n_pairs_all3": 19321
+    },
+    "Sim_Class_B_5": {
+      "base_LH_bnd1": -0.003184,
+      "sec_LHI_bnd1": -0.002541,
+      "no_short_le2": -0.002488,
+      "bnd2_2char": -0.004103,
+      "all3_LHI_noshort_bnd2": -0.002165
+    },
+    "Sim_Class_A_Lat_5": {
+      "base_LH_bnd1": 0.008998,
+      "sec_LHI_bnd1": 0.004724,
+      "no_short_le2": 0.010175,
+      "bnd2_2char": 0.006917,
+      "all3_LHI_noshort_bnd2": 0.005143
+    },
+    "Sim_Class_A_Ita_5": {
+      "base_LH_bnd1": 0.06151,
+      "sec_LHI_bnd1": 0.040677,
+      "no_short_le2": 0.059695,
+      "bnd2_2char": 0.050523,
+      "all3_LHI_noshort_bnd2": 0.032635
+    }
+  },
+  "top_pairs_ZL_full": [
+    {
+      "pair": "or aiin",
+      "test_count": 53,
+      "total_bits": 11.763,
+      "contrib_bits_per_word": 0.000469,
+      "has_short_le2": true
+    },
+    {
+      "pair": "shedy qokedy",
+      "test_count": 21,
+      "total_bits": 7.033,
+      "contrib_bits_per_word": 0.000281,
+      "has_short_le2": false
+    },
+    {
+      "pair": "s aiin",
+      "test_count": 53,
+      "total_bits": 5.507,
+      "contrib_bits_per_word": 0.00022,
+      "has_short_le2": true
+    },
+    {
+      "pair": "daiin cthor",
+      "test_count": 8,
+      "total_bits": 5.37,
+      "contrib_bits_per_word": 0.000214,
+      "has_short_le2": false
+    },
+    {
+      "pair": "chol daiin",
+      "test_count": 33,
+      "total_bits": 5.336,
+      "contrib_bits_per_word": 0.000213,
+      "has_short_le2": false
+    },
+    {
+      "pair": "chey kal",
+      "test_count": 3,
+      "total_bits": 5.029,
+      "contrib_bits_per_word": 0.000201,
+      "has_short_le2": false
+    },
+    {
+      "pair": "chedy qokain",
+      "test_count": 18,
+      "total_bits": 4.819,
+      "contrib_bits_per_word": 0.000192,
+      "has_short_le2": false
+    },
+    {
+      "pair": "chedy qol",
+      "test_count": 13,
+      "total_bits": 4.768,
+      "contrib_bits_per_word": 0.00019,
+      "has_short_le2": false
+    },
+    {
+      "pair": "chedy qokeey",
+      "test_count": 19,
+      "total_bits": 4.702,
+      "contrib_bits_per_word": 0.000188,
+      "has_short_le2": false
+    },
+    {
+      "pair": "sho ykeey",
+      "test_count": 3,
+      "total_bits": 4.312,
+      "contrib_bits_per_word": 0.000172,
+      "has_short_le2": false
+    },
+    {
+      "pair": "chey kain",
+      "test_count": 6,
+      "total_bits": 4.196,
+      "contrib_bits_per_word": 0.000167,
+      "has_short_le2": false
+    },
+    {
+      "pair": "ol sheey",
+      "test_count": 11,
+      "total_bits": 4.084,
+      "contrib_bits_per_word": 0.000163,
+      "has_short_le2": true
+    },
+    {
+      "pair": "ain okan",
+      "test_count": 2,
+      "total_bits": 3.734,
+      "contrib_bits_per_word": 0.000149,
+      "has_short_le2": false
+    },
+    {
+      "pair": "sho otor",
+      "test_count": 2,
+      "total_bits": 3.713,
+      "contrib_bits_per_word": 0.000148,
+      "has_short_le2": false
+    },
+    {
+      "pair": "shedy qokeedy",
+      "test_count": 15,
+      "total_bits": 3.704,
+      "contrib_bits_per_word": 0.000148,
+      "has_short_le2": false
+    },
+    {
+      "pair": "shedy qokaiin",
+      "test_count": 17,
+      "total_bits": 3.704,
+      "contrib_bits_per_word": 0.000148,
+      "has_short_le2": false
+    },
+    {
+      "pair": "daiin cthol",
+      "test_count": 7,
+      "total_bits": 3.591,
+      "contrib_bits_per_word": 0.000143,
+      "has_short_le2": false
+    },
+    {
+      "pair": "chedy sar",
+      "test_count": 3,
+      "total_bits": 3.587,
+      "contrib_bits_per_word": 0.000143,
+      "has_short_le2": false
+    },
+    {
+      "pair": "qokeey lsheey",
+      "test_count": 3,
+      "total_bits": 3.575,
+      "contrib_bits_per_word": 0.000143,
+      "has_short_le2": false
+    },
+    {
+      "pair": "daiin qokor",
+      "test_count": 3,
+      "total_bits": 3.401,
+      "contrib_bits_per_word": 0.000136,
+      "has_short_le2": false
+    },
+    {
+      "pair": "ol shedy",
+      "test_count": 24,
+      "total_bits": 3.401,
+      "contrib_bits_per_word": 0.000136,
+      "has_short_le2": true
+    },
+    {
+      "pair": "ol ydaiin",
+      "test_count": 2,
+      "total_bits": 3.4,
+      "contrib_bits_per_word": 0.000136,
+      "has_short_le2": true
+    },
+    {
+      "pair": "ol olaiin",
+      "test_count": 6,
+      "total_bits": 3.352,
+      "contrib_bits_per_word": 0.000134,
+      "has_short_le2": true
+    },
+    {
+      "pair": "otain ar",
+      "test_count": 7,
+      "total_bits": 3.344,
+      "contrib_bits_per_word": 0.000133,
+      "has_short_le2": true
+    },
+    {
+      "pair": "daiin chckhy",
+      "test_count": 9,
+      "total_bits": 3.214,
+      "contrib_bits_per_word": 0.000128,
+      "has_short_le2": false
+    }
+  ],
+  "top_pairs_ZL_strict_dot": [
+    {
+      "pair": "or aiin",
+      "test_count": 28,
+      "total_bits": 6.731,
+      "contrib_bits_per_word": 0.000291,
+      "has_short_le2": true
+    },
+    {
+      "pair": "shedy qokedy",
+      "test_count": 20,
+      "total_bits": 6.138,
+      "contrib_bits_per_word": 0.000266,
+      "has_short_le2": false
+    },
+    {
+      "pair": "daiin cthor",
+      "test_count": 8,
+      "total_bits": 5.044,
+      "contrib_bits_per_word": 0.000218,
+      "has_short_le2": false
+    },
+    {
+      "pair": "chedy qokain",
+      "test_count": 18,
+      "total_bits": 4.687,
+      "contrib_bits_per_word": 0.000203,
+      "has_short_le2": false
+    },
+    {
+      "pair": "chedy qokeey",
+      "test_count": 19,
+      "total_bits": 4.678,
+      "contrib_bits_per_word": 0.000203,
+      "has_short_le2": false
+    },
+    {
+      "pair": "chedy qol",
+      "test_count": 12,
+      "total_bits": 4.18,
+      "contrib_bits_per_word": 0.000181,
+      "has_short_le2": false
+    },
+    {
+      "pair": "chol daiin",
+      "test_count": 27,
+      "total_bits": 3.922,
+      "contrib_bits_per_word": 0.00017,
+      "has_short_le2": false
+    },
+    {
+      "pair": "ain okan",
+      "test_count": 2,
+      "total_bits": 3.676,
+      "contrib_bits_per_word": 0.000159,
+      "has_short_le2": false
+    },
+    {
+      "pair": "shedy qokeedy",
+      "test_count": 15,
+      "total_bits": 3.567,
+      "contrib_bits_per_word": 0.000154,
+      "has_short_le2": false
+    },
+    {
+      "pair": "shedy qokaiin",
+      "test_count": 17,
+      "total_bits": 3.563,
+      "contrib_bits_per_word": 0.000154,
+      "has_short_le2": false
+    },
+    {
+      "pair": "chey kal",
+      "test_count": 2,
+      "total_bits": 3.48,
+      "contrib_bits_per_word": 0.000151,
+      "has_short_le2": false
+    },
+    {
+      "pair": "qokeey lsheey",
+      "test_count": 3,
+      "total_bits": 3.393,
+      "contrib_bits_per_word": 0.000147,
+      "has_short_le2": false
+    },
+    {
+      "pair": "ol ydaiin",
+      "test_count": 2,
+      "total_bits": 3.363,
+      "contrib_bits_per_word": 0.000146,
+      "has_short_le2": true
+    },
+    {
+      "pair": "daiin cthol",
+      "test_count": 7,
+      "total_bits": 3.35,
+      "contrib_bits_per_word": 0.000145,
+      "has_short_le2": false
+    },
+    {
+      "pair": "daiin qokor",
+      "test_count": 3,
+      "total_bits": 3.347,
+      "contrib_bits_per_word": 0.000145,
+      "has_short_le2": false
+    },
+    {
+      "pair": "aiin am",
+      "test_count": 4,
+      "total_bits": 3.284,
+      "contrib_bits_per_word": 0.000142,
+      "has_short_le2": true
+    },
+    {
+      "pair": "chey qol",
+      "test_count": 7,
+      "total_bits": 3.257,
+      "contrib_bits_per_word": 0.000141,
+      "has_short_le2": false
+    },
+    {
+      "pair": "chor cheky",
+      "test_count": 3,
+      "total_bits": 3.068,
+      "contrib_bits_per_word": 0.000133,
+      "has_short_le2": false
+    },
+    {
+      "pair": "daiin chckhy",
+      "test_count": 9,
+      "total_bits": 3.018,
+      "contrib_bits_per_word": 0.000131,
+      "has_short_le2": false
+    },
+    {
+      "pair": "sho otor",
+      "test_count": 2,
+      "total_bits": 3.017,
+      "contrib_bits_per_word": 0.000131,
+      "has_short_le2": false
+    }
+  ],
+  "top_pairs_IT": [
+    {
+      "pair": "or aiin",
+      "test_count": 50,
+      "total_bits": 11.038,
+      "contrib_bits_per_word": 0.000443,
+      "has_short_le2": true
+    },
+    {
+      "pair": "shedy qokedy",
+      "test_count": 21,
+      "total_bits": 7.116,
+      "contrib_bits_per_word": 0.000286,
+      "has_short_le2": false
+    },
+    {
+      "pair": "chey kal",
+      "test_count": 3,
+      "total_bits": 5.925,
+      "contrib_bits_per_word": 0.000238,
+      "has_short_le2": false
+    },
+    {
+      "pair": "chol daiin",
+      "test_count": 34,
+      "total_bits": 5.182,
+      "contrib_bits_per_word": 0.000208,
+      "has_short_le2": false
+    },
+    {
+      "pair": "daiin cthor",
+      "test_count": 8,
+      "total_bits": 5.022,
+      "contrib_bits_per_word": 0.000202,
+      "has_short_le2": false
+    },
+    {
+      "pair": "chedy qokain",
+      "test_count": 18,
+      "total_bits": 4.876,
+      "contrib_bits_per_word": 0.000196,
+      "has_short_le2": false
+    },
+    {
+      "pair": "chedy qokeey",
+      "test_count": 19,
+      "total_bits": 4.789,
+      "contrib_bits_per_word": 0.000192,
+      "has_short_le2": false
+    },
+    {
+      "pair": "shedy qokaiin",
+      "test_count": 18,
+      "total_bits": 4.449,
+      "contrib_bits_per_word": 0.000179,
+      "has_short_le2": false
+    },
+    {
+      "pair": "ol olsheey",
+      "test_count": 2,
+      "total_bits": 4.259,
+      "contrib_bits_per_word": 0.000171,
+      "has_short_le2": true
+    },
+    {
+      "pair": "shedy qokeedy",
+      "test_count": 16,
+      "total_bits": 4.149,
+      "contrib_bits_per_word": 0.000167,
+      "has_short_le2": false
+    },
+    {
+      "pair": "chedy qol",
+      "test_count": 14,
+      "total_bits": 4.097,
+      "contrib_bits_per_word": 0.000165,
+      "has_short_le2": false
+    },
+    {
+      "pair": "qol chedy",
+      "test_count": 19,
+      "total_bits": 3.874,
+      "contrib_bits_per_word": 0.000156,
+      "has_short_le2": false
+    },
+    {
+      "pair": "ain okan",
+      "test_count": 2,
+      "total_bits": 3.752,
+      "contrib_bits_per_word": 0.000151,
+      "has_short_le2": false
+    },
+    {
+      "pair": "chey qol",
+      "test_count": 8,
+      "total_bits": 3.75,
+      "contrib_bits_per_word": 0.000151,
+      "has_short_le2": false
+    },
+    {
+      "pair": "chey kain",
+      "test_count": 6,
+      "total_bits": 3.594,
+      "contrib_bits_per_word": 0.000144,
+      "has_short_le2": false
+    },
+    {
+      "pair": "daiin cthol",
+      "test_count": 7,
+      "total_bits": 3.495,
+      "contrib_bits_per_word": 0.00014,
+      "has_short_le2": false
+    },
+    {
+      "pair": "chedy sar",
+      "test_count": 3,
+      "total_bits": 3.456,
+      "contrib_bits_per_word": 0.000139,
+      "has_short_le2": false
+    },
+    {
+      "pair": "ol ydaiin",
+      "test_count": 2,
+      "total_bits": 3.413,
+      "contrib_bits_per_word": 0.000137,
+      "has_short_le2": true
+    },
+    {
+      "pair": "sho ykeey",
+      "test_count": 3,
+      "total_bits": 3.139,
+      "contrib_bits_per_word": 0.000126,
+      "has_short_le2": false
+    },
+    {
+      "pair": "qokeey lsheey",
+      "test_count": 3,
+      "total_bits": 3.078,
+      "contrib_bits_per_word": 0.000124,
+      "has_short_le2": false
+    }
+  ],
+  "bifolio_influences_ZL_full": [
+    {
+      "bifolio": "QT_B1 (B/H3/IS/sp0)",
+      "n_pairs": 1204,
+      "delta_when_dropped": -0.000809,
+      "G_lex_without": 0.00251
+    },
+    {
+      "bifolio": "QB_B2 (A/H1/IH/sp1)",
+      "n_pairs": 204,
+      "delta_when_dropped": -0.00056,
+      "G_lex_without": 0.002759
+    },
+    {
+      "bifolio": "QM_B2 (B/H2/IB/sp0)",
+      "n_pairs": 753,
+      "delta_when_dropped": -0.000518,
+      "G_lex_without": 0.002801
+    },
+    {
+      "bifolio": "QQ_B2 (B/H3/IH/sp1)",
+      "n_pairs": 413,
+      "delta_when_dropped": -0.000476,
+      "G_lex_without": 0.002843
+    },
+    {
+      "bifolio": "QM_B1 (B/H2/IB/sp1)",
+      "n_pairs": 1020,
+      "delta_when_dropped": -0.000432,
+      "G_lex_without": 0.002887
+    },
+    {
+      "bifolio": "QT_B6 (B/H3/IS/sp1)",
+      "n_pairs": 1771,
+      "delta_when_dropped": -0.000374,
+      "G_lex_without": 0.002945
+    },
+    {
+      "bifolio": "QG_B2 (B/H2/IH/sp1)",
+      "n_pairs": 301,
+      "delta_when_dropped": -0.000372,
+      "G_lex_without": 0.002947
+    },
+    {
+      "bifolio": "QM_B4 (B/H2/IB/sp0)",
+      "n_pairs": 773,
+      "delta_when_dropped": -0.000367,
+      "G_lex_without": 0.002952
+    },
+    {
+      "bifolio": "QM_B5 (B/H2/IB/sp1)",
+      "n_pairs": 1217,
+      "delta_when_dropped": -0.00034,
+      "G_lex_without": 0.002979
+    },
+    {
+      "bifolio": "QM_B3 (B/H2/IB/sp1)",
+      "n_pairs": 957,
+      "delta_when_dropped": -0.000312,
+      "G_lex_without": 0.003007
+    },
+    {
+      "bifolio": "QD_B4 (A/H1/IH/sp0)",
+      "n_pairs": 172,
+      "delta_when_dropped": -0.000295,
+      "G_lex_without": 0.003024
+    },
+    {
+      "bifolio": "QT_B3 (B/H3/IS/sp0)",
+      "n_pairs": 1318,
+      "delta_when_dropped": -0.00029,
+      "G_lex_without": 0.003029
+    },
+    {
+      "bifolio": "QA_B2 (A/H1/IH/sp1)",
+      "n_pairs": 189,
+      "delta_when_dropped": -0.000228,
+      "G_lex_without": 0.003091
+    },
+    {
+      "bifolio": "QM_B2 (B/H2/IT/sp0)",
+      "n_pairs": 447,
+      "delta_when_dropped": -0.0002,
+      "G_lex_without": 0.00312
+    },
+    {
+      "bifolio": "QC_B3 (A/H1/IH/sp0)",
+      "n_pairs": 234,
+      "delta_when_dropped": -0.000199,
+      "G_lex_without": 0.00312
+    },
+    {
+      "bifolio": "QC_B4 (A/H1/IH/sp1)",
+      "n_pairs": 247,
+      "delta_when_dropped": -0.000185,
+      "G_lex_without": 0.003134
+    },
+    {
+      "bifolio": "QC_B2 (A/H1/IH/sp1)",
+      "n_pairs": 243,
+      "delta_when_dropped": -0.000177,
+      "G_lex_without": 0.003142
+    },
+    {
+      "bifolio": "QS_B1 (A/H1/IP/sp0)",
+      "n_pairs": 611,
+      "delta_when_dropped": -0.000173,
+      "G_lex_without": 0.003146
+    },
+    {
+      "bifolio": "QE_B2 (B/H2/IH/sp0)",
+      "n_pairs": 420,
+      "delta_when_dropped": -0.000138,
+      "G_lex_without": 0.003181
+    },
+    {
+      "bifolio": "QB_B3 (A/H1/IH/sp0)",
+      "n_pairs": 174,
+      "delta_when_dropped": -0.000112,
+      "G_lex_without": 0.003207
+    },
+    {
+      "bifolio": "QF_B4 (A/H1/IH/sp0)",
+      "n_pairs": 247,
+      "delta_when_dropped": -8.5e-05,
+      "G_lex_without": 0.003234
+    },
+    {
+      "bifolio": "QE_B4 (A/H1/IH/sp0)",
+      "n_pairs": 197,
+      "delta_when_dropped": -5e-05,
+      "G_lex_without": 0.003269
+    },
+    {
+      "bifolio": "QD_B2 (B/H2/IH/sp0)",
+      "n_pairs": 287,
+      "delta_when_dropped": -4.4e-05,
+      "G_lex_without": 0.003275
+    },
+    {
+      "bifolio": "QB_B1 (A/H1/IH/sp0)",
+      "n_pairs": 217,
+      "delta_when_dropped": -3.6e-05,
+      "G_lex_without": 0.003283
+    },
+    {
+      "bifolio": "QE_B1 (B/H2/IH/sp1)",
+      "n_pairs": 254,
+      "delta_when_dropped": -3.6e-05,
+      "G_lex_without": 0.003283
+    },
+    {
+      "bifolio": "QN_B1 (B/H2/IC/sp0)",
+      "n_pairs": 314,
+      "delta_when_dropped": -3.5e-05,
+      "G_lex_without": 0.003284
+    },
+    {
+      "bifolio": "QD_B3 (A/H1/IH/sp1)",
+      "n_pairs": 199,
+      "delta_when_dropped": -1.8e-05,
+      "G_lex_without": 0.003301
+    },
+    {
+      "bifolio": "QN_B1 (B/H2/IT/sp0)",
+      "n_pairs": 986,
+      "delta_when_dropped": -1.8e-05,
+      "G_lex_without": 0.003302
+    },
+    {
+      "bifolio": "QC_B1 (A/H1/IH/sp0)",
+      "n_pairs": 264,
+      "delta_when_dropped": -1.5e-05,
+      "G_lex_without": 0.003304
+    },
+    {
+      "bifolio": "QA_B1 (A/H1/IH/sp0)",
+      "n_pairs": 224,
+      "delta_when_dropped": -1.3e-05,
+      "G_lex_without": 0.003306
+    },
+    {
+      "bifolio": "QH_B2 (A/H3/IS/sp0)",
+      "n_pairs": 580,
+      "delta_when_dropped": 0.0,
+      "G_lex_without": 0.003319
+    },
+    {
+      "bifolio": "QN_B1 (B/H4/IC/sp0)",
+      "n_pairs": 24,
+      "delta_when_dropped": 0.0,
+      "G_lex_without": 0.003319
+    },
+    {
+      "bifolio": "QS_B2 (A/H1/IP/sp1)",
+      "n_pairs": 435,
+      "delta_when_dropped": 1e-06,
+      "G_lex_without": 0.00332
+    },
+    {
+      "bifolio": "QE_B3 (A/H1/IH/sp1)",
+      "n_pairs": 185,
+      "delta_when_dropped": 1.7e-05,
+      "G_lex_without": 0.003336
+    },
+    {
+      "bifolio": "QH_B1 (B/H5/IT/sp0)",
+      "n_pairs": 233,
+      "delta_when_dropped": 2e-05,
+      "G_lex_without": 0.003339
+    },
+    {
+      "bifolio": "QH_B1 (B/H5/IH/sp0)",
+      "n_pairs": 150,
+      "delta_when_dropped": 3.2e-05,
+      "G_lex_without": 0.003351
+    },
+    {
+      "bifolio": "QG_B4 (A/H1/IH/sp1)",
+      "n_pairs": 203,
+      "delta_when_dropped": 3.6e-05,
+      "G_lex_without": 0.003355
+    },
+    {
+      "bifolio": "QG_B3 (A/H1/IH/sp0)",
+      "n_pairs": 253,
+      "delta_when_dropped": 4.1e-05,
+      "G_lex_without": 0.00336
+    },
+    {
+      "bifolio": "QG_B1 (A/H1/IH/sp1)",
+      "n_pairs": 274,
+      "delta_when_dropped": 4.2e-05,
+      "G_lex_without": 0.003361
+    },
+    {
+      "bifolio": "QF_B2 (A/H1/IH/sp1)",
+      "n_pairs": 252,
+      "delta_when_dropped": 5.7e-05,
+      "G_lex_without": 0.003376
+    },
+    {
+      "bifolio": "QO_B1 (A/H1/IH/sp1)",
+      "n_pairs": 322,
+      "delta_when_dropped": 5.7e-05,
+      "G_lex_without": 0.003376
+    },
+    {
+      "bifolio": "QT_B2 (B/H2/IS/sp1)",
+      "n_pairs": 100,
+      "delta_when_dropped": 6.2e-05,
+      "G_lex_without": 0.003381
+    },
+    {
+      "bifolio": "QA_B4 (A/H1/IH/sp1)",
+      "n_pairs": 164,
+      "delta_when_dropped": 6.3e-05,
+      "G_lex_without": 0.003382
+    },
+    {
+      "bifolio": "QD_B1 (A/H1/IH/sp0)",
+      "n_pairs": 168,
+      "delta_when_dropped": 7.2e-05,
+      "G_lex_without": 0.003391
+    },
+    {
+      "bifolio": "QA_B1 (A/H1/IT/sp0)",
+      "n_pairs": 150,
+      "delta_when_dropped": 8.2e-05,
+      "G_lex_without": 0.003401
+    },
+    {
+      "bifolio": "QF_B1 (B/H5/IH/sp1)",
+      "n_pairs": 266,
+      "delta_when_dropped": 8.8e-05,
+      "G_lex_without": 0.003407
+    },
+    {
+      "bifolio": "QQ_B1 (A/H1/IH/sp1)",
+      "n_pairs": 249,
+      "delta_when_dropped": 9.5e-05,
+      "G_lex_without": 0.003414
+    },
+    {
+      "bifolio": "QB_B4 (A/H1/IH/sp1)",
+      "n_pairs": 94,
+      "delta_when_dropped": 0.000104,
+      "G_lex_without": 0.003423
+    },
+    {
+      "bifolio": "QA_B3 (A/H1/IH/sp0)",
+      "n_pairs": 269,
+      "delta_when_dropped": 0.000132,
+      "G_lex_without": 0.003451
+    },
+    {
+      "bifolio": "QO_B2 (A/H1/IP/sp0)",
+      "n_pairs": 732,
+      "delta_when_dropped": 0.000136,
+      "G_lex_without": 0.003455
+    },
+    {
+      "bifolio": "QT_B2 (B/H3/IS/sp1)",
+      "n_pairs": 1332,
+      "delta_when_dropped": 0.000148,
+      "G_lex_without": 0.003467
+    },
+    {
+      "bifolio": "QF_B3 (B/H2/IH/sp0)",
+      "n_pairs": 458,
+      "delta_when_dropped": 0.000173,
+      "G_lex_without": 0.003492
+    },
+    {
+      "bifolio": "QT_B4 (B/H3/IS/sp1)",
+      "n_pairs": 1533,
+      "delta_when_dropped": 0.000339,
+      "G_lex_without": 0.003658
+    },
+    {
+      "bifolio": "QT_B5 (B/H3/IS/sp0)",
+      "n_pairs": 1387,
+      "delta_when_dropped": 0.000606,
+      "G_lex_without": 0.003926
+    }
+  ]
+}

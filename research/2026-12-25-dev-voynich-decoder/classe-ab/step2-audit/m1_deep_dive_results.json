@@ -1,0 +1,1117 @@
+{
+  "elapsed_sec": 166.42,
+  "voynich_all3_residual_decomposition": {
+    "ZL_full": {
+      "ALL3_bnd2": {
+        "k_char": 2,
+        "obs_global": -0.001037,
+        "n_pairs": 18641,
+        "nulls": {
+          "within_folio_free": {
+            "obs": -0.001037,
+            "null_mean": -0.004317,
+            "null_sd": 0.000698,
+            "excess": 0.00328,
+            "z": 4.7,
+            "p": 0.0123,
+            "per_stratum": {
+              "A_1_H": {
+                "obs": 0.001034,
+                "null_mean": -0.005289,
+                "excess": 0.006322,
+                "z": 4.16,
+                "p": 0.0123
+              },
+              "A_1_P": {
+                "obs": -0.001283,
+                "null_mean": -0.00198,
+                "excess": 0.000697,
+                "z": 0.8,
+                "p": 0.1852
+              },
+              "B_2_B": {
+                "obs": 4.5e-05,
+                "null_mean": -0.003732,
+                "excess": 0.003777,
+                "z": 2.49,
+                "p": 0.037
+              },
+              "B_2_H": {
+                "obs": -0.0024,
+                "null_mean": -0.001661,
+                "excess": -0.000739,
+                "z": -0.94,
+                "p": 0.7901
+              },
+              "B_3_S": {
+                "obs": -0.002563,
+                "null_mean": -0.005219,
+                "excess": 0.002656,
+                "z": 2.07,
+                "p": 0.037
+              },
+              "B_5_H": {
+                "obs": -0.000568,
+                "null_mean": -0.000448,
+                "excess": -0.000121,
+                "z": -0.59,
+                "p": 0.8889
+              }
+            }
+          },
+          "within_folio_pos_stratified": {
+            "obs": -0.001037,
+            "null_mean": -0.004008,
+            "null_sd": 0.000647,
+            "excess": 0.002971,
+            "z": 4.59,
+            "p": 0.0123,
+            "per_stratum": {
+              "A_1_H": {
+                "obs": 0.001034,
+                "null_mean": -0.00493,
+                "excess": 0.005963,
+                "z": 3.69,
+                "p": 0.0123
+              },
+              "A_1_P": {
+                "obs": -0.001283,
+                "null_mean": -0.001942,
+                "excess": 0.00066,
+                "z": 0.68,
+                "p": 0.2593
+              },
+              "B_2_B": {
+                "obs": 4.5e-05,
+                "null_mean": -0.003493,
+                "excess": 0.003538,
+                "z": 2.28,
+                "p": 0.037
+              },
+              "B_2_H": {
+                "obs": -0.0024,
+                "null_mean": -0.00155,
+                "excess": -0.000851,
+                "z": -0.94,
+                "p": 0.8148
+              },
+              "B_3_S": {
+                "obs": -0.002563,
+                "null_mean": -0.004794,
+                "excess": 0.002231,
+                "z": 2.06,
+                "p": 0.0247
+              },
+              "B_5_H": {
+                "obs": -0.000568,
+                "null_mean": -0.000422,
+                "excess": -0.000147,
+                "z": -0.47,
+                "p": 0.7531
+              }
+            }
+          }
+        },
+        "top10_pairs": [
+          {
+            "pair": "chedy qokeey",
+            "n": 19,
+            "bits": 3.696,
+            "contrib": 0.000198
+          },
+          {
+            "pair": "daiin chckhy",
+            "n": 8,
+            "bits": 3.321,
+            "contrib": 0.000178
+          },
+          {
+            "pair": "ain okan",
+            "n": 2,
+            "bits": 3.289,
+            "contrib": 0.000176
+          },
+          {
+            "pair": "chey qol",
+            "n": 7,
+            "bits": 3.07,
+            "contrib": 0.000165
+          },
+          {
+            "pair": "chey kal",
+            "n": 3,
+            "bits": 3.061,
+            "contrib": 0.000164
+          },
+          {
+            "pair": "shedy qokedy",
+            "n": 20,
+            "bits": 2.824,
+            "contrib": 0.000152
+          },
+          {
+            "pair": "sho otor",
+            "n": 2,
+            "bits": 2.821,
+            "contrib": 0.000151
+          },
+          {
+            "pair": "chol daiin",
+            "n": 32,
+            "bits": 2.782,
+            "contrib": 0.000149
+          },
+          {
+            "pair": "daiin qokor",
+            "n": 3,
+            "bits": 2.703,
+            "contrib": 0.000145
+          },
+          {
+            "pair": "qokeey lsheey",
+            "n": 3,
+            "bits": 2.452,
+            "contrib": 0.000132
+          }
+        ]
+      },
+      "ALL3_bnd3": {
+        "k_char": 3,
+        "obs_global": -0.003191,
+        "n_pairs": 18641,
+        "nulls": {
+          "within_folio_free": {
+            "obs": -0.003191,
+            "null_mean": -0.005604,
+            "null_sd": 0.000655,
+            "excess": 0.002413,
+            "z": 3.68,
+            "p": 0.0123,
+            "per_stratum": {
+              "A_1_H": {
+                "obs": -0.001987,
+                "null_mean": -0.007326,
+                "excess": 0.005339,
+                "z": 3.85,
+                "p": 0.0123
+              },
+              "A_1_P": {
+                "obs": -0.001874,
+                "null_mean": -0.002356,
+                "excess": 0.000482,
+                "z": 0.74,
+                "p": 0.2346
+              },
+              "B_2_B": {
+                "obs": -0.002623,
+                "null_mean": -0.004831,
+                "excess": 0.002208,
+                "z": 1.52,
+                "p": 0.0864
+              },
+              "B_2_H": {
+                "obs": -0.002571,
+                "null_mean": -0.002288,
+                "excess": -0.000283,
+                "z": -0.41,
+                "p": 0.642
+              },
+              "B_3_S": {
+                "obs": -0.004724,
+                "null_mean": -0.006535,
+                "excess": 0.001811,
+                "z": 1.5,
+                "p": 0.0864
+              },
+              "B_5_H": {
+                "obs": -0.000568,
+                "null_mean": -0.000438,
+                "excess": -0.00013,
+                "z": -0.72,
+                "p": 0.9383
+              }
+            }
+          },
+          "within_folio_pos_stratified": {
+            "obs": -0.003191,
+            "null_mean": -0.005354,
+            "null_sd": 0.000644,
+            "excess": 0.002163,
+            "z": 3.36,
+            "p": 0.0247,
+            "per_stratum": {
+              "A_1_H": {
+                "obs": -0.001987,
+                "null_mean": -0.006568,
+                "excess": 0.004582,
+                "z": 3.55,
+                "p": 0.0123
+              },
+              "A_1_P": {
+                "obs": -0.001874,
+                "null_mean": -0.002433,
+                "excess": 0.000559,
+                "z": 0.8,
+                "p": 0.2469
+              },
+              "B_2_B": {
+                "obs": -0.002623,
+                "null_mean": -0.004997,
+                "excess": 0.002373,
+                "z": 1.65,
+                "p": 0.037
+              },
+              "B_2_H": {
+                "obs": -0.002571,
+                "null_mean": -0.002107,
+                "excess": -0.000465,
+                "z": -0.62,
+                "p": 0.6296
+              },
+              "B_3_S": {
+                "obs": -0.004724,
+                "null_mean": -0.00627,
+                "excess": 0.001546,
+                "z": 1.26,
+                "p": 0.0617
+              },
+              "B_5_H": {
+                "obs": -0.000568,
+                "null_mean": -0.00046,
+                "excess": -0.000109,
+                "z": -0.54,
+                "p": 0.7407
+              }
+            }
+          }
+        },
+        "top10_pairs": [
+          {
+            "pair": "chedy qokeey",
+            "n": 19,
+            "bits": 3.21,
+            "contrib": 0.000172
+          },
+          {
+            "pair": "ain okan",
+            "n": 2,
+            "bits": 3.164,
+            "contrib": 0.00017
+          },
+          {
+            "pair": "daiin qokor",
+            "n": 3,
+            "bits": 3.007,
+            "contrib": 0.000161
+          },
+          {
+            "pair": "shedy qokedy",
+            "n": 20,
+            "bits": 2.599,
+            "contrib": 0.000139
+          },
+          {
+            "pair": "qokeey lsheey",
+            "n": 3,
+            "bits": 2.466,
+            "contrib": 0.000132
+          },
+          {
+            "pair": "daiin chckhy",
+            "n": 8,
+            "bits": 2.431,
+            "contrib": 0.00013
+          },
+          {
+            "pair": "qokedy shedy",
+            "n": 9,
+            "bits": 2.358,
+            "contrib": 0.000127
+          },
+          {
+            "pair": "chor sheey",
+            "n": 3,
+            "bits": 2.237,
+            "contrib": 0.00012
+          },
+          {
+            "pair": "shedy qoeedy",
+            "n": 2,
+            "bits": 2.153,
+            "contrib": 0.000116
+          },
+          {
+            "pair": "chedy qodain",
+            "n": 2,
+            "bits": 2.124,
+            "contrib": 0.000114
+          }
+        ]
+      }
+    },
+    "ZL_strict_dot": {
+      "ALL3_bnd2": {
+        "k_char": 2,
+        "obs_global": -0.001144,
+        "n_pairs": 17866,
+        "nulls": {
+          "within_folio_free": {
+            "obs": -0.001144,
+            "null_mean": -0.004087,
+            "null_sd": 0.000682,
+            "excess": 0.002943,
+            "z": 4.32,
+            "p": 0.0123,
+            "per_stratum": {
+              "A_1_H": {
+                "obs": 0.001646,
+                "null_mean": -0.005241,
+                "excess": 0.006887,
+                "z": 4.11,
+                "p": 0.0123
+              },
+              "A_1_P": {
+                "obs": -0.001496,
+                "null_mean": -0.001861,
+                "excess": 0.000366,
+                "z": 0.47,
+                "p": 0.321
+              },
+              "B_2_B": {
+                "obs": -0.000407,
+                "null_mean": -0.003057,
+                "excess": 0.00265,
+                "z": 1.85,
+                "p": 0.037
+              },
+              "B_2_H": {
+                "obs": -0.002483,
+                "null_mean": -0.001528,
+                "excess": -0.000955,
+                "z": -1.1,
+                "p": 0.8765
+              },
+              "B_3_S": {
+                "obs": -0.002903,
+                "null_mean": -0.005068,
+                "excess": 0.002165,
+                "z": 1.6,
+                "p": 0.0617
+              },
+              "B_5_H": {
+                "obs": -0.000555,
+                "null_mean": -0.000406,
+                "excess": -0.000148,
+                "z": -0.47,
+                "p": 0.8395
+              }
+            }
+          },
+          "within_folio_pos_stratified": {
+            "obs": -0.001144,
+            "null_mean": -0.003866,
+            "null_sd": 0.000795,
+            "excess": 0.002722,
+            "z": 3.43,
+            "p": 0.0123,
+            "per_stratum": {
+              "A_1_H": {
+                "obs": 0.001646,
+                "null_mean": -0.004698,
+                "excess": 0.006345,
+                "z": 3.98,
+                "p": 0.0123
+              },
+              "A_1_P": {
+                "obs": -0.001496,
+                "null_mean": -0.002042,
+                "excess": 0.000547,
+                "z": 0.54,
+                "p": 0.2963
+              },
+              "B_2_B": {
+                "obs": -0.000407,
+                "null_mean": -0.003283,
+                "excess": 0.002875,
+                "z": 1.86,
+                "p": 0.0494
+              },
+              "B_2_H": {
+                "obs": -0.002483,
+                "null_mean": -0.001507,
+                "excess": -0.000977,
+                "z": -1.03,
+                "p": 0.8148
+              },
+              "B_3_S": {
+                "obs": -0.002903,
+                "null_mean": -0.004669,
+                "excess": 0.001767,
+                "z": 1.22,
+                "p": 0.1111
+              },
+              "B_5_H": {
+                "obs": -0.000555,
+                "null_mean": -0.000406,
+                "excess": -0.000148,
+                "z": -0.42,
+                "p": 0.7284
+              }
+            }
+          }
+        },
+        "top10_pairs": [
+          {
+            "pair": "chedy qokeey",
+            "n": 19,
+            "bits": 3.712,
+            "contrib": 0.000208
+          },
+          {
+            "pair": "ain okan",
+            "n": 2,
+            "bits": 3.247,
+            "contrib": 0.000182
+          },
+          {
+            "pair": "chey qol",
+            "n": 7,
+            "bits": 3.234,
+            "contrib": 0.000181
+          },
+          {
+            "pair": "daiin chckhy",
+            "n": 8,
+            "bits": 3.226,
+            "contrib": 0.000181
+          },
+          {
+            "pair": "daiin qokor",
+            "n": 3,
+            "bits": 2.684,
+            "contrib": 0.00015
+          },
+          {
+            "pair": "sho otor",
+            "n": 2,
+            "bits": 2.529,
+            "contrib": 0.000142
+          },
+          {
+            "pair": "shedy qokedy",
+            "n": 19,
+            "bits": 2.478,
+            "contrib": 0.000139
+          },
+          {
+            "pair": "qokeey lsheey",
+            "n": 3,
+            "bits": 2.368,
+            "contrib": 0.000133
+          },
+          {
+            "pair": "qokeedy shdy",
+            "n": 2,
+            "bits": 2.354,
+            "contrib": 0.000132
+          },
+          {
+            "pair": "daiin cthor",
+            "n": 8,
+            "bits": 2.301,
+            "contrib": 0.000129
+          }
+        ]
+      },
+      "ALL3_bnd3": {
+        "k_char": 3,
+        "obs_global": -0.003034,
+        "n_pairs": 17866,
+        "nulls": {
+          "within_folio_free": {
+            "obs": -0.003034,
+            "null_mean": -0.00526,
+            "null_sd": 0.000638,
+            "excess": 0.002227,
+            "z": 3.49,
+            "p": 0.0123,
+            "per_stratum": {
+              "A_1_H": {
+                "obs": -0.001263,
+                "null_mean": -0.006879,
+                "excess": 0.005616,
+                "z": 3.99,
+                "p": 0.0123
+              },
+              "A_1_P": {
+                "obs": -0.001895,
+                "null_mean": -0.002169,
+                "excess": 0.000274,
+                "z": 0.38,
+                "p": 0.321
+              },
+              "B_2_B": {
+                "obs": -0.002949,
+                "null_mean": -0.004847,
+                "excess": 0.001898,
+                "z": 1.38,
+                "p": 0.0741
+              },
+              "B_2_H": {
+                "obs": -0.00267,
+                "null_mean": -0.002089,
+                "excess": -0.000581,
+                "z": -0.87,
+                "p": 0.7901
+              },
+              "B_3_S": {
+                "obs": -0.004555,
+                "null_mean": -0.005977,
+                "excess": 0.001422,
+                "z": 1.16,
+                "p": 0.1481
+              },
+              "B_5_H": {
+                "obs": -0.000555,
+                "null_mean": -0.000423,
+                "excess": -0.000132,
+                "z": -0.72,
+                "p": 0.9136
+              }
+            }
+          },
+          "within_folio_pos_stratified": {
+            "obs": -0.003034,
+            "null_mean": -0.00507,
+            "null_sd": 0.000601,
+            "excess": 0.002036,
+            "z": 3.39,
+            "p": 0.0123,
+            "per_stratum": {
+              "A_1_H": {
+                "obs": -0.001263,
+                "null_mean": -0.006227,
+                "excess": 0.004963,
+                "z": 3.76,
+                "p": 0.0123
+              },
+              "A_1_P": {
+                "obs": -0.001895,
+                "null_mean": -0.00235,
+                "excess": 0.000455,
+                "z": 0.59,
+                "p": 0.2469
+              },
+              "B_2_B": {
+                "obs": -0.002949,
+                "null_mean": -0.004941,
+                "excess": 0.001991,
+                "z": 1.3,
+                "p": 0.1235
+              },
+              "B_2_H": {
+                "obs": -0.00267,
+                "null_mean": -0.002019,
+                "excess": -0.000651,
+                "z": -0.95,
+                "p": 0.7901
+              },
+              "B_3_S": {
+                "obs": -0.004555,
+                "null_mean": -0.005807,
+                "excess": 0.001252,
+                "z": 1.0,
+                "p": 0.1728
+              },
+              "B_5_H": {
+                "obs": -0.000555,
+                "null_mean": -0.000467,
+                "excess": -8.7e-05,
+                "z": -0.52,
+                "p": 0.716
+              }
+            }
+          }
+        },
+        "top10_pairs": [
+          {
+            "pair": "chedy qokeey",
+            "n": 19,
+            "bits": 3.236,
+            "contrib": 0.000181
+          },
+          {
+            "pair": "ain okan",
+            "n": 2,
+            "bits": 3.14,
+            "contrib": 0.000176
+          },
+          {
+            "pair": "daiin qokor",
+            "n": 3,
+            "bits": 2.992,
+            "contrib": 0.000167
+          },
+          {
+            "pair": "qokeey lsheey",
+            "n": 3,
+            "bits": 2.395,
+            "contrib": 0.000134
+          },
+          {
+            "pair": "chor cheky",
+            "n": 3,
+            "bits": 2.387,
+            "contrib": 0.000134
+          },
+          {
+            "pair": "qokedy shedy",
+            "n": 9,
+            "bits": 2.384,
+            "contrib": 0.000133
+          },
+          {
+            "pair": "daiin chckhy",
+            "n": 8,
+            "bits": 2.383,
+            "contrib": 0.000133
+          },
+          {
+            "pair": "shedy qokedy",
+            "n": 19,
+            "bits": 2.268,
+            "contrib": 0.000127
+          },
+          {
+            "pair": "chor sheey",
+            "n": 3,
+            "bits": 2.153,
+            "contrib": 0.000121
+          },
+          {
+            "pair": "shedy qoeedy",
+            "n": 2,
+            "bits": 2.135,
+            "contrib": 0.000119
+          }
+        ]
+      }
+    },
+    "IT": {
+      "ALL3_bnd2": {
+        "k_char": 2,
+        "obs_global": -0.00077,
+        "n_pairs": 19321,
+        "nulls": {
+          "within_folio_free": {
+            "obs": -0.00077,
+            "null_mean": -0.004483,
+            "null_sd": 0.000691,
+            "excess": 0.003713,
+            "z": 5.37,
+            "p": 0.0123,
+            "per_stratum": {
+              "A_1_H": {
+                "obs": 0.001037,
+                "null_mean": -0.005992,
+                "excess": 0.007029,
+                "z": 5.2,
+                "p": 0.0123
+              },
+              "A_1_P": {
+                "obs": -0.0023,
+                "null_mean": -0.002258,
+                "excess": -4.2e-05,
+                "z": -0.05,
+                "p": 0.4691
+              },
+              "B_2_B": {
+                "obs": 0.000189,
+                "null_mean": -0.003468,
+                "excess": 0.003657,
+                "z": 2.56,
+                "p": 0.037
+              },
+              "B_2_H": {
+                "obs": -0.001829,
+                "null_mean": -0.001593,
+                "excess": -0.000237,
+                "z": -0.27,
+                "p": 0.5926
+              },
+              "B_3_S": {
+                "obs": -0.001864,
+                "null_mean": -0.00531,
+                "excess": 0.003445,
+                "z": 2.93,
+                "p": 0.0247
+              },
+              "B_5_H": {
+                "obs": -0.000652,
+                "null_mean": -0.000455,
+                "excess": -0.000197,
+                "z": -0.81,
+                "p": 0.9877
+              }
+            }
+          },
+          "within_folio_pos_stratified": {
+            "obs": -0.00077,
+            "null_mean": -0.004135,
+            "null_sd": 0.000748,
+            "excess": 0.003365,
+            "z": 4.5,
+            "p": 0.0123,
+            "per_stratum": {
+              "A_1_H": {
+                "obs": 0.001037,
+                "null_mean": -0.005042,
+                "excess": 0.006079,
+                "z": 3.84,
+                "p": 0.0123
+              },
+              "A_1_P": {
+                "obs": -0.0023,
+                "null_mean": -0.002276,
+                "excess": -2.4e-05,
+                "z": -0.02,
+                "p": 0.4938
+              },
+              "B_2_B": {
+                "obs": 0.000189,
+                "null_mean": -0.003643,
+                "excess": 0.003832,
+                "z": 2.51,
+                "p": 0.037
+              },
+              "B_2_H": {
+                "obs": -0.001829,
+                "null_mean": -0.001582,
+                "excess": -0.000248,
+                "z": -0.24,
+                "p": 0.5309
+              },
+              "B_3_S": {
+                "obs": -0.001864,
+                "null_mean": -0.004885,
+                "excess": 0.00302,
+                "z": 2.27,
+                "p": 0.0123
+              },
+              "B_5_H": {
+                "obs": -0.000652,
+                "null_mean": -0.000485,
+                "excess": -0.000166,
+                "z": -0.64,
+                "p": 0.9012
+              }
+            }
+          }
+        },
+        "top10_pairs": [
+          {
+            "pair": "chedy qokeey",
+            "n": 19,
+            "bits": 3.811,
+            "contrib": 0.000197
+          },
+          {
+            "pair": "chey qol",
+            "n": 8,
+            "bits": 3.78,
+            "contrib": 0.000196
+          },
+          {
+            "pair": "ain okan",
+            "n": 2,
+            "bits": 3.312,
+            "contrib": 0.000171
+          },
+          {
+            "pair": "chey kal",
+            "n": 3,
+            "bits": 3.148,
+            "contrib": 0.000163
+          },
+          {
+            "pair": "chol daiin",
+            "n": 33,
+            "bits": 2.794,
+            "contrib": 0.000145
+          },
+          {
+            "pair": "shedy qokedy",
+            "n": 20,
+            "bits": 2.771,
+            "contrib": 0.000143
+          },
+          {
+            "pair": "shey qokain",
+            "n": 18,
+            "bits": 2.754,
+            "contrib": 0.000143
+          },
+          {
+            "pair": "daiin qokor",
+            "n": 3,
+            "bits": 2.723,
+            "contrib": 0.000141
+          },
+          {
+            "pair": "daiin chckhy",
+            "n": 8,
+            "bits": 2.671,
+            "contrib": 0.000138
+          },
+          {
+            "pair": "qokeedy shdy",
+            "n": 2,
+            "bits": 2.505,
+            "contrib": 0.00013
+          }
+        ]
+      },
+      "ALL3_bnd3": {
+        "k_char": 3,
+        "obs_global": -0.003075,
+        "n_pairs": 19321,
+        "nulls": {
+          "within_folio_free": {
+            "obs": -0.003075,
+            "null_mean": -0.005854,
+            "null_sd": 0.000703,
+            "excess": 0.002779,
+            "z": 3.96,
+            "p": 0.0123,
+            "per_stratum": {
+              "A_1_H": {
+                "obs": -0.001883,
+                "null_mean": -0.007814,
+                "excess": 0.005931,
+                "z": 4.37,
+                "p": 0.0123
+              },
+              "A_1_P": {
+                "obs": -0.002748,
+                "null_mean": -0.002403,
+                "excess": -0.000344,
+                "z": -0.45,
+                "p": 0.716
+              },
+              "B_2_B": {
+                "obs": -0.003163,
+                "null_mean": -0.005477,
+                "excess": 0.002314,
+                "z": 1.46,
+                "p": 0.0864
+              },
+              "B_2_H": {
+                "obs": -0.00232,
+                "null_mean": -0.002306,
+                "excess": -1.5e-05,
+                "z": -0.03,
+                "p": 0.4815
+              },
+              "B_3_S": {
+                "obs": -0.00406,
+                "null_mean": -0.006502,
+                "excess": 0.002442,
+                "z": 1.93,
+                "p": 0.0123
+              },
+              "B_5_H": {
+                "obs": -0.000652,
+                "null_mean": -0.000475,
+                "excess": -0.000177,
+                "z": -1.08,
+                "p": 0.9877
+              }
+            }
+          },
+          "within_folio_pos_stratified": {
+            "obs": -0.003075,
+            "null_mean": -0.005525,
+            "null_sd": 0.000706,
+            "excess": 0.00245,
+            "z": 3.47,
+            "p": 0.0123,
+            "per_stratum": {
+              "A_1_H": {
+                "obs": -0.001883,
+                "null_mean": -0.00672,
+                "excess": 0.004837,
+                "z": 3.44,
+                "p": 0.0247
+              },
+              "A_1_P": {
+                "obs": -0.002748,
+                "null_mean": -0.002853,
+                "excess": 0.000106,
+                "z": 0.15,
+                "p": 0.4568
+              },
+              "B_2_B": {
+                "obs": -0.003163,
+                "null_mean": -0.005376,
+                "excess": 0.002213,
+                "z": 1.69,
+                "p": 0.0494
+              },
+              "B_2_H": {
+                "obs": -0.00232,
+                "null_mean": -0.00224,
+                "excess": -8.1e-05,
+                "z": -0.12,
+                "p": 0.5309
+              },
+              "B_3_S": {
+                "obs": -0.00406,
+                "null_mean": -0.006286,
+                "excess": 0.002226,
+                "z": 1.68,
+                "p": 0.0741
+              },
+              "B_5_H": {
+                "obs": -0.000652,
+                "null_mean": -0.000495,
+                "excess": -0.000157,
+                "z": -0.6,
+                "p": 0.9136
+              }
+            }
+          }
+        },
+        "top10_pairs": [
+          {
+            "pair": "ain okan",
+            "n": 2,
+            "bits": 3.372,
+            "contrib": 0.000175
+          },
+          {
+            "pair": "chedy qokeey",
+            "n": 19,
+            "bits": 3.295,
+            "contrib": 0.000171
+          },
+          {
+            "pair": "daiin qokor",
+            "n": 3,
+            "bits": 2.917,
+            "contrib": 0.000151
+          },
+          {
+            "pair": "shedy qokedy",
+            "n": 20,
+            "bits": 2.524,
+            "contrib": 0.000131
+          },
+          {
+            "pair": "qokedy shedy",
+            "n": 9,
+            "bits": 2.389,
+            "contrib": 0.000124
+          },
+          {
+            "pair": "chedy qodain",
+            "n": 2,
+            "bits": 2.13,
+            "contrib": 0.00011
+          },
+          {
+            "pair": "qokeey lsheey",
+            "n": 3,
+            "bits": 2.124,
+            "contrib": 0.00011
+          },
+          {
+            "pair": "qokeedy shedy",
+            "n": 6,
+            "bits": 2.042,
+            "contrib": 0.000106
+          },
+          {
+            "pair": "shey qokain",
+            "n": 18,
+            "bits": 2.039,
+            "contrib": 0.000106
+          },
+          {
+            "pair": "chor cheky",
+            "n": 3,
+            "bits": 1.976,
+            "contrib": 0.000102
+          }
+        ]
+      }
+    }
+  },
+  "joint_homophonic_strict_i1_class_a": {
+    "Class_B_Step2": {
+      "I1_S0_k": 2.0,
+      "I1_S0_kn23": 0.0095,
+      "I1_S4_k": 2.0,
+      "I1_S4_kn23": -0.019,
+      "M1_bnd1": -0.00317,
+      "M1_ALL3": -0.00216,
+      "M2_raw_adj": 0.01075,
+      "M2_slot_ortho_adj": 0.00995,
+      "M3_S_clause": 0.000273
+    },
+    "ClassA_MorphDet_Latin": {
+      "I1_S0_k": 3.0,
+      "I1_S0_kn23": 0.0671,
+      "I1_S4_k": 3.0,
+      "I1_S4_kn23": 0.0466,
+      "M1_bnd1": 0.00616,
+      "M1_ALL3": 0.00261,
+      "M2_raw_adj": 0.02124,
+      "M2_slot_ortho_adj": 0.02172,
+      "M3_S_clause": 0.001802
+    },
+    "ClassA_MorphI1_k3_Latin": {
+      "I1_S0_k": 3.0,
+      "I1_S0_kn23": 0.0493,
+      "I1_S4_k": 3.0,
+      "I1_S4_kn23": 0.0312,
+      "M1_bnd1": -0.0001,
+      "M1_ALL3": -0.00099,
+      "M2_raw_adj": 0.00952,
+      "M2_slot_ortho_adj": 0.00968,
+      "M3_S_clause": 0.000417
+    },
+    "ClassA_MorphI1_k3_Italian": {
+      "I1_S0_k": 3.25,
+      "I1_S0_kn23": 0.0784,
+      "I1_S4_k": 3.0,
+      "I1_S4_kn23": 0.0521,
+      "M1_bnd1": 0.01253,
+      "M1_ALL3": 0.00699,
+      "M2_raw_adj": 0.00563,
+      "M2_slot_ortho_adj": 0.00718,
+      "M3_S_clause": 0.002292
+    },
+    "ClassA_StrictI1_SlotDist_Latin": {
+      "I1_S0_k": 3.0,
+      "I1_S0_kn23": 0.0369,
+      "I1_S4_k": 2.25,
+      "I1_S4_kn23": 0.0135,
+      "M1_bnd1": -0.00213,
+      "M1_ALL3": -0.00226,
+      "M2_raw_adj": 0.00716,
+      "M2_slot_ortho_adj": 0.00759,
+      "M3_S_clause": 0.000286
+    },
+    "ClassA_StrictI1_SlotDist_Italian": {
+      "I1_S0_k": 3.0,
+      "I1_S0_kn23": 0.0507,
+      "I1_S4_k": 3.0,
+      "I1_S4_kn23": 0.0332,
+      "M1_bnd1": 0.00037,
+      "M1_ALL3": -0.00116,
+      "M2_raw_adj": -0.00126,
+      "M2_slot_ortho_adj": -0.00218,
+      "M3_S_clause": 1e-05
+    }
+  }
+}

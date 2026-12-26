@@ -1,0 +1,3073 @@
+{
+  "elapsed_sec": 1210.34,
+  "voynich_m1_audit_with_perm_nulls": {
+    "ZL_full": {
+      "base_LH_bnd1": {
+        "eval": {
+          "G": 0.003319,
+          "n_pairs": 25066,
+          "per_stratum": {
+            "A_1": {
+              "G": 0.002953,
+              "n": 7172
+            },
+            "B_2": {
+              "G": 0.005335,
+              "n": 8287
+            },
+            "B_3": {
+              "G": 0.001988,
+              "n": 8958
+            },
+            "B_5": {
+              "G": 2e-06,
+              "n": 649
+            }
+          },
+          "top_pairs": [
+            {
+              "pair": "or aiin",
+              "test_n": 53,
+              "total_bits": 11.763,
+              "contrib": 0.000469,
+              "a_tail2": "or",
+              "b_head2": "ai"
+            },
+            {
+              "pair": "shedy qokedy",
+              "test_n": 21,
+              "total_bits": 7.033,
+              "contrib": 0.000281,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "s aiin",
+              "test_n": 53,
+              "total_bits": 5.507,
+              "contrib": 0.00022,
+              "a_tail2": "s",
+              "b_head2": "ai"
+            },
+            {
+              "pair": "daiin cthor",
+              "test_n": 8,
+              "total_bits": 5.37,
+              "contrib": 0.000214,
+              "a_tail2": "in",
+              "b_head2": "ct"
+            },
+            {
+              "pair": "chol daiin",
+              "test_n": 33,
+              "total_bits": 5.336,
+              "contrib": 0.000213,
+              "a_tail2": "ol",
+              "b_head2": "da"
+            },
+            {
+              "pair": "chey kal",
+              "test_n": 3,
+              "total_bits": 5.029,
+              "contrib": 0.000201,
+              "a_tail2": "ey",
+              "b_head2": "ka"
+            },
+            {
+              "pair": "chedy qokain",
+              "test_n": 18,
+              "total_bits": 4.819,
+              "contrib": 0.000192,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "chedy qol",
+              "test_n": 13,
+              "total_bits": 4.768,
+              "contrib": 0.00019,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "chedy qokeey",
+              "test_n": 19,
+              "total_bits": 4.702,
+              "contrib": 0.000188,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "sho ykeey",
+              "test_n": 3,
+              "total_bits": 4.312,
+              "contrib": 0.000172,
+              "a_tail2": "ho",
+              "b_head2": "yk"
+            },
+            {
+              "pair": "chey kain",
+              "test_n": 6,
+              "total_bits": 4.196,
+              "contrib": 0.000167,
+              "a_tail2": "ey",
+              "b_head2": "ka"
+            },
+            {
+              "pair": "ol sheey",
+              "test_n": 11,
+              "total_bits": 4.084,
+              "contrib": 0.000163,
+              "a_tail2": "ol",
+              "b_head2": "sh"
+            },
+            {
+              "pair": "ain okan",
+              "test_n": 2,
+              "total_bits": 3.734,
+              "contrib": 0.000149,
+              "a_tail2": "in",
+              "b_head2": "ok"
+            },
+            {
+              "pair": "sho otor",
+              "test_n": 2,
+              "total_bits": 3.713,
+              "contrib": 0.000148,
+              "a_tail2": "ho",
+              "b_head2": "ot"
+            },
+            {
+              "pair": "shedy qokeedy",
+              "test_n": 15,
+              "total_bits": 3.704,
+              "contrib": 0.000148,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "shedy qokaiin",
+              "test_n": 17,
+              "total_bits": 3.704,
+              "contrib": 0.000148,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "daiin cthol",
+              "test_n": 7,
+              "total_bits": 3.591,
+              "contrib": 0.000143,
+              "a_tail2": "in",
+              "b_head2": "ct"
+            },
+            {
+              "pair": "chedy sar",
+              "test_n": 3,
+              "total_bits": 3.587,
+              "contrib": 0.000143,
+              "a_tail2": "dy",
+              "b_head2": "sa"
+            },
+            {
+              "pair": "qokeey lsheey",
+              "test_n": 3,
+              "total_bits": 3.575,
+              "contrib": 0.000143,
+              "a_tail2": "ey",
+              "b_head2": "ls"
+            },
+            {
+              "pair": "daiin qokor",
+              "test_n": 3,
+              "total_bits": 3.401,
+              "contrib": 0.000136,
+              "a_tail2": "in",
+              "b_head2": "qo"
+            }
+          ],
+          "top15_sum_contrib": 0.003115,
+          "n_unique_test_pairs": 14649,
+          "n_positive_gain_types": 681,
+          "n_negative_gain_types": 13968
+        },
+        "perm_null": {
+          "n_perm": 200,
+          "obs": 0.003319,
+          "perm_null_mean": -0.005242,
+          "perm_null_sd": 0.000879,
+          "perm_null_p95": -0.003818,
+          "excess_above_null": 0.008561,
+          "z_above_null": 9.74,
+          "p_perm": 0.00498
+        }
+      },
+      "sec_LHI_bnd1": {
+        "eval": {
+          "G": 0.001806,
+          "n_pairs": 22423,
+          "per_stratum": {
+            "A_1_H": {
+              "G": 0.003846,
+              "n": 5244
+            },
+            "A_1_P": {
+              "G": -0.000937,
+              "n": 1778
+            },
+            "B_2_B": {
+              "G": 0.004145,
+              "n": 4720
+            },
+            "B_2_H": {
+              "G": -0.001161,
+              "n": 1720
+            },
+            "B_3_S": {
+              "G": 0.000549,
+              "n": 8545
+            },
+            "B_5_H": {
+              "G": -0.000665,
+              "n": 416
+            }
+          }
+        },
+        "perm_null": {
+          "n_perm": 200,
+          "obs": 0.001806,
+          "perm_null_mean": -0.004268,
+          "perm_null_sd": 0.000821,
+          "perm_null_p95": -0.002854,
+          "excess_above_null": 0.006074,
+          "z_above_null": 7.4,
+          "p_perm": 0.00498
+        }
+      },
+      "no_short_len3_bnd1": {
+        "eval": {
+          "G": 0.000777,
+          "n_pairs": 20814,
+          "per_stratum": {
+            "A_1": {
+              "G": 0.000759,
+              "n": 5884
+            },
+            "B_2": {
+              "G": 0.001842,
+              "n": 6772
+            },
+            "B_3": {
+              "G": -0.000113,
+              "n": 7593
+            },
+            "B_5": {
+              "G": 0.000168,
+              "n": 565
+            }
+          }
+        },
+        "perm_null": {
+          "n_perm": 200,
+          "obs": 0.000777,
+          "perm_null_mean": -0.004792,
+          "perm_null_sd": 0.000844,
+          "perm_null_p95": -0.003507,
+          "excess_above_null": 0.005569,
+          "z_above_null": 6.6,
+          "p_perm": 0.00498
+        }
+      },
+      "bnd2_LH": {
+        "eval": {
+          "G": -0.000629,
+          "n_pairs": 25066,
+          "per_stratum": {
+            "A_1": {
+              "G": -0.000252,
+              "n": 7172
+            },
+            "B_2": {
+              "G": 0.000528,
+              "n": 8287
+            },
+            "B_3": {
+              "G": -0.002019,
+              "n": 8958
+            },
+            "B_5": {
+              "G": -0.000376,
+              "n": 649
+            }
+          },
+          "top_pairs": [
+            {
+              "pair": "or aiin",
+              "test_n": 53,
+              "total_bits": 6.281,
+              "contrib": 0.000251,
+              "a_tail2": "or",
+              "b_head2": "ai"
+            },
+            {
+              "pair": "shedy qokedy",
+              "test_n": 21,
+              "total_bits": 5.867,
+              "contrib": 0.000234,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "chol daiin",
+              "test_n": 33,
+              "total_bits": 4.63,
+              "contrib": 0.000185,
+              "a_tail2": "ol",
+              "b_head2": "da"
+            },
+            {
+              "pair": "sho ykeey",
+              "test_n": 3,
+              "total_bits": 4.172,
+              "contrib": 0.000166,
+              "a_tail2": "ho",
+              "b_head2": "yk"
+            },
+            {
+              "pair": "chedy qol",
+              "test_n": 13,
+              "total_bits": 3.94,
+              "contrib": 0.000157,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "chedy qokain",
+              "test_n": 18,
+              "total_bits": 3.832,
+              "contrib": 0.000153,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "ol sheey",
+              "test_n": 11,
+              "total_bits": 3.818,
+              "contrib": 0.000152,
+              "a_tail2": "ol",
+              "b_head2": "sh"
+            },
+            {
+              "pair": "ol olaiin",
+              "test_n": 6,
+              "total_bits": 3.728,
+              "contrib": 0.000149,
+              "a_tail2": "ol",
+              "b_head2": "ol"
+            },
+            {
+              "pair": "ain okan",
+              "test_n": 2,
+              "total_bits": 3.725,
+              "contrib": 0.000149,
+              "a_tail2": "in",
+              "b_head2": "ok"
+            },
+            {
+              "pair": "chedy qokeey",
+              "test_n": 19,
+              "total_bits": 3.651,
+              "contrib": 0.000146,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "sho otor",
+              "test_n": 2,
+              "total_bits": 3.581,
+              "contrib": 0.000143,
+              "a_tail2": "ho",
+              "b_head2": "ot"
+            },
+            {
+              "pair": "daiin chckhy",
+              "test_n": 9,
+              "total_bits": 3.548,
+              "contrib": 0.000142,
+              "a_tail2": "in",
+              "b_head2": "ch"
+            },
+            {
+              "pair": "chey qol",
+              "test_n": 7,
+              "total_bits": 3.463,
+              "contrib": 0.000138,
+              "a_tail2": "ey",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "daiin qokor",
+              "test_n": 3,
+              "total_bits": 3.372,
+              "contrib": 0.000135,
+              "a_tail2": "in",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "daiin dal",
+              "test_n": 10,
+              "total_bits": 3.327,
+              "contrib": 0.000133,
+              "a_tail2": "in",
+              "b_head2": "da"
+            },
+            {
+              "pair": "daiin cthor",
+              "test_n": 8,
+              "total_bits": 3.316,
+              "contrib": 0.000132,
+              "a_tail2": "in",
+              "b_head2": "ct"
+            },
+            {
+              "pair": "chey kal",
+              "test_n": 3,
+              "total_bits": 3.204,
+              "contrib": 0.000128,
+              "a_tail2": "ey",
+              "b_head2": "ka"
+            },
+            {
+              "pair": "ol shedy",
+              "test_n": 24,
+              "total_bits": 3.078,
+              "contrib": 0.000123,
+              "a_tail2": "ol",
+              "b_head2": "sh"
+            },
+            {
+              "pair": "ol ydaiin",
+              "test_n": 2,
+              "total_bits": 3.064,
+              "contrib": 0.000122,
+              "a_tail2": "ol",
+              "b_head2": "yd"
+            },
+            {
+              "pair": "qokedy shedy",
+              "test_n": 9,
+              "total_bits": 3.004,
+              "contrib": 0.00012,
+              "a_tail2": "dy",
+              "b_head2": "sh"
+            }
+          ],
+          "top15_sum_contrib": 0.002433,
+          "n_unique_test_pairs": 14649,
+          "n_positive_gain_types": 675,
+          "n_negative_gain_types": 13974
+        },
+        "perm_null": {
+          "n_perm": 200,
+          "obs": -0.000629,
+          "perm_null_mean": -0.006299,
+          "perm_null_sd": 0.000827,
+          "perm_null_p95": -0.004918,
+          "excess_above_null": 0.00567,
+          "z_above_null": 6.85,
+          "p_perm": 0.00498
+        }
+      },
+      "bnd2_no_short": {
+        "eval": {
+          "G": -0.000852,
+          "n_pairs": 20814,
+          "per_stratum": {
+            "A_1": {
+              "G": -0.000199,
+              "n": 5884
+            },
+            "B_2": {
+              "G": -0.00055,
+              "n": 6772
+            },
+            "B_3": {
+              "G": -0.001675,
+              "n": 7593
+            },
+            "B_5": {
+              "G": -0.00022,
+              "n": 565
+            }
+          }
+        },
+        "perm_null": {
+          "n_perm": 200,
+          "obs": -0.000852,
+          "perm_null_mean": -0.005289,
+          "perm_null_sd": 0.000813,
+          "perm_null_p95": -0.004006,
+          "excess_above_null": 0.004437,
+          "z_above_null": 5.45,
+          "p_perm": 0.00498
+        }
+      },
+      "ALL3_LHI_len3_bnd2": {
+        "eval": {
+          "G": -0.001037,
+          "n_pairs": 18641,
+          "per_stratum": {
+            "A_1_H": {
+              "G": 0.001034,
+              "n": 4289
+            },
+            "A_1_P": {
+              "G": -0.001283,
+              "n": 1474
+            },
+            "B_2_B": {
+              "G": 4.5e-05,
+              "n": 3914
+            },
+            "B_2_H": {
+              "G": -0.0024,
+              "n": 1364
+            },
+            "B_3_S": {
+              "G": -0.002563,
+              "n": 7245
+            },
+            "B_5_H": {
+              "G": -0.000568,
+              "n": 355
+            }
+          },
+          "top_pairs": [
+            {
+              "pair": "chedy qokeey",
+              "test_n": 19,
+              "total_bits": 3.696,
+              "contrib": 0.000198,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "daiin chckhy",
+              "test_n": 8,
+              "total_bits": 3.321,
+              "contrib": 0.000178,
+              "a_tail2": "in",
+              "b_head2": "ch"
+            },
+            {
+              "pair": "ain okan",
+              "test_n": 2,
+              "total_bits": 3.289,
+              "contrib": 0.000176,
+              "a_tail2": "in",
+              "b_head2": "ok"
+            },
+            {
+              "pair": "chey qol",
+              "test_n": 7,
+              "total_bits": 3.07,
+              "contrib": 0.000165,
+              "a_tail2": "ey",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "chey kal",
+              "test_n": 3,
+              "total_bits": 3.061,
+              "contrib": 0.000164,
+              "a_tail2": "ey",
+              "b_head2": "ka"
+            },
+            {
+              "pair": "shedy qokedy",
+              "test_n": 20,
+              "total_bits": 2.824,
+              "contrib": 0.000152,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "sho otor",
+              "test_n": 2,
+              "total_bits": 2.821,
+              "contrib": 0.000151,
+              "a_tail2": "ho",
+              "b_head2": "ot"
+            },
+            {
+              "pair": "chol daiin",
+              "test_n": 32,
+              "total_bits": 2.782,
+              "contrib": 0.000149,
+              "a_tail2": "ol",
+              "b_head2": "da"
+            },
+            {
+              "pair": "daiin qokor",
+              "test_n": 3,
+              "total_bits": 2.703,
+              "contrib": 0.000145,
+              "a_tail2": "in",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "qokeey lsheey",
+              "test_n": 3,
+              "total_bits": 2.452,
+              "contrib": 0.000132,
+              "a_tail2": "ey",
+              "b_head2": "ls"
+            },
+            {
+              "pair": "qokeedy shdy",
+              "test_n": 2,
+              "total_bits": 2.431,
+              "contrib": 0.00013,
+              "a_tail2": "dy",
+              "b_head2": "sh"
+            },
+            {
+              "pair": "daiin cthor",
+              "test_n": 8,
+              "total_bits": 2.336,
+              "contrib": 0.000125,
+              "a_tail2": "in",
+              "b_head2": "ct"
+            },
+            {
+              "pair": "daiin chkaiin",
+              "test_n": 3,
+              "total_bits": 2.156,
+              "contrib": 0.000116,
+              "a_tail2": "in",
+              "b_head2": "ch"
+            },
+            {
+              "pair": "daiin chcthy",
+              "test_n": 5,
+              "total_bits": 2.031,
+              "contrib": 0.000109,
+              "a_tail2": "in",
+              "b_head2": "ch"
+            },
+            {
+              "pair": "daiin dam",
+              "test_n": 7,
+              "total_bits": 2.025,
+              "contrib": 0.000109,
+              "a_tail2": "in",
+              "b_head2": "da"
+            },
+            {
+              "pair": "shey qokain",
+              "test_n": 17,
+              "total_bits": 1.985,
+              "contrib": 0.000106,
+              "a_tail2": "ey",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "qokedy shedy",
+              "test_n": 9,
+              "total_bits": 1.917,
+              "contrib": 0.000103,
+              "a_tail2": "dy",
+              "b_head2": "sh"
+            },
+            {
+              "pair": "chor sheey",
+              "test_n": 3,
+              "total_bits": 1.868,
+              "contrib": 0.0001,
+              "a_tail2": "or",
+              "b_head2": "sh"
+            },
+            {
+              "pair": "chy keedy",
+              "test_n": 2,
+              "total_bits": 1.795,
+              "contrib": 9.6e-05,
+              "a_tail2": "hy",
+              "b_head2": "ke"
+            },
+            {
+              "pair": "chor cheky",
+              "test_n": 3,
+              "total_bits": 1.659,
+              "contrib": 8.9e-05,
+              "a_tail2": "or",
+              "b_head2": "ch"
+            }
+          ],
+          "top15_sum_contrib": 0.002199,
+          "n_unique_test_pairs": 10221,
+          "n_positive_gain_types": 366,
+          "n_negative_gain_types": 9855
+        },
+        "perm_null": {
+          "n_perm": 200,
+          "obs": -0.001037,
+          "perm_null_mean": -0.00429,
+          "perm_null_sd": 0.000824,
+          "perm_null_p95": -0.002812,
+          "excess_above_null": 0.003253,
+          "z_above_null": 3.95,
+          "p_perm": 0.00498
+        }
+      }
+    },
+    "ZL_aligned": {
+      "base_LH_bnd1": {
+        "eval": {
+          "G": 0.003319,
+          "n_pairs": 25066,
+          "per_stratum": {
+            "A_1": {
+              "G": 0.002953,
+              "n": 7172
+            },
+            "B_2": {
+              "G": 0.005335,
+              "n": 8287
+            },
+            "B_3": {
+              "G": 0.001988,
+              "n": 8958
+            },
+            "B_5": {
+              "G": 2e-06,
+              "n": 649
+            }
+          }
+        },
+        "perm_null": {
+          "n_perm": 200,
+          "obs": 0.003319,
+          "perm_null_mean": -0.005242,
+          "perm_null_sd": 0.000879,
+          "perm_null_p95": -0.003818,
+          "excess_above_null": 0.008561,
+          "z_above_null": 9.74,
+          "p_perm": 0.00498
+        }
+      },
+      "sec_LHI_bnd1": {
+        "eval": {
+          "G": 0.001806,
+          "n_pairs": 22423,
+          "per_stratum": {
+            "A_1_H": {
+              "G": 0.003846,
+              "n": 5244
+            },
+            "A_1_P": {
+              "G": -0.000937,
+              "n": 1778
+            },
+            "B_2_B": {
+              "G": 0.004145,
+              "n": 4720
+            },
+            "B_2_H": {
+              "G": -0.001161,
+              "n": 1720
+            },
+            "B_3_S": {
+              "G": 0.000549,
+              "n": 8545
+            },
+            "B_5_H": {
+              "G": -0.000665,
+              "n": 416
+            }
+          }
+        },
+        "perm_null": {
+          "n_perm": 200,
+          "obs": 0.001806,
+          "perm_null_mean": -0.004268,
+          "perm_null_sd": 0.000821,
+          "perm_null_p95": -0.002854,
+          "excess_above_null": 0.006074,
+          "z_above_null": 7.4,
+          "p_perm": 0.00498
+        }
+      },
+      "no_short_len3_bnd1": {
+        "eval": {
+          "G": 0.000777,
+          "n_pairs": 20814,
+          "per_stratum": {
+            "A_1": {
+              "G": 0.000759,
+              "n": 5884
+            },
+            "B_2": {
+              "G": 0.001842,
+              "n": 6772
+            },
+            "B_3": {
+              "G": -0.000113,
+              "n": 7593
+            },
+            "B_5": {
+              "G": 0.000168,
+              "n": 565
+            }
+          }
+        },
+        "perm_null": {
+          "n_perm": 200,
+          "obs": 0.000777,
+          "perm_null_mean": -0.004792,
+          "perm_null_sd": 0.000844,
+          "perm_null_p95": -0.003507,
+          "excess_above_null": 0.005569,
+          "z_above_null": 6.6,
+          "p_perm": 0.00498
+        }
+      },
+      "bnd2_LH": {
+        "eval": {
+          "G": -0.000629,
+          "n_pairs": 25066,
+          "per_stratum": {
+            "A_1": {
+              "G": -0.000252,
+              "n": 7172
+            },
+            "B_2": {
+              "G": 0.000528,
+              "n": 8287
+            },
+            "B_3": {
+              "G": -0.002019,
+              "n": 8958
+            },
+            "B_5": {
+              "G": -0.000376,
+              "n": 649
+            }
+          }
+        },
+        "perm_null": {
+          "n_perm": 200,
+          "obs": -0.000629,
+          "perm_null_mean": -0.006299,
+          "perm_null_sd": 0.000827,
+          "perm_null_p95": -0.004918,
+          "excess_above_null": 0.00567,
+          "z_above_null": 6.85,
+          "p_perm": 0.00498
+        }
+      },
+      "bnd2_no_short": {
+        "eval": {
+          "G": -0.000852,
+          "n_pairs": 20814,
+          "per_stratum": {
+            "A_1": {
+              "G": -0.000199,
+              "n": 5884
+            },
+            "B_2": {
+              "G": -0.00055,
+              "n": 6772
+            },
+            "B_3": {
+              "G": -0.001675,
+              "n": 7593
+            },
+            "B_5": {
+              "G": -0.00022,
+              "n": 565
+            }
+          }
+        },
+        "perm_null": {
+          "n_perm": 200,
+          "obs": -0.000852,
+          "perm_null_mean": -0.005289,
+          "perm_null_sd": 0.000813,
+          "perm_null_p95": -0.004006,
+          "excess_above_null": 0.004437,
+          "z_above_null": 5.45,
+          "p_perm": 0.00498
+        }
+      },
+      "ALL3_LHI_len3_bnd2": {
+        "eval": {
+          "G": -0.001037,
+          "n_pairs": 18641,
+          "per_stratum": {
+            "A_1_H": {
+              "G": 0.001034,
+              "n": 4289
+            },
+            "A_1_P": {
+              "G": -0.001283,
+              "n": 1474
+            },
+            "B_2_B": {
+              "G": 4.5e-05,
+              "n": 3914
+            },
+            "B_2_H": {
+              "G": -0.0024,
+              "n": 1364
+            },
+            "B_3_S": {
+              "G": -0.002563,
+              "n": 7245
+            },
+            "B_5_H": {
+              "G": -0.000568,
+              "n": 355
+            }
+          }
+        },
+        "perm_null": {
+          "n_perm": 200,
+          "obs": -0.001037,
+          "perm_null_mean": -0.00429,
+          "perm_null_sd": 0.000824,
+          "perm_null_p95": -0.002812,
+          "excess_above_null": 0.003253,
+          "z_above_null": 3.95,
+          "p_perm": 0.00498
+        }
+      }
+    },
+    "ZL_strict_dot": {
+      "base_LH_bnd1": {
+        "eval": {
+          "G": 0.00123,
+          "n_pairs": 23097,
+          "per_stratum": {
+            "A_1": {
+              "G": 0.002125,
+              "n": 6584
+            },
+            "B_2": {
+              "G": 0.001847,
+              "n": 7668
+            },
+            "B_3": {
+              "G": 3.2e-05,
+              "n": 8243
+            },
+            "B_5": {
+              "G": -1e-06,
+              "n": 602
+            }
+          },
+          "top_pairs": [
+            {
+              "pair": "or aiin",
+              "test_n": 28,
+              "total_bits": 6.731,
+              "contrib": 0.000291,
+              "a_tail2": "or",
+              "b_head2": "ai"
+            },
+            {
+              "pair": "shedy qokedy",
+              "test_n": 20,
+              "total_bits": 6.138,
+              "contrib": 0.000266,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "daiin cthor",
+              "test_n": 8,
+              "total_bits": 5.044,
+              "contrib": 0.000218,
+              "a_tail2": "in",
+              "b_head2": "ct"
+            },
+            {
+              "pair": "chedy qokain",
+              "test_n": 18,
+              "total_bits": 4.687,
+              "contrib": 0.000203,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "chedy qokeey",
+              "test_n": 19,
+              "total_bits": 4.678,
+              "contrib": 0.000203,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "chedy qol",
+              "test_n": 12,
+              "total_bits": 4.18,
+              "contrib": 0.000181,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "chol daiin",
+              "test_n": 27,
+              "total_bits": 3.922,
+              "contrib": 0.00017,
+              "a_tail2": "ol",
+              "b_head2": "da"
+            },
+            {
+              "pair": "ain okan",
+              "test_n": 2,
+              "total_bits": 3.676,
+              "contrib": 0.000159,
+              "a_tail2": "in",
+              "b_head2": "ok"
+            },
+            {
+              "pair": "shedy qokeedy",
+              "test_n": 15,
+              "total_bits": 3.567,
+              "contrib": 0.000154,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "shedy qokaiin",
+              "test_n": 17,
+              "total_bits": 3.563,
+              "contrib": 0.000154,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "chey kal",
+              "test_n": 2,
+              "total_bits": 3.48,
+              "contrib": 0.000151,
+              "a_tail2": "ey",
+              "b_head2": "ka"
+            },
+            {
+              "pair": "qokeey lsheey",
+              "test_n": 3,
+              "total_bits": 3.393,
+              "contrib": 0.000147,
+              "a_tail2": "ey",
+              "b_head2": "ls"
+            },
+            {
+              "pair": "ol ydaiin",
+              "test_n": 2,
+              "total_bits": 3.363,
+              "contrib": 0.000146,
+              "a_tail2": "ol",
+              "b_head2": "yd"
+            },
+            {
+              "pair": "daiin cthol",
+              "test_n": 7,
+              "total_bits": 3.35,
+              "contrib": 0.000145,
+              "a_tail2": "in",
+              "b_head2": "ct"
+            },
+            {
+              "pair": "daiin qokor",
+              "test_n": 3,
+              "total_bits": 3.347,
+              "contrib": 0.000145,
+              "a_tail2": "in",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "aiin am",
+              "test_n": 4,
+              "total_bits": 3.284,
+              "contrib": 0.000142,
+              "a_tail2": "in",
+              "b_head2": "am"
+            },
+            {
+              "pair": "chey qol",
+              "test_n": 7,
+              "total_bits": 3.257,
+              "contrib": 0.000141,
+              "a_tail2": "ey",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "chor cheky",
+              "test_n": 3,
+              "total_bits": 3.068,
+              "contrib": 0.000133,
+              "a_tail2": "or",
+              "b_head2": "ch"
+            },
+            {
+              "pair": "daiin chckhy",
+              "test_n": 9,
+              "total_bits": 3.018,
+              "contrib": 0.000131,
+              "a_tail2": "in",
+              "b_head2": "ch"
+            },
+            {
+              "pair": "sho otor",
+              "test_n": 2,
+              "total_bits": 3.017,
+              "contrib": 0.000131,
+              "a_tail2": "ho",
+              "b_head2": "ot"
+            }
+          ],
+          "top15_sum_contrib": 0.002733,
+          "n_unique_test_pairs": 13549,
+          "n_positive_gain_types": 590,
+          "n_negative_gain_types": 12959
+        },
+        "perm_null": {
+          "n_perm": 200,
+          "obs": 0.00123,
+          "perm_null_mean": -0.004919,
+          "perm_null_sd": 0.000876,
+          "perm_null_p95": -0.00338,
+          "excess_above_null": 0.006149,
+          "z_above_null": 7.02,
+          "p_perm": 0.00498
+        }
+      },
+      "sec_LHI_bnd1": {
+        "eval": {
+          "G": 0.000474,
+          "n_pairs": 20658,
+          "per_stratum": {
+            "A_1_H": {
+              "G": 0.003094,
+              "n": 4812
+            },
+            "A_1_P": {
+              "G": -0.001293,
+              "n": 1633
+            },
+            "B_2_B": {
+              "G": 0.001648,
+              "n": 4358
+            },
+            "B_2_H": {
+              "G": -0.001926,
+              "n": 1604
+            },
+            "B_3_S": {
+              "G": -0.000868,
+              "n": 7859
+            },
+            "B_5_H": {
+              "G": -0.000647,
+              "n": 392
+            }
+          }
+        },
+        "perm_null": {
+          "n_perm": 200,
+          "obs": 0.000474,
+          "perm_null_mean": -0.00405,
+          "perm_null_sd": 0.000724,
+          "perm_null_p95": -0.002799,
+          "excess_above_null": 0.004524,
+          "z_above_null": 6.25,
+          "p_perm": 0.00498
+        }
+      },
+      "no_short_len3_bnd1": {
+        "eval": {
+          "G": 0.00011,
+          "n_pairs": 19949,
+          "per_stratum": {
+            "A_1": {
+              "G": 0.000969,
+              "n": 5639
+            },
+            "B_2": {
+              "G": 0.000606,
+              "n": 6511
+            },
+            "B_3": {
+              "G": -0.001007,
+              "n": 7259
+            },
+            "B_5": {
+              "G": 0.000164,
+              "n": 540
+            }
+          }
+        },
+        "perm_null": {
+          "n_perm": 200,
+          "obs": 0.00011,
+          "perm_null_mean": -0.004501,
+          "perm_null_sd": 0.000861,
+          "perm_null_p95": -0.002907,
+          "excess_above_null": 0.004611,
+          "z_above_null": 5.36,
+          "p_perm": 0.00498
+        }
+      },
+      "bnd2_LH": {
+        "eval": {
+          "G": -0.001231,
+          "n_pairs": 23097,
+          "per_stratum": {
+            "A_1": {
+              "G": 1.7e-05,
+              "n": 6584
+            },
+            "B_2": {
+              "G": -0.001203,
+              "n": 7668
+            },
+            "B_3": {
+              "G": -0.002318,
+              "n": 8243
+            },
+            "B_5": {
+              "G": -0.000346,
+              "n": 602
+            }
+          },
+          "top_pairs": [
+            {
+              "pair": "shedy qokedy",
+              "test_n": 20,
+              "total_bits": 5.218,
+              "contrib": 0.000226,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "or aiin",
+              "test_n": 28,
+              "total_bits": 4.061,
+              "contrib": 0.000176,
+              "a_tail2": "or",
+              "b_head2": "ai"
+            },
+            {
+              "pair": "chedy qokain",
+              "test_n": 18,
+              "total_bits": 3.83,
+              "contrib": 0.000166,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "chedy qokeey",
+              "test_n": 19,
+              "total_bits": 3.715,
+              "contrib": 0.000161,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "ain okan",
+              "test_n": 2,
+              "total_bits": 3.66,
+              "contrib": 0.000158,
+              "a_tail2": "in",
+              "b_head2": "ok"
+            },
+            {
+              "pair": "chey qol",
+              "test_n": 7,
+              "total_bits": 3.631,
+              "contrib": 0.000157,
+              "a_tail2": "ey",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "daiin dal",
+              "test_n": 10,
+              "total_bits": 3.61,
+              "contrib": 0.000156,
+              "a_tail2": "in",
+              "b_head2": "da"
+            },
+            {
+              "pair": "chedy qol",
+              "test_n": 12,
+              "total_bits": 3.535,
+              "contrib": 0.000153,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "chol daiin",
+              "test_n": 27,
+              "total_bits": 3.506,
+              "contrib": 0.000152,
+              "a_tail2": "ol",
+              "b_head2": "da"
+            },
+            {
+              "pair": "daiin qokor",
+              "test_n": 3,
+              "total_bits": 3.324,
+              "contrib": 0.000144,
+              "a_tail2": "in",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "daiin chckhy",
+              "test_n": 9,
+              "total_bits": 3.305,
+              "contrib": 0.000143,
+              "a_tail2": "in",
+              "b_head2": "ch"
+            },
+            {
+              "pair": "daiin cthor",
+              "test_n": 8,
+              "total_bits": 3.176,
+              "contrib": 0.000138,
+              "a_tail2": "in",
+              "b_head2": "ct"
+            },
+            {
+              "pair": "qokedy shedy",
+              "test_n": 9,
+              "total_bits": 3.161,
+              "contrib": 0.000137,
+              "a_tail2": "dy",
+              "b_head2": "sh"
+            },
+            {
+              "pair": "sho otor",
+              "test_n": 2,
+              "total_bits": 3.132,
+              "contrib": 0.000136,
+              "a_tail2": "ho",
+              "b_head2": "ot"
+            },
+            {
+              "pair": "chor cheky",
+              "test_n": 3,
+              "total_bits": 2.988,
+              "contrib": 0.000129,
+              "a_tail2": "or",
+              "b_head2": "ch"
+            },
+            {
+              "pair": "shedy qokeedy",
+              "test_n": 15,
+              "total_bits": 2.935,
+              "contrib": 0.000127,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "shedy qokaiin",
+              "test_n": 17,
+              "total_bits": 2.93,
+              "contrib": 0.000127,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "daiin otam",
+              "test_n": 4,
+              "total_bits": 2.865,
+              "contrib": 0.000124,
+              "a_tail2": "in",
+              "b_head2": "ot"
+            },
+            {
+              "pair": "qokeey lsheey",
+              "test_n": 3,
+              "total_bits": 2.733,
+              "contrib": 0.000118,
+              "a_tail2": "ey",
+              "b_head2": "ls"
+            },
+            {
+              "pair": "sho ykeey",
+              "test_n": 2,
+              "total_bits": 2.716,
+              "contrib": 0.000118,
+              "a_tail2": "ho",
+              "b_head2": "yk"
+            }
+          ],
+          "top15_sum_contrib": 0.002332,
+          "n_unique_test_pairs": 13549,
+          "n_positive_gain_types": 584,
+          "n_negative_gain_types": 12965
+        },
+        "perm_null": {
+          "n_perm": 200,
+          "obs": -0.001231,
+          "perm_null_mean": -0.005791,
+          "perm_null_sd": 0.000858,
+          "perm_null_p95": -0.004364,
+          "excess_above_null": 0.00456,
+          "z_above_null": 5.32,
+          "p_perm": 0.00498
+        }
+      },
+      "bnd2_no_short": {
+        "eval": {
+          "G": -0.001172,
+          "n_pairs": 19949,
+          "per_stratum": {
+            "A_1": {
+              "G": 0.000178,
+              "n": 5639
+            },
+            "B_2": {
+              "G": -0.001286,
+              "n": 6511
+            },
+            "B_3": {
+              "G": -0.002192,
+              "n": 7259
+            },
+            "B_5": {
+              "G": -0.000201,
+              "n": 540
+            }
+          }
+        },
+        "perm_null": {
+          "n_perm": 200,
+          "obs": -0.001172,
+          "perm_null_mean": -0.004969,
+          "perm_null_sd": 0.00085,
+          "perm_null_p95": -0.003401,
+          "excess_above_null": 0.003797,
+          "z_above_null": 4.46,
+          "p_perm": 0.00498
+        }
+      },
+      "ALL3_LHI_len3_bnd2": {
+        "eval": {
+          "G": -0.001144,
+          "n_pairs": 17866,
+          "per_stratum": {
+            "A_1_H": {
+              "G": 0.001646,
+              "n": 4113
+            },
+            "A_1_P": {
+              "G": -0.001496,
+              "n": 1411
+            },
+            "B_2_B": {
+              "G": -0.000407,
+              "n": 3755
+            },
+            "B_2_H": {
+              "G": -0.002483,
+              "n": 1320
+            },
+            "B_3_S": {
+              "G": -0.002903,
+              "n": 6924
+            },
+            "B_5_H": {
+              "G": -0.000555,
+              "n": 343
+            }
+          },
+          "top_pairs": [
+            {
+              "pair": "chedy qokeey",
+              "test_n": 19,
+              "total_bits": 3.712,
+              "contrib": 0.000208,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "ain okan",
+              "test_n": 2,
+              "total_bits": 3.247,
+              "contrib": 0.000182,
+              "a_tail2": "in",
+              "b_head2": "ok"
+            },
+            {
+              "pair": "chey qol",
+              "test_n": 7,
+              "total_bits": 3.234,
+              "contrib": 0.000181,
+              "a_tail2": "ey",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "daiin chckhy",
+              "test_n": 8,
+              "total_bits": 3.226,
+              "contrib": 0.000181,
+              "a_tail2": "in",
+              "b_head2": "ch"
+            },
+            {
+              "pair": "daiin qokor",
+              "test_n": 3,
+              "total_bits": 2.684,
+              "contrib": 0.00015,
+              "a_tail2": "in",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "sho otor",
+              "test_n": 2,
+              "total_bits": 2.529,
+              "contrib": 0.000142,
+              "a_tail2": "ho",
+              "b_head2": "ot"
+            },
+            {
+              "pair": "shedy qokedy",
+              "test_n": 19,
+              "total_bits": 2.478,
+              "contrib": 0.000139,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "qokeey lsheey",
+              "test_n": 3,
+              "total_bits": 2.368,
+              "contrib": 0.000133,
+              "a_tail2": "ey",
+              "b_head2": "ls"
+            },
+            {
+              "pair": "qokeedy shdy",
+              "test_n": 2,
+              "total_bits": 2.354,
+              "contrib": 0.000132,
+              "a_tail2": "dy",
+              "b_head2": "sh"
+            },
+            {
+              "pair": "daiin cthor",
+              "test_n": 8,
+              "total_bits": 2.301,
+              "contrib": 0.000129,
+              "a_tail2": "in",
+              "b_head2": "ct"
+            },
+            {
+              "pair": "chol daiin",
+              "test_n": 27,
+              "total_bits": 2.166,
+              "contrib": 0.000121,
+              "a_tail2": "ol",
+              "b_head2": "da"
+            },
+            {
+              "pair": "daiin chkaiin",
+              "test_n": 3,
+              "total_bits": 2.091,
+              "contrib": 0.000117,
+              "a_tail2": "in",
+              "b_head2": "ch"
+            },
+            {
+              "pair": "daiin dam",
+              "test_n": 7,
+              "total_bits": 1.982,
+              "contrib": 0.000111,
+              "a_tail2": "in",
+              "b_head2": "da"
+            },
+            {
+              "pair": "daiin chcthy",
+              "test_n": 5,
+              "total_bits": 1.963,
+              "contrib": 0.00011,
+              "a_tail2": "in",
+              "b_head2": "ch"
+            },
+            {
+              "pair": "qokedy shedy",
+              "test_n": 9,
+              "total_bits": 1.956,
+              "contrib": 0.000109,
+              "a_tail2": "dy",
+              "b_head2": "sh"
+            },
+            {
+              "pair": "chey kal",
+              "test_n": 2,
+              "total_bits": 1.953,
+              "contrib": 0.000109,
+              "a_tail2": "ey",
+              "b_head2": "ka"
+            },
+            {
+              "pair": "shey qokain",
+              "test_n": 17,
+              "total_bits": 1.945,
+              "contrib": 0.000109,
+              "a_tail2": "ey",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "chor sheey",
+              "test_n": 3,
+              "total_bits": 1.846,
+              "contrib": 0.000103,
+              "a_tail2": "or",
+              "b_head2": "sh"
+            },
+            {
+              "pair": "chor cheky",
+              "test_n": 3,
+              "total_bits": 1.78,
+              "contrib": 0.0001,
+              "a_tail2": "or",
+              "b_head2": "ch"
+            },
+            {
+              "pair": "daiin chotaiin",
+              "test_n": 2,
+              "total_bits": 1.677,
+              "contrib": 9.4e-05,
+              "a_tail2": "in",
+              "b_head2": "ch"
+            }
+          ],
+          "top15_sum_contrib": 0.002145,
+          "n_unique_test_pairs": 9787,
+          "n_positive_gain_types": 342,
+          "n_negative_gain_types": 9445
+        },
+        "perm_null": {
+          "n_perm": 200,
+          "obs": -0.001144,
+          "perm_null_mean": -0.004149,
+          "perm_null_sd": 0.000667,
+          "perm_null_p95": -0.003021,
+          "excess_above_null": 0.003005,
+          "z_above_null": 4.51,
+          "p_perm": 0.00498
+        }
+      }
+    },
+    "IT": {
+      "base_LH_bnd1": {
+        "eval": {
+          "G": 0.002658,
+          "n_pairs": 24890,
+          "per_stratum": {
+            "A_1": {
+              "G": 0.001468,
+              "n": 7104
+            },
+            "B_2": {
+              "G": 0.004606,
+              "n": 8254
+            },
+            "B_3": {
+              "G": 0.001947,
+              "n": 8882
+            },
+            "B_5": {
+              "G": 0.000641,
+              "n": 650
+            }
+          },
+          "top_pairs": [
+            {
+              "pair": "or aiin",
+              "test_n": 50,
+              "total_bits": 11.038,
+              "contrib": 0.000443,
+              "a_tail2": "or",
+              "b_head2": "ai"
+            },
+            {
+              "pair": "shedy qokedy",
+              "test_n": 21,
+              "total_bits": 7.116,
+              "contrib": 0.000286,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "chey kal",
+              "test_n": 3,
+              "total_bits": 5.925,
+              "contrib": 0.000238,
+              "a_tail2": "ey",
+              "b_head2": "ka"
+            },
+            {
+              "pair": "chol daiin",
+              "test_n": 34,
+              "total_bits": 5.182,
+              "contrib": 0.000208,
+              "a_tail2": "ol",
+              "b_head2": "da"
+            },
+            {
+              "pair": "daiin cthor",
+              "test_n": 8,
+              "total_bits": 5.022,
+              "contrib": 0.000202,
+              "a_tail2": "in",
+              "b_head2": "ct"
+            },
+            {
+              "pair": "chedy qokain",
+              "test_n": 18,
+              "total_bits": 4.876,
+              "contrib": 0.000196,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "chedy qokeey",
+              "test_n": 19,
+              "total_bits": 4.789,
+              "contrib": 0.000192,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "shedy qokaiin",
+              "test_n": 18,
+              "total_bits": 4.449,
+              "contrib": 0.000179,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "ol olsheey",
+              "test_n": 2,
+              "total_bits": 4.259,
+              "contrib": 0.000171,
+              "a_tail2": "ol",
+              "b_head2": "ol"
+            },
+            {
+              "pair": "shedy qokeedy",
+              "test_n": 16,
+              "total_bits": 4.149,
+              "contrib": 0.000167,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "chedy qol",
+              "test_n": 14,
+              "total_bits": 4.097,
+              "contrib": 0.000165,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "qol chedy",
+              "test_n": 19,
+              "total_bits": 3.874,
+              "contrib": 0.000156,
+              "a_tail2": "ol",
+              "b_head2": "ch"
+            },
+            {
+              "pair": "ain okan",
+              "test_n": 2,
+              "total_bits": 3.752,
+              "contrib": 0.000151,
+              "a_tail2": "in",
+              "b_head2": "ok"
+            },
+            {
+              "pair": "chey qol",
+              "test_n": 8,
+              "total_bits": 3.75,
+              "contrib": 0.000151,
+              "a_tail2": "ey",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "chey kain",
+              "test_n": 6,
+              "total_bits": 3.594,
+              "contrib": 0.000144,
+              "a_tail2": "ey",
+              "b_head2": "ka"
+            },
+            {
+              "pair": "daiin cthol",
+              "test_n": 7,
+              "total_bits": 3.495,
+              "contrib": 0.00014,
+              "a_tail2": "in",
+              "b_head2": "ct"
+            },
+            {
+              "pair": "chedy sar",
+              "test_n": 3,
+              "total_bits": 3.456,
+              "contrib": 0.000139,
+              "a_tail2": "dy",
+              "b_head2": "sa"
+            },
+            {
+              "pair": "ol ydaiin",
+              "test_n": 2,
+              "total_bits": 3.413,
+              "contrib": 0.000137,
+              "a_tail2": "ol",
+              "b_head2": "yd"
+            },
+            {
+              "pair": "sho ykeey",
+              "test_n": 3,
+              "total_bits": 3.139,
+              "contrib": 0.000126,
+              "a_tail2": "ho",
+              "b_head2": "yk"
+            },
+            {
+              "pair": "qokeey lsheey",
+              "test_n": 3,
+              "total_bits": 3.078,
+              "contrib": 0.000124,
+              "a_tail2": "ey",
+              "b_head2": "ls"
+            }
+          ],
+          "top15_sum_contrib": 0.003049,
+          "n_unique_test_pairs": 14529,
+          "n_positive_gain_types": 648,
+          "n_negative_gain_types": 13881
+        },
+        "perm_null": {
+          "n_perm": 200,
+          "obs": 0.002658,
+          "perm_null_mean": -0.005436,
+          "perm_null_sd": 0.000912,
+          "perm_null_p95": -0.004015,
+          "excess_above_null": 0.008094,
+          "z_above_null": 8.88,
+          "p_perm": 0.00498
+        }
+      },
+      "sec_LHI_bnd1": {
+        "eval": {
+          "G": 0.001069,
+          "n_pairs": 22258,
+          "per_stratum": {
+            "A_1_H": {
+              "G": 0.001757,
+              "n": 5207
+            },
+            "A_1_P": {
+              "G": -0.001922,
+              "n": 1751
+            },
+            "B_2_B": {
+              "G": 0.003332,
+              "n": 4736
+            },
+            "B_2_H": {
+              "G": -0.000984,
+              "n": 1695
+            },
+            "B_3_S": {
+              "G": 0.000492,
+              "n": 8454
+            },
+            "B_5_H": {
+              "G": -0.000605,
+              "n": 415
+            }
+          }
+        },
+        "perm_null": {
+          "n_perm": 200,
+          "obs": 0.001069,
+          "perm_null_mean": -0.004263,
+          "perm_null_sd": 0.000772,
+          "perm_null_p95": -0.003048,
+          "excess_above_null": 0.005332,
+          "z_above_null": 6.91,
+          "p_perm": 0.00498
+        }
+      },
+      "no_short_len3_bnd1": {
+        "eval": {
+          "G": 0.001583,
+          "n_pairs": 21587,
+          "per_stratum": {
+            "A_1": {
+              "G": 0.000949,
+              "n": 6105
+            },
+            "B_2": {
+              "G": 0.003179,
+              "n": 7037
+            },
+            "B_3": {
+              "G": 0.000742,
+              "n": 7875
+            },
+            "B_5": {
+              "G": 0.000286,
+              "n": 570
+            }
+          }
+        },
+        "perm_null": {
+          "n_perm": 200,
+          "obs": 0.001583,
+          "perm_null_mean": -0.004994,
+          "perm_null_sd": 0.000913,
+          "perm_null_p95": -0.003625,
+          "excess_above_null": 0.006577,
+          "z_above_null": 7.2,
+          "p_perm": 0.00498
+        }
+      },
+      "bnd2_LH": {
+        "eval": {
+          "G": -0.000171,
+          "n_pairs": 24890,
+          "per_stratum": {
+            "A_1": {
+              "G": -3.3e-05,
+              "n": 7104
+            },
+            "B_2": {
+              "G": 0.000673,
+              "n": 8254
+            },
+            "B_3": {
+              "G": -0.001079,
+              "n": 8882
+            },
+            "B_5": {
+              "G": 1e-06,
+              "n": 650
+            }
+          },
+          "top_pairs": [
+            {
+              "pair": "or aiin",
+              "test_n": 50,
+              "total_bits": 6.192,
+              "contrib": 0.000249,
+              "a_tail2": "or",
+              "b_head2": "ai"
+            },
+            {
+              "pair": "shedy qokedy",
+              "test_n": 21,
+              "total_bits": 6.005,
+              "contrib": 0.000241,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "ol olsheey",
+              "test_n": 2,
+              "total_bits": 4.57,
+              "contrib": 0.000184,
+              "a_tail2": "ol",
+              "b_head2": "ol"
+            },
+            {
+              "pair": "chol daiin",
+              "test_n": 34,
+              "total_bits": 4.474,
+              "contrib": 0.00018,
+              "a_tail2": "ol",
+              "b_head2": "da"
+            },
+            {
+              "pair": "daiin odar",
+              "test_n": 2,
+              "total_bits": 4.159,
+              "contrib": 0.000167,
+              "a_tail2": "in",
+              "b_head2": "od"
+            },
+            {
+              "pair": "chey qol",
+              "test_n": 8,
+              "total_bits": 4.143,
+              "contrib": 0.000166,
+              "a_tail2": "ey",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "chedy qokain",
+              "test_n": 18,
+              "total_bits": 3.955,
+              "contrib": 0.000159,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "chedy qokeey",
+              "test_n": 19,
+              "total_bits": 3.818,
+              "contrib": 0.000153,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "daiin dal",
+              "test_n": 12,
+              "total_bits": 3.8,
+              "contrib": 0.000153,
+              "a_tail2": "in",
+              "b_head2": "da"
+            },
+            {
+              "pair": "chey kal",
+              "test_n": 3,
+              "total_bits": 3.784,
+              "contrib": 0.000152,
+              "a_tail2": "ey",
+              "b_head2": "ka"
+            },
+            {
+              "pair": "qol chedy",
+              "test_n": 19,
+              "total_bits": 3.716,
+              "contrib": 0.000149,
+              "a_tail2": "ol",
+              "b_head2": "ch"
+            },
+            {
+              "pair": "ain okan",
+              "test_n": 2,
+              "total_bits": 3.709,
+              "contrib": 0.000149,
+              "a_tail2": "in",
+              "b_head2": "ok"
+            },
+            {
+              "pair": "shedy qokaiin",
+              "test_n": 18,
+              "total_bits": 3.669,
+              "contrib": 0.000147,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "shedy qokeedy",
+              "test_n": 16,
+              "total_bits": 3.395,
+              "contrib": 0.000136,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "sho ykeey",
+              "test_n": 3,
+              "total_bits": 3.359,
+              "contrib": 0.000135,
+              "a_tail2": "ho",
+              "b_head2": "yk"
+            },
+            {
+              "pair": "chedy qol",
+              "test_n": 14,
+              "total_bits": 3.357,
+              "contrib": 0.000135,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "chor ckhhy",
+              "test_n": 2,
+              "total_bits": 3.309,
+              "contrib": 0.000133,
+              "a_tail2": "or",
+              "b_head2": "ck"
+            },
+            {
+              "pair": "daiin cthor",
+              "test_n": 8,
+              "total_bits": 3.055,
+              "contrib": 0.000123,
+              "a_tail2": "in",
+              "b_head2": "ct"
+            },
+            {
+              "pair": "daiin otam",
+              "test_n": 4,
+              "total_bits": 3.047,
+              "contrib": 0.000122,
+              "a_tail2": "in",
+              "b_head2": "ot"
+            },
+            {
+              "pair": "qokedy shedy",
+              "test_n": 9,
+              "total_bits": 3.03,
+              "contrib": 0.000122,
+              "a_tail2": "dy",
+              "b_head2": "sh"
+            }
+          ],
+          "top15_sum_contrib": 0.00252,
+          "n_unique_test_pairs": 14529,
+          "n_positive_gain_types": 645,
+          "n_negative_gain_types": 13884
+        },
+        "perm_null": {
+          "n_perm": 200,
+          "obs": -0.000171,
+          "perm_null_mean": -0.006269,
+          "perm_null_sd": 0.000855,
+          "perm_null_p95": -0.005066,
+          "excess_above_null": 0.006098,
+          "z_above_null": 7.14,
+          "p_perm": 0.00498
+        }
+      },
+      "bnd2_no_short": {
+        "eval": {
+          "G": -0.000246,
+          "n_pairs": 21587,
+          "per_stratum": {
+            "A_1": {
+              "G": 0.000213,
+              "n": 6105
+            },
+            "B_2": {
+              "G": 0.000147,
+              "n": 7037
+            },
+            "B_3": {
+              "G": -0.000963,
+              "n": 7875
+            },
+            "B_5": {
+              "G": -0.000126,
+              "n": 570
+            }
+          }
+        },
+        "perm_null": {
+          "n_perm": 200,
+          "obs": -0.000246,
+          "perm_null_mean": -0.005513,
+          "perm_null_sd": 0.000865,
+          "perm_null_p95": -0.00421,
+          "excess_above_null": 0.005267,
+          "z_above_null": 6.09,
+          "p_perm": 0.00498
+        }
+      },
+      "ALL3_LHI_len3_bnd2": {
+        "eval": {
+          "G": -0.00077,
+          "n_pairs": 19321,
+          "per_stratum": {
+            "A_1_H": {
+              "G": 0.001037,
+              "n": 4466
+            },
+            "A_1_P": {
+              "G": -0.0023,
+              "n": 1516
+            },
+            "B_2_B": {
+              "G": 0.000189,
+              "n": 4071
+            },
+            "B_2_H": {
+              "G": -0.001829,
+              "n": 1403
+            },
+            "B_3_S": {
+              "G": -0.001864,
+              "n": 7507
+            },
+            "B_5_H": {
+              "G": -0.000652,
+              "n": 358
+            }
+          },
+          "top_pairs": [
+            {
+              "pair": "chedy qokeey",
+              "test_n": 19,
+              "total_bits": 3.811,
+              "contrib": 0.000197,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "chey qol",
+              "test_n": 8,
+              "total_bits": 3.78,
+              "contrib": 0.000196,
+              "a_tail2": "ey",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "ain okan",
+              "test_n": 2,
+              "total_bits": 3.312,
+              "contrib": 0.000171,
+              "a_tail2": "in",
+              "b_head2": "ok"
+            },
+            {
+              "pair": "chey kal",
+              "test_n": 3,
+              "total_bits": 3.148,
+              "contrib": 0.000163,
+              "a_tail2": "ey",
+              "b_head2": "ka"
+            },
+            {
+              "pair": "chol daiin",
+              "test_n": 33,
+              "total_bits": 2.794,
+              "contrib": 0.000145,
+              "a_tail2": "ol",
+              "b_head2": "da"
+            },
+            {
+              "pair": "shedy qokedy",
+              "test_n": 20,
+              "total_bits": 2.771,
+              "contrib": 0.000143,
+              "a_tail2": "dy",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "shey qokain",
+              "test_n": 18,
+              "total_bits": 2.754,
+              "contrib": 0.000143,
+              "a_tail2": "ey",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "daiin qokor",
+              "test_n": 3,
+              "total_bits": 2.723,
+              "contrib": 0.000141,
+              "a_tail2": "in",
+              "b_head2": "qo"
+            },
+            {
+              "pair": "daiin chckhy",
+              "test_n": 8,
+              "total_bits": 2.671,
+              "contrib": 0.000138,
+              "a_tail2": "in",
+              "b_head2": "ch"
+            },
+            {
+              "pair": "qokeedy shdy",
+              "test_n": 2,
+              "total_bits": 2.505,
+              "contrib": 0.00013,
+              "a_tail2": "dy",
+              "b_head2": "sh"
+            },
+            {
+              "pair": "sho otor",
+              "test_n": 2,
+              "total_bits": 2.48,
+              "contrib": 0.000128,
+              "a_tail2": "ho",
+              "b_head2": "ot"
+            },
+            {
+              "pair": "qokeey lsheey",
+              "test_n": 3,
+              "total_bits": 2.39,
+              "contrib": 0.000124,
+              "a_tail2": "ey",
+              "b_head2": "ls"
+            },
+            {
+              "pair": "qol chedy",
+              "test_n": 18,
+              "total_bits": 2.341,
+              "contrib": 0.000121,
+              "a_tail2": "ol",
+              "b_head2": "ch"
+            },
+            {
+              "pair": "daiin chkaiin",
+              "test_n": 3,
+              "total_bits": 2.289,
+              "contrib": 0.000118,
+              "a_tail2": "in",
+              "b_head2": "ch"
+            },
+            {
+              "pair": "daiin cthor",
+              "test_n": 8,
+              "total_bits": 2.243,
+              "contrib": 0.000116,
+              "a_tail2": "in",
+              "b_head2": "ct"
+            },
+            {
+              "pair": "daiin chcthy",
+              "test_n": 4,
+              "total_bits": 2.227,
+              "contrib": 0.000115,
+              "a_tail2": "in",
+              "b_head2": "ch"
+            },
+            {
+              "pair": "chor sheey",
+              "test_n": 3,
+              "total_bits": 2.137,
+              "contrib": 0.000111,
+              "a_tail2": "or",
+              "b_head2": "sh"
+            },
+            {
+              "pair": "qokedy shedy",
+              "test_n": 9,
+              "total_bits": 1.906,
+              "contrib": 9.9e-05,
+              "a_tail2": "dy",
+              "b_head2": "sh"
+            },
+            {
+              "pair": "daiin dam",
+              "test_n": 7,
+              "total_bits": 1.796,
+              "contrib": 9.3e-05,
+              "a_tail2": "in",
+              "b_head2": "da"
+            },
+            {
+              "pair": "daiin dal",
+              "test_n": 9,
+              "total_bits": 1.754,
+              "contrib": 9.1e-05,
+              "a_tail2": "in",
+              "b_head2": "da"
+            }
+          ],
+          "top15_sum_contrib": 0.002174,
+          "n_unique_test_pairs": 10489,
+          "n_positive_gain_types": 399,
+          "n_negative_gain_types": 10090
+        },
+        "perm_null": {
+          "n_perm": 200,
+          "obs": -0.00077,
+          "perm_null_mean": -0.004308,
+          "perm_null_sd": 0.000767,
+          "perm_null_p95": -0.003134,
+          "excess_above_null": 0.003538,
+          "z_above_null": 4.61,
+          "p_perm": 0.00498
+        }
+      }
+    }
+  },
+  "comma_vs_dot_top_pairs": {
+    "total_prose_dot_pairs": 27321,
+    "total_prose_comma_pairs": 2423,
+    "comma_frac_all_prose": 0.0815,
+    "target_pair_separators": {
+      "or aiin": {
+        "dot": 28,
+        "comma": 26
+      },
+      "s aiin": {
+        "dot": 28,
+        "comma": 27
+      },
+      "ol sheey": {
+        "dot": 7,
+        "comma": 4
+      },
+      "ol shedy": {
+        "dot": 16,
+        "comma": 8
+      },
+      "ol olaiin": {
+        "dot": 5,
+        "comma": 1
+      },
+      "shedy qokedy": {
+        "dot": 20,
+        "comma": 1
+      },
+      "chedy qokain": {
+        "dot": 18,
+        "comma": 0
+      },
+      "chedy qokeey": {
+        "dot": 19,
+        "comma": 0
+      },
+      "chedy qol": {
+        "dot": 12,
+        "comma": 1
+      },
+      "shedy qokeedy": {
+        "dot": 15,
+        "comma": 0
+      },
+      "shedy qokaiin": {
+        "dot": 17,
+        "comma": 0
+      },
+      "daiin cthor": {
+        "dot": 8,
+        "comma": 0
+      },
+      "daiin cthol": {
+        "dot": 7,
+        "comma": 0
+      },
+      "chol daiin": {
+        "dot": 27,
+        "comma": 6
+      },
+      "chey kal": {
+        "dot": 2,
+        "comma": 1
+      },
+      "chey kain": {
+        "dot": 3,
+        "comma": 3
+      },
+      "qol chedy": {
+        "dot": 13,
+        "comma": 2
+      },
+      "daiin chckhy": {
+        "dot": 9,
+        "comma": 0
+      }
+    }
+  },
+  "step2_encoder_boundary_audit": {
+    "latin": {
+      "n_func_words_mapped": 38,
+      "MI_morphClass_to_tail2": 2.0387,
+      "H_morphClass": 3.6901,
+      "frac_morph_info_in_tail2": 0.5525,
+      "MI_isFunc_to_head2": 0.4062,
+      "frac_func_starting_qo_ch_sh": 0.1853,
+      "MI_tail2_to_head2_before_calligraphy": 0.2224
+    },
+    "italian": {
+      "n_func_words_mapped": 34,
+      "MI_morphClass_to_tail2": 1.669,
+      "H_morphClass": 3.7329,
+      "frac_morph_info_in_tail2": 0.4471,
+      "MI_isFunc_to_head2": 0.411,
+      "frac_func_starting_qo_ch_sh": 0.3474,
+      "MI_tail2_to_head2_before_calligraphy": 0.171
+    }
+  },
+  "demanding_class_a_stress_test": {
+    "Class_B_Step2": {
+      "n_seeds": 10,
+      "M1_configs": {
+        "base_LH_bnd1": {
+          "mean": -0.003327,
+          "sd": 0.000941,
+          "min": -0.004528,
+          "max": -0.001582,
+          "seed0_perm_null_mean": -0.004052,
+          "seed0_excess_above_null": 0.00142
+        },
+        "sec_LHI_bnd1": {
+          "mean": -0.002657,
+          "sd": 0.000431,
+          "min": -0.0033,
+          "max": -0.001945,
+          "seed0_perm_null_mean": -0.003102,
+          "seed0_excess_above_null": 0.000772
+        },
+        "no_short_len3_bnd1": {
+          "mean": -0.002622,
+          "sd": 0.000762,
+          "min": -0.00345,
+          "max": -0.001221,
+          "seed0_perm_null_mean": -0.002927,
+          "seed0_excess_above_null": 0.000289
+        },
+        "bnd2_LH": {
+          "mean": -0.004183,
+          "sd": 0.0009,
+          "min": -0.005077,
+          "max": -0.002404,
+          "seed0_perm_null_mean": -0.004744,
+          "seed0_excess_above_null": 0.000751
+        },
+        "bnd2_no_short": {
+          "mean": -0.002875,
+          "sd": 0.000748,
+          "min": -0.003817,
+          "max": -0.001585,
+          "seed0_perm_null_mean": -0.003167,
+          "seed0_excess_above_null": 0.000231
+        },
+        "ALL3_LHI_len3_bnd2": {
+          "mean": -0.002261,
+          "sd": 0.000375,
+          "min": -0.002844,
+          "max": -0.00152,
+          "seed0_perm_null_mean": -0.002442,
+          "seed0_excess_above_null": 0.000206
+        }
+      },
+      "invariants_5seeds": {
+        "I1_S0_wb_h2": 2.0381,
+        "I1_S0_wb_k_star": 2.0,
+        "I1_S0_wb_delta_2_3": 0.0131,
+        "I1_S0_kn_gain_2_3": 0.0082,
+        "I1_S4_wb_k_star": 2.0,
+        "I1_S4_wb_delta_2_3": 0.0597,
+        "I1_S4_kn_gain_2_3": -0.0201,
+        "I2_B_S0_fano": 0.5985,
+        "I3_MI_1char_B": 0.1101,
+        "I3_MI_2char_B_mm": 0.2453
+      }
+    },
+    "ClassA_Step2_Latin": {
+      "n_seeds": 10,
+      "M1_configs": {
+        "base_LH_bnd1": {
+          "mean": 0.009091,
+          "sd": 0.002777,
+          "min": 0.004495,
+          "max": 0.012691,
+          "seed0_perm_null_mean": -0.006703,
+          "seed0_excess_above_null": 0.018971
+        },
+        "sec_LHI_bnd1": {
+          "mean": 0.005423,
+          "sd": 0.002319,
+          "min": 0.000577,
+          "max": 0.008603,
+          "seed0_perm_null_mean": -0.005059,
+          "seed0_excess_above_null": 0.013662
+        },
+        "no_short_len3_bnd1": {
+          "mean": 0.010442,
+          "sd": 0.001963,
+          "min": 0.007024,
+          "max": 0.01351,
+          "seed0_perm_null_mean": -0.001633,
+          "seed0_excess_above_null": 0.015143
+        },
+        "bnd2_LH": {
+          "mean": 0.006845,
+          "sd": 0.002568,
+          "min": 0.002504,
+          "max": 0.010394,
+          "seed0_perm_null_mean": -0.006984,
+          "seed0_excess_above_null": 0.016659
+        },
+        "bnd2_no_short": {
+          "mean": 0.009052,
+          "sd": 0.001764,
+          "min": 0.005696,
+          "max": 0.0116,
+          "seed0_perm_null_mean": -0.001684,
+          "seed0_excess_above_null": 0.013284
+        },
+        "ALL3_LHI_len3_bnd2": {
+          "mean": 0.005742,
+          "sd": 0.001605,
+          "min": 0.002154,
+          "max": 0.008149,
+          "seed0_perm_null_mean": -0.001237,
+          "seed0_excess_above_null": 0.009386
+        }
+      },
+      "invariants_5seeds": {
+        "I1_S0_wb_h2": 2.1895,
+        "I1_S0_wb_k_star": 3.0,
+        "I1_S0_wb_delta_2_3": -0.036,
+        "I1_S0_kn_gain_2_3": 0.045,
+        "I1_S4_wb_k_star": 2.6,
+        "I1_S4_wb_delta_2_3": -0.0021,
+        "I1_S4_kn_gain_2_3": 0.0335,
+        "I2_B_S0_fano": 0.6589,
+        "I3_MI_1char_B": 0.1018,
+        "I3_MI_2char_B_mm": 0.2071
+      }
+    },
+    "ClassA_Step2_Italian": {
+      "n_seeds": 10,
+      "M1_configs": {
+        "base_LH_bnd1": {
+          "mean": 0.060374,
+          "sd": 0.003865,
+          "min": 0.055892,
+          "max": 0.066962,
+          "seed0_perm_null_mean": -0.010549,
+          "seed0_excess_above_null": 0.071927
+        },
+        "sec_LHI_bnd1": {
+          "mean": 0.04019,
+          "sd": 0.003178,
+          "min": 0.037338,
+          "max": 0.047061,
+          "seed0_perm_null_mean": -0.007887,
+          "seed0_excess_above_null": 0.049972
+        },
+        "no_short_len3_bnd1": {
+          "mean": 0.058775,
+          "sd": 0.004007,
+          "min": 0.053853,
+          "max": 0.065262,
+          "seed0_perm_null_mean": -0.006229,
+          "seed0_excess_above_null": 0.06585
+        },
+        "bnd2_LH": {
+          "mean": 0.049756,
+          "sd": 0.003257,
+          "min": 0.046341,
+          "max": 0.054752,
+          "seed0_perm_null_mean": -0.011842,
+          "seed0_excess_above_null": 0.060604
+        },
+        "bnd2_no_short": {
+          "mean": 0.049278,
+          "sd": 0.003593,
+          "min": 0.044135,
+          "max": 0.05489,
+          "seed0_perm_null_mean": -0.006783,
+          "seed0_excess_above_null": 0.055757
+        },
+        "ALL3_LHI_len3_bnd2": {
+          "mean": 0.032041,
+          "sd": 0.002904,
+          "min": 0.027695,
+          "max": 0.036666,
+          "seed0_perm_null_mean": -0.00506,
+          "seed0_excess_above_null": 0.038024
+        }
+      },
+      "invariants_5seeds": {
+        "I1_S0_wb_h2": 2.0271,
+        "I1_S0_wb_k_star": 3.2,
+        "I1_S0_wb_delta_2_3": -0.0497,
+        "I1_S0_kn_gain_2_3": 0.0603,
+        "I1_S4_wb_k_star": 3.0,
+        "I1_S4_wb_delta_2_3": -0.0424,
+        "I1_S4_kn_gain_2_3": 0.0723,
+        "I2_B_S0_fano": 0.5873,
+        "I3_MI_1char_B": 0.1045,
+        "I3_MI_2char_B_mm": 0.224
+      }
+    },
+    "ClassA_MorphDet_Latin": {
+      "n_seeds": 10,
+      "M1_configs": {
+        "base_LH_bnd1": {
+          "mean": 0.006026,
+          "sd": 0.000858,
+          "min": 0.004735,
+          "max": 0.007115,
+          "seed0_perm_null_mean": -0.004638,
+          "seed0_excess_above_null": 0.011192
+        },
+        "sec_LHI_bnd1": {
+          "mean": 0.00389,
+          "sd": 0.001031,
+          "min": 0.002213,
+          "max": 0.005405,
+          "seed0_perm_null_mean": -0.00358,
+          "seed0_excess_above_null": 0.007953
+        },
+        "no_short_len3_bnd1": {
+          "mean": 0.005955,
+          "sd": 0.000887,
+          "min": 0.004456,
+          "max": 0.007061,
+          "seed0_perm_null_mean": -0.004626,
+          "seed0_excess_above_null": 0.011227
+        },
+        "bnd2_LH": {
+          "mean": 0.004632,
+          "sd": 0.000896,
+          "min": 0.003469,
+          "max": 0.005776,
+          "seed0_perm_null_mean": -0.004931,
+          "seed0_excess_above_null": 0.009938
+        },
+        "bnd2_no_short": {
+          "mean": 0.004589,
+          "sd": 0.000862,
+          "min": 0.003275,
+          "max": 0.005582,
+          "seed0_perm_null_mean": -0.004921,
+          "seed0_excess_above_null": 0.01007
+        },
+        "ALL3_LHI_len3_bnd2": {
+          "mean": 0.002858,
+          "sd": 0.001016,
+          "min": 0.001318,
+          "max": 0.004571,
+          "seed0_perm_null_mean": -0.003755,
+          "seed0_excess_above_null": 0.006746
+        }
+      },
+      "invariants_5seeds": {
+        "I1_S0_wb_h2": 1.818,
+        "I1_S0_wb_k_star": 3.0,
+        "I1_S0_wb_delta_2_3": -0.0533,
+        "I1_S0_kn_gain_2_3": 0.0641,
+        "I1_S4_wb_k_star": 3.0,
+        "I1_S4_wb_delta_2_3": -0.0201,
+        "I1_S4_kn_gain_2_3": 0.043,
+        "I2_B_S0_fano": 0.2404,
+        "I3_MI_1char_B": 0.1452,
+        "I3_MI_2char_B_mm": 0.1974
+      }
+    },
+    "ClassA_MorphDet_Italian": {
+      "n_seeds": 10,
+      "M1_configs": {
+        "base_LH_bnd1": {
+          "mean": 0.056517,
+          "sd": 0.00351,
+          "min": 0.050268,
+          "max": 0.06147,
+          "seed0_perm_null_mean": -0.004204,
+          "seed0_excess_above_null": 0.058994
+        },
+        "sec_LHI_bnd1": {
+          "mean": 0.037929,
+          "sd": 0.003235,
+          "min": 0.03185,
+          "max": 0.042355,
+          "seed0_perm_null_mean": -0.003515,
+          "seed0_excess_above_null": 0.038197
+        },
+        "no_short_len3_bnd1": {
+          "mean": 0.056554,
+          "sd": 0.003505,
+          "min": 0.050325,
+          "max": 0.061479,
+          "seed0_perm_null_mean": -0.004195,
+          "seed0_excess_above_null": 0.058987
+        },
+        "bnd2_LH": {
+          "mean": 0.049126,
+          "sd": 0.002983,
+          "min": 0.044611,
+          "max": 0.052759,
+          "seed0_perm_null_mean": -0.00494,
+          "seed0_excess_above_null": 0.052869
+        },
+        "bnd2_no_short": {
+          "mean": 0.049169,
+          "sd": 0.002981,
+          "min": 0.044648,
+          "max": 0.05279,
+          "seed0_perm_null_mean": -0.004928,
+          "seed0_excess_above_null": 0.05287
+        },
+        "ALL3_LHI_len3_bnd2": {
+          "mean": 0.032543,
+          "sd": 0.00252,
+          "min": 0.028227,
+          "max": 0.03628,
+          "seed0_perm_null_mean": -0.004109,
+          "seed0_excess_above_null": 0.034445
+        }
+      },
+      "invariants_5seeds": {
+        "I1_S0_wb_h2": 1.7121,
+        "I1_S0_wb_k_star": 3.0,
+        "I1_S0_wb_delta_2_3": -0.0892,
+        "I1_S0_kn_gain_2_3": 0.1032,
+        "I1_S4_wb_k_star": 3.0,
+        "I1_S4_wb_delta_2_3": -0.0437,
+        "I1_S4_kn_gain_2_3": 0.0665,
+        "I2_B_S0_fano": 0.2145,
+        "I3_MI_1char_B": 0.1314,
+        "I3_MI_2char_B_mm": 0.2139
+      }
+    },
+    "ClassA_MorphI1_k3_Latin": {
+      "n_seeds": 10,
+      "M1_configs": {
+        "base_LH_bnd1": {
+          "mean": -0.000151,
+          "sd": 0.001016,
+          "min": -0.001939,
+          "max": 0.001478,
+          "seed0_perm_null_mean": -0.003384,
+          "seed0_excess_above_null": 0.003101
+        },
+        "sec_LHI_bnd1": {
+          "mean": -0.000252,
+          "sd": 0.000987,
+          "min": -0.002204,
+          "max": 0.001431,
+          "seed0_perm_null_mean": -0.002607,
+          "seed0_excess_above_null": 0.001632
+        },
+        "no_short_len3_bnd1": {
+          "mean": -0.00027,
+          "sd": 0.00102,
+          "min": -0.002193,
+          "max": 0.001154,
+          "seed0_perm_null_mean": -0.003364,
+          "seed0_excess_above_null": 0.003043
+        },
+        "bnd2_LH": {
+          "mean": -0.001127,
+          "sd": 0.000944,
+          "min": -0.002846,
+          "max": 0.000293,
+          "seed0_perm_null_mean": -0.003729,
+          "seed0_excess_above_null": 0.002582
+        },
+        "bnd2_no_short": {
+          "mean": -0.001178,
+          "sd": 0.000958,
+          "min": -0.002972,
+          "max": 0.000134,
+          "seed0_perm_null_mean": -0.003707,
+          "seed0_excess_above_null": 0.00258
+        },
+        "ALL3_LHI_len3_bnd2": {
+          "mean": -0.000992,
+          "sd": 0.000913,
+          "min": -0.002842,
+          "max": 0.000605,
+          "seed0_perm_null_mean": -0.002858,
+          "seed0_excess_above_null": 0.001359
+        }
+      },
+      "invariants_5seeds": {
+        "I1_S0_wb_h2": 1.7073,
+        "I1_S0_wb_k_star": 3.0,
+        "I1_S0_wb_delta_2_3": -0.0448,
+        "I1_S0_kn_gain_2_3": 0.051,
+        "I1_S4_wb_k_star": 3.0,
+        "I1_S4_wb_delta_2_3": -0.0181,
+        "I1_S4_kn_gain_2_3": 0.0312,
+        "I2_B_S0_fano": 0.2612,
+        "I3_MI_1char_B": 0.1508,
+        "I3_MI_2char_B_mm": 0.205
+      }
+    },
+    "ClassA_MorphI1_k3_Italian": {
+      "n_seeds": 10,
+      "M1_configs": {
+        "base_LH_bnd1": {
+          "mean": 0.011919,
+          "sd": 0.000987,
+          "min": 0.010791,
+          "max": 0.013559,
+          "seed0_perm_null_mean": -0.002833,
+          "seed0_excess_above_null": 0.015077
+        },
+        "sec_LHI_bnd1": {
+          "mean": 0.007978,
+          "sd": 0.001365,
+          "min": 0.005605,
+          "max": 0.009988,
+          "seed0_perm_null_mean": -0.002217,
+          "seed0_excess_above_null": 0.010055
+        },
+        "no_short_len3_bnd1": {
+          "mean": 0.011951,
+          "sd": 0.00096,
+          "min": 0.01085,
+          "max": 0.013499,
+          "seed0_perm_null_mean": -0.00282,
+          "seed0_excess_above_null": 0.015105
+        },
+        "bnd2_LH": {
+          "mean": 0.009712,
+          "sd": 0.000927,
+          "min": 0.008616,
+          "max": 0.011311,
+          "seed0_perm_null_mean": -0.003282,
+          "seed0_excess_above_null": 0.013177
+        },
+        "bnd2_no_short": {
+          "mean": 0.009747,
+          "sd": 0.000907,
+          "min": 0.008672,
+          "max": 0.011349,
+          "seed0_perm_null_mean": -0.003262,
+          "seed0_excess_above_null": 0.013206
+        },
+        "ALL3_LHI_len3_bnd2": {
+          "mean": 0.006378,
+          "sd": 0.00129,
+          "min": 0.004449,
+          "max": 0.008421,
+          "seed0_perm_null_mean": -0.002568,
+          "seed0_excess_above_null": 0.00881
+        }
+      },
+      "invariants_5seeds": {
+        "I1_S0_wb_h2": 1.6972,
+        "I1_S0_wb_k_star": 3.2,
+        "I1_S0_wb_delta_2_3": -0.0687,
+        "I1_S0_kn_gain_2_3": 0.0757,
+        "I1_S4_wb_k_star": 3.0,
+        "I1_S4_wb_delta_2_3": -0.0372,
+        "I1_S4_kn_gain_2_3": 0.0495,
+        "I2_B_S0_fano": 0.2547,
+        "I3_MI_1char_B": 0.1331,
+        "I3_MI_2char_B_mm": 0.2058
+      }
+    },
+    "ClassA_MorphI1_k5_Latin": {
+      "n_seeds": 10,
+      "M1_configs": {
+        "base_LH_bnd1": {
+          "mean": -0.001195,
+          "sd": 0.00082,
+          "min": -0.002436,
+          "max": 2.8e-05,
+          "seed0_perm_null_mean": -0.003384,
+          "seed0_excess_above_null": 0.002215
+        },
+        "sec_LHI_bnd1": {
+          "mean": -0.00107,
+          "sd": 0.000422,
+          "min": -0.001744,
+          "max": -0.000506,
+          "seed0_perm_null_mean": -0.002336,
+          "seed0_excess_above_null": 0.001626
+        },
+        "no_short_len3_bnd1": {
+          "mean": -0.001261,
+          "sd": 0.000835,
+          "min": -0.002554,
+          "max": 6.5e-05,
+          "seed0_perm_null_mean": -0.003345,
+          "seed0_excess_above_null": 0.00214
+        },
+        "bnd2_LH": {
+          "mean": -0.001935,
+          "sd": 0.000747,
+          "min": -0.003136,
+          "max": -0.000833,
+          "seed0_perm_null_mean": -0.003702,
+          "seed0_excess_above_null": 0.001822
+        },
+        "bnd2_no_short": {
+          "mean": -0.001999,
+          "sd": 0.000755,
+          "min": -0.003306,
+          "max": -0.000877,
+          "seed0_perm_null_mean": -0.003664,
+          "seed0_excess_above_null": 0.001803
+        },
+        "ALL3_LHI_len3_bnd2": {
+          "mean": -0.001555,
+          "sd": 0.000335,
+          "min": -0.002293,
+          "max": -0.001191,
+          "seed0_perm_null_mean": -0.002572,
+          "seed0_excess_above_null": 0.001381
+        }
+      },
+      "invariants_5seeds": {
+        "I1_S0_wb_h2": 1.7334,
+        "I1_S0_wb_k_star": 3.0,
+        "I1_S0_wb_delta_2_3": -0.0469,
+        "I1_S0_kn_gain_2_3": 0.0524,
+        "I1_S4_wb_k_star": 3.0,
+        "I1_S4_wb_delta_2_3": -0.0213,
+        "I1_S4_kn_gain_2_3": 0.0347,
+        "I2_B_S0_fano": 0.2615,
+        "I3_MI_1char_B": 0.1496,
+        "I3_MI_2char_B_mm": 0.2064
+      }
+    },
+    "ClassA_MorphI1_k5_Italian": {
+      "n_seeds": 10,
+      "M1_configs": {
+        "base_LH_bnd1": {
+          "mean": 0.006071,
+          "sd": 0.001126,
+          "min": 0.004689,
+          "max": 0.007761,
+          "seed0_perm_null_mean": -0.003103,
+          "seed0_excess_above_null": 0.009151
+        },
+        "sec_LHI_bnd1": {
+          "mean": 0.004155,
+          "sd": 0.000985,
+          "min": 0.002667,
+          "max": 0.005722,
+          "seed0_perm_null_mean": -0.002314,
+          "seed0_excess_above_null": 0.006425
+        },
+        "no_short_len3_bnd1": {
+          "mean": 0.006033,
+          "sd": 0.001106,
+          "min": 0.004619,
+          "max": 0.007713,
+          "seed0_perm_null_mean": -0.003096,
+          "seed0_excess_above_null": 0.009116
+        },
+        "bnd2_LH": {
+          "mean": 0.004634,
+          "sd": 0.001038,
+          "min": 0.003225,
+          "max": 0.006226,
+          "seed0_perm_null_mean": -0.003487,
+          "seed0_excess_above_null": 0.008112
+        },
+        "bnd2_no_short": {
+          "mean": 0.004578,
+          "sd": 0.001002,
+          "min": 0.003276,
+          "max": 0.006173,
+          "seed0_perm_null_mean": -0.003482,
+          "seed0_excess_above_null": 0.008006
+        },
+        "ALL3_LHI_len3_bnd2": {
+          "mean": 0.003074,
+          "sd": 0.000907,
+          "min": 0.001676,
+          "max": 0.004534,
+          "seed0_perm_null_mean": -0.00259,
+          "seed0_excess_above_null": 0.00549
+        }
+      },
+      "invariants_5seeds": {
+        "I1_S0_wb_h2": 1.7241,
+        "I1_S0_wb_k_star": 3.4,
+        "I1_S0_wb_delta_2_3": -0.0783,
+        "I1_S0_kn_gain_2_3": 0.0844,
+        "I1_S4_wb_k_star": 3.0,
+        "I1_S4_wb_delta_2_3": -0.0442,
+        "I1_S4_kn_gain_2_3": 0.0579,
+        "I2_B_S0_fano": 0.269,
+        "I3_MI_1char_B": 0.1366,
+        "I3_MI_2char_B_mm": 0.204
+      }
+    }
+  }
+}
