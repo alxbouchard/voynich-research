@@ -128,7 +128,7 @@ We expected *it crosses* for the three hands together. We also expected hand 3 a
 | Distance 5 to 8 | 1.017 | 5 (−23 to 32) | 1.015 | 4 (−24 to 31) |
 | Distance 9 to 16 | 0.960 | −13 (−42 to 16) | 1.003 | 1 (−27 to 29) |
 
-What stops, if anything does, comes from lines one or two lines away.
+What stops, if anything does, seems to come from lines one or two lines away. The margins are wide.
 
 | Books, 40 of each | Stops, %, median | Share as low as the manuscript | R (words) as low | R (habits) as low |
 |---|---:|---:|---:|---:|

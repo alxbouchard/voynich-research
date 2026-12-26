@@ -2,7 +2,7 @@
 
 25 décembre 2026. [Protocole publié avant l’épreuve](PROTOCOLE.md) · [Méthode, en anglais](METHODS.md) · [Résultats](RESULTAT.json) · [Essais](ESSAIS.json) · [Calculs ajoutés après coup](APRES_COUP.json)
 
-**Non, elle passe.** Les mots d’un paragraphe ressemblent presque autant à ceux du paragraphe voisin qu’aux leurs. Cette épreuve ne donne donc aucun indice sûr d’un sujet qui changerait avec le paragraphe.
+**Non, elle passe.** Les mots d’un paragraphe ressemblent presque autant à ceux du paragraphe voisin qu’à ceux de leur propre paragraphe. Cette épreuve ne donne donc aucun indice sûr d’un sujet qui changerait avec le paragraphe.
 
 **Le scribe ne repart pas à neuf non plus.** Ses habitudes les plus ordinaires restent presque les mêmes d’un paragraphe à l’autre.
 
@@ -42,7 +42,7 @@ Pour le manuscrit, la part exacte est mal connue : entre 0 et 31 %. Aucun des 
 ## Ce que cela dit de la fabrication
 
 - **Le paragraphe marque la page, il change peu les mots.** Il a sa grande lettre et sa première ligne à part (règles [7 et 8](../../docs/REGLES_DES_SCRIBES.md)). Mais les mots continuent à peu près comme avant.
-- **Commencer un paragraphe n’est pas un nouveau départ pour la main.** Nous avons fait 120 faux livres où elle change d’habitudes à chaque paragraphe, plus ou moins fort. Dans tous, cela se voit plus que dans le manuscrit (après coup).
+- **Commencer un paragraphe n’est pas un nouveau départ pour la main.** Ses paires de signes les plus ordinaires se ressemblent autant des deux côtés : 16 % de plus qu’entre feuilles différentes, dans le même paragraphe comme dans le voisin. Nous avons fait 120 faux livres où la main change d’habitudes à chaque paragraphe, plus ou moins fort. Dans tous, cela se voit plus que dans le manuscrit (après coup).
 - **Le scribe ne puise pas seulement dans le paragraphe qu’il écrit.** Nous avons fait 40 faux livres ainsi. Tous penchent plus que le manuscrit (après coup).
 
 Restent au moins trois explications, que cette épreuve ne sépare pas : une main qui change peu à peu, des morceaux repris dans toute la page, ou un livre dont les paragraphes voisins parlent de choses proches. Toute explication du manuscrit devra donner cette ressemblance qui traverse les paragraphes.
