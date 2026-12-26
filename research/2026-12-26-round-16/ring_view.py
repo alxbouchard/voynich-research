@@ -33,13 +33,18 @@ if __name__=='__main__':
 # Radius centres for the narrow strips. Each head gets an approximate radius
 # solely for the sensitivity check after moving the origin.
 RADIUS={'f71r':(1050,620),'f71v':(820,495),'f72r1':(790,435),'f72r3':(795,440),
-        'f72v3':(890,575),'f72v2':(955,680),'f73r':(910,520),'f73v':(885,550)}
-def sheet(p,dest):
+        'f72v3':(1180,757),'f72v2':(1060,680),'f73r':(910,520),'f73v':(885,550)}
+def sheet(p,dest,contrast=False):
     v=Image.new('RGB',(1100,4*158),'white')
     d=ImageDraw.Draw(v)
     for j,(b,n) in enumerate(RINGS[p]):
         r=RADIUS[p][j]
         a=polar(p,r-112,r+112,2000,116)
+        if contrast:
+            # Contrast only for faint head localization. No modifications to source.
+            grey=np.asarray(a.convert("L"),dtype=np.float32)
+            local=cv2.GaussianBlur(grey,(0,0),6.0)
+            a=Image.fromarray(np.uint8(np.clip(210+(grey-local)*5,0,255))).convert('RGB')
         for h in range(2):
             y=(2*j+h)*158
             x0=h*1000
@@ -56,6 +61,8 @@ def sheet(p,dest):
                 if x%50==0:
                     for a0 in [y+1,y+139]:
                         d.text((50+x-10,a0),str(x0+x),fill='black')
-    v.save(dest/(p+'.png'))
+    v.save(dest/(p+('_contrast' if contrast else '')+'.png'))
 if __name__=='__main__' and sys.argv[1]=='sheets':
-    for p in RINGS:sheet(p,dest)
+    for p in RINGS:
+        sheet(p,dest)
+        if p in ('f72v3','f72v2','f73v'):sheet(p,dest,True)
