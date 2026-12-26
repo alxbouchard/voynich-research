@@ -78,7 +78,22 @@ def casser(nom):
     r["signes faciles à confondre réunis"] = rapports(feuillets(Q)); r["autres hauteurs"] = {}
     for h in (1, 4, 6, 12, 16):
         P.HAUTEURS = h; r["autres hauteurs"][str(h)] = rapports(feuillets(P.pages(nom)))
+    P.HAUTEURS = 1; Q = P.pages(nom)
+    r["repère pris dans le même cahier"] = {P.NOMS[g]: meme_cahier(Q[g]) for g in (("1", "H"), ("3", "S"))}
     return nom, r
+
+
+def meme_cahier(p):
+    """Le repère vient des autres feuilles du même cahier, à la même place dans le paragraphe (trop peu de lignes pour garder aussi la hauteur)."""
+    C, S = defaultdict(list), {}
+    for pg in p.values():
+        C[pg[0]["feuille"][0]].append(pg)
+    for q, l in C.items():
+        f = [c for c in P.feuillets(p)[0] if c[0][0]["feuille"][0] == q]
+        if f and len({pg[0]["feuille"] for pg in l}) > 1:
+            S.update({k: t for k, t in P.peser(f, l, *P.CADRANS["principal"]).items() if t[4]})
+    face = lambda i: trois(*A.sans_une(lambda t: math.log(t[i] / t[i + 1]), S))
+    return {"feuilles": len(S), "même face": face(0), "autre face": face(2), "rapport": trois(*A.sans_une(A.rapport, S))}
 
 
 def fragile(_):

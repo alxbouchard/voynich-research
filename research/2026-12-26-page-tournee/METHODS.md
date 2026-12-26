@@ -1,6 +1,6 @@
 # Methods · When the leaf is turned, does the likeness of nearby words cross to the other side?
 
-**Published before any line of a recto was compared with its verso.** The sections *Results* and *After the fact*, this line and the last command were added later. [Report, in French](RAPPORT.md) · [Protocol, in French](PROTOCOLE.md) · [Program](page_tournee.py) · [Second program](recompte.py) · [Trials](ESSAIS.json) · [Results](RESULTAT.json) · [After the fact](APRES_COUP.json)
+**Published before any line of a recto was compared with its verso.** The sections *Results* and *After the fact*, this line, the last command and its running time were added later. [Report, in French](RAPPORT.md) · [Protocol, in French](PROTOCOLE.md) · [Program](page_tournee.py) · [Second program](recompte.py) · [Trials](ESSAIS.json) · [Results](RESULTAT.json) · [After the fact](APRES_COUP.json)
 
 ## Idea
 
@@ -144,6 +144,7 @@ Chosen after seeing the answer. They prove nothing. All in [APRES_COUP.json](APR
 - **One folded sheet removed.** *It drops* holds 29 times of 29, *it crosses* 12 of 12. The difference between plants and no plants holds only 19 times of 41, the change of habits 16 of 29.
 - **Hand 1 carries the drop.** 30 of its 45 leaves lean to the same side in ZL, 32 in IT. Hand 2 shows no drop on its ten plant leaves (R below 1). Hand 1 against hand 2, plants: ratio of the two R 1.12 [1.04, 1.20] and 1.12 [1.00, 1.25].
 - **Other settings.** With 1, 4, 6, 12 or 16 heights, or after merging signs that are easily confused (`a` and `o`, `ch` and `sh`, `r` and `s`, all tall letters, `m` and `g`), plants stay surely above 1 and pages without plants do not.
+- **Same quire.** With the reference taken from other sheets of the same quire (same place in the paragraph, too few lines to keep the height), the other side stays surely above 1 in hand 1: 1.08 [1.02, 1.13] in ZL, 1.07 [1.02, 1.12] in IT. The drop stays too (R 1.08 in both). What crosses is more than the style of a quire. All bath sheets, and all star sheets but one, already belong to a single quire.
 - **Distance.** With plants, R is 1.06 at 1 to 4 lines, 1.05 at 5 to 8 and 1.09 at 9 to 14 (ZL). The drop is not confined to near lines.
 - **Layout.** Shuffling the real words between pages while keeping their exact rank from both ends of the line gives a mean R of 0.998 and 0.996 with plants, never above 1.020 in 40 draws.
 - **Weak point.** Against the same pages cut at a paragraph, the ratio of the two R is 1.03 [0.96, 1.10] and 1.03 [0.96, 1.11] with plants. Turning the leaf is not surely more than changing paragraph.

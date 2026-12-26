@@ -76,6 +76,7 @@ Tourner la feuille, c’est aussi changer de paragraphe. Dans les pages de plant
 - **Second programme** : 287 valeurs refaites, 0 différente. Il est du même auteur que le premier. Ce n’est donc pas une relecture indépendante.
 - **Une feuille pliée retirée** (après coup) : « elle baisse » tient 29 fois sur 29, « elle passe » 12 fois sur 12. Pour les habitudes, la réponse est plus fragile : 16 fois sur 29.
 - **La mise en page** (après coup) : quand on bat les vrais mots en gardant leur place exacte dans la ligne, la balance reste droite.
+- **Le style du cahier** (après coup) : comparé aux seules feuilles de son cahier, le verso du scribe 1 ressemble encore au recto, 7 à 8 % de plus. Ce qui passe n’est donc pas seulement un style commun au cahier.
 - **Autres réglages** (après coup) : de 1 à 16 hauteurs dans la page, signes faciles à confondre réunis. La baisse reste sûre avec des plantes, absente sans plante.
 - **Feuillet par feuillet** (après coup) : chez le scribe 1, 30 feuillets sur 45 penchent vers la même face dans ZL, 32 dans IT.
 - **Ce que nous attendions** : « elle baisse » dans les pages de plantes, et c’est arrivé.
