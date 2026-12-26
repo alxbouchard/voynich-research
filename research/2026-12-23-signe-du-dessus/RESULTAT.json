@@ -1,0 +1,445 @@
+{
+ "début de la ligne, mêmes lignes": {
+  "ZL": {
+   "paires": 186,
+   "feuilles": 23,
+   "vus": 5,
+   "attendus": 21.6,
+   "score": 0.231,
+   "marge": [
+    0.046,
+    0.463
+   ]
+  },
+  "IT": {
+   "paires": 189,
+   "feuilles": 24,
+   "vus": 5,
+   "attendus": 22.2,
+   "score": 0.226,
+   "marge": [
+    0.047,
+    0.426
+   ]
+  }
+ },
+ "après un dessin": {
+  "ZL": {
+   "paires": 187,
+   "feuilles": 23,
+   "vus": 31,
+   "attendus": 37.2,
+   "score": 0.834,
+   "marge": [
+    0.606,
+    1.059
+   ]
+  },
+  "IT": {
+   "paires": 189,
+   "feuilles": 24,
+   "vus": 33,
+   "attendus": 39.7,
+   "score": 0.83,
+   "marge": [
+    0.636,
+    1.014
+   ]
+  },
+  "verdict": "indécis",
+  "précision": "aucune"
+ },
+ "au milieu, sous un autre mot": {
+  "ZL": {
+   "paires": 1452,
+   "feuilles": 27,
+   "vus": 246,
+   "attendus": 232.9,
+   "score": 1.056,
+   "marge": [
+    0.957,
+    1.188
+   ]
+  },
+  "IT": {
+   "paires": 1307,
+   "feuilles": 27,
+   "vus": 217,
+   "attendus": 210.6,
+   "score": 1.03,
+   "marge": [
+    0.932,
+    1.165
+   ]
+  },
+  "verdict": "non",
+  "précision": "aucune"
+ },
+ "réponses encore possibles": [
+  "à chaque départ",
+  "au début de la ligne surtout"
+ ],
+ "mesures secondaires": {
+  "après un dessin, mots bien alignés": {
+   "ZL": {
+    "paires": 120,
+    "feuilles": 22,
+    "vus": 21,
+    "attendus": 24.3,
+    "score": 0.863,
+    "marge": [
+     0.546,
+     1.152
+    ]
+   },
+   "IT": {
+    "paires": 107,
+    "feuilles": 21,
+    "vus": 20,
+    "attendus": 22.5,
+    "score": 0.889,
+    "marge": [
+     0.589,
+     1.159
+    ]
+   },
+   "verdict": "indécis"
+  },
+  "après un dessin, hasard de la règle 6": {
+   "ZL": {
+    "paires": 187,
+    "feuilles": 23,
+    "vus": 31,
+    "attendus": 38.7,
+    "score": 0.8,
+    "marge": [
+     0.636,
+     0.929
+    ]
+   },
+   "IT": {
+    "paires": 189,
+    "feuilles": 24,
+    "vus": 33,
+    "attendus": 39.4,
+    "score": 0.838,
+    "marge": [
+     0.685,
+     0.973
+    ]
+   }
+  },
+  "du début de la ligne au dessin": {
+   "ZL": {
+    "paires": 273,
+    "feuilles": 24,
+    "vus": 51,
+    "attendus": 42.5,
+    "score": 1.201,
+    "marge": [
+     0.914,
+     1.487
+    ]
+   },
+   "IT": {
+    "paires": 284,
+    "feuilles": 25,
+    "vus": 51,
+    "attendus": 43.9,
+    "score": 1.163,
+    "marge": [
+     0.909,
+     1.411
+    ]
+   }
+  },
+  "du dessin au début de la ligne suivante": {
+   "ZL": {
+    "paires": 248,
+    "feuilles": 23,
+    "vus": 28,
+    "attendus": 37.8,
+    "score": 0.741,
+    "marge": [
+     0.482,
+     1.039
+    ]
+   },
+   "IT": {
+    "paires": 258,
+    "feuilles": 25,
+    "vus": 30,
+    "attendus": 39.2,
+    "score": 0.766,
+    "marge": [
+     0.5,
+     1.064
+    ]
+   }
+  },
+  "au milieu, mots décalés de deux à quatre signes": {
+   "ZL": {
+    "paires": 2434,
+    "feuilles": 27,
+    "vus": 443,
+    "attendus": 386.7,
+    "score": 1.146,
+    "marge": [
+     1.032,
+     1.269
+    ]
+   },
+   "IT": {
+    "paires": 2186,
+    "feuilles": 27,
+    "vus": 407,
+    "attendus": 348.0,
+    "score": 1.17,
+    "marge": [
+     1.042,
+     1.314
+    ]
+   }
+  },
+  "au milieu, score des mots alignés divisé par celui des mots décalés": {
+   "ZL": {
+    "rapport": 0.922,
+    "marge": [
+     0.799,
+     1.074
+    ]
+   },
+   "IT": {
+    "rapport": 0.881,
+    "marge": [
+     0.758,
+     1.025
+    ]
+   }
+  },
+  "scribe 2, après un dessin": {
+   "ZL": {
+    "paires": 60,
+    "feuilles": 6,
+    "vus": 11,
+    "attendus": 8.3,
+    "score": 1.327,
+    "marge": [
+     0.939,
+     1.863
+    ]
+   },
+   "IT": {
+    "paires": 57,
+    "feuilles": 6,
+    "vus": 9,
+    "attendus": 6.9,
+    "score": 1.312,
+    "marge": [
+     0.834,
+     2.218
+    ]
+   }
+  },
+  "scribe 2, au milieu, sous un autre mot": {
+   "ZL": {
+    "paires": 1467,
+    "feuilles": 12,
+    "vus": 315,
+    "attendus": 276.8,
+    "score": 1.138,
+    "marge": [
+     0.932,
+     1.33
+    ]
+   },
+   "IT": {
+    "paires": 1341,
+    "feuilles": 12,
+    "vus": 285,
+    "attendus": 255.7,
+    "score": 1.115,
+    "marge": [
+     0.914,
+     1.298
+    ]
+   }
+  },
+  "scribe 3, au milieu, sous un autre mot": {
+   "ZL": {
+    "paires": 1976,
+    "feuilles": 8,
+    "vus": 351,
+    "attendus": 340.1,
+    "score": 1.032,
+    "marge": [
+     0.946,
+     1.151
+    ]
+   },
+   "IT": {
+    "paires": 1723,
+    "feuilles": 8,
+    "vus": 318,
+    "attendus": 300.0,
+    "score": 1.06,
+    "marge": [
+     0.966,
+     1.166
+    ]
+   }
+  },
+  "part des mélanges aussi pauvres en répétitions": {
+   "après un dessin": {
+    "ZL": 0.085,
+    "IT": 0.065
+   },
+   "au milieu, sous un autre mot": {
+    "ZL": 0.849,
+    "IT": 0.699
+   }
+  },
+  "par signe": {
+   "après un dessin": {
+    "ZL": {
+     "o": {
+      "vus": 3,
+      "attendus": 5.7
+     },
+     "y": {
+      "vus": 7,
+      "attendus": 7.2
+     },
+     "d": {
+      "vus": 9,
+      "attendus": 10.6
+     },
+     "q": {
+      "vus": 0,
+      "attendus": 0.2
+     },
+     "sh": {
+      "vus": 2,
+      "attendus": 1.1
+     },
+     "s": {
+      "vus": 2,
+      "attendus": 2.2
+     },
+     "ch": {
+      "vus": 8,
+      "attendus": 9.8
+     },
+     "autres": {
+      "vus": 0,
+      "attendus": 0.3
+     }
+    },
+    "IT": {
+     "o": {
+      "vus": 5,
+      "attendus": 7.8
+     },
+     "y": {
+      "vus": 6,
+      "attendus": 6.8
+     },
+     "d": {
+      "vus": 9,
+      "attendus": 10.9
+     },
+     "q": {
+      "vus": 0,
+      "attendus": 0
+     },
+     "sh": {
+      "vus": 2,
+      "attendus": 1.0
+     },
+     "s": {
+      "vus": 2,
+      "attendus": 2.5
+     },
+     "ch": {
+      "vus": 9,
+      "attendus": 10.4
+     },
+     "autres": {
+      "vus": 0,
+      "attendus": 0.3
+     }
+    }
+   },
+   "au milieu, sous un autre mot": {
+    "ZL": {
+     "o": {
+      "vus": 41,
+      "attendus": 45.0
+     },
+     "y": {
+      "vus": 3,
+      "attendus": 4.0
+     },
+     "d": {
+      "vus": 55,
+      "attendus": 44.6
+     },
+     "q": {
+      "vus": 19,
+      "attendus": 19.3
+     },
+     "sh": {
+      "vus": 11,
+      "attendus": 11.0
+     },
+     "s": {
+      "vus": 5,
+      "attendus": 3.2
+     },
+     "ch": {
+      "vus": 90,
+      "attendus": 92.6
+     },
+     "autres": {
+      "vus": 22,
+      "attendus": 13.0
+     }
+    },
+    "IT": {
+     "o": {
+      "vus": 34,
+      "attendus": 38.8
+     },
+     "y": {
+      "vus": 3,
+      "attendus": 4.0
+     },
+     "d": {
+      "vus": 51,
+      "attendus": 42.3
+     },
+     "q": {
+      "vus": 17,
+      "attendus": 17.7
+     },
+     "sh": {
+      "vus": 10,
+      "attendus": 9.8
+     },
+     "s": {
+      "vus": 4,
+      "attendus": 2.8
+     },
+     "ch": {
+      "vus": 78,
+      "attendus": 83.0
+     },
+     "autres": {
+      "vus": 20,
+      "attendus": 12.2
+     }
+    }
+   }
+  }
+ }
+}

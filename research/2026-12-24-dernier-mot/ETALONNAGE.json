@@ -1,0 +1,1451 @@
+{
+ "fichiers lus": {
+  "voynich_20261028/data/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "voynich_20261028/data/IT2a-n.txt": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+  "research/2026-12-22-regles-des-scribes/regles.py": "28f0923395e34edfe7d1b957661462e6226602f39158e55e0f3d33077cb76ed4",
+  "research/2026-12-22-regles-des-scribes/REGLES.json": "a6bd6816b7d0f03b0e79ca924777f4b6bc256f12e58fce43e952d2b122956942"
+ },
+ "livres par geste": 40,
+ "colonnes": [
+  "part lue dans ZL : [au milieu ; 2 livres sur 40 sont en dessous ; un livre sur 40 est au-dessus]",
+  "la même dans IT",
+  "demi-fourchette, ZL puis IT",
+  "fourchettes qui contiennent la valeur du milieu, sur 100 livres, ZL puis IT",
+  "réponses retenues, sur 100 livres"
+ ],
+ "effectifs": {
+  "scribe 1": {
+   "ZL": {
+    "lignes suivies d'une autre": 966,
+    "feuilles": 27,
+    "pages": 111,
+    "mots de l'intérieur": 5067,
+    "dont en m ou g": 97,
+    "ce qu'ils gardent du lien prévu, en % : [tous, ceux dont le premier signe est rare]": {"mot d'avant": [89.9, 75.1], "page": [77.8, 57.6]}
+   },
+   "IT": {
+    "lignes suivies d'une autre": 957,
+    "feuilles": 27,
+    "pages": 111,
+    "mots de l'intérieur": 4996,
+    "dont en m ou g": 97,
+    "ce qu'ils gardent du lien prévu, en % : [tous, ceux dont le premier signe est rare]": {"mot d'avant": [88.6, 71.8], "page": [78.3, 61.3]}
+   }
+  },
+  "scribe 2": {
+   "ZL": {
+    "lignes suivies d'une autre": 788,
+    "feuilles": 12,
+    "pages": 46,
+    "mots de l'intérieur": 6402,
+    "dont en m ou g": 35,
+    "ce qu'ils gardent du lien prévu, en % : [tous, ceux dont le premier signe est rare]": {"mot d'avant": [97.6, 94.9], "page": [77.9, 69.6]}
+   },
+   "IT": {
+    "lignes suivies d'une autre": 783,
+    "feuilles": 12,
+    "pages": 46,
+    "mots de l'intérieur": 6397,
+    "dont en m ou g": 34,
+    "ce qu'ils gardent du lien prévu, en % : [tous, ceux dont le premier signe est rare]": {"mot d'avant": [97.0, 93.3], "page": [77.1, 67.9]}
+   }
+  },
+  "scribe 3": {
+   "ZL": {
+    "lignes suivies d'une autre": 607,
+    "feuilles": 8,
+    "pages": 32,
+    "mots de l'intérieur": 6773,
+    "dont en m ou g": 65,
+    "ce qu'ils gardent du lien prévu, en % : [tous, ceux dont le premier signe est rare]": {"mot d'avant": [96.6, 74.4], "page": [72.0, 49.2]}
+   },
+   "IT": {
+    "lignes suivies d'une autre": 605,
+    "feuilles": 8,
+    "pages": 32,
+    "mots de l'intérieur": 6751,
+    "dont en m ou g": 69,
+    "ce qu'ils gardent du lien prévu, en % : [tous, ceux dont le premier signe est rare]": {"mot d'avant": [96.5, 74.2], "page": [71.7, 46.3]}
+   }
+  }
+ },
+ "témoin : les mots en m ou g de l'intérieur": {
+  "mot d'avant": {
+   "scribe 1": {
+    "ZL": {"mots en m ou g": [107.4, 63.2, 151.5], "autres derniers mots": [94.9, 65.5, 124.2]},
+    "IT": {"mots en m ou g": [103.8, 40.9, 166.6], "autres derniers mots": [93.8, 62.6, 125.0]}
+   },
+   "scribe 2": {
+    "ZL": {"mots en m ou g": [97.3, -2.8, 197.3], "autres derniers mots": [112.1, 97.5, 126.8]},
+    "IT": {"mots en m ou g": [127.0, 54.5, 199.5], "autres derniers mots": [111.8, 93.9, 129.8]}
+   },
+   "scribe 3": {
+    "ZL": {"mots en m ou g": [124.3, 88.1, 160.6], "autres derniers mots": [106.3, 92.5, 120.0]},
+    "IT": {"mots en m ou g": [112.0, 48.9, 175.2], "autres derniers mots": [104.7, 96.0, 113.5]}
+   },
+   "les trois ensemble": {
+    "ZL": {"mots en m ou g": [113.6, 91.4, 135.9], "autres derniers mots": [106.4, 97.6, 115.3]},
+    "IT": {"mots en m ou g": [111.6, 80.3, 142.9], "autres derniers mots": [105.7, 96.3, 115.1]}
+   }
+  },
+  "page": {
+   "scribe 1": {
+    "ZL": {"mots en m ou g": [80.4, -17.0, 177.7], "autres derniers mots": [117.1, 93.9, 140.3]},
+    "IT": {"mots en m ou g": [71.2, -14.1, 156.5], "autres derniers mots": [109.8, 89.5, 130.2]}
+   },
+   "scribe 2": {
+    "ZL": {"mots en m ou g": [66.1, -97.3, 229.4], "autres derniers mots": [129.0, 101.7, 156.4]},
+    "IT": {"mots en m ou g": [101.5, -59.7, 262.7], "autres derniers mots": [118.4, 101.8, 135.0]}
+   },
+   "scribe 3": {
+    "ZL": {"mots en m ou g": [117.6, -83.1, 318.4], "autres derniers mots": [107.2, 81.9, 132.4]},
+    "IT": {"mots en m ou g": [140.3, -43.1, 323.6], "autres derniers mots": [103.9, 67.6, 140.1]}
+   },
+   "les trois ensemble": {
+    "ZL": {"mots en m ou g": [90.0, 31.5, 148.5], "autres derniers mots": [119.8, 108.1, 131.6]},
+    "IT": {"mots en m ou g": [97.2, 42.0, 152.5], "autres derniers mots": [112.1, 101.5, 122.7]}
+   }
+  },
+  "devant": {
+   "scribe 1": {
+    "ZL": {"r, l ou n": [72.9, 38.0, 107.9], "y": [16.2, -10.8, 43.3], "mot entier": [4.0, -6.0, 14.0], "autre": [6.8, -26.2, 39.8]},
+    "IT": {"r, l ou n": [78.5, 43.3, 113.8], "y": [9.6, -20.9, 40.1], "mot entier": [3.1, -4.2, 10.4], "autre": [8.8, -20.1, 37.8]}
+   },
+   "scribe 2": {
+    "ZL": {"r, l ou n": [84.2, 53.1, 115.3], "y": [1.7, -8.3, 11.8], "mot entier": [3.2, -4.3, 10.7], "autre": [10.9, -16.0, 37.7]},
+    "IT": {"r, l ou n": [83.8, 63.2, 104.4], "y": [11.4, -9.6, 32.3], "mot entier": [0.0, -4.6, 4.6], "autre": [4.8, -10.9, 20.5]}
+   },
+   "scribe 3": {
+    "ZL": {"r, l ou n": [80.9, 57.1, 104.8], "y": [8.9, -5.9, 23.7], "mot entier": [10.2, -0.7, 21.1], "autre": [0.0, 0.0, 0.0]},
+    "IT": {"r, l ou n": [75.4, 55.4, 95.4], "y": [6.6, -8.0, 21.2], "mot entier": [15.1, 3.7, 26.6], "autre": [2.9, -5.3, 11.0]}
+   }
+  }
+ },
+ "1. à sa place ? mot d'avant": {
+  "scribe 1": {
+   "r, l ou n remplacé": [[102, 64, 122], [106, 76, 137], [52, 53], [98, 100], {"indécis": 68, "à sa place": 32}],
+   "y remplacé": [[99, 63, 135], [106, 65, 140], [50, 52], [98, 98], {"indécis": 52, "à sa place": 48}],
+   "mot entier puis am": [[100, 62, 129], [102, 68, 135], [51, 53], [95, 95], {"indécis": 65, "à sa place": 35}],
+   "mot entier puis dam": [[93, 72, 131], [96, 71, 133], [52, 53], [100, 100], {"indécis": 75, "à sa place": 25}],
+   "mot sans sa fin puis am": [[90, 59, 128], [98, 59, 126], [50, 49], [98, 98], {"indécis": 72, "à sa place": 28}],
+   "mot coupé puis am": [[98, 57, 120], [96, 58, 141], [54, 55], [100, 100], {"indécis": 72, "à sa place": 28}],
+   "réserve": [[3, -38, 34], [5, -41, 37], [47, 53], [95, 90], {"indécis": 68, "pas à sa place": 32}],
+   "réserve de sa feuille": [[-8, -30, 13], [-14, -50, 20], [41, 63], [100, 100], {"indécis": 60, "pas à sa place": 40}],
+   "petite réserve": [[-2, -61, 70], [-5, -55, 62], [63, 59], [90, 95], {"indécis": 60, "pas à sa place": 40}],
+   "réserve, le même mot sur toute la page": [[-4, -48, 42], [-6, -57, 38], [52, 60], [95, 92], {"indécis": 58, "pas à sa place": 42}],
+   "mot pris sur la page": [[1, -37, 40], [-1, -40, 42], [43, 45], [98, 98], {"pas à sa place": 52, "indécis": 48}],
+   "mot accordé au voisin": [[124, 89, 153], [124, 92, 156], [51, 52], [100, 100], {"à sa place": 75, "indécis": 25}],
+   "mot inventé puis am": [[7, -34, 34], [2, -42, 34], [47, 52], [95, 95], {"indécis": 62, "pas à sa place": 38}],
+   "un signe devant, et r, l ou n remplacé": [[6, -67, 74], [8, -56, 77], [74, 82], [98, 90], {"indécis": 85, "pas à sa place": 15}],
+   "réserve, le mieux placé de trois mots": [[136, 113, 167], [140, 100, 178], [54, 57], [100, 100], {"à sa place": 92, "indécis": 8}],
+   "am après y, dam ailleurs": [[-100, -113, -83], [-102, -114, -83], [28, 28], [100, 100], {"pas à sa place": 100}],
+   "3/4 r, l ou n, 1/4 réserve": [[83, 42, 135], [86, 43, 136], [51, 53], [92, 88], {"indécis": 80, "à sa place": 20}],
+   "1/2 r, l ou n, 1/2 réserve": [[47, 12, 66], [53, 19, 84], [53, 54], [100, 98], {"indécis": 98, "pas à sa place": 2}],
+   "1/4 r, l ou n, 3/4 réserve": [[28, -4, 60], [33, -5, 58], [50, 53], [100, 100], {"indécis": 90, "pas à sa place": 10}],
+   "1/2 r, l ou n, 1/2 y": [[95, 66, 141], [97, 73, 147], [50, 48], [98, 92], {"indécis": 65, "à sa place": 35}],
+   "1/2 r, l ou n, 1/2 mot entier": [[91, 60, 125], [98, 56, 135], [56, 57], [100, 98], {"indécis": 82, "à sa place": 18}],
+   "1/2 r, l ou n, 1/2 mot coupé": [[99, 63, 126], [101, 69, 131], [51, 51], [98, 98], {"indécis": 60, "à sa place": 40}],
+   "1/2 r, l ou n, 1/2 mot sans sa fin": [[94, 70, 136], [100, 78, 126], [54, 55], [98, 100], {"indécis": 68, "à sa place": 32}],
+   "r, l ou n ou réserve, une feuille sur deux": [[49, 12, 91], [50, 17, 92], [55, 59], [95, 98], {"indécis": 98, "à sa place": 2}],
+   "r, l, n ou y remplacé, sept fois sur dix dans un mot en o": [
+    [92, 51, 143],
+    [93, 50, 146],
+    [88, 87],
+    [100, 100],
+    {"indécis": 92, "à sa place": 8}
+   ],
+   "r, l, n ou y remplacé, seulement dans les mots en o": [[null, null, null], [-89, -607, 113], [null, 492], [100, 100], {"indécis": 100}],
+   "ol ou or remplacé par am": [[77, 50, 114], [78, 57, 119], [47, 49], [100, 100], {"indécis": 88, "à sa place": 12}],
+   "ol ou or remplacé par am, sauf dans les mots ol et or": [[93, 56, 125], [92, 54, 124], [57, 58], [100, 100], {"indécis": 78, "à sa place": 22}],
+   "dy remplacé par am": [[94, 71, 140], [103, 59, 158], [89, 94], [100, 100], {"indécis": 95, "à sa place": 5}],
+   "edy remplacé par am": [[null, -7504, null], [140, -4242, null], [null, null], [100, 100], {"indécis": 100}],
+   "r, l ou n remplacé, mots courts surtout": [[104, 72, 131], [111, 77, 145], [49, 53], [95, 98], {"indécis": 55, "à sa place": 45}],
+   "r, l ou n remplacé, certaines pages surtout": [[97, 62, 139], [101, 66, 134], [56, 58], [98, 95], {"indécis": 72, "à sa place": 28}],
+   "r, l ou n remplacé, après y surtout": [[108, 57, 143], [114, 64, 149], [57, 54], [98, 92], {"indécis": 52, "à sa place": 48}],
+   "réserve, certaines pages surtout": [[-3, -35, 33], [-4, -40, 36], [51, 55], [100, 98], {"pas à sa place": 52, "indécis": 48}],
+   "réserve, après y surtout": [[8, -44, 61], [0, -58, 69], [60, 67], [95, 95], {"indécis": 72, "pas à sa place": 28}],
+   "r, l ou n remplacé ; un autre dernier mot sur deux est pris au hasard": [
+    [101, 70, 132],
+    [110, 81, 139],
+    [52, 52],
+    [95, 100],
+    {"indécis": 50, "à sa place": 50}
+   ],
+   "1/2 r, l ou n, 1/2 réserve ; un autre dernier mot sur deux est pris au hasard": [
+    [46, 8, 79],
+    [52, 17, 96],
+    [47, 52],
+    [98, 95],
+    {"indécis": 98, "pas à sa place": 2}
+   ],
+   "réserve ; un autre dernier mot sur deux est pris au hasard": [
+    [4, -29, 46],
+    [3, -30, 70],
+    [47, 51],
+    [92, 92],
+    {"indécis": 80, "pas à sa place": 20}
+   ]
+  },
+  "scribe 2": {
+   "r, l ou n remplacé": [[98, 79, 112], [97, 78, 114], [32, 32], [100, 100], {"à sa place": 80, "indécis": 20}],
+   "y remplacé": [[108, 91, 131], [108, 92, 133], [35, 35], [100, 100], {"à sa place": 92, "indécis": 8}],
+   "mot entier puis am": [[107, 86, 126], [108, 85, 127], [30, 31], [100, 100], {"à sa place": 85, "indécis": 15}],
+   "mot entier puis dam": [[105, 79, 124], [105, 76, 123], [34, 35], [98, 98], {"à sa place": 88, "indécis": 12}],
+   "mot sans sa fin puis am": [[87, 69, 104], [87, 70, 108], [34, 32], [100, 100], {"à sa place": 62, "indécis": 38}],
+   "mot coupé puis am": [[103, 87, 131], [102, 87, 128], [33, 33], [98, 98], {"à sa place": 88, "indécis": 12}],
+   "réserve": [[1, -40, 39], [-4, -33, 34], [41, 45], [95, 98], {"pas à sa place": 55, "indécis": 45}],
+   "réserve de sa feuille": [[5, -50, 81], [3, -59, 79], [74, 77], [98, 100], {"indécis": 65, "pas à sa place": 35}],
+   "petite réserve": [[-1, -26, 31], [3, -26, 32], [35, 36], [98, 95], {"pas à sa place": 62, "indécis": 38}],
+   "réserve, le même mot sur toute la page": [[5, -33, 31], [4, -30, 25], [47, 47], [95, 98], {"indécis": 60, "pas à sa place": 40}],
+   "mot pris sur la page": [[0, -16, 30], [0, -14, 31], [36, 36], [95, 92], {"pas à sa place": 70, "indécis": 30}],
+   "mot accordé au voisin": [[104, 84, 123], [102, 84, 124], [39, 38], [95, 95], {"à sa place": 78, "indécis": 22}],
+   "mot inventé puis am": [[-3, -28, 32], [-3, -27, 31], [34, 33], [90, 92], {"pas à sa place": 75, "indécis": 25}],
+   "un signe devant, et r, l ou n remplacé": [[7, -49, 51], [6, -56, 45], [59, 62], [92, 92], {"indécis": 68, "pas à sa place": 32}],
+   "réserve, le mieux placé de trois mots": [[126, 102, 146], [121, 97, 142], [47, 46], [100, 98], {"à sa place": 82, "indécis": 18}],
+   "am après y, dam ailleurs": [[-141, -173, -118], [-138, -173, -115], [22, 22], [85, 80], {"pas à sa place": 100}],
+   "3/4 r, l ou n, 1/4 réserve": [[82, 60, 106], [81, 61, 104], [35, 35], [95, 95], {"indécis": 58, "à sa place": 42}],
+   "1/2 r, l ou n, 1/2 réserve": [[68, 42, 86], [65, 44, 88], [40, 40], [95, 92], {"indécis": 95, "à sa place": 5}],
+   "1/4 r, l ou n, 3/4 réserve": [[35, 4, 71], [32, 4, 68], [47, 46], [100, 95], {"indécis": 90, "pas à sa place": 10}],
+   "1/2 r, l ou n, 1/2 y": [[109, 82, 126], [107, 81, 125], [35, 35], [95, 95], {"à sa place": 80, "indécis": 20}],
+   "1/2 r, l ou n, 1/2 mot entier": [[104, 87, 116], [102, 88, 116], [33, 34], [100, 100], {"à sa place": 90, "indécis": 10}],
+   "1/2 r, l ou n, 1/2 mot coupé": [[100, 74, 123], [97, 69, 120], [36, 38], [98, 100], {"à sa place": 72, "indécis": 28}],
+   "1/2 r, l ou n, 1/2 mot sans sa fin": [[93, 77, 110], [92, 80, 109], [33, 34], [100, 100], {"à sa place": 60, "indécis": 40}],
+   "r, l ou n ou réserve, une feuille sur deux": [[65, 37, 85], [64, 34, 87], [58, 58], [100, 100], {"indécis": 100}],
+   "r, l, n ou y remplacé, sept fois sur dix dans un mot en o": [
+    [104, 76, 130],
+    [102, 73, 132],
+    [63, 61],
+    [98, 100],
+    {"indécis": 70, "à sa place": 30}
+   ],
+   "r, l, n ou y remplacé, seulement dans les mots en o": [[null, null, null], [null, 82, null], [null, null], [100, 68], {"indécis": 100}],
+   "ol ou or remplacé par am": [[80, 60, 100], [81, 57, 101], [34, 37], [95, 98], {"indécis": 68, "à sa place": 32}],
+   "ol ou or remplacé par am, sauf dans les mots ol et or": [[96, 75, 124], [95, 70, 122], [48, 50], [92, 95], {"indécis": 62, "à sa place": 38}],
+   "dy remplacé par am": [[116, 93, 136], [118, 94, 139], [34, 34], [95, 92], {"à sa place": 90, "indécis": 10}],
+   "edy remplacé par am": [[119, 94, 138], [118, 94, 138], [35, 35], [98, 95], {"à sa place": 98, "indécis": 2}],
+   "r, l ou n remplacé, mots courts surtout": [[97, 82, 115], [98, 83, 118], [33, 33], [98, 100], {"à sa place": 80, "indécis": 20}],
+   "r, l ou n remplacé, certaines pages surtout": [[98, 82, 119], [100, 84, 118], [32, 33], [98, 98], {"à sa place": 80, "indécis": 20}],
+   "r, l ou n remplacé, après y surtout": [[98, 66, 124], [98, 71, 125], [53, 51], [100, 100], {"indécis": 58, "à sa place": 42}],
+   "réserve, certaines pages surtout": [[9, -29, 40], [10, -28, 36], [41, 41], [90, 92], {"indécis": 58, "pas à sa place": 42}],
+   "réserve, après y surtout": [[11, -28, 49], [11, -30, 41], [60, 65], [95, 95], {"indécis": 80, "pas à sa place": 20}],
+   "r, l ou n remplacé ; un autre dernier mot sur deux est pris au hasard": [
+    [102, 85, 119],
+    [102, 83, 116],
+    [34, 36],
+    [100, 100],
+    {"à sa place": 85, "indécis": 15}
+   ],
+   "1/2 r, l ou n, 1/2 réserve ; un autre dernier mot sur deux est pris au hasard": [
+    [62, 34, 86],
+    [60, 34, 86],
+    [38, 38],
+    [95, 100],
+    {"indécis": 100}
+   ],
+   "réserve ; un autre dernier mot sur deux est pris au hasard": [
+    [-3, -21, 24],
+    [1, -30, 28],
+    [43, 41],
+    [98, 100],
+    {"indécis": 60, "pas à sa place": 40}
+   ]
+  },
+  "scribe 3": {
+   "r, l ou n remplacé": [[100, 86, 116], [100, 90, 116], [31, 31], [100, 100], {"à sa place": 90, "indécis": 10}],
+   "y remplacé": [[104, 85, 122], [102, 82, 119], [33, 31], [92, 95], {"à sa place": 88, "indécis": 12}],
+   "mot entier puis am": [[99, 86, 118], [100, 88, 123], [32, 33], [100, 100], {"à sa place": 82, "indécis": 18}],
+   "mot entier puis dam": [[99, 73, 115], [97, 76, 120], [34, 34], [95, 95], {"à sa place": 70, "indécis": 30}],
+   "mot sans sa fin puis am": [[98, 80, 115], [98, 78, 115], [33, 32], [100, 100], {"à sa place": 82, "indécis": 18}],
+   "mot coupé puis am": [[94, 79, 119], [95, 77, 117], [29, 30], [95, 90], {"à sa place": 80, "indécis": 20}],
+   "réserve": [[-2, -21, 20], [0, -19, 19], [32, 35], [98, 98], {"pas à sa place": 82, "indécis": 18}],
+   "réserve de sa feuille": [[-5, -23, 15], [-7, -25, 17], [32, 34], [100, 100], {"pas à sa place": 92, "indécis": 8}],
+   "petite réserve": [[2, -28, 26], [3, -28, 23], [42, 43], [100, 98], {"pas à sa place": 50, "indécis": 50}],
+   "réserve, le même mot sur toute la page": [[-3, -21, 37], [-3, -21, 34], [43, 44], [98, 95], {"pas à sa place": 75, "indécis": 25}],
+   "mot pris sur la page": [[3, -18, 27], [2, -16, 29], [32, 32], [95, 95], {"pas à sa place": 68, "indécis": 32}],
+   "mot accordé au voisin": [[101, 89, 123], [102, 87, 125], [34, 34], [92, 92], {"à sa place": 90, "indécis": 10}],
+   "mot inventé puis am": [[-3, -22, 29], [-2, -24, 30], [31, 32], [88, 88], {"pas à sa place": 78, "indécis": 22}],
+   "un signe devant, et r, l ou n remplacé": [[1, -27, 27], [2, -33, 30], [38, 40], [92, 90], {"pas à sa place": 62, "indécis": 38}],
+   "réserve, le mieux placé de trois mots": [[125, 112, 141], [124, 114, 140], [32, 34], [98, 98], {"à sa place": 100}],
+   "am après y, dam ailleurs": [[-127, -138, -117], [-128, -138, -120], [15, 16], [95, 95], {"pas à sa place": 100}],
+   "3/4 r, l ou n, 1/4 réserve": [[75, 55, 94], [80, 55, 98], [31, 34], [95, 98], {"indécis": 65, "à sa place": 35}],
+   "1/2 r, l ou n, 1/2 réserve": [[49, 27, 70], [52, 26, 73], [33, 35], [98, 95], {"indécis": 98, "pas à sa place": 2}],
+   "1/4 r, l ou n, 3/4 réserve": [[20, 2, 51], [22, 3, 49], [31, 30], [92, 95], {"indécis": 62, "pas à sa place": 38}],
+   "1/2 r, l ou n, 1/2 y": [[102, 79, 121], [103, 80, 122], [34, 34], [100, 100], {"à sa place": 82, "indécis": 18}],
+   "1/2 r, l ou n, 1/2 mot entier": [[102, 80, 121], [104, 80, 116], [37, 36], [100, 98], {"à sa place": 78, "indécis": 22}],
+   "1/2 r, l ou n, 1/2 mot coupé": [[100, 81, 113], [102, 81, 115], [33, 34], [100, 100], {"à sa place": 80, "indécis": 20}],
+   "1/2 r, l ou n, 1/2 mot sans sa fin": [[100, 87, 113], [100, 86, 114], [33, 32], [100, 98], {"à sa place": 92, "indécis": 8}],
+   "r, l ou n ou réserve, une feuille sur deux": [[51, 34, 71], [54, 40, 75], [59, 60], [100, 100], {"indécis": 100}],
+   "r, l, n ou y remplacé, sept fois sur dix dans un mot en o": [
+    [104, 74, 131],
+    [99, 73, 124],
+    [52, 50],
+    [100, 100],
+    {"indécis": 50, "à sa place": 50}
+   ],
+   "r, l, n ou y remplacé, seulement dans les mots en o": [[null, null, null], [164, -123, null], [null, 398], [100, 72], {"indécis": 100}],
+   "ol ou or remplacé par am": [[81, 46, 103], [81, 52, 110], [49, 48], [98, 100], {"indécis": 82, "à sa place": 18}],
+   "ol ou or remplacé par am, sauf dans les mots ol et or": [[106, 66, 150], [106, 69, 145], [69, 64], [100, 100], {"indécis": 68, "à sa place": 32}],
+   "dy remplacé par am": [[100, 74, 123], [100, 73, 124], [40, 39], [95, 92], {"à sa place": 70, "indécis": 30}],
+   "edy remplacé par am": [[108, 80, 131], [105, 80, 130], [52, 50], [98, 100], {"à sa place": 50, "indécis": 50}],
+   "r, l ou n remplacé, mots courts surtout": [[100, 87, 114], [102, 88, 113], [30, 31], [100, 100], {"à sa place": 92, "indécis": 8}],
+   "r, l ou n remplacé, certaines pages surtout": [[98, 82, 114], [101, 85, 116], [31, 30], [100, 100], {"à sa place": 88, "indécis": 12}],
+   "r, l ou n remplacé, après y surtout": [[101, 86, 125], [103, 90, 128], [34, 33], [100, 98], {"à sa place": 88, "indécis": 12}],
+   "réserve, certaines pages surtout": [[1, -22, 17], [-2, -22, 27], [32, 32], [100, 95], {"pas à sa place": 88, "indécis": 12}],
+   "réserve, après y surtout": [[5, -33, 30], [7, -39, 28], [43, 43], [95, 92], {"indécis": 52, "pas à sa place": 48}],
+   "r, l ou n remplacé ; un autre dernier mot sur deux est pris au hasard": [
+    [99, 85, 118],
+    [102, 89, 117],
+    [31, 33],
+    [98, 100],
+    {"à sa place": 88, "indécis": 12}
+   ],
+   "1/2 r, l ou n, 1/2 réserve ; un autre dernier mot sur deux est pris au hasard": [
+    [50, 34, 73],
+    [53, 39, 75],
+    [32, 34],
+    [90, 92],
+    {"indécis": 98, "à sa place": 2}
+   ],
+   "réserve ; un autre dernier mot sur deux est pris au hasard": [
+    [5, -14, 24],
+    [2, -12, 22],
+    [29, 32],
+    [92, 100],
+    {"indécis": 62, "pas à sa place": 38}
+   ]
+  },
+  "les trois ensemble": {
+   "r, l ou n remplacé": [[98, 88, 108], [99, 91, 112], [17, 18], [100, 100], {"à sa place": 100}],
+   "y remplacé": [[104, 90, 118], [104, 89, 118], [19, 19], [98, 98], {"à sa place": 100}],
+   "mot entier puis am": [[102, 92, 117], [102, 94, 117], [18, 18], [100, 100], {"à sa place": 100}],
+   "mot entier puis dam": [[97, 85, 116], [99, 85, 115], [19, 19], [90, 95], {"à sa place": 98, "indécis": 2}],
+   "mot sans sa fin puis am": [[91, 83, 105], [93, 84, 104], [18, 18], [100, 98], {"à sa place": 100}],
+   "mot coupé puis am": [[97, 86, 112], [98, 88, 110], [17, 18], [98, 95], {"à sa place": 100}],
+   "réserve": [[-1, -15, 20], [0, -13, 19], [19, 20], [95, 95], {"pas à sa place": 100}],
+   "réserve de sa feuille": [[-6, -20, 7], [-6, -23, 16], [19, 22], [98, 95], {"pas à sa place": 100}],
+   "petite réserve": [[0, -21, 22], [1, -22, 21], [22, 21], [88, 90], {"pas à sa place": 100}],
+   "réserve, le même mot sur toute la page": [[-4, -17, 20], [-4, -19, 20], [24, 25], [100, 92], {"pas à sa place": 98, "indécis": 2}],
+   "mot pris sur la page": [[2, -8, 22], [2, -8, 22], [17, 18], [92, 92], {"pas à sa place": 100}],
+   "mot accordé au voisin": [[106, 95, 121], [106, 96, 120], [19, 20], [95, 98], {"à sa place": 100}],
+   "mot inventé puis am": [[0, -19, 21], [-1, -18, 20], [18, 18], [85, 82], {"pas à sa place": 100}],
+   "un signe devant, et r, l ou n remplacé": [[4, -23, 25], [4, -24, 26], [25, 26], [88, 82], {"pas à sa place": 98, "indécis": 2}],
+   "réserve, le mieux placé de trois mots": [[127, 117, 140], [126, 115, 138], [21, 22], [100, 100], {"à sa place": 100}],
+   "am après y, dam ailleurs": [[-124, -137, -118], [-125, -136, -118], [10, 10], [85, 88], {"pas à sa place": 100}],
+   "3/4 r, l ou n, 1/4 réserve": [[78, 67, 98], [80, 69, 97], [18, 18], [95, 95], {"à sa place": 82, "indécis": 18}],
+   "1/2 r, l ou n, 1/2 réserve": [[53, 38, 69], [57, 40, 72], [20, 21], [95, 92], {"indécis": 98, "à sa place": 2}],
+   "1/4 r, l ou n, 3/4 réserve": [[26, 16, 40], [27, 15, 41], [19, 19], [100, 95], {"pas à sa place": 55, "indécis": 45}],
+   "1/2 r, l ou n, 1/2 y": [[102, 88, 115], [102, 87, 117], [18, 18], [95, 98], {"à sa place": 100}],
+   "1/2 r, l ou n, 1/2 mot entier": [[98, 88, 110], [100, 90, 113], [19, 19], [100, 100], {"à sa place": 100}],
+   "1/2 r, l ou n, 1/2 mot coupé": [[97, 88, 111], [99, 88, 113], [19, 19], [100, 100], {"à sa place": 100}],
+   "1/2 r, l ou n, 1/2 mot sans sa fin": [[95, 87, 105], [96, 88, 107], [18, 18], [100, 100], {"à sa place": 100}],
+   "r, l ou n ou réserve, une feuille sur deux": [[55, 41, 67], [58, 42, 70], [29, 30], [100, 100], {"indécis": 100}],
+   "r, l, n ou y remplacé, sept fois sur dix dans un mot en o": [
+    [99, 84, 119],
+    [98, 87, 119],
+    [31, 30],
+    [100, 100],
+    {"à sa place": 98, "indécis": 2}
+   ],
+   "r, l, n ou y remplacé, seulement dans les mots en o": [[null, null, null], [14, -259, 88], [null, 223], [100, 100], {"indécis": 100}],
+   "ol ou or remplacé par am": [[80, 65, 90], [81, 66, 95], [21, 22], [100, 100], {"à sa place": 70, "indécis": 30}],
+   "ol ou or remplacé par am, sauf dans les mots ol et or": [[97, 80, 116], [96, 81, 116], [29, 29], [98, 100], {"à sa place": 92, "indécis": 8}],
+   "dy remplacé par am": [[109, 94, 122], [109, 95, 124], [23, 22], [98, 98], {"à sa place": 100}],
+   "edy remplacé par am": [[114, 94, 130], [113, 94, 129], [null, 26], [100, 100], {"indécis": 80, "à sa place": 20}],
+   "r, l ou n remplacé, mots courts surtout": [[101, 91, 108], [101, 92, 114], [17, 17], [98, 100], {"à sa place": 100}],
+   "r, l ou n remplacé, certaines pages surtout": [[97, 87, 111], [99, 87, 113], [18, 18], [98, 98], {"à sa place": 100}],
+   "r, l ou n remplacé, après y surtout": [[103, 88, 115], [104, 92, 115], [22, 21], [100, 100], {"à sa place": 100}],
+   "réserve, certaines pages surtout": [[1, -15, 16], [2, -13, 17], [19, 20], [92, 98], {"pas à sa place": 100}],
+   "réserve, après y surtout": [[8, -24, 31], [6, -22, 25], [26, 27], [88, 90], {"pas à sa place": 88, "indécis": 12}],
+   "r, l ou n remplacé ; un autre dernier mot sur deux est pris au hasard": [[100, 92, 111], [101, 95, 119], [17, 18], [98, 98], {"à sa place": 100}],
+   "1/2 r, l ou n, 1/2 réserve ; un autre dernier mot sur deux est pris au hasard": [
+    [52, 41, 66],
+    [55, 44, 68],
+    [19, 20],
+    [98, 95],
+    {"indécis": 95, "à sa place": 5}
+   ],
+   "réserve ; un autre dernier mot sur deux est pris au hasard": [
+    [4, -8, 16],
+    [1, -11, 18],
+    [19, 19],
+    [98, 98],
+    {"pas à sa place": 58, "indécis": 42}
+   ],
+   "r, l ou n remplacé, sauf le scribe 1 : réserve": [[83, 74, 91], [85, 76, 96], [17, 17], [100, 100], {"à sa place": 98, "indécis": 2}],
+   "r, l ou n remplacé, sauf le scribe 2 : réserve": [[75, 62, 88], [76, 64, 90], [21, 21], [100, 100], {"à sa place": 55, "indécis": 45}],
+   "r, l ou n remplacé, sauf le scribe 3 : réserve": [[51, 41, 66], [54, 43, 69], [20, 20], [98, 98], {"indécis": 98, "à sa place": 2}]
+  }
+ },
+ "1. à sa place ? page": {
+  "scribe 1": {
+   "r, l ou n remplacé": [[120, 84, 169], [114, 77, 174], [56, 53], [98, 98], {"à sa place": 55, "indécis": 45}],
+   "y remplacé": [[100, 56, 141], [103, 66, 154], [51, 51], [98, 92], {"indécis": 52, "à sa place": 48}],
+   "mot entier puis am": [[111, 74, 149], [103, 74, 147], [51, 49], [95, 95], {"indécis": 55, "à sa place": 45}],
+   "mot entier puis dam": [[99, 65, 136], [99, 71, 141], [48, 48], [95, 98], {"indécis": 60, "à sa place": 40}],
+   "mot sans sa fin puis am": [[104, 66, 146], [105, 62, 144], [50, 50], [92, 98], {"indécis": 55, "à sa place": 45}],
+   "mot coupé puis am": [[104, 75, 136], [101, 75, 137], [49, 49], [98, 100], {"indécis": 55, "à sa place": 45}],
+   "réserve": [[1, -37, 51], [6, -38, 57], [53, 55], [95, 95], {"indécis": 60, "pas à sa place": 40}],
+   "réserve de sa feuille": [[110, 81, 144], [157, 123, 195], [118, 128], [100, 100], {"indécis": 98, "à sa place": 2}],
+   "petite réserve": [[4, -51, 50], [5, -50, 51], [61, 62], [95, 95], {"indécis": 72, "pas à sa place": 28}],
+   "réserve, le même mot sur toute la page": [[-6, -56, 63], [-7, -65, 64], [73, 73], [95, 95], {"indécis": 62, "pas à sa place": 38}],
+   "mot pris sur la page": [[193, 173, 223], [195, 167, 226], [58, 60], [100, 100], {"à sa place": 100}],
+   "mot accordé au voisin": [[5, -33, 67], [5, -32, 62], [50, 51], [90, 92], {"indécis": 68, "pas à sa place": 32}],
+   "mot inventé puis am": [[1, -34, 59], [6, -33, 57], [52, 52], [92, 95], {"indécis": 65, "pas à sa place": 35}],
+   "un signe devant, et r, l ou n remplacé": [[3, -38, 42], [7, -34, 41], [52, 50], [92, 95], {"indécis": 70, "pas à sa place": 30}],
+   "réserve, le mieux placé de trois mots": [[180, 129, 214], [177, 127, 211], [50, 52], [95, 92], {"à sa place": 100}],
+   "am après y, dam ailleurs": [[-9, -48, 37], [-3, -44, 38], [67, 68], [100, 100], {"indécis": 78, "pas à sa place": 22}],
+   "3/4 r, l ou n, 1/4 réserve": [[92, 36, 129], [85, 40, 134], [50, 50], [88, 92], {"indécis": 78, "à sa place": 22}],
+   "1/2 r, l ou n, 1/2 réserve": [[57, 23, 114], [51, 19, 106], [52, 54], [92, 98], {"indécis": 98, "à sa place": 2}],
+   "1/4 r, l ou n, 3/4 réserve": [[28, -22, 72], [30, -32, 59], [52, 54], [92, 92], {"indécis": 90, "pas à sa place": 10}],
+   "1/2 r, l ou n, 1/2 y": [[105, 81, 149], [115, 78, 146], [51, 52], [98, 95], {"à sa place": 55, "indécis": 45}],
+   "1/2 r, l ou n, 1/2 mot entier": [[109, 72, 156], [106, 52, 142], [51, 52], [90, 95], {"à sa place": 55, "indécis": 45}],
+   "1/2 r, l ou n, 1/2 mot coupé": [[122, 71, 155], [114, 71, 154], [54, 54], [92, 95], {"à sa place": 60, "indécis": 40}],
+   "1/2 r, l ou n, 1/2 mot sans sa fin": [[109, 73, 135], [101, 67, 128], [52, 50], [100, 100], {"à sa place": 52, "indécis": 48}],
+   "r, l ou n ou réserve, une feuille sur deux": [[63, 13, 111], [56, 17, 103], [62, 62], [95, 95], {"indécis": 100}],
+   "r, l, n ou y remplacé, sept fois sur dix dans un mot en o": [
+    [117, 65, 160],
+    [113, 63, 159],
+    [82, 79],
+    [98, 98],
+    {"indécis": 75, "à sa place": 25}
+   ],
+   "r, l, n ou y remplacé, seulement dans les mots en o": [[null, null, null], [135, 12, 219], [null, 265], [100, 100], {"indécis": 100}],
+   "ol ou or remplacé par am": [[107, 65, 154], [107, 69, 149], [48, 48], [95, 98], {"à sa place": 52, "indécis": 48}],
+   "ol ou or remplacé par am, sauf dans les mots ol et or": [[122, 74, 166], [114, 80, 160], [54, 57], [98, 98], {"à sa place": 58, "indécis": 42}],
+   "dy remplacé par am": [[132, 55, 179], [129, 67, 179], [87, 91], [98, 100], {"indécis": 78, "à sa place": 22}],
+   "edy remplacé par am": [[null, -1843, null], [262, 17, null], [null, null], [100, 100], {"indécis": 100}],
+   "r, l ou n remplacé, mots courts surtout": [[109, 76, 165], [105, 67, 165], [51, 52], [88, 90], {"à sa place": 58, "indécis": 42}],
+   "r, l ou n remplacé, certaines pages surtout": [[124, 82, 164], [114, 82, 166], [53, 51], [95, 95], {"à sa place": 72, "indécis": 28}],
+   "r, l ou n remplacé, après y surtout": [[122, 88, 155], [111, 82, 154], [53, 54], [100, 98], {"à sa place": 62, "indécis": 38}],
+   "réserve, certaines pages surtout": [[-5, -47, 45], [-3, -39, 49], [57, 59], [92, 95], {"indécis": 65, "pas à sa place": 35}],
+   "réserve, après y surtout": [[4, -33, 46], [3, -31, 49], [53, 54], [98, 98], {"indécis": 58, "pas à sa place": 42}],
+   "r, l ou n remplacé ; un autre dernier mot sur deux est pris au hasard": [
+    [123, 85, 157],
+    [114, 78, 154],
+    [52, 53],
+    [95, 98],
+    {"à sa place": 70, "indécis": 30}
+   ],
+   "1/2 r, l ou n, 1/2 réserve ; un autre dernier mot sur deux est pris au hasard": [
+    [67, 26, 107],
+    [61, 19, 104],
+    [57, 55],
+    [95, 95],
+    {"indécis": 95, "à sa place": 5}
+   ],
+   "réserve ; un autre dernier mot sur deux est pris au hasard": [
+    [1, -33, 41],
+    [6, -25, 47],
+    [51, 52],
+    [98, 98],
+    {"indécis": 80, "pas à sa place": 20}
+   ]
+  },
+  "scribe 2": {
+   "r, l ou n remplacé": [[110, 74, 154], [110, 74, 142], [51, 50], [98, 98], {"à sa place": 58, "indécis": 42}],
+   "y remplacé": [[93, 54, 133], [93, 48, 135], [53, 54], [98, 98], {"indécis": 72, "à sa place": 28}],
+   "mot entier puis am": [[107, 64, 139], [109, 56, 144], [56, 56], [92, 92], {"indécis": 52, "à sa place": 48}],
+   "mot entier puis dam": [[110, 75, 144], [108, 79, 143], [56, 54], [98, 100], {"à sa place": 55, "indécis": 45}],
+   "mot sans sa fin puis am": [[99, 66, 130], [98, 64, 129], [53, 49], [100, 98], {"indécis": 60, "à sa place": 40}],
+   "mot coupé puis am": [[107, 73, 143], [102, 71, 148], [53, 52], [95, 98], {"à sa place": 50, "indécis": 50}],
+   "réserve": [[1, -53, 27], [1, -48, 37], [58, 60], [90, 92], {"indécis": 55, "pas à sa place": 45}],
+   "réserve de sa feuille": [[76, 46, 139], [95, 60, 169], [254, 251], [100, 100], {"indécis": 100}],
+   "petite réserve": [[6, -51, 51], [4, -46, 53], [69, 69], [98, 98], {"indécis": 85, "pas à sa place": 15}],
+   "réserve, le même mot sur toute la page": [[28, -75, 88], [25, -87, 111], [127, 137], [92, 92], {"indécis": 92, "pas à sa place": 8}],
+   "mot pris sur la page": [[146, 120, 171], [147, 113, 173], [56, 56], [100, 100], {"à sa place": 88, "indécis": 12}],
+   "mot accordé au voisin": [[10, -15, 48], [14, -11, 56], [52, 50], [98, 98], {"indécis": 75, "pas à sa place": 25}],
+   "mot inventé puis am": [[4, -31, 50], [4, -32, 52], [65, 66], [95, 95], {"indécis": 72, "pas à sa place": 28}],
+   "un signe devant, et r, l ou n remplacé": [[-1, -23, 33], [2, -24, 33], [42, 49], [95, 98], {"pas à sa place": 52, "indécis": 48}],
+   "réserve, le mieux placé de trois mots": [[160, 118, 185], [145, 105, 167], [55, 59], [98, 98], {"à sa place": 85, "indécis": 15}],
+   "am après y, dam ailleurs": [[-31, -66, 30], [-29, -63, 25], [63, 57], [92, 92], {"indécis": 52, "pas à sa place": 48}],
+   "3/4 r, l ou n, 1/4 réserve": [[90, 56, 124], [87, 62, 126], [56, 51], [98, 98], {"indécis": 72, "à sa place": 28}],
+   "1/2 r, l ou n, 1/2 réserve": [[64, 35, 110], [63, 34, 102], [56, 55], [100, 98], {"indécis": 98, "à sa place": 2}],
+   "1/4 r, l ou n, 3/4 réserve": [[29, -16, 79], [33, -16, 81], [57, 56], [98, 92], {"indécis": 90, "pas à sa place": 10}],
+   "1/2 r, l ou n, 1/2 y": [[111, 77, 147], [110, 74, 146], [52, 50], [98, 98], {"à sa place": 50, "indécis": 50}],
+   "1/2 r, l ou n, 1/2 mot entier": [[116, 90, 159], [114, 86, 155], [54, 50], [95, 92], {"à sa place": 55, "indécis": 45}],
+   "1/2 r, l ou n, 1/2 mot coupé": [[114, 62, 140], [111, 74, 141], [57, 56], [98, 98], {"à sa place": 52, "indécis": 48}],
+   "1/2 r, l ou n, 1/2 mot sans sa fin": [[103, 64, 140], [102, 66, 146], [54, 57], [98, 100], {"indécis": 60, "à sa place": 40}],
+   "r, l ou n ou réserve, une feuille sur deux": [[62, 22, 110], [53, 18, 108], [76, 75], [100, 98], {"indécis": 92, "à sa place": 8}],
+   "r, l, n ou y remplacé, sept fois sur dix dans un mot en o": [
+    [111, 56, 157],
+    [116, 56, 168],
+    [72, 78],
+    [100, 100],
+    {"indécis": 65, "à sa place": 35}
+   ],
+   "r, l, n ou y remplacé, seulement dans les mots en o": [[null, null, null], [null, -124, null], [null, null], [100, 68], {"indécis": 100}],
+   "ol ou or remplacé par am": [[46, 12, 89], [49, 11, 89], [62, 54], [100, 98], {"indécis": 100}],
+   "ol ou or remplacé par am, sauf dans les mots ol et or": [[93, 36, 155], [96, 34, 164], [82, 82], [98, 98], {"indécis": 85, "à sa place": 15}],
+   "dy remplacé par am": [[89, 47, 131], [86, 50, 128], [61, 63], [95, 92], {"indécis": 88, "à sa place": 12}],
+   "edy remplacé par am": [[94, 54, 131], [91, 52, 141], [63, 62], [100, 98], {"indécis": 88, "à sa place": 12}],
+   "r, l ou n remplacé, mots courts surtout": [[111, 81, 147], [108, 79, 136], [54, 52], [98, 98], {"à sa place": 55, "indécis": 45}],
+   "r, l ou n remplacé, certaines pages surtout": [[105, 83, 160], [104, 79, 158], [57, 55], [100, 95], {"à sa place": 55, "indécis": 45}],
+   "r, l ou n remplacé, après y surtout": [[121, 94, 159], [123, 96, 151], [56, 54], [100, 100], {"à sa place": 70, "indécis": 30}],
+   "réserve, certaines pages surtout": [[-1, -41, 43], [0, -41, 36], [61, 67], [100, 98], {"indécis": 80, "pas à sa place": 20}],
+   "réserve, après y surtout": [[3, -26, 44], [8, -29, 50], [62, 60], [100, 100], {"indécis": 85, "pas à sa place": 15}],
+   "r, l ou n remplacé ; un autre dernier mot sur deux est pris au hasard": [
+    [110, 79, 152],
+    [111, 75, 153],
+    [53, 51],
+    [95, 98],
+    {"à sa place": 62, "indécis": 38}
+   ],
+   "1/2 r, l ou n, 1/2 réserve ; un autre dernier mot sur deux est pris au hasard": [
+    [66, 21, 112],
+    [57, 17, 110],
+    [60, 58],
+    [90, 88],
+    {"indécis": 85, "à sa place": 12, "pas à sa place": 2}
+   ],
+   "réserve ; un autre dernier mot sur deux est pris au hasard": [
+    [-6, -46, 51],
+    [1, -51, 46],
+    [59, 58],
+    [90, 92],
+    {"indécis": 80, "pas à sa place": 20}
+   ]
+  },
+  "scribe 3": {
+   "r, l ou n remplacé": [[99, 72, 133], [99, 68, 129], [59, 59], [100, 100], {"indécis": 75, "à sa place": 25}],
+   "y remplacé": [[110, 81, 156], [110, 77, 159], [58, 56], [98, 95], {"indécis": 52, "à sa place": 48}],
+   "mot entier puis am": [[99, 61, 161], [100, 64, 154], [57, 55], [90, 90], {"indécis": 70, "à sa place": 30}],
+   "mot entier puis dam": [[98, 70, 154], [94, 72, 161], [55, 54], [95, 95], {"indécis": 70, "à sa place": 30}],
+   "mot sans sa fin puis am": [[108, 67, 139], [108, 68, 137], [65, 63], [98, 98], {"indécis": 62, "à sa place": 38}],
+   "mot coupé puis am": [[103, 56, 151], [107, 64, 155], [65, 60], [95, 100], {"indécis": 62, "à sa place": 38}],
+   "réserve": [[-2, -34, 52], [-5, -55, 45], [67, 75], [95, 98], {"indécis": 78, "pas à sa place": 22}],
+   "réserve de sa feuille": [[119, 69, 155], [137, 94, 169], [165, 191], [100, 100], {"indécis": 100}],
+   "petite réserve": [[5, -33, 56], [3, -49, 61], [78, 84], [98, 95], {"indécis": 88, "pas à sa place": 12}],
+   "réserve, le même mot sur toute la page": [[13, -102, 168], [3, -114, 207], [187, 193], [98, 95], {"indécis": 98, "à sa place": 2}],
+   "mot pris sur la page": [[143, 108, 169], [143, 103, 166], [63, 61], [100, 98], {"à sa place": 82, "indécis": 18}],
+   "mot accordé au voisin": [[8, -29, 52], [6, -32, 55], [58, 60], [95, 95], {"indécis": 75, "pas à sa place": 25}],
+   "mot inventé puis am": [[-4, -49, 30], [-4, -47, 32], [68, 67], [98, 98], {"indécis": 68, "pas à sa place": 32}],
+   "un signe devant, et r, l ou n remplacé": [[2, -33, 22], [0, -31, 25], [56, 55], [100, 98], {"indécis": 62, "pas à sa place": 38}],
+   "réserve, le mieux placé de trois mots": [[152, 118, 176], [143, 111, 170], [70, 67], [100, 100], {"à sa place": 80, "indécis": 20}],
+   "am après y, dam ailleurs": [[1, -36, 48], [4, -36, 42], [73, 79], [98, 95], {"indécis": 80, "pas à sa place": 20}],
+   "3/4 r, l ou n, 1/4 réserve": [[78, 41, 112], [79, 41, 110], [57, 56], [95, 98], {"indécis": 90, "à sa place": 10}],
+   "1/2 r, l ou n, 1/2 réserve": [[54, 3, 94], [59, 4, 93], [60, 68], [90, 95], {"indécis": 92, "pas à sa place": 5, "à sa place": 2}],
+   "1/4 r, l ou n, 3/4 réserve": [[27, -21, 66], [34, -19, 59], [64, 65], [92, 95], {"indécis": 88, "pas à sa place": 12}],
+   "1/2 r, l ou n, 1/2 y": [[98, 64, 144], [97, 58, 150], [63, 63], [100, 98], {"indécis": 68, "à sa place": 32}],
+   "1/2 r, l ou n, 1/2 mot entier": [[103, 74, 128], [102, 71, 127], [57, 59], [98, 100], {"indécis": 68, "à sa place": 32}],
+   "1/2 r, l ou n, 1/2 mot coupé": [[103, 57, 129], [102, 62, 136], [54, 59], [95, 98], {"indécis": 72, "à sa place": 28}],
+   "1/2 r, l ou n, 1/2 mot sans sa fin": [[98, 68, 143], [95, 59, 147], [56, 58], [98, 98], {"indécis": 80, "à sa place": 20}],
+   "r, l ou n ou réserve, une feuille sur deux": [[50, 14, 79], [55, 15, 73], [77, 81], [98, 100], {"indécis": 100}],
+   "r, l, n ou y remplacé, sept fois sur dix dans un mot en o": [
+    [108, 54, 153],
+    [97, 57, 156],
+    [84, 81],
+    [98, 100],
+    {"indécis": 82, "à sa place": 18}
+   ],
+   "r, l, n ou y remplacé, seulement dans les mots en o": [[null, null, null], [605, -641, null], [null, 3236], [100, 65], {"indécis": 100}],
+   "ol ou or remplacé par am": [[76, 29, 130], [68, 33, 141], [114, 106], [100, 98], {"indécis": 98, "à sa place": 2}],
+   "ol ou or remplacé par am, sauf dans les mots ol et or": [[105, 57, 179], [99, 45, 178], [118, 114], [98, 95], {"indécis": 92, "à sa place": 8}],
+   "dy remplacé par am": [[117, 69, 154], [114, 64, 163], [76, 78], [98, 100], {"indécis": 68, "à sa place": 32}],
+   "edy remplacé par am": [[104, 47, 211], [104, 46, 208], [98, 102], [95, 95], {"indécis": 78, "à sa place": 22}],
+   "r, l ou n remplacé, mots courts surtout": [[96, 73, 122], [95, 65, 122], [51, 53], [98, 100], {"indécis": 78, "à sa place": 22}],
+   "r, l ou n remplacé, certaines pages surtout": [[99, 64, 127], [100, 60, 130], [62, 66], [100, 100], {"indécis": 80, "à sa place": 20}],
+   "r, l ou n remplacé, après y surtout": [[94, 63, 138], [91, 66, 129], [59, 58], [100, 100], {"indécis": 70, "à sa place": 30}],
+   "réserve, certaines pages surtout": [[4, -47, 42], [5, -42, 41], [70, 65], [90, 95], {"indécis": 72, "pas à sa place": 28}],
+   "réserve, après y surtout": [[1, -42, 45], [4, -29, 42], [68, 67], [100, 100], {"indécis": 82, "pas à sa place": 18}],
+   "r, l ou n remplacé ; un autre dernier mot sur deux est pris au hasard": [
+    [101, 64, 124],
+    [98, 61, 127],
+    [55, 58],
+    [95, 95],
+    {"indécis": 62, "à sa place": 38}
+   ],
+   "1/2 r, l ou n, 1/2 réserve ; un autre dernier mot sur deux est pris au hasard": [
+    [57, 16, 116],
+    [61, 17, 102],
+    [65, 74],
+    [90, 95],
+    {"indécis": 100}
+   ],
+   "réserve ; un autre dernier mot sur deux est pris au hasard": [
+    [10, -37, 50],
+    [6, -39, 49],
+    [64, 70],
+    [92, 100],
+    {"indécis": 95, "pas à sa place": 5}
+   ]
+  },
+  "les trois ensemble": {
+   "r, l ou n remplacé": [[106, 88, 132], [106, 80, 130], [28, 27], [95, 90], {"à sa place": 100}],
+   "y remplacé": [[103, 85, 123], [106, 80, 125], [27, 27], [98, 98], {"à sa place": 98, "indécis": 2}],
+   "mot entier puis am": [[104, 84, 126], [99, 79, 129], [27, 27], [100, 95], {"à sa place": 92, "indécis": 8}],
+   "mot entier puis dam": [[103, 82, 131], [102, 85, 126], [26, 27], [95, 95], {"à sa place": 100}],
+   "mot sans sa fin puis am": [[97, 84, 126], [97, 82, 125], [28, 27], [95, 95], {"à sa place": 95, "indécis": 5}],
+   "mot coupé puis am": [[108, 78, 130], [107, 81, 124], [27, 26], [92, 92], {"à sa place": 95, "indécis": 5}],
+   "réserve": [[-2, -23, 33], [1, -35, 25], [29, 30], [92, 90], {"pas à sa place": 90, "indécis": 10}],
+   "réserve de sa feuille": [[108, 90, 126], [136, 116, 156], [74, 79], [100, 100], {"indécis": 82, "à sa place": 18}],
+   "petite réserve": [[5, -27, 29], [4, -27, 29], [34, 33], [100, 98], {"pas à sa place": 68, "indécis": 32}],
+   "réserve, le même mot sur toute la page": [[10, -44, 68], [6, -57, 75], [65, 67], [90, 88], {"indécis": 72, "pas à sa place": 28}],
+   "mot pris sur la page": [[158, 149, 174], [158, 146, 172], [30, 30], [100, 100], {"à sa place": 100}],
+   "mot accordé au voisin": [[7, -12, 41], [7, -9, 37], [26, 26], [90, 92], {"pas à sa place": 85, "indécis": 15}],
+   "mot inventé puis am": [[1, -30, 25], [2, -24, 28], [31, 31], [92, 95], {"pas à sa place": 82, "indécis": 18}],
+   "un signe devant, et r, l ou n remplacé": [[0, -18, 17], [3, -13, 19], [25, 25], [100, 100], {"pas à sa place": 100}],
+   "réserve, le mieux placé de trois mots": [[162, 141, 181], [153, 129, 176], [29, 29], [95, 95], {"à sa place": 100}],
+   "am après y, dam ailleurs": [[-11, -27, 16], [-14, -30, 16], [34, 33], [95, 95], {"pas à sa place": 98, "indécis": 2}],
+   "3/4 r, l ou n, 1/4 réserve": [[86, 60, 111], [85, 62, 113], [26, 27], [90, 90], {"à sa place": 68, "indécis": 32}],
+   "1/2 r, l ou n, 1/2 réserve": [[58, 36, 78], [62, 35, 75], [29, 29], [95, 92], {"indécis": 98, "à sa place": 2}],
+   "1/4 r, l ou n, 3/4 réserve": [[25, 5, 55], [30, 0, 53], [29, 30], [98, 92], {"indécis": 70, "pas à sa place": 30}],
+   "1/2 r, l ou n, 1/2 y": [[105, 86, 128], [104, 84, 129], [28, 28], [98, 98], {"à sa place": 98, "indécis": 2}],
+   "1/2 r, l ou n, 1/2 mot entier": [[110, 87, 123], [106, 86, 118], [26, 27], [98, 98], {"à sa place": 98, "indécis": 2}],
+   "1/2 r, l ou n, 1/2 mot coupé": [[109, 87, 135], [107, 86, 129], [27, 28], [92, 98], {"à sa place": 100}],
+   "1/2 r, l ou n, 1/2 mot sans sa fin": [[103, 82, 120], [99, 72, 120], [26, 26], [95, 92], {"à sa place": 95, "indécis": 5}],
+   "r, l ou n ou réserve, une feuille sur deux": [[54, 31, 77], [54, 30, 82], [35, 37], [100, 100], {"indécis": 100}],
+   "r, l, n ou y remplacé, sept fois sur dix dans un mot en o": [
+    [110, 81, 136],
+    [107, 82, 136],
+    [38, 38],
+    [100, 98],
+    {"à sa place": 85, "indécis": 15}
+   ],
+   "r, l, n ou y remplacé, seulement dans les mots en o": [[null, null, null], [63, -122, 178], [null, 234], [100, 95], {"indécis": 100}],
+   "ol ou or remplacé par am": [[73, 56, 101], [72, 53, 96], [33, 32], [95, 98], {"indécis": 68, "à sa place": 32}],
+   "ol ou or remplacé par am, sauf dans les mots ol et or": [[109, 78, 130], [107, 78, 139], [38, 38], [100, 98], {"à sa place": 75, "indécis": 25}],
+   "dy remplacé par am": [[102, 77, 130], [103, 71, 139], [36, 35], [98, 95], {"à sa place": 75, "indécis": 25}],
+   "edy remplacé par am": [[95, 72, 133], [99, 73, 134], [null, 48], [98, 98], {"indécis": 95, "à sa place": 5}],
+   "r, l ou n remplacé, mots courts surtout": [[106, 87, 123], [106, 82, 118], [26, 26], [98, 98], {"à sa place": 95, "indécis": 5}],
+   "r, l ou n remplacé, certaines pages surtout": [[110, 88, 134], [105, 86, 137], [28, 28], [95, 90], {"à sa place": 100}],
+   "r, l ou n remplacé, après y surtout": [[113, 94, 127], [112, 90, 125], [27, 27], [95, 95], {"à sa place": 98, "indécis": 2}],
+   "réserve, certaines pages surtout": [[2, -19, 21], [1, -21, 18], [30, 32], [95, 95], {"pas à sa place": 92, "indécis": 8}],
+   "réserve, après y surtout": [[2, -21, 27], [4, -21, 35], [29, 29], [92, 90], {"pas à sa place": 80, "indécis": 20}],
+   "r, l ou n remplacé ; un autre dernier mot sur deux est pris au hasard": [[108, 90, 131], [106, 85, 134], [26, 26], [95, 95], {"à sa place": 100}],
+   "1/2 r, l ou n, 1/2 réserve ; un autre dernier mot sur deux est pris au hasard": [
+    [57, 32, 90],
+    [59, 37, 95],
+    [30, 30],
+    [90, 88],
+    {"indécis": 88, "à sa place": 12}
+   ],
+   "réserve ; un autre dernier mot sur deux est pris au hasard": [
+    [-1, -14, 29],
+    [2, -14, 27],
+    [28, 30],
+    [92, 98],
+    {"pas à sa place": 60, "indécis": 40}
+   ],
+   "r, l ou n remplacé, sauf le scribe 1 : réserve": [[73, 49, 97], [74, 47, 101], [30, 29], [92, 90], {"indécis": 68, "à sa place": 32}],
+   "r, l ou n remplacé, sauf le scribe 2 : réserve": [[73, 52, 96], [70, 47, 95], [33, 33], [100, 100], {"indécis": 78, "à sa place": 22}],
+   "r, l ou n remplacé, sauf le scribe 3 : réserve": [[77, 54, 97], [80, 55, 98], [30, 29], [98, 98], {"indécis": 65, "à sa place": 35}]
+  }
+ },
+ "1. les trois ensemble, part des autres derniers mots : [au milieu dans ZL, dans IT]": {
+  "mot d'avant": {
+   "r, l ou n remplacé": [99, 101],
+   "r, l ou n remplacé ; un autre dernier mot sur deux est pris au hasard": [49, 50],
+   "1/2 r, l ou n, 1/2 réserve ; un autre dernier mot sur deux est pris au hasard": [47, 47],
+   "réserve ; un autre dernier mot sur deux est pris au hasard": [51, 51]
+  },
+  "page": {
+   "r, l ou n remplacé": [104, 102],
+   "r, l ou n remplacé ; un autre dernier mot sur deux est pris au hasard": [52, 51],
+   "1/2 r, l ou n, 1/2 réserve ; un autre dernier mot sur deux est pris au hasard": [50, 50],
+   "réserve ; un autre dernier mot sur deux est pris au hasard": [55, 53]
+  }
+ },
+ "1. les deux indices ensemble": {
+  "scribe 1": {
+   "r, l ou n remplacé": {"indécis": 78, "mot à sa place": 22},
+   "y remplacé": {"indécis": 78, "mot à sa place": 22},
+   "mot entier puis am": {"indécis": 85, "mot à sa place": 15},
+   "mot entier puis dam": {"indécis": 95, "mot à sa place": 5},
+   "mot sans sa fin puis am": {"indécis": 80, "mot à sa place": 20},
+   "mot coupé puis am": {"indécis": 88, "mot à sa place": 12},
+   "réserve": {"indécis": 90, "mot pris": 10},
+   "réserve de sa feuille": {"indécis": 98, "mot de la page": 2},
+   "petite réserve": {"indécis": 82, "mot pris": 18},
+   "réserve, le même mot sur toute la page": {"indécis": 88, "mot pris": 10, "mot à part": 2},
+   "mot pris sur la page": {"mot de la page": 52, "indécis": 48},
+   "mot accordé au voisin": {"indécis": 75, "mot accordé à son voisin": 25},
+   "mot inventé puis am": {"indécis": 80, "mot pris": 20},
+   "un signe devant, et r, l ou n remplacé": {"indécis": 98, "mot pris": 2},
+   "réserve, le mieux placé de trois mots": {"mot à sa place": 85, "mot choisi pour sa place": 8, "indécis": 8},
+   "am après y, dam ailleurs": {"indécis": 78, "mot à part": 22},
+   "3/4 r, l ou n, 1/4 réserve": {"indécis": 100},
+   "1/2 r, l ou n, 1/2 réserve": {"indécis": 100},
+   "1/4 r, l ou n, 3/4 réserve": {"indécis": 92, "mot pris": 8},
+   "1/2 r, l ou n, 1/2 y": {"indécis": 85, "mot à sa place": 15},
+   "1/2 r, l ou n, 1/2 mot entier": {"indécis": 90, "mot à sa place": 10},
+   "1/2 r, l ou n, 1/2 mot coupé": {"indécis": 75, "mot à sa place": 25},
+   "1/2 r, l ou n, 1/2 mot sans sa fin": {"indécis": 80, "mot à sa place": 20},
+   "r, l ou n ou réserve, une feuille sur deux": {"indécis": 100},
+   "r, l, n ou y remplacé, sept fois sur dix dans un mot en o": {"indécis": 100},
+   "r, l, n ou y remplacé, seulement dans les mots en o": {"indécis": 100},
+   "ol ou or remplacé par am": {"indécis": 95, "mot à sa place": 5},
+   "ol ou or remplacé par am, sauf dans les mots ol et or": {"indécis": 90, "mot à sa place": 10},
+   "dy remplacé par am": {"indécis": 100},
+   "edy remplacé par am": {"indécis": 100},
+   "r, l ou n remplacé, mots courts surtout": {"indécis": 75, "mot à sa place": 25},
+   "r, l ou n remplacé, certaines pages surtout": {"indécis": 80, "mot à sa place": 20},
+   "r, l ou n remplacé, après y surtout": {"indécis": 65, "mot à sa place": 35},
+   "réserve, certaines pages surtout": {"indécis": 82, "mot pris": 18},
+   "réserve, après y surtout": {"indécis": 92, "mot pris": 5, "mot à part": 2},
+   "r, l ou n remplacé ; un autre dernier mot sur deux est pris au hasard": {"indécis": 70, "mot à sa place": 30},
+   "1/2 r, l ou n, 1/2 réserve ; un autre dernier mot sur deux est pris au hasard": {"indécis": 100},
+   "réserve ; un autre dernier mot sur deux est pris au hasard": {"indécis": 92, "mot pris": 8}
+  },
+  "scribe 2": {
+   "r, l ou n remplacé": {"indécis": 52, "mot à sa place": 48},
+   "y remplacé": {"indécis": 75, "mot à sa place": 25},
+   "mot entier puis am": {"indécis": 62, "mot à sa place": 38},
+   "mot entier puis dam": {"indécis": 55, "mot à sa place": 45},
+   "mot sans sa fin puis am": {"indécis": 75, "mot à sa place": 25},
+   "mot coupé puis am": {"indécis": 55, "mot à sa place": 45},
+   "réserve": {"indécis": 70, "mot pris": 28, "mot à part": 2},
+   "réserve de sa feuille": {"indécis": 100},
+   "petite réserve": {"indécis": 88, "mot pris": 12},
+   "réserve, le même mot sur toute la page": {"indécis": 100},
+   "mot pris sur la page": {"mot de la page": 60, "indécis": 40},
+   "mot accordé au voisin": {"indécis": 80, "mot accordé à son voisin": 20},
+   "mot inventé puis am": {"indécis": 78, "mot pris": 22},
+   "un signe devant, et r, l ou n remplacé": {"indécis": 75, "mot pris": 22, "mot à part": 2},
+   "réserve, le mieux placé de trois mots": {"mot à sa place": 70, "indécis": 28, "mot choisi pour sa place": 2},
+   "am après y, dam ailleurs": {"indécis": 52, "mot à part": 48},
+   "3/4 r, l ou n, 1/4 réserve": {"indécis": 85, "mot à sa place": 15},
+   "1/2 r, l ou n, 1/2 réserve": {"indécis": 98, "mot à sa place": 2},
+   "1/4 r, l ou n, 3/4 réserve": {"indécis": 98, "mot pris": 2},
+   "1/2 r, l ou n, 1/2 y": {"indécis": 58, "mot à sa place": 42},
+   "1/2 r, l ou n, 1/2 mot entier": {"mot à sa place": 52, "indécis": 48},
+   "1/2 r, l ou n, 1/2 mot coupé": {"indécis": 60, "mot à sa place": 40},
+   "1/2 r, l ou n, 1/2 mot sans sa fin": {"indécis": 82, "mot à sa place": 18},
+   "r, l ou n ou réserve, une feuille sur deux": {"indécis": 100},
+   "r, l, n ou y remplacé, sept fois sur dix dans un mot en o": {"indécis": 95, "mot à sa place": 5},
+   "r, l, n ou y remplacé, seulement dans les mots en o": {"indécis": 100},
+   "ol ou or remplacé par am": {"indécis": 100},
+   "ol ou or remplacé par am, sauf dans les mots ol et or": {"indécis": 90, "mot à sa place": 10},
+   "dy remplacé par am": {"indécis": 88, "mot à sa place": 12},
+   "edy remplacé par am": {"indécis": 88, "mot à sa place": 12},
+   "r, l ou n remplacé, mots courts surtout": {"indécis": 55, "mot à sa place": 45},
+   "r, l ou n remplacé, certaines pages surtout": {"indécis": 60, "mot à sa place": 40},
+   "r, l ou n remplacé, après y surtout": {"indécis": 68, "mot à sa place": 32},
+   "réserve, certaines pages surtout": {"indécis": 88, "mot pris": 10, "mot à part": 2},
+   "réserve, après y surtout": {"indécis": 100},
+   "r, l ou n remplacé ; un autre dernier mot sur deux est pris au hasard": {"mot à sa place": 58, "indécis": 42},
+   "1/2 r, l ou n, 1/2 réserve ; un autre dernier mot sur deux est pris au hasard": {"indécis": 100},
+   "réserve ; un autre dernier mot sur deux est pris au hasard": {"indécis": 98, "mot pris": 2}
+  },
+  "scribe 3": {
+   "r, l ou n remplacé": {"indécis": 78, "mot à sa place": 22},
+   "y remplacé": {"indécis": 58, "mot à sa place": 42},
+   "mot entier puis am": {"indécis": 78, "mot à sa place": 22},
+   "mot entier puis dam": {"indécis": 80, "mot à sa place": 20},
+   "mot sans sa fin puis am": {"indécis": 72, "mot à sa place": 28},
+   "mot coupé puis am": {"indécis": 75, "mot à sa place": 25},
+   "réserve": {"indécis": 80, "mot pris": 20},
+   "réserve de sa feuille": {"indécis": 100},
+   "petite réserve": {"indécis": 95, "mot pris": 5},
+   "réserve, le même mot sur toute la page": {"indécis": 98, "mot de la page": 2},
+   "mot pris sur la page": {"mot de la page": 52, "indécis": 48},
+   "mot accordé au voisin": {"indécis": 78, "mot accordé à son voisin": 22},
+   "mot inventé puis am": {"indécis": 75, "mot pris": 20, "mot à part": 5},
+   "un signe devant, et r, l ou n remplacé": {"indécis": 78, "mot pris": 22},
+   "réserve, le mieux placé de trois mots": {"mot à sa place": 80, "indécis": 20},
+   "am après y, dam ailleurs": {"indécis": 80, "mot à part": 20},
+   "3/4 r, l ou n, 1/4 réserve": {"indécis": 98, "mot à sa place": 2},
+   "1/2 r, l ou n, 1/2 réserve": {"indécis": 100},
+   "1/4 r, l ou n, 3/4 réserve": {"indécis": 92, "mot pris": 8},
+   "1/2 r, l ou n, 1/2 y": {"indécis": 72, "mot à sa place": 28},
+   "1/2 r, l ou n, 1/2 mot entier": {"indécis": 75, "mot à sa place": 25},
+   "1/2 r, l ou n, 1/2 mot coupé": {"indécis": 75, "mot à sa place": 25},
+   "1/2 r, l ou n, 1/2 mot sans sa fin": {"indécis": 85, "mot à sa place": 15},
+   "r, l ou n ou réserve, une feuille sur deux": {"indécis": 100},
+   "r, l, n ou y remplacé, sept fois sur dix dans un mot en o": {"indécis": 92, "mot à sa place": 8},
+   "r, l, n ou y remplacé, seulement dans les mots en o": {"indécis": 100},
+   "ol ou or remplacé par am": {"indécis": 100},
+   "ol ou or remplacé par am, sauf dans les mots ol et or": {"indécis": 98, "mot à sa place": 2},
+   "dy remplacé par am": {"indécis": 82, "mot à sa place": 18},
+   "edy remplacé par am": {"indécis": 90, "mot à sa place": 10},
+   "r, l ou n remplacé, mots courts surtout": {"indécis": 82, "mot à sa place": 18},
+   "r, l ou n remplacé, certaines pages surtout": {"indécis": 82, "mot à sa place": 18},
+   "r, l ou n remplacé, après y surtout": {"indécis": 72, "mot à sa place": 28},
+   "réserve, certaines pages surtout": {"indécis": 72, "mot pris": 28},
+   "réserve, après y surtout": {"indécis": 90, "mot pris": 10},
+   "r, l ou n remplacé ; un autre dernier mot sur deux est pris au hasard": {"indécis": 65, "mot à sa place": 35},
+   "1/2 r, l ou n, 1/2 réserve ; un autre dernier mot sur deux est pris au hasard": {"indécis": 100},
+   "réserve ; un autre dernier mot sur deux est pris au hasard": {"indécis": 100}
+  },
+  "les trois ensemble": {
+   "r, l ou n remplacé": {"mot à sa place": 100},
+   "y remplacé": {"mot à sa place": 98, "indécis": 2},
+   "mot entier puis am": {"mot à sa place": 92, "indécis": 8},
+   "mot entier puis dam": {"mot à sa place": 98, "indécis": 2},
+   "mot sans sa fin puis am": {"mot à sa place": 95, "indécis": 5},
+   "mot coupé puis am": {"mot à sa place": 95, "indécis": 5},
+   "réserve": {"mot pris": 90, "indécis": 10},
+   "réserve de sa feuille": {"indécis": 82, "mot de la page": 18},
+   "petite réserve": {"mot pris": 62, "indécis": 32, "mot à part": 5},
+   "réserve, le même mot sur toute la page": {"indécis": 75, "mot pris": 22, "mot à part": 2},
+   "mot pris sur la page": {"mot de la page": 100},
+   "mot accordé au voisin": {"mot accordé à son voisin": 85, "indécis": 15},
+   "mot inventé puis am": {"mot pris": 75, "indécis": 18, "mot à part": 8},
+   "un signe devant, et r, l ou n remplacé": {"mot pris": 92, "mot à part": 5, "indécis": 2},
+   "réserve, le mieux placé de trois mots": {"mot choisi pour sa place": 70, "mot à sa place": 30},
+   "am après y, dam ailleurs": {"mot à part": 98, "indécis": 2},
+   "3/4 r, l ou n, 1/4 réserve": {"mot à sa place": 52, "indécis": 48},
+   "1/2 r, l ou n, 1/2 réserve": {"indécis": 98, "mot à sa place": 2},
+   "1/4 r, l ou n, 3/4 réserve": {"indécis": 85, "mot pris": 15},
+   "1/2 r, l ou n, 1/2 y": {"mot à sa place": 98, "indécis": 2},
+   "1/2 r, l ou n, 1/2 mot entier": {"mot à sa place": 98, "indécis": 2},
+   "1/2 r, l ou n, 1/2 mot coupé": {"mot à sa place": 100},
+   "1/2 r, l ou n, 1/2 mot sans sa fin": {"mot à sa place": 95, "indécis": 5},
+   "r, l ou n ou réserve, une feuille sur deux": {"indécis": 100},
+   "r, l, n ou y remplacé, sept fois sur dix dans un mot en o": {"mot à sa place": 82, "indécis": 18},
+   "r, l, n ou y remplacé, seulement dans les mots en o": {"indécis": 100},
+   "ol ou or remplacé par am": {"indécis": 78, "mot à sa place": 22},
+   "ol ou or remplacé par am, sauf dans les mots ol et or": {"mot à sa place": 68, "indécis": 32},
+   "dy remplacé par am": {"mot à sa place": 75, "indécis": 25},
+   "edy remplacé par am": {"indécis": 95, "mot à sa place": 5},
+   "r, l ou n remplacé, mots courts surtout": {"mot à sa place": 95, "indécis": 5},
+   "r, l ou n remplacé, certaines pages surtout": {"mot à sa place": 100},
+   "r, l ou n remplacé, après y surtout": {"mot à sa place": 98, "indécis": 2},
+   "réserve, certaines pages surtout": {"mot pris": 90, "indécis": 8, "mot à part": 2},
+   "réserve, après y surtout": {"mot pris": 70, "indécis": 30},
+   "r, l ou n remplacé ; un autre dernier mot sur deux est pris au hasard": {"mot à sa place": 100},
+   "1/2 r, l ou n, 1/2 réserve ; un autre dernier mot sur deux est pris au hasard": {"indécis": 100},
+   "réserve ; un autre dernier mot sur deux est pris au hasard": {"indécis": 65, "mot pris": 35},
+   "r, l ou n remplacé, sauf le scribe 1 : réserve": {"indécis": 68, "mot à sa place": 32},
+   "r, l ou n remplacé, sauf le scribe 2 : réserve": {"indécis": 92, "mot à sa place": 8},
+   "r, l ou n remplacé, sauf le scribe 3 : réserve": {"indécis": 98, "mot à sa place": 2}
+  }
+ },
+ "2. devant am": {
+  "scribe 1": {
+   "r, l ou n remplacé": {
+    "r, l ou n": [[78, 69, 89], [78, 68, 90], [19, 18], [98, 90], {"surtout": 88, "oui": 12}],
+    "y": [[12, 0, 23], [10, 0, 21], [13, 12], [85, 82], {"non": 82, "indécis": 18}],
+    "mot entier": [[1, 0, 4], [0, 0, 4], [2, 1], [60, 55], {"non": 100}],
+    "autre": [[10, 0, 23], [12, 1, 25], [18, 20], [82, 90], {"non": 55, "indécis": 45}]
+   },
+   "y remplacé": {
+    "r, l ou n": [[2, 0, 9], [1, 0, 8], [8, 6], [72, 68], {"non": 100}],
+    "y": [[89, 79, 97], [89, 80, 97], [14, 14], [95, 92], {"surtout": 98, "oui": 2}],
+    "mot entier": [[2, 0, 6], [3, 0, 6], [4, 5], [80, 82], {"non": 100}],
+    "autre": [[7, 0, 16], [7, 0, 18], [13, 14], [90, 78], {"non": 80, "indécis": 20}]
+   },
+   "mot entier puis am": {
+    "r, l ou n": [[0, 0, 3], [0, 0, 3], [0, 0], [100, 92], {"non": 100}],
+    "y": [[0, 0, 3], [0, 0, 4], [0, 2], [85, 62], {"non": 100}],
+    "mot entier": [[98, 96, 100], [98, 96, 100], [4, 3], [75, 75], {"surtout": 100}],
+    "autre": [[0, 0, 4], [0, 0, 2], [0, 0], [95, 82], {"non": 100}]
+   },
+   "mot entier puis dam": {
+    "r, l ou n": [[0, 0, 2], [0, 0, 0], [0, 0], [100, 100], {"non": 100}],
+    "y": [[0, 0, 2], [0, 0, 2], [0, 0], [100, 100], {"non": 100}],
+    "mot entier": [[100, 98, 100], [100, 99, 100], [0, 0], [100, 98], {"surtout": 100}],
+    "autre": [[0, 0, 0], [0, 0, 0], [0, 0], [100, 100], {"non": 100}]
+   },
+   "mot sans sa fin puis am": {
+    "r, l ou n": [[5, 0, 19], [5, 0, 16], [15, 15], [75, 70], {"non": 88, "indécis": 12}],
+    "y": [[0, 0, 7], [0, 0, 8], [0, 0], [100, 100], {"non": 98, "indécis": 2}],
+    "mot entier": [[1, 0, 4], [0, 0, 4], [3, 1], [68, 52], {"non": 100}],
+    "autre": [[93, 80, 100], [94, 82, 100], [16, 16], [88, 80], {"surtout": 100}]
+   },
+   "mot coupé puis am": {
+    "r, l ou n": [[0, 0, 9], [0, 0, 7], [1, 5], [82, 58], {"non": 100}],
+    "y": [[2, 0, 15], [2, 0, 13], [9, 9], [72, 70], {"non": 100}],
+    "mot entier": [[0, 0, 2], [0, 0, 4], [0, 0], [92, 62], {"non": 100}],
+    "autre": [[96, 84, 100], [94, 84, 100], [12, 12], [85, 85], {"surtout": 100}]
+   },
+   "réserve": {
+    "r, l ou n": [[67, 50, 86], [74, 64, 89], [22, 20], [92, 95], {"oui": 62, "surtout": 22, "indécis": 15}],
+    "y": [[19, 5, 34], [8, 0, 19], [18, 16], [92, 90], {"indécis": 65, "non": 35}],
+    "mot entier": [[2, 0, 7], [3, 0, 8], [3, 5], [70, 85], {"non": 100}],
+    "autre": [[11, 0, 36], [11, 0, 35], [26, 23], [72, 88], {"indécis": 68, "non": 32}]
+   },
+   "réserve de sa feuille": {
+    "r, l ou n": [[78, 65, 91], [84, 76, 95], [26, 26], [98, 98], {"surtout": 50, "oui": 40, "indécis": 10}],
+    "y": [[21, 9, 33], [12, 4, 20], [31, 30], [98, 98], {"indécis": 90, "non": 10}],
+    "mot entier": [[0, 0, 6], [3, 0, 8], [0, 8], [100, 88], {"non": 100}],
+    "autre": [[0, 0, 11], [0, 0, 9], [0, 6], [100, 95], {"non": 82, "indécis": 18}]
+   },
+   "petite réserve": {
+    "r, l ou n": [[95, 83, 100], [91, 80, 100], [12, 13], [68, 82], {"surtout": 100}],
+    "y": [[0, 0, 0], [0, 0, 0], [0, 0], [95, 98], {"non": 100}],
+    "mot entier": [[0, 0, 0], [0, 0, 0], [0, 0], [95, 98], {"non": 100}],
+    "autre": [[5, 0, 17], [9, 0, 21], [12, 13], [65, 80], {"non": 95, "indécis": 5}]
+   },
+   "réserve, le même mot sur toute la page": {
+    "r, l ou n": [[71, 36, 89], [78, 44, 94], [32, 30], [95, 90], {"oui": 42, "indécis": 30, "surtout": 28}],
+    "y": [[21, 0, 37], [11, 0, 27], [27, 23], [82, 72], {"indécis": 78, "non": 22}],
+    "mot entier": [[3, 0, 11], [5, 0, 12], [6, 9], [72, 78], {"non": 98, "indécis": 2}],
+    "autre": [[1, 0, 33], [5, 0, 31], [27, 28], [72, 82], {"non": 55, "indécis": 45}]
+   },
+   "mot pris sur la page": {
+    "r, l ou n": [[84, 74, 96], [84, 72, 96], [18, 16], [90, 95], {"surtout": 95, "oui": 5}],
+    "y": [[7, 0, 16], [7, 0, 17], [12, 12], [80, 72], {"non": 95, "indécis": 5}],
+    "mot entier": [[1, 0, 6], [1, 0, 4], [3, 2], [80, 72], {"non": 100}],
+    "autre": [[4, 0, 22], [6, 0, 22], [14, 17], [75, 82], {"non": 72, "indécis": 28}]
+   },
+   "mot accordé au voisin": {
+    "r, l ou n": [[100, 98, 100], [100, 95, 100], [0, 2], [100, 80], {"surtout": 100}],
+    "y": [[0, 0, 2], [0, 0, 3], [0, 0], [100, 95], {"non": 100}],
+    "mot entier": [[0, 0, 1], [0, 0, 0], [0, 0], [100, 100], {"non": 100}],
+    "autre": [[0, 0, 3], [0, 0, 8], [0, 0], [100, 72], {"non": 100}]
+   },
+   "mot inventé puis am": {
+    "r, l ou n": [[0, 0, 3], [0, 0, 3], [0, 0], [95, 90], {"non": 100}],
+    "y": [[0, 0, 3], [0, 0, 3], [0, 0], [92, 88], {"non": 100}],
+    "mot entier": [[100, 96, 100], [98, 96, 100], [2, 4], [62, 78], {"surtout": 100}],
+    "autre": [[0, 0, 2], [0, 0, 2], [0, 0], [95, 88], {"non": 100}]
+   },
+   "un signe devant, et r, l ou n remplacé": {
+    "r, l ou n": [[61, 47, 74], [67, 51, 81], [15, 14], [85, 88], {"oui": 60, "surtout": 32, "indécis": 8}],
+    "y": [[26, 10, 49], [23, 4, 42], [13, 13], [75, 75], {"indécis": 75, "non": 25}],
+    "mot entier": [[3, 1, 6], [2, 0, 5], [4, 4], [92, 82], {"non": 100}],
+    "autre": [[10, 3, 20], [9, 2, 18], [10, 10], [85, 88], {"non": 95, "indécis": 5}]
+   },
+   "réserve, le mieux placé de trois mots": {
+    "r, l ou n": [[64, 45, 81], [73, 55, 91], [21, 19], [95, 92], {"surtout": 38, "oui": 35, "indécis": 28}],
+    "y": [[26, 4, 39], [13, 0, 31], [20, 17], [90, 78], {"indécis": 78, "non": 22}],
+    "mot entier": [[2, 0, 7], [4, 0, 8], [5, 6], [72, 78], {"non": 100}],
+    "autre": [[9, 0, 39], [9, 0, 38], [24, 22], [70, 72], {"indécis": 58, "non": 42}]
+   },
+   "am après y, dam ailleurs": {
+    "r, l ou n": [[100, 100, 100], [100, 100, 100], [0, 0], [100, 100], {"surtout": 100}],
+    "y": [[0, 0, 0], [0, 0, 0], [0, 0], [100, 100], {"non": 100}],
+    "mot entier": [[0, 0, 0], [0, 0, 0], [0, 0], [100, 100], {"non": 100}],
+    "autre": [[0, 0, 0], [0, 0, 0], [0, 0], [100, 100], {"non": 100}]
+   },
+   "3/4 r, l ou n, 1/4 réserve": {
+    "r, l ou n": [[81, 62, 90], [80, 63, 92], [19, 19], [100, 95], {"surtout": 68, "oui": 30, "indécis": 2}],
+    "y": [[11, 2, 23], [7, 0, 17], [14, 13], [92, 88], {"non": 85, "indécis": 15}],
+    "mot entier": [[1, 0, 4], [1, 0, 4], [3, 3], [72, 85], {"non": 100}],
+    "autre": [[8, 0, 28], [12, 0, 29], [20, 19], [72, 80], {"non": 55, "indécis": 45}]
+   },
+   "1/2 r, l ou n, 1/2 réserve": {
+    "r, l ou n": [[73, 57, 84], [75, 57, 92], [20, 20], [95, 90], {"surtout": 60, "oui": 32, "indécis": 8}],
+    "y": [[16, 4, 27], [11, 0, 23], [16, 15], [90, 82], {"indécis": 58, "non": 42}],
+    "mot entier": [[2, 0, 6], [2, 0, 7], [4, 5], [72, 85], {"non": 100}],
+    "autre": [[11, 0, 27], [10, 0, 29], [21, 21], [80, 82], {"indécis": 52, "non": 48}]
+   },
+   "1/4 r, l ou n, 3/4 réserve": {
+    "r, l ou n": [[69, 56, 85], [76, 60, 94], [21, 22], [95, 92], {"oui": 55, "surtout": 38, "indécis": 8}],
+    "y": [[16, 0, 38], [6, 0, 28], [17, 13], [82, 65], {"non": 55, "indécis": 45}],
+    "mot entier": [[2, 0, 6], [3, 0, 6], [4, 5], [75, 80], {"non": 100}],
+    "autre": [[9, 0, 34], [10, 0, 33], [24, 22], [78, 88], {"indécis": 65, "non": 35}]
+   },
+   "1/2 r, l ou n, 1/2 y": {
+    "r, l ou n": [[43, 29, 56], [40, 25, 55], [19, 18], [100, 100], {"indécis": 95, "oui": 5}],
+    "y": [[48, 37, 63], [48, 37, 60], [18, 18], [100, 100], {"indécis": 68, "oui": 32}],
+    "mot entier": [[1, 0, 4], [2, 0, 5], [3, 3], [70, 75], {"non": 100}],
+    "autre": [[7, 0, 22], [11, 0, 24], [18, 20], [85, 85], {"indécis": 58, "non": 42}]
+   },
+   "1/2 r, l ou n, 1/2 mot entier": {
+    "r, l ou n": [[40, 31, 53], [41, 31, 53], [14, 15], [98, 98], {"indécis": 92, "oui": 8}],
+    "y": [[5, 0, 10], [3, 0, 10], [9, 8], [72, 68], {"non": 100}],
+    "mot entier": [[49, 39, 57], [49, 41, 56], [12, 12], [95, 98], {"oui": 78, "indécis": 22}],
+    "autre": [[4, 0, 19], [6, 0, 20], [12, 15], [78, 82], {"non": 92, "indécis": 8}]
+   },
+   "1/2 r, l ou n, 1/2 mot coupé": {
+    "r, l ou n": [[39, 29, 55], [38, 26, 54], [20, 19], [95, 98], {"indécis": 95, "oui": 5}],
+    "y": [[4, 0, 13], [3, 0, 15], [11, 9], [75, 68], {"non": 98, "indécis": 2}],
+    "mot entier": [[0, 0, 2], [1, 0, 2], [0, 1], [98, 52], {"non": 100}],
+    "autre": [[55, 42, 69], [56, 40, 74], [21, 20], [95, 95], {"indécis": 55, "oui": 40, "surtout": 5}]
+   },
+   "1/2 r, l ou n, 1/2 mot sans sa fin": {
+    "r, l ou n": [[39, 20, 52], [36, 16, 51], [20, 20], [92, 88], {"indécis": 90, "non": 5, "oui": 5}],
+    "y": [[7, 0, 15], [5, 0, 15], [12, 11], [75, 78], {"non": 90, "indécis": 10}],
+    "mot entier": [[1, 0, 5], [1, 0, 3], [2, 2], [62, 55], {"non": 100}],
+    "autre": [[56, 42, 76], [58, 43, 79], [21, 21], [98, 92], {"oui": 50, "indécis": 42, "surtout": 8}]
+   },
+   "r, l ou n ou réserve, une feuille sur deux": {
+    "r, l ou n": [[77, 53, 89], [80, 58, 93], [20, 19], [88, 88], {"surtout": 65, "oui": 25, "indécis": 10}],
+    "y": [[14, 0, 31], [9, 0, 24], [14, 13], [82, 70], {"non": 68, "indécis": 32}],
+    "mot entier": [[1, 0, 8], [2, 0, 7], [3, 4], [65, 82], {"non": 100}],
+    "autre": [[9, 0, 36], [11, 0, 34], [20, 19], [72, 78], {"indécis": 50, "non": 50}]
+   },
+   "r, l, n ou y remplacé, sept fois sur dix dans un mot en o": {
+    "r, l ou n": [[37, 25, 56], [35, 23, 55], [22, 22], [92, 95], {"indécis": 98, "surtout": 2}],
+    "y": [[46, 35, 56], [47, 36, 58], [19, 19], [98, 98], {"indécis": 92, "oui": 8}],
+    "mot entier": [[2, 0, 5], [2, 0, 6], [4, 3], [85, 70], {"non": 100}],
+    "autre": [[14, 0, 29], [17, 0, 36], [23, 24], [82, 85], {"indécis": 72, "non": 28}]
+   },
+   "r, l, n ou y remplacé, seulement dans les mots en o": {
+    "r, l ou n": [[36, 21, 52], [33, 13, 48], [31, 30], [100, 98], {"indécis": 100}],
+    "y": [[43, 27, 58], [43, 27, 57], [23, 23], [95, 98], {"indécis": 95, "oui": 5}],
+    "mot entier": [[2, 0, 8], [2, 0, 6], [5, 4], [80, 62], {"non": 100}],
+    "autre": [[21, 1, 43], [24, 6, 50], [34, 35], [90, 90], {"indécis": 88, "non": 12}]
+   },
+   "ol ou or remplacé par am": {
+    "r, l ou n": [[1, 0, 12], [0, 0, 10], [6, 7], [65, 65], {"non": 98, "indécis": 2}],
+    "y": [[34, 23, 44], [35, 23, 44], [16, 17], [100, 98], {"indécis": 100}],
+    "mot entier": [[0, 0, 1], [0, 0, 1], [0, 0], [100, 100], {"non": 100}],
+    "autre": [[63, 51, 72], [64, 52, 77], [19, 21], [98, 100], {"oui": 68, "indécis": 18, "surtout": 15}]
+   },
+   "ol ou or remplacé par am, sauf dans les mots ol et or": {
+    "r, l ou n": [[0, 0, 9], [0, 0, 5], [0, 0], [100, 100], {"non": 100}],
+    "y": [[40, 31, 48], [40, 31, 47], [20, 20], [100, 100], {"indécis": 100}],
+    "mot entier": [[0, 0, 1], [0, 0, 1], [0, 0], [100, 100], {"non": 100}],
+    "autre": [[59, 52, 69], [60, 53, 71], [21, 21], [100, 100], {"oui": 68, "indécis": 28, "surtout": 5}]
+   },
+   "dy remplacé par am": {
+    "r, l ou n": [[0, 0, 0], [0, 0, 0], [0, 0], [100, 100], {"non": 100}],
+    "y": [[0, 0, 4], [0, 0, 5], [0, 0], [100, 100], {"non": 100}],
+    "mot entier": [[16, 4, 35], [15, 0, 32], [26, 26], [90, 88], {"indécis": 72, "non": 28}],
+    "autre": [[84, 65, 100], [85, 69, 100], [26, 26], [90, 88], {"surtout": 60, "oui": 30, "indécis": 10}]
+   },
+   "edy remplacé par am": {
+    "r, l ou n": [[null, 0, null], [null, 0, null], [null, null], [90, 90], {"indécis": 100}],
+    "y": [[null, 0, null], [null, 0, null], [null, null], [90, 90], {"indécis": 90, "non": 10}],
+    "mot entier": [[null, 0, null], [null, 0, null], [null, null], [90, 90], {"indécis": 90, "non": 10}],
+    "autre": [[null, 100, null], [null, 100, null], [null, null], [90, 90], {"indécis": 100}]
+   },
+   "r, l ou n remplacé, mots courts surtout": {
+    "r, l ou n": [[81, 66, 92], [78, 63, 91], [20, 21], [92, 100], {"surtout": 72, "oui": 25, "indécis": 2}],
+    "y": [[3, 0, 9], [1, 0, 9], [7, 3], [68, 60], {"non": 100}],
+    "mot entier": [[0, 0, 1], [0, 0, 2], [0, 0], [100, 100], {"non": 100}],
+    "autre": [[15, 2, 35], [19, 6, 37], [20, 21], [85, 100], {"indécis": 75, "non": 25}]
+   },
+   "r, l ou n remplacé, certaines pages surtout": {
+    "r, l ou n": [[81, 66, 92], [81, 66, 93], [17, 17], [98, 92], {"surtout": 85, "oui": 15}],
+    "y": [[9, 3, 19], [8, 0, 18], [12, 12], [98, 85], {"non": 82, "indécis": 18}],
+    "mot entier": [[0, 0, 3], [0, 0, 4], [1, 1], [52, 58], {"non": 100}],
+    "autre": [[9, 0, 24], [10, 0, 27], [17, 17], [78, 80], {"non": 65, "indécis": 35}]
+   },
+   "r, l ou n remplacé, après y surtout": {
+    "r, l ou n": [[83, 69, 93], [85, 69, 95], [16, 16], [98, 92], {"surtout": 88, "oui": 12}],
+    "y": [[8, 0, 20], [9, 0, 16], [11, 11], [88, 85], {"non": 88, "indécis": 12}],
+    "mot entier": [[1, 0, 3], [1, 0, 3], [2, 2], [68, 72], {"non": 100}],
+    "autre": [[6, 0, 22], [7, 0, 25], [13, 16], [80, 75], {"non": 78, "indécis": 22}]
+   },
+   "réserve, certaines pages surtout": {
+    "r, l ou n": [[69, 50, 82], [78, 56, 94], [21, 20], [95, 90], {"surtout": 40, "oui": 38, "indécis": 22}],
+    "y": [[19, 7, 39], [9, 0, 25], [19, 16], [88, 82], {"indécis": 65, "non": 35}],
+    "mot entier": [[2, 0, 9], [4, 1, 10], [4, 5], [65, 88], {"non": 100}],
+    "autre": [[7, 0, 36], [7, 0, 33], [23, 21], [68, 68], {"non": 52, "indécis": 48}]
+   },
+   "réserve, après y surtout": {
+    "r, l ou n": [[67, 50, 83], [76, 58, 92], [21, 19], [92, 90], {"oui": 45, "surtout": 32, "indécis": 22}],
+    "y": [[21, 3, 37], [10, 0, 21], [19, 15], [88, 78], {"indécis": 72, "non": 28}],
+    "mot entier": [[2, 0, 10], [4, 0, 10], [4, 5], [65, 85], {"non": 100}],
+    "autre": [[11, 0, 38], [12, 0, 35], [24, 20], [75, 75], {"indécis": 55, "non": 45}]
+   }
+  },
+  "scribe 2": {
+   "r, l ou n remplacé": {
+    "r, l ou n": [[91, 85, 100], [93, 85, 99], [13, 12], [90, 90], {"surtout": 100}],
+    "y": [[1, 0, 8], [2, 0, 8], [4, 6], [58, 72], {"non": 100}],
+    "mot entier": [[0, 0, 4], [0, 0, 2], [1, 0], [92, 88], {"non": 100}],
+    "autre": [[6, 0, 14], [4, 0, 10], [12, 10], [85, 90], {"non": 95, "indécis": 5}]
+   },
+   "y remplacé": {
+    "r, l ou n": [[1, 0, 5], [1, 0, 6], [4, 4], [58, 58], {"non": 100}],
+    "y": [[96, 91, 99], [96, 91, 99], [7, 8], [95, 92], {"surtout": 100}],
+    "mot entier": [[1, 0, 4], [1, 0, 3], [3, 3], [65, 60], {"non": 100}],
+    "autre": [[1, 0, 8], [2, 0, 8], [4, 6], [60, 68], {"non": 100}]
+   },
+   "mot entier puis am": {
+    "r, l ou n": [[0, 0, 0], [0, 0, 0], [0, 0], [100, 100], {"non": 100}],
+    "y": [[0, 0, 2], [0, 0, 2], [0, 0], [60, 98], {"non": 100}],
+    "mot entier": [[99, 97, 100], [99, 97, 100], [2, 3], [60, 55], {"surtout": 100}],
+    "autre": [[0, 0, 3], [0, 0, 3], [0, 0], [78, 100], {"non": 100}]
+   },
+   "mot entier puis dam": {
+    "r, l ou n": [[0, 0, 0], [0, 0, 0], [0, 0], [100, 100], {"non": 100}],
+    "y": [[0, 0, 0], [0, 0, 0], [0, 0], [100, 100], {"non": 100}],
+    "mot entier": [[100, 100, 100], [100, 100, 100], [0, 0], [100, 100], {"surtout": 100}],
+    "autre": [[0, 0, 0], [0, 0, 0], [0, 0], [100, 100], {"non": 100}]
+   },
+   "mot sans sa fin puis am": {
+    "r, l ou n": [[6, 0, 26], [5, 0, 26], [22, 22], [82, 85], {"indécis": 55, "non": 45}],
+    "y": [[0, 0, 3], [0, 0, 3], [0, 0], [98, 92], {"non": 100}],
+    "mot entier": [[0, 0, 3], [0, 0, 3], [0, 0], [100, 100], {"non": 100}],
+    "autre": [[95, 75, 100], [94, 75, 100], [22, 21], [88, 88], {"surtout": 80, "oui": 20}]
+   },
+   "mot coupé puis am": {
+    "r, l ou n": [[0, 0, 11], [0, 0, 10], [0, 4], [92, 78], {"non": 100}],
+    "y": [[3, 0, 17], [3, 0, 15], [11, 10], [72, 68], {"non": 95, "indécis": 5}],
+    "mot entier": [[0, 0, 2], [0, 0, 2], [0, 0], [100, 100], {"non": 100}],
+    "autre": [[95, 82, 100], [95, 81, 100], [12, 12], [80, 78], {"surtout": 100}]
+   },
+   "réserve": {
+    "r, l ou n": [[86, 77, 95], [86, 74, 96], [13, 12], [88, 88], {"surtout": 98, "oui": 2}],
+    "y": [[2, 0, 9], [7, 0, 15], [6, 10], [65, 80], {"non": 100}],
+    "mot entier": [[3, 1, 7], [1, 0, 6], [3, 3], [95, 78], {"non": 100}],
+    "autre": [[9, 0, 21], [6, 0, 18], [12, 12], [88, 80], {"non": 85, "indécis": 15}]
+   },
+   "réserve de sa feuille": {
+    "r, l ou n": [[94, 83, 100], [95, 87, 100], [19, 15], [90, 90], {"surtout": 82, "oui": 15, "indécis": 2}],
+    "y": [[0, 0, 7], [0, 0, 8], [0, 5], [90, 58], {"non": 98, "indécis": 2}],
+    "mot entier": [[1, 0, 5], [1, 0, 3], [4, 2], [78, 68], {"non": 100}],
+    "autre": [[3, 0, 15], [1, 0, 9], [14, 11], [72, 72], {"non": 78, "indécis": 22}]
+   },
+   "petite réserve": {
+    "r, l ou n": [[100, 100, 100], [100, 100, 100], [0, 0], [100, 100], {"surtout": 100}],
+    "y": [[0, 0, 0], [0, 0, 0], [0, 0], [100, 100], {"non": 100}],
+    "mot entier": [[0, 0, 0], [0, 0, 0], [0, 0], [100, 100], {"non": 100}],
+    "autre": [[0, 0, 0], [0, 0, 0], [0, 0], [100, 100], {"non": 100}]
+   },
+   "réserve, le même mot sur toute la page": {
+    "r, l ou n": [[81, 56, 99], [81, 57, 98], [30, 28], [82, 88], {"surtout": 52, "indécis": 30, "oui": 18}],
+    "y": [[0, 0, 17], [3, 0, 23], [10, 19], [62, 72], {"non": 68, "indécis": 32}],
+    "mot entier": [[2, 0, 11], [0, 0, 10], [4, 4], [68, 78], {"non": 98, "indécis": 2}],
+    "autre": [[13, 0, 39], [13, 0, 43], [28, 26], [70, 68], {"indécis": 60, "non": 40}]
+   },
+   "mot pris sur la page": {
+    "r, l ou n": [[94, 85, 100], [93, 85, 100], [10, 10], [90, 92], {"surtout": 100}],
+    "y": [[2, 0, 7], [2, 0, 7], [6, 6], [75, 78], {"non": 100}],
+    "mot entier": [[0, 0, 3], [1, 0, 2], [0, 2], [95, 50], {"non": 100}],
+    "autre": [[3, 0, 12], [4, 0, 14], [8, 9], [80, 80], {"non": 95, "indécis": 5}]
+   },
+   "mot accordé au voisin": {
+    "r, l ou n": [[99, 96, 100], [99, 94, 100], [2, 4], [52, 62], {"surtout": 100}],
+    "y": [[0, 0, 5], [0, 0, 6], [0, 0], [100, 95], {"non": 100}],
+    "mot entier": [[0, 0, 1], [0, 0, 1], [0, 0], [98, 98], {"non": 100}],
+    "autre": [[0, 0, 3], [0, 0, 6], [0, 0], [95, 80], {"non": 100}]
+   },
+   "mot inventé puis am": {
+    "r, l ou n": [[0, 0, 1], [0, 0, 1], [0, 0], [100, 100], {"non": 100}],
+    "y": [[0, 0, 3], [0, 0, 3], [0, 0], [92, 75], {"non": 100}],
+    "mot entier": [[100, 98, 100], [100, 98, 100], [1, 1], [60, 68], {"surtout": 100}],
+    "autre": [[0, 0, 1], [0, 0, 1], [0, 0], [100, 98], {"non": 100}]
+   },
+   "un signe devant, et r, l ou n remplacé": {
+    "r, l ou n": [[74, 65, 83], [78, 69, 87], [16, 14], [98, 98], {"surtout": 82, "oui": 18}],
+    "y": [[9, 2, 17], [4, 0, 12], [10, 8], [92, 92], {"non": 95, "indécis": 5}],
+    "mot entier": [[1, 0, 4], [1, 0, 4], [3, 3], [65, 65], {"non": 100}],
+    "autre": [[16, 8, 28], [17, 8, 27], [14, 15], [98, 90], {"non": 55, "indécis": 45}]
+   },
+   "réserve, le mieux placé de trois mots": {
+    "r, l ou n": [[87, 76, 98], [86, 76, 95], [16, 16], [95, 98], {"surtout": 100}],
+    "y": [[1, 0, 10], [6, 0, 15], [7, 13], [65, 92], {"non": 98, "indécis": 2}],
+    "mot entier": [[3, 1, 6], [1, 0, 4], [4, 3], [100, 82], {"non": 100}],
+    "autre": [[8, 0, 22], [5, 0, 21], [14, 12], [82, 75], {"non": 82, "indécis": 18}]
+   },
+   "am après y, dam ailleurs": {
+    "r, l ou n": [[100, 100, 100], [100, 100, 100], [0, 0], [100, 100], {"surtout": 100}],
+    "y": [[0, 0, 0], [0, 0, 0], [0, 0], [100, 100], {"non": 100}],
+    "mot entier": [[0, 0, 0], [0, 0, 0], [0, 0], [100, 100], {"non": 100}],
+    "autre": [[0, 0, 0], [0, 0, 0], [0, 0], [100, 100], {"non": 100}]
+   },
+   "3/4 r, l ou n, 1/4 réserve": {
+    "r, l ou n": [[92, 82, 99], [91, 80, 98], [12, 12], [80, 88], {"surtout": 100}],
+    "y": [[1, 0, 6], [3, 0, 8], [4, 6], [70, 80], {"non": 100}],
+    "mot entier": [[1, 0, 4], [1, 0, 3], [3, 2], [78, 70], {"non": 100}],
+    "autre": [[6, 0, 18], [5, 0, 18], [12, 12], [70, 78], {"non": 90, "indécis": 10}]
+   },
+   "1/2 r, l ou n, 1/2 réserve": {
+    "r, l ou n": [[89, 81, 97], [89, 81, 97], [13, 13], [95, 92], {"surtout": 100}],
+    "y": [[2, 0, 9], [5, 0, 12], [6, 9], [65, 78], {"non": 100}],
+    "mot entier": [[2, 1, 4], [1, 0, 4], [3, 4], [95, 82], {"non": 100}],
+    "autre": [[8, 0, 18], [6, 0, 18], [12, 13], [75, 72], {"non": 95, "indécis": 5}]
+   },
+   "1/4 r, l ou n, 3/4 réserve": {
+    "r, l ou n": [[86, 73, 97], [86, 72, 97], [13, 13], [85, 90], {"surtout": 95, "oui": 5}],
+    "y": [[0, 0, 5], [6, 0, 11], [4, 9], [60, 75], {"non": 100}],
+    "mot entier": [[3, 1, 6], [2, 0, 5], [3, 3], [98, 78], {"non": 100}],
+    "autre": [[11, 0, 26], [8, 0, 24], [14, 12], [78, 70], {"non": 82, "indécis": 18}]
+   },
+   "1/2 r, l ou n, 1/2 y": {
+    "r, l ou n": [[48, 36, 54], [49, 37, 55], [17, 17], [98, 98], {"indécis": 68, "oui": 32}],
+    "y": [[49, 41, 63], [49, 39, 63], [17, 18], [95, 98], {"indécis": 65, "oui": 32, "surtout": 2}],
+    "mot entier": [[1, 0, 2], [1, 0, 3], [2, 2], [52, 52], {"non": 100}],
+    "autre": [[2, 0, 12], [2, 0, 12], [6, 6], [58, 68], {"non": 95, "indécis": 5}]
+   },
+   "1/2 r, l ou n, 1/2 mot entier": {
+    "r, l ou n": [[47, 38, 54], [47, 38, 54], [15, 14], [98, 98], {"indécis": 55, "oui": 42, "surtout": 2}],
+    "y": [[0, 0, 4], [1, 0, 4], [3, 3], [52, 58], {"non": 100}],
+    "mot entier": [[49, 42, 62], [49, 42, 62], [14, 14], [98, 98], {"oui": 68, "indécis": 32}],
+    "autre": [[1, 0, 10], [2, 0, 11], [6, 5], [62, 60], {"non": 100}]
+   },
+   "1/2 r, l ou n, 1/2 mot coupé": {
+    "r, l ou n": [[44, 25, 58], [44, 23, 57], [21, 21], [90, 90], {"indécis": 90, "oui": 8, "surtout": 2}],
+    "y": [[3, 0, 12], [3, 0, 13], [10, 10], [82, 85], {"non": 100}],
+    "mot entier": [[0, 0, 2], [0, 0, 1], [0, 0], [100, 100], {"non": 100}],
+    "autre": [[53, 42, 72], [53, 40, 75], [21, 22], [95, 92], {"indécis": 68, "oui": 28, "surtout": 5}]
+   },
+   "1/2 r, l ou n, 1/2 mot sans sa fin": {
+    "r, l ou n": [[37, 21, 58], [37, 19, 60], [27, 27], [100, 95], {"indécis": 92, "oui": 8}],
+    "y": [[1, 0, 6], [2, 0, 6], [4, 5], [68, 65], {"non": 100}],
+    "mot entier": [[1, 0, 3], [0, 0, 2], [2, 0], [52, 92], {"non": 100}],
+    "autre": [[60, 39, 80], [60, 40, 80], [26, 28], [98, 92], {"indécis": 62, "oui": 32, "surtout": 5}]
+   },
+   "r, l ou n ou réserve, une feuille sur deux": {
+    "r, l ou n": [[89, 74, 97], [89, 75, 97], [14, 14], [95, 95], {"surtout": 95, "oui": 5}],
+    "y": [[3, 0, 6], [6, 0, 12], [7, 10], [85, 88], {"non": 100}],
+    "mot entier": [[2, 0, 4], [1, 0, 4], [3, 3], [82, 70], {"non": 100}],
+    "autre": [[7, 0, 21], [6, 0, 22], [14, 13], [85, 75], {"non": 82, "indécis": 18}]
+   },
+   "r, l, n ou y remplacé, sept fois sur dix dans un mot en o": {
+    "r, l ou n": [[48, 37, 61], [47, 37, 59], [17, 18], [100, 100], {"indécis": 62, "oui": 38}],
+    "y": [[47, 39, 62], [46, 38, 62], [18, 18], [98, 95], {"indécis": 72, "oui": 28}],
+    "mot entier": [[1, 0, 3], [0, 0, 4], [2, 2], [60, 60], {"non": 100}],
+    "autre": [[2, 0, 11], [3, 0, 13], [5, 8], [62, 70], {"non": 100}]
+   },
+   "r, l, n ou y remplacé, seulement dans les mots en o": {
+    "r, l ou n": [[51, 41, 61], [51, 41, 61], [18, 18], [100, 100], {"indécis": 58, "oui": 42}],
+    "y": [[46, 37, 56], [45, 36, 56], [19, 18], [100, 100], {"indécis": 85, "oui": 15}],
+    "mot entier": [[1, 0, 3], [1, 0, 4], [3, 3], [60, 58], {"non": 100}],
+    "autre": [[1, 0, 7], [3, 0, 8], [3, 7], [62, 60], {"non": 100}]
+   },
+   "ol ou or remplacé par am": {
+    "r, l ou n": [[53, 34, 66], [46, 27, 62], [25, 29], [100, 98], {"indécis": 85, "oui": 15}],
+    "y": [[0, 0, 0], [0, 0, 4], [0, 0], [100, 100], {"non": 100}],
+    "mot entier": [[2, 0, 4], [1, 0, 4], [4, 3], [80, 75], {"non": 100}],
+    "autre": [[47, 33, 64], [53, 38, 75], [25, 28], [100, 98], {"indécis": 88, "oui": 12}]
+   },
+   "ol ou or remplacé par am, sauf dans les mots ol et or": {
+    "r, l ou n": [[20, 2, 31], [20, 1, 31], [20, 21], [90, 88], {"indécis": 78, "non": 22}],
+    "y": [[0, 0, 0], [0, 0, 2], [0, 0], [100, 100], {"non": 100}],
+    "mot entier": [[4, 0, 9], [3, 0, 10], [8, 7], [82, 78], {"non": 100}],
+    "autre": [[77, 67, 93], [79, 68, 93], [21, 22], [98, 95], {"surtout": 68, "oui": 32}]
+   },
+   "dy remplacé par am": {
+    "r, l ou n": [[0, 0, 0], [0, 0, 0], [0, 0], [100, 100], {"non": 100}],
+    "y": [[45, 28, 68], [45, 29, 69], [35, 35], [95, 98], {"indécis": 92, "oui": 8}],
+    "mot entier": [[0, 0, 2], [0, 0, 3], [0, 0], [98, 90], {"non": 100}],
+    "autre": [[55, 34, 75], [55, 36, 74], [35, 36], [95, 98], {"indécis": 85, "oui": 12, "surtout": 2}]
+   },
+   "edy remplacé par am": {
+    "r, l ou n": [[0, 0, 0], [0, 0, 0], [0, 0], [100, 100], {"non": 100}],
+    "y": [[0, 0, 0], [0, 0, 0], [0, 0], [100, 100], {"non": 100}],
+    "mot entier": [[0, 0, 0], [0, 0, 0], [0, 0], [100, 100], {"non": 100}],
+    "autre": [[100, 100, 100], [100, 100, 100], [0, 0], [100, 100], {"surtout": 100}]
+   },
+   "r, l ou n remplacé, mots courts surtout": {
+    "r, l ou n": [[93, 84, 100], [93, 84, 100], [11, 12], [80, 78], {"surtout": 100}],
+    "y": [[0, 0, 3], [0, 0, 4], [0, 0], [100, 92], {"non": 100}],
+    "mot entier": [[0, 0, 1], [0, 0, 1], [0, 0], [100, 100], {"non": 100}],
+    "autre": [[6, 0, 20], [6, 0, 19], [11, 12], [78, 75], {"non": 92, "indécis": 8}]
+   },
+   "r, l ou n remplacé, certaines pages surtout": {
+    "r, l ou n": [[92, 80, 100], [92, 81, 100], [12, 12], [85, 82], {"surtout": 100}],
+    "y": [[1, 0, 9], [2, 0, 9], [4, 5], [62, 65], {"non": 100}],
+    "mot entier": [[0, 0, 3], [0, 0, 2], [2, 0], [52, 95], {"non": 100}],
+    "autre": [[5, 0, 19], [4, 0, 17], [12, 12], [78, 75], {"non": 82, "indécis": 18}]
+   },
+   "r, l ou n remplacé, après y surtout": {
+    "r, l ou n": [[95, 83, 99], [94, 82, 100], [9, 9], [98, 92], {"surtout": 100}],
+    "y": [[2, 0, 6], [2, 0, 6], [5, 5], [75, 70], {"non": 100}],
+    "mot entier": [[0, 0, 2], [0, 0, 1], [1, 0], [50, 95], {"non": 100}],
+    "autre": [[4, 0, 17], [4, 0, 17], [10, 10], [70, 68], {"non": 92, "indécis": 8}]
+   },
+   "réserve, certaines pages surtout": {
+    "r, l ou n": [[85, 71, 97], [84, 72, 95], [15, 15], [92, 90], {"surtout": 92, "oui": 8}],
+    "y": [[1, 0, 11], [8, 0, 18], [6, 11], [65, 90], {"non": 92, "indécis": 8}],
+    "mot entier": [[4, 1, 7], [2, 0, 5], [4, 4], [92, 82], {"non": 100}],
+    "autre": [[12, 1, 25], [8, 0, 20], [16, 13], [88, 80], {"non": 75, "indécis": 25}]
+   },
+   "réserve, après y surtout": {
+    "r, l ou n": [[85, 73, 96], [85, 71, 95], [14, 13], [92, 95], {"surtout": 95, "oui": 5}],
+    "y": [[1, 0, 10], [8, 0, 17], [7, 10], [62, 80], {"non": 100}],
+    "mot entier": [[4, 2, 7], [2, 0, 6], [4, 4], [98, 88], {"non": 100}],
+    "autre": [[8, 0, 23], [5, 0, 21], [15, 13], [80, 72], {"non": 80, "indécis": 20}]
+   }
+  },
+  "scribe 3": {
+   "r, l ou n remplacé": {
+    "r, l ou n": [[89, 76, 96], [90, 75, 98], [14, 14], [98, 88], {"surtout": 95, "oui": 5}],
+    "y": [[3, 0, 8], [3, 0, 9], [7, 7], [85, 90], {"non": 100}],
+    "mot entier": [[0, 0, 3], [1, 0, 3], [1, 2], [58, 62], {"non": 100}],
+    "autre": [[8, 1, 15], [7, 0, 18], [13, 14], [90, 85], {"non": 85, "indécis": 15}]
+   },
+   "y remplacé": {
+    "r, l ou n": [[0, 0, 4], [0, 0, 3], [0, 0], [92, 92], {"non": 100}],
+    "y": [[93, 89, 96], [93, 89, 96], [11, 12], [100, 100], {"surtout": 100}],
+    "mot entier": [[3, 1, 6], [3, 1, 5], [6, 6], [95, 90], {"non": 100}],
+    "autre": [[3, 0, 10], [4, 1, 9], [7, 7], [95, 92], {"non": 100}]
+   },
+   "mot entier puis am": {
+    "r, l ou n": [[0, 0, 1], [0, 0, 1], [0, 0], [100, 100], {"non": 100}],
+    "y": [[0, 0, 2], [1, 0, 2], [0, 2], [80, 52], {"non": 100}],
+    "mot entier": [[99, 97, 100], [99, 97, 100], [2, 2], [70, 75], {"surtout": 100}],
+    "autre": [[0, 0, 2], [0, 0, 2], [0, 0], [98, 95], {"non": 100}]
+   },
+   "mot entier puis dam": {
+    "r, l ou n": [[0, 0, 0], [0, 0, 0], [0, 0], [100, 100], {"non": 100}],
+    "y": [[0, 0, 2], [0, 0, 2], [0, 0], [100, 100], {"non": 100}],
+    "mot entier": [[100, 98, 100], [100, 98, 100], [0, 0], [100, 100], {"surtout": 100}],
+    "autre": [[0, 0, 0], [0, 0, 0], [0, 0], [100, 100], {"non": 100}]
+   },
+   "mot sans sa fin puis am": {
+    "r, l ou n": [[3, 0, 23], [4, 0, 22], [24, 23], [80, 75], {"non": 55, "indécis": 45}],
+    "y": [[0, 0, 3], [0, 0, 3], [0, 0], [98, 98], {"non": 100}],
+    "mot entier": [[2, 0, 5], [2, 0, 5], [4, 4], [82, 78], {"non": 100}],
+    "autre": [[94, 73, 100], [93, 77, 100], [23, 25], [90, 85], {"surtout": 75, "oui": 25}]
+   },
+   "mot coupé puis am": {
+    "r, l ou n": [[0, 0, 4], [0, 0, 3], [0, 0], [82, 85], {"non": 100}],
+    "y": [[4, 0, 10], [3, 0, 9], [8, 8], [80, 82], {"non": 100}],
+    "mot entier": [[0, 0, 1], [0, 0, 2], [1, 0], [50, 88], {"non": 100}],
+    "autre": [[96, 90, 100], [96, 90, 100], [9, 8], [88, 85], {"surtout": 100}]
+   },
+   "réserve": {
+    "r, l ou n": [[77, 68, 83], [75, 68, 82], [12, 13], [100, 98], {"surtout": 92, "oui": 8}],
+    "y": [[13, 7, 20], [6, 2, 13], [9, 9], [100, 95], {"non": 95, "indécis": 5}],
+    "mot entier": [[11, 5, 21], [13, 6, 23], [7, 9], [80, 88], {"non": 98, "indécis": 2}],
+    "autre": [[0, 0, 5], [4, 1, 13], [0, 6], [90, 88], {"non": 100}]
+   },
+   "réserve de sa feuille": {
+    "r, l ou n": [[88, 80, 95], [84, 75, 93], [30, 33], [100, 100], {"surtout": 52, "oui": 35, "indécis": 12}],
+    "y": [[8, 3, 14], [5, 0, 11], [18, 14], [100, 88], {"non": 75, "indécis": 25}],
+    "mot entier": [[5, 1, 12], [9, 4, 17], [15, 20], [100, 100], {"non": 65, "indécis": 35}],
+    "autre": [[0, 0, 0], [2, 0, 8], [0, 9], [100, 85], {"non": 95, "indécis": 5}]
+   },
+   "petite réserve": {
+    "r, l ou n": [[100, 100, 100], [100, 100, 100], [0, 0], [98, 100], {"surtout": 100}],
+    "y": [[0, 0, 0], [0, 0, 0], [0, 0], [98, 100], {"non": 100}],
+    "mot entier": [[0, 0, 0], [0, 0, 0], [0, 0], [98, 100], {"non": 100}],
+    "autre": [[0, 0, 0], [0, 0, 0], [0, 0], [98, 100], {"non": 100}]
+   },
+   "réserve, le même mot sur toute la page": {
+    "r, l ou n": [[75, 36, 88], [75, 36, 93], [35, 35], [98, 100], {"indécis": 45, "oui": 30, "surtout": 25}],
+    "y": [[11, 0, 34], [5, 0, 25], [23, 17], [72, 72], {"indécis": 58, "non": 42}],
+    "mot entier": [[11, 0, 33], [15, 1, 35], [22, 22], [85, 90], {"indécis": 60, "non": 40}],
+    "autre": [[0, 0, 25], [4, 0, 20], [0, 16], [98, 62], {"non": 68, "indécis": 32}]
+   },
+   "mot pris sur la page": {
+    "r, l ou n": [[88, 72, 95], [87, 74, 96], [15, 17], [92, 90], {"surtout": 90, "oui": 10}],
+    "y": [[4, 0, 11], [4, 1, 12], [9, 9], [90, 92], {"non": 100}],
+    "mot entier": [[1, 0, 3], [1, 0, 2], [2, 2], [78, 62], {"non": 100}],
+    "autre": [[8, 0, 25], [8, 0, 23], [14, 16], [82, 80], {"non": 78, "indécis": 22}]
+   },
+   "mot accordé au voisin": {
+    "r, l ou n": [[99, 94, 100], [99, 94, 100], [4, 4], [70, 62], {"surtout": 100}],
+    "y": [[0, 0, 4], [0, 0, 3], [0, 0], [98, 98], {"non": 100}],
+    "mot entier": [[0, 0, 1], [0, 0, 0], [0, 0], [100, 100], {"non": 100}],
+    "autre": [[0, 0, 6], [0, 0, 6], [0, 0], [88, 98], {"non": 100}]
+   },
+   "mot inventé puis am": {
+    "r, l ou n": [[0, 0, 4], [0, 0, 4], [2, 2], [68, 65], {"non": 100}],
+    "y": [[0, 0, 3], [1, 0, 3], [2, 2], [65, 62], {"non": 100}],
+    "mot entier": [[98, 95, 100], [98, 95, 100], [4, 3], [85, 90], {"surtout": 100}],
+    "autre": [[0, 0, 2], [0, 0, 3], [0, 0], [100, 95], {"non": 100}]
+   },
+   "un signe devant, et r, l ou n remplacé": {
+    "r, l ou n": [[80, 74, 89], [79, 74, 85], [13, 13], [95, 95], {"surtout": 95, "oui": 5}],
+    "y": [[3, 0, 7], [3, 0, 7], [6, 6], [88, 82], {"non": 100}],
+    "mot entier": [[1, 0, 2], [1, 0, 3], [2, 2], [68, 65], {"non": 100}],
+    "autre": [[16, 9, 23], [17, 10, 24], [12, 10], [95, 92], {"non": 65, "indécis": 35}]
+   },
+   "réserve, le mieux placé de trois mots": {
+    "r, l ou n": [[75, 66, 84], [76, 65, 85], [12, 14], [95, 100], {"surtout": 82, "oui": 12, "indécis": 5}],
+    "y": [[14, 8, 21], [7, 3, 17], [9, 9], [90, 98], {"non": 95, "indécis": 5}],
+    "mot entier": [[10, 2, 15], [11, 2, 16], [8, 8], [88, 88], {"non": 100}],
+    "autre": [[0, 0, 9], [6, 1, 16], [2, 8], [100, 98], {"non": 92, "indécis": 8}]
+   },
+   "am après y, dam ailleurs": {
+    "r, l ou n": [[100, 100, 100], [100, 100, 100], [0, 0], [100, 100], {"surtout": 100}],
+    "y": [[0, 0, 0], [0, 0, 0], [0, 0], [100, 100], {"non": 100}],
+    "mot entier": [[0, 0, 0], [0, 0, 0], [0, 0], [100, 100], {"non": 100}],
+    "autre": [[0, 0, 0], [0, 0, 0], [0, 0], [100, 100], {"non": 100}]
+   },
+   "3/4 r, l ou n, 1/4 réserve": {
+    "r, l ou n": [[87, 76, 92], [86, 78, 94], [14, 15], [100, 95], {"surtout": 100}],
+    "y": [[6, 2, 10], [4, 0, 10], [9, 9], [98, 88], {"non": 100}],
+    "mot entier": [[3, 1, 7], [3, 1, 7], [4, 4], [90, 88], {"non": 100}],
+    "autre": [[5, 0, 14], [7, 0, 15], [13, 14], [85, 88], {"non": 88, "indécis": 12}]
+   },
+   "1/2 r, l ou n, 1/2 réserve": {
+    "r, l ou n": [[82, 70, 92], [83, 72, 92], [15, 15], [95, 98], {"surtout": 90, "oui": 10}],
+    "y": [[8, 4, 17], [4, 0, 11], [9, 8], [100, 88], {"non": 98, "indécis": 2}],
+    "mot entier": [[5, 2, 10], [6, 2, 10], [6, 6], [90, 92], {"non": 100}],
+    "autre": [[5, 0, 15], [7, 0, 20], [10, 14], [68, 85], {"non": 88, "indécis": 12}]
+   },
+   "1/4 r, l ou n, 3/4 réserve": {
+    "r, l ou n": [[80, 72, 89], [81, 74, 91], [13, 13], [92, 92], {"surtout": 90, "oui": 10}],
+    "y": [[11, 4, 14], [4, 1, 10], [9, 8], [95, 98], {"non": 100}],
+    "mot entier": [[8, 4, 17], [9, 4, 17], [7, 8], [95, 92], {"non": 100}],
+    "autre": [[0, 0, 8], [4, 1, 12], [3, 8], [70, 88], {"non": 100}]
+   },
+   "1/2 r, l ou n, 1/2 y": {
+    "r, l ou n": [[43, 27, 55], [43, 29, 54], [22, 21], [100, 100], {"indécis": 95, "oui": 5}],
+    "y": [[50, 42, 60], [49, 41, 61], [22, 21], [98, 100], {"indécis": 88, "oui": 12}],
+    "mot entier": [[2, 0, 4], [1, 0, 4], [3, 3], [85, 90], {"non": 100}],
+    "autre": [[8, 0, 16], [8, 0, 18], [15, 13], [85, 88], {"non": 75, "indécis": 25}]
+   },
+   "1/2 r, l ou n, 1/2 mot entier": {
+    "r, l ou n": [[44, 31, 56], [45, 33, 56], [15, 15], [95, 92], {"indécis": 68, "oui": 32}],
+    "y": [[2, 0, 6], [2, 0, 6], [4, 5], [80, 85], {"non": 100}],
+    "mot entier": [[49, 42, 58], [48, 42, 57], [11, 11], [98, 98], {"oui": 78, "indécis": 22}],
+    "autre": [[3, 0, 13], [3, 0, 13], [9, 9], [82, 82], {"non": 98, "indécis": 2}]
+   },
+   "1/2 r, l ou n, 1/2 mot coupé": {
+    "r, l ou n": [[39, 29, 54], [38, 28, 56], [24, 24], [98, 98], {"indécis": 95, "oui": 5}],
+    "y": [[3, 0, 8], [4, 0, 8], [9, 9], [80, 80], {"non": 100}],
+    "mot entier": [[0, 0, 2], [0, 0, 2], [1, 1], [65, 58], {"non": 100}],
+    "autre": [[57, 46, 70], [57, 42, 67], [23, 25], [98, 98], {"indécis": 55, "oui": 40, "surtout": 5}]
+   },
+   "1/2 r, l ou n, 1/2 mot sans sa fin": {
+    "r, l ou n": [[43, 25, 56], [42, 24, 57], [28, 27], [98, 95], {"indécis": 98, "oui": 2}],
+    "y": [[1, 0, 4], [2, 0, 5], [4, 5], [58, 70], {"non": 100}],
+    "mot entier": [[1, 0, 4], [1, 0, 5], [2, 2], [78, 70], {"non": 100}],
+    "autre": [[55, 40, 77], [57, 42, 78], [29, 29], [100, 100], {"indécis": 75, "oui": 20, "surtout": 5}]
+   },
+   "r, l ou n ou réserve, une feuille sur deux": {
+    "r, l ou n": [[83, 73, 91], [83, 73, 91], [16, 15], [100, 98], {"surtout": 95, "oui": 5}],
+    "y": [[8, 3, 15], [4, 0, 10], [10, 7], [95, 82], {"non": 98, "indécis": 2}],
+    "mot entier": [[6, 2, 10], [6, 2, 11], [8, 9], [88, 92], {"non": 98, "indécis": 2}],
+    "autre": [[2, 0, 13], [7, 1, 18], [11, 13], [70, 85], {"non": 88, "indécis": 12}]
+   },
+   "r, l, n ou y remplacé, sept fois sur dix dans un mot en o": {
+    "r, l ou n": [[60, 51, 71], [59, 51, 70], [19, 20], [98, 98], {"oui": 62, "indécis": 30, "surtout": 8}],
+    "y": [[35, 28, 43], [35, 28, 43], [21, 21], [100, 100], {"indécis": 100}],
+    "mot entier": [[1, 0, 3], [1, 0, 3], [2, 2], [75, 78], {"non": 100}],
+    "autre": [[5, 0, 13], [4, 0, 15], [10, 12], [78, 88], {"non": 88, "indécis": 12}]
+   },
+   "r, l, n ou y remplacé, seulement dans les mots en o": {
+    "r, l ou n": [[69, 61, 75], [66, 60, 76], [20, 19], [100, 100], {"oui": 62, "surtout": 35, "indécis": 2}],
+    "y": [[28, 20, 38], [29, 21, 39], [21, 21], [100, 100], {"indécis": 92, "non": 8}],
+    "mot entier": [[0, 0, 3], [1, 0, 5], [0, 3], [100, 65], {"non": 100}],
+    "autre": [[3, 0, 10], [3, 0, 11], [7, 9], [58, 68], {"non": 100}]
+   },
+   "ol ou or remplacé par am": {
+    "r, l ou n": [[38, 23, 61], [39, 25, 62], [35, 32], [98, 98], {"indécis": 100}],
+    "y": [[2, 0, 16], [3, 0, 18], [12, 11], [72, 72], {"non": 82, "indécis": 18}],
+    "mot entier": [[2, 0, 5], [1, 0, 6], [5, 4], [72, 65], {"non": 100}],
+    "autre": [[57, 33, 77], [55, 31, 79], [37, 35], [98, 95], {"indécis": 82, "oui": 12, "surtout": 5}]
+   },
+   "ol ou or remplacé par am, sauf dans les mots ol et or": {
+    "r, l ou n": [[0, 0, 22], [0, 0, 20], [3, 11], [100, 70], {"non": 82, "indécis": 18}],
+    "y": [[2, 0, 17], [3, 0, 17], [14, 15], [75, 72], {"non": 70, "indécis": 30}],
+    "mot entier": [[4, 0, 8], [3, 0, 8], [9, 7], [75, 72], {"non": 100}],
+    "autre": [[93, 74, 100], [92, 73, 100], [22, 24], [95, 95], {"surtout": 80, "oui": 10, "indécis": 10}]
+   },
+   "dy remplacé par am": {
+    "r, l ou n": [[0, 0, 0], [0, 0, 0], [0, 0], [100, 100], {"non": 100}],
+    "y": [[58, 47, 80], [59, 42, 79], [29, 30], [92, 98], {"indécis": 72, "oui": 20, "surtout": 8}],
+    "mot entier": [[2, 0, 6], [0, 0, 7], [5, 1], [62, 78], {"non": 100}],
+    "autre": [[40, 17, 59], [42, 23, 59], [29, 28], [92, 98], {"indécis": 100}]
+   },
+   "edy remplacé par am": {
+    "r, l ou n": [[0, 0, 0], [0, 0, 0], [0, 0], [100, 100], {"non": 100}],
+    "y": [[0, 0, 0], [0, 0, 0], [0, 0], [100, 100], {"non": 100}],
+    "mot entier": [[0, 0, 0], [0, 0, 0], [0, 0], [98, 98], {"non": 100}],
+    "autre": [[100, 100, 100], [100, 100, 100], [0, 0], [100, 100], {"surtout": 100}]
+   },
+   "r, l ou n remplacé, mots courts surtout": {
+    "r, l ou n": [[92, 82, 99], [94, 80, 99], [14, 14], [90, 88], {"surtout": 100}],
+    "y": [[1, 0, 4], [1, 0, 4], [2, 3], [65, 68], {"non": 100}],
+    "mot entier": [[0, 0, 2], [0, 0, 2], [1, 1], [52, 55], {"non": 100}],
+    "autre": [[7, 1, 16], [8, 0, 18], [14, 14], [92, 85], {"non": 82, "indécis": 18}]
+   },
+   "r, l ou n remplacé, certaines pages surtout": {
+    "r, l ou n": [[88, 78, 98], [89, 79, 98], [14, 15], [88, 85], {"surtout": 92, "oui": 8}],
+    "y": [[3, 0, 9], [3, 0, 10], [7, 7], [90, 90], {"non": 100}],
+    "mot entier": [[1, 0, 3], [1, 0, 2], [2, 2], [68, 70], {"non": 100}],
+    "autre": [[7, 0, 17], [7, 0, 18], [13, 12], [82, 75], {"non": 80, "indécis": 20}]
+   },
+   "r, l ou n remplacé, après y surtout": {
+    "r, l ou n": [[89, 80, 97], [91, 80, 98], [13, 12], [92, 95], {"surtout": 98, "oui": 2}],
+    "y": [[4, 1, 9], [5, 2, 10], [9, 9], [95, 95], {"non": 100}],
+    "mot entier": [[1, 0, 3], [1, 0, 3], [2, 2], [62, 70], {"non": 100}],
+    "autre": [[6, 0, 18], [4, 0, 14], [12, 10], [82, 90], {"non": 92, "indécis": 8}]
+   },
+   "réserve, certaines pages surtout": {
+    "r, l ou n": [[77, 68, 86], [78, 67, 86], [12, 12], [95, 98], {"surtout": 90, "oui": 8, "indécis": 2}],
+    "y": [[11, 5, 19], [6, 0, 11], [10, 8], [92, 88], {"non": 95, "indécis": 5}],
+    "mot entier": [[12, 5, 18], [14, 6, 20], [8, 9], [85, 90], {"non": 100}],
+    "autre": [[0, 0, 6], [4, 1, 10], [0, 5], [92, 85], {"non": 98, "indécis": 2}]
+   },
+   "réserve, après y surtout": {
+    "r, l ou n": [[76, 66, 85], [76, 64, 86], [14, 14], [98, 88], {"surtout": 80, "oui": 20}],
+    "y": [[12, 5, 20], [5, 1, 18], [9, 8], [98, 92], {"non": 95, "indécis": 5}],
+    "mot entier": [[12, 6, 18], [14, 7, 20], [9, 9], [98, 90], {"non": 92, "indécis": 8}],
+    "autre": [[0, 0, 10], [5, 0, 12], [0, 8], [92, 92], {"non": 95, "indécis": 5}]
+   }
+  }
+ }
+}

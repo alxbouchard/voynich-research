@@ -1,0 +1,435 @@
+{
+ "fichiers lus": {
+  "voynich_20261028/data/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "voynich_20261028/data/IT2a-n.txt": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+  "research/2026-12-22-regles-des-scribes/regles.py": "28f0923395e34edfe7d1b957661462e6226602f39158e55e0f3d33077cb76ed4",
+  "research/2026-12-22-regles-des-scribes/REGLES.json": "a6bd6816b7d0f03b0e79ca924777f4b6bc256f12e58fce43e952d2b122956942"
+ },
+ "effectifs": {
+  "scribe 1": {
+   "ZL": {
+    "lignes suivies d'une autre": 966,
+    "feuilles": 27,
+    "pages": 111,
+    "mots de l'intérieur": 5067,
+    "dont en m ou g": 97,
+    "ce qu'ils gardent du lien prévu, en % : [tous, ceux dont le premier signe est rare]": {"mot d'avant": [89.9, 75.1], "page": [77.8, 57.6]},
+    "derniers mots mesurés": 846,
+    "derniers mots en m ou g": 122,
+    "derniers mots en am": 65
+   },
+   "IT": {
+    "lignes suivies d'une autre": 957,
+    "feuilles": 27,
+    "pages": 111,
+    "mots de l'intérieur": 4996,
+    "dont en m ou g": 97,
+    "ce qu'ils gardent du lien prévu, en % : [tous, ceux dont le premier signe est rare]": {"mot d'avant": [88.6, 71.8], "page": [78.3, 61.3]},
+    "derniers mots mesurés": 845,
+    "derniers mots en m ou g": 119,
+    "derniers mots en am": 64
+   }
+  },
+  "scribe 2": {
+   "ZL": {
+    "lignes suivies d'une autre": 788,
+    "feuilles": 12,
+    "pages": 46,
+    "mots de l'intérieur": 6402,
+    "dont en m ou g": 35,
+    "ce qu'ils gardent du lien prévu, en % : [tous, ceux dont le premier signe est rare]": {"mot d'avant": [97.6, 94.9], "page": [77.9, 69.6]},
+    "derniers mots mesurés": 761,
+    "derniers mots en m ou g": 122,
+    "derniers mots en am": 96
+   },
+   "IT": {
+    "lignes suivies d'une autre": 783,
+    "feuilles": 12,
+    "pages": 46,
+    "mots de l'intérieur": 6397,
+    "dont en m ou g": 34,
+    "ce qu'ils gardent du lien prévu, en % : [tous, ceux dont le premier signe est rare]": {"mot d'avant": [97.0, 93.3], "page": [77.1, 67.9]},
+    "derniers mots mesurés": 769,
+    "derniers mots en m ou g": 127,
+    "derniers mots en am": 102
+   }
+  },
+  "scribe 3": {
+   "ZL": {
+    "lignes suivies d'une autre": 607,
+    "feuilles": 8,
+    "pages": 32,
+    "mots de l'intérieur": 6773,
+    "dont en m ou g": 65,
+    "ce qu'ils gardent du lien prévu, en % : [tous, ceux dont le premier signe est rare]": {"mot d'avant": [96.6, 74.4], "page": [72.0, 49.2]},
+    "derniers mots mesurés": 585,
+    "derniers mots en m ou g": 190,
+    "derniers mots en am": 157
+   },
+   "IT": {
+    "lignes suivies d'une autre": 605,
+    "feuilles": 8,
+    "pages": 32,
+    "mots de l'intérieur": 6751,
+    "dont en m ou g": 69,
+    "ce qu'ils gardent du lien prévu, en % : [tous, ceux dont le premier signe est rare]": {"mot d'avant": [96.5, 74.2], "page": [71.7, 46.3]},
+    "derniers mots mesurés": 592,
+    "derniers mots en m ou g": 191,
+    "derniers mots en am": 156
+   }
+  }
+ },
+ "1. les deux indices ensemble": {
+  "scribe 1": "mot à sa place",
+  "scribe 2": "mot à sa place",
+  "scribe 3": "indécis",
+  "les trois ensemble": "mot à sa place"
+ },
+ "1. à sa place ? mot d'avant": {
+  "scribe 1": {
+   "réponse": "à sa place",
+   "ZL": {"mots en m ou g": [84.8, 53.1, 116.5], "autres derniers mots": [91.0, 71.5, 110.4]},
+   "IT": {"mots en m ou g": [96.5, 60.5, 132.5], "autres derniers mots": [92.6, 73.6, 111.6]},
+   "espaces sûrs": {"mots en m ou g": [80.6, 45.1, 116.1], "autres derniers mots": [82.4, 58.1, 106.7]},
+   "la réponse change si on ôte la feuille": {"C1": "indécis", "C2": "indécis", "D3": "indécis", "F2": "indécis", "S1": "indécis"}
+  },
+  "scribe 2": {
+   "réponse": "à sa place",
+   "ZL": {"mots en m ou g": [93.5, 56.8, 130.1], "autres derniers mots": [108.1, 94.5, 121.7]},
+   "IT": {"mots en m ou g": [81.7, 54.5, 108.9], "autres derniers mots": [105.2, 89.0, 121.4]},
+   "espaces sûrs": {"mots en m ou g": [86.1, 45.1, 127.2], "autres derniers mots": [109.8, 91.6, 128.0]},
+   "la réponse change si on ôte la feuille": {"G2": "indécis", "M1": "indécis", "M3": "indécis", "M5": "indécis", "N1": "indécis"}
+  },
+  "scribe 3": {
+   "réponse": "à sa place",
+   "ZL": {"mots en m ou g": [99.0, 76.4, 121.7], "autres derniers mots": [89.0, 63.1, 115.0]},
+   "IT": {"mots en m ou g": [92.3, 67.5, 117.1], "autres derniers mots": [90.6, 60.4, 120.8]},
+   "espaces sûrs": {"mots en m ou g": [97.7, 69.9, 125.5], "autres derniers mots": [88.1, 51.5, 124.7]},
+   "la réponse change si on ôte la feuille": {}
+  },
+  "les trois ensemble": {
+   "réponse": "à sa place",
+   "scribes qui disent le contraire": [],
+   "ZL": {"mots en m ou g": [94.3, 80.5, 108.2], "autres derniers mots": [98.0, 88.6, 107.4]},
+   "IT": {"mots en m ou g": [89.3, 76.3, 102.3], "autres derniers mots": [97.9, 87.7, 108.2]},
+   "espaces sûrs": {"mots en m ou g": [91.0, 74.9, 107.2], "autres derniers mots": [96.3, 83.7, 108.9]},
+   "la réponse change si on ôte la feuille": {}
+  }
+ },
+ "1. à sa place ? page": {
+  "scribe 1": {
+   "réponse": "à sa place",
+   "ZL": {"mots en m ou g": [112.8, 77.9, 147.8], "autres derniers mots": [78.4, 61.2, 95.7]},
+   "IT": {"mots en m ou g": [102.2, 52.0, 152.4], "autres derniers mots": [79.3, 59.5, 99.0]},
+   "espaces sûrs": {"mots en m ou g": [103.7, 50.3, 157.1], "autres derniers mots": [72.9, 57.6, 88.1]},
+   "la réponse change si on ôte la feuille": {
+    "A1": "indécis",
+    "C1": "indécis",
+    "C2": "indécis",
+    "D1": "indécis",
+    "D3": "indécis",
+    "G3": "indécis",
+    "O1": "indécis",
+    "O2": "indécis",
+    "Q1": "indécis"
+   }
+  },
+  "scribe 2": {
+   "réponse": "à sa place",
+   "ZL": {"mots en m ou g": [97.6, 58.5, 136.8], "autres derniers mots": [91.8, 67.2, 116.4]},
+   "IT": {"mots en m ou g": [98.8, 67.3, 130.3], "autres derniers mots": [89.9, 57.6, 122.2]},
+   "espaces sûrs": {"mots en m ou g": [105.5, 72.1, 138.9], "autres derniers mots": [98.0, 66.6, 129.4]},
+   "la réponse change si on ôte la feuille": {"F3": "indécis", "M1": "indécis", "M3": "indécis", "N1": "indécis"}
+  },
+  "scribe 3": {
+   "réponse": "indécis",
+   "ZL": {"mots en m ou g": [80.5, 25.4, 135.7], "autres derniers mots": [83.8, 46.0, 121.7]},
+   "IT": {"mots en m ou g": [83.6, 48.7, 118.4], "autres derniers mots": [85.4, 55.4, 115.3]},
+   "espaces sûrs": {"mots en m ou g": [84.6, 32.6, 136.5], "autres derniers mots": [89.3, 59.9, 118.8]},
+   "la réponse change si on ôte la feuille": {}
+  },
+  "les trois ensemble": {
+   "réponse": "à sa place",
+   "scribes qui disent le contraire": [],
+   "ZL": {"mots en m ou g": [96.4, 77.2, 115.7], "autres derniers mots": [84.8, 73.7, 95.8]},
+   "IT": {"mots en m ou g": [94.1, 75.5, 112.7], "autres derniers mots": [84.8, 71.5, 98.1]},
+   "espaces sûrs": {"mots en m ou g": [97.3, 75.1, 119.6], "autres derniers mots": [86.1, 76.3, 95.8]},
+   "la réponse change si on ôte la feuille": {}
+  }
+ },
+ "2. devant am": {
+  "scribe 1": {
+   "réponse": {"r, l ou n": "surtout", "y": "non", "mot entier": "non", "autre": "non"},
+   "ZL": {"r, l ou n": [71.2, 55.4, 87.0], "y": [9.4, -5.8, 24.5], "mot entier": [7.0, -2.2, 16.3], "autre": [12.4, -5.7, 30.5]},
+   "IT": {"r, l ou n": [78.8, 59.9, 97.8], "y": [9.3, -1.2, 19.8], "mot entier": [2.8, -2.2, 7.8], "autre": [9.1, -6.0, 24.2]},
+   "espaces sûrs": {"r, l ou n": [68.3, 51.9, 84.7], "y": [9.6, -6.7, 25.8], "mot entier": [7.7, -1.8, 17.3], "autre": [14.4, -4.3, 33.0]},
+   "la réponse change si on ôte la feuille": {"O1": {"autre": "indécis"}, "S2": {"autre": "indécis"}}
+  },
+  "scribe 2": {
+   "réponse": {"r, l ou n": "surtout", "y": "non", "mot entier": "non", "autre": "non"},
+   "ZL": {"r, l ou n": [71.3, 60.8, 81.8], "y": [5.9, -3.1, 14.9], "mot entier": [10.7, 3.3, 18.1], "autre": [12.1, 1.8, 22.5]},
+   "IT": {"r, l ou n": [70.8, 63.7, 77.9], "y": [3.9, -5.1, 13.0], "mot entier": [10.0, 0.7, 19.3], "autre": [15.3, 2.5, 28.2]},
+   "espaces sûrs": {"r, l ou n": [67.4, 53.9, 80.9], "y": [6.3, -3.3, 16.0], "mot entier": [10.6, 3.1, 18.2], "autre": [15.6, 3.2, 28.1]},
+   "la réponse change si on ôte la feuille": {"M2": {"autre": "indécis"}, "M4": {"autre": "indécis"}}
+  },
+  "scribe 3": {
+   "réponse": {"r, l ou n": "indécis", "y": "non", "mot entier": "non", "autre": "indécis"},
+   "ZL": {"r, l ou n": [53.3, 29.0, 77.5], "y": [13.8, 4.3, 23.2], "mot entier": [17.1, 6.8, 27.4], "autre": [15.9, -0.8, 32.6]},
+   "IT": {"r, l ou n": [58.7, 34.6, 82.8], "y": [12.5, 4.7, 20.3], "mot entier": [11.9, 3.3, 20.5], "autre": [16.9, -3.3, 37.2]},
+   "espaces sûrs": {"r, l ou n": [52.2, 26.8, 77.5], "y": [15.3, 4.8, 25.8], "mot entier": [16.3, 6.4, 26.1], "autre": [16.2, -2.3, 34.8]},
+   "la réponse change si on ôte la feuille": {"T2": {"autre": "non"}}
+  }
+ },
+ "sans réponse": {
+  "à sa place ? par genre de mot": {
+   "am": {
+    "ZL": {"mots": 318, "mot d'avant": [90.6, 75.7, 105.5], "page": [82.6, 57.7, 107.6]},
+    "IT": {"mots": 322, "mot d'avant": [88.6, 74.8, 102.4], "page": [88.7, 67.2, 110.2]}
+   },
+   "autres mots en m": {
+    "ZL": {"mots": 67, "mot d'avant": [132.9, 88.9, 176.8], "page": [150.8, 92.9, 208.7]},
+    "IT": {"mots": 87, "mot d'avant": [102.6, 55.0, 150.1], "page": [117.0, 67.2, 166.7]}
+   },
+   "g": {
+    "ZL": {"mots": 49, "mot d'avant": [95.6, 38.9, 152.4], "page": [139.7, 86.8, 192.5]},
+    "IT": {"mots": 28, "mot d'avant": [99.5, 45.8, 153.3], "page": [122.8, 59.7, 185.9]}
+   }
+  },
+  "les débuts en q : [après y, sur, après une autre fin, sur]": {
+   "scribe 1": {
+    "ZL": {"mots de l'intérieur": [269, 1558, 281, 3502], "derniers mots en m ou g": [4, 30, 6, 92], "autres derniers mots": [22, 221, 21, 503]},
+    "IT": {"mots de l'intérieur": [271, 1547, 275, 3445], "derniers mots en m ou g": [4, 27, 6, 92], "autres derniers mots": [20, 215, 23, 511]}
+   },
+   "scribe 2": {
+    "ZL": {"mots de l'intérieur": [1156, 3102, 245, 3298], "derniers mots en m ou g": [6, 54, 3, 68], "autres derniers mots": [82, 336, 6, 303]},
+    "IT": {"mots de l'intérieur": [1155, 3111, 244, 3285], "derniers mots en m ou g": [7, 56, 3, 71], "autres derniers mots": [81, 336, 8, 306]}
+   },
+   "scribe 3": {
+    "ZL": {"mots de l'intérieur": [884, 2718, 354, 4045], "derniers mots en m ou g": [14, 56, 2, 134], "autres derniers mots": [42, 167, 8, 228]},
+    "IT": {"mots de l'intérieur": [884, 2726, 353, 4022], "derniers mots en m ou g": [14, 57, 2, 134], "autres derniers mots": [41, 160, 8, 241]}
+   }
+  },
+  "les mots dont le premier signe est rare, en %, puis presque absent, en nombre": {
+   "scribe 1": {
+    "ZL": {"mots de l'intérieur": [14.0, 25], "derniers mots en m ou g": [25.4, 0], "autres derniers mots": [21.1, 6]},
+    "IT": {"mots de l'intérieur": [14.4, 22], "derniers mots en m ou g": [25.2, 0], "autres derniers mots": [20.7, 4]}
+   },
+   "scribe 2": {
+    "ZL": {"mots de l'intérieur": [20.2, 20], "derniers mots en m ou g": [36.1, 0], "autres derniers mots": [33.2, 1]},
+    "IT": {"mots de l'intérieur": [20.1, 27], "derniers mots en m ou g": [37.0, 0], "autres derniers mots": [33.3, 1]}
+   },
+   "scribe 3": {
+    "ZL": {"mots de l'intérieur": [13.1, 17], "derniers mots en m ou g": [18.9, 2], "autres derniers mots": [20.8, 1]},
+    "IT": {"mots de l'intérieur": [13.1, 19], "derniers mots en m ou g": [19.9, 3], "autres derniers mots": [20.7, 2]}
+   }
+  },
+  "fins selon la place, en %": {
+   "scribe 1": {
+    "ZL": {
+     "avant-dernier": {
+      "mots": 974,
+      "ain, an": 17.7,
+      "ar": 5.9,
+      "al": 4.1,
+      "or, ol, on": 26.5,
+      "y": 32.1,
+      "am": 1.5,
+      "autres m, g": 1.4,
+      "autres": 10.8
+     },
+     "dernier": {"mots": 846, "ain, an": 21.9, "ar": 5.6, "al": 6.5, "or, ol, on": 8.0, "y": 32.0, "am": 7.7, "autres m, g": 6.7, "autres": 11.6},
+     "dernier du paragraphe": {
+      "mots": 169,
+      "ain, an": 25.4,
+      "ar": 1.8,
+      "al": 1.8,
+      "or, ol, on": 10.7,
+      "y": 39.6,
+      "am": 6.5,
+      "autres m, g": 7.1,
+      "autres": 7.1
+     },
+     "intérieur": {"mots": 4408, "ain, an": 13.1, "ar": 4.6, "al": 2.6, "or, ol, on": 31.8, "y": 34.1, "am": 1.0, "autres m, g": 0.7, "autres": 12.0}
+    },
+    "IT": {
+     "avant-dernier": {
+      "mots": 994,
+      "ain, an": 18.2,
+      "ar": 6.2,
+      "al": 3.7,
+      "or, ol, on": 27.8,
+      "y": 31.0,
+      "am": 1.8,
+      "autres m, g": 1.3,
+      "autres": 10.0
+     },
+     "dernier": {"mots": 845, "ain, an": 21.4, "ar": 5.6, "al": 6.4, "or, ol, on": 8.2, "y": 32.7, "am": 7.6, "autres m, g": 6.5, "autres": 11.7},
+     "dernier du paragraphe": {
+      "mots": 184,
+      "ain, an": 25.5,
+      "ar": 2.7,
+      "al": 2.2,
+      "or, ol, on": 10.3,
+      "y": 37.5,
+      "am": 6.5,
+      "autres m, g": 7.1,
+      "autres": 8.2
+     },
+     "intérieur": {"mots": 4337, "ain, an": 13.1, "ar": 4.3, "al": 2.7, "or, ol, on": 32.4, "y": 34.4, "am": 1.0, "autres m, g": 0.8, "autres": 11.3}
+    }
+   },
+   "scribe 2": {
+    "ZL": {
+     "avant-dernier": {
+      "mots": 899,
+      "ain, an": 18.8,
+      "ar": 10.3,
+      "al": 5.9,
+      "or, ol, on": 10.3,
+      "y": 50.1,
+      "am": 1.2,
+      "autres m, g": 0.0,
+      "autres": 3.3
+     },
+     "dernier": {"mots": 761, "ain, an": 11.7, "ar": 4.2, "al": 5.7, "or, ol, on": 10.9, "y": 43.9, "am": 12.6, "autres m, g": 3.4, "autres": 7.6},
+     "dernier du paragraphe": {
+      "mots": 130,
+      "ain, an": 10.0,
+      "ar": 3.8,
+      "al": 3.8,
+      "or, ol, on": 13.8,
+      "y": 59.2,
+      "am": 5.4,
+      "autres m, g": 1.5,
+      "autres": 2.3
+     },
+     "intérieur": {"mots": 5620, "ain, an": 14.7, "ar": 8.8, "al": 6.2, "or, ol, on": 14.3, "y": 50.4, "am": 0.4, "autres m, g": 0.1, "autres": 5.1}
+    },
+    "IT": {
+     "avant-dernier": {
+      "mots": 925,
+      "ain, an": 19.1,
+      "ar": 10.3,
+      "al": 6.1,
+      "or, ol, on": 10.6,
+      "y": 49.4,
+      "am": 1.2,
+      "autres m, g": 0.0,
+      "autres": 3.4
+     },
+     "dernier": {"mots": 769, "ain, an": 11.4, "ar": 4.4, "al": 5.5, "or, ol, on": 10.7, "y": 43.7, "am": 13.3, "autres m, g": 3.3, "autres": 7.8},
+     "dernier du paragraphe": {
+      "mots": 141,
+      "ain, an": 10.6,
+      "ar": 5.0,
+      "al": 5.0,
+      "or, ol, on": 12.8,
+      "y": 56.7,
+      "am": 5.0,
+      "autres m, g": 1.4,
+      "autres": 3.5
+     },
+     "intérieur": {"mots": 5585, "ain, an": 14.7, "ar": 8.5, "al": 6.2, "or, ol, on": 14.9, "y": 50.4, "am": 0.5, "autres m, g": 0.0, "autres": 4.9}
+    }
+   },
+   "scribe 3": {
+    "ZL": {
+     "avant-dernier": {
+      "mots": 870,
+      "ain, an": 24.4,
+      "ar": 13.2,
+      "al": 8.0,
+      "or, ol, on": 7.2,
+      "y": 38.5,
+      "am": 2.1,
+      "autres m, g": 0.1,
+      "autres": 6.4
+     },
+     "dernier": {"mots": 585, "ain, an": 8.9, "ar": 4.8, "al": 9.1, "or, ol, on": 4.6, "y": 30.8, "am": 26.8, "autres m, g": 5.6, "autres": 9.4},
+     "dernier du paragraphe": {
+      "mots": 288,
+      "ain, an": 23.3,
+      "ar": 4.2,
+      "al": 4.5,
+      "or, ol, on": 8.0,
+      "y": 46.2,
+      "am": 7.6,
+      "autres m, g": 0.3,
+      "autres": 5.9
+     },
+     "intérieur": {"mots": 5908, "ain, an": 20.4, "ar": 10.9, "al": 7.7, "or, ol, on": 10.5, "y": 41.8, "am": 0.6, "autres m, g": 0.2, "autres": 7.9}
+    },
+    "IT": {
+     "avant-dernier": {
+      "mots": 886,
+      "ain, an": 25.6,
+      "ar": 12.8,
+      "al": 8.4,
+      "or, ol, on": 7.6,
+      "y": 37.7,
+      "am": 2.1,
+      "autres m, g": 0.1,
+      "autres": 5.8
+     },
+     "dernier": {"mots": 592, "ain, an": 9.5, "ar": 4.9, "al": 8.8, "or, ol, on": 4.7, "y": 30.7, "am": 26.4, "autres m, g": 5.9, "autres": 9.1},
+     "dernier du paragraphe": {
+      "mots": 297,
+      "ain, an": 23.2,
+      "ar": 3.7,
+      "al": 4.7,
+      "or, ol, on": 7.4,
+      "y": 45.5,
+      "am": 8.8,
+      "autres m, g": 0.7,
+      "autres": 6.1
+     },
+     "intérieur": {"mots": 5877, "ain, an": 20.6, "ar": 10.5, "al": 7.6, "or, ol, on": 10.9, "y": 42.0, "am": 0.7, "autres m, g": 0.2, "autres": 7.6}
+    }
+   }
+  },
+  "les derniers mots en m ou g les plus fréquents dans ZL : [au bout ; à l'intérieur : lui-même, avec r, l ou n, avec y, sans sa fin]": {
+   "scribe 1": {
+    "dam": [16, 11, 380, 31, 0],
+    "am": [7, 1, 84, 0, 0],
+    "dom": [4, 0, 74, 31, 0],
+    "om": [4, 3, 146, 0, 0],
+    "otam": [3, 3, 26, 12, 1],
+    "cheom": [2, 3, 91, 69, 0],
+    "chom": [2, 6, 352, 78, 0],
+    "cthom": [2, 3, 66, 58, 0],
+    "kam": [2, 0, 23, 13, 0],
+    "qokam": [2, 1, 21, 16, 3],
+    "ram": [2, 0, 3, 1, 0],
+    "sam": [2, 0, 26, 1, 0]
+   },
+   "scribe 2": {
+    "okam": [9, 3, 174, 20, 1],
+    "dam": [8, 4, 254, 42, 0],
+    "am": [7, 2, 263, 0, 0],
+    "otam": [7, 7, 122, 20, 2],
+    "qokam": [7, 2, 374, 40, 1],
+    "olkam": [4, 0, 49, 10, 0],
+    "cham": [3, 1, 13, 13, 0],
+    "lom": [3, 0, 14, 0, 0],
+    "ram": [3, 0, 19, 0, 0],
+    "tam": [3, 0, 30, 5, 0],
+    "aim": [2, 0, 263, 0, 0],
+    "dag": [2, 1]
+   },
+   "scribe 3": {
+    "am": [18, 6, 507, 0, 0],
+    "alam": [8, 1, 8, 2, 102],
+    "otam": [8, 4, 229, 17, 5],
+    "qokam": [8, 1, 264, 24, 3],
+    "okam": [7, 3, 244, 8, 0],
+    "dam": [6, 0, 144, 9, 0],
+    "om": [5, 1, 173, 0, 0],
+    "oram": [4, 0, 10, 0, 67],
+    "qotam": [4, 2, 76, 8, 1],
+    "aram": [3, 1, 8, 1, 132],
+    "dalam": [3, 0, 3, 4, 22],
+    "lkam": [3, 0, 72, 2, 0]
+   }
+  }
+ }
+}

@@ -1,0 +1,6191 @@
+{
+ "graine": 20261222,
+ "tirages": 1000,
+ "feuilles_minimum": 4,
+ "tableau": {
+  "ZL": {
+   "1": {
+    "lignes": 1445,
+    "mots": 10485,
+    "pages": 112,
+    "feuilles": 27,
+    "q_au_debut": {
+     "cas": 1012,
+     "sur": 1019,
+     "effet": 0.9931,
+     "ic95": [
+      0.9892,
+      0.9969
+     ],
+     "feuilles": 27
+    },
+    "o_apres_q": {
+     "cas": 994,
+     "sur": 1020,
+     "effet": 0.9745,
+     "ic95": [
+      0.9613,
+      0.9883
+     ],
+     "feuilles": 27
+    },
+    "n_a_la_fin": {
+     "cas": 1658,
+     "sur": 1673,
+     "effet": 0.991,
+     "ic95": [
+      0.9855,
+      0.9961
+     ],
+     "feuilles": 27
+    },
+    "m_a_la_fin": {
+     "cas": 281,
+     "sur": 290,
+     "effet": 0.969,
+     "ic95": [
+      0.947,
+      0.9869
+     ],
+     "feuilles": 25
+    },
+    "ordre_des_signes": {
+     "cas": 62705,
+     "sur": 75254,
+     "effet": 0.8332,
+     "ic95": [
+      0.8221,
+      0.8467
+     ],
+     "feuilles": 27
+    },
+    "raccord_dans_la_ligne": {
+     "cas": 1676.5,
+     "sur": 2791,
+     "effet": 0.6007,
+     "ic95": [
+      0.5871,
+      0.6124
+     ],
+     "feuilles": 27
+    },
+    "raccord_au_retour": {
+     "cas": 274.5,
+     "sur": 563,
+     "effet": 0.4876,
+     "ic95": [
+      0.445,
+      0.5286
+     ],
+     "feuilles": 27
+    },
+    "raccord_au_dessin": {
+     "cas": 111,
+     "sur": 220,
+     "effet": 0.5045,
+     "ic95": [
+      0.4472,
+      0.5567
+     ],
+     "feuilles": 26
+    },
+    "lien_ligne_bits": {
+     "couples": 7739,
+     "exces": 0.1045,
+     "p": 0.0099
+    },
+    "lien_retour_bits": {
+     "couples": 1182,
+     "exces": -0.0132,
+     "p": 0.9307
+    },
+    "lien_dessin_bits": {
+     "couples": 520,
+     "exces": 0.0183,
+     "p": 0.1287
+    },
+    "q_apres_y": {
+     "cas": 402,
+     "sur": 2498,
+     "cas_repere": 399,
+     "sur_repere": 5241,
+     "effet": 0.0848,
+     "ic95": [
+      0.0592,
+      0.1079
+     ],
+     "feuilles": 27
+    },
+    "q_apres_y_au_retour": {
+     "cas": 60,
+     "sur": 396,
+     "cas_repere": 126,
+     "sur_repere": 786,
+     "effet": -0.0088,
+     "ic95": [
+      -0.0666,
+      0.0506
+     ],
+     "feuilles": 27
+    },
+    "debut_de_ligne_dys": {
+     "cas": 505,
+     "sur": 1189,
+     "cas_repere": 1355,
+     "sur_repere": 6072,
+     "effet": 0.2016,
+     "ic95": [
+      0.1414,
+      0.2511
+     ],
+     "feuilles": 27
+    },
+    "meme_debut_deux_lignes": {
+     "vus": 54,
+     "attendus": 132.164,
+     "effet": 0.4086,
+     "ic95": [
+      0.3099,
+      0.5292
+     ],
+     "feuilles": 27
+    },
+    "premier_mot_longueur": {
+     "signes": 5182,
+     "mots": 1159,
+     "signes_repere": 23628,
+     "mots_repere": 6007,
+     "effet": 0.5377,
+     "ic95": [
+      0.4167,
+      0.6857
+     ],
+     "feuilles": 27
+    },
+    "dernier_mot_longueur": {
+     "signes": 3965,
+     "mots": 960,
+     "signes_repere": 20591,
+     "mots_repere": 5214,
+     "effet": 0.181,
+     "ic95": [
+      0.0615,
+      0.32
+     ],
+     "feuilles": 27
+    },
+    "fin_de_ligne_mg": {
+     "cas": 161,
+     "sur": 1188,
+     "cas_repere": 129,
+     "sur_repere": 7767,
+     "effet": 0.1189,
+     "ic95": [
+      0.0911,
+      0.1505
+     ],
+     "feuilles": 27
+    },
+    "suite_ou_cloture_mg": {
+     "cas": 161,
+     "sur": 1188,
+     "cas_repere": 27,
+     "sur_repere": 204,
+     "effet": 0.0032,
+     "ic95": [
+      -0.0883,
+      0.0794
+     ],
+     "feuilles": 27
+    },
+    "debut_de_paragraphe_ptkf": {
+     "cas": 183,
+     "sur": 219,
+     "cas_repere": 85,
+     "sur_repere": 1189,
+     "effet": 0.7641,
+     "ic95": [
+      0.693,
+      0.8342
+     ],
+     "feuilles": 27
+    },
+    "premiere_ligne_pf": {
+     "cas": 303,
+     "sur": 1621,
+     "cas_repere": 91,
+     "sur_repere": 7342,
+     "effet": 0.1745,
+     "ic95": [
+      0.1475,
+      0.2024
+     ],
+     "feuilles": 27
+    },
+    "voisins_identiques": {
+     "vus": 86,
+     "attendus": 64.772,
+     "effet": 1.3277,
+     "ic95": [
+      0.9645,
+      1.7295
+     ],
+     "feuilles": 27
+    },
+    "voisins_proches": {
+     "vus": 383,
+     "attendus": 285.428,
+     "effet": 1.3418,
+     "ic95": [
+      1.2228,
+      1.4724
+     ],
+     "feuilles": 27
+    }
+   },
+   "2": {
+    "lignes": 1106,
+    "mots": 10292,
+    "pages": 46,
+    "feuilles": 12,
+    "q_au_debut": {
+     "cas": 2031,
+     "sur": 2044,
+     "effet": 0.9936,
+     "ic95": [
+      0.9891,
+      0.9976
+     ],
+     "feuilles": 12
+    },
+    "o_apres_q": {
+     "cas": 2007,
+     "sur": 2048,
+     "effet": 0.98,
+     "ic95": [
+      0.9727,
+      0.9881
+     ],
+     "feuilles": 12
+    },
+    "n_a_la_fin": {
+     "cas": 1513,
+     "sur": 1526,
+     "effet": 0.9915,
+     "ic95": [
+      0.9885,
+      0.9953
+     ],
+     "feuilles": 12
+    },
+    "m_a_la_fin": {
+     "cas": 184,
+     "sur": 191,
+     "effet": 0.9634,
+     "ic95": [
+      0.952,
+      0.9837
+     ],
+     "feuilles": 12
+    },
+    "ordre_des_signes": {
+     "cas": 78704.5,
+     "sur": 88214,
+     "effet": 0.8922,
+     "ic95": [
+      0.8816,
+      0.9022
+     ],
+     "feuilles": 12
+    },
+    "raccord_dans_la_ligne": {
+     "cas": 1904.5,
+     "sur": 2945,
+     "effet": 0.6467,
+     "ic95": [
+      0.632,
+      0.6603
+     ],
+     "feuilles": 12
+    },
+    "raccord_au_retour": {
+     "cas": 232.5,
+     "sur": 459,
+     "effet": 0.5065,
+     "ic95": [
+      0.4799,
+      0.533
+     ],
+     "feuilles": 12
+    },
+    "raccord_au_dessin": {
+     "cas": 38.5,
+     "sur": 73,
+     "effet": 0.5274,
+     "ic95": [
+      0.4737,
+      0.5667
+     ],
+     "feuilles": 8
+    },
+    "lien_ligne_bits": {
+     "couples": 8301,
+     "exces": 0.2308,
+     "p": 0.0099
+    },
+    "lien_retour_bits": {
+     "couples": 938,
+     "exces": 0.0062,
+     "p": 0.2871
+    },
+    "lien_dessin_bits": {
+     "couples": 166,
+     "exces": 0.1215,
+     "p": 0.0099
+    },
+    "q_apres_y": {
+     "cas": 1468,
+     "sur": 4248,
+     "cas_repere": 309,
+     "sur_repere": 4053,
+     "effet": 0.2693,
+     "ic95": [
+      0.1898,
+      0.3293
+     ],
+     "feuilles": 12
+    },
+    "q_apres_y_au_retour": {
+     "cas": 95,
+     "sur": 422,
+     "cas_repere": 110,
+     "sur_repere": 516,
+     "effet": 0.0119,
+     "ic95": [
+      -0.0346,
+      0.0571
+     ],
+     "feuilles": 12
+    },
+    "debut_de_ligne_dys": {
+     "cas": 435,
+     "sur": 947,
+     "cas_repere": 851,
+     "sur_repere": 6855,
+     "effet": 0.3352,
+     "ic95": [
+      0.298,
+      0.3821
+     ],
+     "feuilles": 12
+    },
+    "meme_debut_deux_lignes": {
+     "vus": 64,
+     "attendus": 117.985,
+     "effet": 0.5424,
+     "ic95": [
+      0.435,
+      0.6918
+     ],
+     "feuilles": 12
+    },
+    "premier_mot_longueur": {
+     "signes": 4628,
+     "mots": 944,
+     "signes_repere": 29818,
+     "mots_repere": 6837,
+     "effet": 0.5413,
+     "ic95": [
+      0.4165,
+      0.7108
+     ],
+     "feuilles": 12
+    },
+    "dernier_mot_longueur": {
+     "signes": 3236,
+     "mots": 787,
+     "signes_repere": 26375,
+     "mots_repere": 6023,
+     "effet": -0.2672,
+     "ic95": [
+      -0.4185,
+      -0.0887
+     ],
+     "feuilles": 12
+    },
+    "fin_de_ligne_mg": {
+     "cas": 146,
+     "sur": 939,
+     "cas_repere": 38,
+     "sur_repere": 8307,
+     "effet": 0.1509,
+     "ic95": [
+      0.1026,
+      0.2187
+     ],
+     "feuilles": 12
+    },
+    "suite_ou_cloture_mg": {
+     "cas": 146,
+     "sur": 939,
+     "cas_repere": 9,
+     "sur_repere": 139,
+     "effet": 0.0907,
+     "ic95": [
+      0.0465,
+      0.1501
+     ],
+     "feuilles": 12
+    },
+    "debut_de_paragraphe_ptkf": {
+     "cas": 130,
+     "sur": 147,
+     "cas_repere": 114,
+     "sur_repere": 947,
+     "effet": 0.764,
+     "ic95": [
+      0.6921,
+      0.8177
+     ],
+     "feuilles": 12
+    },
+    "premiere_ligne_pf": {
+     "cas": 270,
+     "sur": 1274,
+     "cas_repere": 104,
+     "sur_repere": 7882,
+     "effet": 0.1987,
+     "ic95": [
+      0.1507,
+      0.2511
+     ],
+     "feuilles": 12
+    },
+    "voisins_identiques": {
+     "vus": 84,
+     "attendus": 75.795,
+     "effet": 1.1083,
+     "ic95": [
+      0.9143,
+      1.2948
+     ],
+     "feuilles": 12
+    },
+    "voisins_proches": {
+     "vus": 336,
+     "attendus": 297.521,
+     "effet": 1.1293,
+     "ic95": [
+      0.9989,
+      1.282
+     ],
+     "feuilles": 12
+    }
+   },
+   "3": {
+    "lignes": 1213,
+    "mots": 12070,
+    "pages": 32,
+    "feuilles": 8,
+    "q_au_debut": {
+     "cas": 2005,
+     "sur": 2015,
+     "effet": 0.995,
+     "ic95": [
+      0.9921,
+      0.9969
+     ],
+     "feuilles": 8
+    },
+    "o_apres_q": {
+     "cas": 1979,
+     "sur": 2020,
+     "effet": 0.9797,
+     "ic95": [
+      0.9732,
+      0.9867
+     ],
+     "feuilles": 8
+    },
+    "n_a_la_fin": {
+     "cas": 2300,
+     "sur": 2331,
+     "effet": 0.9867,
+     "ic95": [
+      0.9811,
+      0.9924
+     ],
+     "feuilles": 8
+    },
+    "m_a_la_fin": {
+     "cas": 359,
+     "sur": 372,
+     "effet": 0.9651,
+     "ic95": [
+      0.9503,
+      0.9821
+     ],
+     "feuilles": 8
+    },
+    "ordre_des_signes": {
+     "cas": 103381.5,
+     "sur": 116807,
+     "effet": 0.8851,
+     "ic95": [
+      0.8729,
+      0.8965
+     ],
+     "feuilles": 8
+    },
+    "raccord_dans_la_ligne": {
+     "cas": 2243.5,
+     "sur": 3504,
+     "effet": 0.6403,
+     "ic95": [
+      0.6256,
+      0.6525
+     ],
+     "feuilles": 8
+    },
+    "raccord_au_retour": {
+     "cas": 223.5,
+     "sur": 444,
+     "effet": 0.5034,
+     "ic95": [
+      0.4767,
+      0.5363
+     ],
+     "feuilles": 8
+    },
+    "raccord_au_dessin": {
+     "cas": 3.5,
+     "sur": 11,
+     "effet": 0.3182,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "lien_ligne_bits": {
+     "couples": 9922,
+     "exces": 0.2029,
+     "p": 0.0099
+    },
+    "lien_retour_bits": {
+     "couples": 905,
+     "exces": 0.0029,
+     "p": 0.4257
+    },
+    "lien_dessin_bits": {
+     "couples": 23,
+     "exces": null,
+     "p": null
+    },
+    "q_apres_y": {
+     "cas": 1384,
+     "sur": 4256,
+     "cas_repere": 529,
+     "sur_repere": 5666,
+     "effet": 0.2318,
+     "ic95": [
+      0.1966,
+      0.2528
+     ],
+     "feuilles": 8
+    },
+    "q_apres_y_au_retour": {
+     "cas": 26,
+     "sur": 311,
+     "cas_repere": 43,
+     "sur_repere": 594,
+     "effet": 0.0112,
+     "ic95": [
+      -0.0273,
+      0.0626
+     ],
+     "feuilles": 8
+    },
+    "debut_de_ligne_dys": {
+     "cas": 520,
+     "sur": 908,
+     "cas_repere": 468,
+     "sur_repere": 7038,
+     "effet": 0.5062,
+     "ic95": [
+      0.4284,
+      0.5642
+     ],
+     "feuilles": 8
+    },
+    "meme_debut_deux_lignes": {
+     "vus": 75,
+     "attendus": 96.384,
+     "effet": 0.7781,
+     "ic95": [
+      0.5998,
+      0.8983
+     ],
+     "feuilles": 8
+    },
+    "premier_mot_longueur": {
+     "signes": 4367,
+     "mots": 899,
+     "signes_repere": 32121,
+     "mots_repere": 6965,
+     "effet": 0.2458,
+     "ic95": [
+      0.1434,
+      0.3999
+     ],
+     "feuilles": 8
+    },
+    "dernier_mot_longueur": {
+     "signes": 2600,
+     "mots": 600,
+     "signes_repere": 25281,
+     "mots_repere": 5478,
+     "effet": -0.2817,
+     "ic95": [
+      -0.4679,
+      -0.1183
+     ],
+     "feuilles": 8
+    },
+    "fin_de_ligne_mg": {
+     "cas": 276,
+     "sur": 907,
+     "cas_repere": 76,
+     "sur_repere": 9936,
+     "effet": 0.2967,
+     "ic95": [
+      0.2692,
+      0.3223
+     ],
+     "feuilles": 8
+    },
+    "suite_ou_cloture_mg": {
+     "cas": 276,
+     "sur": 907,
+     "cas_repere": 23,
+     "sur_repere": 294,
+     "effet": 0.2261,
+     "ic95": [
+      0.1987,
+      0.2616
+     ],
+     "feuilles": 8
+    },
+    "debut_de_paragraphe_ptkf": {
+     "cas": 268,
+     "sur": 302,
+     "cas_repere": 69,
+     "sur_repere": 908,
+     "effet": 0.8114,
+     "ic95": [
+      0.6971,
+      0.876
+     ],
+     "feuilles": 8
+    },
+    "premiere_ligne_pf": {
+     "cas": 483,
+     "sur": 2885,
+     "cas_repere": 87,
+     "sur_repere": 7920,
+     "effet": 0.1564,
+     "ic95": [
+      0.1258,
+      0.1934
+     ],
+     "feuilles": 8
+    },
+    "voisins_identiques": {
+     "vus": 85,
+     "attendus": 48.926,
+     "effet": 1.7373,
+     "ic95": [
+      1.3171,
+      2.1272
+     ],
+     "feuilles": 8
+    },
+    "voisins_proches": {
+     "vus": 365,
+     "attendus": 251.992,
+     "effet": 1.4485,
+     "ic95": [
+      1.2082,
+      1.6085
+     ],
+     "feuilles": 8
+    }
+   },
+   "4": {
+    "lignes": 29,
+    "mots": 266,
+    "pages": 7,
+    "feuilles": 2,
+    "q_au_debut": {
+     "cas": 23,
+     "sur": 23,
+     "effet": 1.0,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "o_apres_q": {
+     "cas": 20,
+     "sur": 23,
+     "effet": 0.8696,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "n_a_la_fin": {
+     "cas": 28,
+     "sur": 28,
+     "effet": 1.0,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "m_a_la_fin": {
+     "cas": 10,
+     "sur": 10,
+     "effet": 1.0,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "ordre_des_signes": {
+     "cas": 1934,
+     "sur": 2359,
+     "effet": 0.8198,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "raccord_dans_la_ligne": {
+     "cas": 45,
+     "sur": 77,
+     "effet": 0.5844,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "raccord_au_retour": {
+     "cas": 4,
+     "sur": 9,
+     "effet": 0.4444,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "raccord_au_dessin": null,
+    "lien_ligne_bits": {
+     "couples": 225,
+     "exces": 0.0535,
+     "p": 0.0792
+    },
+    "lien_retour_bits": {
+     "couples": 22,
+     "exces": null,
+     "p": null
+    },
+    "lien_dessin_bits": {
+     "couples": 4,
+     "exces": null,
+     "p": null
+    },
+    "q_apres_y": {
+     "cas": 14,
+     "sur": 108,
+     "cas_repere": 8,
+     "sur_repere": 117,
+     "effet": 0.0613,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "q_apres_y_au_retour": {
+     "cas": 1,
+     "sur": 7,
+     "cas_repere": 0,
+     "sur_repere": 15,
+     "effet": 0.1429,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "debut_de_ligne_dys": {
+     "cas": 13,
+     "sur": 22,
+     "cas_repere": 30,
+     "sur_repere": 151,
+     "effet": 0.3922,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "meme_debut_deux_lignes": {
+     "vus": 0,
+     "attendus": 0,
+     "effet": null,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "premier_mot_longueur": {
+     "signes": 102,
+     "mots": 21,
+     "signes_repere": 666,
+     "mots_repere": 150,
+     "effet": 0.4171,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "dernier_mot_longueur": {
+     "signes": 68,
+     "mots": 15,
+     "signes_repere": 520,
+     "mots_repere": 114,
+     "effet": -0.0281,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "fin_de_ligne_mg": {
+     "cas": 7,
+     "sur": 22,
+     "cas_repere": 2,
+     "sur_repere": 225,
+     "effet": 0.3093,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "suite_ou_cloture_mg": {
+     "cas": 7,
+     "sur": 22,
+     "cas_repere": 1,
+     "sur_repere": 7,
+     "effet": 0.1753,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "debut_de_paragraphe_ptkf": {
+     "cas": 5,
+     "sur": 7,
+     "cas_repere": 3,
+     "sur_repere": 22,
+     "effet": 0.5779,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "premiere_ligne_pf": {
+     "cas": 10,
+     "sur": 64,
+     "cas_repere": 1,
+     "sur_repere": 172,
+     "effet": 0.1504,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "voisins_identiques": {
+     "vus": 1,
+     "attendus": 1.129,
+     "effet": 0.886,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "voisins_proches": {
+     "vus": 12,
+     "attendus": 4.329,
+     "effet": 2.7722,
+     "ic95": null,
+     "feuilles": 2
+    }
+   },
+   "5": {
+    "lignes": 92,
+    "mots": 863,
+    "pages": 7,
+    "feuilles": 2,
+    "q_au_debut": {
+     "cas": 101,
+     "sur": 101,
+     "effet": 1.0,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "o_apres_q": {
+     "cas": 98,
+     "sur": 101,
+     "effet": 0.9703,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "n_a_la_fin": {
+     "cas": 62,
+     "sur": 62,
+     "effet": 1.0,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "m_a_la_fin": {
+     "cas": 22,
+     "sur": 22,
+     "effet": 1.0,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "ordre_des_signes": {
+     "cas": 6764,
+     "sur": 8072,
+     "effet": 0.838,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "raccord_dans_la_ligne": {
+     "cas": 147,
+     "sur": 237,
+     "effet": 0.6203,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "raccord_au_retour": {
+     "cas": 18,
+     "sur": 36,
+     "effet": 0.5,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "raccord_au_dessin": {
+     "cas": 9,
+     "sur": 17,
+     "effet": 0.5294,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "lien_ligne_bits": {
+     "couples": 677,
+     "exces": 0.1289,
+     "p": 0.0099
+    },
+    "lien_retour_bits": {
+     "couples": 76,
+     "exces": null,
+     "p": null
+    },
+    "lien_dessin_bits": {
+     "couples": 36,
+     "exces": null,
+     "p": null
+    },
+    "q_apres_y": {
+     "cas": 68,
+     "sur": 391,
+     "cas_repere": 17,
+     "sur_repere": 286,
+     "effet": 0.1145,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "q_apres_y_au_retour": {
+     "cas": 5,
+     "sur": 35,
+     "cas_repere": 8,
+     "sur_repere": 41,
+     "effet": -0.0523,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "debut_de_ligne_dys": {
+     "cas": 36,
+     "sur": 76,
+     "cas_repere": 109,
+     "sur_repere": 561,
+     "effet": 0.2794,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "meme_debut_deux_lignes": {
+     "vus": 5,
+     "attendus": 6.709,
+     "effet": 0.7453,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "premier_mot_longueur": {
+     "signes": 380,
+     "mots": 76,
+     "signes_repere": 2579,
+     "mots_repere": 561,
+     "effet": 0.4029,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "dernier_mot_longueur": {
+     "signes": 240,
+     "mots": 60,
+     "signes_repere": 2234,
+     "mots_repere": 483,
+     "effet": -0.6253,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "fin_de_ligne_mg": {
+     "cas": 18,
+     "sur": 76,
+     "cas_repere": 5,
+     "sur_repere": 677,
+     "effet": 0.2295,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "suite_ou_cloture_mg": {
+     "cas": 18,
+     "sur": 76,
+     "cas_repere": 3,
+     "sur_repere": 15,
+     "effet": 0.0368,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "debut_de_paragraphe_ptkf": {
+     "cas": 14,
+     "sur": 16,
+     "cas_repere": 10,
+     "sur_repere": 76,
+     "effet": 0.7434,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "premiere_ligne_pf": {
+     "cas": 45,
+     "sur": 133,
+     "cas_repere": 13,
+     "sur_repere": 637,
+     "effet": 0.3179,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "voisins_identiques": {
+     "vus": 6,
+     "attendus": 2.853,
+     "effet": 2.1031,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "voisins_proches": {
+     "vus": 22,
+     "attendus": 15.05,
+     "effet": 1.4618,
+     "ic95": null,
+     "feuilles": 2
+    }
+   },
+   "A": {
+    "lignes": 1524,
+    "mots": 11235,
+    "pages": 114,
+    "feuilles": 28,
+    "q_au_debut": {
+     "cas": 1112,
+     "sur": 1121,
+     "effet": 0.992,
+     "ic95": [
+      0.9881,
+      0.9959
+     ],
+     "feuilles": 28
+    },
+    "o_apres_q": {
+     "cas": 1095,
+     "sur": 1122,
+     "effet": 0.9759,
+     "ic95": [
+      0.9633,
+      0.9879
+     ],
+     "feuilles": 28
+    },
+    "n_a_la_fin": {
+     "cas": 1735,
+     "sur": 1752,
+     "effet": 0.9903,
+     "ic95": [
+      0.9849,
+      0.9954
+     ],
+     "feuilles": 28
+    },
+    "m_a_la_fin": {
+     "cas": 327,
+     "sur": 337,
+     "effet": 0.9703,
+     "ic95": [
+      0.952,
+      0.9839
+     ],
+     "feuilles": 26
+    },
+    "ordre_des_signes": {
+     "cas": 68271.5,
+     "sur": 81900,
+     "effet": 0.8336,
+     "ic95": [
+      0.8235,
+      0.8463
+     ],
+     "feuilles": 28
+    },
+    "raccord_dans_la_ligne": {
+     "cas": 1810,
+     "sur": 3009,
+     "effet": 0.6015,
+     "ic95": [
+      0.5888,
+      0.6124
+     ],
+     "feuilles": 28
+    },
+    "raccord_au_retour": {
+     "cas": 295,
+     "sur": 598,
+     "effet": 0.4933,
+     "ic95": [
+      0.4545,
+      0.531
+     ],
+     "feuilles": 28
+    },
+    "raccord_au_dessin": {
+     "cas": 108,
+     "sur": 220,
+     "effet": 0.4909,
+     "ic95": [
+      0.4372,
+      0.5402
+     ],
+     "feuilles": 26
+    },
+    "lien_ligne_bits": {
+     "couples": 8348,
+     "exces": 0.1039,
+     "p": 0.0099
+    },
+    "lien_retour_bits": {
+     "couples": 1253,
+     "exces": -0.0074,
+     "p": 0.8317
+    },
+    "lien_dessin_bits": {
+     "couples": 520,
+     "exces": 0.0183,
+     "p": 0.1287
+    },
+    "q_apres_y": {
+     "cas": 444,
+     "sur": 2698,
+     "cas_repere": 448,
+     "sur_repere": 5650,
+     "effet": 0.0853,
+     "ic95": [
+      0.0605,
+      0.1072
+     ],
+     "feuilles": 28
+    },
+    "q_apres_y_au_retour": {
+     "cas": 65,
+     "sur": 420,
+     "cas_repere": 129,
+     "sur_repere": 833,
+     "effet": -0.0001,
+     "ic95": [
+      -0.0553,
+      0.0591
+     ],
+     "feuilles": 28
+    },
+    "debut_de_ligne_dys": {
+     "cas": 537,
+     "sur": 1261,
+     "cas_repere": 1442,
+     "sur_repere": 6615,
+     "effet": 0.2079,
+     "ic95": [
+      0.149,
+      0.2591
+     ],
+     "feuilles": 28
+    },
+    "meme_debut_deux_lignes": {
+     "vus": 57,
+     "attendus": 142.08,
+     "effet": 0.4012,
+     "ic95": [
+      0.2911,
+      0.5156
+     ],
+     "feuilles": 28
+    },
+    "premier_mot_longueur": {
+     "signes": 5548,
+     "mots": 1231,
+     "signes_repere": 26015,
+     "mots_repere": 6548,
+     "effet": 0.5339,
+     "ic95": [
+      0.4244,
+      0.6689
+     ],
+     "feuilles": 28
+    },
+    "dernier_mot_longueur": {
+     "signes": 4253,
+     "mots": 1024,
+     "signes_repere": 22810,
+     "mots_repere": 5717,
+     "effet": 0.1635,
+     "ic95": [
+      0.0583,
+      0.2937
+     ],
+     "feuilles": 28
+    },
+    "fin_de_ligne_mg": {
+     "cas": 184,
+     "sur": 1259,
+     "cas_repere": 154,
+     "sur_repere": 8376,
+     "effet": 0.1278,
+     "ic95": [
+      0.0952,
+      0.1585
+     ],
+     "feuilles": 28
+    },
+    "suite_ou_cloture_mg": {
+     "cas": 184,
+     "sur": 1259,
+     "cas_repere": 27,
+     "sur_repere": 210,
+     "effet": 0.0176,
+     "ic95": [
+      -0.0685,
+      0.0938
+     ],
+     "feuilles": 28
+    },
+    "debut_de_paragraphe_ptkf": {
+     "cas": 190,
+     "sur": 226,
+     "cas_repere": 100,
+     "sur_repere": 1261,
+     "effet": 0.7614,
+     "ic95": [
+      0.6985,
+      0.8287
+     ],
+     "feuilles": 28
+    },
+    "premiere_ligne_pf": {
+     "cas": 326,
+     "sur": 1677,
+     "cas_repere": 104,
+     "sur_repere": 7954,
+     "effet": 0.1813,
+     "ic95": [
+      0.154,
+      0.2132
+     ],
+     "feuilles": 28
+    },
+    "voisins_identiques": {
+     "vus": 89,
+     "attendus": 67.382,
+     "effet": 1.3208,
+     "ic95": [
+      0.9554,
+      1.7238
+     ],
+     "feuilles": 28
+    },
+    "voisins_proches": {
+     "vus": 404,
+     "attendus": 298.754,
+     "effet": 1.3523,
+     "ic95": [
+      1.2426,
+      1.4798
+     ],
+     "feuilles": 28
+    }
+   },
+   "B": {
+    "lignes": 2326,
+    "mots": 22430,
+    "pages": 81,
+    "feuilles": 20,
+    "q_au_debut": {
+     "cas": 4032,
+     "sur": 4053,
+     "effet": 0.9948,
+     "ic95": [
+      0.992,
+      0.997
+     ],
+     "feuilles": 20
+    },
+    "o_apres_q": {
+     "cas": 3978,
+     "sur": 4062,
+     "effet": 0.9793,
+     "ic95": [
+      0.9741,
+      0.9843
+     ],
+     "feuilles": 20
+    },
+    "n_a_la_fin": {
+     "cas": 3796,
+     "sur": 3838,
+     "effet": 0.9891,
+     "ic95": [
+      0.9852,
+      0.993
+     ],
+     "feuilles": 20
+    },
+    "m_a_la_fin": {
+     "cas": 518,
+     "sur": 537,
+     "effet": 0.9646,
+     "ic95": [
+      0.954,
+      0.9768
+     ],
+     "feuilles": 20
+    },
+    "ordre_des_signes": {
+     "cas": 178362.5,
+     "sur": 206131,
+     "effet": 0.8653,
+     "ic95": [
+      0.8617,
+      0.8688
+     ],
+     "feuilles": 20
+    },
+    "raccord_dans_la_ligne": {
+     "cas": 4070.5,
+     "sur": 6457,
+     "effet": 0.6304,
+     "ic95": [
+      0.6206,
+      0.6396
+     ],
+     "feuilles": 20
+    },
+    "raccord_au_retour": {
+     "cas": 437,
+     "sur": 902,
+     "effet": 0.4845,
+     "ic95": [
+      0.464,
+      0.5047
+     ],
+     "feuilles": 20
+    },
+    "raccord_au_dessin": {
+     "cas": 45,
+     "sur": 98,
+     "effet": 0.4592,
+     "ic95": [
+      0.4038,
+      0.5123
+     ],
+     "feuilles": 11
+    },
+    "lien_ligne_bits": {
+     "couples": 18261,
+     "exces": 0.2119,
+     "p": 0.0099
+    },
+    "lien_retour_bits": {
+     "couples": 1844,
+     "exces": -0.0003,
+     "p": 0.4356
+    },
+    "lien_dessin_bits": {
+     "couples": 219,
+     "exces": 0.0965,
+     "p": 0.0198
+    },
+    "q_apres_y": {
+     "cas": 2875,
+     "sur": 8678,
+     "cas_repere": 805,
+     "sur_repere": 9583,
+     "effet": 0.2473,
+     "ic95": [
+      0.2038,
+      0.286
+     ],
+     "feuilles": 20
+    },
+    "q_apres_y_au_retour": {
+     "cas": 120,
+     "sur": 741,
+     "cas_repere": 158,
+     "sur_repere": 1103,
+     "effet": 0.0187,
+     "ic95": [
+      -0.0089,
+      0.0443
+     ],
+     "feuilles": 20
+    },
+    "debut_de_ligne_dys": {
+     "cas": 956,
+     "sur": 1855,
+     "cas_repere": 1336,
+     "sur_repere": 13889,
+     "effet": 0.4192,
+     "ic95": [
+      0.3525,
+      0.4754
+     ],
+     "feuilles": 20
+    },
+    "meme_debut_deux_lignes": {
+     "vus": 141,
+     "attendus": 211.162,
+     "effet": 0.6677,
+     "ic95": [
+      0.5547,
+      0.7731
+     ],
+     "feuilles": 20
+    },
+    "premier_mot_longueur": {
+     "signes": 8993,
+     "mots": 1843,
+     "signes_repere": 62046,
+     "mots_repere": 13800,
+     "effet": 0.3835,
+     "ic95": [
+      0.2837,
+      0.5105
+     ],
+     "feuilles": 20
+    },
+    "dernier_mot_longueur": {
+     "signes": 5781,
+     "mots": 1381,
+     "signes_repere": 51617,
+     "mots_repere": 11468,
+     "effet": -0.3149,
+     "ic95": [
+      -0.4259,
+      -0.1952
+     ],
+     "feuilles": 20
+    },
+    "fin_de_ligne_mg": {
+     "cas": 416,
+     "sur": 1847,
+     "cas_repere": 94,
+     "sur_repere": 18281,
+     "effet": 0.2201,
+     "ic95": [
+      0.1689,
+      0.2695
+     ],
+     "feuilles": 20
+    },
+    "suite_ou_cloture_mg": {
+     "cas": 416,
+     "sur": 1847,
+     "cas_repere": 35,
+     "sur_repere": 440,
+     "effet": 0.1457,
+     "ic95": [
+      0.1002,
+      0.1936
+     ],
+     "feuilles": 20
+    },
+    "debut_de_paragraphe_ptkf": {
+     "cas": 404,
+     "sur": 456,
+     "cas_repere": 178,
+     "sur_repere": 1855,
+     "effet": 0.79,
+     "ic95": [
+      0.7259,
+      0.8398
+     ],
+     "feuilles": 20
+    },
+    "premiere_ligne_pf": {
+     "cas": 769,
+     "sur": 4223,
+     "cas_repere": 189,
+     "sur_repere": 15801,
+     "effet": 0.1701,
+     "ic95": [
+      0.1448,
+      0.2056
+     ],
+     "feuilles": 20
+    },
+    "voisins_identiques": {
+     "vus": 172,
+     "attendus": 124.89,
+     "effet": 1.3772,
+     "ic95": [
+      1.1567,
+      1.6389
+     ],
+     "feuilles": 20
+    },
+    "voisins_proches": {
+     "vus": 702,
+     "attendus": 550.228,
+     "effet": 1.2758,
+     "ic95": [
+      1.125,
+      1.4385
+     ],
+     "feuilles": 20
+    }
+   }
+  },
+  "IT": {
+   "1": {
+    "lignes": 1445,
+    "mots": 10309,
+    "pages": 112,
+    "feuilles": 27,
+    "q_au_debut": {
+     "cas": 1014,
+     "sur": 1021,
+     "effet": 0.9931,
+     "ic95": [
+      0.9891,
+      0.9971
+     ],
+     "feuilles": 27
+    },
+    "o_apres_q": {
+     "cas": 996,
+     "sur": 1023,
+     "effet": 0.9736,
+     "ic95": [
+      0.9579,
+      0.9897
+     ],
+     "feuilles": 27
+    },
+    "n_a_la_fin": {
+     "cas": 1673,
+     "sur": 1692,
+     "effet": 0.9888,
+     "ic95": [
+      0.9815,
+      0.9945
+     ],
+     "feuilles": 27
+    },
+    "m_a_la_fin": {
+     "cas": 305,
+     "sur": 321,
+     "effet": 0.9502,
+     "ic95": [
+      0.9227,
+      0.9767
+     ],
+     "feuilles": 25
+    },
+    "ordre_des_signes": {
+     "cas": 63035.5,
+     "sur": 75847,
+     "effet": 0.8311,
+     "ic95": [
+      0.8201,
+      0.8447
+     ],
+     "feuilles": 27
+    },
+    "raccord_dans_la_ligne": {
+     "cas": 1774.5,
+     "sur": 2940,
+     "effet": 0.6036,
+     "ic95": [
+      0.5877,
+      0.616
+     ],
+     "feuilles": 27
+    },
+    "raccord_au_retour": {
+     "cas": 273.5,
+     "sur": 564,
+     "effet": 0.4849,
+     "ic95": [
+      0.4535,
+      0.5163
+     ],
+     "feuilles": 27
+    },
+    "raccord_au_dessin": {
+     "cas": 121.5,
+     "sur": 236,
+     "effet": 0.5148,
+     "ic95": [
+      0.457,
+      0.5628
+     ],
+     "feuilles": 26
+    },
+    "lien_ligne_bits": {
+     "couples": 8290,
+     "exces": 0.1196,
+     "p": 0.0099
+    },
+    "lien_retour_bits": {
+     "couples": 1186,
+     "exces": -0.0113,
+     "p": 0.8812
+    },
+    "lien_dessin_bits": {
+     "couples": 546,
+     "exces": 0.0263,
+     "p": 0.0891
+    },
+    "q_apres_y": {
+     "cas": 397,
+     "sur": 2585,
+     "cas_repere": 407,
+     "sur_repere": 5705,
+     "effet": 0.0822,
+     "ic95": [
+      0.0566,
+      0.1056
+     ],
+     "feuilles": 27
+    },
+    "q_apres_y_au_retour": {
+     "cas": 61,
+     "sur": 396,
+     "cas_repere": 126,
+     "sur_repere": 790,
+     "effet": -0.0055,
+     "ic95": [
+      -0.0627,
+      0.0524
+     ],
+     "feuilles": 27
+    },
+    "debut_de_ligne_dys": {
+     "cas": 501,
+     "sur": 1187,
+     "cas_repere": 1337,
+     "sur_repere": 5895,
+     "effet": 0.1953,
+     "ic95": [
+      0.1361,
+      0.2441
+     ],
+     "feuilles": 27
+    },
+    "meme_debut_deux_lignes": {
+     "vus": 51,
+     "attendus": 127.038,
+     "effet": 0.4015,
+     "ic95": [
+      0.2999,
+      0.5307
+     ],
+     "feuilles": 27
+    },
+    "premier_mot_longueur": {
+     "signes": 5233,
+     "mots": 1156,
+     "signes_repere": 23450,
+     "mots_repere": 5830,
+     "effet": 0.5045,
+     "ic95": [
+      0.3793,
+      0.6601
+     ],
+     "feuilles": 27
+    },
+    "dernier_mot_longueur": {
+     "signes": 3867,
+     "mots": 957,
+     "signes_repere": 20582,
+     "mots_repere": 5108,
+     "effet": 0.0114,
+     "ic95": [
+      -0.1344,
+      0.174
+     ],
+     "feuilles": 27
+    },
+    "fin_de_ligne_mg": {
+     "cas": 159,
+     "sur": 1188,
+     "cas_repere": 134,
+     "sur_repere": 8301,
+     "effet": 0.1177,
+     "ic95": [
+      0.09,
+      0.1495
+     ],
+     "feuilles": 27
+    },
+    "suite_ou_cloture_mg": {
+     "cas": 159,
+     "sur": 1188,
+     "cas_repere": 30,
+     "sur_repere": 221,
+     "effet": -0.0019,
+     "ic95": [
+      -0.0868,
+      0.0725
+     ],
+     "feuilles": 27
+    },
+    "debut_de_paragraphe_ptkf": {
+     "cas": 190,
+     "sur": 226,
+     "cas_repere": 82,
+     "sur_repere": 1187,
+     "effet": 0.7716,
+     "ic95": [
+      0.7032,
+      0.8382
+     ],
+     "feuilles": 27
+    },
+    "premiere_ligne_pf": {
+     "cas": 309,
+     "sur": 1648,
+     "cas_repere": 91,
+     "sur_repere": 7178,
+     "effet": 0.1748,
+     "ic95": [
+      0.1472,
+      0.2057
+     ],
+     "feuilles": 27
+    },
+    "voisins_identiques": {
+     "vus": 96,
+     "attendus": 71.169,
+     "effet": 1.3489,
+     "ic95": [
+      1.014,
+      1.7396
+     ],
+     "feuilles": 27
+    },
+    "voisins_proches": {
+     "vus": 438,
+     "attendus": 299.644,
+     "effet": 1.4617,
+     "ic95": [
+      1.3231,
+      1.6132
+     ],
+     "feuilles": 27
+    }
+   },
+   "2": {
+    "lignes": 1106,
+    "mots": 10165,
+    "pages": 46,
+    "feuilles": 12,
+    "q_au_debut": {
+     "cas": 2035,
+     "sur": 2049,
+     "effet": 0.9932,
+     "ic95": [
+      0.9871,
+      0.9979
+     ],
+     "feuilles": 12
+    },
+    "o_apres_q": {
+     "cas": 2007,
+     "sur": 2049,
+     "effet": 0.9795,
+     "ic95": [
+      0.9727,
+      0.9867
+     ],
+     "feuilles": 12
+    },
+    "n_a_la_fin": {
+     "cas": 1522,
+     "sur": 1532,
+     "effet": 0.9935,
+     "ic95": [
+      0.9905,
+      0.9966
+     ],
+     "feuilles": 12
+    },
+    "m_a_la_fin": {
+     "cas": 197,
+     "sur": 205,
+     "effet": 0.961,
+     "ic95": [
+      0.9468,
+      0.9825
+     ],
+     "feuilles": 12
+    },
+    "ordre_des_signes": {
+     "cas": 78620,
+     "sur": 88417,
+     "effet": 0.8892,
+     "ic95": [
+      0.877,
+      0.8992
+     ],
+     "feuilles": 12
+    },
+    "raccord_dans_la_ligne": {
+     "cas": 2010,
+     "sur": 3079,
+     "effet": 0.6528,
+     "ic95": [
+      0.6404,
+      0.6648
+     ],
+     "feuilles": 12
+    },
+    "raccord_au_retour": {
+     "cas": 233.5,
+     "sur": 458,
+     "effet": 0.5098,
+     "ic95": [
+      0.4831,
+      0.5372
+     ],
+     "feuilles": 12
+    },
+    "raccord_au_dessin": {
+     "cas": 35,
+     "sur": 69,
+     "effet": 0.5072,
+     "ic95": [
+      0.4432,
+      0.5667
+     ],
+     "feuilles": 8
+    },
+    "lien_ligne_bits": {
+     "couples": 8898,
+     "exces": 0.2479,
+     "p": 0.0099
+    },
+    "lien_retour_bits": {
+     "couples": 940,
+     "exces": 0.0027,
+     "p": 0.4554
+    },
+    "lien_dessin_bits": {
+     "couples": 157,
+     "exces": 0.0956,
+     "p": 0.0099
+    },
+    "q_apres_y": {
+     "cas": 1480,
+     "sur": 4374,
+     "cas_repere": 317,
+     "sur_repere": 4524,
+     "effet": 0.2683,
+     "ic95": [
+      0.1882,
+      0.3286
+     ],
+     "feuilles": 12
+    },
+    "q_apres_y_au_retour": {
+     "cas": 96,
+     "sur": 423,
+     "cas_repere": 112,
+     "sur_repere": 517,
+     "effet": 0.0103,
+     "ic95": [
+      -0.0362,
+      0.056
+     ],
+     "feuilles": 12
+    },
+    "debut_de_ligne_dys": {
+     "cas": 429,
+     "sur": 945,
+     "cas_repere": 819,
+     "sur_repere": 6712,
+     "effet": 0.3319,
+     "ic95": [
+      0.2905,
+      0.3796
+     ],
+     "feuilles": 12
+    },
+    "meme_debut_deux_lignes": {
+     "vus": 66,
+     "attendus": 119.58,
+     "effet": 0.5519,
+     "ic95": [
+      0.4514,
+      0.6981
+     ],
+     "feuilles": 12
+    },
+    "premier_mot_longueur": {
+     "signes": 4670,
+     "mots": 942,
+     "signes_repere": 29763,
+     "mots_repere": 6706,
+     "effet": 0.5193,
+     "ic95": [
+      0.4061,
+      0.6605
+     ],
+     "feuilles": 12
+    },
+    "dernier_mot_longueur": {
+     "signes": 3229,
+     "mots": 791,
+     "signes_repere": 26494,
+     "mots_repere": 5949,
+     "effet": -0.3713,
+     "ic95": [
+      -0.5392,
+      -0.1852
+     ],
+     "feuilles": 12
+    },
+    "fin_de_ligne_mg": {
+     "cas": 150,
+     "sur": 940,
+     "cas_repere": 38,
+     "sur_repere": 8900,
+     "effet": 0.1553,
+     "ic95": [
+      0.1042,
+      0.2307
+     ],
+     "feuilles": 12
+    },
+    "suite_ou_cloture_mg": {
+     "cas": 150,
+     "sur": 940,
+     "cas_repere": 9,
+     "sur_repere": 149,
+     "effet": 0.0992,
+     "ic95": [
+      0.0491,
+      0.157
+     ],
+     "feuilles": 12
+    },
+    "debut_de_paragraphe_ptkf": {
+     "cas": 135,
+     "sur": 152,
+     "cas_repere": 111,
+     "sur_repere": 945,
+     "effet": 0.7707,
+     "ic95": [
+      0.6996,
+      0.825
+     ],
+     "feuilles": 12
+    },
+    "premiere_ligne_pf": {
+     "cas": 281,
+     "sur": 1300,
+     "cas_repere": 100,
+     "sur_repere": 7750,
+     "effet": 0.2033,
+     "ic95": [
+      0.1551,
+      0.2555
+     ],
+     "feuilles": 12
+    },
+    "voisins_identiques": {
+     "vus": 89,
+     "attendus": 81.442,
+     "effet": 1.0928,
+     "ic95": [
+      0.9386,
+      1.2732
+     ],
+     "feuilles": 12
+    },
+    "voisins_proches": {
+     "vus": 347,
+     "attendus": 317.922,
+     "effet": 1.0915,
+     "ic95": [
+      0.9767,
+      1.2538
+     ],
+     "feuilles": 12
+    }
+   },
+   "3": {
+    "lignes": 1212,
+    "mots": 11862,
+    "pages": 32,
+    "feuilles": 8,
+    "q_au_debut": {
+     "cas": 2007,
+     "sur": 2017,
+     "effet": 0.995,
+     "ic95": [
+      0.9904,
+      0.9984
+     ],
+     "feuilles": 8
+    },
+    "o_apres_q": {
+     "cas": 1973,
+     "sur": 2019,
+     "effet": 0.9772,
+     "ic95": [
+      0.971,
+      0.9844
+     ],
+     "feuilles": 8
+    },
+    "n_a_la_fin": {
+     "cas": 2333,
+     "sur": 2351,
+     "effet": 0.9923,
+     "ic95": [
+      0.9869,
+      0.9962
+     ],
+     "feuilles": 8
+    },
+    "m_a_la_fin": {
+     "cas": 373,
+     "sur": 386,
+     "effet": 0.9663,
+     "ic95": [
+      0.9538,
+      0.9833
+     ],
+     "feuilles": 8
+    },
+    "ordre_des_signes": {
+     "cas": 103698,
+     "sur": 117445,
+     "effet": 0.8829,
+     "ic95": [
+      0.8697,
+      0.8955
+     ],
+     "feuilles": 8
+    },
+    "raccord_dans_la_ligne": {
+     "cas": 2400.5,
+     "sur": 3656,
+     "effet": 0.6566,
+     "ic95": [
+      0.6365,
+      0.6721
+     ],
+     "feuilles": 8
+    },
+    "raccord_au_retour": {
+     "cas": 217.5,
+     "sur": 446,
+     "effet": 0.4877,
+     "ic95": [
+      0.4569,
+      0.5114
+     ],
+     "feuilles": 8
+    },
+    "raccord_au_dessin": {
+     "cas": 3.5,
+     "sur": 11,
+     "effet": 0.3182,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "lien_ligne_bits": {
+     "couples": 10620,
+     "exces": 0.2295,
+     "p": 0.0099
+    },
+    "lien_retour_bits": {
+     "couples": 906,
+     "exces": -0.0067,
+     "p": 0.7624
+    },
+    "lien_dessin_bits": {
+     "couples": 23,
+     "exces": null,
+     "p": null
+    },
+    "q_apres_y": {
+     "cas": 1398,
+     "sur": 4364,
+     "cas_repere": 534,
+     "sur_repere": 6256,
+     "effet": 0.235,
+     "ic95": [
+      0.2009,
+      0.2551
+     ],
+     "feuilles": 8
+    },
+    "q_apres_y_au_retour": {
+     "cas": 26,
+     "sur": 312,
+     "cas_repere": 44,
+     "sur_repere": 594,
+     "effet": 0.0093,
+     "ic95": [
+      -0.0278,
+      0.0596
+     ],
+     "feuilles": 8
+    },
+    "debut_de_ligne_dys": {
+     "cas": 518,
+     "sur": 907,
+     "cas_repere": 450,
+     "sur_repere": 6861,
+     "effet": 0.5055,
+     "ic95": [
+      0.425,
+      0.5638
+     ],
+     "feuilles": 8
+    },
+    "meme_debut_deux_lignes": {
+     "vus": 75,
+     "attendus": 95.966,
+     "effet": 0.7815,
+     "ic95": [
+      0.6071,
+      0.8973
+     ],
+     "feuilles": 8
+    },
+    "premier_mot_longueur": {
+     "signes": 4518,
+     "mots": 903,
+     "signes_repere": 32265,
+     "mots_repere": 6846,
+     "effet": 0.2904,
+     "ic95": [
+      0.2023,
+      0.3946
+     ],
+     "feuilles": 8
+    },
+    "dernier_mot_longueur": {
+     "signes": 2544,
+     "mots": 605,
+     "signes_repere": 25506,
+     "mots_repere": 5393,
+     "effet": -0.5245,
+     "ic95": [
+      -0.7347,
+      -0.287
+     ],
+     "feuilles": 8
+    },
+    "fin_de_ligne_mg": {
+     "cas": 275,
+     "sur": 907,
+     "cas_repere": 82,
+     "sur_repere": 10622,
+     "effet": 0.2955,
+     "ic95": [
+      0.2683,
+      0.322
+     ],
+     "feuilles": 8
+    },
+    "suite_ou_cloture_mg": {
+     "cas": 275,
+     "sur": 907,
+     "cas_repere": 29,
+     "sur_repere": 304,
+     "effet": 0.2078,
+     "ic95": [
+      0.1736,
+      0.249
+     ],
+     "feuilles": 8
+    },
+    "debut_de_paragraphe_ptkf": {
+     "cas": 269,
+     "sur": 304,
+     "cas_repere": 70,
+     "sur_repere": 907,
+     "effet": 0.8077,
+     "ic95": [
+      0.6978,
+      0.8736
+     ],
+     "feuilles": 8
+    },
+    "premiere_ligne_pf": {
+     "cas": 478,
+     "sur": 2878,
+     "cas_repere": 97,
+     "sur_repere": 7763,
+     "effet": 0.1536,
+     "ic95": [
+      0.1218,
+      0.1906
+     ],
+     "feuilles": 8
+    },
+    "voisins_identiques": {
+     "vus": 86,
+     "attendus": 51.383,
+     "effet": 1.6737,
+     "ic95": [
+      1.3465,
+      1.9603
+     ],
+     "feuilles": 8
+    },
+    "voisins_proches": {
+     "vus": 387,
+     "attendus": 264.58,
+     "effet": 1.4627,
+     "ic95": [
+      1.201,
+      1.6452
+     ],
+     "feuilles": 8
+    }
+   },
+   "4": {
+    "lignes": 29,
+    "mots": 253,
+    "pages": 7,
+    "feuilles": 2,
+    "q_au_debut": {
+     "cas": 23,
+     "sur": 23,
+     "effet": 1.0,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "o_apres_q": {
+     "cas": 20,
+     "sur": 23,
+     "effet": 0.8696,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "n_a_la_fin": {
+     "cas": 28,
+     "sur": 28,
+     "effet": 1.0,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "m_a_la_fin": {
+     "cas": 9,
+     "sur": 9,
+     "effet": 1.0,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "ordre_des_signes": {
+     "cas": 1966.5,
+     "sur": 2435,
+     "effet": 0.8076,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "raccord_dans_la_ligne": {
+     "cas": 45,
+     "sur": 74,
+     "effet": 0.6081,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "raccord_au_retour": {
+     "cas": 3,
+     "sur": 9,
+     "effet": 0.3333,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "raccord_au_dessin": null,
+    "lien_ligne_bits": {
+     "couples": 220,
+     "exces": 0.0476,
+     "p": 0.1188
+    },
+    "lien_retour_bits": {
+     "couples": 22,
+     "exces": null,
+     "p": null
+    },
+    "lien_dessin_bits": {
+     "couples": 4,
+     "exces": null,
+     "p": null
+    },
+    "q_apres_y": {
+     "cas": 14,
+     "sur": 105,
+     "cas_repere": 8,
+     "sur_repere": 115,
+     "effet": 0.0638,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "q_apres_y_au_retour": {
+     "cas": 1,
+     "sur": 7,
+     "cas_repere": 0,
+     "sur_repere": 15,
+     "effet": 0.1429,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "debut_de_ligne_dys": {
+     "cas": 13,
+     "sur": 22,
+     "cas_repere": 30,
+     "sur_repere": 141,
+     "effet": 0.3781,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "meme_debut_deux_lignes": {
+     "vus": 0,
+     "attendus": 0,
+     "effet": null,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "premier_mot_longueur": {
+     "signes": 107,
+     "mots": 21,
+     "signes_repere": 659,
+     "mots_repere": 141,
+     "effet": 0.4215,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "dernier_mot_longueur": {
+     "signes": 66,
+     "mots": 15,
+     "signes_repere": 510,
+     "mots_repere": 109,
+     "effet": -0.2789,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "fin_de_ligne_mg": {
+     "cas": 7,
+     "sur": 22,
+     "cas_repere": 3,
+     "sur_repere": 220,
+     "effet": 0.3045,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "suite_ou_cloture_mg": {
+     "cas": 7,
+     "sur": 22,
+     "cas_repere": 2,
+     "sur_repere": 7,
+     "effet": 0.0325,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "debut_de_paragraphe_ptkf": {
+     "cas": 5,
+     "sur": 7,
+     "cas_repere": 3,
+     "sur_repere": 22,
+     "effet": 0.5779,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "premiere_ligne_pf": {
+     "cas": 10,
+     "sur": 61,
+     "cas_repere": 1,
+     "sur_repere": 163,
+     "effet": 0.1578,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "voisins_identiques": {
+     "vus": 1,
+     "attendus": 0.682,
+     "effet": 1.4673,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "voisins_proches": {
+     "vus": 10,
+     "attendus": 3.82,
+     "effet": 2.6175,
+     "ic95": null,
+     "feuilles": 2
+    }
+   },
+   "5": {
+    "lignes": 92,
+    "mots": 866,
+    "pages": 7,
+    "feuilles": 2,
+    "q_au_debut": {
+     "cas": 100,
+     "sur": 100,
+     "effet": 1.0,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "o_apres_q": {
+     "cas": 96,
+     "sur": 100,
+     "effet": 0.96,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "n_a_la_fin": {
+     "cas": 62,
+     "sur": 62,
+     "effet": 1.0,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "m_a_la_fin": {
+     "cas": 24,
+     "sur": 25,
+     "effet": 0.96,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "ordre_des_signes": {
+     "cas": 6664.5,
+     "sur": 7930,
+     "effet": 0.8404,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "raccord_dans_la_ligne": {
+     "cas": 165.5,
+     "sur": 255,
+     "effet": 0.649,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "raccord_au_retour": {
+     "cas": 15,
+     "sur": 36,
+     "effet": 0.4167,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "raccord_au_dessin": {
+     "cas": 8.5,
+     "sur": 17,
+     "effet": 0.5,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "lien_ligne_bits": {
+     "couples": 736,
+     "exces": 0.1593,
+     "p": 0.0099
+    },
+    "lien_retour_bits": {
+     "couples": 75,
+     "exces": null,
+     "p": null
+    },
+    "lien_dessin_bits": {
+     "couples": 36,
+     "exces": null,
+     "p": null
+    },
+    "q_apres_y": {
+     "cas": 65,
+     "sur": 401,
+     "cas_repere": 20,
+     "sur_repere": 335,
+     "effet": 0.1024,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "q_apres_y_au_retour": {
+     "cas": 5,
+     "sur": 35,
+     "cas_repere": 8,
+     "sur_repere": 40,
+     "effet": -0.0571,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "debut_de_ligne_dys": {
+     "cas": 34,
+     "sur": 75,
+     "cas_repere": 109,
+     "sur_repere": 563,
+     "effet": 0.2597,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "meme_debut_deux_lignes": {
+     "vus": 5,
+     "attendus": 6.809,
+     "effet": 0.7343,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "premier_mot_longueur": {
+     "signes": 365,
+     "mots": 75,
+     "signes_repere": 2540,
+     "mots_repere": 552,
+     "effet": 0.2652,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "dernier_mot_longueur": {
+     "signes": 240,
+     "mots": 60,
+     "signes_repere": 2228,
+     "mots_repere": 487,
+     "effet": -0.5749,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "fin_de_ligne_mg": {
+     "cas": 18,
+     "sur": 76,
+     "cas_repere": 5,
+     "sur_repere": 737,
+     "effet": 0.2301,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "suite_ou_cloture_mg": {
+     "cas": 18,
+     "sur": 76,
+     "cas_repere": 3,
+     "sur_repere": 15,
+     "effet": 0.0368,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "debut_de_paragraphe_ptkf": {
+     "cas": 14,
+     "sur": 16,
+     "cas_repere": 10,
+     "sur_repere": 75,
+     "effet": 0.7417,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "premiere_ligne_pf": {
+     "cas": 45,
+     "sur": 134,
+     "cas_repere": 13,
+     "sur_repere": 638,
+     "effet": 0.3154,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "voisins_identiques": {
+     "vus": 4,
+     "attendus": 2.99,
+     "effet": 1.3376,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "voisins_proches": {
+     "vus": 26,
+     "attendus": 16.58,
+     "effet": 1.5682,
+     "ic95": null,
+     "feuilles": 2
+    }
+   },
+   "A": {
+    "lignes": 1524,
+    "mots": 11038,
+    "pages": 114,
+    "feuilles": 28,
+    "q_au_debut": {
+     "cas": 1114,
+     "sur": 1123,
+     "effet": 0.992,
+     "ic95": [
+      0.9876,
+      0.9963
+     ],
+     "feuilles": 28
+    },
+    "o_apres_q": {
+     "cas": 1098,
+     "sur": 1125,
+     "effet": 0.976,
+     "ic95": [
+      0.9605,
+      0.9907
+     ],
+     "feuilles": 28
+    },
+    "n_a_la_fin": {
+     "cas": 1750,
+     "sur": 1771,
+     "effet": 0.9881,
+     "ic95": [
+      0.9814,
+      0.9939
+     ],
+     "feuilles": 28
+    },
+    "m_a_la_fin": {
+     "cas": 351,
+     "sur": 368,
+     "effet": 0.9538,
+     "ic95": [
+      0.9284,
+      0.977
+     ],
+     "feuilles": 26
+    },
+    "ordre_des_signes": {
+     "cas": 68765.5,
+     "sur": 82706,
+     "effet": 0.8314,
+     "ic95": [
+      0.8215,
+      0.8441
+     ],
+     "feuilles": 28
+    },
+    "raccord_dans_la_ligne": {
+     "cas": 1919.5,
+     "sur": 3164,
+     "effet": 0.6067,
+     "ic95": [
+      0.5906,
+      0.6193
+     ],
+     "feuilles": 28
+    },
+    "raccord_au_retour": {
+     "cas": 290.5,
+     "sur": 599,
+     "effet": 0.485,
+     "ic95": [
+      0.4579,
+      0.5123
+     ],
+     "feuilles": 28
+    },
+    "raccord_au_dessin": {
+     "cas": 122.5,
+     "sur": 236,
+     "effet": 0.5191,
+     "ic95": [
+      0.4575,
+      0.5699
+     ],
+     "feuilles": 26
+    },
+    "lien_ligne_bits": {
+     "couples": 8940,
+     "exces": 0.1189,
+     "p": 0.0099
+    },
+    "lien_retour_bits": {
+     "couples": 1257,
+     "exces": -0.0054,
+     "p": 0.7921
+    },
+    "lien_dessin_bits": {
+     "couples": 546,
+     "exces": 0.0263,
+     "p": 0.0891
+    },
+    "q_apres_y": {
+     "cas": 439,
+     "sur": 2789,
+     "cas_repere": 456,
+     "sur_repere": 6151,
+     "effet": 0.0833,
+     "ic95": [
+      0.0578,
+      0.1056
+     ],
+     "feuilles": 28
+    },
+    "q_apres_y_au_retour": {
+     "cas": 66,
+     "sur": 420,
+     "cas_repere": 130,
+     "sur_repere": 837,
+     "effet": 0.0018,
+     "ic95": [
+      -0.0521,
+      0.0591
+     ],
+     "feuilles": 28
+    },
+    "debut_de_ligne_dys": {
+     "cas": 532,
+     "sur": 1258,
+     "cas_repere": 1420,
+     "sur_repere": 6412,
+     "effet": 0.2014,
+     "ic95": [
+      0.1452,
+      0.2506
+     ],
+     "feuilles": 28
+    },
+    "meme_debut_deux_lignes": {
+     "vus": 54,
+     "attendus": 136.954,
+     "effet": 0.3943,
+     "ic95": [
+      0.286,
+      0.5096
+     ],
+     "feuilles": 28
+    },
+    "premier_mot_longueur": {
+     "signes": 5599,
+     "mots": 1227,
+     "signes_repere": 25811,
+     "mots_repere": 6347,
+     "effet": 0.4965,
+     "ic95": [
+      0.3821,
+      0.6388
+     ],
+     "feuilles": 28
+    },
+    "dernier_mot_longueur": {
+     "signes": 4151,
+     "mots": 1021,
+     "signes_repere": 22803,
+     "mots_repere": 5593,
+     "effet": -0.0114,
+     "ic95": [
+      -0.1469,
+      0.1369
+     ],
+     "feuilles": 28
+    },
+    "fin_de_ligne_mg": {
+     "cas": 182,
+     "sur": 1259,
+     "cas_repere": 158,
+     "sur_repere": 8951,
+     "effet": 0.1269,
+     "ic95": [
+      0.0941,
+      0.1576
+     ],
+     "feuilles": 28
+    },
+    "suite_ou_cloture_mg": {
+     "cas": 182,
+     "sur": 1259,
+     "cas_repere": 32,
+     "sur_repere": 229,
+     "effet": 0.0048,
+     "ic95": [
+      -0.0743,
+      0.0721
+     ],
+     "feuilles": 28
+    },
+    "debut_de_paragraphe_ptkf": {
+     "cas": 197,
+     "sur": 234,
+     "cas_repere": 97,
+     "sur_repere": 1258,
+     "effet": 0.7648,
+     "ic95": [
+      0.7041,
+      0.8289
+     ],
+     "feuilles": 28
+    },
+    "premiere_ligne_pf": {
+     "cas": 332,
+     "sur": 1710,
+     "cas_repere": 105,
+     "sur_repere": 7766,
+     "effet": 0.1806,
+     "ic95": [
+      0.1527,
+      0.2132
+     ],
+     "feuilles": 28
+    },
+    "voisins_identiques": {
+     "vus": 99,
+     "attendus": 73.445,
+     "effet": 1.348,
+     "ic95": [
+      1.0227,
+      1.727
+     ],
+     "feuilles": 28
+    },
+    "voisins_proches": {
+     "vus": 463,
+     "attendus": 312.275,
+     "effet": 1.4827,
+     "ic95": [
+      1.3389,
+      1.6282
+     ],
+     "feuilles": 28
+    }
+   },
+   "B": {
+    "lignes": 2325,
+    "mots": 22119,
+    "pages": 81,
+    "feuilles": 20,
+    "q_au_debut": {
+     "cas": 4038,
+     "sur": 4060,
+     "effet": 0.9946,
+     "ic95": [
+      0.9908,
+      0.9977
+     ],
+     "feuilles": 20
+    },
+    "o_apres_q": {
+     "cas": 3969,
+     "sur": 4061,
+     "effet": 0.9773,
+     "ic95": [
+      0.9724,
+      0.982
+     ],
+     "feuilles": 20
+    },
+    "n_a_la_fin": {
+     "cas": 3838,
+     "sur": 3864,
+     "effet": 0.9933,
+     "ic95": [
+      0.9898,
+      0.9959
+     ],
+     "feuilles": 20
+    },
+    "m_a_la_fin": {
+     "cas": 547,
+     "sur": 568,
+     "effet": 0.963,
+     "ic95": [
+      0.9524,
+      0.9751
+     ],
+     "feuilles": 20
+    },
+    "ordre_des_signes": {
+     "cas": 178601.5,
+     "sur": 206626,
+     "effet": 0.8644,
+     "ic95": [
+      0.86,
+      0.8684
+     ],
+     "feuilles": 20
+    },
+    "raccord_dans_la_ligne": {
+     "cas": 4317,
+     "sur": 6756,
+     "effet": 0.639,
+     "ic95": [
+      0.6291,
+      0.6488
+     ],
+     "feuilles": 20
+    },
+    "raccord_au_retour": {
+     "cas": 449.5,
+     "sur": 903,
+     "effet": 0.4978,
+     "ic95": [
+      0.4752,
+      0.5202
+     ],
+     "feuilles": 20
+    },
+    "raccord_au_dessin": {
+     "cas": 46,
+     "sur": 94,
+     "effet": 0.4894,
+     "ic95": [
+      0.4322,
+      0.5351
+     ],
+     "feuilles": 11
+    },
+    "lien_ligne_bits": {
+     "couples": 19572,
+     "exces": 0.2347,
+     "p": 0.0099
+    },
+    "lien_retour_bits": {
+     "couples": 1846,
+     "exces": 0.002,
+     "p": 0.3069
+    },
+    "lien_dessin_bits": {
+     "couples": 210,
+     "exces": 0.0796,
+     "p": 0.0099
+    },
+    "q_apres_y": {
+     "cas": 2898,
+     "sur": 8917,
+     "cas_repere": 821,
+     "sur_repere": 10655,
+     "effet": 0.2479,
+     "ic95": [
+      0.2039,
+      0.2862
+     ],
+     "feuilles": 20
+    },
+    "q_apres_y_au_retour": {
+     "cas": 121,
+     "sur": 743,
+     "cas_repere": 160,
+     "sur_repere": 1103,
+     "effet": 0.0178,
+     "ic95": [
+      -0.0106,
+      0.0451
+     ],
+     "feuilles": 20
+    },
+    "debut_de_ligne_dys": {
+     "cas": 947,
+     "sur": 1852,
+     "cas_repere": 1291,
+     "sur_repere": 13597,
+     "effet": 0.4164,
+     "ic95": [
+      0.3482,
+      0.4733
+     ],
+     "feuilles": 20
+    },
+    "meme_debut_deux_lignes": {
+     "vus": 143,
+     "attendus": 212.44,
+     "effet": 0.6731,
+     "ic95": [
+      0.5699,
+      0.7778
+     ],
+     "feuilles": 20
+    },
+    "premier_mot_longueur": {
+     "signes": 9171,
+     "mots": 1845,
+     "signes_repere": 62126,
+     "mots_repere": 13566,
+     "effet": 0.3912,
+     "ic95": [
+      0.3064,
+      0.4863
+     ],
+     "feuilles": 20
+    },
+    "dernier_mot_longueur": {
+     "signes": 5722,
+     "mots": 1390,
+     "signes_repere": 51957,
+     "mots_repere": 11332,
+     "effet": -0.4684,
+     "ic95": [
+      -0.602,
+      -0.33
+     ],
+     "feuilles": 20
+    },
+    "fin_de_ligne_mg": {
+     "cas": 419,
+     "sur": 1848,
+     "cas_repere": 101,
+     "sur_repere": 19577,
+     "effet": 0.2216,
+     "ic95": [
+      0.1701,
+      0.2709
+     ],
+     "feuilles": 20
+    },
+    "suite_ou_cloture_mg": {
+     "cas": 419,
+     "sur": 1848,
+     "cas_repere": 39,
+     "sur_repere": 458,
+     "effet": 0.1416,
+     "ic95": [
+      0.0944,
+      0.1893
+     ],
+     "feuilles": 20
+    },
+    "debut_de_paragraphe_ptkf": {
+     "cas": 410,
+     "sur": 462,
+     "cas_repere": 176,
+     "sur_repere": 1852,
+     "effet": 0.7924,
+     "ic95": [
+      0.7281,
+      0.8398
+     ],
+     "feuilles": 20
+    },
+    "premiere_ligne_pf": {
+     "cas": 775,
+     "sur": 4237,
+     "cas_repere": 195,
+     "sur_repere": 15538,
+     "effet": 0.1704,
+     "ic95": [
+      0.1446,
+      0.2071
+     ],
+     "feuilles": 20
+    },
+    "voisins_identiques": {
+     "vus": 176,
+     "attendus": 133.472,
+     "effet": 1.3186,
+     "ic95": [
+      1.1246,
+      1.5433
+     ],
+     "feuilles": 20
+    },
+    "voisins_proches": {
+     "vus": 735,
+     "attendus": 585.31,
+     "effet": 1.2557,
+     "ic95": [
+      1.1011,
+      1.433
+     ],
+     "feuilles": 20
+    }
+   }
+  },
+  "ZL mélangé": {
+   "1": {
+    "lignes": 1445,
+    "mots": 10485,
+    "pages": 112,
+    "feuilles": 27,
+    "q_au_debut": {
+     "cas": 1012,
+     "sur": 1019,
+     "effet": 0.9931,
+     "ic95": [
+      0.9892,
+      0.9969
+     ],
+     "feuilles": 27
+    },
+    "o_apres_q": {
+     "cas": 994,
+     "sur": 1020,
+     "effet": 0.9745,
+     "ic95": [
+      0.9613,
+      0.9883
+     ],
+     "feuilles": 27
+    },
+    "n_a_la_fin": {
+     "cas": 1658,
+     "sur": 1673,
+     "effet": 0.991,
+     "ic95": [
+      0.9855,
+      0.9961
+     ],
+     "feuilles": 27
+    },
+    "m_a_la_fin": {
+     "cas": 281,
+     "sur": 290,
+     "effet": 0.969,
+     "ic95": [
+      0.947,
+      0.9869
+     ],
+     "feuilles": 25
+    },
+    "ordre_des_signes": {
+     "cas": 62705,
+     "sur": 75254,
+     "effet": 0.8332,
+     "ic95": [
+      0.8221,
+      0.8467
+     ],
+     "feuilles": 27
+    },
+    "raccord_dans_la_ligne": {
+     "cas": 1429,
+     "sur": 2787,
+     "effet": 0.5127,
+     "ic95": [
+      0.5012,
+      0.5232
+     ],
+     "feuilles": 27
+    },
+    "raccord_au_retour": {
+     "cas": 287,
+     "sur": 565,
+     "effet": 0.508,
+     "ic95": [
+      0.4692,
+      0.5483
+     ],
+     "feuilles": 27
+    },
+    "raccord_au_dessin": {
+     "cas": 112.5,
+     "sur": 221,
+     "effet": 0.509,
+     "ic95": [
+      0.4384,
+      0.5799
+     ],
+     "feuilles": 26
+    },
+    "lien_ligne_bits": {
+     "couples": 7733,
+     "exces": 0.0029,
+     "p": 0.1089
+    },
+    "lien_retour_bits": {
+     "couples": 1186,
+     "exces": 0.0171,
+     "p": 0.0891
+    },
+    "lien_dessin_bits": {
+     "couples": 522,
+     "exces": -0.0405,
+     "p": 0.9802
+    },
+    "q_apres_y": {
+     "cas": 239,
+     "sur": 2484,
+     "cas_repere": 501,
+     "sur_repere": 5249,
+     "effet": 0.0008,
+     "ic95": [
+      -0.0134,
+      0.0127
+     ],
+     "feuilles": 27
+    },
+    "q_apres_y_au_retour": {
+     "cas": 39,
+     "sur": 365,
+     "cas_repere": 81,
+     "sur_repere": 821,
+     "effet": 0.0082,
+     "ic95": [
+      -0.0246,
+      0.0469
+     ],
+     "feuilles": 27
+    },
+    "debut_de_ligne_dys": {
+     "cas": 319,
+     "sur": 1188,
+     "cas_repere": 1545,
+     "sur_repere": 6070,
+     "effet": 0.014,
+     "ic95": [
+      -0.0118,
+      0.0392
+     ],
+     "feuilles": 27
+    },
+    "meme_debut_deux_lignes": {
+     "vus": 135,
+     "attendus": 135.708,
+     "effet": 0.9948,
+     "ic95": [
+      0.8608,
+      1.126
+     ],
+     "feuilles": 27
+    },
+    "premier_mot_longueur": {
+     "signes": 4727,
+     "mots": 1160,
+     "signes_repere": 24654,
+     "mots_repere": 5966,
+     "effet": -0.0574,
+     "ic95": [
+      -0.1745,
+      0.0643
+     ],
+     "feuilles": 27
+    },
+    "dernier_mot_longueur": {
+     "signes": 3891,
+     "mots": 959,
+     "signes_repere": 21545,
+     "mots_repere": 5203,
+     "effet": -0.0835,
+     "ic95": [
+      -0.1748,
+      0.0166
+     ],
+     "feuilles": 27
+    },
+    "fin_de_ligne_mg": {
+     "cas": 43,
+     "sur": 1193,
+     "cas_repere": 254,
+     "sur_repere": 7761,
+     "effet": 0.0033,
+     "ic95": [
+      -0.0077,
+      0.0165
+     ],
+     "feuilles": 27
+    },
+    "suite_ou_cloture_mg": {
+     "cas": 43,
+     "sur": 1193,
+     "cas_repere": 9,
+     "sur_repere": 204,
+     "effet": -0.0081,
+     "ic95": [
+      -0.0539,
+      0.0293
+     ],
+     "feuilles": 27
+    },
+    "debut_de_paragraphe_ptkf": {
+     "cas": 20,
+     "sur": 221,
+     "cas_repere": 103,
+     "sur_repere": 1188,
+     "effet": 0.0038,
+     "ic95": [
+      -0.0294,
+      0.0427
+     ],
+     "feuilles": 27
+    },
+    "premiere_ligne_pf": {
+     "cas": 81,
+     "sur": 1630,
+     "cas_repere": 359,
+     "sur_repere": 7319,
+     "effet": 0.0006,
+     "ic95": [
+      -0.0097,
+      0.012
+     ],
+     "feuilles": 27
+    },
+    "voisins_identiques": {
+     "vus": 61,
+     "attendus": 64.556,
+     "effet": 0.9449,
+     "ic95": [
+      0.7382,
+      1.1339
+     ],
+     "feuilles": 27
+    },
+    "voisins_proches": {
+     "vus": 273,
+     "attendus": 284.443,
+     "effet": 0.9598,
+     "ic95": [
+      0.8462,
+      1.0686
+     ],
+     "feuilles": 27
+    }
+   },
+   "2": {
+    "lignes": 1106,
+    "mots": 10292,
+    "pages": 46,
+    "feuilles": 12,
+    "q_au_debut": {
+     "cas": 2031,
+     "sur": 2044,
+     "effet": 0.9936,
+     "ic95": [
+      0.9891,
+      0.9976
+     ],
+     "feuilles": 12
+    },
+    "o_apres_q": {
+     "cas": 2007,
+     "sur": 2048,
+     "effet": 0.98,
+     "ic95": [
+      0.9727,
+      0.9881
+     ],
+     "feuilles": 12
+    },
+    "n_a_la_fin": {
+     "cas": 1513,
+     "sur": 1526,
+     "effet": 0.9915,
+     "ic95": [
+      0.9885,
+      0.9953
+     ],
+     "feuilles": 12
+    },
+    "m_a_la_fin": {
+     "cas": 184,
+     "sur": 191,
+     "effet": 0.9634,
+     "ic95": [
+      0.952,
+      0.9837
+     ],
+     "feuilles": 12
+    },
+    "ordre_des_signes": {
+     "cas": 78704.5,
+     "sur": 88214,
+     "effet": 0.8922,
+     "ic95": [
+      0.8816,
+      0.9022
+     ],
+     "feuilles": 12
+    },
+    "raccord_dans_la_ligne": {
+     "cas": 1467,
+     "sur": 2943,
+     "effet": 0.4985,
+     "ic95": [
+      0.4871,
+      0.5116
+     ],
+     "feuilles": 12
+    },
+    "raccord_au_retour": {
+     "cas": 233.5,
+     "sur": 460,
+     "effet": 0.5076,
+     "ic95": [
+      0.4824,
+      0.5313
+     ],
+     "feuilles": 12
+    },
+    "raccord_au_dessin": {
+     "cas": 39.5,
+     "sur": 73,
+     "effet": 0.5411,
+     "ic95": [
+      0.4792,
+      0.5735
+     ],
+     "feuilles": 8
+    },
+    "lien_ligne_bits": {
+     "couples": 8293,
+     "exces": -0.0007,
+     "p": 0.6139
+    },
+    "lien_retour_bits": {
+     "couples": 941,
+     "exces": -0.0104,
+     "p": 0.8614
+    },
+    "lien_dessin_bits": {
+     "couples": 167,
+     "exces": 0.0241,
+     "p": 0.2772
+    },
+    "q_apres_y": {
+     "cas": 831,
+     "sur": 4007,
+     "cas_repere": 803,
+     "sur_repere": 4286,
+     "effet": 0.02,
+     "ic95": [
+      0.0044,
+      0.0317
+     ],
+     "feuilles": 12
+    },
+    "q_apres_y_au_retour": {
+     "cas": 105,
+     "sur": 471,
+     "cas_repere": 98,
+     "sur_repere": 470,
+     "effet": 0.0144,
+     "ic95": [
+      -0.0323,
+      0.0619
+     ],
+     "feuilles": 12
+    },
+    "debut_de_ligne_dys": {
+     "cas": 163,
+     "sur": 947,
+     "cas_repere": 1129,
+     "sur_repere": 6850,
+     "effet": 0.0073,
+     "ic95": [
+      -0.0094,
+      0.0182
+     ],
+     "feuilles": 12
+    },
+    "meme_debut_deux_lignes": {
+     "vus": 116,
+     "attendus": 117.779,
+     "effet": 0.9849,
+     "ic95": [
+      0.8938,
+      1.1137
+     ],
+     "feuilles": 12
+    },
+    "premier_mot_longueur": {
+     "signes": 4202,
+     "mots": 943,
+     "signes_repere": 30461,
+     "mots_repere": 6820,
+     "effet": -0.0104,
+     "ic95": [
+      -0.1031,
+      0.0729
+     ],
+     "feuilles": 12
+    },
+    "dernier_mot_longueur": {
+     "signes": 3531,
+     "mots": 794,
+     "signes_repere": 27033,
+     "mots_repere": 6061,
+     "effet": -0.0131,
+     "ic95": [
+      -0.1218,
+      0.0966
+     ],
+     "feuilles": 12
+    },
+    "fin_de_ligne_mg": {
+     "cas": 20,
+     "sur": 942,
+     "cas_repere": 156,
+     "sur_repere": 8303,
+     "effet": 0.0024,
+     "ic95": [
+      -0.0096,
+      0.0146
+     ],
+     "feuilles": 12
+    },
+    "suite_ou_cloture_mg": {
+     "cas": 20,
+     "sur": 942,
+     "cas_repere": 6,
+     "sur_repere": 139,
+     "effet": -0.0219,
+     "ic95": [
+      -0.0521,
+      0.0028
+     ],
+     "feuilles": 12
+    },
+    "debut_de_paragraphe_ptkf": {
+     "cas": 12,
+     "sur": 149,
+     "cas_repere": 64,
+     "sur_repere": 947,
+     "effet": 0.013,
+     "ic95": [
+      -0.032,
+      0.0559
+     ],
+     "feuilles": 12
+    },
+    "premiere_ligne_pf": {
+     "cas": 70,
+     "sur": 1277,
+     "cas_repere": 380,
+     "sur_repere": 7876,
+     "effet": 0.0066,
+     "ic95": [
+      -0.0091,
+      0.0183
+     ],
+     "feuilles": 12
+    },
+    "voisins_identiques": {
+     "vus": 81,
+     "attendus": 75.699,
+     "effet": 1.07,
+     "ic95": [
+      0.8476,
+      1.2888
+     ],
+     "feuilles": 12
+    },
+    "voisins_proches": {
+     "vus": 328,
+     "attendus": 297.227,
+     "effet": 1.1035,
+     "ic95": [
+      1.0227,
+      1.1836
+     ],
+     "feuilles": 12
+    }
+   },
+   "3": {
+    "lignes": 1213,
+    "mots": 12070,
+    "pages": 32,
+    "feuilles": 8,
+    "q_au_debut": {
+     "cas": 2005,
+     "sur": 2015,
+     "effet": 0.995,
+     "ic95": [
+      0.9921,
+      0.9969
+     ],
+     "feuilles": 8
+    },
+    "o_apres_q": {
+     "cas": 1979,
+     "sur": 2020,
+     "effet": 0.9797,
+     "ic95": [
+      0.9732,
+      0.9867
+     ],
+     "feuilles": 8
+    },
+    "n_a_la_fin": {
+     "cas": 2300,
+     "sur": 2331,
+     "effet": 0.9867,
+     "ic95": [
+      0.9811,
+      0.9924
+     ],
+     "feuilles": 8
+    },
+    "m_a_la_fin": {
+     "cas": 359,
+     "sur": 372,
+     "effet": 0.9651,
+     "ic95": [
+      0.9503,
+      0.9821
+     ],
+     "feuilles": 8
+    },
+    "ordre_des_signes": {
+     "cas": 103381.5,
+     "sur": 116807,
+     "effet": 0.8851,
+     "ic95": [
+      0.8729,
+      0.8965
+     ],
+     "feuilles": 8
+    },
+    "raccord_dans_la_ligne": {
+     "cas": 1754.5,
+     "sur": 3499,
+     "effet": 0.5014,
+     "ic95": [
+      0.4916,
+      0.5142
+     ],
+     "feuilles": 8
+    },
+    "raccord_au_retour": {
+     "cas": 219.5,
+     "sur": 448,
+     "effet": 0.49,
+     "ic95": [
+      0.457,
+      0.5296
+     ],
+     "feuilles": 8
+    },
+    "raccord_au_dessin": {
+     "cas": 5,
+     "sur": 11,
+     "effet": 0.4545,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "lien_ligne_bits": {
+     "couples": 9913,
+     "exces": -0.0027,
+     "p": 0.9703
+    },
+    "lien_retour_bits": {
+     "couples": 910,
+     "exces": 0.0008,
+     "p": 0.4455
+    },
+    "lien_dessin_bits": {
+     "couples": 23,
+     "exces": null,
+     "p": null
+    },
+    "q_apres_y": {
+     "cas": 680,
+     "sur": 4000,
+     "cas_repere": 989,
+     "sur_repere": 5913,
+     "effet": 0.0027,
+     "ic95": [
+      -0.0086,
+      0.0096
+     ],
+     "feuilles": 8
+    },
+    "q_apres_y_au_retour": {
+     "cas": 59,
+     "sur": 362,
+     "cas_repere": 84,
+     "sur_repere": 548,
+     "effet": 0.0097,
+     "ic95": [
+      -0.0371,
+      0.0552
+     ],
+     "feuilles": 8
+    },
+    "debut_de_ligne_dys": {
+     "cas": 109,
+     "sur": 910,
+     "cas_repere": 727,
+     "sur_repere": 7031,
+     "effet": 0.0164,
+     "ic95": [
+      -0.002,
+      0.0352
+     ],
+     "feuilles": 8
+    },
+    "meme_debut_deux_lignes": {
+     "vus": 91,
+     "attendus": 88.923,
+     "effet": 1.0234,
+     "ic95": [
+      0.8559,
+      1.2801
+     ],
+     "feuilles": 8
+    },
+    "premier_mot_longueur": {
+     "signes": 4246,
+     "mots": 904,
+     "signes_repere": 33188,
+     "mots_repere": 6994,
+     "effet": -0.0483,
+     "ic95": [
+      -0.1299,
+      0.0544
+     ],
+     "feuilles": 8
+    },
+    "dernier_mot_longueur": {
+     "signes": 2872,
+     "mots": 606,
+     "signes_repere": 26120,
+     "mots_repere": 5525,
+     "effet": 0.0117,
+     "ic95": [
+      -0.108,
+      0.0943
+     ],
+     "feuilles": 8
+    },
+    "fin_de_ligne_mg": {
+     "cas": 32,
+     "sur": 910,
+     "cas_repere": 307,
+     "sur_repere": 9932,
+     "effet": 0.0043,
+     "ic95": [
+      -0.0061,
+      0.0167
+     ],
+     "feuilles": 8
+    },
+    "suite_ou_cloture_mg": {
+     "cas": 32,
+     "sur": 910,
+     "cas_repere": 9,
+     "sur_repere": 296,
+     "effet": 0.0048,
+     "ic95": [
+      -0.0226,
+      0.0346
+     ],
+     "feuilles": 8
+    },
+    "debut_de_paragraphe_ptkf": {
+     "cas": 25,
+     "sur": 303,
+     "cas_repere": 65,
+     "sur_repere": 910,
+     "effet": 0.0111,
+     "ic95": [
+      -0.0264,
+      0.0421
+     ],
+     "feuilles": 8
+    },
+    "premiere_ligne_pf": {
+     "cas": 177,
+     "sur": 2886,
+     "cas_repere": 506,
+     "sur_repere": 7911,
+     "effet": -0.0026,
+     "ic95": [
+      -0.0205,
+      0.0077
+     ],
+     "feuilles": 8
+    },
+    "voisins_identiques": {
+     "vus": 50,
+     "attendus": 48.816,
+     "effet": 1.0243,
+     "ic95": [
+      0.795,
+      1.276
+     ],
+     "feuilles": 8
+    },
+    "voisins_proches": {
+     "vus": 239,
+     "attendus": 251.427,
+     "effet": 0.9506,
+     "ic95": [
+      0.831,
+      1.0958
+     ],
+     "feuilles": 8
+    }
+   },
+   "4": {
+    "lignes": 29,
+    "mots": 266,
+    "pages": 7,
+    "feuilles": 2,
+    "q_au_debut": {
+     "cas": 23,
+     "sur": 23,
+     "effet": 1.0,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "o_apres_q": {
+     "cas": 20,
+     "sur": 23,
+     "effet": 0.8696,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "n_a_la_fin": {
+     "cas": 28,
+     "sur": 28,
+     "effet": 1.0,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "m_a_la_fin": {
+     "cas": 10,
+     "sur": 10,
+     "effet": 1.0,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "ordre_des_signes": {
+     "cas": 1934,
+     "sur": 2359,
+     "effet": 0.8198,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "raccord_dans_la_ligne": {
+     "cas": 40.5,
+     "sur": 77,
+     "effet": 0.526,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "raccord_au_retour": {
+     "cas": 4.5,
+     "sur": 9,
+     "effet": 0.5,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "raccord_au_dessin": null,
+    "lien_ligne_bits": {
+     "couples": 225,
+     "exces": -0.0092,
+     "p": 0.5644
+    },
+    "lien_retour_bits": {
+     "couples": 22,
+     "exces": null,
+     "p": null
+    },
+    "lien_dessin_bits": {
+     "couples": 4,
+     "exces": null,
+     "p": null
+    },
+    "q_apres_y": {
+     "cas": 12,
+     "sur": 100,
+     "cas_repere": 10,
+     "sur_repere": 125,
+     "effet": 0.04,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "q_apres_y_au_retour": {
+     "cas": 0,
+     "sur": 8,
+     "cas_repere": 1,
+     "sur_repere": 14,
+     "effet": -0.0714,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "debut_de_ligne_dys": {
+     "cas": 11,
+     "sur": 22,
+     "cas_repere": 29,
+     "sur_repere": 151,
+     "effet": 0.3079,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "meme_debut_deux_lignes": {
+     "vus": 0,
+     "attendus": 0.667,
+     "effet": 0.0,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "premier_mot_longueur": {
+     "signes": 103,
+     "mots": 21,
+     "signes_repere": 695,
+     "mots_repere": 151,
+     "effet": 0.3021,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "dernier_mot_longueur": {
+     "signes": 62,
+     "mots": 15,
+     "signes_repere": 540,
+     "mots_repere": 115,
+     "effet": -0.5623,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "fin_de_ligne_mg": {
+     "cas": 0,
+     "sur": 22,
+     "cas_repere": 10,
+     "sur_repere": 225,
+     "effet": -0.0444,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "suite_ou_cloture_mg": {
+     "cas": 0,
+     "sur": 22,
+     "cas_repere": 0,
+     "sur_repere": 7,
+     "effet": 0.0,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "debut_de_paragraphe_ptkf": {
+     "cas": 0,
+     "sur": 7,
+     "cas_repere": 2,
+     "sur_repere": 22,
+     "effet": -0.0909,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "premiere_ligne_pf": {
+     "cas": 5,
+     "sur": 63,
+     "cas_repere": 5,
+     "sur_repere": 173,
+     "effet": 0.0505,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "voisins_identiques": {
+     "vus": 0,
+     "attendus": 1.129,
+     "effet": 0.0,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "voisins_proches": {
+     "vus": 6,
+     "attendus": 4.329,
+     "effet": 1.3861,
+     "ic95": null,
+     "feuilles": 2
+    }
+   },
+   "5": {
+    "lignes": 92,
+    "mots": 863,
+    "pages": 7,
+    "feuilles": 2,
+    "q_au_debut": {
+     "cas": 101,
+     "sur": 101,
+     "effet": 1.0,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "o_apres_q": {
+     "cas": 98,
+     "sur": 101,
+     "effet": 0.9703,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "n_a_la_fin": {
+     "cas": 62,
+     "sur": 62,
+     "effet": 1.0,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "m_a_la_fin": {
+     "cas": 22,
+     "sur": 22,
+     "effet": 1.0,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "ordre_des_signes": {
+     "cas": 6764,
+     "sur": 8072,
+     "effet": 0.838,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "raccord_dans_la_ligne": {
+     "cas": 110.5,
+     "sur": 237,
+     "effet": 0.4662,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "raccord_au_retour": {
+     "cas": 13.5,
+     "sur": 36,
+     "effet": 0.375,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "raccord_au_dessin": {
+     "cas": 7.5,
+     "sur": 17,
+     "effet": 0.4412,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "lien_ligne_bits": {
+     "couples": 677,
+     "exces": -0.0177,
+     "p": 0.8614
+    },
+    "lien_retour_bits": {
+     "couples": 76,
+     "exces": null,
+     "p": null
+    },
+    "lien_dessin_bits": {
+     "couples": 36,
+     "exces": null,
+     "p": null
+    },
+    "q_apres_y": {
+     "cas": 43,
+     "sur": 375,
+     "cas_repere": 39,
+     "sur_repere": 302,
+     "effet": -0.0145,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "q_apres_y_au_retour": {
+     "cas": 5,
+     "sur": 32,
+     "cas_repere": 5,
+     "sur_repere": 44,
+     "effet": 0.0426,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "debut_de_ligne_dys": {
+     "cas": 24,
+     "sur": 76,
+     "cas_repere": 110,
+     "sur_repere": 561,
+     "effet": 0.1197,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "meme_debut_deux_lignes": {
+     "vus": 4,
+     "attendus": 4.973,
+     "effet": 0.8044,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "premier_mot_longueur": {
+     "signes": 373,
+     "mots": 76,
+     "signes_repere": 2621,
+     "mots_repere": 560,
+     "effet": 0.2275,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "dernier_mot_longueur": {
+     "signes": 274,
+     "mots": 60,
+     "signes_repere": 2269,
+     "mots_repere": 482,
+     "effet": -0.1408,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "fin_de_ligne_mg": {
+     "cas": 2,
+     "sur": 76,
+     "cas_repere": 21,
+     "sur_repere": 677,
+     "effet": -0.0047,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "suite_ou_cloture_mg": {
+     "cas": 2,
+     "sur": 76,
+     "cas_repere": 1,
+     "sur_repere": 15,
+     "effet": -0.0404,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "debut_de_paragraphe_ptkf": {
+     "cas": 2,
+     "sur": 16,
+     "cas_repere": 5,
+     "sur_repere": 76,
+     "effet": 0.0592,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "premiere_ligne_pf": {
+     "cas": 12,
+     "sur": 134,
+     "cas_repere": 51,
+     "sur_repere": 636,
+     "effet": 0.0094,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "voisins_identiques": {
+     "vus": 3,
+     "attendus": 2.853,
+     "effet": 1.0516,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "voisins_proches": {
+     "vus": 16,
+     "attendus": 15.065,
+     "effet": 1.0621,
+     "ic95": null,
+     "feuilles": 2
+    }
+   },
+   "A": {
+    "lignes": 1524,
+    "mots": 11235,
+    "pages": 114,
+    "feuilles": 28,
+    "q_au_debut": {
+     "cas": 1112,
+     "sur": 1121,
+     "effet": 0.992,
+     "ic95": [
+      0.9881,
+      0.9959
+     ],
+     "feuilles": 28
+    },
+    "o_apres_q": {
+     "cas": 1095,
+     "sur": 1122,
+     "effet": 0.9759,
+     "ic95": [
+      0.9633,
+      0.9879
+     ],
+     "feuilles": 28
+    },
+    "n_a_la_fin": {
+     "cas": 1735,
+     "sur": 1752,
+     "effet": 0.9903,
+     "ic95": [
+      0.9849,
+      0.9954
+     ],
+     "feuilles": 28
+    },
+    "m_a_la_fin": {
+     "cas": 327,
+     "sur": 337,
+     "effet": 0.9703,
+     "ic95": [
+      0.952,
+      0.9839
+     ],
+     "feuilles": 26
+    },
+    "ordre_des_signes": {
+     "cas": 68271.5,
+     "sur": 81900,
+     "effet": 0.8336,
+     "ic95": [
+      0.8235,
+      0.8463
+     ],
+     "feuilles": 28
+    },
+    "raccord_dans_la_ligne": {
+     "cas": 1523.5,
+     "sur": 3005,
+     "effet": 0.507,
+     "ic95": [
+      0.4932,
+      0.52
+     ],
+     "feuilles": 28
+    },
+    "raccord_au_retour": {
+     "cas": 305.5,
+     "sur": 601,
+     "effet": 0.5083,
+     "ic95": [
+      0.4685,
+      0.5531
+     ],
+     "feuilles": 28
+    },
+    "raccord_au_dessin": {
+     "cas": 112.5,
+     "sur": 221,
+     "effet": 0.509,
+     "ic95": [
+      0.4437,
+      0.5742
+     ],
+     "feuilles": 26
+    },
+    "lien_ligne_bits": {
+     "couples": 8341,
+     "exces": 0.0032,
+     "p": 0.1386
+    },
+    "lien_retour_bits": {
+     "couples": 1258,
+     "exces": 0.0194,
+     "p": 0.0297
+    },
+    "lien_dessin_bits": {
+     "couples": 522,
+     "exces": -0.0405,
+     "p": 0.9802
+    },
+    "q_apres_y": {
+     "cas": 260,
+     "sur": 2669,
+     "cas_repere": 565,
+     "sur_repere": 5672,
+     "effet": -0.0022,
+     "ic95": [
+      -0.0154,
+      0.0097
+     ],
+     "feuilles": 28
+    },
+    "q_apres_y_au_retour": {
+     "cas": 40,
+     "sur": 388,
+     "cas_repere": 87,
+     "sur_repere": 870,
+     "effet": 0.0031,
+     "ic95": [
+      -0.0274,
+      0.0384
+     ],
+     "feuilles": 28
+    },
+    "debut_de_ligne_dys": {
+     "cas": 336,
+     "sur": 1260,
+     "cas_repere": 1642,
+     "sur_repere": 6613,
+     "effet": 0.0184,
+     "ic95": [
+      -0.0087,
+      0.042
+     ],
+     "feuilles": 28
+    },
+    "meme_debut_deux_lignes": {
+     "vus": 146,
+     "attendus": 143.348,
+     "effet": 1.0185,
+     "ic95": [
+      0.8875,
+      1.14
+     ],
+     "feuilles": 28
+    },
+    "premier_mot_longueur": {
+     "signes": 5060,
+     "mots": 1231,
+     "signes_repere": 27087,
+     "mots_repere": 6500,
+     "effet": -0.0568,
+     "ic95": [
+      -0.1593,
+      0.0543
+     ],
+     "feuilles": 28
+    },
+    "dernier_mot_longueur": {
+     "signes": 4165,
+     "mots": 1024,
+     "signes_repere": 23865,
+     "mots_repere": 5712,
+     "effet": -0.1107,
+     "ic95": [
+      -0.2079,
+      -0.0119
+     ],
+     "feuilles": 28
+    },
+    "fin_de_ligne_mg": {
+     "cas": 48,
+     "sur": 1265,
+     "cas_repere": 295,
+     "sur_repere": 8369,
+     "effet": 0.0027,
+     "ic95": [
+      -0.0083,
+      0.0151
+     ],
+     "feuilles": 28
+    },
+    "suite_ou_cloture_mg": {
+     "cas": 48,
+     "sur": 1265,
+     "cas_repere": 9,
+     "sur_repere": 210,
+     "effet": -0.0049,
+     "ic95": [
+      -0.0478,
+      0.0339
+     ],
+     "feuilles": 28
+    },
+    "debut_de_paragraphe_ptkf": {
+     "cas": 20,
+     "sur": 228,
+     "cas_repere": 108,
+     "sur_repere": 1260,
+     "effet": 0.002,
+     "ic95": [
+      -0.0308,
+      0.0365
+     ],
+     "feuilles": 28
+    },
+    "premiere_ligne_pf": {
+     "cas": 81,
+     "sur": 1686,
+     "cas_repere": 399,
+     "sur_repere": 7932,
+     "effet": -0.0023,
+     "ic95": [
+      -0.0134,
+      0.0085
+     ],
+     "feuilles": 28
+    },
+    "voisins_identiques": {
+     "vus": 64,
+     "attendus": 67.166,
+     "effet": 0.9529,
+     "ic95": [
+      0.7483,
+      1.1305
+     ],
+     "feuilles": 28
+    },
+    "voisins_proches": {
+     "vus": 289,
+     "attendus": 297.769,
+     "effet": 0.9706,
+     "ic95": [
+      0.8566,
+      1.074
+     ],
+     "feuilles": 28
+    }
+   },
+   "B": {
+    "lignes": 2326,
+    "mots": 22430,
+    "pages": 81,
+    "feuilles": 20,
+    "q_au_debut": {
+     "cas": 4032,
+     "sur": 4053,
+     "effet": 0.9948,
+     "ic95": [
+      0.992,
+      0.997
+     ],
+     "feuilles": 20
+    },
+    "o_apres_q": {
+     "cas": 3978,
+     "sur": 4062,
+     "effet": 0.9793,
+     "ic95": [
+      0.9741,
+      0.9843
+     ],
+     "feuilles": 20
+    },
+    "n_a_la_fin": {
+     "cas": 3796,
+     "sur": 3838,
+     "effet": 0.9891,
+     "ic95": [
+      0.9852,
+      0.993
+     ],
+     "feuilles": 20
+    },
+    "m_a_la_fin": {
+     "cas": 518,
+     "sur": 537,
+     "effet": 0.9646,
+     "ic95": [
+      0.954,
+      0.9768
+     ],
+     "feuilles": 20
+    },
+    "ordre_des_signes": {
+     "cas": 178362.5,
+     "sur": 206131,
+     "effet": 0.8653,
+     "ic95": [
+      0.8617,
+      0.8688
+     ],
+     "feuilles": 20
+    },
+    "raccord_dans_la_ligne": {
+     "cas": 3214,
+     "sur": 6450,
+     "effet": 0.4983,
+     "ic95": [
+      0.4903,
+      0.507
+     ],
+     "feuilles": 20
+    },
+    "raccord_au_retour": {
+     "cas": 455.5,
+     "sur": 906,
+     "effet": 0.5028,
+     "ic95": [
+      0.4849,
+      0.5208
+     ],
+     "feuilles": 20
+    },
+    "raccord_au_dessin": {
+     "cas": 49.5,
+     "sur": 98,
+     "effet": 0.5051,
+     "ic95": [
+      0.4024,
+      0.5766
+     ],
+     "feuilles": 11
+    },
+    "lien_ligne_bits": {
+     "couples": 18245,
+     "exces": 0.0003,
+     "p": 0.3861
+    },
+    "lien_retour_bits": {
+     "couples": 1851,
+     "exces": -0.0062,
+     "p": 0.8119
+    },
+    "lien_dessin_bits": {
+     "couples": 220,
+     "exces": 0.0514,
+     "p": 0.0792
+    },
+    "q_apres_y": {
+     "cas": 1531,
+     "sur": 8179,
+     "cas_repere": 1767,
+     "sur_repere": 10066,
+     "effet": 0.0116,
+     "ic95": [
+      0.0003,
+      0.0221
+     ],
+     "feuilles": 20
+    },
+    "q_apres_y_au_retour": {
+     "cas": 167,
+     "sur": 839,
+     "cas_repere": 181,
+     "sur_repere": 1012,
+     "effet": 0.0202,
+     "ic95": [
+      -0.0138,
+      0.0526
+     ],
+     "feuilles": 20
+    },
+    "debut_de_ligne_dys": {
+     "cas": 278,
+     "sur": 1857,
+     "cas_repere": 1863,
+     "sur_repere": 13877,
+     "effet": 0.0155,
+     "ic95": [
+      0.002,
+      0.0282
+     ],
+     "feuilles": 20
+    },
+    "meme_debut_deux_lignes": {
+     "vus": 200,
+     "attendus": 204.035,
+     "effet": 0.9802,
+     "ic95": [
+      0.8871,
+      1.0819
+     ],
+     "feuilles": 20
+    },
+    "premier_mot_longueur": {
+     "signes": 8479,
+     "mots": 1848,
+     "signes_repere": 63741,
+     "mots_repere": 13818,
+     "effet": -0.0247,
+     "ic95": [
+      -0.0831,
+      0.0407
+     ],
+     "feuilles": 20
+    },
+    "dernier_mot_longueur": {
+     "signes": 6395,
+     "mots": 1393,
+     "signes_repere": 53048,
+     "mots_repere": 11546,
+     "effet": -0.0037,
+     "ic95": [
+      -0.0905,
+      0.0725
+     ],
+     "feuilles": 20
+    },
+    "fin_de_ligne_mg": {
+     "cas": 49,
+     "sur": 1852,
+     "cas_repere": 442,
+     "sur_repere": 18274,
+     "effet": 0.0023,
+     "ic95": [
+      -0.0052,
+      0.011
+     ],
+     "feuilles": 20
+    },
+    "suite_ou_cloture_mg": {
+     "cas": 49,
+     "sur": 1852,
+     "cas_repere": 16,
+     "sur_repere": 442,
+     "effet": -0.0097,
+     "ic95": [
+      -0.0307,
+      0.0079
+     ],
+     "feuilles": 20
+    },
+    "debut_de_paragraphe_ptkf": {
+     "cas": 39,
+     "sur": 459,
+     "cas_repere": 129,
+     "sur_repere": 1857,
+     "effet": 0.0155,
+     "ic95": [
+      -0.0134,
+      0.0416
+     ],
+     "feuilles": 20
+    },
+    "premiere_ligne_pf": {
+     "cas": 257,
+     "sur": 4228,
+     "cas_repere": 890,
+     "sur_repere": 15784,
+     "effet": 0.0044,
+     "ic95": [
+      -0.0056,
+      0.0119
+     ],
+     "feuilles": 20
+    },
+    "voisins_identiques": {
+     "vus": 131,
+     "attendus": 124.684,
+     "effet": 1.0507,
+     "ic95": [
+      0.8778,
+      1.2194
+     ],
+     "feuilles": 20
+    },
+    "voisins_proches": {
+     "vus": 565,
+     "attendus": 549.384,
+     "effet": 1.0284,
+     "ic95": [
+      0.9366,
+      1.1155
+     ],
+     "feuilles": 20
+    }
+   }
+  },
+  "IT mélangé": {
+   "1": {
+    "lignes": 1445,
+    "mots": 10309,
+    "pages": 112,
+    "feuilles": 27,
+    "q_au_debut": {
+     "cas": 1014,
+     "sur": 1021,
+     "effet": 0.9931,
+     "ic95": [
+      0.9891,
+      0.9971
+     ],
+     "feuilles": 27
+    },
+    "o_apres_q": {
+     "cas": 996,
+     "sur": 1023,
+     "effet": 0.9736,
+     "ic95": [
+      0.9579,
+      0.9897
+     ],
+     "feuilles": 27
+    },
+    "n_a_la_fin": {
+     "cas": 1673,
+     "sur": 1692,
+     "effet": 0.9888,
+     "ic95": [
+      0.9815,
+      0.9945
+     ],
+     "feuilles": 27
+    },
+    "m_a_la_fin": {
+     "cas": 305,
+     "sur": 321,
+     "effet": 0.9502,
+     "ic95": [
+      0.9227,
+      0.9767
+     ],
+     "feuilles": 25
+    },
+    "ordre_des_signes": {
+     "cas": 63035.5,
+     "sur": 75847,
+     "effet": 0.8311,
+     "ic95": [
+      0.8201,
+      0.8447
+     ],
+     "feuilles": 27
+    },
+    "raccord_dans_la_ligne": {
+     "cas": 1465.5,
+     "sur": 2937,
+     "effet": 0.499,
+     "ic95": [
+      0.4838,
+      0.5159
+     ],
+     "feuilles": 27
+    },
+    "raccord_au_retour": {
+     "cas": 283,
+     "sur": 564,
+     "effet": 0.5018,
+     "ic95": [
+      0.4571,
+      0.5394
+     ],
+     "feuilles": 27
+    },
+    "raccord_au_dessin": {
+     "cas": 108,
+     "sur": 238,
+     "effet": 0.4538,
+     "ic95": [
+      0.4089,
+      0.4975
+     ],
+     "feuilles": 26
+    },
+    "lien_ligne_bits": {
+     "couples": 8270,
+     "exces": -0.001,
+     "p": 0.7228
+    },
+    "lien_retour_bits": {
+     "couples": 1188,
+     "exces": 0.0143,
+     "p": 0.0891
+    },
+    "lien_dessin_bits": {
+     "couples": 552,
+     "exces": 0.0043,
+     "p": 0.4059
+    },
+    "q_apres_y": {
+     "cas": 287,
+     "sur": 2650,
+     "cas_repere": 542,
+     "sur_repere": 5620,
+     "effet": 0.0119,
+     "ic95": [
+      0.0016,
+      0.0224
+     ],
+     "feuilles": 27
+    },
+    "q_apres_y_au_retour": {
+     "cas": 36,
+     "sur": 386,
+     "cas_repere": 90,
+     "sur_repere": 802,
+     "effet": -0.019,
+     "ic95": [
+      -0.0448,
+      0.0094
+     ],
+     "feuilles": 27
+    },
+    "debut_de_ligne_dys": {
+     "cas": 308,
+     "sur": 1189,
+     "cas_repere": 1511,
+     "sur_repere": 5892,
+     "effet": 0.0026,
+     "ic95": [
+      -0.0241,
+      0.0284
+     ],
+     "feuilles": 27
+    },
+    "meme_debut_deux_lignes": {
+     "vus": 125,
+     "attendus": 126.935,
+     "effet": 0.9848,
+     "ic95": [
+      0.8786,
+      1.0824
+     ],
+     "feuilles": 27
+    },
+    "premier_mot_longueur": {
+     "signes": 4784,
+     "mots": 1161,
+     "signes_repere": 24587,
+     "mots_repere": 5851,
+     "effet": -0.0816,
+     "ic95": [
+      -0.1694,
+      0.013
+     ],
+     "feuilles": 27
+    },
+    "dernier_mot_longueur": {
+     "signes": 3866,
+     "mots": 957,
+     "signes_repere": 21447,
+     "mots_repere": 5090,
+     "effet": -0.1738,
+     "ic95": [
+      -0.2973,
+      -0.0301
+     ],
+     "feuilles": 27
+    },
+    "fin_de_ligne_mg": {
+     "cas": 52,
+     "sur": 1189,
+     "cas_repere": 263,
+     "sur_repere": 8293,
+     "effet": 0.012,
+     "ic95": [
+      0.0019,
+      0.0223
+     ],
+     "feuilles": 27
+    },
+    "suite_ou_cloture_mg": {
+     "cas": 52,
+     "sur": 1189,
+     "cas_repere": 13,
+     "sur_repere": 221,
+     "effet": -0.0151,
+     "ic95": [
+      -0.0481,
+      0.0134
+     ],
+     "feuilles": 27
+    },
+    "debut_de_paragraphe_ptkf": {
+     "cas": 21,
+     "sur": 228,
+     "cas_repere": 88,
+     "sur_repere": 1189,
+     "effet": 0.0181,
+     "ic95": [
+      -0.0243,
+      0.0597
+     ],
+     "feuilles": 27
+    },
+    "premiere_ligne_pf": {
+     "cas": 99,
+     "sur": 1648,
+     "cas_repere": 339,
+     "sur_repere": 7171,
+     "effet": 0.0128,
+     "ic95": [
+      0.0011,
+      0.0267
+     ],
+     "feuilles": 27
+    },
+    "voisins_identiques": {
+     "vus": 73,
+     "attendus": 71.056,
+     "effet": 1.0274,
+     "ic95": [
+      0.7659,
+      1.3001
+     ],
+     "feuilles": 27
+    },
+    "voisins_proches": {
+     "vus": 293,
+     "attendus": 299.008,
+     "effet": 0.9799,
+     "ic95": [
+      0.8848,
+      1.0834
+     ],
+     "feuilles": 27
+    }
+   },
+   "2": {
+    "lignes": 1106,
+    "mots": 10165,
+    "pages": 46,
+    "feuilles": 12,
+    "q_au_debut": {
+     "cas": 2035,
+     "sur": 2049,
+     "effet": 0.9932,
+     "ic95": [
+      0.9871,
+      0.9979
+     ],
+     "feuilles": 12
+    },
+    "o_apres_q": {
+     "cas": 2007,
+     "sur": 2049,
+     "effet": 0.9795,
+     "ic95": [
+      0.9727,
+      0.9867
+     ],
+     "feuilles": 12
+    },
+    "n_a_la_fin": {
+     "cas": 1522,
+     "sur": 1532,
+     "effet": 0.9935,
+     "ic95": [
+      0.9905,
+      0.9966
+     ],
+     "feuilles": 12
+    },
+    "m_a_la_fin": {
+     "cas": 197,
+     "sur": 205,
+     "effet": 0.961,
+     "ic95": [
+      0.9468,
+      0.9825
+     ],
+     "feuilles": 12
+    },
+    "ordre_des_signes": {
+     "cas": 78620,
+     "sur": 88417,
+     "effet": 0.8892,
+     "ic95": [
+      0.877,
+      0.8992
+     ],
+     "feuilles": 12
+    },
+    "raccord_dans_la_ligne": {
+     "cas": 1564,
+     "sur": 3079,
+     "effet": 0.508,
+     "ic95": [
+      0.4967,
+      0.5201
+     ],
+     "feuilles": 12
+    },
+    "raccord_au_retour": {
+     "cas": 223.5,
+     "sur": 458,
+     "effet": 0.488,
+     "ic95": [
+      0.4544,
+      0.5178
+     ],
+     "feuilles": 12
+    },
+    "raccord_au_dessin": {
+     "cas": 33,
+     "sur": 69,
+     "effet": 0.4783,
+     "ic95": [
+      0.3889,
+      0.5781
+     ],
+     "feuilles": 8
+    },
+    "lien_ligne_bits": {
+     "couples": 8899,
+     "exces": -0.0014,
+     "p": 0.7624
+    },
+    "lien_retour_bits": {
+     "couples": 940,
+     "exces": 0.0085,
+     "p": 0.2475
+    },
+    "lien_dessin_bits": {
+     "couples": 156,
+     "exces": -0.0518,
+     "p": 0.8515
+    },
+    "q_apres_y": {
+     "cas": 922,
+     "sur": 4378,
+     "cas_repere": 873,
+     "sur_repere": 4521,
+     "effet": 0.0175,
+     "ic95": [
+      0.0047,
+      0.0254
+     ],
+     "feuilles": 12
+    },
+    "q_apres_y_au_retour": {
+     "cas": 94,
+     "sur": 441,
+     "cas_repere": 94,
+     "sur_repere": 499,
+     "effet": 0.0248,
+     "ic95": [
+      -0.0224,
+      0.0743
+     ],
+     "feuilles": 12
+    },
+    "debut_de_ligne_dys": {
+     "cas": 145,
+     "sur": 945,
+     "cas_repere": 1102,
+     "sur_repere": 6712,
+     "effet": -0.0107,
+     "ic95": [
+      -0.0396,
+      0.016
+     ],
+     "feuilles": 12
+    },
+    "meme_debut_deux_lignes": {
+     "vus": 124,
+     "attendus": 109.324,
+     "effet": 1.1342,
+     "ic95": [
+      1.0552,
+      1.1974
+     ],
+     "feuilles": 12
+    },
+    "premier_mot_longueur": {
+     "signes": 4288,
+     "mots": 941,
+     "signes_repere": 30195,
+     "mots_repere": 6697,
+     "effet": 0.0481,
+     "ic95": [
+      -0.0183,
+      0.1344
+     ],
+     "feuilles": 12
+    },
+    "dernier_mot_longueur": {
+     "signes": 3544,
+     "mots": 791,
+     "signes_repere": 26820,
+     "mots_repere": 5950,
+     "effet": -0.0272,
+     "ic95": [
+      -0.1221,
+      0.0861
+     ],
+     "feuilles": 12
+    },
+    "fin_de_ligne_mg": {
+     "cas": 18,
+     "sur": 940,
+     "cas_repere": 181,
+     "sur_repere": 8900,
+     "effet": -0.0012,
+     "ic95": [
+      -0.006,
+      0.0084
+     ],
+     "feuilles": 12
+    },
+    "suite_ou_cloture_mg": {
+     "cas": 18,
+     "sur": 940,
+     "cas_repere": 3,
+     "sur_repere": 149,
+     "effet": -0.001,
+     "ic95": [
+      -0.0132,
+      0.0164
+     ],
+     "feuilles": 12
+    },
+    "debut_de_paragraphe_ptkf": {
+     "cas": 11,
+     "sur": 152,
+     "cas_repere": 71,
+     "sur_repere": 945,
+     "effet": -0.0028,
+     "ic95": [
+      -0.0335,
+      0.0267
+     ],
+     "feuilles": 12
+    },
+    "premiere_ligne_pf": {
+     "cas": 82,
+     "sur": 1301,
+     "cas_repere": 373,
+     "sur_repere": 7750,
+     "effet": 0.0149,
+     "ic95": [
+      0.0002,
+      0.0325
+     ],
+     "feuilles": 12
+    },
+    "voisins_identiques": {
+     "vus": 79,
+     "attendus": 81.458,
+     "effet": 0.9698,
+     "ic95": [
+      0.7551,
+      1.2426
+     ],
+     "feuilles": 12
+    },
+    "voisins_proches": {
+     "vus": 346,
+     "attendus": 317.972,
+     "effet": 1.0881,
+     "ic95": [
+      0.9725,
+      1.2008
+     ],
+     "feuilles": 12
+    }
+   },
+   "3": {
+    "lignes": 1212,
+    "mots": 11862,
+    "pages": 32,
+    "feuilles": 8,
+    "q_au_debut": {
+     "cas": 2007,
+     "sur": 2017,
+     "effet": 0.995,
+     "ic95": [
+      0.9904,
+      0.9984
+     ],
+     "feuilles": 8
+    },
+    "o_apres_q": {
+     "cas": 1973,
+     "sur": 2019,
+     "effet": 0.9772,
+     "ic95": [
+      0.971,
+      0.9844
+     ],
+     "feuilles": 8
+    },
+    "n_a_la_fin": {
+     "cas": 2333,
+     "sur": 2351,
+     "effet": 0.9923,
+     "ic95": [
+      0.9869,
+      0.9962
+     ],
+     "feuilles": 8
+    },
+    "m_a_la_fin": {
+     "cas": 373,
+     "sur": 386,
+     "effet": 0.9663,
+     "ic95": [
+      0.9538,
+      0.9833
+     ],
+     "feuilles": 8
+    },
+    "ordre_des_signes": {
+     "cas": 103698,
+     "sur": 117445,
+     "effet": 0.8829,
+     "ic95": [
+      0.8697,
+      0.8955
+     ],
+     "feuilles": 8
+    },
+    "raccord_dans_la_ligne": {
+     "cas": 1816.5,
+     "sur": 3655,
+     "effet": 0.497,
+     "ic95": [
+      0.4868,
+      0.5113
+     ],
+     "feuilles": 8
+    },
+    "raccord_au_retour": {
+     "cas": 225.5,
+     "sur": 446,
+     "effet": 0.5056,
+     "ic95": [
+      0.4795,
+      0.5353
+     ],
+     "feuilles": 8
+    },
+    "raccord_au_dessin": {
+     "cas": 5,
+     "sur": 11,
+     "effet": 0.4545,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "lien_ligne_bits": {
+     "couples": 10620,
+     "exces": -0.0024,
+     "p": 0.9703
+    },
+    "lien_retour_bits": {
+     "couples": 906,
+     "exces": 0.0065,
+     "p": 0.2772
+    },
+    "lien_dessin_bits": {
+     "couples": 23,
+     "exces": null,
+     "p": null
+    },
+    "q_apres_y": {
+     "cas": 751,
+     "sur": 4337,
+     "cas_repere": 1061,
+     "sur_repere": 6283,
+     "effet": 0.0043,
+     "ic95": [
+      -0.0082,
+      0.0145
+     ],
+     "feuilles": 8
+    },
+    "q_apres_y_au_retour": {
+     "cas": 66,
+     "sur": 356,
+     "cas_repere": 89,
+     "sur_repere": 550,
+     "effet": 0.0236,
+     "ic95": [
+      -0.0163,
+      0.0677
+     ],
+     "feuilles": 8
+    },
+    "debut_de_ligne_dys": {
+     "cas": 105,
+     "sur": 908,
+     "cas_repere": 749,
+     "sur_repere": 6861,
+     "effet": 0.0065,
+     "ic95": [
+      -0.0195,
+      0.031
+     ],
+     "feuilles": 8
+    },
+    "meme_debut_deux_lignes": {
+     "vus": 92,
+     "attendus": 92.209,
+     "effet": 0.9977,
+     "ic95": [
+      0.9045,
+      1.0892
+     ],
+     "feuilles": 8
+    },
+    "premier_mot_longueur": {
+     "signes": 4399,
+     "mots": 904,
+     "signes_repere": 32990,
+     "mots_repere": 6858,
+     "effet": 0.0557,
+     "ic95": [
+      -0.1024,
+      0.1941
+     ],
+     "feuilles": 8
+    },
+    "dernier_mot_longueur": {
+     "signes": 2946,
+     "mots": 605,
+     "signes_repere": 25930,
+     "mots_repere": 5395,
+     "effet": 0.0631,
+     "ic95": [
+      -0.0467,
+      0.1935
+     ],
+     "feuilles": 8
+    },
+    "fin_de_ligne_mg": {
+     "cas": 27,
+     "sur": 906,
+     "cas_repere": 343,
+     "sur_repere": 10623,
+     "effet": -0.0025,
+     "ic95": [
+      -0.0138,
+      0.0092
+     ],
+     "feuilles": 8
+    },
+    "suite_ou_cloture_mg": {
+     "cas": 27,
+     "sur": 906,
+     "cas_repere": 15,
+     "sur_repere": 304,
+     "effet": -0.0195,
+     "ic95": [
+      -0.0413,
+      0.0012
+     ],
+     "feuilles": 8
+    },
+    "debut_de_paragraphe_ptkf": {
+     "cas": 34,
+     "sur": 304,
+     "cas_repere": 77,
+     "sur_repere": 908,
+     "effet": 0.027,
+     "ic95": [
+      0.0032,
+      0.0674
+     ],
+     "feuilles": 8
+    },
+    "premiere_ligne_pf": {
+     "cas": 202,
+     "sur": 2875,
+     "cas_repere": 474,
+     "sur_repere": 7765,
+     "effet": 0.0092,
+     "ic95": [
+      0.0019,
+      0.0142
+     ],
+     "feuilles": 8
+    },
+    "voisins_identiques": {
+     "vus": 57,
+     "attendus": 51.384,
+     "effet": 1.1093,
+     "ic95": [
+      0.9636,
+      1.3649
+     ],
+     "feuilles": 8
+    },
+    "voisins_proches": {
+     "vus": 265,
+     "attendus": 264.592,
+     "effet": 1.0015,
+     "ic95": [
+      0.8985,
+      1.0794
+     ],
+     "feuilles": 8
+    }
+   },
+   "4": {
+    "lignes": 29,
+    "mots": 253,
+    "pages": 7,
+    "feuilles": 2,
+    "q_au_debut": {
+     "cas": 23,
+     "sur": 23,
+     "effet": 1.0,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "o_apres_q": {
+     "cas": 20,
+     "sur": 23,
+     "effet": 0.8696,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "n_a_la_fin": {
+     "cas": 28,
+     "sur": 28,
+     "effet": 1.0,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "m_a_la_fin": {
+     "cas": 9,
+     "sur": 9,
+     "effet": 1.0,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "ordre_des_signes": {
+     "cas": 1966.5,
+     "sur": 2435,
+     "effet": 0.8076,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "raccord_dans_la_ligne": {
+     "cas": 33.5,
+     "sur": 74,
+     "effet": 0.4527,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "raccord_au_retour": {
+     "cas": 6.5,
+     "sur": 9,
+     "effet": 0.7222,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "raccord_au_dessin": null,
+    "lien_ligne_bits": {
+     "couples": 220,
+     "exces": -0.0278,
+     "p": 0.7723
+    },
+    "lien_retour_bits": {
+     "couples": 22,
+     "exces": null,
+     "p": null
+    },
+    "lien_dessin_bits": {
+     "couples": 4,
+     "exces": null,
+     "p": null
+    },
+    "q_apres_y": {
+     "cas": 7,
+     "sur": 102,
+     "cas_repere": 15,
+     "sur_repere": 118,
+     "effet": -0.0585,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "q_apres_y_au_retour": {
+     "cas": 0,
+     "sur": 9,
+     "cas_repere": 0,
+     "sur_repere": 13,
+     "effet": 0.0,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "debut_de_ligne_dys": {
+     "cas": 2,
+     "sur": 22,
+     "cas_repere": 38,
+     "sur_repere": 141,
+     "effet": -0.1786,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "meme_debut_deux_lignes": {
+     "vus": 1,
+     "attendus": 0.667,
+     "effet": 1.5,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "premier_mot_longueur": {
+     "signes": 105,
+     "mots": 21,
+     "signes_repere": 681,
+     "mots_repere": 141,
+     "effet": 0.1702,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "dernier_mot_longueur": {
+     "signes": 80,
+     "mots": 15,
+     "signes_repere": 530,
+     "mots_repere": 109,
+     "effet": 0.4709,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "fin_de_ligne_mg": {
+     "cas": 1,
+     "sur": 22,
+     "cas_repere": 10,
+     "sur_repere": 220,
+     "effet": 0.0,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "suite_ou_cloture_mg": {
+     "cas": 1,
+     "sur": 22,
+     "cas_repere": 0,
+     "sur_repere": 7,
+     "effet": 0.0455,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "debut_de_paragraphe_ptkf": {
+     "cas": 1,
+     "sur": 7,
+     "cas_repere": 4,
+     "sur_repere": 22,
+     "effet": -0.039,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "premiere_ligne_pf": {
+     "cas": 3,
+     "sur": 61,
+     "cas_repere": 6,
+     "sur_repere": 163,
+     "effet": 0.0124,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "voisins_identiques": {
+     "vus": 1,
+     "attendus": 0.682,
+     "effet": 1.4673,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "voisins_proches": {
+     "vus": 5,
+     "attendus": 3.82,
+     "effet": 1.3088,
+     "ic95": null,
+     "feuilles": 2
+    }
+   },
+   "5": {
+    "lignes": 92,
+    "mots": 866,
+    "pages": 7,
+    "feuilles": 2,
+    "q_au_debut": {
+     "cas": 100,
+     "sur": 100,
+     "effet": 1.0,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "o_apres_q": {
+     "cas": 96,
+     "sur": 100,
+     "effet": 0.96,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "n_a_la_fin": {
+     "cas": 62,
+     "sur": 62,
+     "effet": 1.0,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "m_a_la_fin": {
+     "cas": 24,
+     "sur": 25,
+     "effet": 0.96,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "ordre_des_signes": {
+     "cas": 6664.5,
+     "sur": 7930,
+     "effet": 0.8404,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "raccord_dans_la_ligne": {
+     "cas": 131.5,
+     "sur": 256,
+     "effet": 0.5137,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "raccord_au_retour": {
+     "cas": 20.5,
+     "sur": 36,
+     "effet": 0.5694,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "raccord_au_dessin": {
+     "cas": 8,
+     "sur": 17,
+     "effet": 0.4706,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "lien_ligne_bits": {
+     "couples": 735,
+     "exces": -0.0256,
+     "p": 0.9802
+    },
+    "lien_retour_bits": {
+     "couples": 76,
+     "exces": null,
+     "p": null
+    },
+    "lien_dessin_bits": {
+     "couples": 36,
+     "exces": null,
+     "p": null
+    },
+    "q_apres_y": {
+     "cas": 50,
+     "sur": 401,
+     "cas_repere": 39,
+     "sur_repere": 334,
+     "effet": 0.0079,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "q_apres_y_au_retour": {
+     "cas": 6,
+     "sur": 39,
+     "cas_repere": 2,
+     "sur_repere": 37,
+     "effet": 0.0998,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "debut_de_ligne_dys": {
+     "cas": 21,
+     "sur": 76,
+     "cas_repere": 124,
+     "sur_repere": 562,
+     "effet": 0.0557,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "meme_debut_deux_lignes": {
+     "vus": 10,
+     "attendus": 8.306,
+     "effet": 1.2039,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "premier_mot_longueur": {
+     "signes": 367,
+     "mots": 76,
+     "signes_repere": 2623,
+     "mots_repere": 561,
+     "effet": 0.1534,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "dernier_mot_longueur": {
+     "signes": 263,
+     "mots": 60,
+     "signes_repere": 2255,
+     "mots_repere": 485,
+     "effet": -0.2662,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "fin_de_ligne_mg": {
+     "cas": 4,
+     "sur": 76,
+     "cas_repere": 19,
+     "sur_repere": 737,
+     "effet": 0.0269,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "suite_ou_cloture_mg": {
+     "cas": 4,
+     "sur": 76,
+     "cas_repere": 0,
+     "sur_repere": 15,
+     "effet": 0.0526,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "debut_de_paragraphe_ptkf": {
+     "cas": 2,
+     "sur": 16,
+     "cas_repere": 7,
+     "sur_repere": 76,
+     "effet": 0.0329,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "premiere_ligne_pf": {
+     "cas": 11,
+     "sur": 134,
+     "cas_repere": 49,
+     "sur_repere": 637,
+     "effet": 0.0052,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "voisins_identiques": {
+     "vus": 1,
+     "attendus": 2.987,
+     "effet": 0.3348,
+     "ic95": null,
+     "feuilles": 2
+    },
+    "voisins_proches": {
+     "vus": 17,
+     "attendus": 16.559,
+     "effet": 1.0267,
+     "ic95": null,
+     "feuilles": 2
+    }
+   },
+   "A": {
+    "lignes": 1524,
+    "mots": 11038,
+    "pages": 114,
+    "feuilles": 28,
+    "q_au_debut": {
+     "cas": 1114,
+     "sur": 1123,
+     "effet": 0.992,
+     "ic95": [
+      0.9876,
+      0.9963
+     ],
+     "feuilles": 28
+    },
+    "o_apres_q": {
+     "cas": 1098,
+     "sur": 1125,
+     "effet": 0.976,
+     "ic95": [
+      0.9605,
+      0.9907
+     ],
+     "feuilles": 28
+    },
+    "n_a_la_fin": {
+     "cas": 1750,
+     "sur": 1771,
+     "effet": 0.9881,
+     "ic95": [
+      0.9814,
+      0.9939
+     ],
+     "feuilles": 28
+    },
+    "m_a_la_fin": {
+     "cas": 351,
+     "sur": 368,
+     "effet": 0.9538,
+     "ic95": [
+      0.9284,
+      0.977
+     ],
+     "feuilles": 26
+    },
+    "ordre_des_signes": {
+     "cas": 68765.5,
+     "sur": 82706,
+     "effet": 0.8314,
+     "ic95": [
+      0.8215,
+      0.8441
+     ],
+     "feuilles": 28
+    },
+    "raccord_dans_la_ligne": {
+     "cas": 1601,
+     "sur": 3161,
+     "effet": 0.5065,
+     "ic95": [
+      0.4929,
+      0.5202
+     ],
+     "feuilles": 28
+    },
+    "raccord_au_retour": {
+     "cas": 301,
+     "sur": 599,
+     "effet": 0.5025,
+     "ic95": [
+      0.4655,
+      0.5348
+     ],
+     "feuilles": 28
+    },
+    "raccord_au_dessin": {
+     "cas": 106,
+     "sur": 238,
+     "effet": 0.4454,
+     "ic95": [
+      0.3966,
+      0.4899
+     ],
+     "feuilles": 26
+    },
+    "lien_ligne_bits": {
+     "couples": 8920,
+     "exces": -0.0006,
+     "p": 0.6535
+    },
+    "lien_retour_bits": {
+     "couples": 1259,
+     "exces": 0.0098,
+     "p": 0.1683
+    },
+    "lien_dessin_bits": {
+     "couples": 552,
+     "exces": 0.0043,
+     "p": 0.4059
+    },
+    "q_apres_y": {
+     "cas": 315,
+     "sur": 2855,
+     "cas_repere": 602,
+     "sur_repere": 6065,
+     "effet": 0.0111,
+     "ic95": [
+      0.002,
+      0.0213
+     ],
+     "feuilles": 28
+    },
+    "q_apres_y_au_retour": {
+     "cas": 42,
+     "sur": 411,
+     "cas_repere": 94,
+     "sur_repere": 848,
+     "effet": -0.0087,
+     "ic95": [
+      -0.0396,
+      0.0253
+     ],
+     "feuilles": 28
+    },
+    "debut_de_ligne_dys": {
+     "cas": 328,
+     "sur": 1260,
+     "cas_repere": 1607,
+     "sur_repere": 6409,
+     "effet": 0.0096,
+     "ic95": [
+      -0.0169,
+      0.0378
+     ],
+     "feuilles": 28
+    },
+    "meme_debut_deux_lignes": {
+     "vus": 134,
+     "attendus": 134.954,
+     "effet": 0.9929,
+     "ic95": [
+      0.8874,
+      1.0863
+     ],
+     "feuilles": 28
+    },
+    "premier_mot_longueur": {
+     "signes": 5113,
+     "mots": 1232,
+     "signes_repere": 27043,
+     "mots_repere": 6368,
+     "effet": -0.0965,
+     "ic95": [
+      -0.1795,
+      0.0089
+     ],
+     "feuilles": 28
+    },
+    "dernier_mot_longueur": {
+     "signes": 4166,
+     "mots": 1021,
+     "signes_repere": 23769,
+     "mots_repere": 5575,
+     "effet": -0.1832,
+     "ic95": [
+      -0.29,
+      -0.0483
+     ],
+     "feuilles": 28
+    },
+    "fin_de_ligne_mg": {
+     "cas": 57,
+     "sur": 1260,
+     "cas_repere": 306,
+     "sur_repere": 8943,
+     "effet": 0.011,
+     "ic95": [
+      0.0023,
+      0.0203
+     ],
+     "feuilles": 28
+    },
+    "suite_ou_cloture_mg": {
+     "cas": 57,
+     "sur": 1260,
+     "cas_repere": 14,
+     "sur_repere": 229,
+     "effet": -0.0159,
+     "ic95": [
+      -0.0454,
+      0.0102
+     ],
+     "feuilles": 28
+    },
+    "debut_de_paragraphe_ptkf": {
+     "cas": 22,
+     "sur": 236,
+     "cas_repere": 93,
+     "sur_repere": 1260,
+     "effet": 0.0194,
+     "ic95": [
+      -0.0202,
+      0.0595
+     ],
+     "feuilles": 28
+    },
+    "premiere_ligne_pf": {
+     "cas": 102,
+     "sur": 1710,
+     "cas_repere": 375,
+     "sur_repere": 7759,
+     "effet": 0.0113,
+     "ic95": [
+      0.0,
+      0.0248
+     ],
+     "feuilles": 28
+    },
+    "voisins_identiques": {
+     "vus": 76,
+     "attendus": 73.332,
+     "effet": 1.0364,
+     "ic95": [
+      0.7746,
+      1.362
+     ],
+     "feuilles": 28
+    },
+    "voisins_proches": {
+     "vus": 304,
+     "attendus": 311.64,
+     "effet": 0.9755,
+     "ic95": [
+      0.8875,
+      1.0771
+     ],
+     "feuilles": 28
+    }
+   },
+   "B": {
+    "lignes": 2325,
+    "mots": 22119,
+    "pages": 81,
+    "feuilles": 20,
+    "q_au_debut": {
+     "cas": 4038,
+     "sur": 4060,
+     "effet": 0.9946,
+     "ic95": [
+      0.9908,
+      0.9977
+     ],
+     "feuilles": 20
+    },
+    "o_apres_q": {
+     "cas": 3969,
+     "sur": 4061,
+     "effet": 0.9773,
+     "ic95": [
+      0.9724,
+      0.982
+     ],
+     "feuilles": 20
+    },
+    "n_a_la_fin": {
+     "cas": 3838,
+     "sur": 3864,
+     "effet": 0.9933,
+     "ic95": [
+      0.9898,
+      0.9959
+     ],
+     "feuilles": 20
+    },
+    "m_a_la_fin": {
+     "cas": 547,
+     "sur": 568,
+     "effet": 0.963,
+     "ic95": [
+      0.9524,
+      0.9751
+     ],
+     "feuilles": 20
+    },
+    "ordre_des_signes": {
+     "cas": 178601.5,
+     "sur": 206626,
+     "effet": 0.8644,
+     "ic95": [
+      0.86,
+      0.8684
+     ],
+     "feuilles": 20
+    },
+    "raccord_dans_la_ligne": {
+     "cas": 3398.5,
+     "sur": 6756,
+     "effet": 0.503,
+     "ic95": [
+      0.4971,
+      0.51
+     ],
+     "feuilles": 20
+    },
+    "raccord_au_retour": {
+     "cas": 453,
+     "sur": 903,
+     "effet": 0.5017,
+     "ic95": [
+      0.4831,
+      0.5216
+     ],
+     "feuilles": 20
+    },
+    "raccord_au_dessin": {
+     "cas": 45.5,
+     "sur": 94,
+     "effet": 0.484,
+     "ic95": [
+      0.3839,
+      0.5769
+     ],
+     "feuilles": 11
+    },
+    "lien_ligne_bits": {
+     "couples": 19572,
+     "exces": -0.0007,
+     "p": 0.7525
+    },
+    "lien_retour_bits": {
+     "couples": 1847,
+     "exces": -0.0054,
+     "p": 0.7723
+    },
+    "lien_dessin_bits": {
+     "couples": 209,
+     "exces": 0.025,
+     "p": 0.2178
+    },
+    "q_apres_y": {
+     "cas": 1692,
+     "sur": 8891,
+     "cas_repere": 1912,
+     "sur_repere": 10681,
+     "effet": 0.0113,
+     "ic95": [
+      0.002,
+      0.0191
+     ],
+     "feuilles": 20
+    },
+    "q_apres_y_au_retour": {
+     "cas": 159,
+     "sur": 808,
+     "cas_repere": 181,
+     "sur_repere": 1039,
+     "effet": 0.0226,
+     "ic95": [
+      -0.0058,
+      0.0537
+     ],
+     "feuilles": 20
+    },
+    "debut_de_ligne_dys": {
+     "cas": 250,
+     "sur": 1854,
+     "cas_repere": 1871,
+     "sur_repere": 13596,
+     "effet": -0.0028,
+     "ic95": [
+      -0.023,
+      0.0156
+     ],
+     "feuilles": 20
+    },
+    "meme_debut_deux_lignes": {
+     "vus": 217,
+     "attendus": 201.819,
+     "effet": 1.0752,
+     "ic95": [
+      1.0055,
+      1.1394
+     ],
+     "feuilles": 20
+    },
+    "premier_mot_longueur": {
+     "signes": 8713,
+     "mots": 1846,
+     "signes_repere": 63262,
+     "mots_repere": 13577,
+     "effet": 0.0604,
+     "ic95": [
+      -0.0219,
+      0.147
+     ],
+     "feuilles": 20
+    },
+    "dernier_mot_longueur": {
+     "signes": 6442,
+     "mots": 1390,
+     "signes_repere": 52627,
+     "mots_repere": 11332,
+     "effet": -0.0096,
+     "ic95": [
+      -0.0915,
+      0.0807
+     ],
+     "feuilles": 20
+    },
+    "fin_de_ligne_mg": {
+     "cas": 44,
+     "sur": 1847,
+     "cas_repere": 500,
+     "sur_repere": 19578,
+     "effet": -0.0017,
+     "ic95": [
+      -0.0085,
+      0.0062
+     ],
+     "feuilles": 20
+    },
+    "suite_ou_cloture_mg": {
+     "cas": 44,
+     "sur": 1847,
+     "cas_repere": 17,
+     "sur_repere": 458,
+     "effet": -0.0133,
+     "ic95": [
+      -0.0281,
+      0.0044
+     ],
+     "feuilles": 20
+    },
+    "debut_de_paragraphe_ptkf": {
+     "cas": 46,
+     "sur": 462,
+     "cas_repere": 150,
+     "sur_repere": 1854,
+     "effet": 0.0187,
+     "ic95": [
+      -0.0052,
+      0.0431
+     ],
+     "feuilles": 20
+    },
+    "premiere_ligne_pf": {
+     "cas": 291,
+     "sur": 4236,
+     "cas_repere": 855,
+     "sur_repere": 15538,
+     "effet": 0.0137,
+     "ic95": [
+      0.0054,
+      0.0214
+     ],
+     "feuilles": 20
+    },
+    "voisins_identiques": {
+     "vus": 134,
+     "attendus": 133.487,
+     "effet": 1.0038,
+     "ic95": [
+      0.8569,
+      1.1929
+     ],
+     "feuilles": 20
+    },
+    "voisins_proches": {
+     "vus": 616,
+     "attendus": 585.352,
+     "effet": 1.0524,
+     "ic95": [
+      0.9716,
+      1.1259
+     ],
+     "feuilles": 20
+    }
+   }
+  }
+ }
+}

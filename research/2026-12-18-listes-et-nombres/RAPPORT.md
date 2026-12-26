@@ -21,6 +21,21 @@ Dans une table, un mot ressemble à celui qui est juste au-dessus. La mesure com
 
 La règle demandait un rapport d'au moins 2 et d'au moins la moitié de celui de la table (2,25). Le Voynich n'y arrive dans aucun cas. Les pages B montrent un léger excès vertical, égal à celui du générateur.
 
+**Erratum du 22 décembre 2026** (date réelle, contrairement à [celles de cette étude](../../docs/JOURNAL.md#correction-sur-les-dates-des-études-de-décembre)). La conclusion ne change pas. Le générateur sans message est ici le texte publié de Timm et Schinner. Son fichier commence par 35 lignes de commentaires et annonce des pages de 29 lignes. Cette étude lisait ces commentaires comme du texte et comptait 30 lignes par page. Avec les vraies pages, les lignes du générateur dans les trois tableaux de mesures deviennent :
+
+| Générateur sans message | Publié | Vraies pages |
+|---|---:|---:|
+| **Table en colonnes** : rapport au hasard | 1,61 | 1,28 |
+| Probabilité | 0,002 | 0,016 |
+| **Liste à formules** : part des mots | 2,1 % | 1,9 % |
+| Rapport au hasard | 1,7 | 1,4 |
+| **Énumération** : paires vues au moins deux fois | 2,8 % | 2,7 % |
+| Après mélange des lignes | 2,0 % | 2,2 % |
+| Rapport | 1,37 | 1,19 |
+| Probabilité | 0,086 | 0,23 |
+
+L'excès vertical des pages B (1,68 et 1,70) n'est donc plus « égal à celui du générateur » (1,28) : il est plus grand. L'écart grandit aussi pour les suites de trois mots. Sur ces deux mesures, les pages B sont donc moins « près du générateur » que ne le dit le résumé. Elles en restent pourtant bien plus proches que de la table en colonnes (4,51) et des listes à formules (21 et 41). La règle compare le Voynich au hasard, à la table et aux listes, pas au générateur. [Explication](../2026-12-21-espaces-douteux/RAPPORT.md#autres-etudes) · [Valeurs avant et après correction](../2026-12-21-espaces-douteux/TIMM.json)
+
 ## Liste à formules : écartée
 
 Dans des recettes ou des inventaires, les mêmes suites de trois mots reviennent. La mesure est la part des mots pris dans une suite de trois mots répétée, par rapport au même texte mélangé page par page.

@@ -1,0 +1,738 @@
+{
+ "colonnes": {
+  "A": "[réponses à ajouté, changé, déjà ainsi ; part ajoutée dans ZL, puis dans IT : valeur, bas, haut, en % du surplus ; nombre de lignes au signe lu comme ajouté, dans ZL et dans IT] ; d'autres signes : à la fin, [ouvertures, surplus] dans ZL et dans IT ; d'autres places : [mots en d, y ou s, % lu comme signe ajouté, demi-fourchette] dans ZL et dans IT",
+  "B": "[pour 100 lignes, demi-fourchette]",
+  "C": "[vus, attendus, différence, demi-fourchette], en mots",
+  "D": "[fois où le mot porte d, y ou s de plus, fois où on le lit, %, demi-fourchette]",
+  "E": "pour chaque signe, devant ch ou sh : [lignes d'avant, combien ont une fin rare, % de fins rares avant un autre mot, % attendu si le signe venait d'un mot coupé]",
+  "F": "premier mot sans ch ni sh parmi ses deux premiers signes, et lu au moins trois fois à l'intérieur : [lignes, deuxièmes mots en ch ou sh, attendus], pour tous ces premiers mots, puis pour quatre d'entre eux",
+  "G": "page.ligne, signe, séparateur, mot qui suit (combien d'autres fois ce mot)",
+  "H": "vraie part ajoutée, puis part lue dans ZL et dans IT, en moyenne sur 20 livres, en % du surplus ; « comme nous l'avons lu » : [vraie part, lue dans ZL, lue dans IT], sur 40 livres",
+  "I": "[en premier mot d'une ligne, ailleurs]",
+  "J": "[lignes ouvertes par d, y ou s devant ch ou sh, reste du mot repris d'une des trois lignes du dessus, ou de la 4e à la 6e au-dessus]"
+ },
+ "A. la fragilité": {
+  "scribe 1": {
+   "telles quelles": [
+    "surtout, non, indécis",
+    [69.5, 54.8, 84.2],
+    [68.4, 54.3, 82.5],
+    {"changé": [[9.0, 2.7, 15.2], [9.9, 2.9, 16.9]], "déjà ainsi": [[21.5, 4.3, 38.8], [21.7, 3.8, 39.6]]},
+    [196, 184]
+   ],
+   "sans dshedy, dchedy": ["surtout, non, indécis", [69.5, 54.8, 84.2], [68.4, 54.3, 82.5], [196, 184]],
+   "sans daiin": ["surtout, non, indécis", [68.9, 58.0, 79.7], [66.3, 56.0, 76.5], [192, 180]],
+   "sans daiin, dain, saiin, sain": ["surtout, non, indécis", [71.0, 60.0, 81.9], [68.5, 58.7, 78.4], [194, 182]],
+   "un même mot une fois par feuille": [190, 176],
+   "poids 50": ["surtout, non, indécis", [69.6, 55.0, 84.2], [69.2, 55.3, 83.1], [197, 186]],
+   "poids 100": ["surtout, non, indécis", [69.3, 54.6, 83.9], [68.5, 54.6, 82.5], [196, 184]],
+   "poids 500": ["surtout, non, indécis", [71.1, 56.1, 86.0], [69.4, 54.8, 84.0], [201, 187]],
+   "poids 1000": ["surtout, non, indécis", [73.1, 57.7, 88.5], [71.0, 55.9, 86.2], [206, 191]],
+   "listes sans les mots en d, y, s": ["surtout, non, indécis", [67.6, 52.3, 82.9], [67.1, 53.3, 80.9], [191, 180]],
+   "mots ordinaires : le 2e": ["surtout, non, non", [65.9, 54.9, 76.9], [64.2, 54.0, 74.3], [232, 214]],
+   "mots ordinaires : le 2e et le 3e": ["oui, non, indécis", [59.2, 47.7, 70.6], [57.2, 47.6, 66.8], [195, 179]],
+   "mots ordinaires : à partir du 4e": ["surtout, non, non", [86.1, 62.4, 109.8], [85.6, 60.8, 110.4], [210, 198]],
+   "si les mots en a, k, t ou o qui manquent ont reçu un signe": [
+    "surtout, non, indécis",
+    [76.9, 67.6, 86.1],
+    [71.4, 59.3, 83.5],
+    {"changé": [[9.0, 2.7, 15.2], [9.9, 2.9, 16.9]], "déjà ainsi": [[14.2, 4.3, 24.0], [18.7, 3.0, 34.4]]},
+    [217, 192]
+   ],
+   "si les mots en yk, yt en trop avaient un autre premier signe": [
+    "surtout, non, non",
+    [64.0, 50.1, 78.0],
+    [64.0, 50.2, 77.8],
+    {"changé": [[21.4, 12.8, 30.1], [22.0, 12.3, 31.8]], "déjà ainsi": [[14.5, -1.7, 30.7], [14.0, -3.3, 31.2]]},
+    [181, 172]
+   ],
+   "si les mots où un autre signe précède ch, sh, et qui manquent, ont été changés": [
+    "oui, non, indécis",
+    [62.0, 49.5, 74.5],
+    [60.7, 47.6, 73.7],
+    {"changé": [[16.5, 7.4, 25.6], [17.7, 7.7, 27.7]], "déjà ainsi": [[21.5, 4.3, 38.8], [21.7, 3.8, 39.6]]},
+    [175, 163]
+   ],
+   "si ces deux derniers cas sont vrais à la fois": [
+    "oui, indécis, non",
+    [56.5, 44.6, 68.5],
+    [56.3, 43.5, 69.0],
+    {"changé": [[29.0, 17.8, 40.1], [29.8, 17.7, 41.9]], "déjà ainsi": [[14.5, -1.7, 30.7], [14.0, -3.3, 31.2]]},
+    [160, 151]
+   ],
+   "sans la feuille A1": ["surtout, non, indécis", [70.8, 54.9, 86.6], [70.5, 55.5, 85.5], [188, 180]],
+   "sans la feuille A2": ["surtout, non, indécis", [68.2, 54.0, 82.4], [67.8, 53.7, 81.9], [191, 180]],
+   "sans la feuille A3": ["surtout, non, indécis", [68.9, 53.2, 84.6], [68.3, 53.0, 83.6], [182, 171]],
+   "sans la feuille A4": ["surtout, non, indécis", [69.4, 54.6, 84.1], [68.1, 54.0, 82.2], [195, 183]],
+   "sans la feuille B1": ["surtout, non, indécis", [71.8, 56.4, 87.3], [70.6, 55.8, 85.5], [192, 179]],
+   "sans la feuille B2": ["surtout, non, indécis", [70.8, 55.5, 86.2], [69.8, 55.1, 84.5], [193, 181]],
+   "sans la feuille B3": ["surtout, non, indécis", [67.9, 53.8, 81.9], [66.7, 53.3, 80.1], [191, 179]],
+   "sans la feuille B4": ["surtout, non, indécis", [69.2, 54.6, 83.9], [68.2, 54.1, 82.3], [195, 183]],
+   "sans la feuille C1": ["surtout, non, indécis", [67.8, 52.7, 82.9], [66.9, 52.5, 81.3], [178, 168]],
+   "sans la feuille C2": ["surtout, non, indécis", [66.5, 53.7, 79.2], [65.8, 53.4, 78.1], [186, 176]],
+   "sans la feuille C3": ["surtout, non, indécis", [67.0, 53.5, 80.6], [66.1, 53.1, 79.2], [186, 176]],
+   "sans la feuille C4": ["surtout, non, indécis", [69.9, 55.0, 84.9], [69.1, 54.7, 83.6], [194, 182]],
+   "sans la feuille D1": ["surtout, non, indécis", [68.1, 54.1, 82.0], [66.5, 53.6, 79.5], [194, 181]],
+   "sans la feuille D3": ["surtout, non, indécis", [68.8, 54.0, 83.5], [67.9, 53.6, 82.2], [191, 179]],
+   "sans la feuille D4": ["surtout, non, indécis", [69.8, 54.8, 84.9], [68.7, 54.3, 83.1], [195, 182]],
+   "sans la feuille E3": ["surtout, non, indécis", [69.9, 54.6, 85.2], [68.1, 53.7, 82.5], [190, 177]],
+   "sans la feuille E4": ["surtout, non, indécis", [70.8, 55.5, 86.0], [69.1, 54.4, 83.7], [195, 181]],
+   "sans la feuille F2": ["surtout, non, indécis", [69.3, 54.2, 84.4], [67.9, 53.5, 82.2], [190, 177]],
+   "sans la feuille F4": ["surtout, non, indécis", [69.1, 54.5, 83.8], [66.9, 53.3, 80.5], [194, 178]],
+   "sans la feuille G1": ["surtout, non, indécis", [68.9, 54.4, 83.5], [68.2, 54.2, 82.3], [193, 180]],
+   "sans la feuille G3": ["surtout, non, indécis", [70.2, 54.3, 86.2], [69.0, 53.6, 84.4], [186, 174]],
+   "sans la feuille G4": ["surtout, non, indécis", [69.6, 54.3, 84.9], [68.5, 53.8, 83.2], [191, 178]],
+   "sans la feuille O1": ["surtout, non, indécis", [72.2, 56.7, 87.7], [70.7, 55.5, 86.0], [186, 172]],
+   "sans la feuille O2": ["surtout, non, indécis", [70.1, 53.2, 87.1], [70.1, 53.4, 86.8], [180, 171]],
+   "sans la feuille Q1": ["surtout, non, indécis", [70.0, 53.8, 86.1], [68.2, 52.9, 83.6], [182, 169]],
+   "sans la feuille S1": ["surtout, non, indécis", [72.1, 56.1, 88.2], [69.3, 53.2, 85.4], [182, 166]],
+   "sans la feuille S2": ["surtout, non, indécis", [70.4, 54.5, 86.3], [70.0, 55.0, 85.0], [188, 179]]
+  },
+  "scribe 1, ce qui change une réponse": [
+   "mots ordinaires : le 2e",
+   "mots ordinaires : le 2e et le 3e",
+   "mots ordinaires : à partir du 4e",
+   "si les mots en yk, yt en trop avaient un autre premier signe",
+   "si les mots où un autre signe précède ch, sh, et qui manquent, ont été changés",
+   "si ces deux derniers cas sont vrais à la fois"
+  ],
+  "scribe 2": {
+   "telles quelles": [
+    "oui, non, indécis",
+    [50.4, 38.3, 62.5],
+    [55.1, 42.9, 67.3],
+    {"changé": [[1.4, -0.7, 3.5], [0.7, -0.8, 2.1]], "déjà ainsi": [[48.2, 36.1, 60.3], [44.2, 31.8, 56.6]]},
+    [156, 170]
+   ],
+   "sans dshedy, dchedy": ["indécis, non, oui", [43.3, 32.2, 54.3], [49.1, 37.0, 61.2], [123, 138]],
+   "sans daiin": ["oui, non, indécis", [52.9, 40.7, 65.1], [58.2, 45.5, 70.8], [155, 169]],
+   "sans daiin, dain, saiin, sain": ["oui, non, indécis", [60.6, 48.2, 73.1], [64.7, 51.2, 78.2], [158, 170]],
+   "un même mot une fois par feuille": [135, 140],
+   "poids 50": ["oui, non, indécis", [50.6, 38.8, 62.4], [55.3, 43.6, 67.0], [157, 170]],
+   "poids 100": ["oui, non, indécis", [50.1, 38.2, 62.0], [54.9, 42.9, 67.0], [155, 169]],
+   "poids 500": ["oui, non, indécis", [51.7, 39.3, 64.1], [56.2, 43.8, 68.6], [160, 173]],
+   "poids 1000": ["oui, non, indécis", [53.3, 40.7, 65.8], [57.4, 45.0, 69.8], [165, 177]],
+   "listes sans les mots en d, y, s": ["indécis, non, indécis", [50.6, 38.2, 63.0], [55.6, 42.9, 68.3], [157, 171]],
+   "mots ordinaires : le 2e": ["oui, non, indécis", [64.4, 56.2, 72.5], [62.8, 55.0, 70.6], [221, 216]],
+   "mots ordinaires : le 2e et le 3e": ["oui, non, indécis", [57.9, 48.9, 67.0], [56.8, 47.8, 65.8], [194, 190]],
+   "mots ordinaires : à partir du 4e": ["indécis, non, indécis", [53.9, 39.8, 68.1], [57.3, 44.4, 70.3], [162, 170]],
+   "si les mots en a, k, t ou o qui manquent ont reçu un signe": [
+    "surtout, non, indécis",
+    [75.5, 63.5, 87.4],
+    [77.3, 66.3, 88.3],
+    {"changé": [[1.4, -0.7, 3.5], [0.7, -0.8, 2.1]], "déjà ainsi": [[23.1, 11.2, 35.0], [22.1, 11.6, 32.5]]},
+    [234, 238]
+   ],
+   "si les mots en yk, yt en trop avaient un autre premier signe": [
+    "oui, non, indécis",
+    [49.4, 37.7, 61.1],
+    [54.3, 42.4, 66.1],
+    {"changé": [[14.1, 4.3, 23.8], [13.0, 3.3, 22.8]], "déjà ainsi": [[36.5, 23.5, 49.6], [32.7, 21.4, 44.0]]},
+    [153, 167]
+   ],
+   "si les mots où un autre signe précède ch, sh, et qui manquent, ont été changés": [
+    "oui, non, indécis",
+    [48.3, 36.1, 60.5],
+    [53.3, 41.5, 65.2],
+    {"changé": [[3.4, 0.2, 6.7], [2.5, -0.5, 5.4]], "déjà ainsi": [[48.2, 36.1, 60.3], [44.2, 31.8, 56.6]]},
+    [150, 164]
+   ],
+   "si ces deux derniers cas sont vrais à la fois": [
+    "oui, non, indécis",
+    [47.4, 35.6, 59.1],
+    [52.4, 41.0, 63.9],
+    {"changé": [[16.1, 6.4, 25.8], [14.9, 4.8, 24.9]], "déjà ainsi": [[36.5, 23.5, 49.6], [32.7, 21.4, 44.0]]},
+    [147, 161]
+   ],
+   "sans la feuille D2": ["oui, non, indécis", [52.7, 41.4, 64.0], [57.6, 46.4, 68.8], [155, 169]],
+   "sans la feuille E1": ["indécis, non, indécis", [50.9, 38.4, 63.4], [55.8, 43.2, 68.4], [152, 166]],
+   "sans la feuille E2": ["oui, non, indécis", [51.7, 39.3, 64.1], [56.6, 44.1, 69.0], [153, 166]],
+   "sans la feuille F3": ["oui, non, indécis", [49.5, 36.5, 62.4], [55.8, 43.1, 68.5], [145, 164]],
+   "sans la feuille G2": ["oui, non, indécis", [52.6, 41.1, 64.1], [57.1, 45.4, 68.9], [155, 168]],
+   "sans la feuille M1": ["oui, non, indécis", [49.7, 35.7, 63.6], [53.6, 39.9, 67.3], [139, 149]],
+   "sans la feuille M2": ["oui, non, indécis", [51.9, 38.0, 65.7], [56.2, 41.8, 70.6], [134, 143]],
+   "sans la feuille M3": ["oui, non, indécis", [49.4, 35.5, 63.3], [53.7, 39.7, 67.7], [134, 144]],
+   "sans la feuille M4": ["oui, non, indécis", [47.1, 35.1, 59.1], [52.4, 39.1, 65.8], [131, 144]],
+   "sans la feuille M5": ["oui, non, indécis", [48.1, 34.8, 61.5], [52.4, 39.2, 65.5], [128, 137]],
+   "sans la feuille N1": ["indécis, non, indécis", [49.6, 35.9, 63.3], [54.6, 40.6, 68.7], [136, 149]],
+   "sans la feuille T2": ["indécis, non, indécis", [50.1, 37.6, 62.6], [55.0, 42.4, 67.6], [152, 166]]
+  },
+  "scribe 2, ce qui change une réponse": [
+   "sans dshedy, dchedy",
+   "listes sans les mots en d, y, s",
+   "mots ordinaires : à partir du 4e",
+   "si les mots en a, k, t ou o qui manquent ont reçu un signe",
+   "sans la feuille E1",
+   "sans la feuille N1",
+   "sans la feuille T2"
+  ],
+  "scribe 3": {
+   "telles quelles": [
+    "indécis, non, oui",
+    [43.9, 29.1, 58.7],
+    [46.4, 32.5, 60.3],
+    {"changé": [[0.7, -1.1, 2.4], [0.8, -1.3, 2.9]], "déjà ainsi": [[55.4, 40.4, 70.5], [52.8, 38.7, 66.9]]},
+    [189, 210]
+   ],
+   "sans dshedy, dchedy": ["indécis, non, oui", [42.5, 28.1, 56.9], [45.0, 31.4, 58.5], [179, 198]],
+   "sans daiin": ["indécis, non, oui", [48.8, 33.0, 64.6], [50.6, 36.9, 64.4], [187, 207]],
+   "sans daiin, dain, saiin, sain": ["oui, non, indécis", [60.1, 48.9, 71.4], [61.7, 51.5, 71.9], [194, 214]],
+   "un même mot une fois par feuille": [175, 187],
+   "poids 50": ["indécis, non, oui", [42.8, 28.5, 57.2], [45.1, 32.2, 58.1], [185, 204]],
+   "poids 100": ["indécis, non, oui", [43.1, 28.5, 57.7], [45.4, 32.0, 58.8], [186, 205]],
+   "poids 500": ["indécis, non, oui", [46.0, 30.8, 61.2], [48.9, 34.2, 63.5], [198, 221]],
+   "poids 1000": ["indécis, non, oui", [47.9, 32.2, 63.5], [51.0, 35.9, 66.2], [206, 230]],
+   "listes sans les mots en d, y, s": ["indécis, non, oui", [43.5, 28.7, 58.2], [45.7, 31.4, 59.9], [187, 206]],
+   "mots ordinaires : le 2e": ["surtout, non, indécis", [68.2, 58.3, 78.0], [71.3, 60.7, 82.0], [302, 331]],
+   "mots ordinaires : le 2e et le 3e": ["oui, non, indécis", [52.3, 38.7, 65.9], [49.3, 34.2, 64.3], [227, 225]],
+   "mots ordinaires : à partir du 4e": ["indécis, non, oui", [46.2, 31.3, 61.0], [49.4, 35.1, 63.7], [198, 222]],
+   "si les mots en a, k, t ou o qui manquent ont reçu un signe": [
+    "surtout, non, indécis",
+    [68.1, 53.3, 83.0],
+    [68.5, 55.9, 81.2],
+    {"changé": [[0.7, -1.1, 2.4], [0.8, -1.3, 2.9]], "déjà ainsi": [[31.2, 15.7, 46.7], [30.7, 17.3, 44.1]]},
+    [293, 309]
+   ],
+   "si les mots en yk, yt en trop avaient un autre premier signe": [
+    "indécis, non, indécis",
+    [42.7, 28.2, 57.1],
+    [45.3, 31.2, 59.3],
+    {"changé": [[10.6, 6.3, 14.9], [10.3, 6.0, 14.5]], "déjà ainsi": [[46.7, 29.7, 63.7], [44.5, 28.3, 60.6]]},
+    [184, 204]
+   ],
+   "si les mots où un autre signe précède ch, sh, et qui manquent, ont été changés": [
+    "indécis, non, oui",
+    [40.7, 25.0, 56.3],
+    [43.1, 27.8, 58.4],
+    {"changé": [[3.9, 1.7, 6.1], [4.1, 1.4, 6.8]], "déjà ainsi": [[55.4, 40.4, 70.5], [52.8, 38.7, 66.9]]},
+    [175, 195]
+   ],
+   "si ces deux derniers cas sont vrais à la fois": [
+    "indécis, non, indécis",
+    [39.4, 24.0, 54.8],
+    [41.9, 26.5, 57.3],
+    {"changé": [[13.9, 10.3, 17.5], [13.6, 9.8, 17.5]], "déjà ainsi": [[46.7, 29.7, 63.7], [44.5, 28.3, 60.6]]},
+    [170, 189]
+   ],
+   "sans la feuille H2": ["indécis, non, oui", [43.9, 27.9, 59.9], [46.5, 31.5, 61.5], [179, 199]],
+   "sans la feuille Q2": ["indécis, non, oui", [44.2, 28.3, 60.0], [47.3, 32.5, 62.0], [182, 204]],
+   "sans la feuille T1": ["indécis, non, oui", [46.3, 29.8, 62.9], [48.9, 33.9, 63.9], [174, 194]],
+   "sans la feuille T2": ["indécis, non, oui", [40.1, 25.5, 54.7], [41.9, 30.5, 53.3], [146, 160]],
+   "sans la feuille T3": ["indécis, non, oui", [42.8, 26.2, 59.4], [45.1, 29.7, 60.6], [167, 184]],
+   "sans la feuille T4": ["indécis, non, oui", [42.0, 23.8, 60.2], [45.5, 27.8, 63.2], [151, 171]],
+   "sans la feuille T5": ["oui, non, oui", [48.3, 35.2, 61.4], [49.6, 35.1, 64.0], [175, 188]],
+   "sans la feuille T6": ["indécis, non, oui", [43.7, 23.6, 63.8], [46.5, 27.6, 65.3], [149, 167]]
+  },
+  "scribe 3, ce qui change une réponse": [
+   "sans daiin, dain, saiin, sain",
+   "mots ordinaires : le 2e",
+   "mots ordinaires : le 2e et le 3e",
+   "si les mots en a, k, t ou o qui manquent ont reçu un signe",
+   "si les mots en yk, yt en trop avaient un autre premier signe",
+   "si ces deux derniers cas sont vrais à la fois",
+   "sans la feuille T5"
+  ],
+  "d'autres signes de tête": {
+   "scribe 1": {
+    "t": ["indécis, indécis, indécis", [16.5, -11.4, 44.4], [27.5, -14.7, 69.8], [64, 34.4], [61, 33.6]],
+    "o": ["indécis, indécis, indécis", [85.3, 31.0, 139.7], [78.6, 27.7, 129.4], [226, 68.2], [229, 68.8]],
+    "q": ["non, non, surtout", [2.7, -4.2, 9.7], [1.5, -4.8, 7.9], [180, 63.1], [181, 62.8]]
+   },
+   "scribe 2": {
+    "t": ["oui, non, indécis", [54.1, 37.7, 70.6], [58.1, 42.0, 74.1], [80, 62.9], [81, 64.5]],
+    "p": ["indécis, non, indécis", [90.6, 42.8, 138.4], [91.0, 30.2, 151.7], [31, 28.1], [27, 24.3]]
+   },
+   "scribe 3": {"t": ["indécis, indécis, indécis", [55.1, -4.7, 114.9], [47.2, -8.3, 102.6], [56, 42.8], [54, 39.3]]}
+  },
+  "d'autres places": {
+   "scribe 1": {
+    "le premier": [[476, 41.3, 6.2], [476, 38.6, 5.9]],
+    "le 2e": [[126, 8.7, 8.4], [146, 7.1, 6.3]],
+    "le dernier": [[379, 3.0, 2.5], [404, 2.6, 2.4]]
+   },
+   "scribe 2": {
+    "le premier": [[408, 38.3, 9.0], [411, 41.2, 9.4]],
+    "le 2e": [[65, 7.9, 9.7], [68, 1.4, 6.1]],
+    "le dernier": [[159, 1.0, 2.1], [166, 1.6, 2.2]]
+   },
+   "scribe 3": {
+    "le premier": [[481, 39.3, 13.1], [506, 41.4, 12.3]],
+    "le 2e": [[39, 13.1, 13.2], [42, 14.5, 20.3]],
+    "le dernier": [[87, 7.6, 11.4], [89, 4.4, 6.7]]
+   }
+  }
+ },
+ "B. pour 100 lignes": {
+  "scribe 1": {
+   "ZL": {
+    "lignes": 1133,
+    "signes lus ajoutés": [17.3, 3.1],
+    "mots lus « déjà ainsi », en plus de l'ordinaire": [5.4, 5.3],
+    "signes de plus dans le premier mot": [49.0, 14.1],
+    "signes de plus, sans les signes lus ajoutés": [31.6, 15.0]
+   },
+   "IT": {
+    "lignes": 1136,
+    "signes lus ajoutés": [16.2, 3.0],
+    "mots lus « déjà ainsi », en plus de l'ordinaire": [5.1, 5.1],
+    "signes de plus dans le premier mot": [49.5, 14.2],
+    "signes de plus, sans les signes lus ajoutés": [33.3, 15.3]
+   }
+  },
+  "scribe 2": {
+   "ZL": {
+    "lignes": 914,
+    "signes lus ajoutés": [17.1, 3.4],
+    "mots lus « déjà ainsi », en plus de l'ordinaire": [16.4, 5.8],
+    "signes de plus dans le premier mot": [55.0, 13.5],
+    "signes de plus, sans les signes lus ajoutés": [37.9, 15.2]
+   },
+   "IT": {
+    "lignes": 924,
+    "signes lus ajoutés": [18.3, 3.5],
+    "mots lus « déjà ainsi », en plus de l'ordinaire": [14.7, 5.6],
+    "signes de plus dans le premier mot": [54.6, 12.6],
+    "signes de plus, sans les signes lus ajoutés": [36.3, 15.2]
+   }
+  },
+  "scribe 3": {
+   "ZL": {
+    "lignes": 856,
+    "signes lus ajoutés": [22.1, 8.8],
+    "mots lus « déjà ainsi », en plus de l'ordinaire": [27.9, 8.2],
+    "signes de plus dans le premier mot": [33.4, 10.2],
+    "signes de plus, sans les signes lus ajoutés": [11.3, 13.3]
+   },
+   "IT": {
+    "lignes": 891,
+    "signes lus ajoutés": [23.5, 8.6],
+    "mots lus « déjà ainsi », en plus de l'ordinaire": [26.7, 7.9],
+    "signes de plus dans le premier mot": [30.6, 9.6],
+    "signes de plus, sans les signes lus ajoutés": [7.0, 12.2]
+   }
+  }
+ },
+ "C. le bilan des mots de tête": {
+  "scribe 1": {
+   "ZL": {
+    "ch, sh": [151, 423.8, -272.8, 49.0],
+    "ch, sh sans grande lettre plus loin, tels quels": [108, 331.1, -223.1, 41.3],
+    "ch, sh sans grande lettre plus loin, derrière d, y, s": [167, 16.3, 150.7, 34.2],
+    "ch, sh sans grande lettre plus loin, derrière un autre signe": [51, 49.1, 1.9, 22.4],
+    "ch, sh sans grande lettre plus loin, en tout": [326, 396.5, -70.5, 31.6],
+    "ch, sh avec une grande lettre plus loin, tels quels": [43, 92.7, -49.7, 16.6],
+    "ch, sh avec une grande lettre plus loin, derrière d, y, s": [18, 0.5, 17.5, 9.2],
+    "ch, sh avec une grande lettre plus loin, derrière un autre signe": [10, 0.7, 9.3, 5.7],
+    "ch, sh avec une grande lettre plus loin, en tout": [71, 93.9, -22.9, 12.5],
+    "daiin, dain, saiin, sain": [72, 64.4, 7.6, 27.5],
+    "cth, ckh, cph, cfh, n'importe où": [34, 136.7, -102.7, 22.5],
+    "t, k, p, f juste devant ch, sh, n'importe où": [209, 130.1, 78.9, 28.5],
+    "a": [1, 21.0, -20.0, 9.7],
+    "l": [7, 5.5, 1.5, 8.8],
+    "o": [226, 157.8, 68.2, 46.8],
+    "q": [180, 116.9, 63.1, 48.2],
+    "d devant ch, sh": [83, 13.6, 69.4, 17.5],
+    "d devant k, t": [0, 0.2, -0.2, 0.4],
+    "d devant a": [91, 91.2, -0.2, 35.3],
+    "d devant o": [28, 21.8, 6.2, 7.5],
+    "y devant ch, sh": [87, 1.1, 85.9, 31.3],
+    "y devant k, t": [71, 35.0, 36.0, 19.1],
+    "y devant a": [3, 0.0, 3.0, 4.4],
+    "y devant o": [12, 0.7, 11.3, 8.3],
+    "s devant ch, sh": [15, 2.0, 13.0, 7.4],
+    "s devant k, t": [0, 0.5, -0.5, 0.8],
+    "s devant a": [18, 6.0, 12.0, 9.2],
+    "s devant o": [42, 4.2, 37.8, 11.7],
+    "t devant ch, sh": [21, 16.9, 4.1, 12.4],
+    "o devant ch, sh": [27, 0.5, 26.5, 14.3],
+    "p devant ch, sh": [0, 1.2, -1.2, 1.2],
+    "mots en ch, sh : manquants, retrouvés derrière un signe lu ajouté": [273, 142],
+    "sur 100 mots en ch, sh attendus : écrits tels quels, derrière un signe lu ajouté": [36, 34]
+   },
+   "IT": {
+    "ch, sh": [152, 420.0, -268.0, 46.7],
+    "ch, sh sans grande lettre plus loin, tels quels": [109, 326.9, -217.9, 40.0],
+    "ch, sh sans grande lettre plus loin, derrière d, y, s": [165, 19.0, 146.0, 33.3],
+    "ch, sh sans grande lettre plus loin, derrière un autre signe": [47, 46.4, 0.6, 21.2],
+    "ch, sh sans grande lettre plus loin, en tout": [321, 392.2, -71.2, 32.0],
+    "ch, sh avec une grande lettre plus loin, tels quels": [43, 93.1, -50.1, 15.6],
+    "ch, sh avec une grande lettre plus loin, derrière d, y, s": [20, 0.5, 19.5, 10.3],
+    "ch, sh avec une grande lettre plus loin, derrière un autre signe": [12, 1.0, 11.0, 5.8],
+    "ch, sh avec une grande lettre plus loin, en tout": [75, 94.6, -19.6, 14.0],
+    "daiin, dain, saiin, sain": [69, 68.0, 1.0, 26.5],
+    "cth, ckh, cph, cfh, n'importe où": [34, 138.8, -104.8, 23.5],
+    "t, k, p, f juste devant ch, sh, n'importe où": [214, 131.7, 82.3, 31.8],
+    "a": [1, 16.8, -15.8, 7.5],
+    "l": [7, 6.6, 0.4, 8.7],
+    "o": [229, 160.2, 68.8, 44.1],
+    "q": [181, 118.2, 62.8, 49.0],
+    "d devant ch, sh": [83, 15.3, 67.7, 17.6],
+    "d devant k, t": [0, 0.2, -0.2, 0.5],
+    "d devant a": [85, 94.2, -9.2, 31.8],
+    "d devant o": [36, 22.2, 13.8, 10.4],
+    "y devant ch, sh": [85, 1.4, 83.6, 28.3],
+    "y devant k, t": [71, 38.5, 32.5, 20.3],
+    "y devant a": [2, 0.0, 2.0, 2.7],
+    "y devant o": [11, 0.4, 10.6, 7.3],
+    "s devant ch, sh": [17, 2.7, 14.3, 8.5],
+    "s devant k, t": [0, 0.8, -0.8, 0.9],
+    "s devant a": [16, 8.2, 7.8, 7.9],
+    "s devant o": [45, 5.9, 39.1, 12.0],
+    "t devant ch, sh": [20, 15.1, 4.9, 12.3],
+    "o devant ch, sh": [27, 0.6, 26.4, 14.4],
+    "p devant ch, sh": [0, 1.0, -1.0, 1.1],
+    "mots en ch, sh : manquants, retrouvés derrière un signe lu ajouté": [268, 136],
+    "sur 100 mots en ch, sh attendus : écrits tels quels, derrière un signe lu ajouté": [36, 32]
+   }
+  },
+  "scribe 2": {
+   "ZL": {
+    "ch, sh": [56, 256.3, -200.3, 73.8],
+    "ch, sh sans grande lettre plus loin, tels quels": [51, 180.2, -129.2, 52.4],
+    "ch, sh sans grande lettre plus loin, derrière d, y, s": [109, 3.8, 105.2, 38.8],
+    "ch, sh sans grande lettre plus loin, derrière un autre signe": [80, 31.4, 48.6, 15.3],
+    "ch, sh sans grande lettre plus loin, en tout": [240, 215.4, 24.6, 39.0],
+    "ch, sh avec une grande lettre plus loin, tels quels": [5, 76.1, -71.1, 25.4],
+    "ch, sh avec une grande lettre plus loin, derrière d, y, s": [14, 0.4, 13.6, 8.9],
+    "ch, sh avec une grande lettre plus loin, derrière un autre signe": [2, 2.2, -0.2, 3.5],
+    "ch, sh avec une grande lettre plus loin, en tout": [21, 78.6, -57.6, 24.3],
+    "daiin, dain, saiin, sain": [74, 21.5, 52.5, 33.5],
+    "cth, ckh, cph, cfh, n'importe où": [17, 51.5, -34.5, 15.2],
+    "t, k, p, f juste devant ch, sh, n'importe où": [93, 37.2, 55.8, 32.7],
+    "a": [2, 44.7, -42.7, 15.8],
+    "l": [40, 33.0, 7.0, 27.7],
+    "o": [77, 210.6, -133.6, 56.9],
+    "q": [208, 201.7, 6.3, 36.1],
+    "d devant ch, sh": [67, 1.9, 65.1, 26.2],
+    "d devant k, t": [0, 0.4, -0.4, 0.6],
+    "d devant a": [77, 42.0, 35.0, 30.3],
+    "d devant o": [10, 6.8, 3.2, 8.7],
+    "y devant ch, sh": [41, 1.3, 39.7, 22.1],
+    "y devant k, t": [60, 20.8, 39.2, 18.0],
+    "y devant a": [2, 0.0, 2.0, 2.7],
+    "y devant o": [1, 0.1, 0.9, 2.1],
+    "s devant ch, sh": [15, 1.0, 14.0, 9.7],
+    "s devant k, t": [0, 0.5, -0.5, 0.5],
+    "s devant a": [59, 9.6, 49.4, 32.5],
+    "s devant o": [66, 3.1, 62.9, 39.8],
+    "t devant ch, sh": [34, 3.0, 31.0, 14.1],
+    "o devant ch, sh": [5, 0.6, 4.4, 5.8],
+    "p devant ch, sh": [15, 2.8, 12.2, 12.6],
+    "mots en ch, sh : manquants, retrouvés derrière un signe lu ajouté": [200, 101],
+    "sur 100 mots en ch, sh attendus : écrits tels quels, derrière un signe lu ajouté": [22, 39]
+   },
+   "IT": {
+    "ch, sh": [54, 257.8, -203.8, 77.3],
+    "ch, sh sans grande lettre plus loin, tels quels": [48, 182.3, -134.3, 55.7],
+    "ch, sh sans grande lettre plus loin, derrière d, y, s": [113, 4.1, 108.9, 42.5],
+    "ch, sh sans grande lettre plus loin, derrière un autre signe": [79, 30.9, 48.1, 19.0],
+    "ch, sh sans grande lettre plus loin, en tout": [240, 217.3, 22.7, 38.6],
+    "ch, sh avec une grande lettre plus loin, tels quels": [6, 75.5, -69.5, 25.4],
+    "ch, sh avec une grande lettre plus loin, derrière d, y, s": [12, 0.4, 11.6, 10.3],
+    "ch, sh avec une grande lettre plus loin, derrière un autre signe": [1, 2.2, -1.2, 2.9],
+    "ch, sh avec une grande lettre plus loin, en tout": [19, 78.1, -59.1, 25.3],
+    "daiin, dain, saiin, sain": [71, 23.5, 47.5, 31.9],
+    "cth, ckh, cph, cfh, n'importe où": [18, 51.8, -33.8, 16.0],
+    "t, k, p, f juste devant ch, sh, n'importe où": [90, 40.0, 50.0, 34.7],
+    "a": [2, 38.6, -36.6, 14.9],
+    "l": [39, 33.9, 5.1, 27.6],
+    "o": [82, 215.1, -133.1, 56.6],
+    "q": [210, 204.3, 5.7, 38.2],
+    "d devant ch, sh": [69, 1.5, 67.5, 26.9],
+    "d devant k, t": [0, 0.4, -0.4, 0.6],
+    "d devant a": [74, 42.4, 31.6, 27.6],
+    "d devant o": [12, 7.5, 4.5, 10.0],
+    "y devant ch, sh": [43, 1.8, 41.2, 25.8],
+    "y devant k, t": [60, 21.5, 38.5, 18.3],
+    "y devant a": [3, 0.0, 3.0, 3.2],
+    "y devant o": [1, 0.3, 0.7, 2.1],
+    "s devant ch, sh": [13, 1.1, 11.9, 7.8],
+    "s devant k, t": [0, 0.5, -0.5, 0.5],
+    "s devant a": [51, 11.8, 39.2, 26.6],
+    "s devant o": [74, 3.3, 70.7, 47.2],
+    "t devant ch, sh": [32, 2.7, 29.3, 14.4],
+    "o devant ch, sh": [6, 0.6, 5.4, 7.2],
+    "p devant ch, sh": [12, 2.7, 9.3, 12.2],
+    "mots en ch, sh : manquants, retrouvés derrière un signe lu ajouté": [204, 102],
+    "sur 100 mots en ch, sh attendus : écrits tels quels, derrière un signe lu ajouté": [21, 39]
+   }
+  },
+  "scribe 3": {
+   "ZL": {
+    "ch, sh": [76, 246.7, -170.7, 46.7],
+    "ch, sh sans grande lettre plus loin, tels quels": [68, 180.9, -112.9, 32.4],
+    "ch, sh sans grande lettre plus loin, derrière d, y, s": [156, 1.8, 154.2, 75.2],
+    "ch, sh sans grande lettre plus loin, derrière un autre signe": [35, 25.1, 9.9, 20.8],
+    "ch, sh sans grande lettre plus loin, en tout": [259, 207.8, 51.2, 66.4],
+    "ch, sh avec une grande lettre plus loin, tels quels": [8, 65.8, -57.8, 18.2],
+    "ch, sh avec une grande lettre plus loin, derrière d, y, s": [12, 0.0, 12.0, 7.7],
+    "ch, sh avec une grande lettre plus loin, derrière un autre signe": [0, 0.6, -0.6, 0.7],
+    "ch, sh avec une grande lettre plus loin, en tout": [20, 66.3, -46.3, 20.8],
+    "daiin, dain, saiin, sain": [124, 11.9, 112.1, 65.8],
+    "cth, ckh, cph, cfh, n'importe où": [11, 33.5, -22.5, 15.0],
+    "t, k, p, f juste devant ch, sh, n'importe où": [45, 41.7, 3.3, 15.3],
+    "a": [3, 78.9, -75.9, 28.6],
+    "l": [14, 52.4, -38.4, 37.3],
+    "o": [139, 210.2, -71.2, 30.6],
+    "q": [69, 155.5, -86.5, 35.5],
+    "d devant ch, sh": [62, 0.6, 61.4, 34.7],
+    "d devant k, t": [2, 0.4, 1.6, 4.3],
+    "d devant a": [109, 23.0, 86.0, 46.2],
+    "d devant o": [6, 1.8, 4.2, 3.2],
+    "y devant ch, sh": [97, 1.1, 95.9, 47.8],
+    "y devant k, t": [58, 15.1, 42.9, 11.3],
+    "y devant a": [4, 0.0, 4.0, 4.4],
+    "y devant o": [2, 0.0, 2.0, 2.7],
+    "s devant ch, sh": [9, 0.1, 8.9, 9.2],
+    "s devant k, t": [1, 0.1, 0.9, 2.1],
+    "s devant a": [80, 3.7, 76.3, 55.7],
+    "s devant o": [36, 0.9, 35.1, 24.1],
+    "t devant ch, sh": [16, 2.1, 13.9, 8.3],
+    "o devant ch, sh": [7, 1.2, 5.8, 5.8],
+    "p devant ch, sh": [4, 0.6, 3.4, 4.3],
+    "mots en ch, sh : manquants, retrouvés derrière un signe lu ajouté": [171, 143],
+    "sur 100 mots en ch, sh attendus : écrits tels quels, derrière un signe lu ajouté": [31, 58]
+   },
+   "IT": {
+    "ch, sh": [74, 254.3, -180.3, 49.9],
+    "ch, sh sans grande lettre plus loin, tels quels": [68, 185.1, -117.1, 34.3],
+    "ch, sh sans grande lettre plus loin, derrière d, y, s": [180, 2.4, 177.6, 87.0],
+    "ch, sh sans grande lettre plus loin, derrière un autre signe": [39, 27.1, 11.9, 29.2],
+    "ch, sh sans grande lettre plus loin, en tout": [287, 214.6, 72.4, 80.4],
+    "ch, sh avec une grande lettre plus loin, tels quels": [6, 69.2, -63.2, 18.4],
+    "ch, sh avec une grande lettre plus loin, derrière d, y, s": [11, 0.1, 10.9, 6.1],
+    "ch, sh avec une grande lettre plus loin, derrière un autre signe": [0, 0.6, -0.6, 0.7],
+    "ch, sh avec une grande lettre plus loin, en tout": [17, 69.9, -52.9, 20.1],
+    "daiin, dain, saiin, sain": [121, 13.2, 107.8, 63.0],
+    "cth, ckh, cph, cfh, n'importe où": [10, 36.0, -26.0, 13.7],
+    "t, k, p, f juste devant ch, sh, n'importe où": [47, 45.2, 1.8, 12.9],
+    "a": [2, 78.5, -76.5, 27.3],
+    "l": [14, 58.5, -44.5, 40.0],
+    "o": [148, 220.0, -72.0, 39.4],
+    "q": [70, 162.5, -92.5, 40.2],
+    "d devant ch, sh": [62, 0.8, 61.2, 34.6],
+    "d devant k, t": [2, 0.4, 1.6, 4.3],
+    "d devant a": [102, 24.5, 77.5, 46.3],
+    "d devant o": [11, 2.2, 8.8, 5.7],
+    "y devant ch, sh": [120, 1.7, 118.3, 61.8],
+    "y devant k, t": [59, 16.1, 42.9, 10.7],
+    "y devant a": [5, 0.0, 5.0, 5.4],
+    "y devant o": [1, 0.0, 1.0, 2.1],
+    "s devant ch, sh": [9, 0.1, 8.9, 9.2],
+    "s devant k, t": [1, 0.2, 0.8, 2.1],
+    "s devant a": [82, 4.5, 77.5, 55.5],
+    "s devant o": [34, 1.1, 32.9, 21.4],
+    "t devant ch, sh": [17, 2.4, 14.6, 8.4],
+    "o devant ch, sh": [9, 1.2, 7.8, 9.6],
+    "p devant ch, sh": [4, 0.6, 3.4, 3.2],
+    "mots en ch, sh : manquants, retrouvés derrière un signe lu ajouté": [180, 156],
+    "sur 100 mots en ch, sh attendus : écrits tels quels, derrière un signe lu ajouté": [29, 61]
+   }
+  }
+ },
+ "D. le même mot": {
+  "scribe 1": {
+   "ZL": {"en tête": [171, 296, 57.8, 10.6], "à l'intérieur": [61, 1894, 3.2, 1.4]},
+   "IT": {"en tête": [170, 292, 58.2, 10.0], "à l'intérieur": [71, 1858, 3.8, 1.3]}
+  },
+  "scribe 2": {
+   "ZL": {"en tête": [105, 153, 68.6, 7.2], "à l'intérieur": [27, 1838, 1.5, 0.9]},
+   "IT": {"en tête": [111, 154, 72.1, 7.7], "à l'intérieur": [30, 1831, 1.6, 1.0]}
+  },
+  "scribe 3": {
+   "ZL": {"en tête": [133, 189, 70.4, 8.9], "à l'intérieur": [13, 1966, 0.7, 0.5]},
+   "IT": {"en tête": [152, 211, 72.0, 7.8], "à l'intérieur": [17, 1944, 0.9, 0.7]}
+  }
+ },
+ "E. le mot coupé": {
+  "scribe 1": {
+   "ZL": {"d": [83, 3, 4.9, 15.7], "y": [85, 7, 4.9, 95.5], "s": [15, 0, 4.9, 40.5]},
+   "IT": {"d": [83, 3, 5.3, 16.3], "y": [84, 8, 5.3, 95.2], "s": [17, 1, 5.3, 42.2]}
+  },
+  "scribe 2": {
+   "ZL": {"d": [66, 2, 3.8, 94.2], "y": [41, 0, 3.8, 98.6], "s": [15, 1, 3.8, 91.0]},
+   "IT": {"d": [68, 2, 3.7, 94.2], "y": [43, 0, 3.7, 98.4], "s": [13, 1, 3.7, 89.3]}
+  },
+  "scribe 3": {
+   "ZL": {"d": [62, 3, 5.4, 95.7], "y": [96, 2, 5.4, 97.5], "s": [9, 0, 5.4, 92.4]},
+   "IT": {"d": [62, 1, 2.1, 96.0], "y": [119, 2, 2.1, 51.9], "s": [9, 0, 2.1, 92.4]}
+  }
+ },
+ "F. le deuxième mot": {
+  "scribe 1": {
+   "ZL": {"tous": [353, 184, 109.9], "daiin, dain, saiin, sain": [69, 32, 20.6]},
+   "IT": {"tous": [374, 194, 121.9], "daiin, dain, saiin, sain": [66, 31, 19.2]}
+  },
+  "scribe 2": {
+   "ZL": {"tous": [401, 192, 141.9], "daiin, dain, saiin, sain": [72, 47, 33.1]},
+   "IT": {"tous": [410, 195, 150.1], "daiin, dain, saiin, sain": [69, 45, 31.9]}
+  },
+  "scribe 3": {
+   "ZL": {"tous": [308, 148, 103.4], "daiin, dain, saiin, sain": [122, 80, 50.7]},
+   "IT": {"tous": [320, 151, 106.9], "daiin, dain, saiin, sain": [120, 75, 50.2]}
+  }
+ },
+ "G. le signe à part": {
+  "scribe 1": {
+   "ZL": [
+    "f6v.4 y,shckhy (3)",
+    "f6v.17 y,chaies (0)",
+    "f7r.10 s,chain (10)",
+    "f13v.10 y,ol (101)",
+    "f22r.6 y.chokshchy (0)",
+    "f23v.11 y,okaiin (31)",
+    "f37v.20 y,chockahy (0)",
+    "f54v.13 y,chol (265)",
+    "f56r.14 s,chol (265)",
+    "f87r.7 y,teeodal (0)",
+    "f87v.3 y,cheockhy (3)",
+    "f89v2.17 y,cheo (26)",
+    "f102v1.12 y,cheol (60)"
+   ],
+   "IT": [
+    "f6v.4 y.shckhy (4)",
+    "f6v.17 y.chaiir (0)",
+    "f13v.10 y.ol (96)",
+    "f19r.6 y.shor (67)",
+    "f22r.6 y.chokshchy (0)",
+    "f23v.11 y.okaiin (30)",
+    "f24r.3 y.cthar (15)",
+    "f24r.18 y.cheol (65)",
+    "f51r.3 y.dchody (0)"
+   ]
+  },
+  "scribe 2": {
+   "ZL": [
+    "f39v.4 y,okeey (21)",
+    "f40v.3 s,air (13)",
+    "f50v.5 y,chy (18)",
+    "f55r.5 y.or (156)",
+    "f75r.34 s,olkedy (19)",
+    "f76r.45 y,shedy (274)",
+    "f76v.5 s.otain (31)",
+    "f77r.43 d,chee (1)",
+    "f78r.19 y.ches (14)",
+    "f78r.35 y.sain (27)",
+    "f78v.9 y,cheolk (0)",
+    "f79r.20 y.shal (4)",
+    "f79r.28 y.dolsheey (0)",
+    "f79r.30 y,shedy (274)",
+    "f79r.40 y,shedy (274)",
+    "f79r.43 y,shey (108)",
+    "f80r.42 y,cheeytal (0)",
+    "f80v.32 s,olkain (25)",
+    "f81r.17 y,checthy (20)",
+    "f81r.29 y,sheedy (47)",
+    "f82r.29 d,cheey (49)",
+    "f83v.18 s,olkeedy (21)",
+    "f83v.25 y.shey (108)",
+    "f84v.24 y,cheey (49)",
+    "f84v.27 y.or (156)",
+    "f86v6.39 y,aiin (133)"
+   ],
+   "IT": [
+    "f39v.4 y.okeey (22)",
+    "f40v.3 s.air (9)",
+    "f43v.11 y.sheey (44)",
+    "f43v.12 y.shee (4)",
+    "f50v.5 y.chy (18)",
+    "f55r.5 y.or (145)",
+    "f76v.5 s.otain (32)",
+    "f78r.19 y.ches (14)",
+    "f78r.29 s.sheky (19)",
+    "f78r.35 y.sain (28)",
+    "f79r.20 y.shal (4)",
+    "f79r.28 y.dol (32)",
+    "f79r.40 y.shedy (273)",
+    "f79r.43 y.shey (111)",
+    "f81r.29 y.sheedy (47)",
+    "f83v.25 y.shey (111)",
+    "f84v.27 y.or (145)"
+   ]
+  },
+  "scribe 3": {
+   "ZL": [
+    "f58r.38 s,ysheos (0)",
+    "f58v.7 y.daiin (137)",
+    "f95r2.6 y,olkor (1)",
+    "f103v.4 y,cheey (82)",
+    "f104r.6 y,cheeody (7)",
+    "f104r.42 y.lshedy (14)",
+    "f104v.31 y,cheoraiin (0)",
+    "f105r.20 s,aiin (219)",
+    "f106r.45 y,sheedal (0)",
+    "f107r.12 y,chol (71)",
+    "f107v.28 y,cheor (14)",
+    "f107v.47 y,cheey (82)",
+    "f108r.25 y,cheeor (2)",
+    "f108v.44 y,shey (84)",
+    "f111r.35 y,chedl (2)",
+    "f111r.46 y.cheeo (17)",
+    "f111v.11 y,lcheey (8)",
+    "f111v.33 y,sheeil (0)",
+    "f112v.19 s,arain (3)",
+    "f112v.40 y,cheol (56)",
+    "f113r.12 y,shoain (0)",
+    "f113r.29 y,sheeoaiin (0)",
+    "f113r.47 y,sheol (26)",
+    "f113v.27 y,cheeo (17)",
+    "f113v.48 y.cheol (56)",
+    "f114r.30 y,chedar (20)",
+    "f114v.30 y,cheey (82)",
+    "f114v.32 y,cheol (56)",
+    "f115r.15 y,cheo (34)",
+    "f115r.25 y,cheodain (4)",
+    "f115r.33 y,cheey (82)",
+    "f115r.39 y,chey (127)",
+    "f115r.45 y.dchedy (9)",
+    "f115v.28 y,chey (127)"
+   ],
+   "IT": [
+    "f58v.7 y.daiin (140)",
+    "f95r2.6 y.olkor (1)",
+    "f103v.4 y.cheey (77)",
+    "f104r.42 y.lshedy (15)",
+    "f111r.46 y.cheeo (14)",
+    "f112v.40 y.cheol (53)",
+    "f113r.47 y.sheol (29)",
+    "f115r.25 y.cheodain (4)",
+    "f115r.45 y.dchedy (9)"
+   ]
+  }
+ },
+ "H. le biais": {
+  "scribe 1": {
+   "30 %": [37.6, 36.0],
+   "40 %": [45.3, 43.4],
+   "50 %": [57.5, 55.9],
+   "60 %": [65.4, 64.3],
+   "70 %": [76.6, 75.7],
+   "comme nous l'avons lu": [73.4, 67.7, 67.2]
+  },
+  "scribe 2": {
+   "30 %": [37.6, 37.5],
+   "40 %": [49.5, 49.3],
+   "50 %": [56.7, 56.6],
+   "60 %": [66.0, 65.9],
+   "70 %": [76.0, 75.3],
+   "comme nous l'avons lu": [51.4, 49.0, 47.2]
+  },
+  "scribe 3": {
+   "30 %": [39.6, 37.5],
+   "40 %": [50.3, 48.1],
+   "50 %": [58.9, 57.1],
+   "60 %": [68.8, 67.3],
+   "70 %": [78.3, 76.5],
+   "comme nous l'avons lu": [44.9, 47.7, 45.5]
+  }
+ },
+ "I. quatre mots": {
+  "ZL": {"ychor": [15, 0], "chor": [9, 199], "dshedy": [27, 3], "shedy": [7, 401]},
+  "IT": {"ychor": [16, 0], "chor": [10, 207], "dshedy": [27, 4], "shedy": [7, 395]}
+ },
+ "J. le mot repris": {
+  "scribe 1": {"ZL": [185, 4, 6], "IT": [185, 4, 7]},
+  "scribe 2": {"ZL": [123, 8, 7], "IT": [125, 7, 8]},
+  "scribe 3": {"ZL": [168, 4, 9], "IT": [191, 7, 10]}
+ }
+}

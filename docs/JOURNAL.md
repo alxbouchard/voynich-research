@@ -2,6 +2,370 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 26 décembre 2026 UTC · Étude 180, « Feuilles volantes, ou cahier déjà assemblé ? »
+
+Seizième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md), née de l’étude 179. Faite à la demande du responsable du dépôt.
+
+- **Avant l’épreuve.** Le [protocole](../research/2026-12-26-feuille-ou-cahier/PROTOCOLE.md), deux programmes et des essais ont été publiés sur une branche au commit `03ba6aa4`. Il annonçait « feuille par feuille », déjà entrevu par la [proposition 41](https://github.com/alxbouchard/voynich-research/pull/41).
+- **Réponse.** *Feuille par feuille*. Par rapport à des pages d’autres feuilles, les deux moitiés d’une feuille pliée se ressemblent 9 % de plus, deux feuillets voisins 4 %, le recto et le verso 10 % (ZL et IT).
+- **Par scribe.** *Feuille par feuille* chez le scribe 1 : 14 % contre 6 %. *Indécis* chez les 2 et 3. Sans le scribe 1, l’épreuve ne tranche plus (compté après coup).
+- **Lecture plus stricte.** Une page contre celle du même côté de la feuille, et contre celle qui lui fait face : *indécis*.
+- **Après coup.** Un feuillet ressemble autant à son voisin qu’à l’autre moitié de la feuille de ce voisin. Le travail aurait donc avancé feuille après feuille, pas feuillet après feuillet. Rien ne dit si la feuille était à plat ou pliée.
+- **Recompté.** Le second programme retrouve les 283 valeurs.
+- **Suite.** Aucune règle ne gagne de preuve. On arrête cette mesure ([décision](PISTES.md)).
+
+Les guides comptent maintenant 180 études.
+
+## 26 décembre 2026 UTC · Étude 179, « Quand on tourne la feuille, la ressemblance des mots passe-t-elle de l’autre côté ? »
+
+Quinzième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md), née de l’étude 178. Faite à la demande du responsable du dépôt.
+
+- **Avant l’épreuve.** Le [protocole](../research/2026-12-26-page-tournee/PROTOCOLE.md), deux programmes et des essais ont été publiés sur une branche au commit `8edcf736`. Il annonçait « elle baisse » dans les pages de plantes.
+- **Pages de plantes.** *Elle baisse*. Les mots se ressemblent 17 % de plus que ceux d’autres feuilles sur la même face, et 11 % de l’autre côté (ZL), 18 et 11 % (IT). Environ un tiers s’arrête, entre 10 et 63 %. Tout vient du scribe 1.
+- **Pages sans plante.** *Elle passe* : 11 % des deux côtés (ZL), 12 et 11 % (IT).
+- **Ce qui change.** Les petites habitudes de signes, sûrement mais de peu. Les mots, pas sûrement.
+- **La plante ?** La part qui s’arrête est plus grande avec des plantes, mais cet écart est fragile, et le scribe 1 n’a ici que des plantes.
+- **Point faible.** Tourner la feuille, c’est aussi changer de paragraphe. Compté après coup, l’écart entre les deux n’est pas sûr.
+- **Recompté.** Le second programme retrouve les 287 valeurs.
+- **Suite.** Aucune règle ne gagne de preuve. On arrête cette mesure ([décision](PISTES.md)).
+
+Les guides comptent maintenant 179 études.
+
+## 25 décembre 2026 UTC · Étude 178, « La ressemblance des mots voisins s’arrête-t-elle avec le paragraphe ? »
+
+Quatorzième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md), née de l’étude 177. Faite à la demande du responsable du dépôt.
+
+- **Avant l’épreuve.** Le [protocole](../research/2026-12-25-paragraphe/PROTOCOLE.md), deux programmes et des essais sur des textes connus ont été publiés sur une branche au commit `43c85aa3`. Il annonçait « elle passe » pour les trois scribes réunis.
+- **Résultat.** *Elle passe*. Par rapport à des lignes d’autres feuilles, les mots se ressemblent 63 % de plus dans le même paragraphe et 53 % dans le voisin (ZL), 64 et 56 % (IT). Le scribe 1, seul, reste *indécis*.
+- **Le scribe change-t-il d’habitudes au paragraphe ?** On ne voit rien de tel.
+- **Ce que cela n’exclut pas.** Un vrai contenu : les recettes de Dresde, versées dans les mêmes pages, répondent pareil 36 fois sur 40.
+- **Recompté.** Le second programme retrouve les 180 valeurs. Sans la feuille S1, la réponse deviendrait « elle s’arrête en partie ». Les 46 autres feuilles n’y changent rien.
+- **Suite.** Aucune règle ne gagne de preuve. On arrête cette mesure ([décision](PISTES.md)).
+
+Les guides comptent maintenant 178 études.
+
+## 25 décembre 2026 UTC · Étude 177, « Les mots sont-ils inventés au fil de la plume ? »
+
+Treizième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md). Faite à la demande du responsable du dépôt.
+
+- **Avant l’épreuve.** Le [protocole](../research/2026-12-25-mots-inventes/PROTOCOLE.md), deux programmes et des essais ont été publiés sur une branche au commit `2747ccb9`. La moitié des feuilles des scribes 1 et 2, et toutes celles du 3, étaient fermées pour ces mesures.
+- **Le scribe recopie-t-il les mots de sa page ?** *Non* chez les scribes 1, 2 et 3 : au plus 1,5, 4,4 et 0 mots sur 100, tels quels.
+- **Connaît-il ses mots d’avance ?** *Non* chez les trois. Échanger les fins des mots donne de −1 à +4 % de mots différents en plus. Dans le texte en langue qui se répète le moins, c’est 20 à 37 %.
+- **La recette peut-elle inventer ses mots ?** *Oui*. Aucune règle n’est perdue, et 12 comptes de vocabulaire sur 15 sont semblables, juste le minimum fixé.
+- **Les mots voisins se ressemblent-ils plus que cette main ne le veut ?** *Oui* chez les trois.
+- **Recompté.** Le second programme retrouve les 81 valeurs des épreuves A, B et D. Il ne refait pas les pages de la recette.
+- **Suite.** Aucune règle ne gagne de preuve. On arrête ces mesures ([décision](PISTES.md)).
+
+Les guides comptent maintenant 177 études.
+
+## 25 décembre 2026 UTC · Étude 176, « La recette : quelques gestes simples suffisent-ils pour écrire comme les scribes ? »
+
+Douzième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md). Faite à la demande du responsable du dépôt.
+
+- **Avant l’épreuve.** Le [protocole](../research/2026-12-25-recette/PROTOCOLE.md), la recette, deux programmes et des essais ont été publiés sur une branche au commit `af34f20f`. La moitié des feuilles des scribes 1 et 2, et toutes celles des 3, 4 et 5, étaient fermées.
+- **La recette.** Elle retrouve 9 règles sur 11 chez le scribe 1, 11 sur 11 chez le 2 et 8 sur 10 chez le 3. Six lui ont été dictées. Des cinq autres, deux sortent chez les trois scribes, deux chez une partie d’entre eux. La 11 n’est pas vraiment expliquée.
+- **`q` surtout sous un signe court.** *Oui* chez les scribes 4 et 5, de justesse (3 lignes sur 41 contre 10 sur 41, hasard 3 sur 100), et *oui* chez le 3. Chez les 4 et 5, c’est fragile : 13 lignes en `q` seulement.
+- **L’accord entre deux mots vient-il surtout des habitudes du mot ?** *Indécis* : 55 % dans ZL, 49,7 % dans IT, pour une limite de 50. Le protocole annonçait *oui*.
+- **Recompté.** Le second programme retrouve les 146 valeurs de ces deux épreuves. Il ne recompte pas la note de la recette.
+- **Suite.** Aucune règle ne gagne de preuve. On arrête ces deux mesures ([décision](PISTES.md)).
+
+Les guides comptent maintenant 176 études.
+
+## 25 décembre 2026 UTC · Étude 175, « Le premier mot d’une ligne est-il tiré de celui du dessus ? »
+
+Onzième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md), née de l’étude 174. Faite à la demande du responsable du dépôt.
+
+- **Avant le calcul.** Le [protocole](../research/2026-12-25-mot-du-dessus/PROTOCOLE.md), deux programmes, des essais et des textes de comparaison ont été publiés sur une branche au commit `31a42d91`. Il annonçait *non*, sans certitude.
+- **Résultat.** *Non* : le reste du premier mot vient du dessus dans 3 passages sur 100 (de 1 à 5), pour une limite de 8. Il en faudrait 22 pour créer l’ordre de la règle 11. Le second programme retrouve les 532 valeurs. La réponse ne change pas si l’on ôte une feuille, n’importe laquelle.
+- **Corrigé.** La page des règles et les pistes disaient que ce reste n’avait pas été compté. L’étude 167 l’avait fait pour une partie des mots, que l’épreuve laisse de côté.
+- **Suite.** La règle 11 garde trois preuves sur quatre et perd une explication. On arrête cette mesure ([décision](PISTES.md)).
+
+Les guides comptent maintenant 175 études.
+
+## 25 décembre 2026 UTC · Étude 174, « D’une ligne à la suivante, le scribe 3 suit-il le même ordre que les scribes 1 et 2 ? »
+
+Dixième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md), née d’une piste de l’étude 164.
+
+- **Avant le calcul.** Le [protocole](../research/2026-12-25-ordre-des-debuts/PROTOCOLE.md), deux programmes, des essais et des textes de comparaison ont été publiés sur une branche au commit `b2240184`. Ce qu’on savait déjà du scribe 3 y est déclaré.
+- **Résultat.** *Oui*, comme prévu : force de 0,73 (de 0,28 à 1,39), hasard 2 sur 100 pour une limite de 5. Le second programme retrouve les 190 valeurs.
+- **Fragile.** Vérifié après coup : la réponse devient *indécis* sans les deux passages qu’un compte public laissait deviner, ou si tous les passages pèsent autant.
+- **Suite.** La page des règles reçoit une onzième règle, avec trois preuves sur quatre. Toutes les lignes lisibles des scribes 1 à 3 ont servi. On arrête cette mesure ([décision](PISTES.md)).
+
+Les guides comptent maintenant 174 études.
+
+## 25 décembre 2026 UTC · Page des règles · Exceptions et précisions
+
+La page [Les règles des scribes](REGLES_DES_SCRIBES.md) en disait parfois trop, ou pas assez. Nous avons recompté ce que des messages reçus et nos relectures avaient fait voir : [note et programme](../research/2026-12-25-precisions-des-regles/README.md), sans numéro d’étude. Fait à la demande du responsable du dépôt.
+
+- **Corrigé**, par rapport au commit `f9ffef15`. La règle 2 a une exception, les mots qui commencent par `sh` (ligne 95). À la règle 3, l’accord ne se limite pas à deux mots côte à côte (107). À la règle 5, les mots en `ey` reculent au bout de la ligne, même si `y` pris en bloc ne recule pas (147). À la règle 7, l’argument du haut des pages suppose que chaque page commence un paragraphe (164). Un mot revient sous lui-même 1,7 fois plus que par hasard dans les cinq premiers mots seulement (212).
+- **Ajouté.** Ce qui change encore au bout des lignes (règle 5), la grande lettre qui n’est pas mise à l’aveugle (7), la règle 9 sans le bas des pages, le glissement de `sh` et de `t` le long de la ligne, le haut des pages, et les noms de personnes qui ont aidé.
+- **Statut.** Tout est compté après coup, sur des pages connues. Aucune règle ne gagne ni ne perd de preuve.
+- **Contrôle.** Un second programme retrouve les 584 nombres comparés. Il avait d’abord trouvé une erreur dans le premier : la dernière ligne du scribe 2 sur f115r, prise pour un bas de page. Les marges d’erreur et le procédé de copie n’ont pas été recomptés. Aucune autre relecture.
+
+Les guides comptent toujours 173 études.
+
+## 25 décembre 2026 UTC · Étude 172 · Correction : la différence entre les dessins était déjà connue
+
+L’étude 172 ne citait pas [Koen Gheuens et Cary Rapaport](https://herculeaf.wordpress.com/2024/04/17/can-we-sort-plants-in-herbal-a-and-herbal-b-based-on-images-alone/), qui avaient montré cette différence en avril 2024 avec bien plus de critères. Nous n’avions pas cherché de travail antérieur avant le test. Correction faite avec l’accord du responsable du dépôt.
+
+- **Pages corrigées**, par rapport au commit `370c3728` : le [rapport](../research/2026-12-25-dessins-et-scribes/RAPPORT.md) (après la ligne 14), la [méthode](../research/2026-12-25-dessins-et-scribes/METHODS.md) (après la ligne 26), la page [Les règles des scribes](REGLES_DES_SCRIBES.md) (ligne 68) et l’[index](../DECOUVERTES.md) (ligne 125).
+- **Effet.** Les comptes ne changent pas. Mais le test retrouve une partie d’un résultat connu, il n’ouvre pas une piste nouvelle.
+- **Ajouté.** Leur exception du huitième cahier : le scribe 5 y écrit à côté de plantes du genre A. Et une vérification faite après coup : sans une des seize feuilles, l’écart garde le même sens, mais le hasard passe notre limite neuf fois sur seize.
+
+Aucune des dix règles ne change.
+
+## 25 décembre 2026 UTC · Étude 173, « En allant à la ligne, le scribe tenait-il déjà le mot suivant ? »
+
+Neuvième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md), à côté de la règle 3.
+
+- **Avant le calcul.** Le [protocole](../research/2026-12-25-mot-suivant/PROTOCOLE.md), deux programmes, des essais et 23 registres du Moyen Âge ont été publiés sur une branche au commit `e3652120`. Un indice vu trop tôt y est déclaré.
+- **Résultat.** *Indécis* : lien de 0,017, de −0,028 à 0,067. Nous attendions *non*. Le second programme retrouve les 113 valeurs.
+- **Suite.** Toutes les lignes lisibles des scribes 1 à 3 ont servi. On arrête cette mesure ([décision](PISTES.md)).
+
+Aucune des dix règles ne change. Les guides comptent maintenant 173 études.
+
+## 25 décembre 2026 UTC · Étude 172, « Les dessins de plantes changent-ils avec le scribe ? »
+
+Question posée par le responsable du dépôt : ceux qui écrivent et ceux qui dessinent sont-ils les mêmes ? [Rapport](../research/2026-12-25-dessins-et-scribes/RAPPORT.md).
+
+- **Premier regard**, pas à l’aveugle, sur 32 pages de plantes : les fleurs, les racines et la place du texte diffèrent entre le scribe 1 et les scribes 2 et 5.
+- **Test caché**, sur les 32 autres pages des mêmes feuilles. La règle a été écrite avant, mais pas publiée. L’écart est retrouvé pour les fleurs, pas pour les racines.
+- **Limites.** Sans les fleurs douteuses, le hasard ferait aussi bien 12 fois sur 100. Des personnes différentes, ou une seule à deux moments, donneraient le même résultat.
+
+Aucune des dix règles ne change. Les guides comptent maintenant 172 études.
+
+## 25 décembre 2026 UTC · Étude 171, « À chaque ligne, le scribe repart-il de zéro ? »
+
+Huitième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md), à côté de la règle 3. À l’intérieur d’une ligne, le choix entre `k` et `t`, et entre `ch` et `sh`, dépend un peu des mots qui précèdent. Quelle part de cette habitude passe à la ligne suivante ?
+
+- **Avant le calcul.** Le [protocole](../research/2026-12-25-ligne-par-ligne/PROTOCOLE.md), deux programmes, des essais dont on connaît la réponse et de vrais textes mesurés de la même façon ont été publiés sur une branche au commit `693bca1c`. L’habitude à l’intérieur des lignes était déjà connue. Ce qui passe d’une ligne à la suivante a été compté ensuite.
+- **Résultat.** *Indécis* : 43 % dans ZL (de 18 à 78) et 37 % dans IT (de 16 à 62). Nous attendions *il repart*. Un par un, *indécis* pour les scribes 1 et 2, *il continue* pour le 3. *Indécis* aussi pour chacun des deux choix. La réponse ne change pas quelle que soit la feuille qu’on ôte. Le second programme retrouve les 596 valeurs.
+- **Un contrôle prévu était trop faible.** Pour savoir si l’ordre des lignes compte, on comparait la ligne suivante à celle du dessus. Mais celle du dessus peut appartenir au paragraphe d’avant. Dans le même paragraphe, l’écart tombe à 15 et 21 %, et la marge descend sous 0. Pour ces deux choix, on ne sait donc pas si l’ordre compte. Avec toutes les lettres fréquentes, il compte encore.
+- **La mesure principale a le même défaut.** Dans les paragraphes de 2 à 4 lignes, la part monte à 84 et 71 % ; dans ceux de 8 lignes ou plus, elle tombe à 11 et 12 %. On ne sait donc pas si quelque chose passe vraiment.
+- **Ajouté après coup**, dans `apres_coup.py` : ce contrôle refait, les deux mots qui se touchent et les mots plus éloignés, les premiers et les derniers mots de la ligne, chaque scribe, et 17 cartulaires des XIIe-XIVe siècles à côté des scribes de Nuremberg. Pour tous les mots, le Voynich se place au bas des 20 livres de prose. Pour les deux mots qui se touchent, il est sous les 20 : c’est surtout le lien de la règle 3.
+- **Relecture.** Une autre instance de Claude a contrôlé les nombres, sans trouver d’écart, et refait les comptes avec son propre programme. Elle a trouvé le défaut des petits paragraphes et reconnu la règle 3 dans ce que nous prenions pour une piste nouvelle. Le rapport a été corrigé.
+- **Suite.** Toutes les lignes des scribes 1 à 3 ont servi. On arrête cette mesure ([décision](PISTES.md)).
+
+La page des règles reçoit ce résultat dans la liste des épreuves et à la règle 3. Aucune des dix règles ne change. Les guides comptent maintenant 171 études.
+
+## 25 décembre 2026 UTC · Étude 170, « Au bout des lignes, le petit `dy` fait-il partie du mot d’avant ? »
+
+Septième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md), à côté de la règle 5. Écrit seul, `dy` est trois fois plus fréquent au bout des lignes que par hasard ([fiche 56](https://github.com/alxbouchard/voynich-research/issues/56)). Est-ce la fin d’un mot coupé (`che dy` pour `chedy`), ou vient-il après un mot complet ?
+
+- **Avant le calcul.** Le [protocole](../research/2026-12-25-petit-dy/PROTOCOLE.md), deux programmes et des essais dont on connaît la réponse ont été publiés sur une branche au commit `d495e52c`. Les mots placés avant ce `dy` ont été lus ensuite. Au moins quatre étaient déjà cités dans le dépôt.
+- **Résultat.** *Surtout entier*, comme annoncé, pour les scribes 1 et 2 réunis et pour chacun : en général, ce `dy` n’est pas la fin d’un mot coupé. Un seul mot sur 42 dans ZL, et 3 sur 73 dans IT, finissent par `e`, `o`, `ch` ou `sh`, comme le font la plupart des mots coupés. La réponse reste la même sans les quatre mots déjà cités et quelle que soit la feuille qu’on ôte. Le second programme ne trouve aucun écart.
+- **Ajouté après coup**, dans `apres_coup.py` : le mot placé avant ce `dy` commence plutôt comme un avant-dernier mot de ligne. C’est un indice faible pour un petit mot à part.
+- **Relecture.** Une autre instance de Claude a refait les comptes avec son propre programme : mêmes cas, mêmes nombres. Elle a fait corriger des phrases trop fortes. L’indice ci-dessus s’appuyait aussi sur la rareté de `m` et `g` avant ce `dy`, qui ne prouve rien. Et le rapport ne disait pas que la réponse vaut seulement pour les scribes 1 et 2.
+- **Suite.** On ne sait pas à quoi servait ce `dy`. Le blanc est celui des transcripteurs, pas une mesure sur photo ([décision](PISTES.md)).
+
+La page des règles reçoit ce résultat dans la liste des épreuves et dans « D’autres observations ». Aucune des dix règles ne change. Les guides comptent maintenant 170 études.
+
+## 25 décembre 2026 UTC · Étude 169, « Suffit-il de remplir des lignes de prose pour faire apparaître nos règles ? »
+
+Sixième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md). Quatre règles touchent la ligne (3 à 6). Est-ce simplement ce qui arrive quand un scribe remplit des lignes ? Nous comptons huit règles chez six scribes de Nuremberg, qui écrivaient en allemand le courrier de la ville entre 1408 et 1423.
+
+- **Avant le calcul.** Le [protocole](../research/2026-12-25-scribes-de-nuremberg/PROTOCOLE.md), deux programmes, un essai sur cent faux bureaux et des repères ont été publiés sur une branche au commit `3b3b8ee0`. Les trois registres qui décident ont été ouverts ensuite. Un quatrième, le livre 2, avait servi à écrire le programme. Il donnait déjà les réponses attendues.
+- **Résultat.** N9, le scribe jamais lu, et les six réunis répondent la même chose. Règles 1, 2 et 7 *retrouvées* (24, 11 et 91 points chez N9 ; 24, 10 et 93 chez les six). Règles 3, 4, 5 et 6 *non retrouvées* (9, 1, 3 et −5 ; 9, 1, 2 et −5). *Non retrouvée* veut dire : nettement moins marquée que dans le Voynich. Un par un, aucun scribe ne contredit les autres, mais N8, N2 et N6 ont trop peu de lignes pour la règle 6, et N6 pour la 3. La règle 8 n’a pas de réponse en un mot.
+- **Conclusion.** Les cinq conditions fixées d’avance sont remplies. Pour les règles 3, 4 et 6, nous écrivons ce qui était prévu : chez ces scribes, remplir des lignes de prose n’a pas suffi à les produire. Pour la 5, nous ne concluons pas.
+- **Une phrase du protocole était fausse.** C’est la seule qu’il permettait pour la règle 5 : « aucun signe noté n’est réservé au bout de la ligne ». Le trait qui coupe un mot l’est : 493 fois au bout des lignes, une fois à l’intérieur. Il ne ferme que 2 lignes sur 100, et la réponse des six réunis ne change pas. Mais N9 en a tracé 408 : jugée sur ses propres pages, traits compris, sa réponse devient *indécise*. En plus, une seconde mesure retrouve la règle, comme annoncé.
+- **Une autre était inexacte.** Pour la règle 8, l’écart ne disparaît pas sans majuscules ni abréviations. Il faut aussi écrire de la même façon les deux formes du *s*.
+- **Un écart entre les deux programmes.** Le protocole demandait des nombres identiques. Sur 216, 90 diffèrent, de 0,26 au plus. Les 147 réponses sont les mêmes. Neuf courriers sur 2 428 sont lus autrement : six où un accent suit une abréviation, deux avec une note finale, un barré en entier. Sur les mêmes lignes, tous les nombres sont égaux. Le premier programme décide, comme prévu, et les nombres des deux sont publiés.
+- **Ajouté après coup**, dans `apres_coup.py` : chaque registre à part, `vv` lu comme `w`, les règles 2 et 3 sur des mots jamais vus côte à côte, l’origine de l’écart de la règle 8, les signes qui préfèrent un bord, la ponctuation, *Item*, la formule qui ouvre les courriers, le bord droit de N9 et la cause de l’écart entre les programmes. Pour les six réunis, une seule réponse change : sur des mots jamais vus côte à côte, la règle 3 devient *indécise*. Un par un, quelques-unes changent aussi ([détail](../research/2026-12-25-scribes-de-nuremberg/METHODS.md#added-after-the-result)).
+- **Relecture.** Quatre autres instances de Claude ont relu les textes avant la publication. Elles ont refait les comptes, et l’une a essayé de casser la conclusion. Les tableaux étaient justes, à des arrondis près. Elles ont fait corriger une conclusion trop large pour la règle 5, une fausse cause pour la règle 8 et des « rien ne change » qui n’étaient vrais que pour les six réunis. Elles ont aussi fait ajouter la ponctuation, qui disparaît presque au bout des lignes.
+- **Suite.** C’est un seul bureau, une seule langue et des brouillons. Aucune règle ne gagne sa quatrième preuve. L’épreuve s’arrête là ([décision](PISTES.md)).
+
+La page des règles reçoit ce résultat dans « Ce qui manque », dans la liste des épreuves et aux règles 1 à 8. Les guides comptent maintenant 169 études.
+
+## 24 décembre 2026 UTC · Étude 168, « En bout de ligne, le mot en `m` ou `g` était-il à sa place ? »
+
+Cinquième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md). `m` ou `g` ferme 14 à 30 % des lignes, et moins de 2 % des mots à l’intérieur. Au bout de la ligne, ce mot était-il à sa place, ou était-ce un mot tout prêt, pris sans regarder s’il allait bien là ?
+
+- **Avant le calcul.** Le [protocole](../research/2026-12-24-dernier-mot/PROTOCOLE.md), l’étalonnage sur des scribes simulés et deux programmes ont été publiés sur une branche au commit `f56b29cf`. Cette épreuve en remplace une autre, annoncée sur la page des règles, qui ne pouvait pas répondre. Les pages étaient connues. D’autres instances de Claude avaient critiqué le plan. Une autre encore avait écrit le second programme, sans voir le premier.
+- **Résultat.** *Mot à sa place*, pour les trois scribes réunis : le premier signe de ces mots dépend encore du mot d’avant (94 % du lien habituel dans ZL, 89 dans IT) et de la page (96 et 94). La limite était 50, et aucune de ces quatre marges d’erreur ne descend sous 75. Un par un : même réponse chez les scribes 1 et 2, mais elle devient *indécise* si l’on ôte une seule feuille pliée (onze sur vingt-sept chez le 1, six sur douze chez le 2 ont cet effet). Chez le 3, *à sa place* pour le mot d’avant, *indécis* pour la page. Les deux programmes donnent les mêmes 925 valeurs.
+- **Devant `am`.** Il reste *surtout* le début d’un mot en `ar`, `al` ou `ain` chez les scribes 1 et 2, comme annoncé. Chez le 3, l’épreuve ne tranche pas. Un `y` remplacé, ou un `am` ajouté derrière un mot entier : *non* chez les trois, c’est-à-dire moins d’un tiers. Pour `y`, ce *non* est peu sûr : au bout des lignes, l’épreuve ne reconnaît que quatre mots en `y` sur dix (vérifié après coup).
+- **Après coup.** Quatre autres instances de Claude ont cherché à casser le résultat, et une cinquième a vérifié leurs constats graves avec son propre programme. Il tient, mais il dit moins qu’il n’y paraît. Un programme qui garde, à chaque bout de ligne, le mieux placé de trois vrais derniers mots tirés au sort reçoit la même réponse 97 fois sur 100. Dans l’essai prévu, avec des mots de l’intérieur des lignes, c’était 30. Et ces mots, comme tous les derniers mots, commencent autrement que ceux de l’intérieur. Fin changée ou mot choisi : on ne sait pas. Cinq autres instances ont relu les textes. L’une a refait, d’après la note seule, les comptes qui existaient alors : 1 135 valeurs sur 1 135. Une autre a montré que le *non* des mots en `y` est peu sûr. Deux autres ont ensuite relu les textes corrigés, avant publication. Aucun lecteur humain indépendant n’a relu ce travail.
+- **Corrigé.** La page des règles parlait d’« un pari réussi » de l’étude 59 (25 sur 34). Il laissait de côté les mots en `dain` et `daiin`. Avec eux, dans le dernier cahier, les mots longs en `dam`, `dar`, `dal`, `dain` ou `daiin` sont en `dam` 26 fois sur 52 au bout des lignes, et 9 fois sur 416 à l’intérieur.
+- **Suite.** La règle 5 garde trois preuves sur quatre. L’épreuve s’arrête là ([décision](PISTES.md)).
+
+## 24 décembre 2026 UTC · Étude 167, « En tête de ligne, `d`, `y` et `s` étaient-ils ajoutés ? »
+
+Quatrième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md) : `d`, `y` et `s` ouvrent bien plus de lignes que prévu. Le scribe ajoutait-il un signe devant un mot, changeait-il le premier signe, ou prenait-il un mot qui commençait déjà ainsi ?
+
+- **Avant le calcul.** Le [protocole](../research/2026-12-24-signe-ajoute/PROTOCOLE.md), l’étalonnage sur des scribes simulés et deux programmes ont été publiés sur une branche au commit `ad0af0f0`. Les pages étaient connues. D’autres instances de Claude avaient critiqué le plan et écrit le second programme sans voir le premier.
+- **Résultat.** Un signe ajouté explique *surtout* les lignes en trop du scribe 1 (69,5 % dans ZL, 68,4 dans IT). Chez le 2, c’est *oui* (50,4 et 55,1). Chez le 3, l’épreuve ne tranche pas (43,9 et 46,4), et les mots lus *déjà ainsi* reçoivent *oui* (55,4 et 52,8). Un premier signe changé : *non* chez les trois, c’est-à-dire moins d’un tiers. Ces réponses gardent les réserves du protocole : d’autres gestes peuvent donner le même mot. Les deux programmes s’accordent sur les 2 408 valeurs, à 0,1 près. La règle 4 garde trois preuves sur quatre.
+- **Par signe, les trois scribes réunis.** Dans les lignes en trop, `y` est *surtout* lu *ajouté*. Pour `d`, c’est *oui*. `s` ouvre *surtout* des mots lus *déjà ainsi*. Après un dessin, chez le scribe 1, ce sont plutôt des mots lus *déjà ainsi* (*oui*).
+- **Neuf attentes, huit remplies**, dont deux par un simple *indécis*. Nous attendions *oui* ou *surtout* pour *ajouté* chez les trois scribes. Ce n’est pas le cas chez le 3.
+- **Un *oui* qui tient à peu.** Chez le scribe 2, il devient *indécis* si l’on ôte une seule feuille pliée (trois sur douze ont cet effet), ou les seuls mots `dshedy` et `dchedy`.
+- **Une vérification qui échoue.** Les mots en `ch` ou `sh` qui manquent en tête de ligne devaient se retrouver derrière un signe lu *ajouté*. Chez les scribes 1 et 2, on n’en retrouve que la moitié. Chez le 3, les totaux sont proches, mais pas le détail.
+- **Ajouté après coup**, dans `apres_coup.py` : l’effet d’une feuille ou de quelques mots retirés, d’autres mots pris pour ordinaires, un cas défavorable pour chaque réserve du protocole, la même mesure pour d’autres signes et à d’autres places de la ligne, le bilan des mots de tête, un compte sans modèle, le mot coupé, le mot repris des lignes du dessus, le deuxième mot, quatre mots en exemple, et l’erreur de l’épreuve sur des scribes simulés.
+- **Ce que ces essais montrent.** Un mot en `ch` ou `sh` porte un `d`, un `y` ou un `s` de plus 58 à 72 fois sur 100 en tête de ligne, 1 à 4 fois à l’intérieur. Un signe lu *ajouté* ouvre 17, 17 et 22 lignes sur 100 chez les scribes 1, 2 et 3. Dans les paragraphes, `ychor` ouvre 15 lignes et n’est jamais ailleurs, alors que `chor` en ouvre 9 et se lit 199 fois ailleurs. Les parts restent approchées : chez des scribes simulés qui mettent le signe surtout devant `ch` ou `sh`, l’épreuve lit en moyenne jusqu’à 6 points de moins ou 10 points de plus que la vérité. Avec d’autres gestes, l’erreur peut être bien plus grande.
+- **Des pistes.** La même épreuve dit *oui* aussi pour un `t` ajouté chez le scribe 2. Après `daiin`, `dain`, `saiin` ou `sain` en tête de ligne, et après d’autres premiers mots sans `ch` ni `sh` au début, le deuxième commence par `ch` ou `sh` plus souvent que d’habitude. Un signe posé devant un texte déjà fixé n’explique pas cela. Et `cth`, `ckh`, `cph` et `cfh` sont trois à quatre fois plus rares que prévu dans le premier mot.
+- **Une erreur corrigée dans la méthode publiée.** Elle disait que `aiin` revient 459 fois dans ZL et 425 dans IT « dans tout le manuscrit ». C’est seulement dans les paragraphes.
+
+**Relecture.** Six autres instances de Claude ont cherché à casser le résultat, puis huit ont relu les textes. Deux d’entre elles ont refait les comptes d’après la méthode seule. Elles retrouvent les nombres publiés, à deux valeurs près, corrigées depuis. Aucune réponse n’a changé. Mais deux comptes d’après coup étaient gonflés, les cas défavorables étaient trop doux, et plusieurs phrases allaient trop loin. Tout cela a été corrigé avant la publication.
+
+Aucun lecteur humain indépendant n’a relu ce travail.
+
+La page des règles reçoit ce résultat à la règle 4, dans le tableau, dans la liste des épreuves et dans « Ce qui ne prouve pas une règle ». `docs/PISTES.md` reçoit une décision datée. Les guides comptent maintenant 167 études.
+
+## 24 décembre 2026 UTC · Étude 166, « `p` et `f` vont-ils là où il y a de la place au-dessus ? »
+
+Troisième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md) : `p` et `f` se pressent dans la première ligne des paragraphes. Est-ce parce qu’il y reste de la place au-dessus ?
+
+- **Avant le calcul.** Le [protocole](../research/2026-12-24-place-au-dessus/PROTOCOLE.md), l’étalonnage et deux programmes ont été publiés sur une branche au commit `4c1f828e`. D’autres instances de Claude les avaient critiqués, sur des copies aux mots mélangés. Les pages étaient connues. La réponse l’était pour les premières lignes du scribe 3, qui servent de contrôle. Le protocole raconte deux fuites : l’une a dévoilé en partie la question 5, l’autre laissait deviner un petit surplus chez le scribe 1.
+- **Résultat.** Oui dans la première ligne, chez les scribes 1 et 2 : `p` et `f` y ont plus de place au-dessus d’eux que `k` et `t` de la même ligne. Habitude de position retirée, il reste 18,4 centièmes d’interligne [5,6 à 32,1] chez le 1 et 8,9 [2,8 à 18,7] chez le 2 dans ZL, 18,3 et 9,2 dans IT. Sous du texte seulement, l’épreuve reste indécise chez le 2 : c’est la place, ou le fait de n’avoir rien au-dessus, on ne sait pas lequel. Chez le scribe 3, la place au-dessus de la lettre pourrait suffire à expliquer que `p` et `f` soient si rares dans ses autres lignes. Un second programme donne les mêmes comptes et les mêmes réponses. La règle 8 garde trois preuves sur quatre.
+- **Dix réponses.** Quatre *oui*, une *la place de la lettre pourrait suffire*, cinq *indécis*. Trois attentes étaient fausses : *sans doute indécis* pour le scribe 1, *non* à la question 4 (b), *oui* à la question 5.
+- **Un résultat fragile.** Chez le scribe 1, le *oui* repose sur quinze lignes, dont cinq vont dans l’autre sens. Il suffit de retirer la f20r.5 ou la f23r.4 pour que la réponse devienne *indécise*. Chez le scribe 2, il suffit de retirer la page f82v et ses trois lignes.
+- **Un *oui* qui ne suffit pas.** Dans les autres lignes du scribe 3, la réponse est *oui* aussi. Mais un témoin ajouté après coup, la place au-dessous de la ligne, y trouve à peu près autant de surplus, alors que la place n’y sert à rien. Dans les premières lignes, ce témoin reste près de zéro chez les trois scribes.
+- **Ajouté après coup**, dans `apres_coup.py` : l’effet d’une ligne, d’une page ou d’une feuille retirée, la place au-dessous, les grandes lettres selon la distance du texte au-dessus, la hauteur des mots selon leur grande lettre, d’autres façons de compter aux questions 2, 3 et 4, les endroits larges des autres lignes, l’arrêt de `p` et `f` au bout de la première ligne, et les queues qui tombent sur les `k` et les `t`.
+- **Ce que ces essais montrent.** Sous un texte proche, `p` et `f` sont presque absents de la première ligne : 2 grandes lettres sur 88 chez les scribes 1 et 2. Ils reviennent quand ce texte s’éloigne ou s’arrête. Et ils s’arrêtent net au bout de la ligne, là où la marge la coupe : celui qui les a choisis savait sur quelle ligne ils tombaient.
+- **Une piste.** Une queue venue du dessus tombe presque deux fois moins souvent sur la boucle gauche d’un `t` que sur les autres lettres. Les `k` écrits là seraient-ils des `t` mal lus ? Huit `k` du scribe 1 que le calcul place sous une queue ont été regardés sur des photos du dépôt, sans le faire à l’aveugle : tous ont une jambe gauche simple.
+- **Des endroits larges qui ne le sont pas.** Dans les autres lignes des scribes 1 et 2, la carte voit plus d’un interligne et demi de place au-dessus de 81 grandes lettres. Sept se voient sur des photos du dépôt. Aucune n’a cette place : elle est prise par une feuille ou une racine peinte, un texte plus proche ou des mots absents de la carte. Les 74 autres n’ont pas été regardées.
+- **Gardé pour plus tard.** Chez les scribes 4 et 5, on n’a compté que les lignes et les grandes lettres, sans regarder les queues : ces pages attendent une épreuve.
+
+**Relecture.** Huit autres instances de Claude ont cherché des erreurs dans le résultat et dans les textes avant leur publication : cinq d’abord, puis trois sur les textes corrigés. Le calcul prévu n’a pas changé. Ce qui a été corrigé :
+
+- Un brouillon disait que la place ne suffit « sans doute pas » chez les scribes 1 et 2. Le protocole s’interdisait cette réponse, et un scribe simulé qui ne suit que la place donnerait presque les mêmes comptes. La phrase est retirée.
+- Le témoin de la place au-dessous n’était pas mesuré comme la place au-dessus. Il est refait, et c’est lui qui affaiblit le *oui* du scribe 3 dans les autres lignes. Un brouillon en concluait que ce *oui* « ne prouve rien » : c’était trop dire. Et un argument tiré de la corrélation des deux places était faux.
+- Les hauteurs selon la lettre étaient un peu gonflées par la façon de faire la moyenne. Elles sont refaites.
+- Une phrase du rapport était fausse. Une première ligne serrée a bien des `p` et des `f`, mais presque aucun sous le texte proche.
+
+Aucun lecteur humain indépendant n’a relu ce travail.
+
+La page des règles reçoit ce résultat à la règle 8, dans la liste des épreuves et dans les observations. `docs/PISTES.md` reçoit une décision datée. Les guides comptent maintenant 166 études.
+
+## 23 décembre 2026 UTC · Étude 165, « `m` et `g` viennent-ils faute de place ? »
+
+Deuxième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md) : `m` et `g` ferment-ils les lignes parce que le mot ne tenait plus ?
+
+- **Avant le calcul.** Le [protocole](../research/2026-12-23-place-a-droite/PROTOCOLE.md), l’étalonnage et deux programmes ont été publiés sur une branche au commit `8c5560ab`. D’autres instances de Claude avaient critiqué cinq versions, sur des copies aux fins de ligne mélangées. Les pages étaient connues. Le lien entre la place et `m` ou `g` ne l’était que par un petit essai, dans la fiche 21, et par des indices déjà publiés, cités dans le protocole.
+- **Résultat.** L’épreuve ne tranche pas : la faute de place n’est ni écartée comme cause principale, ni appuyée. Au bord, les mots en `m` ou `g` avaient autant de place que les autres : le score est de 47,7 dans ZL et de 47,6 dans IT, et 50 voudrait dire « aucune différence ». Leurs lignes vont un peu plus loin que les autres (44,7 et 44,5). Loin du bord, 12 lignes finissent ainsi pour 17,2 attendues dans ZL, 13 pour 17,4 dans IT : trop peu de lignes pour savoir. Un second programme donne les mêmes comptes et les mêmes réponses. La règle 5 garde trois preuves sur quatre, dont une à confirmer.
+- **Un résultat fragile.** Une ligne est « loin du bord » si elle s’arrête 50 à 150 pixels avant ses deux voisines. Avec 40 au lieu de 50, la faute de place aurait été écartée comme cause principale. À l’inverse, sans les 21 lignes qui, sur des photos, s’arrêtent près d’un dessin, `m` et `g` seraient rares loin du bord, et la conclusion resterait la même. La limite de 50 avait été fixée d’avance, et la réponse ne change pas.
+- **Ajouté après coup**, dans `apres_coup.py` : l’effet d’une feuille retirée ou d’une autre limite, la comparaison à nombre de signes égal, l’écart entre le scribe 1 et les deux autres, les fins de paragraphe à plus de 300 pixels du bord, les mots placés devant un dessin, les lignes courtes du scribe 1 visibles sur des photos, et des scribes simulés, pour voir lesquels donnent nos trois réponses.
+- **Ce que ces essais montrent.** La faute de place n’explique pas tout. Parmi les paragraphes qui s’arrêtent à plus de 300 pixels du bord, 15 % finissent par `m` ou `g` chez le scribe 1 et 8 % chez le 3. C’est neuf à dix fois plus que les mots à l’intérieur des lignes. Chez le scribe 1, un dessin est souvent plus près que le bord. Mais là où des photos montrent de la place, 6 lignes sur 38 finissent encore ainsi.
+- **Pas fait.** Le protocole annonçait que l’essai d’elenuvarova, sur la même question, serait ouvert après la publication. Cette session n’a pas eu accès à son dépôt.
+
+**Relecture avant publication.** Onze autres instances de Claude, en trois tours, ont cherché des erreurs dans le résultat. Plusieurs ont refait des comptes avec leurs propres programmes, et trouvent les mêmes. Aucun humain indépendant n’a relu. Corrections du premier tour :
+
+- La première version donnait une piste : loin du bord, le scribe 1 écrirait `m` et `g` comme ailleurs, les scribes 2 et 3 peu, que le paragraphe finisse ou non. En fin de paragraphe, c’était déjà connu (règle 9). Au milieu, cela ne tient pas : l’écart n’est plus net à 40 ou 60 pixels, et 21 des 23 lignes du scribe 1 visibles sur des photos s’arrêtent près d’un dessin.
+- Elle tirait des scribes simulés que `m` ne remplace pas `iin`. Avec l’autre façon de les simuler, ces scribes ne le disent plus. La conclusion repose maintenant sur deux comptes publiés avant le calcul.
+- Elle disait, comme le protocole, que 17 fins étaient attendues « si la place ne comptait pas ». Ces 17 supposent des lignes semblables au reste de la page. Même sans faute de place, on en attendrait moins.
+- Elle disait qu’un scribe qui raccourcit seulement les mots longs aurait « autant de place ». Le protocole disait le contraire.
+- Elle ne disait pas que `m` et `g` ferment des paragraphes très loin du bord.
+
+Corrections du second tour :
+
+- La deuxième version prenait 300 pixels pour « la place d’au moins huit signes ». Chez le scribe 1, un dessin est plus près dans 31 des 55 lignes visibles. La conclusion tient sans elles.
+- Elle comptait les mots placés devant un dessin sur moins de lignes que le reste du tableau, et en tirait un argument contre la faute de place. Sur les mêmes lignes, le scribe 1 met `m` ou `g` presque deux fois plus souvent devant un dessin qu’ailleurs dans la ligne, mais cinq fois moins qu’au bout. Ce fait ne tranche pas.
+- Elle ne disait pas que la réponse « loin du bord » change sans les lignes qui s’arrêtent près d’un dessin.
+
+Corrections du troisième tour :
+
+- La troisième version disait qu’un mot raccourci d’un signe expliquerait au plus la moitié des fins en `m` et `g` du scribe 3. Elle supposait que le mot raccourci ne dépassait plus du tout le bord. S’il pouvait encore dépasser de 40 pixels, ce compte n’écarte rien.
+- Elle disait que 21 lignes étaient arrêtées par un dessin. Les photos montrent seulement qu’il est proche. Dans 7 cas, il est plus à droite que la fin de la voisine la moins avancée.
+
+La page des règles reçoit ce résultat aux règles 5 et 9, dans la liste des épreuves et dans les observations. `docs/PISTES.md` reçoit une décision datée. Les guides comptent maintenant 165 études.
+
+## 23 décembre 2026 UTC · Étude 164, « Où s’applique la règle 6 ? »
+
+Première épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md) : où le scribe 1 évitait-il le signe du dessus ? Au début de la ligne surtout, aussi en reprenant après un dessin, ou partout ?
+
+- **Avant le calcul.** Le [protocole](../research/2026-12-23-signe-du-dessus/PROTOCOLE.md), l’étalonnage et deux programmes ont été publiés sur une branche au commit `b6409cf2`. D’autres instances de Claude les avaient relus sur des copies aux signes redistribués. Les pages étaient connues, pas ces comptes.
+- **Résultat.** Au milieu de la ligne, le scribe 1 n’évite pas le signe du dessus, selon les limites fixées d’avance : 246 répétitions pour 233 attendues dans ZL, 217 pour 211 dans IT. Après un dessin, l’épreuve ne tranche pas : 31 pour 37, et 33 pour 40. « Partout » est écarté. La règle 6 garde ses trois preuves sur quatre.
+- **Un résultat fragile après un dessin.** Avec le calcul du hasard de l’étude 163, on aurait lu « il évite ». Avec huit paires de lignes que la méthode écartait d’avance, « il n’évite pas ». Ces deux essais sont publiés, et le verdict ne change pas.
+- **Ajouté après coup**, dans `apres_coup.py` : l’effet de ces huit paires et d’une feuille retirée, ce que l’épreuve pouvait voir ou manquer, et un ordre entre les débuts de ligne des scribes 1 et 2 (`y`, `d`, `q`, puis `y`). Cet ordre avait été vu avant la publication du protocole, qui n’en parle pas. Chez le scribe 3, il n’a pas été compté.
+
+**Relecture avant publication.** Quatre autres instances de Claude ont cherché des erreurs dans le résultat. L’une a refait tous les comptes avec son propre programme et trouve les mêmes. Aucun humain indépendant n’a relu. Corrections principales :
+
+- La première version disait que l’ordre des lignes du scribe 3 n’avait pas été regardé. C’est faux : l’étude 163 en a publié un score global.
+- Elle ne parlait pas des huit paires écartées, qui changeraient le verdict.
+- « Au milieu, non » était trop fort : un scribe qui n’évite qu’une fois sur quatre aurait pu y passer inaperçu.
+- Elle disait qu’un ordre entre les débuts de ligne expliquerait une partie de la règle 6. Chez le scribe 1, il n’en explique presque rien.
+
+Deux autres instances ont relu la version corrigée. Elles ont fait préciser ce qui a été calculé après coup.
+
+La page des règles reçoit ce résultat à la règle 6, dans la liste des épreuves et dans l’observation sur les mots qui reviennent sous eux-mêmes. `docs/PISTES.md` reçoit une décision datée. Les guides comptent maintenant 164 études.
+
+## 22 décembre 2026 UTC · But du projet, étude 163 et page « Les règles des scribes »
+
+Le responsable du dépôt précise le but : expliquer comment le texte a été produit et prouver les règles que suivaient ses scribes, non le déchiffrer. La phrase est ajoutée en tête de `AGENTS.md`, de `README.md` et de `docs/REPRISE.md`. `docs/PISTES.md` reçoit une décision datée et une note sous « Ce qui constituerait un progrès décisif ». Aucun texte antérieur n’est réécrit.
+
+L’étude 163, `research/2026-12-22-regles-des-scribes/`, recompte quinze habitudes déjà connues, scribe par scribe, avec un seul programme. Le [protocole](../research/2026-12-22-regles-des-scribes/PROTOCOLE.md) et le programme ont été déposés avant le premier calcul (commit `f49d104b`), mais les pages et les effets étaient connus. Dix habitudes sont communes aux scribes 1, 2 et 3. Le fichier `detail.py`, écrit après les résultats, est exploratoire. Un défaut trouvé en cours de route, une ligne comparée à elle-même, est décrit dans `METHODS.md`.
+
+La page [Les règles des scribes](REGLES_DES_SCRIBES.md) réunit cette étude et les précédentes. Elle juge chaque règle sur quatre preuves : elle existe, elle est partagée, elle prédit, elle résiste aux autres explications. Sept règles ont les trois premières. Aucune n’a encore la quatrième.
+
+**Relecture avant publication.** Cinq autres instances de Claude ont cherché des erreurs dans la page et dans l’étude, puis deux autres ont essayé de réfuter leurs critiques. Aucun humain indépendant n’a relu. Corrections principales :
+
+- Le texte du procédé de l’étude 79 et celui de Timm et Schinner semblaient retrouver plusieurs règles. En fait, on les leur avait données.
+- Le mot qui suit un `l` servait d’exemple d’habitude commune. Là, au contraire, les scribes s’opposent.
+- `p` et `f` ne prennent pas simplement la place de `k` et `t` : `t` ne recule pas, et le compte ne tombe juste que chez le scribe 2.
+- L’épreuve « elle prédit » n’était prévue au protocole que pour deux règles. Pour les autres, elle a été ajoutée après coup, et la page le dit.
+
+Trois objections ont demandé un calcul, ajouté à `detail.py` : un autre découpage des signes, les mots peut-être coupés en deux et les paragraphes choisis par les transcripteurs. Les règles tiennent dans les trois cas.
+
+**Ajout du même jour.** La page publiée au commit `2432f242` donnait neuf règles. Une nouvelle lecture des études a montré des oublis. La règle 10 est ajoutée : un mot écrit seul près d’un dessin commence souvent par `o`, presque jamais par `q`. Elle vient de la [phase 23](../voynich_phase23/RAPPORT.md), dont le plan était écrit avant le calcul, sur des pages déjà connues, et d’un compte par scribe ajouté à `detail.py`. Elle s’approche des trois preuves, mais repose sur trop peu de feuilles. Le nombre de règles à trois preuves reste donc sept.
+
+Autres ajouts :
+
+- règle 1 : les suites de `i` et les deux familles de signes ([fiche 15](https://github.com/alxbouchard/voynich-research/issues/15#issuecomment-7837718654)) ;
+- règle 2 : le sens des cercles (étude 159) ;
+- règle 4 : l’essai de l’étude 84 ;
+- règles 5 et 9 : la longueur des lignes ;
+- règle 8 : la rareté de `e` après `p` et `f`, et l’idée d’une abréviation (étude 145) ;
+- les étoiles rouges et claires (étude 111) et trois procédés écartés (études 87 et 102, phase 47).
+
+Phrases publiées au commit `2432f242` et corrigées :
+
+- règle 1 : `m` ferme le mot 95 fois sur 100 dans IT, et non « au moins 96 » ;
+- règle 6 : un poème latin n’écarte l’effet du vers que pour les scribes 1 et 2 ;
+- règle 7 : la grande lettre ajoutée n’est pas « ce qui prédit le mieux ». Dans l’étude 81, un mélange de cette idée et du mot choisi tel quel fait un peu mieux ;
+- règle 8 : le blanc au-dessus n’explique sans doute qu’une partie de `p` et `f`, et un simple échange reste possible pour `cph` et `cfh` ;
+- « le scribe 3 marque le plus les bords de ligne » : vrai pour les règles 4 et 5, faux pour la 6 ;
+- « les bords du dessin ressemblent à ceux d’un espace ordinaire » : inexact, car le mot qui suit un dessin commence autrement ;
+- tableau : sauf pour la règle 8, les épreuves ajoutées lisent tous les signes placés au bord, pas seulement ceux de la règle. Avec ceux-ci seuls, elles réussissent souvent moins, mais toujours mieux que le hasard.
+
+Sept autres instances de Claude ont relu ces ajouts en trois fois avant leur publication. Leurs 102 remarques signalaient des erreurs, des formules trop fortes et des phrases peu claires. Aucun humain indépendant n’a relu.
+
+`docs/BILAN.md` compte maintenant 163 études. `NOTICE.md` et `README.md` disent que les études 162 et 163 ont été faites avec Claude (Anthropic). `tools/check_handoff.py` contrôle aussi les liens de la page.
+
+## 22 décembre 2026 UTC · Études 68, 75, 76, 78, 79 et 83 · Errata sur le texte de Timm et Schinner
+
+Le fichier de ce texte, écrit par un générateur sans message, commence par 35 lignes de commentaires et annonce des pages de 29 lignes. Ces études lisaient les commentaires comme du texte. Elles comptaient aussi 30 lignes par page, sauf la 75, qui coupe ce texte en blocs de dix lignes. Cinq rapports reçoivent un erratum daté, et celui de l’étude 75 une réserve. Rien d’autre n’y change : ni le texte d’origine, ni les tableaux, ni les scripts, ni les sorties. Passages concernés, à la révision [`718162a`](https://github.com/alxbouchard/voynich-research/tree/718162ac949b85c81b750e18c725ccce730adf2b) :
+
+- Étude 68, `research/2026-12-08-message-ou-generateur/RAPPORT.md`, lignes 77 et 81. Le générateur répète un mot deux fois de suite un peu moins souvent que le hasard (0,95 % contre 1,17 %), et non aussi souvent.
+- Étude 75, `research/2026-12-15-transposition/RAPPORT.md`, lignes 5, 46, 52 et 57. Réserve : le solveur n’a pas été relancé sans ces commentaires, car les textes latins et italiens dont il se sert ne sont pas dans le dépôt. On ne sait donc pas si le gain du générateur, mesuré face au même texte aux signes redistribués, égale toujours celui du Voynich. Les lignes sur cette étude dans `DECOUVERTES.md` et `docs/PISTES.md` reçoivent la même réserve.
+- Étude 76, `research/2026-12-16-repertoire/RAPPORT.md`, lignes 26, 43 et 60. Les répétitions immédiates de ce texte passent de 0,89 à 0,79 fois le hasard. Le Voynich va de 1,04 à 1,16, donc deux passages tiennent moins bien : la phrase « il se comporte comme le texte du générateur sans message » et la ligne « compatible avec toutes les mesures » du récapitulatif. Le rapport signalait déjà les commentaires, mais pas les mauvaises pages.
+- Étude 78, `research/2026-12-18-listes-et-nombres/RAPPORT.md`, lignes 5, 18, 22, 33 et 46. Dans le texte du générateur, le nombre de mots identiques à celui du dessous vaut 1,28 fois celui attendu par hasard, et non 1,61 fois. L’excès des pages B (1,68 et 1,70) n’est donc plus « égal à celui du générateur ». La ligne de cette étude dans `DECOUVERTES.md` reçoit la même précision.
+- Étude 79, `research/2026-12-19-fabrication/RAPPORT.md`, ligne 51. Ce texte passe toujours 6 mesures sur 11, mais pas les mêmes.
+- Étude 83, `research/2027-01-02-signes-interchangeables/RAPPORT.md`, ligne 27. Dans ce texte, la dépendance entre mots voisins vaut 0,079 avant la fusion des signes et 0,059 après, et non 0,143 et 0,107. Elle baisse encore.
+
+Aucun verdict ne change. Les règles de décision des études 68, 76, 78 et 79 ne font pas intervenir ce texte, et celle de l’étude 83 donne le même résultat. Dans l’étude 75, ce texte sert à expliquer le gain, pas à rendre le verdict. Les [valeurs avant et après correction](../research/2026-12-21-espaces-douteux/TIMM.json) viennent des fonctions d’origine. Avec l’ancienne façon de lire le fichier, elles redonnent les valeurs publiées que ces errata corrigent. Les fichiers `RAPPORT.md`, `METHODS.md`, `timm.py` et `TIMM.json` de l’étude 162 sont complétés en conséquence.
+
+L’étude 77 fait les deux mêmes erreurs, mais ses chiffres pour ce texte bougent à peine. Elle n’a donc pas reçu d’erratum. Le solveur de la 68 lit ce texte comme la 75 et n’a pas été relancé non plus : ses résultats pour ce texte ne sont pas revérifiés. Le bilan général ne change pas.
+
+## 22 décembre 2026 UTC · Étude 162 · Correction de la conclusion
+
+L’étude 162 disait que l’écart entre le Voynich B et le procédé de copie se ferme quand on recolle les espaces douteux de ZL. Cela ne vaut que pour le total, et surtout face à la version 7 du procédé. Les versions 6 et 7 du procédé tirent plus des trois quarts de leur lien entre mots voisins de couples où un mot a pu être coupé en deux. Sur les autres couples, le manuscrit garde dans les pages B de 0,08 à 0,10 bit par mot, et le procédé de 0,01 à 0,05 en moyenne avec ses douze réglages publiés. Cet écart vient en grande partie des couples de deux mots longs, d’au moins cinq caractères chacun. Si la version 7 applique toujours sa règle d’accord entre mots voisins, au lieu de 28 fois sur 100, elle rejoint le manuscrit sur la somme de tous les autres couples, mais pas sur l’apport des couples de deux mots longs. Son lien entre mots longs et fréquents est alors aussi fort que dans le manuscrit. Mais elle a environ deux fois moins de ces couples, et son lien est trop fort quand un des deux mots est plus court. Ce réglage a été choisi après coup. La force de ce lien ne suffit donc pas à séparer le manuscrit d’un texte fabriqué.
+
+Passages remplacés, à la révision [`5f4022a`](https://github.com/alxbouchard/voynich-research/tree/5f4022aae2b479e07a0e54a1cea383b66afe3ed4/research/2026-12-21-espaces-douteux) :
+
+- `RAPPORT.md`, lignes 5, 98, 103 et 104, `METHODS.md`, lignes 5 et 108, et `DECOUVERTES.md`, ligne 124 : la conclusion.
+- `RAPPORT.md`, ligne 51, et `METHODS.md`, lignes 19 et 73 : le texte de Timm et Schinner était lu avec ses commentaires et de mauvaises pages.
+- `METHODS.md`, lignes 28 à 30 : la formule écrite n’était pas celle du programme, qui était juste.
+- Les autres passages sont listés dans le rapport et la méthode.
+
+D’autres études lisent le texte de Timm et Schinner avec ses commentaires. Cette correction n’a pas modifié leurs rapports. Les études 68, 76, 78, 79 et 83 ont ensuite reçu un erratum, et l’étude 75 une réserve (entrée ci-dessus).
+
+- L’étude 83 (`research/2027-01-02-signes-interchangeables/fusion.py`, lignes 84 et 85, et `RAPPORT.md`, ligne 27). Avec les vraies pages, ses chiffres pour ce texte changent, mais pas sa conclusion.
+- Les études 68, 75, 76, 77, 78 et 79. Le rapport de l’étude 76 le signalait déjà pour son propre calcul. Les mesures des études 68, 76, 77, 78 et 79 ont été refaites avec les vraies pages. Elles changent pour ce texte, mais pas les verdicts sur le manuscrit. Les solveurs des études 68 et 75 n’ont pas été relancés.
+- Deux phrases ne tiennent plus. L’étude 68 (`research/2026-12-08-message-ou-generateur/RAPPORT.md`, ligne 81) disait que le générateur répète un mot aussi souvent que le hasard : c’est 0,81 fois autant. L’étude 78 (`research/2026-12-18-listes-et-nombres/RAPPORT.md`, ligne 22) disait l’excès vertical des pages B égal à celui du générateur, qui tombe de 1,61 à 1,28. Le compte de l’étude 79 (6 mesures sur 11) reste juste, mais pas avec les mêmes mesures.
+
+[Rapport corrigé](../research/2026-12-21-espaces-douteux/RAPPORT.md#correction) · [Methods](../research/2026-12-21-espaces-douteux/METHODS.md#corrections). Les scripts, les sorties et les valeurs des tableaux de la première version n’ont pas été modifiés. Une ligne est ajoutée au premier tableau. Cinq scripts et leurs sorties s’ajoutent au dossier. La correction vient de l’assistant IA qui avait écrit l’étude, après plusieurs relectures par d’autres instances de cet assistant. Aucun humain indépendant ne l’a relue. Le bilan général ne change pas : aucune langue, aucune clé et aucune traduction ne sont établies.
+
+## 21 décembre 2026 UTC · Étude 162 · Le Voynich enchaîne-t-il ses mots plus que le texte fabriqué ?
+
+[Rapport](../research/2026-12-21-espaces-douteux/RAPPORT.md) · [Note écrite avant le calcul](../research/2026-12-21-espaces-douteux/AVANT.md) · [Methods](../research/2026-12-21-espaces-douteux/METHODS.md). Étude exploratoire, faite après coup sur la mesure de l’étude 83 et les versions 6 et 7 du procédé de copie de l’étude 82. La note préalable n’a pas été commitée avant le calcul. Le traitement des espaces douteux a été ajouté au vu des premiers résultats. Aucun rapport antérieur n’a été modifié. Le numéro 162 était le premier libre sur `main`. Les propositions [10](https://github.com/alxbouchard/voynich-research/pull/10) et [41](https://github.com/alxbouchard/voynich-research/pull/41), encore ouvertes, l’utilisent aussi. À l’intégration, chaque étude prend le premier numéro libre.
+
 ## 20 décembre 2026 UTC · Round 8 bis · Un seuil ajusté sur 800 autres livres
 
 Sur proposition d’Alex, les 800 cas ouverts du Round 8 ont servi au choix d’un seuil unique pour une seconde épreuve interne. [Engagement du protocole et du seuil](https://github.com/alxbouchard/voynich-research/commit/9c8573d03b8689249c4ee11620b3a20a9fe0bc55) · [800 prédictions masquées](https://github.com/alxbouchard/voynich-research/commit/d879a409bd1ec76276c023345a40bc7237f02b79) · [Levée et contrôles réussis](https://github.com/alxbouchard/voynich-research/commit/affa2545182cbfbf25c294ca94cb0791d97525c2) · [Comparaison au manuscrit](https://github.com/alxbouchard/voynich-research/commit/837b2b341460dfc824f2e6e3065dd21cf31400d1).

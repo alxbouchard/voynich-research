@@ -1,0 +1,780 @@
+{
+ "ZL": {
+  "chaque face, avec sa marge": {
+   "plantes": {
+    "même face": [
+     1.1743,
+     1.1375,
+     1.2123
+    ],
+    "autre face": [
+     1.1131,
+     1.0644,
+     1.1639
+    ]
+   },
+   "sans plante": {
+    "même face": [
+     1.1148,
+     1.0539,
+     1.1793
+    ],
+    "autre face": [
+     1.1107,
+     1.0462,
+     1.1793
+    ]
+   },
+   "scribe 1, plantes": {
+    "même face": [
+     1.1854,
+     1.1431,
+     1.2292
+    ],
+    "autre face": [
+     1.1042,
+     1.0482,
+     1.1632
+    ]
+   },
+   "scribe 2, plantes": {
+    "même face": [
+     1.1152,
+     1.078,
+     1.1537
+    ],
+    "autre face": [
+     1.1603,
+     1.0673,
+     1.2614
+    ]
+   },
+   "scribe 3, étoiles": {
+    "même face": [
+     1.1412,
+     1.0567,
+     1.2326
+    ],
+    "autre face": [
+     1.1448,
+     1.0601,
+     1.2362
+    ]
+   },
+   "scribe 2, bains": {
+    "même face": [
+     1.0539,
+     1.0146,
+     1.0948
+    ],
+    "autre face": [
+     1.0322,
+     0.9683,
+     1.1003
+    ]
+   }
+  },
+  "feuillets qui penchent vers la même face": {
+   "scribe 1, plantes": [
+    30,
+    45
+   ],
+   "scribe 2, plantes": [
+    3,
+    10
+   ],
+   "scribe 3, étoiles": [
+    5,
+    11
+   ],
+   "scribe 2, bains": [
+    5,
+    9
+   ]
+  },
+  "sans une feuille pliée, du plus petit au plus grand rapport": {
+   "plantes": [
+    1.0463,
+    1.0619
+   ],
+   "sans plante": [
+    1.0003,
+    1.009
+   ],
+   "scribe 1, plantes": [
+    1.0637,
+    1.0823
+   ]
+  },
+  "à ces distances": {
+   "1 à 4 lignes": {
+    "plantes": [
+     1.0568,
+     0.9837,
+     1.1354
+    ],
+    "sans plante": [
+     1.0516,
+     0.9511,
+     1.1627
+    ],
+    "scribe 1, plantes": [
+     1.0722,
+     0.9835,
+     1.169
+    ]
+   },
+   "5 à 8 lignes": {
+    "plantes": [
+     1.0461,
+     0.9877,
+     1.108
+    ],
+    "sans plante": [
+     1.0087,
+     0.9639,
+     1.0555
+    ],
+    "scribe 1, plantes": [
+     1.0672,
+     1.0001,
+     1.1389
+    ]
+   },
+   "9 à 14 lignes": {
+    "plantes": [
+     1.0853,
+     1.0131,
+     1.1626
+    ],
+    "sans plante": [
+     1.0058,
+     0.9782,
+     1.0341
+    ],
+    "scribe 1, plantes": [
+     1.1075,
+     1.0302,
+     1.1905
+    ]
+   }
+  },
+  "feuillet comparé à une page coupée": {
+   "plantes": {
+    "au milieu": [
+     1.0304,
+     0.9695,
+     1.0951
+    ],
+    "à un paragraphe": [
+     1.0304,
+     0.9622,
+     1.1034
+    ]
+   },
+   "sans plante": {
+    "au milieu": [
+     1.003,
+     0.9843,
+     1.022
+    ],
+    "à un paragraphe": [
+     0.9913,
+     0.9735,
+     1.0093
+    ]
+   },
+   "scribe 1, plantes": {
+    "au milieu": [
+     1.0449,
+     0.9747,
+     1.1202
+    ],
+    "à un paragraphe": [
+     1.0429,
+     0.9612,
+     1.1315
+    ]
+   }
+  },
+  "plantes : scribe 1 comparé au scribe 2": [
+   1.1169,
+   1.038,
+   1.2018
+  ],
+  "mots battus, place exacte dans la ligne": {
+   "plantes": {
+    "rapport moyen de 20": 0.9979,
+    "le plus grand": 1.0131
+   },
+   "sans plante": {
+    "rapport moyen de 20": 0.9996,
+    "le plus grand": 1.0029
+   },
+   "scribe 1, plantes": {
+    "rapport moyen de 20": 0.9968,
+    "le plus grand": 1.0207
+   }
+  },
+  "signes faciles à confondre réunis": {
+   "plantes": [
+    1.0456,
+    1.0078,
+    1.0848
+   ],
+   "sans plante": [
+    1.0039,
+    0.9849,
+    1.0233
+   ],
+   "scribe 1, plantes": [
+    1.061,
+    1.0188,
+    1.105
+   ]
+  },
+  "autres hauteurs": {
+   "1": {
+    "plantes": [
+     1.0538,
+     1.0117,
+     1.0977
+    ],
+    "sans plante": [
+     1.0031,
+     0.9857,
+     1.0207
+    ],
+    "scribe 1, plantes": [
+     1.0746,
+     1.0282,
+     1.1231
+    ]
+   },
+   "4": {
+    "plantes": [
+     1.0512,
+     1.0096,
+     1.0945
+    ],
+    "sans plante": [
+     1.0031,
+     0.9859,
+     1.0206
+    ],
+    "scribe 1, plantes": [
+     1.0704,
+     1.0245,
+     1.1184
+    ]
+   },
+   "6": {
+    "plantes": [
+     1.0527,
+     1.0109,
+     1.0962
+    ],
+    "sans plante": [
+     1.0033,
+     0.9862,
+     1.0207
+    ],
+    "scribe 1, plantes": [
+     1.0698,
+     1.0234,
+     1.1183
+    ]
+   },
+   "12": {
+    "plantes": [
+     1.0571,
+     1.0152,
+     1.1007
+    ],
+    "sans plante": [
+     1.0028,
+     0.9853,
+     1.0207
+    ],
+    "scribe 1, plantes": [
+     1.0714,
+     1.0253,
+     1.1195
+    ]
+   },
+   "16": {
+    "plantes": [
+     1.0572,
+     1.0141,
+     1.1022
+    ],
+    "sans plante": [
+     1.0031,
+     0.9839,
+     1.0226
+    ],
+    "scribe 1, plantes": [
+     1.0704,
+     1.0227,
+     1.1203
+    ]
+   }
+  },
+  "repère pris dans le même cahier": {
+   "scribe 1, plantes": {
+    "feuilles": 22,
+    "même face": [
+     1.1587,
+     1.114,
+     1.2053
+    ],
+    "autre face": [
+     1.0753,
+     1.0225,
+     1.1308
+    ],
+    "rapport": [
+     1.0776,
+     1.0305,
+     1.1269
+    ]
+   },
+   "scribe 3, étoiles": {
+    "feuilles": 6,
+    "même face": [
+     1.1136,
+     1.0278,
+     1.2065
+    ],
+    "autre face": [
+     1.1202,
+     1.033,
+     1.2147
+    ],
+    "rapport": [
+     0.9941,
+     0.9654,
+     1.0237
+    ]
+   }
+  }
+ },
+ "IT": {
+  "chaque face, avec sa marge": {
+   "plantes": {
+    "même face": [
+     1.1763,
+     1.1411,
+     1.2125
+    ],
+    "autre face": [
+     1.108,
+     1.0625,
+     1.1554
+    ]
+   },
+   "sans plante": {
+    "même face": [
+     1.1176,
+     1.0572,
+     1.1813
+    ],
+    "autre face": [
+     1.1115,
+     1.0481,
+     1.1788
+    ]
+   },
+   "scribe 1, plantes": {
+    "même face": [
+     1.1873,
+     1.1473,
+     1.2287
+    ],
+    "autre face": [
+     1.0984,
+     1.0462,
+     1.1533
+    ]
+   },
+   "scribe 2, plantes": {
+    "même face": [
+     1.1188,
+     1.0631,
+     1.1775
+    ],
+    "autre face": [
+     1.1574,
+     1.0523,
+     1.273
+    ]
+   },
+   "scribe 3, étoiles": {
+    "même face": [
+     1.1429,
+     1.06,
+     1.2323
+    ],
+    "autre face": [
+     1.1458,
+     1.0652,
+     1.2325
+    ]
+   },
+   "scribe 2, bains": {
+    "même face": [
+     1.058,
+     1.0096,
+     1.1086
+    ],
+    "autre face": [
+     1.031,
+     0.9674,
+     1.0987
+    ]
+   }
+  },
+  "feuillets qui penchent vers la même face": {
+   "scribe 1, plantes": [
+    32,
+    45
+   ],
+   "scribe 2, plantes": [
+    3,
+    10
+   ],
+   "scribe 3, étoiles": [
+    5,
+    11
+   ],
+   "scribe 2, bains": [
+    6,
+    9
+   ]
+  },
+  "sans une feuille pliée, du plus petit au plus grand rapport": {
+   "plantes": [
+    1.0541,
+    1.0677
+   ],
+   "sans plante": [
+    1.0025,
+    1.0108
+   ],
+   "scribe 1, plantes": [
+    1.0724,
+    1.0888
+   ]
+  },
+  "à ces distances": {
+   "1 à 4 lignes": {
+    "plantes": [
+     1.0553,
+     0.975,
+     1.1424
+    ],
+    "sans plante": [
+     1.0524,
+     0.9508,
+     1.1648
+    ],
+    "scribe 1, plantes": [
+     1.0636,
+     0.969,
+     1.1674
+    ]
+   },
+   "5 à 8 lignes": {
+    "plantes": [
+     1.0583,
+     0.9988,
+     1.1213
+    ],
+    "sans plante": [
+     1.0077,
+     0.9611,
+     1.0565
+    ],
+    "scribe 1, plantes": [
+     1.088,
+     1.0228,
+     1.1574
+    ]
+   },
+   "9 à 14 lignes": {
+    "plantes": [
+     1.0858,
+     1.0149,
+     1.1617
+    ],
+    "sans plante": [
+     1.0074,
+     0.9805,
+     1.035
+    ],
+    "scribe 1, plantes": [
+     1.1035,
+     1.025,
+     1.1881
+    ]
+   }
+  },
+  "feuillet comparé à une page coupée": {
+   "plantes": {
+    "au milieu": [
+     1.0343,
+     0.9767,
+     1.0954
+    ],
+    "à un paragraphe": [
+     1.0303,
+     0.9597,
+     1.106
+    ]
+   },
+   "sans plante": {
+    "au milieu": [
+     1.0042,
+     0.9882,
+     1.0205
+    ],
+    "à un paragraphe": [
+     0.9919,
+     0.9744,
+     1.0096
+    ]
+   },
+   "scribe 1, plantes": {
+    "au milieu": [
+     1.0509,
+     0.9861,
+     1.1199
+    ],
+    "à un paragraphe": [
+     1.0459,
+     0.961,
+     1.1383
+    ]
+   }
+  },
+  "plantes : scribe 1 comparé au scribe 2": [
+   1.1182,
+   1.0023,
+   1.2475
+  ],
+  "mots battus, place exacte dans la ligne": {
+   "plantes": {
+    "rapport moyen de 20": 0.9962,
+    "le plus grand": 1.0198
+   },
+   "sans plante": {
+    "rapport moyen de 20": 0.9994,
+    "le plus grand": 1.0059
+   },
+   "scribe 1, plantes": {
+    "rapport moyen de 20": 0.9971,
+    "le plus grand": 1.022
+   }
+  },
+  "signes faciles à confondre réunis": {
+   "plantes": [
+    1.0476,
+    1.0111,
+    1.0854
+   ],
+   "sans plante": [
+    1.0056,
+    0.9867,
+    1.0248
+   ],
+   "scribe 1, plantes": [
+    1.0615,
+    1.0201,
+    1.1046
+   ]
+  },
+  "autres hauteurs": {
+   "1": {
+    "plantes": [
+     1.0619,
+     1.0185,
+     1.1071
+    ],
+    "sans plante": [
+     1.0049,
+     0.988,
+     1.022
+    ],
+    "scribe 1, plantes": [
+     1.0839,
+     1.0364,
+     1.1335
+    ]
+   },
+   "4": {
+    "plantes": [
+     1.06,
+     1.0162,
+     1.1057
+    ],
+    "sans plante": [
+     1.0055,
+     0.9889,
+     1.0224
+    ],
+    "scribe 1, plantes": [
+     1.081,
+     1.0335,
+     1.1306
+    ]
+   },
+   "6": {
+    "plantes": [
+     1.0627,
+     1.0197,
+     1.1076
+    ],
+    "sans plante": [
+     1.0051,
+     0.9886,
+     1.0218
+    ],
+    "scribe 1, plantes": [
+     1.08,
+     1.0321,
+     1.1301
+    ]
+   },
+   "12": {
+    "plantes": [
+     1.0679,
+     1.0241,
+     1.1135
+    ],
+    "sans plante": [
+     1.0048,
+     0.9874,
+     1.0224
+    ],
+    "scribe 1, plantes": [
+     1.0816,
+     1.0333,
+     1.1322
+    ]
+   },
+   "16": {
+    "plantes": [
+     1.0695,
+     1.0247,
+     1.1164
+    ],
+    "sans plante": [
+     1.0059,
+     0.9867,
+     1.0255
+    ],
+    "scribe 1, plantes": [
+     1.0813,
+     1.0318,
+     1.1332
+    ]
+   }
+  },
+  "repère pris dans le même cahier": {
+   "scribe 1, plantes": {
+    "feuilles": 22,
+    "même face": [
+     1.1607,
+     1.1145,
+     1.2089
+    ],
+    "autre face": [
+     1.07,
+     1.0194,
+     1.1231
+    ],
+    "rapport": [
+     1.0848,
+     1.0362,
+     1.1356
+    ]
+   },
+   "scribe 3, étoiles": {
+    "feuilles": 6,
+    "même face": [
+     1.1171,
+     1.0321,
+     1.209
+    ],
+    "autre face": [
+     1.1234,
+     1.0402,
+     1.2132
+    ],
+    "rapport": [
+     0.9944,
+     0.9669,
+     1.0227
+    ]
+   }
+  }
+ },
+ "une feuille pliée retirée : combien de fois chaque réponse": {
+  "plantes": {
+   "elle baisse": 29
+  },
+  "sans plante": {
+   "elle passe": 12
+  },
+  "la part qui s'arrête, avec ou sans plante": {
+   "pas de différence sûre": 22,
+   "plus grande avec les plantes": 19
+  },
+  "plantes, les habitudes changent": {
+   "True": 16,
+   "False": 13
+  }
+ },
+ "ce qui change, dans les pages de plantes": {
+  "baisse au moins égale à": 1.055,
+  "mots, au plus": 1.2294,
+  "sur 40 textes": {
+   "Macer, un chapitre par page": {
+    "baissent autant": 0,
+    "et leurs mots changent aussi peu": 0
+   },
+   "Pline, un chapitre par page": {
+    "baissent autant": 3,
+    "et leurs mots changent aussi peu": 0
+   },
+   "recettes de Munich, un chapitre par page": {
+    "baissent autant": 2,
+    "et leurs mots changent aussi peu": 1
+   },
+   "à chaque page": {
+    "baissent autant": 40,
+    "et leurs mots changent aussi peu": 0
+   },
+   "à chaque page, plus faible": {
+    "baissent autant": 40,
+    "et leurs mots changent aussi peu": 32
+   },
+   "moitié page, moitié feuillet": {
+    "baissent autant": 38,
+    "et leurs mots changent aussi peu": 20
+   },
+   "à chaque feuillet": {
+    "baissent autant": 0,
+    "et leurs mots changent aussi peu": 0
+   },
+   "peu à peu": {
+    "baissent autant": 0,
+    "et leurs mots changent aussi peu": 0
+   },
+   "recopie sur la page": {
+    "baissent autant": 23,
+    "et leurs mots changent aussi peu": 0
+   }
+  }
+ }
+}

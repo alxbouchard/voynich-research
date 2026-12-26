@@ -56,6 +56,8 @@ Contrôle ajouté après les résultats des pages B, inscrit au protocole avant 
 
 Un texte fabriqué sans message gagne autant que le Voynich quand on compare ses mots à des mots aux signes redistribués. Ce gain mesure donc une seule chose : les mots ne sont pas des tirages au hasard de signes. C'est vrai du Voynich comme du générateur, et connu depuis longtemps. Ce qui distingue un vrai message, c'est le niveau atteint : 2,6 à 2,8 bits. Le Voynich et le générateur restent ensemble entre 3,4 et 4,1. [Résultats](RESULTATS_ANAGRAMMES.json) · [générateur](RESULTATS_GENERATEUR.json)
 
+**Réserve ajoutée le 22 décembre 2026** (date réelle, contrairement à [celles de cette étude](../../docs/JOURNAL.md#correction-sur-les-dates-des-études-de-décembre)). Le verdict ne change pas : le critère compare le Voynich à ses témoins, pas au générateur. Mais le fichier du texte de Timm et Schinner commence par 35 lignes de commentaires (sur 1 235), et cette étude les lisait comme du texte. Le solveur n'a pas été relancé sans ces lignes, car les textes latins et italiens dont il se sert ne sont pas dans le dépôt. Les valeurs du générateur, dans le tableau ci-dessus, ne sont donc pas revérifiées : on ne sait pas s'il gagne toujours autant que le Voynich. L'explication du gain par la régularité des mots, juste au-dessus et au début du rapport, en dépend et reste à confirmer. [Détail de l'erreur](../2026-12-21-espaces-douteux/RAPPORT.md#autres-etudes)
+
 ## Ce que cet essai n'établit pas
 
 - Quatre ordres fixes seulement. Les transpositions par colonnes, par grille, ou sur des blocs plus longs que le mot ne sont pas couvertes.

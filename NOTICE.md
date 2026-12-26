@@ -38,11 +38,11 @@ Les études 90 à 101 réutilisent les [relevés de Bystroushaak et RemoteFox](h
 
 Les [études 102 à 108](research/2026-12-14-blancs-au-hasard/BILAN.md) décrivent les transcriptions et les données de comparaison dans [les sources](docs/SOURCES.md). Elles renvoient notamment à la bibliothèque de Yale, à la Bayerische Staatsbibliothek, aux relevés calendaires d’Erik Drigsdahl et au [travail de Daniel Bourdeau sur les lettres de Milan](https://cyphersolver.com/visconti1446.html). Le diagramme du cercle des Gémeaux est une reconstruction schématique. Les archives de livres, les originaux des images et les transcriptions milanaises intégrales ne sont pas joints à ces travaux. Les essais de tables s’inspirent du [chiffre Naibbe de Michael Greshko](https://www.michaelgreshko.com/naibbe-cipher).
 
-Recherche exploratoire assistée par ChatGPT/Codex et, pour les seize études des 8 et 9 décembre, par Claude (Anthropic). Les contrôles internes de calcul ne constituent pas une évaluation par les pairs ou une lecture indépendante par un spécialiste humain.
+Recherche exploratoire assistée par ChatGPT/Codex et, pour les seize études des 8 et 9 décembre, par Claude (Anthropic). Les études 162 à 180, du 21 au 26 décembre, ont aussi été faites avec Claude (Anthropic). Les contrôles internes de calcul ne constituent pas une évaluation par les pairs ou une lecture indépendante par un spécialiste humain.
 
 Pour les [études 109 à 112](research/2026-12-14-deux-voix/BILAN.md), les coordonnées dérivées de [la carte de Ryan Allen](https://ryanallen.com/voynich/glyph-map.html) restent sous [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). La transformation en positions médianes est décrite dans [la méthode](research/2026-12-14-deux-voix/METHODS.md). Les autres coordonnées des centres proviennent de relevés visuels assistés par IA sur les images de Beinecke MS 408, Yale University Library. Les photos sont référencées par liens. Voir les [sources](docs/SOURCES.md) pour les éditions, les références historiques, le signalement du rapprochement lunaire et les témoins latins.
 
-Les [études 113 à 115](research/2026-12-14-herbier-en-vers/BILAN.md) donnent les [références et crédits](docs/SOURCES.md#études-113-à-115-du-14-décembre-2026) des comparaisons astronomiques ainsi que les liens vers les scans de Yale University Library et de la Wellcome Collection. Les relevés des six vues de l’herbier sont des transcriptions de travail assistées par IA. Pour les passages de l’édition latine repris sous forme normalisée et indexée, voir [les crédits à Wikisource latin et à Corpus Corporum, Université de Zurich](research/2026-11-18-opcheor-paralleles/latin/SOURCE.md), et [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+Les [études 113 à 115](research/2026-12-14-herbier-en-vers/BILAN.md) donnent les [références et crédits](docs/SOURCES.md#études-113-à-115-du-14-décembre-2026) des comparaisons astronomiques ainsi que les liens vers les scans de Yale University Library et de la Wellcome Collection. Les relevés des six vues de l’herbier sont des transcriptions de travail assistées par IA. Pour les passages de l’édition latine repris sous forme normalisée et indexée, voir [les crédits à Wikisource latin et à Corpus Corporum, Université de Zurich](research/2026-11-18-opcheor-paralleles/latin/SOURCE.md), et [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). L’[étude 168](research/2026-12-24-dernier-mot/METHODS.md) fait des comptes sur ce même texte, le poème latin *Macer floridus*, sans le copier.
 
 Les [études 116 à 118](research/2026-12-14-cle-hebraique/BILAN.md) indiquent [sources et crédits](docs/SOURCES.md#études-116-à-118-du-14-décembre-2026). Les droits sur les images de Yale, de la Biblioteca Apostolica Vaticana et des Walters ainsi que les éditions hébraïques restent ceux des sources indiquées. Aucune collection d’images ni édition hébraïque intégrale n’est reproduite.
 
@@ -119,6 +119,50 @@ L’[étude 145](research/2026-12-15-lettres-abregees/METHODS.md) crédite Micha
 L’[étude 156](research/2026-12-15-formes-et-legendes/METHODS.md) reprend une définition et compare les résultats à ceux de Paul Stark et Claude Opus 5.5, [*A copying procedure, unlikely a cipher: 249 controlled tests on the Voynich Manuscript*](https://github.com/MisterQokedy/project-voynich/blob/43e5e04d2db3498185b21b2667a50c82856d7b90/README.md), 2026. Le [crédit des auteurs](https://github.com/MisterQokedy/project-voynich/blob/43e5e04d2db3498185b21b2667a50c82856d7b90/LICENSE-TEXT.md) indique la version 1.1 et la licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) du texte. La présentation du dépôt consulté indique 1.2. Les calculs sont réécrits, puis étendus à une comparaison conditionnelle sans ordre. Le catalogue externe n’est pas redistribué. Les deux études utilisent des transcriptions de [voynich.nu](https://www.voynich.nu/) avec les attributions d’origine.
 
 Les détails du Lion et de la lettre de Marci consultés en [étude 157](research/2026-12-15-deux-couronnes/LIVRE_ET_INTERPRETE.md) proviennent de la Beinecke Rare Book & Manuscript Library, Yale University, MS 408 et MS 408A. Les liens d’image et les empreintes des réponses sont fournis dans les notices respectives.
+
+### Étude 169
+
+L’[étude 169](research/2026-12-25-scribes-de-nuremberg/METHODS.md#text-and-credits) compte des signes dans les *Nuremberg Letterbooks* de Martin Mayr, Julian Krenz, Katharina Neumeier, Anna Bub, Simon Bürcky, Nina Brolich, Klaus Herbers, Mechthild Habermann, Peter Fleischmann, Andreas Maier et Vincent Christlein, [version 1 du 2 octobre 2024](https://doi.org/10.5281/zenodo.13881575), sous [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Leur transcription n’est pas recopiée. L’étude relit aussi deux textes déjà crédités sur cette page : le poème latin *Macer floridus* et la *Divine Comédie* de Dante.
+
+### Étude 171
+
+L’[étude 171](research/2026-12-25-ligne-par-ligne/METHODS.md#added-after-the-result) compte des lettres dans 17 cartulaires des XIIe-XIVe siècles, transcrits et repérés ligne par ligne par le projet HOME-Alcar : Dominique Stutzmann, Paul Chaffenet et Sergio Torres Aguilar, [version publiée sur Zenodo](https://zenodo.org/records/5600884), sous [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Leurs textes ne sont pas recopiés. L’étude relit aussi les *Nuremberg Letterbooks*, *Macer floridus* et la *Divine Comédie*, crédités ci-dessus.
+
+### Étude 172
+
+L’[étude 172](research/2026-12-25-dessins-et-scribes/METHODS.md) décrit des photographies du MS 408 de la Beinecke Rare Book and Manuscript Library, Yale University. Aucune image n’est recopiée. Attribution des mains : Lisa Fagin Davis.
+
+### Étude 173
+
+L’[étude 173](research/2026-12-25-mot-suivant/METHODS.md#medieval-registers) utilise la carte de Ryan Allen (CC BY 4.0) et mesure les registres du [corpus HOME-Alcar](https://zenodo.org/records/5600884) de Dominique Stutzmann, Paul Chaffenet et Sergio Torres Aguilar (CC BY 4.0), ainsi que les *Nuremberg Letterbooks*, crédités ci-dessus. Leurs textes ne sont pas recopiés.
+
+### Étude 174
+
+L’[étude 174](research/2026-12-25-ordre-des-debuts/METHODS.md#trials) relit *Macer floridus*, la *Divine Comédie* et les *Nuremberg Letterbooks*, crédités ci-dessus. Leurs textes ne sont pas recopiés.
+
+### Étude 175
+
+L’[étude 175](research/2026-12-25-mot-du-dessus/METHODS.md#trials) relit *Macer floridus*, la *Divine Comédie* et les *Nuremberg Letterbooks*, crédités ci-dessus. Leurs textes ne sont pas recopiés.
+
+### Étude 176
+
+L’[étude 176](research/2026-12-25-recette/METHODS.md#test-a) relit *Macer floridus* et la *Divine Comédie*, crédités ci-dessus, et le livre 16 de l’*Histoire naturelle* de Pline, [déjà dans le dépôt](docs/SOURCES.md). Leurs textes ne sont pas recopiés.
+
+### Étude 177
+
+L’[étude 177](research/2026-12-25-mots-inventes/METHODS.md) relit les textes de Pline, de *Macer floridus* et de Dante, crédités ci-dessus, l’échantillon de Timm et Schinner et le texte chiffré par le Naibbe, [déjà dans le dépôt](docs/SOURCES.md). Leurs textes ne sont pas recopiés.
+
+### Étude 178
+
+L’[étude 178](research/2026-12-25-paragraphe/METHODS.md#texts-used) mesure deux livres de cuisine allemands du XVIe siècle, transcrits ligne par ligne par Ralf René Vitasek (fyndling.de) : le [*Dresdner Kochbuch*](https://doi.org/10.5281/zenodo.25392783) (Dresde, SLUB, Mscr.Dresd.B.204) et le [*Meißnisches Küchenbuch*](https://doi.org/10.5281/zenodo.25394364) (Munich, BSB, Cgm 4128), version 1.0, sous [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Elle relit aussi Pline, *Macer floridus* et le texte chiffré par le Naibbe, crédités ci-dessus. Leurs textes ne sont pas recopiés.
+
+### Étude 179
+
+L’[étude 179](research/2026-12-26-page-tournee/METHODS.md#texts-used) mesure de nouveau Pline, *Macer floridus*, le texte chiffré par le Naibbe et les deux livres de cuisine transcrits par Ralf René Vitasek, tous crédités ci-dessus. Leurs textes ne sont pas recopiés.
+
+### Étude 180
+
+L’[étude 180](research/2026-12-26-feuille-ou-cahier/METHODS.md#texts-used) mesure de nouveau Pline, *Macer floridus*, le texte chiffré par le Naibbe et les deux livres de cuisine transcrits par Ralf René Vitasek, tous crédités ci-dessus. Leurs textes ne sont pas recopiés.
 
 ### Restauration des sources en décembre 2026
 

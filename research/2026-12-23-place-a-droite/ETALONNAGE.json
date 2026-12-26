@@ -1,0 +1,2513 @@
+{
+ "graine": 20261223,
+ "limites": {
+  "loin du bord, pixels": [
+   50,
+   150
+  ],
+  "loin du bord, taux": 50,
+  "au bord, les trois scribes réunis": 58,
+  "au bord, un scribe pris seul": 64
+ },
+ "effectifs": {
+  "scribe 1": {
+   "lignes suivies": 1195,
+   "largeur d'un signe": 37,
+   "loin du bord": {
+    "au milieu du paragraphe": {
+     "lignes": 914,
+     "courtes": 42,
+     "feuilles": 23,
+     "écartées, plus courtes encore": 11,
+     "en m ou g attendues dans les courtes": [
+      5.5,
+      5.6
+     ]
+    },
+    "à la fin du paragraphe": {
+     "lignes": 159,
+     "courtes": 146,
+     "feuilles": 27,
+     "écartées, plus courtes encore": 0
+    }
+   },
+   "au bord": {
+    "lignes": 623,
+    "pages": 108,
+    "feuilles": 27,
+    "en m ou g attendues": [
+     84.6,
+     84.2
+    ],
+    "place avant le dernier mot, 10-50-90 sur 100": [
+     79,
+     169,
+     272
+    ]
+   },
+   "où finit la ligne": {
+    "lignes": 722,
+    "pages": 104,
+    "feuilles": 27,
+    "en m ou g attendues": [
+     99.6,
+     98.7
+    ],
+    "reste après le dernier mot, 10-50-90 sur 100": [
+     -38,
+     0,
+     41
+    ]
+   }
+  },
+  "scribe 2": {
+   "lignes suivies": 943,
+   "largeur d'un signe": 32,
+   "loin du bord": {
+    "au milieu du paragraphe": {
+     "lignes": 606,
+     "courtes": 29,
+     "feuilles": 9,
+     "écartées, plus courtes encore": 4,
+     "en m ou g attendues dans les courtes": [
+      4.7,
+      5.0
+     ]
+    },
+    "à la fin du paragraphe": {
+     "lignes": 70,
+     "courtes": 65,
+     "feuilles": 12,
+     "écartées, plus courtes encore": 0
+    }
+   },
+   "au bord": {
+    "lignes": 491,
+    "pages": 42,
+    "feuilles": 12,
+    "en m ou g attendues": [
+     71.5,
+     74.0
+    ],
+    "place avant le dernier mot, 10-50-90 sur 100": [
+     78,
+     152,
+     259
+    ]
+   },
+   "où finit la ligne": {
+    "lignes": 527,
+    "pages": 41,
+    "feuilles": 12,
+    "en m ou g attendues": [
+     77.7,
+     80.4
+    ],
+    "reste après le dernier mot, 10-50-90 sur 100": [
+     -37,
+     -2,
+     46
+    ]
+   }
+  },
+  "scribe 3": {
+   "lignes suivies": 910,
+   "largeur d'un signe": 31,
+   "loin du bord": {
+    "au milieu du paragraphe": {
+     "lignes": 856,
+     "courtes": 24,
+     "feuilles": 7,
+     "écartées, plus courtes encore": 0,
+     "en m ou g attendues dans les courtes": [
+      6.9,
+      7.0
+     ]
+    },
+    "à la fin du paragraphe": {
+     "lignes": 284,
+     "courtes": 274,
+     "feuilles": 8,
+     "écartées, plus courtes encore": 0
+    }
+   },
+   "au bord": {
+    "lignes": 735,
+    "pages": 31,
+    "feuilles": 8,
+    "en m ou g attendues": [
+     222.1,
+     223.7
+    ],
+    "place avant le dernier mot, 10-50-90 sur 100": [
+     75,
+     162,
+     255
+    ]
+   },
+   "où finit la ligne": {
+    "lignes": 832,
+    "pages": 31,
+    "feuilles": 8,
+    "en m ou g attendues": [
+     249.5,
+     251.2
+    ],
+    "reste après le dernier mot, 10-50-90 sur 100": [
+     -34,
+     0,
+     36
+    ]
+   }
+  }
+ },
+ "contrôles": {
+  "scribe 1": {
+   "dernier mot court": {
+    "lignes": 623,
+    "comparées": 218,
+    "feuilles": 27,
+    "valeur": 84.1,
+    "marge": [
+     80.4,
+     87.7
+    ],
+    "sans une feuille, de": [
+     83.4,
+     84.8
+    ]
+   },
+   "dernier blanc, bout des lignes suivies moins fin des paragraphes": {
+    "valeurs": [
+     -10.0,
+     -1.9
+    ],
+    "nombres": [
+     743,
+     96
+    ],
+    "écart": -8.0,
+    "marge": [
+     -10.2,
+     -5.6
+    ]
+   },
+   "réussis": true,
+   "blanc devant un dessin moins milieu des lignes": {
+    "valeurs": [
+     -5.1,
+     -0.5
+    ],
+    "nombres": [
+     344,
+     4682
+    ],
+    "écart": -4.6,
+    "marge": [
+     -7.0,
+     -2.4
+    ]
+   },
+   "dernier blanc, lignes courtes": {
+    "fins de paragraphe": -1.9,
+    "telles qu'elles finissent": {
+     "valeurs": [
+      -10.0,
+      -7.8
+     ],
+     "nombres": [
+      662,
+      32
+     ],
+     "écart": -2.3,
+     "marge": [
+      -6.1,
+      1.2
+     ],
+     "gênées, sur 100": {
+      "valeur": 72,
+      "marge": [
+       20.0,
+       116.0
+      ]
+     }
+    },
+    "comme si leur dernier blanc avait été normal": {
+     "valeurs": [
+      -10.1,
+      -5.3
+     ],
+     "nombres": [
+      668,
+      26
+     ],
+     "écart": -4.8,
+     "marge": [
+      -9.6,
+      0.0
+     ],
+     "gênées, sur 100": {
+      "valeur": 42,
+      "marge": [
+       -28.0,
+       101.0
+      ]
+     }
+    }
+   }
+  },
+  "scribe 2": {
+   "dernier mot court": {
+    "lignes": 491,
+    "comparées": 180,
+    "feuilles": 12,
+    "valeur": 87.8,
+    "marge": [
+     84.9,
+     89.7
+    ],
+    "sans une feuille, de": [
+     87.3,
+     88.3
+    ]
+   },
+   "dernier blanc, bout des lignes suivies moins fin des paragraphes": {
+    "valeurs": [
+     -8.6,
+     -1.1
+    ],
+    "nombres": [
+     469,
+     35
+    ],
+    "écart": -7.5,
+    "marge": [
+     -12.0,
+     -2.5
+    ]
+   },
+   "réussis": true,
+   "blanc devant un dessin moins milieu des lignes": {
+    "valeurs": [
+     -7.6,
+     -0.2
+    ],
+    "nombres": [
+     92,
+     4001
+    ],
+    "écart": -7.4,
+    "marge": [
+     -9.2,
+     -3.9
+    ]
+   },
+   "dernier blanc, lignes courtes": {
+    "fins de paragraphe": -1.1,
+    "telles qu'elles finissent": {
+     "valeurs": [
+      -8.7,
+      -3.3
+     ],
+     "nombres": [
+      429,
+      23
+     ],
+     "écart": -5.4,
+     "marge": [
+      -12.7,
+      -0.8
+     ],
+     "gênées, sur 100": {
+      "valeur": 29,
+      "marge": [
+       -212.0,
+       89.0
+      ]
+     }
+    },
+    "comme si leur dernier blanc avait été normal": {
+     "valeurs": [
+      -8.8,
+      -2.0
+     ],
+     "nombres": [
+      433,
+      18
+     ],
+     "écart": -6.8,
+     "marge": [
+      -12.0,
+      -2.1
+     ],
+     "gênées, sur 100": {
+      "valeur": 12,
+      "marge": [
+       -246.0,
+       80.0
+      ]
+     }
+    }
+   }
+  },
+  "scribe 3": {
+   "dernier mot court": {
+    "lignes": 735,
+    "comparées": 201,
+    "feuilles": 8,
+    "valeur": 92.7,
+    "marge": [
+     91.3,
+     94.7
+    ],
+    "sans une feuille, de": [
+     92.0,
+     93.2
+    ]
+   },
+   "dernier blanc, bout des lignes suivies moins fin des paragraphes": {
+    "valeurs": [
+     -7.8,
+     -1.0
+    ],
+    "nombres": [
+     728,
+     223
+    ],
+    "écart": -6.9,
+    "marge": [
+     -9.8,
+     -4.2
+    ]
+   },
+   "réussis": true,
+   "blanc devant un dessin moins milieu des lignes": {
+    "valeurs": [
+     -1.0,
+     -0.1
+    ],
+    "nombres": [
+     20,
+     8493
+    ],
+    "écart": -0.8,
+    "marge": [
+     -7.3,
+     2.2
+    ]
+   },
+   "dernier blanc, lignes courtes": {
+    "fins de paragraphe": -1.0,
+    "telles qu'elles finissent": {
+     "valeurs": [
+      -7.9,
+      -1.7
+     ],
+     "nombres": [
+      702,
+      23
+     ],
+     "écart": -6.2,
+     "marge": [
+      -11.4,
+      0.3
+     ],
+     "gênées, sur 100": {
+      "valeur": 10,
+      "marge": [
+       -46.0,
+       106.0
+      ]
+     }
+    },
+    "comme si leur dernier blanc avait été normal": {
+     "valeurs": [
+      -8.2,
+      8.5
+     ],
+     "nombres": [
+      704,
+      21
+     ],
+     "écart": -16.6,
+     "marge": [
+      -31.0,
+      -8.3
+     ],
+     "gênées, sur 100": {
+      "valeur": -130,
+      "marge": [
+       -460.0,
+       -8.0
+      ]
+     }
+    }
+   }
+  },
+  "dernier blanc, lignes courtes": {
+   "fins de paragraphe": -1.2,
+   "telles qu'elles finissent": {
+    "valeurs": [
+     -8.9,
+     -4.7
+    ],
+    "nombres": [
+     1793,
+     78
+    ],
+    "écart": -4.2,
+    "marge": [
+     -7.2,
+     -1.3
+    ],
+    "gênées, sur 100": {
+     "valeur": 45,
+     "marge": [
+      8.0,
+      82.0
+     ]
+    }
+   },
+   "comme si leur dernier blanc avait été normal": {
+    "valeurs": [
+     -9.1,
+     0.0
+    ],
+    "nombres": [
+     1805,
+     65
+    ],
+    "écart": -9.1,
+    "marge": [
+     -13.9,
+     -4.9
+    ],
+    "gênées, sur 100": {
+     "valeur": -17,
+     "marge": [
+      -99.0,
+      41.0
+     ]
+    }
+   },
+   "réussi": true
+  }
+ },
+ "lignes qui finissent au bord": {
+  "scribe 1": {
+   "manuscrit": {
+    "lignes": 320,
+    "sur 100": 75
+   },
+   "mêmes mots écrits à la suite": {
+    "lignes": 334,
+    "sur 100": 40
+   }
+  },
+  "scribe 2": {
+   "manuscrit": {
+    "lignes": 358,
+    "sur 100": 76
+   },
+   "mêmes mots écrits à la suite": {
+    "lignes": 325,
+    "sur 100": 45
+   }
+  },
+  "scribe 3": {
+   "manuscrit": {
+    "lignes": 503,
+    "sur 100": 82
+   },
+   "mêmes mots écrits à la suite": {
+    "lignes": 419,
+    "sur 100": 41
+   }
+  }
+ },
+ "ce que m fait gagner": {
+  "scribe 1": {
+   "am contre aiin": {
+    "mots": 39,
+    "écart en pixels": -40
+   },
+   "am contre ain": {
+    "mots": 25,
+    "écart en pixels": -29
+   },
+   "am contre ar": {
+    "mots": 35,
+    "écart en pixels": 4
+   },
+   "am contre al": {
+    "mots": 38,
+    "écart en pixels": 14
+   },
+   "largeur de ligne": 1161,
+   "sur 100 lignes, au plus": {
+    "si m remplace iin ou in": 3.3,
+    "si tout mot peut perdre un signe": 17.6
+   }
+  },
+  "scribe 2": {
+   "am contre aiin": {
+    "mots": 22,
+    "écart en pixels": -30
+   },
+   "am contre ain": {
+    "mots": 21,
+    "écart en pixels": -13
+   },
+   "am contre ar": {
+    "mots": 23,
+    "écart en pixels": 9
+   },
+   "am contre al": {
+    "mots": 22,
+    "écart en pixels": 12
+   },
+   "largeur de ligne": 1621,
+   "sur 100 lignes, au plus": {
+    "si m remplace iin ou in": 2.4,
+    "si tout mot peut perdre un signe": 16.1
+   }
+  },
+  "scribe 3": {
+   "am contre aiin": {
+    "mots": 28,
+    "écart en pixels": -36
+   },
+   "am contre ain": {
+    "mots": 29,
+    "écart en pixels": -20
+   },
+   "am contre ar": {
+    "mots": 30,
+    "écart en pixels": -1
+   },
+   "am contre al": {
+    "mots": 32,
+    "écart en pixels": 6
+   },
+   "largeur de ligne": 1876,
+   "sur 100 lignes, au plus": {
+    "si m remplace iin ou in": 3.3,
+    "si tout mot peut perdre un signe": 15.0
+   }
+  }
+ },
+ "scribes simulés": {
+  "la place ne manque pas": {
+   "elle ne compte pas": {
+    "m et g que la place décide, sur 100": 0,
+    "taux": 101,
+    "score de la place": 50.1,
+    "score de la fin": 50.1,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 5.0,
+     "non": 70.2,
+     "indécis": 24.8
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 3.2,
+     "autant": 73.8,
+     "plus": 2.0,
+     "indécis": 21.0
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 2.2,
+     "pareil": 95.0,
+     "plus loin": 2.0,
+     "indécis": 0.8
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 51.4,
+     "toujours possible": 48.6,
+     "appuyée": 0.0
+    }
+   },
+   "m et g plus larges de 5 pixels": {
+    "m et g que la place décide, sur 100": 0,
+    "taux": 89,
+    "score de la place": 50.3,
+    "score de la fin": 44.5,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 10.4,
+     "non": 50.4,
+     "indécis": 39.2
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 3.6,
+     "autant": 72.8,
+     "plus": 0.8,
+     "indécis": 22.8
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 0.0,
+     "pareil": 26.0,
+     "plus loin": 74.0,
+     "indécis": 0.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 38.4,
+     "toujours possible": 61.6,
+     "appuyée": 0.0
+    }
+   },
+   "m et g plus larges de 5 pixels, plus fréquents dans les lignes à beaucoup de mots": {
+    "m et g que la place décide, sur 100": 0,
+    "taux": 83,
+    "score de la place": 51.7,
+    "score de la fin": 44.0,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 17.4,
+     "non": 40.4,
+     "indécis": 42.2
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 9.6,
+     "autant": 66.0,
+     "plus": 0.0,
+     "indécis": 24.4
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 0.0,
+     "pareil": 19.4,
+     "plus loin": 80.6,
+     "indécis": 0.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 29.0,
+     "toujours possible": 71.0,
+     "appuyée": 0.0
+    }
+   },
+   "m et g plus larges de 5 pixels, plus fréquents dans les lignes à beaucoup de mots, rares dans les lignes arrêtées par un dessin": {
+    "m et g que la place décide, sur 100": 0,
+    "taux": 49,
+    "score de la place": 52.6,
+    "score de la fin": 42.4,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 82.6,
+     "non": 1.2,
+     "indécis": 16.2
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 18.0,
+     "autant": 49.2,
+     "plus": 0.0,
+     "indécis": 32.8
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 0.0,
+     "pareil": 5.4,
+     "plus loin": 94.6,
+     "indécis": 0.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.8,
+     "toujours possible": 99.2,
+     "appuyée": 0.0
+    }
+   },
+   "m et g plus étroits de 5 pixels": {
+    "m et g que la place décide, sur 100": 0,
+    "taux": 117,
+    "score de la place": 49.9,
+    "score de la fin": 55.7,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 1.0,
+     "non": 87.6,
+     "indécis": 11.4
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 2.0,
+     "autant": 74.2,
+     "plus": 2.2,
+     "indécis": 21.6
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 77.4,
+     "pareil": 18.2,
+     "plus loin": 0.0,
+     "indécis": 4.4
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 11.8,
+     "toujours possible": 87.0,
+     "appuyée": 1.2
+    }
+   },
+   "l'habitude ôte 33 pixels à tout mot en m ou g": {
+    "m et g que la place décide, sur 100": 0,
+    "taux": 269,
+    "score de la place": 48.8,
+    "score de la fin": 78.8,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 0.0,
+     "non": 100.0,
+     "indécis": 0.0
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 0.6,
+     "autant": 66.4,
+     "plus": 6.0,
+     "indécis": 27.0
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 100.0,
+     "pareil": 0.0,
+     "plus loin": 0.0,
+     "indécis": 0.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 99.4,
+     "appuyée": 0.6
+    }
+   },
+   "l'habitude ôte 33 pixels, m et g plus fréquents dans les lignes à beaucoup de mots": {
+    "m et g que la place décide, sur 100": 0,
+    "taux": 259,
+    "score de la place": 50.2,
+    "score de la fin": 78.6,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 0.0,
+     "non": 100.0,
+     "indécis": 0.0
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 2.6,
+     "autant": 72.6,
+     "plus": 1.8,
+     "indécis": 23.0
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 100.0,
+     "pareil": 0.0,
+     "plus loin": 0.0,
+     "indécis": 0.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 97.4,
+     "appuyée": 2.6
+    }
+   },
+   "l'habitude ôte 33 pixels, m et g plus fréquents dans les lignes à beaucoup de mots, rares dans les lignes arrêtées par un dessin": {
+    "m et g que la place décide, sur 100": 0,
+    "taux": 228,
+    "score de la place": 51.1,
+    "score de la fin": 77.5,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 0.0,
+     "non": 100.0,
+     "indécis": 0.0
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 8.0,
+     "autant": 70.2,
+     "plus": 1.0,
+     "indécis": 20.8
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 100.0,
+     "pareil": 0.0,
+     "plus loin": 0.0,
+     "indécis": 0.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 92.0,
+     "appuyée": 8.0
+    }
+   },
+   "le scribe remplit la ligne, 33 pixels ajoutés, mots de toute longueur": {
+    "m et g que la place décide, sur 100": 84,
+    "taux": 165,
+    "score de la place": 37.2,
+    "score de la fin": 46.5,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 0.0,
+     "non": 86.4,
+     "indécis": 13.4
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 0.0,
+     "autant": 0.0,
+     "plus": 100.0,
+     "indécis": 0.0
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 0.0,
+     "pareil": 70.6,
+     "plus loin": 29.4,
+     "indécis": 0.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 99.8,
+     "appuyée": 0.0
+    }
+   },
+   "le scribe remplit la ligne, 33 pixels ajoutés, mots de quatre signes au plus": {
+    "m et g que la place décide, sur 100": 49,
+    "taux": 107,
+    "score de la place": 52.8,
+    "score de la fin": 46.4,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 1.6,
+     "non": 69.0,
+     "indécis": 29.4
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 20.0,
+     "autant": 60.4,
+     "plus": 0.0,
+     "indécis": 19.6
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 0.0,
+     "pareil": 58.6,
+     "plus loin": 41.4,
+     "indécis": 0.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 43.0,
+     "toujours possible": 57.0,
+     "appuyée": 0.0
+    }
+   },
+   "le scribe remplit la ligne, 33 pixels ajoutés, mots de trois signes au plus": {
+    "m et g que la place décide, sur 100": 31,
+    "taux": 91,
+    "score de la place": 56.6,
+    "score de la fin": 46.6,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 6.6,
+     "non": 49.2,
+     "indécis": 44.2
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 82.8,
+     "autant": 7.2,
+     "plus": 0.0,
+     "indécis": 10.0
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 0.0,
+     "pareil": 56.8,
+     "plus loin": 43.2,
+     "indécis": 0.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 4.4,
+     "toujours possible": 95.6,
+     "appuyée": 0.0
+    }
+   },
+   "le scribe remplit la ligne, 20 pixels ajoutés, mots de trois signes au plus": {
+    "m et g que la place décide, sur 100": 31,
+    "taux": 124,
+    "score de la place": 56.4,
+    "score de la fin": 52.2,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 0.0,
+     "non": 92.0,
+     "indécis": 8.0
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 79.4,
+     "autant": 9.6,
+     "plus": 0.0,
+     "indécis": 11.0
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 20.4,
+     "pareil": 75.0,
+     "plus loin": 0.0,
+     "indécis": 4.6
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 5.8,
+     "toujours possible": 80.8,
+     "appuyée": 13.4
+    }
+   },
+   "le scribe remplit la ligne, 15 pixels ajoutés, mots de trois signes au plus": {
+    "m et g que la place décide, sur 100": 31,
+    "taux": 140,
+    "score de la place": 56.2,
+    "score de la fin": 54.3,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 0.0,
+     "non": 99.4,
+     "indécis": 0.6
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 77.2,
+     "autant": 10.6,
+     "plus": 0.0,
+     "indécis": 12.2
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 58.0,
+     "pareil": 36.4,
+     "plus loin": 0.0,
+     "indécis": 5.6
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 1.4,
+     "toujours possible": 56.6,
+     "appuyée": 42.0
+    }
+   },
+   "le scribe remplit la ligne, 10 pixels ajoutés, mots de trois signes au plus": {
+    "m et g que la place décide, sur 100": 31,
+    "taux": 157,
+    "score de la place": 56.1,
+    "score de la fin": 56.4,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 0.0,
+     "non": 100.0,
+     "indécis": 0.0
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 75.8,
+     "autant": 11.4,
+     "plus": 0.0,
+     "indécis": 12.8
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 91.0,
+     "pareil": 5.8,
+     "plus loin": 0.0,
+     "indécis": 3.2
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 32.6,
+     "appuyée": 67.4
+    }
+   }
+  },
+  "la place explique tout": {
+   "mots de toute longueur, 20 pixels gagnés, aucune ligne courte gênée": {
+    "m et g que la place décide, sur 100": 98,
+    "taux": 12,
+    "score de la place": 60.1,
+    "score de la fin": 50.1,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 99.8,
+     "non": 0.0,
+     "indécis": 0.2
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 98.4,
+     "autant": 0.0,
+     "plus": 0.0,
+     "indécis": 1.6
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 1.0,
+     "pareil": 97.4,
+     "plus loin": 0.6,
+     "indécis": 1.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 99.0,
+     "appuyée": 1.0
+    }
+   },
+   "mots de toute longueur, 20 pixels gagnés, une ligne courte sur deux gênée": {
+    "m et g que la place décide, sur 100": 99,
+    "taux": 66,
+    "score de la place": 58.7,
+    "score de la fin": 51.7,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 36.0,
+     "non": 11.0,
+     "indécis": 53.0
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 92.6,
+     "autant": 0.4,
+     "plus": 0.0,
+     "indécis": 7.0
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 10.8,
+     "pareil": 85.0,
+     "plus loin": 0.0,
+     "indécis": 4.2
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 91.8,
+     "appuyée": 8.2
+    }
+   },
+   "mots de toute longueur, 30 pixels gagnés, aucune ligne courte gênée": {
+    "m et g que la place décide, sur 100": 98,
+    "taux": 35,
+    "score de la place": 59.5,
+    "score de la fin": 61.3,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 84.0,
+     "non": 0.0,
+     "indécis": 16.0
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 97.0,
+     "autant": 0.4,
+     "plus": 0.0,
+     "indécis": 2.6
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 100.0,
+     "pareil": 0.0,
+     "plus loin": 0.0,
+     "indécis": 0.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 3.0,
+     "appuyée": 97.0
+    }
+   },
+   "mots de toute longueur, 30 pixels gagnés, une ligne courte sur deux gênée": {
+    "m et g que la place décide, sur 100": 99,
+    "taux": 95,
+    "score de la place": 58.1,
+    "score de la fin": 62.7,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 8.4,
+     "non": 43.8,
+     "indécis": 47.8
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 90.0,
+     "autant": 1.2,
+     "plus": 0.0,
+     "indécis": 8.8
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 100.0,
+     "pareil": 0.0,
+     "plus loin": 0.0,
+     "indécis": 0.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 10.0,
+     "appuyée": 90.0
+    }
+   },
+   "mots de toute longueur, 40 pixels gagnés, aucune ligne courte gênée": {
+    "m et g que la place décide, sur 100": 98,
+    "taux": 96,
+    "score de la place": 58.8,
+    "score de la fin": 70.3,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 5.0,
+     "non": 46.2,
+     "indécis": 48.8
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 95.4,
+     "autant": 0.6,
+     "plus": 0.0,
+     "indécis": 4.0
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 100.0,
+     "pareil": 0.0,
+     "plus loin": 0.0,
+     "indécis": 0.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 4.6,
+     "appuyée": 95.4
+    }
+   },
+   "mots de toute longueur, 40 pixels gagnés, une ligne courte sur deux gênée": {
+    "m et g que la place décide, sur 100": 99,
+    "taux": 147,
+    "score de la place": 57.6,
+    "score de la fin": 71.5,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 0.0,
+     "non": 96.0,
+     "indécis": 4.0
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 83.4,
+     "autant": 3.2,
+     "plus": 0.0,
+     "indécis": 13.4
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 100.0,
+     "pareil": 0.0,
+     "plus loin": 0.0,
+     "indécis": 0.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 16.6,
+     "appuyée": 83.4
+    }
+   },
+   "mots de trois signes et plus, 20 pixels gagnés, aucune ligne courte gênée": {
+    "m et g que la place décide, sur 100": 97,
+    "taux": 14,
+    "score de la place": 53.4,
+    "score de la fin": 49.6,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 99.8,
+     "non": 0.0,
+     "indécis": 0.2
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 22.4,
+     "autant": 47.2,
+     "plus": 0.0,
+     "indécis": 30.4
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 0.4,
+     "pareil": 98.4,
+     "plus loin": 1.0,
+     "indécis": 0.2
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 100.0,
+     "appuyée": 0.0
+    }
+   },
+   "mots de trois signes et plus, 20 pixels gagnés, une ligne courte sur deux gênée": {
+    "m et g que la place décide, sur 100": 97,
+    "taux": 64,
+    "score de la place": 52.0,
+    "score de la fin": 51.0,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 40.6,
+     "non": 9.4,
+     "indécis": 50.0
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 9.6,
+     "autant": 68.2,
+     "plus": 0.2,
+     "indécis": 22.0
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 4.4,
+     "pareil": 92.2,
+     "plus loin": 0.0,
+     "indécis": 3.4
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 6.6,
+     "toujours possible": 93.0,
+     "appuyée": 0.4
+    }
+   },
+   "mots de trois signes et plus, 20 pixels gagnés, deux lignes courtes sur trois gênées": {
+    "m et g que la place décide, sur 100": 97,
+    "taux": 81,
+    "score de la place": 51.9,
+    "score de la fin": 51.6,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 16.4,
+     "non": 30.6,
+     "indécis": 53.0
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 9.0,
+     "autant": 68.6,
+     "plus": 0.0,
+     "indécis": 22.4
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 9.0,
+     "pareil": 86.6,
+     "plus loin": 0.0,
+     "indécis": 4.4
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 18.4,
+     "toujours possible": 81.2,
+     "appuyée": 0.4
+    }
+   },
+   "mots de trois signes et plus, 20 pixels gagnés, toutes les lignes courtes gênées": {
+    "m et g que la place décide, sur 100": 97,
+    "taux": 113,
+    "score de la place": 51.0,
+    "score de la fin": 52.5,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 1.0,
+     "non": 79.6,
+     "indécis": 19.4
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 3.0,
+     "autant": 76.2,
+     "plus": 0.0,
+     "indécis": 20.8
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 20.8,
+     "pareil": 73.8,
+     "plus loin": 0.0,
+     "indécis": 5.4
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 44.4,
+     "toujours possible": 55.4,
+     "appuyée": 0.2
+    }
+   },
+   "mots de trois signes et plus, 30 pixels gagnés, aucune ligne courte gênée": {
+    "m et g que la place décide, sur 100": 97,
+    "taux": 36,
+    "score de la place": 52.9,
+    "score de la fin": 60.9,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 84.2,
+     "non": 0.2,
+     "indécis": 15.6
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 15.4,
+     "autant": 54.8,
+     "plus": 0.0,
+     "indécis": 29.8
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 100.0,
+     "pareil": 0.0,
+     "plus loin": 0.0,
+     "indécis": 0.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 84.6,
+     "appuyée": 15.4
+    }
+   },
+   "mots de trois signes et plus, 30 pixels gagnés, une ligne courte sur deux gênée": {
+    "m et g que la place décide, sur 100": 97,
+    "taux": 91,
+    "score de la place": 51.6,
+    "score de la fin": 62.1,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 8.0,
+     "non": 38.0,
+     "indécis": 54.0
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 7.4,
+     "autant": 71.6,
+     "plus": 0.2,
+     "indécis": 20.8
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 100.0,
+     "pareil": 0.0,
+     "plus loin": 0.0,
+     "indécis": 0.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 92.6,
+     "appuyée": 7.4
+    }
+   },
+   "mots de trois signes et plus, 40 pixels gagnés, aucune ligne courte gênée": {
+    "m et g que la place décide, sur 100": 97,
+    "taux": 89,
+    "score de la place": 52.3,
+    "score de la fin": 69.7,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 7.6,
+     "non": 34.2,
+     "indécis": 58.2
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 9.0,
+     "autant": 65.0,
+     "plus": 0.0,
+     "indécis": 26.0
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 100.0,
+     "pareil": 0.0,
+     "plus loin": 0.0,
+     "indécis": 0.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 91.0,
+     "appuyée": 9.0
+    }
+   },
+   "mots de trois signes et plus, 40 pixels gagnés, une ligne courte sur deux gênée": {
+    "m et g que la place décide, sur 100": 97,
+    "taux": 138,
+    "score de la place": 51.1,
+    "score de la fin": 70.7,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 0.2,
+     "non": 93.8,
+     "indécis": 6.0
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 4.8,
+     "autant": 74.4,
+     "plus": 0.4,
+     "indécis": 20.4
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 100.0,
+     "pareil": 0.0,
+     "plus loin": 0.0,
+     "indécis": 0.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 95.2,
+     "appuyée": 4.8
+    }
+   },
+   "mots de quatre signes et plus, 20 pixels gagnés, aucune ligne courte gênée": {
+    "m et g que la place décide, sur 100": 91,
+    "taux": 17,
+    "score de la place": 44.6,
+    "score de la fin": 49.3,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 99.4,
+     "non": 0.0,
+     "indécis": 0.6
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 0.0,
+     "autant": 11.4,
+     "plus": 70.0,
+     "indécis": 18.6
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 0.2,
+     "pareil": 99.4,
+     "plus loin": 0.4,
+     "indécis": 0.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 100.0,
+     "appuyée": 0.0
+    }
+   },
+   "mots de quatre signes et plus, 20 pixels gagnés, une ligne courte sur deux gênée": {
+    "m et g que la place décide, sur 100": 92,
+    "taux": 67,
+    "score de la place": 43.4,
+    "score de la fin": 50.7,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 30.6,
+     "non": 10.0,
+     "indécis": 59.4
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 0.0,
+     "autant": 4.6,
+     "plus": 85.6,
+     "indécis": 9.8
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 2.2,
+     "pareil": 95.8,
+     "plus loin": 0.0,
+     "indécis": 2.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.4,
+     "toujours possible": 99.6,
+     "appuyée": 0.0
+    }
+   },
+   "mots de quatre signes et plus, 30 pixels gagnés, aucune ligne courte gênée": {
+    "m et g que la place décide, sur 100": 91,
+    "taux": 39,
+    "score de la place": 44.2,
+    "score de la fin": 59.5,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 83.2,
+     "non": 0.2,
+     "indécis": 16.6
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 0.0,
+     "autant": 8.0,
+     "plus": 75.8,
+     "indécis": 16.2
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 100.0,
+     "pareil": 0.0,
+     "plus loin": 0.0,
+     "indécis": 0.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 100.0,
+     "appuyée": 0.0
+    }
+   },
+   "mots de quatre signes et plus, 30 pixels gagnés, une ligne courte sur deux gênée": {
+    "m et g que la place décide, sur 100": 92,
+    "taux": 91,
+    "score de la place": 43.0,
+    "score de la fin": 60.7,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 7.6,
+     "non": 44.8,
+     "indécis": 47.6
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 0.0,
+     "autant": 2.8,
+     "plus": 88.2,
+     "indécis": 9.0
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 100.0,
+     "pareil": 0.0,
+     "plus loin": 0.0,
+     "indécis": 0.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 100.0,
+     "appuyée": 0.0
+    }
+   },
+   "mots de quatre signes et plus, 40 pixels gagnés, aucune ligne courte gênée": {
+    "m et g que la place décide, sur 100": 91,
+    "taux": 89,
+    "score de la place": 43.6,
+    "score de la fin": 67.4,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 6.0,
+     "non": 38.2,
+     "indécis": 55.8
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 0.0,
+     "autant": 4.4,
+     "plus": 83.6,
+     "indécis": 12.0
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 100.0,
+     "pareil": 0.0,
+     "plus loin": 0.0,
+     "indécis": 0.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 100.0,
+     "appuyée": 0.0
+    }
+   },
+   "mots de quatre signes et plus, 40 pixels gagnés, une ligne courte sur deux gênée": {
+    "m et g que la place décide, sur 100": 92,
+    "taux": 137,
+    "score de la place": 42.4,
+    "score de la fin": 68.6,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 0.0,
+     "non": 95.6,
+     "indécis": 4.4
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 0.0,
+     "autant": 2.0,
+     "plus": 91.6,
+     "indécis": 6.4
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 100.0,
+     "pareil": 0.0,
+     "plus loin": 0.0,
+     "indécis": 0.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 100.0,
+     "appuyée": 0.0
+    }
+   },
+   "mots de cinq signes et plus, 20 pixels gagnés, aucune ligne courte gênée": {
+    "m et g que la place décide, sur 100": 78,
+    "taux": 37,
+    "score de la place": 38.1,
+    "score de la fin": 50.2,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 94.4,
+     "non": 0.0,
+     "indécis": 5.6
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 0.0,
+     "autant": 0.0,
+     "plus": 99.8,
+     "indécis": 0.2
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 0.6,
+     "pareil": 97.6,
+     "plus loin": 0.2,
+     "indécis": 1.6
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 100.0,
+     "appuyée": 0.0
+    }
+   },
+   "mots de cinq signes et plus, 20 pixels gagnés, une ligne courte sur deux gênée": {
+    "m et g que la place décide, sur 100": 80,
+    "taux": 76,
+    "score de la place": 37.0,
+    "score de la fin": 51.3,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 22.8,
+     "non": 24.4,
+     "indécis": 52.8
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 0.0,
+     "autant": 0.0,
+     "plus": 100.0,
+     "indécis": 0.0
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 8.0,
+     "pareil": 87.8,
+     "plus loin": 0.0,
+     "indécis": 4.2
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 100.0,
+     "appuyée": 0.0
+    }
+   },
+   "mots de cinq signes et plus, 66 pixels gagnés, aucune ligne courte gênée": {
+    "m et g que la place décide, sur 100": 78,
+    "taux": 319,
+    "score de la place": 37.3,
+    "score de la fin": 76.6,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 0.0,
+     "non": 100.0,
+     "indécis": 0.0
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 0.0,
+     "autant": 0.0,
+     "plus": 99.8,
+     "indécis": 0.2
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 100.0,
+     "pareil": 0.0,
+     "plus loin": 0.0,
+     "indécis": 0.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 100.0,
+     "appuyée": 0.0
+    }
+   },
+   "mots de cinq signes et plus, 66 pixels gagnés, une ligne courte sur deux gênée": {
+    "m et g que la place décide, sur 100": 80,
+    "taux": 339,
+    "score de la place": 36.1,
+    "score de la fin": 77.4,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 0.0,
+     "non": 100.0,
+     "indécis": 0.0
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 0.0,
+     "autant": 0.0,
+     "plus": 100.0,
+     "indécis": 0.0
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 100.0,
+     "pareil": 0.0,
+     "plus loin": 0.0,
+     "indécis": 0.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 100.0,
+     "appuyée": 0.0
+    }
+   }
+  },
+  "la place explique une fin sur deux": {
+   "mots de toute longueur, 20 pixels gagnés, aucune ligne courte gênée": {
+    "m et g que la place décide, sur 100": 49,
+    "taux": 58,
+    "score de la place": 54.8,
+    "score de la fin": 50.7,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 51.8,
+     "non": 5.4,
+     "indécis": 42.8
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 46.6,
+     "autant": 24.4,
+     "plus": 0.0,
+     "indécis": 29.0
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 6.2,
+     "pareil": 92.2,
+     "plus loin": 0.6,
+     "indécis": 1.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 1.4,
+     "toujours possible": 97.2,
+     "appuyée": 1.4
+    }
+   },
+   "mots de toute longueur, 20 pixels gagnés, une ligne courte sur deux gênée": {
+    "m et g que la place décide, sur 100": 49,
+    "taux": 82,
+    "score de la place": 54.1,
+    "score de la fin": 51.3,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 16.4,
+     "non": 33.6,
+     "indécis": 50.0
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 33.8,
+     "autant": 35.0,
+     "plus": 0.0,
+     "indécis": 31.2
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 10.6,
+     "pareil": 86.0,
+     "plus loin": 0.2,
+     "indécis": 3.2
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 8.2,
+     "toujours possible": 90.4,
+     "appuyée": 1.4
+    }
+   },
+   "mots de toute longueur, 30 pixels gagnés, aucune ligne courte gênée": {
+    "m et g que la place décide, sur 100": 49,
+    "taux": 71,
+    "score de la place": 54.5,
+    "score de la fin": 55.9,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 29.4,
+     "non": 16.8,
+     "indécis": 53.8
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 41.6,
+     "autant": 28.0,
+     "plus": 0.0,
+     "indécis": 30.4
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 83.2,
+     "pareil": 13.0,
+     "plus loin": 0.0,
+     "indécis": 3.8
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 68.4,
+     "appuyée": 31.6
+    }
+   },
+   "mots de toute longueur, 30 pixels gagnés, une ligne courte sur deux gênée": {
+    "m et g que la place décide, sur 100": 49,
+    "taux": 94,
+    "score de la place": 53.8,
+    "score de la fin": 56.5,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 6.2,
+     "non": 54.4,
+     "indécis": 39.4
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 30.0,
+     "autant": 39.2,
+     "plus": 0.0,
+     "indécis": 30.8
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 89.2,
+     "pareil": 7.6,
+     "plus loin": 0.0,
+     "indécis": 3.2
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 1.2,
+     "toujours possible": 73.4,
+     "appuyée": 25.4
+    }
+   },
+   "mots de toute longueur, 40 pixels gagnés, aucune ligne courte gênée": {
+    "m et g que la place décide, sur 100": 49,
+    "taux": 102,
+    "score de la place": 54.3,
+    "score de la fin": 60.2,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 3.8,
+     "non": 62.4,
+     "indécis": 33.8
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 38.2,
+     "autant": 32.8,
+     "plus": 0.0,
+     "indécis": 29.0
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 99.6,
+     "pareil": 0.2,
+     "plus loin": 0.0,
+     "indécis": 0.2
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 62.0,
+     "appuyée": 38.0
+    }
+   },
+   "mots de toute longueur, 40 pixels gagnés, une ligne courte sur deux gênée": {
+    "m et g que la place décide, sur 100": 49,
+    "taux": 123,
+    "score de la place": 53.6,
+    "score de la fin": 60.6,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 0.0,
+     "non": 89.0,
+     "indécis": 11.0
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 27.8,
+     "autant": 41.0,
+     "plus": 0.0,
+     "indécis": 31.2
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 100.0,
+     "pareil": 0.0,
+     "plus loin": 0.0,
+     "indécis": 0.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 72.2,
+     "appuyée": 27.8
+    }
+   },
+   "mots de trois signes et plus, 20 pixels gagnés, aucune ligne courte gênée": {
+    "m et g que la place décide, sur 100": 49,
+    "taux": 59,
+    "score de la place": 51.8,
+    "score de la fin": 50.3,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 51.6,
+     "non": 5.6,
+     "indécis": 42.8
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 7.8,
+     "autant": 65.2,
+     "plus": 1.0,
+     "indécis": 26.0
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 3.2,
+     "pareil": 92.8,
+     "plus loin": 1.6,
+     "indécis": 2.4
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 2.6,
+     "toujours possible": 97.4,
+     "appuyée": 0.0
+    }
+   },
+   "mots de trois signes et plus, 20 pixels gagnés, une ligne courte sur deux gênée": {
+    "m et g que la place décide, sur 100": 49,
+    "taux": 81,
+    "score de la place": 51.1,
+    "score de la fin": 50.9,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 17.6,
+     "non": 33.2,
+     "indécis": 49.2
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 7.4,
+     "autant": 69.0,
+     "plus": 0.6,
+     "indécis": 23.0
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 7.0,
+     "pareil": 89.8,
+     "plus loin": 0.4,
+     "indécis": 2.8
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 19.2,
+     "toujours possible": 80.6,
+     "appuyée": 0.2
+    }
+   },
+   "mots de trois signes et plus, 20 pixels gagnés, deux lignes courtes sur trois gênées": {
+    "m et g que la place décide, sur 100": 49,
+    "taux": 88,
+    "score de la place": 50.9,
+    "score de la fin": 51.2,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 11.8,
+     "non": 44.4,
+     "indécis": 43.8
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 3.4,
+     "autant": 73.2,
+     "plus": 1.0,
+     "indécis": 22.4
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 7.8,
+     "pareil": 88.4,
+     "plus loin": 0.0,
+     "indécis": 3.8
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 27.4,
+     "toujours possible": 72.4,
+     "appuyée": 0.2
+    }
+   },
+   "mots de trois signes et plus, 20 pixels gagnés, toutes les lignes courtes gênées": {
+    "m et g que la place décide, sur 100": 49,
+    "taux": 102,
+    "score de la place": 50.7,
+    "score de la fin": 51.5,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 2.2,
+     "non": 68.8,
+     "indécis": 29.0
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 3.6,
+     "autant": 74.0,
+     "plus": 0.4,
+     "indécis": 22.0
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 9.4,
+     "pareil": 86.0,
+     "plus loin": 0.4,
+     "indécis": 4.2
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 44.4,
+     "toujours possible": 55.4,
+     "appuyée": 0.2
+    }
+   },
+   "mots de trois signes et plus, 30 pixels gagnés, aucune ligne courte gênée": {
+    "m et g que la place décide, sur 100": 49,
+    "taux": 71,
+    "score de la place": 51.6,
+    "score de la fin": 55.6,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 27.2,
+     "non": 17.4,
+     "indécis": 55.4
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 6.4,
+     "autant": 67.2,
+     "plus": 1.0,
+     "indécis": 25.4
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 76.4,
+     "pareil": 17.4,
+     "plus loin": 0.0,
+     "indécis": 6.2
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.8,
+     "toujours possible": 96.2,
+     "appuyée": 3.0
+    }
+   },
+   "mots de trois signes et plus, 30 pixels gagnés, une ligne courte sur deux gênée": {
+    "m et g que la place décide, sur 100": 49,
+    "taux": 93,
+    "score de la place": 50.9,
+    "score de la fin": 56.2,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 7.2,
+     "non": 52.4,
+     "indécis": 40.4
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 6.2,
+     "autant": 70.0,
+     "plus": 1.0,
+     "indécis": 22.8
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 85.2,
+     "pareil": 11.6,
+     "plus loin": 0.0,
+     "indécis": 3.2
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 3.2,
+     "toujours possible": 92.6,
+     "appuyée": 4.2
+    }
+   },
+   "mots de trois signes et plus, 40 pixels gagnés, aucune ligne courte gênée": {
+    "m et g que la place décide, sur 100": 49,
+    "taux": 99,
+    "score de la place": 51.4,
+    "score de la fin": 59.9,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 4.6,
+     "non": 60.6,
+     "indécis": 34.8
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 5.6,
+     "autant": 69.0,
+     "plus": 1.0,
+     "indécis": 24.4
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 99.8,
+     "pareil": 0.0,
+     "plus loin": 0.0,
+     "indécis": 0.2
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 94.4,
+     "appuyée": 5.6
+    }
+   },
+   "mots de trois signes et plus, 40 pixels gagnés, une ligne courte sur deux gênée": {
+    "m et g que la place décide, sur 100": 49,
+    "taux": 119,
+    "score de la place": 50.7,
+    "score de la fin": 60.3,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 0.0,
+     "non": 86.8,
+     "indécis": 13.2
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 5.2,
+     "autant": 70.6,
+     "plus": 1.6,
+     "indécis": 22.6
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 99.8,
+     "pareil": 0.0,
+     "plus loin": 0.0,
+     "indécis": 0.2
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 94.8,
+     "appuyée": 5.2
+    }
+   },
+   "mots de quatre signes et plus, 20 pixels gagnés, aucune ligne courte gênée": {
+    "m et g que la place décide, sur 100": 48,
+    "taux": 59,
+    "score de la place": 47.4,
+    "score de la fin": 49.9,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 49.6,
+     "non": 6.6,
+     "indécis": 43.8
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 0.0,
+     "autant": 53.0,
+     "plus": 19.0,
+     "indécis": 28.0
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 2.4,
+     "pareil": 93.2,
+     "plus loin": 2.8,
+     "indécis": 1.6
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 3.0,
+     "toujours possible": 97.0,
+     "appuyée": 0.0
+    }
+   },
+   "mots de quatre signes et plus, 20 pixels gagnés, une ligne courte sur deux gênée": {
+    "m et g que la place décide, sur 100": 48,
+    "taux": 84,
+    "score de la place": 46.7,
+    "score de la fin": 50.5,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 12.6,
+     "non": 35.2,
+     "indécis": 52.2
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 0.0,
+     "autant": 40.8,
+     "plus": 29.6,
+     "indécis": 29.6
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 3.6,
+     "pareil": 92.6,
+     "plus loin": 1.2,
+     "indécis": 2.6
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 13.8,
+     "toujours possible": 86.2,
+     "appuyée": 0.0
+    }
+   },
+   "mots de quatre signes et plus, 30 pixels gagnés, aucune ligne courte gênée": {
+    "m et g que la place décide, sur 100": 48,
+    "taux": 71,
+    "score de la place": 47.3,
+    "score de la fin": 55.0,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 32.2,
+     "non": 16.4,
+     "indécis": 51.4
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 0.0,
+     "autant": 52.2,
+     "plus": 20.2,
+     "indécis": 27.6
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 66.2,
+     "pareil": 27.4,
+     "plus loin": 0.0,
+     "indécis": 6.4
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 2.4,
+     "toujours possible": 97.6,
+     "appuyée": 0.0
+    }
+   },
+   "mots de quatre signes et plus, 30 pixels gagnés, une ligne courte sur deux gênée": {
+    "m et g que la place décide, sur 100": 48,
+    "taux": 95,
+    "score de la place": 46.5,
+    "score de la fin": 55.6,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 6.0,
+     "non": 53.8,
+     "indécis": 40.2
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 0.0,
+     "autant": 39.6,
+     "plus": 32.0,
+     "indécis": 28.4
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 80.0,
+     "pareil": 15.0,
+     "plus loin": 0.0,
+     "indécis": 5.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 4.0,
+     "toujours possible": 96.0,
+     "appuyée": 0.0
+    }
+   },
+   "mots de quatre signes et plus, 40 pixels gagnés, aucune ligne courte gênée": {
+    "m et g que la place décide, sur 100": 48,
+    "taux": 99,
+    "score de la place": 47.0,
+    "score de la fin": 59.0,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 5.6,
+     "non": 61.4,
+     "indécis": 33.0
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 0.0,
+     "autant": 48.6,
+     "plus": 23.0,
+     "indécis": 28.4
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 99.6,
+     "pareil": 0.2,
+     "plus loin": 0.0,
+     "indécis": 0.2
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.2,
+     "toujours possible": 99.8,
+     "appuyée": 0.0
+    }
+   },
+   "mots de quatre signes et plus, 40 pixels gagnés, une ligne courte sur deux gênée": {
+    "m et g que la place décide, sur 100": 48,
+    "taux": 121,
+    "score de la place": 46.3,
+    "score de la fin": 59.5,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 0.2,
+     "non": 89.6,
+     "indécis": 10.2
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 0.0,
+     "autant": 36.6,
+     "plus": 34.4,
+     "indécis": 29.0
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 99.8,
+     "pareil": 0.2,
+     "plus loin": 0.0,
+     "indécis": 0.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 100.0,
+     "appuyée": 0.0
+    }
+   },
+   "mots de cinq signes et plus, 20 pixels gagnés, aucune ligne courte gênée": {
+    "m et g que la place décide, sur 100": 45,
+    "taux": 64,
+    "score de la place": 43.6,
+    "score de la fin": 49.8,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 46.4,
+     "non": 10.4,
+     "indécis": 43.2
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 0.0,
+     "autant": 8.4,
+     "plus": 72.8,
+     "indécis": 18.8
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 2.0,
+     "pareil": 95.4,
+     "plus loin": 1.8,
+     "indécis": 0.8
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.6,
+     "toujours possible": 99.4,
+     "appuyée": 0.0
+    }
+   },
+   "mots de cinq signes et plus, 20 pixels gagnés, une ligne courte sur deux gênée": {
+    "m et g que la place décide, sur 100": 45,
+    "taux": 87,
+    "score de la place": 42.9,
+    "score de la fin": 50.5,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 12.0,
+     "non": 46.0,
+     "indécis": 42.0
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 0.0,
+     "autant": 4.8,
+     "plus": 79.6,
+     "indécis": 15.6
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 2.8,
+     "pareil": 95.0,
+     "plus loin": 0.8,
+     "indécis": 1.4
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 2.8,
+     "toujours possible": 97.2,
+     "appuyée": 0.0
+    }
+   },
+   "mots de cinq signes et plus, 66 pixels gagnés, aucune ligne courte gênée": {
+    "m et g que la place décide, sur 100": 45,
+    "taux": 241,
+    "score de la place": 43.2,
+    "score de la fin": 64.5,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 0.0,
+     "non": 100.0,
+     "indécis": 0.0
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 0.0,
+     "autant": 6.8,
+     "plus": 78.4,
+     "indécis": 14.8
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 100.0,
+     "pareil": 0.0,
+     "plus loin": 0.0,
+     "indécis": 0.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 100.0,
+     "appuyée": 0.0
+    }
+   },
+   "mots de cinq signes et plus, 66 pixels gagnés, une ligne courte sur deux gênée": {
+    "m et g que la place décide, sur 100": 45,
+    "taux": 254,
+    "score de la place": 42.5,
+    "score de la fin": 64.9,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 0.0,
+     "non": 100.0,
+     "indécis": 0.0
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 0.0,
+     "autant": 3.2,
+     "plus": 82.4,
+     "indécis": 14.4
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 100.0,
+     "pareil": 0.0,
+     "plus loin": 0.0,
+     "indécis": 0.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 0.0,
+     "toujours possible": 100.0,
+     "appuyée": 0.0
+    }
+   }
+  },
+  "la place explique tout chez un seul scribe": {
+   "scribe 1, mots de toute longueur, 20 pixels gagnés, aucune ligne courte gênée": {
+    "m et g que la place décide, sur 100": 25,
+    "taux": 74,
+    "score de la place": 52.7,
+    "score de la fin": 51.0,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 28.2,
+     "non": 24.6,
+     "indécis": 47.2
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 19.4,
+     "autant": 42.8,
+     "plus": 0.2,
+     "indécis": 37.6
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 8.4,
+     "pareil": 87.8,
+     "plus loin": 0.4,
+     "indécis": 3.4
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 10.6,
+     "toujours possible": 88.8,
+     "appuyée": 0.6
+    }
+   },
+   "scribe 1, mots de trois signes et plus, 20 pixels gagnés, une ligne courte sur deux gênée": {
+    "m et g que la place décide, sur 100": 25,
+    "taux": 85,
+    "score de la place": 49.6,
+    "score de la fin": 51.1,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 13.2,
+     "non": 45.4,
+     "indécis": 41.4
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 1.4,
+     "autant": 74.8,
+     "plus": 2.8,
+     "indécis": 21.0
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 7.4,
+     "pareil": 89.0,
+     "plus loin": 0.4,
+     "indécis": 3.2
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 28.0,
+     "toujours possible": 72.0,
+     "appuyée": 0.0
+    }
+   },
+   "scribe 2, mots de toute longueur, 20 pixels gagnés, aucune ligne courte gênée": {
+    "m et g que la place décide, sur 100": 18,
+    "taux": 82,
+    "score de la place": 53.8,
+    "score de la fin": 49.2,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 15.6,
+     "non": 35.0,
+     "indécis": 49.4
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 30.8,
+     "autant": 26.4,
+     "plus": 0.0,
+     "indécis": 42.8
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 0.6,
+     "pareil": 96.8,
+     "plus loin": 2.0,
+     "indécis": 0.6
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 10.4,
+     "toujours possible": 89.4,
+     "appuyée": 0.2
+    }
+   },
+   "scribe 2, mots de trois signes et plus, 20 pixels gagnés, une ligne courte sur deux gênée": {
+    "m et g que la place décide, sur 100": 18,
+    "taux": 92,
+    "score de la place": 50.9,
+    "score de la fin": 49.8,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 8.4,
+     "non": 56.0,
+     "indécis": 35.6
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 3.4,
+     "autant": 72.8,
+     "plus": 1.4,
+     "indécis": 22.4
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 2.0,
+     "pareil": 95.4,
+     "plus loin": 1.6,
+     "indécis": 1.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 39.2,
+     "toujours possible": 60.8,
+     "appuyée": 0.0
+    }
+   },
+   "scribe 3, mots de toute longueur, 20 pixels gagnés, aucune ligne courte gênée": {
+    "m et g que la place décide, sur 100": 55,
+    "taux": 74,
+    "score de la place": 53.9,
+    "score de la fin": 50.0,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 26.0,
+     "non": 16.2,
+     "indécis": 57.8
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 33.2,
+     "autant": 9.8,
+     "plus": 0.0,
+     "indécis": 57.0
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 1.2,
+     "pareil": 96.6,
+     "plus loin": 1.2,
+     "indécis": 1.0
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 1.6,
+     "toujours possible": 98.4,
+     "appuyée": 0.0
+    }
+   },
+   "scribe 3, mots de trois signes et plus, 20 pixels gagnés, une ligne courte sur deux gênée": {
+    "m et g que la place décide, sur 100": 54,
+    "taux": 95,
+    "score de la place": 51.3,
+    "score de la fin": 50.4,
+    "1. loin du bord, m et g se font-ils rares ?": {
+     "oui": 7.4,
+     "non": 56.0,
+     "indécis": 36.6
+    },
+    "2. au bord, moins de place, autant ou plus ?": {
+     "moins": 7.0,
+     "autant": 67.4,
+     "plus": 0.4,
+     "indécis": 25.2
+    },
+    "3. leurs lignes s'arrêtent-elles plus tôt, pareil ou plus loin ?": {
+     "plus tôt": 3.8,
+     "pareil": 94.6,
+     "plus loin": 1.0,
+     "indécis": 0.6
+    },
+    "la faute de place est": {
+     "écartée comme cause principale": 36.8,
+     "toujours possible": 63.0,
+     "appuyée": 0.2
+    }
+   }
+  }
+ }
+}

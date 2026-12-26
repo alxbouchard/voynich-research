@@ -1377,7 +1377,7 @@
     "folder": "research/2026-12-08-message-ou-generateur",
     "observation": "Un solveur lit à 96 % trois textes chiffrés par Naibbe sans leurs tables. Sur les pages B en latin, seul cas où le test a une puissance démontrée, le Voynich donne un gain d’ordre de 0,10 à 0,15 bit contre 2,19 pour un témoin construit avec le même inventaire de symboles. Pages A et italien : non concluant.",
     "numbering": "inferred_from_index",
-    "report_sha256": "37813d9f4e325abc77b84bedb73ee6ba20bd321ca7903db8a012fd0ae4493181"
+    "report_sha256": "0706a4677b9fe28745256792bf202a369608ecfe6f888f3dda51ece4d0026926"
   },
   {
     "id": "S69",
@@ -1438,9 +1438,9 @@
     "title": "Transposition : mots à l’envers, signes déplacés, anagrammes",
     "report": "research/2026-12-15-transposition/RAPPORT.md",
     "folder": "research/2026-12-15-transposition",
-    "observation": "Quatre ordres fixes : 32 combinaisons, le Voynich reste à 4,0–4,9 bits contre 2,7–2,9 pour les témoins. Anagrammes : témoins lus à plus de 99 %, Voynich à 3,4–4,1 bits. Son gain sur un texte aux signes redistribués (1,0 à 1,2 bit) est égalé par le générateur sans message de Timm (1,2 à 1,3).",
+    "observation": "Quatre ordres fixes : 32 combinaisons, le Voynich reste à 4,0–4,9 bits contre 2,7–2,9 pour les témoins. Anagrammes : témoins lus à plus de 99 %, Voynich à 3,4–4,1 bits. Son gain sur un texte aux signes redistribués (1,0 à 1,2 bit) est égalé par le générateur sans message de Timm (1,2 à 1,3). Réserve du 22 décembre 2026 : le texte de ce générateur était lu avec les commentaires de son fichier. Cette égalité reste à confirmer.",
     "numbering": "inferred_from_index",
-    "report_sha256": "01173e87542890e9a879659d17fad1f32801256adad4bbd0bae5cad99c8b7e6f"
+    "report_sha256": "5f9bcc567a20c5921bbd6de494df99b0fb75d420026187cd16425dd881ba8ca4"
   },
   {
     "id": "S76",
@@ -1449,7 +1449,7 @@
     "folder": "research/2026-12-16-repertoire",
     "observation": "Le rapport des répétitions immédiates à leur attente va de 0 à 0,243 pour 47 extraits contre 1,041 à 1,163 dans les quatre extraits du Voynich. Il peut augmenter ou diminuer si un mot admet plusieurs graphies. [Rectification et test sur des copies exactes](research/2026-12-14-codes-et-passages/RAPPORT.md).",
     "numbering": "inferred_from_index",
-    "report_sha256": "9ece71052aa7e61911de8d195e5e3c5e584beff130961bdadf30b6d212ba1c8d"
+    "report_sha256": "d54d3a57af1ade35be3af806c17ede9fee451ac31b606982c15b2f69ceee480e"
   },
   {
     "id": "S77",
@@ -1465,9 +1465,9 @@
     "title": "Listes et nombres",
     "report": "research/2026-12-18-listes-et-nombres/RAPPORT.md",
     "folder": "research/2026-12-18-listes-et-nombres",
-    "observation": "Alignement vertical : 1,0 à 1,7 fois le hasard pour le Voynich, 4,5 pour une table fabriquée, 1,6 pour le générateur. Suites de trois mots répétées : 2 à 4 fois le hasard pour le Voynich, 21 à 41 pour deux listes réelles, 1,7 pour le générateur. Table en colonnes et liste à formules écartées.",
+    "observation": "Alignement vertical : 1,0 à 1,7 fois le hasard pour le Voynich, 4,5 pour une table fabriquée, 1,6 pour le générateur. Suites de trois mots répétées : 2 à 4 fois le hasard pour le Voynich, 21 à 41 pour deux listes réelles, 1,7 pour le générateur. Table en colonnes et liste à formules écartées. Erratum du 22 décembre 2026 : le texte du générateur était mal découpé en pages ; ses deux valeurs deviennent 1,3 et 1,4.",
     "numbering": "inferred_from_index",
-    "report_sha256": "21bd4114e13bd0de2521c96198b2430b35b0a7d14cc79393bb136ac3b61e43d9"
+    "report_sha256": "4aca81dce9c4cd37f38338cf6babc5b144dbb0db7838cf59ab6ed8927fd276f3"
   },
   {
     "id": "S79",
@@ -1476,7 +1476,7 @@
     "folder": "research/2026-12-19-fabrication",
     "observation": "Un procédé de copiste en six gestes, sans message, place 32 valeurs sur 33 dans les intervalles des pages B pour onze mesures (le texte de Timm et Schinner en passe 6 sur 11, le latin 3). Sans retouche, il ne passe que 7 à 8 mesures sur 11 pour les pages A, et il invente deux fois trop de formes absentes du manuscrit. Une seconde version à grille en douze cases fait moins bien (8 sur 13). Une troisième, qui termine les mots selon l’enchaînement habituel des signes, atteint 12 mesures sur 13 pour B ; seule la part de formes existantes reste trop basse (0,27 pour 0,32). Réglé à part pour les pages A, il y atteint 10 à 11 mesures sur 13. Jugé sur le bruit de 30 tirages, il reste distinct du Voynich sur 9 mesures sur 13 pour B et 7 pour A : l’ordre des mots est reproduit, le vocabulaire non. Réglé sur ce bruit, il garde 8 écarts sur 13 : les formes deviennent justes (0,39 pour 0,40) mais l’effet de début de ligne s’effondre (0,06 pour 0,22). Une quatrième version, avec débuts de ligne et de paragraphe corrigés, descend à 7 écarts sur 13 : restent surtout les formes uniques (0,56 pour 0,68) et les formes existantes (0,30 pour 0,40). Sur les pages A, cette version fait moins bien que la précédente : 10 écarts sans retouche, 9 réglée à part, contre 7.",
     "numbering": "inferred_from_index",
-    "report_sha256": "e3fbee5a1195b64ab050e39fa25eef6eb216806dc64e6a477600acb0ed20eeb7"
+    "report_sha256": "460ac84d93e60ff88f7d62b2335d84c5fe4d2109fcd8c530269e7081a865efce"
   },
   {
     "id": "S80",
@@ -1512,7 +1512,7 @@
     "folder": "research/2027-01-02-signes-interchangeables",
     "observation": "Vérification d’une observation publiée fin 2026. Fusionner `ch`/`sh`/`cth`/`ckh`, `k`/`t`, `d`/`s` et cinq fins de mot augmente la dépendance entre mots voisins de 1,2 à 1,4 fois, plus que 98,5 % des fusions au hasard. Mais le texte fabriqué sans message de ce dépôt monte de 1,4 à 1,6 fois : non confirmé comme signe de langue.",
     "numbering": "inferred_from_index",
-    "report_sha256": "3947ee7c59c78107a7bc2becf6aec8c0208554477a2a8873a9035b138dcc01b3"
+    "report_sha256": "c04c135adaee5bf44a0935183cb6d9967603fdc53ea1fdf9086614354eca2c58"
   },
   {
     "id": "S84",
@@ -2215,6 +2215,177 @@
     "observation": "Arrêt à la plume sur 5 835 réussites pour 7 701 sauts forts simulés. Au pinceau, neuf repères d’un artiste dominent 73 des 74 comparaisons. Aucun test sur le Voynich.",
     "numbering": "title",
     "report_sha256": "d1ef0fd16fdf808adac4c3c3595291e91ac01b27ffd4812aa68476d72bce2ac6"
+  },
+  {
+    "id": "S162",
+    "title": "Le Voynich enchaîne-t-il ses mots plus que le texte fabriqué ?",
+    "report": "research/2026-12-21-espaces-douteux/RAPPORT.md",
+    "folder": "research/2026-12-21-espaces-douteux",
+    "observation": "Exploratoire, après coup, corrigé le 22 décembre. La règle écrite avant le calcul, qui portait sur le lien total entre mots voisins, ne retient pas l’écart avec le procédé de copie. Hors des couples où un mot a pu être coupé en deux, le manuscrit garde dans les pages B de 0,08 à 0,10 bit par mot, et les douze réglages publiés du procédé de 0,01 à 0,05 en moyenne. L’écart se trouve en grande partie entre mots d’au moins cinq caractères. Si la version 7 du procédé accorde toujours le début d’un mot à la fin du précédent, il disparaît sur l’ensemble de ces couples, mais pas entre mots longs. La force de ce lien ne suffit donc pas à séparer le manuscrit d’un texte fabriqué, et n’indique ni n’exclut une langue.",
+    "numbering": "title",
+    "report_sha256": "3f713f08ab23b10c71187ce6b2fcf368ad3073f72fb9f8e7cee593ad233f9506"
+  },
+  {
+    "id": "S163",
+    "title": "Les règles des scribes, recomptées scribe par scribe",
+    "report": "research/2026-12-22-regles-des-scribes/RAPPORT.md",
+    "folder": "research/2026-12-22-regles-des-scribes",
+    "observation": "Rétrospectif, aucune découverte revendiquée. Sur quinze habitudes déjà décrites, dix se retrouvent chez les scribes 1, 2 et 3 dans les deux transcriptions. L’ordre des signes dans le mot et le lien entre voisins se prédisent avec les seules habitudes des autres scribes. Des essais ajoutés après coup étendent cette épreuve aux bords de la ligne et du paragraphe. Après coup aussi : dans la première ligne d’un paragraphe, `p` et `f` s’ajoutent à `k` et `t` devant `ch`. Ailleurs, `k` recule, mais pas `t`. Un mot écrit seul près d’un dessin commence souvent par `o`, presque jamais par `q`, chez les scribes 1, 2 et 4, mais sur peu de feuilles. Le procédé de copie de l’étude 79 rate l’évitement entre deux lignes et, sur les pages B, la fin de paragraphe. Pour `p` et `f` en première ligne, il est cinq à huit fois trop faible. La cause reste inconnue. [Les règles, leurs preuves et ce qui manque](docs/REGLES_DES_SCRIBES.md)",
+    "numbering": "title",
+    "report_sha256": "227f717a71e0f40bf89fd8eacf2c17fb3dd4040c72380cdf0b552c691e8487c0"
+  },
+  {
+    "id": "S164",
+    "title": "Où s’applique la règle 6 ?",
+    "report": "research/2026-12-23-signe-du-dessus/RAPPORT.md",
+    "folder": "research/2026-12-23-signe-du-dessus",
+    "observation": "Protocole publié avant le calcul, sur des pages déjà connues. Le scribe 1 évite d’ouvrir deux lignes de suite par le même signe. Au milieu de la ligne, aucun évitement ne se voit : un mot y commence comme le mot juste au-dessus 246 fois, pour 233 au hasard dans ZL (217 pour 211 dans IT). Après un dessin, l’épreuve ne tranche pas : 31 fois pour 37 (33 pour 40). Calculs ajoutés après coup : au milieu, un scribe qui n’évite qu’une fois sur quatre aurait pu passer inaperçu. Après un dessin, un évitement aussi fort qu’au début de la ligne est exclu. Piste à confirmer : chez les scribes 1 et 2, les débuts de ligne passent de `y` à `d`, de `d` à `q` et de `q` à `y` plus souvent que dans l’autre sens.",
+    "numbering": "title",
+    "report_sha256": "3f82916b31befd9843377fde5ea415f60e86fef53452f078b5545653c65add69"
+  },
+  {
+    "id": "S165",
+    "title": "`m` et `g` viennent-ils faute de place ?",
+    "report": "research/2026-12-23-place-a-droite/RAPPORT.md",
+    "folder": "research/2026-12-23-place-a-droite",
+    "observation": "Protocole publié avant le calcul, sur des pages déjà connues. L’épreuve ne tranche pas : la faute de place n’est ni écartée comme cause principale, ni appuyée. C’était la réponse la plus probable. Au bord, les mots en `m` ou `g` avaient autant de place que les autres, et leurs lignes vont un peu plus loin. Loin du bord, il y a trop peu de lignes pour savoir : 12 finissent ainsi dans ZL et 13 dans IT, pour 17 d’après le reste de la page, et la réponse change avec la limite choisie. Mais la place n’explique pas tout, d’après un compte ajouté après coup : à plus de 300 pixels du bord, `m` ou `g` ferme encore 15 % des paragraphes chez le scribe 1 et 8 % chez le 3, neuf à dix fois plus que les mots à l’intérieur des lignes. Et `m` n’est sans doute pas, le plus souvent, un `iin` raccourci, d’après des comptes publiés avant l’épreuve.",
+    "numbering": "title",
+    "report_sha256": "ad10acc348901de85d054a4803e58b3e07c122bd7398525568f98b7185ac50f1"
+  },
+  {
+    "id": "S166",
+    "title": "`p` et `f` vont-ils là où il y a de la place au-dessus ?",
+    "report": "research/2026-12-24-place-au-dessus/RAPPORT.md",
+    "folder": "research/2026-12-24-place-au-dessus",
+    "observation": "Protocole publié avant le calcul, sur des pages déjà connues. Oui, dans la première ligne des paragraphes : `p` et `f` y ont plus de place au-dessus d’eux que `k` et `t` de la même ligne, chez les scribes 1 et 2 comme chez le 3, où c’était connu. Cela tient à peu : sans une certaine page, la réponse devient indécise chez le 1 comme chez le 2. Est-ce la place, ou le fait de n’avoir rien au-dessus ? Chez les scribes 1 et 2, on ne sait pas. La place au-dessus de la lettre suffit-elle à expliquer que `p` et `f` soient si rares dans les autres lignes ? Chez le 3, peut-être. Chez les 1 et 2, on ne peut pas trancher. La moitié des dix réponses sont indécises, dont les deux sur la hauteur des lettres. Dans les autres lignes du 3, la réponse est oui aussi, mais un témoin ajouté après coup l’affaiblit. Comptes ajoutés après coup : sous un texte proche, `p` et `f` ne font que 2 grandes lettres sur 88 chez les scribes 1 et 2. Et ils s’arrêtent net au bout de la première ligne, là où la marge la coupe. Piste à confirmer : une queue de la ligne du dessus tombe presque deux fois moins souvent sur la boucle d’un `t` que sur les autres lettres.",
+    "numbering": "title",
+    "report_sha256": "085130f8d346b5ebde6a848b5cbc65263e4170708cd941c762ab00b8927e4cbb"
+  },
+  {
+    "id": "S167",
+    "title": "En tête de ligne, `d`, `y` et `s` étaient-ils ajoutés ?",
+    "report": "research/2026-12-24-signe-ajoute/RAPPORT.md",
+    "folder": "research/2026-12-24-signe-ajoute",
+    "observation": "Protocole publié avant le calcul, sur des pages déjà connues. `d`, `y` et `s` ouvrent bien plus de lignes que prévu. Un signe ajouté devant un mot ordinaire explique plus de la moitié de ces lignes en trop chez le scribe 1 (*surtout*), plus d’un tiers chez le 2 (*oui*, mais de justesse). Chez le 3, l’épreuve ne tranche pas, et les mots lus *déjà ainsi*, comme `daiin`, en expliquent plus d’un tiers (*oui*). Un premier signe changé en explique moins d’un tiers chez les trois (*non*, ce qui ne veut pas dire « jamais »). Des gestes voisins, qui donnent le même mot, laissent un doute sur ces réponses. Comptes ajoutés après coup : un mot en `ch` ou `sh` porte un `d`, un `y` ou un `s` de plus 58 à 72 fois sur 100 en tête de ligne, 1 à 4 fois à l’intérieur. Dans les paragraphes, `ychor` ouvre 15 lignes et n’est jamais ailleurs ; `chor` en ouvre 9 et se lit 199 fois ailleurs. L’épreuve ne dit pas à quoi ce signe servait.",
+    "numbering": "title",
+    "report_sha256": "2911e7e7989e521630f44f853b4794a4f58776b8ffd663886434d7fd3f024bf2"
+  },
+  {
+    "id": "S168",
+    "title": "En bout de ligne, le mot en `m` ou `g` était-il à sa place ?",
+    "report": "research/2026-12-24-dernier-mot/RAPPORT.md",
+    "folder": "research/2026-12-24-dernier-mot",
+    "observation": "Protocole publié avant le calcul, sur des pages déjà connues. *Mot à sa place*, pour les trois scribes réunis : le premier signe de ces mots dépend encore du mot d’avant et de la page, presque autant qu’à l’intérieur des lignes. La plupart n’étaient donc pas des mots tout prêts, pris sans regarder. Même réponse chez les scribes 1 et 2, mais fragile. Chez le 3, l’épreuve ne tranche pas pour la page. Devant `am`, il reste *surtout* le début d’un mot en `ar`, `al` ou `ain` chez les 1 et 2, *indécis* chez le 3. Le *non* donné aux mots en `y` est peu sûr. On ne sait pas si la fin du mot a changé, ou si un mot en `m` allait bien là. Un essai ajouté après coup le montre : un programme qui garde le mieux placé de trois vrais derniers mots, tirés au sort, reçoit presque toujours la même réponse. Autres comptes ajoutés après coup : ces mots, comme les autres derniers mots, commencent bien moins souvent que prévu par `q`, `ch` ou `sh`. La règle 5 garde trois preuves sur quatre.",
+    "numbering": "title",
+    "report_sha256": "a47fd86c5a9499bf6c6b0797af5b5fb88af3fcf27b1b31851375052d130817ff"
+  },
+  {
+    "id": "S169",
+    "title": "Suffit-il de remplir des lignes de prose pour faire apparaître nos règles ?",
+    "report": "research/2026-12-25-scribes-de-nuremberg/RAPPORT.md",
+    "folder": "research/2026-12-25-scribes-de-nuremberg",
+    "observation": "Protocole publié avant d’ouvrir les registres qui décident. Entre 1408 et 1423, six scribes de Nuremberg écrivaient en allemand le courrier de la ville. Sur 30 000 de leurs lignes, on compte huit règles du Voynich. *Retrouvées* : 1, 2 et 7. *Non retrouvées* : 3, 4, 5 et 6, celles de la ligne. Cela veut dire nettement moins marquées que dans le Voynich, pas « jamais ». La 8 dépend de la mesure. Chez ces scribes, remplir des lignes de prose n’a donc pas suffi à produire les règles 3, 4 et 6. Pour la 5, on ne conclut pas : la phrase prévue était fausse, une seconde mesure retrouve la règle, et la transcription ne note pas toutes les formes de lettres. Un premier registre, déjà ouvert, donnait les mêmes réponses. C’est un seul bureau, une seule langue, des brouillons. Deux poèmes suivent certaines des règles de la ligne. Aucune règle ne gagne sa quatrième preuve.",
+    "numbering": "title",
+    "report_sha256": "62020887496be0619aee69dd6984c3c442e797ce74bf5ed722c16278faa378fb"
+  },
+  {
+    "id": "S170",
+    "title": "Au bout des lignes, le petit `dy` fait-il partie du mot d’avant ?",
+    "report": "research/2026-12-25-petit-dy/RAPPORT.md",
+    "folder": "research/2026-12-25-petit-dy",
+    "observation": "Protocole publié avant de lire les mots qui décident. Écrit seul, `dy` est trois fois plus fréquent au bout des lignes que par hasard. *Surtout entier*, pour les scribes 1 et 2 réunis et pour chacun : ce `dy` n’est pas, en général, la fin d’un mot coupé (`che dy` pour `chedy`), il vient après un mot complet (`chor dy`). Même réponse dans ZL et dans IT, avec deux façons de lire les mots, et quelle que soit la feuille qu’on ôte. On ne sait pas s’il s’agit d’un petit mot à part ou d’un bout ajouté : un compte fait après coup penche un peu vers le petit mot. C’est peu de lignes, deux ou trois sur cent, et le blanc est celui des transcripteurs. Rien pour le scribe 3, qui a trop peu de cas. Aucune règle ne change.",
+    "numbering": "title",
+    "report_sha256": "c8cac8737e37ee055436510897337745702e98ce1d8c832faa7a881386041e8b"
+  },
+  {
+    "id": "S171",
+    "title": "À chaque ligne, le scribe repart-il de zéro ?",
+    "report": "research/2026-12-25-ligne-par-ligne/RAPPORT.md",
+    "folder": "research/2026-12-25-ligne-par-ligne",
+    "observation": "Protocole publié avant le calcul. À l’intérieur d’une ligne, le choix entre `k` et `t`, et entre `ch` et `sh`, dépend un peu des mots qui précèdent. *Indécis* : 43 % de cette habitude passe à la ligne suivante dans ZL (de 18 à 78), 37 % dans IT (de 16 à 62). C’est plus que par hasard, mais la ressemblance de deux lignes proches peut suffire : dans les grands paragraphes, il ne passe presque rien. Nous attendions *il repart*. Un contrôle prévu avait le même défaut. Après coup, avec toutes les lettres fréquentes, le Voynich se place au bas de 20 livres de prose, loin des vers de Dante. Et le lien entre les deux mots qui se touchent au passage à la ligne disparaît presque, bien moins que dans la prose : c’est surtout la règle 3, retrouvée par une autre mesure. Aucune règle ne change.",
+    "numbering": "title",
+    "report_sha256": "3146364ded13e2e4e88d3e2c010785648d5bf58c57f70a23db39ac29f0060c9b"
+  },
+  {
+    "id": "S172",
+    "title": "Les dessins de plantes changent-ils avec le scribe ?",
+    "report": "research/2026-12-25-dessins-et-scribes/RAPPORT.md",
+    "folder": "research/2026-12-25-dessins-et-scribes",
+    "observation": "Différence déjà montrée en 2024 par Koen Gheuens et Cary Rapaport (correction du 25 décembre). Dans quatre cahiers, le scribe 1 alterne avec les scribes 2 et 5. Fleurs et racines découpées, classées par un lecteur IA qui ne savait pas ce qu’on cherchait. Fleurs en boule, en couronne ou en écailles : 6 sur 18 chez le scribe 1, 10 sur 12 chez les autres (hasard : 1,7 fois sur 100). Racines : pas démontré. C’est une piste : mêmes feuilles que le premier regard, et neuf fleurs douteuses. On ne peut pas compter les personnes qui dessinaient.",
+    "numbering": "title",
+    "report_sha256": "3dfa0bd4691dbeb3076c07f968ec4b7d089306f36a62e08312d5565f44acc3de"
+  },
+  {
+    "id": "S173",
+    "title": "En allant à la ligne, le scribe tenait-il déjà le mot suivant ?",
+    "report": "research/2026-12-25-mot-suivant/RAPPORT.md",
+    "folder": "research/2026-12-25-mot-suivant",
+    "observation": "Protocole publié avant le calcul. Dans un texte suivi, le blanc au bout d’une ligne annonce un peu la largeur du mot suivant. *Indécis* sur 1 963 lignes : lien de 0,017 (de −0,028 à 0,067), contre 0,065 en moyenne dans 18 registres du Moyen Âge. Nous attendions *non*. Toutes les lignes lisibles ont servi, et la mesure s’arrête là.",
+    "numbering": "title",
+    "report_sha256": "b8a4d804f514e6e4a6d0e99c369f6fc9756d7d7dc847ad5c3883085b63dec3bd"
+  },
+  {
+    "id": "S174",
+    "title": "D’une ligne à la suivante, le scribe 3 suit-il le même ordre que les scribes 1 et 2 ?",
+    "report": "research/2026-12-25-ordre-des-debuts/RAPPORT.md",
+    "folder": "research/2026-12-25-ordre-des-debuts",
+    "observation": "Protocole publié avant le calcul. On ne lit que le premier signe de chaque ligne. *Oui*, comme prévu, mais fragile : force de 0,73 (de 0,28 à 1,39), 1 voulant dire « aussi marqué que chez les deux autres ». `o` ou `d` puis `q` : 114 passages contre 65 dans l’autre sens chez le scribe 1, 81 contre 49 chez le 2, 37 contre 11 chez le 3. Chez six scribes de Nuremberg et dans deux poèmes, cet ordre est au moins deux fois et demie plus faible. Onzième règle des scribes, trois preuves sur quatre.",
+    "numbering": "title",
+    "report_sha256": "09603e2c069ba79e50bdeb8542a9d029c8ee37ccbc357f505b19706fce42a80b"
+  },
+  {
+    "id": "S175",
+    "title": "Le premier mot d’une ligne est-il tiré de celui du dessus ?",
+    "report": "research/2026-12-25-mot-du-dessus/RAPPORT.md",
+    "folder": "research/2026-12-25-mot-du-dessus",
+    "observation": "Protocole publié avant le calcul. Si le scribe reprenait le premier mot du dessus en n’en changeant que le début, `okeey` puis `qokeey`, le reste passerait d’une ligne à l’autre. *Non*, comme prévu : 3 passages sur 100 (de 1 à 5), quand il en faudrait 22 pour créer l’ordre des débuts de ligne. Le reste est identique 20 fois sur 925, et le hasard en donne 16. La règle 11 perd une explication. Il reste un air de famille entre lignes proches, dans un sens comme dans l’autre.",
+    "numbering": "title",
+    "report_sha256": "f6db873ec87dceb306bb98f865c689926694272396ec476bc14cdc3e8be4eba8"
+  },
+  {
+    "id": "S176",
+    "title": "La recette : quelques gestes simples suffisent-ils pour écrire comme les scribes ?",
+    "report": "research/2026-12-25-recette/RAPPORT.md",
+    "folder": "research/2026-12-25-recette",
+    "observation": "Protocole publié avant l’épreuve. Un scribe imaginaire accorde chaque mot au signe qu’il vient d’écrire, ajoute un petit signe en tête de ligne en regardant celui du dessus, marque le bout de certaines lignes par `m` et ouvre le paragraphe par une grande lettre. Il retrouve 9 règles sur 11 chez le scribe 1, 11 sur 11 chez le 2 et 8 sur 10 chez le 3. Mais six lui ont été dictées, et il prend ses mots dans le manuscrit. L’ordre des débuts de ligne n’est pas vraiment expliqué. `q` ouvre la ligne surtout sous un signe court : *oui* chez les scribes 4 et 5, de justesse, et chez le 3. L’accord entre deux mots vient pour moitié environ des habitudes du mot : *indécis*.",
+    "numbering": "title",
+    "report_sha256": "d16b3740966a9b990f8c746ef25454fbcb38bf226942322166abd35348223671"
+  },
+  {
+    "id": "S177",
+    "title": "Les mots sont-ils inventés au fil de la plume ?",
+    "report": "research/2026-12-25-mots-inventes/RAPPORT.md",
+    "folder": "research/2026-12-25-mots-inventes",
+    "observation": "Protocole publié avant l’épreuve. Un scribe imaginaire sans vocabulaire retient ses deux derniers signes, et si le mot a déjà une grande lettre. Il écrit un vocabulaire proche de celui des scribes 1, 2 et 3 : 12 comptes semblables sur 15, juste le minimum fixé. La recette de l’étude 176 n’y perd aucune règle. Les vrais mots ne sont presque jamais recopiés tels quels dans la page, et ne reviennent pas comme ceux de trois textes en latin et en italien. Il manque à cette main la ressemblance des mots voisins et le sens de la longueur. Elle apprend ses habitudes dans le manuscrit. Un chiffre reste possible, ou une langue aux mots très réguliers.",
+    "numbering": "title",
+    "report_sha256": "37cca6cedfba602e5dd5a0ffe6f65e686bbffe743c0fa2c0b5e8ef07fc57d085"
+  },
+  {
+    "id": "S178",
+    "title": "La ressemblance des mots voisins s’arrête-t-elle avec le paragraphe ?",
+    "report": "research/2026-12-25-paragraphe/RAPPORT.md",
+    "folder": "research/2026-12-25-paragraphe",
+    "observation": "Protocole publié avant la pesée. *Elle passe* : chez les scribes 1, 2 et 3 réunis, les mots se ressemblent 63 % de plus que ceux d’autres feuilles dans le même paragraphe, et encore 53 % dans le paragraphe voisin. Le scribe n’y change pas d’habitudes de signes. Ce n’est donc pas un indice de sujet propre au paragraphe, mais cela n’exclut pas un vrai contenu : les recettes d’un livre de cuisine du XVIe siècle, versées dans les mêmes pages, répondent pareil 36 fois sur 40. Le scribe 1, seul, reste *indécis*.",
+    "numbering": "title",
+    "report_sha256": "716f3dd56ba629b44aa7c12be59c496336c246234c9d33001fbe63a4c0a739c4"
+  },
+  {
+    "id": "S179",
+    "title": "Quand on tourne la feuille, la ressemblance des mots passe-t-elle de l’autre côté ?",
+    "report": "research/2026-12-26-page-tournee/RAPPORT.md",
+    "folder": "research/2026-12-26-page-tournee",
+    "observation": "Protocole publié avant la pesée. *Elle baisse* dans les pages de plantes : les mots se ressemblent 17 % de plus que ceux d’autres feuilles sur la même face, et 11 % de l’autre côté. *Elle passe* dans les pages sans plante : 11 % des deux côtés. Là, le scribe n’avait donc pas besoin de voir ses mots pour en écrire de semblables. La baisse vient du scribe 1, et ce sont plutôt ses petites habitudes qui changent que ses mots. On ne sait pas si la cause est la plante, une pause ou sa façon de travailler.",
+    "numbering": "title",
+    "report_sha256": "1e0f7ee005b73aabed29df1070e963ff526a5d4e3812267ac9d7e89cf0be190d"
+  },
+  {
+    "id": "S180",
+    "title": "Feuilles volantes, ou cahier déjà assemblé ?",
+    "report": "research/2026-12-26-feuille-ou-cahier/RAPPORT.md",
+    "folder": "research/2026-12-26-feuille-ou-cahier",
+    "observation": "Protocole publié avant la pesée. *Feuille par feuille* : les deux moitiés d’une feuille pliée se ressemblent 9 % de plus que des pages d’autres feuilles, presque autant que le recto et le verso (10 %), et plus que deux feuillets voisins (4 %). C’est net chez le scribe 1, *indécis* chez les 2 et 3. Un cahier assemblé, écrit dans l’ordre, ferait l’inverse. La proposition 41 l’avait déjà entrevu. On ne sait pas si plusieurs personnes se partageaient les feuilles, ni si chaque feuille avait son sujet.",
+    "numbering": "title",
+    "report_sha256": "7ec6e884f780ce68e69fd71be5f006345ffcb658ad35fbb83f4f543079456c1c"
   },
   {
     "id": "P51-extension",

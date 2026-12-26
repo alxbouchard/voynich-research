@@ -1,0 +1,361 @@
+{
+ "après un dessin": {
+  "sans la paire de f53r": {
+   "ZL": {
+    "paires": 186,
+    "feuilles": 23,
+    "vus": 30,
+    "attendus": 36.7,
+    "score": 0.818,
+    "marge": [
+     0.595,
+     1.046
+    ]
+   },
+   "IT": {
+    "paires": 188,
+    "feuilles": 24,
+    "vus": 32,
+    "attendus": 39.2,
+    "score": 0.815,
+    "marge": [
+     0.625,
+     0.999
+    ]
+   },
+   "verdict": "indécis"
+  },
+  "avec les huit paires qu'un signe en marge sépare": {
+   "ZL": {
+    "paires": 195,
+    "feuilles": 24,
+    "vus": 37,
+    "attendus": 40.4,
+    "score": 0.915,
+    "marge": [
+     0.681,
+     1.145
+    ]
+   },
+   "IT": {
+    "paires": 197,
+    "feuilles": 25,
+    "vus": 39,
+    "attendus": 43.0,
+    "score": 0.907,
+    "marge": [
+     0.699,
+     1.106
+    ]
+   },
+   "verdict": "non",
+   "paires ajoutées": {
+    "ZL": [
+     "f11v, 4 et 6",
+     "f49v, 30 et 32",
+     "f49v, 38 et 40",
+     "f49v, 40 et 42",
+     "f49v, 42 et 44",
+     "f49v, 44 et 46",
+     "f49v, 46 et 48",
+     "f49v, 48 et 50"
+    ],
+    "IT": [
+     "f11v, 4 et 6",
+     "f49v, 30 et 32",
+     "f49v, 38 et 40",
+     "f49v, 40 et 42",
+     "f49v, 42 et 44",
+     "f49v, 44 et 46",
+     "f49v, 46 et 48",
+     "f49v, 48 et 50"
+    ]
+   },
+   "répétitions ajoutées": {
+    "ZL": 6,
+    "IT": 6
+   },
+   "avec le hasard de la règle 6": {
+    "ZL": {
+     "paires": 195,
+     "feuilles": 24,
+     "vus": 37,
+     "attendus": 43.5,
+     "score": 0.85,
+     "marge": [
+      0.691,
+      0.977
+     ]
+    },
+    "IT": {
+     "paires": 197,
+     "feuilles": 25,
+     "vus": 39,
+     "attendus": 44.2,
+     "score": 0.883,
+     "marge": [
+      0.732,
+      1.015
+     ]
+    },
+    "verdict": "indécis"
+   }
+  },
+  "sans une feuille": {
+   "verdict avec toutes les feuilles": "indécis",
+   "verdicts": {
+    "indécis": 22,
+    "non": 1,
+    "oui": 1
+   },
+   "feuilles qui le changent": {
+    "G3": {
+     "verdict": "non",
+     "marges": {
+      "ZL": [
+       0.658,
+       1.099
+      ],
+      "IT": [
+       0.684,
+       1.046
+      ]
+     }
+    },
+    "O1": {
+     "verdict": "oui",
+     "marges": {
+      "ZL": [
+       0.56,
+       0.966
+      ],
+      "IT": [
+       0.596,
+       0.944
+      ]
+     }
+    }
+   }
+  },
+  "scribe simulé, évite comme au début de la ligne": {
+   "essais": 1000,
+   "répétitions en moyenne": {
+    "ZL": 20.1,
+    "IT": 20.1
+   },
+   "essais qui en font autant que le manuscrit": 0,
+   "essais qui répètent autant « o »": 0
+  },
+  "scribe simulé, de même sauf ch": {
+   "essais": 1000,
+   "répétitions en moyenne": {
+    "ZL": 27.6,
+    "IT": 28.2
+   },
+   "essais qui en font autant que le manuscrit": 105,
+   "essais qui répètent autant « o »": 0
+  },
+  "paires laissées de côté, une ligne coupée plusieurs fois": {
+   "ZL": 49,
+   "IT": 55
+  }
+ },
+ "au milieu": {
+  "sans une feuille": {
+   "verdict avec toutes les feuilles": "non",
+   "verdicts": {
+    "non": 27
+   },
+   "feuilles qui le changent": {}
+  },
+  "scribes simulés, lignes voisines ressemblantes": {
+   "score visé sans évitement": 1.16,
+   "n'évite rien": {
+    "essais": 200,
+    "score moyen": {
+     "ZL": 1.16,
+     "IT": 1.15
+    },
+    "verdicts sur 100": {
+     "oui": 0.0,
+     "non": 100.0,
+     "indécis": 0.0
+    }
+   },
+   "une fois sur quatre": {
+    "essais": 200,
+    "score moyen": {
+     "ZL": 0.98,
+     "IT": 0.98
+    },
+    "verdicts sur 100": {
+     "oui": 5.5,
+     "non": 90.5,
+     "indécis": 4.0
+    }
+   },
+   "une fois sur trois": {
+    "essais": 200,
+    "score moyen": {
+     "ZL": 0.91,
+     "IT": 0.91
+    },
+    "verdicts sur 100": {
+     "oui": 29.0,
+     "non": 57.5,
+     "indécis": 13.5
+    }
+   },
+   "une fois sur deux": {
+    "essais": 200,
+    "score moyen": {
+     "ZL": 0.76,
+     "IT": 0.77
+    },
+    "verdicts sur 100": {
+     "oui": 97.0,
+     "non": 1.0,
+     "indécis": 2.0
+    }
+   }
+  }
+ },
+ "ronde y, d, q des débuts de ligne": {
+  "ZL, scribe 1": {
+   "dans le sens": 109,
+   "dans l'autre": 59,
+   "écart": 50,
+   "détail": {
+    "y puis d": [
+     38,
+     26
+    ],
+    "d puis q": [
+     39,
+     21
+    ],
+    "q puis y": [
+     32,
+     12
+    ]
+   },
+   "écart dû à la place dans le paragraphe": 8.2,
+   "feuilles pour, contre, à égalité": [
+    19,
+    5,
+    3
+   ],
+   "rang de cette ronde parmi les 70": 2,
+   "la plus nette des 70": {
+    "signes": "q, y, o",
+    "écart": 72
+   },
+   "feuilles retournées au hasard, même ronde aussi nette": 0.0006,
+   "feuilles retournées au hasard, l'une des 70 aussi nette": 0.0486
+  },
+  "ZL, scribe 2": {
+   "dans le sens": 112,
+   "dans l'autre": 60,
+   "écart": 52,
+   "détail": {
+    "y puis d": [
+     30,
+     13
+    ],
+    "d puis q": [
+     55,
+     33
+    ],
+    "q puis y": [
+     27,
+     14
+    ]
+   },
+   "écart dû à la place dans le paragraphe": 1.5,
+   "feuilles pour, contre, à égalité": [
+    10,
+    1,
+    1
+   ],
+   "rang de cette ronde parmi les 70": 1,
+   "la plus nette des 70": {
+    "signes": "y, d, q",
+    "écart": 52
+   },
+   "feuilles retournées au hasard, même ronde aussi nette": 0.0022,
+   "feuilles retournées au hasard, l'une des 70 aussi nette": 0.005
+  },
+  "IT, scribe 1": {
+   "dans le sens": 108,
+   "dans l'autre": 58,
+   "écart": 50,
+   "détail": {
+    "y puis d": [
+     38,
+     25
+    ],
+    "d puis q": [
+     39,
+     21
+    ],
+    "q puis y": [
+     31,
+     12
+    ]
+   },
+   "écart dû à la place dans le paragraphe": 8.2,
+   "feuilles pour, contre, à égalité": [
+    20,
+    5,
+    2
+   ],
+   "rang de cette ronde parmi les 70": 2,
+   "la plus nette des 70": {
+    "signes": "q, y, o",
+    "écart": 70
+   },
+   "feuilles retournées au hasard, même ronde aussi nette": 0.0006,
+   "feuilles retournées au hasard, l'une des 70 aussi nette": 0.0458
+  },
+  "IT, scribe 2": {
+   "dans le sens": 112,
+   "dans l'autre": 60,
+   "écart": 52,
+   "détail": {
+    "y puis d": [
+     29,
+     13
+    ],
+    "d puis q": [
+     55,
+     34
+    ],
+    "q puis y": [
+     28,
+     13
+    ]
+   },
+   "écart dû à la place dans le paragraphe": 2.4,
+   "feuilles pour, contre, à égalité": [
+    10,
+    2,
+    0
+   ],
+   "rang de cette ronde parmi les 70": 1,
+   "la plus nette des 70": {
+    "signes": "y, d, q",
+    "écart": 52
+   },
+   "feuilles retournées au hasard, même ronde aussi nette": 0.0046,
+   "feuilles retournées au hasard, l'une des 70 aussi nette": 0.0096
+  }
+ },
+ "passages entre y, d et q attendus par hasard": {
+  "ZL, scribe 1": 161,
+  "ZL, scribe 2": 134,
+  "ZL, scribe 3": 90,
+  "IT, scribe 1": 159,
+  "IT, scribe 2": 133,
+  "IT, scribe 3": 90
+ }
+}

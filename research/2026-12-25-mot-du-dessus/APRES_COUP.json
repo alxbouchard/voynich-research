@@ -1,0 +1,72 @@
+{
+ "A. selon la distance entre les deux lignes, début différent": {
+  "1 ligne": {
+   "part": 0.0438,
+   "de": 0.0313,
+   "à": 0.0559,
+   "feuilles": 46,
+   "passages": 2139.0,
+   "restes identiques": 60.0,
+   "restes identiques attendus": 44.2
+  },
+  "2 lignes": {
+   "part": 0.0271,
+   "de": 0.011,
+   "à": 0.0431,
+   "feuilles": 46,
+   "passages": 1389.0,
+   "restes identiques": 41.0,
+   "restes identiques attendus": 36.6
+  },
+  "3 lignes": {
+   "part": 0.0112,
+   "de": -0.0036,
+   "à": 0.0249,
+   "feuilles": 46,
+   "passages": 1052.5,
+   "restes identiques": 23.0,
+   "restes identiques attendus": 22.8
+  },
+  "4 lignes": {
+   "part": 0.0243,
+   "de": 0.004,
+   "à": 0.0438,
+   "feuilles": 46,
+   "passages": 782.5,
+   "restes identiques": 19.0,
+   "restes identiques attendus": 20.5
+  },
+  "5 lignes": {
+   "part": -0.0034,
+   "de": -0.0196,
+   "à": 0.015,
+   "feuilles": 43,
+   "passages": 608.5,
+   "restes identiques": 8.0,
+   "restes identiques attendus": 13.5
+  }
+ },
+ "B. restes identiques seulement, sens habituel, une ligne": {
+  "part": 0.0003,
+  "de": -0.0085,
+  "à": 0.0085,
+  "feuilles": 46,
+  "passages": 1069.0,
+  "restes identiques": 21.5,
+  "restes identiques attendus": 21.1
+ },
+ "C. sens habituel moins autre sens": {
+  "différence": -0.0113,
+  "de": -0.0368,
+  "à": 0.0134
+ },
+ "D. solidité": {
+  "sans la feuille M5": 0.0245,
+  "sans la feuille M4": 0.033,
+  "réponses sans une feuille": {
+   "non": 46
+  },
+  "borne haute la plus grande": 0.0502,
+  "tirages sur 20 000 qui atteignent la limite": 0
+ }
+}

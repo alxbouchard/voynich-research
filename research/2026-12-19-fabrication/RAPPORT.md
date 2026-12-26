@@ -50,6 +50,8 @@ Deux textes sur trois passent les onze mesures. Le troisième manque les suites 
 
 Repères sur la même grille : le texte publié de Timm et Schinner passe 6 mesures sur 11, le latin de Pline 3 sur 11.
 
+**Erratum du 22 décembre 2026** (date réelle, contrairement à [celles de cette étude](../../docs/JOURNAL.md#correction-sur-les-dates-des-études-de-décembre)). La conclusion ne change pas. Le fichier du texte de Timm et Schinner commence par 35 lignes de commentaires et annonce des pages de 29 lignes. Cette étude lisait ces commentaires comme du texte et comptait 30 lignes par page. Avec les vraies pages, ce texte passe toujours 6 mesures sur 11, mais pas les mêmes. La ressemblance entre voisins est maintenant dans son intervalle (0,020 pour un maximum de 0,022). L'alignement vertical n'est plus dans le sien (1,285 pour un minimum de 1,322). Cette valeur repose sur 500 mélanges des mots de chaque page, contre 30 dans cette étude. Avec 30, seuls 16 essais sur 200 atteignent le minimum, dont celui qui reprend exactement le tirage de cette étude (1,326, ce qui ferait 7 mesures). Ce texte ne sert ici que de repère. [Explication](../2026-12-21-espaces-douteux/RAPPORT.md#autres-etudes) · [Valeurs avant et après correction](../2026-12-21-espaces-douteux/TIMM.json)
+
 ## Pages A, sans rien retoucher : 7 à 8 sur 11
 
 | Mesure manquée | Voynich A (ZL / IT) | Intervalle | Fabriqué |

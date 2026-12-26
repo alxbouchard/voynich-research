@@ -89,11 +89,11 @@ Les deux dernières commandes consultent les références et préparent la liste
 
 | Registre | Ce qu’il contient | Clés et précautions |
 |---|---|---|
-| [research.json](research.json) | 51 phases, 161 études, 5 notes antérieures et les dossiers R7, R8 et R8B | `id`, `report`, `report_sha256`. Les numéros P et S sont distincts. |
+| [research.json](research.json) | 51 phases, 180 études, 5 notes antérieures et les dossiers R7, R8 et R8B | `id`, `report`, `report_sha256`. Les numéros P et S sont distincts. |
 | [documents.csv](documents.csv) | Protocoles, sources, notices, manifestes et méthodes repérés par leur nom | `ids` séparés par des espaces, `path`, `bytes`, `sha256`. Une ligne peut relever de plusieurs études. |
-| [links.csv](links.csv) | 4 529 occurrences de liens Markdown correspondant à 2 700 URL distinctes | `cited_in` et `line` indiquent le contexte. Les URL citées ne sont pas toutes vérifiées. Les liens privés, Drive et certains paramètres sont exclus. |
+| [links.csv](links.csv) | 4 716 occurrences de liens Markdown correspondant à 2 790 URL distinctes | `cited_in` et `line` indiquent le contexte. Les URL citées ne sont pas toutes vérifiées. Les liens privés, Drive et certains paramètres sont exclus. |
 | [references.csv](references.csv) | 22 697 couples fichier–URL dans 364 fichiers JSON, CSV et TSV, soit 13 823 URL distinctes | `first` est un pointeur JSON RFC 6901 ou `RnCm`, en comptant lignes logiques et colonnes à partir de 1, en-têtes compris. `occurrences` donne le nombre de fois que la valeur est citée dans ce fichier. |
-| [commands.csv](commands.csv) | 1 164 appels explicites de scripts Python dans les notes étudiées | `cited_in`, `line`, `program`, `lookup` et `resolved_path`. Le repérage ne lance aucun programme. |
+| [commands.csv](commands.csv) | 1 307 appels explicites de scripts Python dans les notes étudiées | `cited_in`, `line`, `program`, `lookup` et `resolved_path`. Le repérage ne lance aucun programme. |
 | [ivtff.csv](ivtff.csv) | 8 versions de transcriptions comparées aux empreintes du [registre antérieur](../research/2026-11-18-consignes-de-couleur/inventaire/REGISTRE.json) | `header` contient l’alphabet. `local` indique ZL et IT incluses. Plusieurs fichiers sont apparentés. |
 | [yale.csv](yale.csv) | 213 vues JPEG, couvertures comprises | `oid`, `canvas`, `candidate_folios`, `jpeg` et `member`. Les empreintes concernent les JPEG d’archive. Les liens `tiff_url` ne certifient aucun téléchargement. |
 | [lazarus.csv](lazarus.csv) | 479 objets du fonds multispectral, 478 contenus distincts | Utiliser `original` pour identifier un objet. `mirror`, `archive` et `member` repèrent les copies. Les deux fichiers `f71r_PSC.jpg` ont des identifiants différents et le même contenu. |
@@ -105,9 +105,9 @@ Les deux dernières commandes consultent les références et préparent la liste
 | [missing.csv](missing.csv) | 214 chemins sans copie vérifiée, pour 220 références de fichiers et 212 empreintes | `ids`, `reports` et `references` relient chaque pièce au travail concerné. Les 15 journaux marqués `private_log` doivent rester privés. [Vérifier une ancienne copie](../CONTRIBUTING.md#verifier-une-copie). |
 | [recovery.csv](recovery.csv) · [commits_23_36.csv](commits_23_36.csv) | Chemins recherchés, copies, manques et commits non résolus | Voir la portée précise en fin de page. |
 
-Les deux registres de liens réunissent **15 245 URL distinctes**. Une citation atteste la présence d’une référence, sans garantir sa disponibilité aujourd’hui. Les fichiers structurés sont parcourus par valeurs complètes. Des URL incluses dans des phrases ou du code peuvent donc manquer. La table de reproduction est reliée à chaque phase concernée.
+Les deux registres de liens réunissent **15 668 URL distinctes**. Une citation atteste la présence d’une référence, sans garantir sa disponibilité aujourd’hui. Les fichiers structurés sont parcourus par valeurs complètes. Des URL incluses dans des phrases ou du code peuvent donc manquer. La table de reproduction est reliée à chaque phase concernée.
 
-Le relevé des commandes recherche les appels littéraux de type `python3 -B script.py` dans les fichiers Markdown des dossiers indexés, hors sources tierces. Pour 1 054 appels, le chemin est présent (`in_tree`). Trois autres demandent de contrôler le répertoire de lancement (`nearby_check_cwd`). Cinq proviennent du [programme externe de S132](../research/2026-12-15-racines-et-table/METHODS.md#L23-L31). Les 85 appels `unresolved` concernent 66 couples identifiant–nom de programme, répartis sur 24 entrées. Par exemple, `python3 -B tools/guide.py sources S7` indique les deux programmes cités dans cette étude. Un chemin non résolu ne suffit pas à prouver la disparition du script. Les appels dynamiques et les modules importés ne sont pas couverts.
+Le relevé des commandes recherche les appels littéraux de type `python3 -B script.py` dans les fichiers Markdown des dossiers indexés, hors sources tierces. Pour 1 214 appels, le chemin est présent (`in_tree`). Trois autres demandent de contrôler le répertoire de lancement (`nearby_check_cwd`). Cinq proviennent du [programme externe de S132](../research/2026-12-15-racines-et-table/METHODS.md#L23-L31). Les 85 appels `unresolved` concernent 66 couples identifiant–nom de programme, répartis sur 24 entrées. Par exemple, `python3 -B tools/guide.py sources S7` indique les deux programmes cités dans cette étude. Un chemin non résolu ne suffit pas à prouver la disparition du script. Les appels dynamiques et les modules importés ne sont pas couverts.
 
 ## Obtenir une image et sa transcription
 
@@ -126,6 +126,8 @@ python3 -B tools/guide.py folio f82v.44 --editions ../editions --json
 ```
 
 `folio` rapproche les identifiants IVTFF littéraux, sans réaligner les alphabets ni décider quelles lignes correspondent physiquement. Les lignes vides restent vides. Pour un dépliant comme `f70v1`, vérifier le panneau sur l’image. Trois premiers cadrages de P31 sont explicitement écartés par `wrong_region_do_not_read`. Les reprises après comparaison portent `exploratory_after_comparison`. Les aperçus IIIF ne remplacent pas les pixels d’archive.
+
+Une trace pâle peut venir du dos de la même feuille. Les deux feuilles rondes en haut de ce [détail du recto (f90r2)](https://collections.library.yale.edu/iiif/2/1006235/7049,512,578,1002/full/0/default.jpg) se devinent aussi au [verso (f90v2, que Yale intitule « 90r »)](https://collections.library.yale.edu/iiif/2/1006236/296,522,569,986/full/0/default.jpg). Un peu plus bas, la feuille de droite au recto correspond en miroir à la trace de gauche au verso. La ressemblance seule ne permet de déterminer ni l’origine des traces ni l’ordre des feuillets. Légende proposée par [sobrien032](https://github.com/alxbouchard/voynich-research/issues/27).
 
 ## Ce qui a été contrôlé sur Drive
 

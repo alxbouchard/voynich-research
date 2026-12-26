@@ -2,6 +2,173 @@
 
 [Proposer un test avec des critères de décision](../.github/ISSUE_TEMPLATE/discriminating-test.md) · [Aider à retrouver une source](../sources/README.md) · [Consignes de contribution](../CONTRIBUTING.md)
 
+## 26 décembre 2026 · Décision après l’étude 180
+
+[Feuilles volantes, ou cahier déjà assemblé ?](../research/2026-12-26-feuille-ou-cahier/RAPPORT.md) *Feuille par feuille* : protocole publié avant la pesée. Les deux moitiés d’une feuille pliée se ressemblent plus que deux feuillets voisins. La réponse vient surtout du scribe 1.
+
+On arrête cette mesure : tous les feuillets qui pouvaient servir ont servi, chez les scribes 1 à 3. Elle ne sépare pas une écriture avant l’assemblage, des feuilles partagées entre plusieurs personnes et un sujet par feuille. Trois questions restent :
+
+- **Dans quel ordre le scribe prenait-il ses feuilles ?** Compté après coup, deux feuilles qui se touchent aujourd’hui se ressemblent un peu, les autres feuilles du cahier presque pas. Cette ressemblance suffit-elle à redonner un ordre de travail ? Lire d’abord [ce qui a été essayé sur l’ordre des pages](ORDRE_DES_PAGES.md), puis vérifier que l’épreuve peut trancher.
+- **Comment le scribe sentait-il la longueur du mot ?**
+- **D’où viennent les habitudes de signes ?**
+
+## 26 décembre 2026 · Décision après l’étude 179
+
+[Quand on tourne la feuille](../research/2026-12-26-page-tournee/RAPPORT.md), la ressemblance des mots voisins baisse dans les pages de plantes et passe dans les autres : protocole publié avant la pesée. La baisse vient du scribe 1.
+
+Nous avions écrit qu’une baisse plus nette dans l’herbier serait un indice de sujet. C’est arrivé, mais l’indice est faible. L’écart avec les pages sans plante ne tient plus, une fois sur deux, quand on retire une feuille. Le scribe 1 n’a ici que des plantes. Et ce sont plutôt ses habitudes que ses mots qui changent.
+
+On arrête cette mesure : presque tous les feuillets à deux faces des scribes 1 à 3 ont servi. Trois questions restent :
+
+- **Les pages ont-elles été écrites sur des feuilles volantes, ou dans un cahier déjà assemblé ?** Sur une feuille dépliée, deux pages du même côté se suivent. Dans un cahier, ce sont les deux pages qui se font face. Laquelle ressemble le plus ? La [proposition 41](https://github.com/alxbouchard/voynich-research/pull/41), exploratoire, a déjà vu plus de mots communs dans une même feuille pliée qu’entre deux pages face à face. Il faudra d’abord vérifier que l’épreuve peut trancher. (Fait depuis : [étude 180](../research/2026-12-26-feuille-ou-cahier/RAPPORT.md).)
+- **Comment le scribe sentait-il la longueur du mot ?**
+- **D’où viennent les habitudes de signes ?**
+
+## 25 décembre 2026 · Décision après l’étude 178
+
+[La ressemblance des mots voisins](../research/2026-12-25-paragraphe/RAPPORT.md) passe d’un paragraphe à l’autre : protocole publié avant la pesée. Une petite part s’arrête peut-être au paragraphe, entre 0 et 31 %. Le scribe n’y change pas d’habitudes.
+
+On arrête cette mesure : toutes les pages des scribes 1 à 3 ont servi. Cela n’exclut pas un vrai contenu, car des recettes de cuisine répondent pareil. Trois questions restent :
+
+- **La ressemblance s’arrête-t-elle avec la page ?** Dans l’herbier, tourner la feuille, c’est changer de plante. Dans les pages sans plante, c’est seulement changer de page. Si elle s’arrête plus nettement dans l’herbier, c’est un indice de sujet. Si elle s’arrête partout pareil, c’est la page qui compte pour la main. Un indice va dans ce sens : dans le dernier cahier, une habitude au moins repart en haut de la page suivante, 14 fois sur 19 ([fiche 14](https://github.com/alxbouchard/voynich-research/issues/14#issuecomment-7833573739)). La ressemblance, elle, n’est pas encore comptée. Les scribes ne sont pas les mêmes dans les deux cas, ou presque : il faudra d’abord vérifier que l’épreuve peut trancher. (Fait depuis : [étude 179](../research/2026-12-26-page-tournee/RAPPORT.md).)
+- **Comment le scribe sentait-il la longueur du mot ?**
+- **D’où viennent les habitudes de signes ?**
+
+## 25 décembre 2026 · Décision après l’étude 177
+
+[Les mots inventés](../research/2026-12-25-mots-inventes/RAPPORT.md) : protocole publié avant l’épreuve. Chez les scribes 1, 2 et 3, les mots ne sont presque jamais recopiés tels quels dans la page. Ils ne reviennent pas non plus comme ceux de trois textes en latin et en italien. Une main qui retient deux signes invente un vocabulaire proche du leur. La recette de l’étude 176 peut donc se passer des mots du manuscrit, pas de ses habitudes de signes.
+
+On arrête ces mesures : toutes les feuilles des scribes 1 à 3 ont servi. Trois questions restent :
+
+- **D’où vient la ressemblance des mots voisins ?** Compté après coup, elle semble venir d’habitudes qui changent au fil de la page. Changent-elles peu à peu, comme une main, ou d’un coup avec le paragraphe, comme un sujet ? Nous n’avons pas encore compté de part et d’autre d’un changement de paragraphe. C’est la suite la plus utile : elle peut donner raison à un vrai texte aussi bien qu’à une main qui invente. (Fait depuis : [étude 178](../research/2026-12-25-paragraphe/RAPPORT.md).)
+- **Comment le scribe sentait-il la longueur du mot ?** Notre main écrit deux à quatre fois trop de mots de neuf signes ou plus (compté après coup).
+- **D’où viennent les habitudes de signes ?** La main les apprend dans le manuscrit. Rien ici ne les explique.
+
+Un chiffre reste possible : à l’épreuve des mots connus, du latin chiffré par le Naibbe répond comme le manuscrit. Une langue aux mots courts et très réguliers aussi : nous n’avons essayé que du latin et de l’italien.
+
+## 25 décembre 2026 · Décision après l’étude 176
+
+[La recette](../research/2026-12-25-recette/RAPPORT.md) est faite, avec un protocole publié avant l’épreuve. Un scribe imaginaire à quatre gestes retrouve 9 règles sur 11 chez le scribe 1, 11 sur 11 chez le 2 et 8 sur 10 chez le 3. Mais on lui en a dicté six.
+
+On arrête les deux épreuves qui l’accompagnaient : toutes les lignes lisibles des cinq scribes ont servi pour `q` sous un signe court, et toutes celles des scribes 1 à 3 pour l’accord entre deux mots. Quatre questions restent :
+
+- **D’où viennent les mots ?** La recette les prend dans le manuscrit. C’est le plus gros trou.
+- **Qu’est-ce qui fait le reste de l’ordre des débuts ?** (règle 11). Les deux évitements connus en donnent environ 30 % (compté après coup).
+- **Un geste de copie suffirait-il pour les mots répétés du scribe 3 ?** Il ne devrait pas casser les autres règles. Un programme qui recopie et retouche ([étude 79](../research/2026-12-19-fabrication/RAPPORT.md)) en rate deux ou trois.
+- **Les dosages sont-ils propres à chaque scribe ?** Les compter sur une moitié de ses feuilles, puis juger sur l’autre. Tout a déjà été vu : cela mesurerait leur stabilité, sans prouver qui écrivait.
+
+## 25 décembre 2026 · Décision après l’étude 175
+
+L’épreuve du [mot du dessus](../research/2026-12-25-mot-du-dessus/RAPPORT.md) est faite, avec un protocole publié avant le calcul. Le premier mot d’une ligne est-il tiré de celui du dessus, en n’en changeant que le début ? *Non* : 3 passages sur 100, quand il en faudrait 22 pour créer l’ordre de la règle 11.
+
+On arrête cette mesure : toutes les lignes lisibles des scribes 1, 2 et 3 ont servi. Deux questions restent :
+
+- **Habitude ou contenu ?** L’ordre des débuts peut venir d’une habitude apprise pour les varier, ou d’un contenu placé en tête. Nous n’avons pas encore d’épreuve capable de les séparer.
+- **Un autre mot de la ligne du dessus ?** Le premier mot ressemble un peu plus à la ligne du dessus qu’aux autres lignes de la page. L’air de famille de deux lignes proches peut suffire. Une épreuve devrait d’abord retirer cet air de famille.
+
+## 25 décembre 2026 · Décision après l’étude 174
+
+L’épreuve de [l’ordre des débuts de ligne](../research/2026-12-25-ordre-des-debuts/RAPPORT.md) est faite, avec un protocole publié avant le calcul. Le scribe 3 suit-il le même ordre que les scribes 1 et 2 ? *Oui*, comme prévu, mais ce *oui* est fragile. C’est une onzième règle, avec trois preuves sur quatre.
+
+On arrête de mesurer cet ordre sur les premiers signes : toutes les lignes lisibles des scribes 1, 2 et 3 ont servi. Deux questions restent. Chacune demande un protocole publié d’avance :
+
+- **Le premier mot d’une ligne est-il tiré de celui du dessus ?** Si le scribe ajoutait ou ôtait un signe (`okeey` donnerait `qokeey`), le reste du mot passerait aussi d’une ligne à l’autre. L’[étude 175](../research/2026-12-25-mot-du-dessus/RAPPORT.md) a posé la question ensuite : *non*. Cette page disait que ce reste n’avait pas été compté. C’était faux pour une partie des mots : l’[étude 167](../research/2026-12-24-signe-ajoute/METHODS.md#not-copied-from-the-line-starts-just-above) l’avait fait, sans rien voir.
+- **Où l’ordre s’arrête-t-il dans la ligne ?** Chez les scribes 1 et 2, on le voit au premier mot, moins au deuxième, plus au troisième (vu après coup). Le deuxième mot du scribe 3 n’a pas été regardé : il reste en réserve.
+
+## 25 décembre 2026 · Décision après l’étude 173
+
+L’[étude 173](../research/2026-12-25-mot-suivant/RAPPORT.md) ne dit pas si le scribe tenait déjà le mot suivant en allant à la ligne. **On arrête cette mesure avec la carte actuelle des mots.** Toutes les lignes lisibles des scribes 1 à 3 ont servi. Pour la rouvrir, il faudrait une carte qui donne le dernier mot des 558 lignes où il manque, ou une autre façon de savoir si le texte existait avant la page.
+
+## 25 décembre 2026 · Décision après l’étude 171
+
+L’épreuve [« À chaque ligne, le scribe repart-il de zéro ? »](../research/2026-12-25-ligne-par-ligne/RAPPORT.md) est faite, avec un protocole publié avant le calcul. Réponse : *indécis*. Environ 40 % de l’habitude semble passer à la ligne suivante.
+
+On arrête cette mesure : elle a pris toutes les lignes des scribes 1, 2 et 3, et elle ne peut pas faire mieux. Les limites fixées d’avance ne bougeront pas. Trois questions restent :
+
+- **Quelque chose passe-t-il vraiment ?** Pour ces deux habitudes, la ressemblance de deux lignes proches peut suffire. Dans les paragraphes de 8 lignes ou plus, il ne passe presque rien. C’est vu après coup.
+- **L’ordre des lignes compte-t-il ?** Avec toutes les lettres fréquentes, la fin d’une ligne ressemble plus au début de la suivante qu’au début de celle du dessus, même dans un seul paragraphe. C’est un signe que le texte a été écrit dans l’ordre où nous le lisons, vu après coup.
+- **Le scribe tenait-il déjà le mot suivant ?** Les signes ne suffisent pas à le dire. La place peut-être : dans un texte suivi, un grand blanc au bout de la ligne annonce un long mot en tête de la suivante. L’[étude 173](../research/2026-12-25-mot-suivant/RAPPORT.md) a posé la question ensuite : *indécis*.
+
+## 25 décembre 2026 · Décision après l’étude 170
+
+L’épreuve du [petit `dy`](../research/2026-12-25-petit-dy/RAPPORT.md) est faite, avec un protocole publié avant de lire les mots. Au bout des lignes des scribes 1 et 2, ce `dy` n’est pas, en général, la fin d’un mot coupé : il vient après un mot complet.
+
+On arrête de compter les mots placés avant ce `dy` : ils sont tous connus maintenant. Deux questions restent :
+
+- **Un petit mot à part, ou un bout ajouté au mot d’avant ?** Un compte ajouté après coup penche un peu vers le petit mot. Pour trancher, il faudrait regarder les photos : le blanc est-il aussi large qu’entre deux mots ? L’écriture est-elle plus serrée ?
+- **Les mots en `dy` d’un seul tenant.** Au bout des lignes, bien plus de mots ont `y`, `l`, `n`, `r` ou `s` juste avant leur `dy` (`oldy`) : 23 à 38 sur 100, contre 1 à 16 à l’intérieur. `dy` pourrait donc aussi s’y coller à un mot complet. C’est vu en préparant l’épreuve, pas éprouvé.
+
+## 25 décembre 2026 · Décision après l’étude 169
+
+L’épreuve des [scribes de Nuremberg](../research/2026-12-25-scribes-de-nuremberg/RAPPORT.md) est faite, avec un protocole publié avant d’ouvrir les registres. Chez ces six scribes, remplir des lignes de prose n’a pas suffi à produire les règles 3, 4 et 6. Pour la 5, la réponse est *non retrouvée*, mais on ne peut pas encore conclure. Les règles 1, 2 et 7 se retrouvent chez eux : un scribe ordinaire peut les suivre. Aucune règle ne gagne sa quatrième preuve.
+
+On arrête cette épreuve : les livres 2 à 5 ont servi. D’autres registres du même bureau existent, et nous ne les avons pas ouverts. Ils ne diraient rien d’un autre bureau.
+
+Trois questions restent ouvertes. Chacune demande un protocole publié d’avance :
+
+- **D’autres scribes de prose ?** Un autre bureau, une autre langue, un livre mis au propre. Des habitudes de ligne y existent peut-être.
+- **Des textes composés ligne par ligne ?** Deux poèmes suivent une partie de ces règles : un poème latin les règles 3 et 4, la *Divine Comédie* les règles 3 et 6. Pour la 5, la réponse dépend de la mesure. Les listes de Nuremberg, laissées de côté, ouvrent souvent leurs lignes par *Item*. Il faudrait des listes, des recettes et des vers copiés au XVe siècle, avec leurs vraies lignes.
+- **Des formes de lettres que personne n’a notées ?** Au livre 2, la longue queue de certains *n* finaux semble plus fréquente au bout des lignes. C’est une seule lecture de six pages. Si c’est vrai, ces scribes avaient aussi une forme de bout de ligne, et la règle 5 serait plus ordinaire qu’elle n’en a l’air.
+
+## 24 décembre 2026 · Décision après l’étude 168
+
+L’épreuve du [dernier mot de la ligne](../research/2026-12-24-dernier-mot/RAPPORT.md) est faite, avec un protocole publié avant le calcul. Pour les trois scribes réunis, le mot en `m` ou `g` est *à sa place* : son premier signe dépend encore du mot d’avant et de la page, presque autant qu’à l’intérieur des lignes. Un mot tout prêt, pris sans regarder, n’explique donc pas la plupart de ces fins. La règle 5 garde trois preuves sur quatre.
+
+On arrête cette épreuve : toutes les lignes que le protocole retenait, chez les scribes 1, 2 et 3, ont servi. Il laissait de côté la première et la dernière ligne de chaque paragraphe. Les limites fixées d’avance ne bougeront pas, même là où la réponse est *indécise*. L’épreuve ne remplit qu’à moitié ce que demandait la décision du 23 décembre, après l’étude 165. Sur des copies où la réponse est connue, elle distingue une fin changée d’un mot tout prêt pris sans regarder, mais pas d’un mot tout prêt bien choisi.
+
+Trois questions restent ouvertes. Chacune demande un protocole publié d’avance :
+
+- **Fin changée, ou mot choisi ?** Le meilleur témoin serait un même passage écrit deux fois : une fois avec un mot en `m` ou `g` au bout de la ligne, une fois avec un autre mot, ailleurs dans la ligne. Les paragraphes n’en ont pas d’assez long : 18 passages de quatre mots dans ZL, 16 dans IT, aucun de cinq. Il faut une autre sorte de preuve.
+- **Des petits mots collés ?** Au bout des lignes du scribe 3, `am`, `ar` ou `al` semble souvent collé au mot d’avant, comme dans `alam` ou `aral` (vu après coup). Les photos pourraient dire s’il manque un blanc. Cette étude ne les a pas regardées, et il ne faut pas le faire avant le protocole.
+- **Pourquoi tous les derniers mots commencent-ils autrement ?** Qu’ils finissent ou non par `m` ou `g`, ils commencent deux fois moins souvent que prévu par `q`, `ch` ou `sh`, et deux fois plus par `a`, `d`, `l` ou `r` (vu après coup).
+
+Les scribes 4 et 5 n’offrent pas de pages neuves pour cette règle : leurs fins de ligne en `m` ou `g` ont [déjà été comptées](https://github.com/alxbouchard/voynich-research/issues/21#issuecomment-7868358367).
+
+## 24 décembre 2026 · Décision après l’étude 167
+
+L’épreuve du [signe en tête de ligne](../research/2026-12-24-signe-ajoute/RAPPORT.md) est faite, avec un protocole publié avant le calcul. Elle lit un signe ajouté devant un mot ordinaire, le plus souvent `y` ou `d` : *surtout* chez le scribe 1, *oui* chez le 2, de justesse. Chez le 3, elle n’a pas tranché. Un premier signe changé explique moins d’un tiers des lignes en trop chez les trois. Ces réponses gardent un doute, car d’autres gestes peuvent donner le même mot. La règle 4 garde trois preuves sur quatre.
+
+On arrête cette épreuve : toutes les lignes des scribes 1, 2 et 3 ont servi. Les limites fixées d’avance ne bougeront pas, même là où la réponse est *indécise*.
+
+Trois questions restent ouvertes. Chacune demande un protocole publié d’avance :
+
+- **Le signe se voit-il à part ?** Sur les photos, y a-t-il un blanc après lui, ou sort-il dans la marge ? Personne ne l’a regardé pour cette étude, et il ne faut pas le faire avant le protocole.
+- **D’autres signes ?** Après coup, un `t` ajouté reçoit aussi *oui* chez le scribe 2.
+- **Pourquoi des mots comme `daiin` ?** Chez les scribes 2 et 3, ils ouvrent beaucoup trop de lignes. Après eux, et après d’autres premiers mots sans `ch` ni `sh` au début, le deuxième commence souvent par `ch` ou `sh`, chez les trois scribes (vu après coup). Un petit mot entier jouait peut-être le même rôle que le signe ajouté.
+
+## 24 décembre 2026 · Décision après l’étude 166
+
+L’épreuve de [la place au-dessus](../research/2026-12-24-place-au-dessus/RAPPORT.md) est faite, avec un protocole publié avant le calcul. Dans la première ligne des paragraphes, `p` et `f` ont plus de place au-dessus d’eux que `k` et `t`, chez les scribes 1 et 2 comme chez le 3. La règle 8 garde trois preuves sur quatre.
+
+On arrête de mesurer la place au-dessus avec la carte de Ryan Allen. Toutes les premières lignes des scribes 1, 2 et 3 qui pouvaient répondre ont servi. Les limites fixées d’avance ne bougeront pas, même là où la réponse est *indécise*.
+
+Deux questions restent ouvertes, et demandent des photos :
+
+- **Est-ce la place, ou le fait de n’avoir rien d’écrit au-dessus ?** Il faut des endroits où un dessin prend la place, sans texte. La carte ne montre pas les dessins.
+- **La place suffit-elle ?** Chez le scribe 3, peut-être. Chez les 1 et 2, cette mesure ne peut pas répondre : dans leurs autres lignes, les endroits larges sont rares et mal mesurés. Sept ont été regardés sur des photos, aucun n’avait la place annoncée. Il faut mesurer sur les photos.
+
+Une piste est née après coup : `t` semble éviter les queues de la ligne du dessus. Pour la juger, il faut un protocole publié d’avance et des pages jamais regardées pour cela. Il reste celles des scribes 4 et 5, 98 lignes sur quatre feuilles pliées : peut-être trop peu pour trancher. On n’y a compté que les lignes et les grandes lettres. Il faut d’abord calculer si elles peuvent suffire.
+
+## 23 décembre 2026 · Décision après l’étude 165
+
+L’épreuve de [la place à droite](../research/2026-12-23-place-a-droite/RAPPORT.md) est faite, avec un protocole publié avant le calcul. Elle ne tranche pas : la faute de place explique peut-être une partie des fins en `m` et `g`. Elle n’explique pas tout, car ces signes ferment aussi des paragraphes qui s’arrêtent très loin du bord. La règle 5 ne change pas.
+
+On arrête de mesurer la place au bout des lignes avec cette carte. Loin du bord, au milieu des paragraphes, 95 lignes ont servi. Celles que la carte ne situe pas en ajouteraient peut-être une trentaine, sans doute trop peu. Avec si peu de lignes, la réponse « loin du bord » change selon la limite choisie, et selon qu’on garde ou non celles qui s’arrêtent près d’un dessin. La limite fixée d’avance, 50 pixels avant les deux lignes voisines, ne bougera pas.
+
+Il faut une autre sorte de preuve : savoir d’où viennent les mots en `m` et `g`. Avant de juger le manuscrit, cette épreuve devra montrer, sur des copies où la réponse est connue, qu’elle distingue une fin changée d’un mot qui se terminait déjà ainsi. L’[étude 147](../research/2026-12-15-contrepartie/RAPPORT.md), sur les grandes lettres, s’est arrêtée à un contrôle de ce genre.
+
+## 23 décembre 2026 · Décision après l’étude 164
+
+L’épreuve du [signe du dessus](../research/2026-12-23-signe-du-dessus/RAPPORT.md) est faite, avec un protocole publié avant le calcul. Au milieu de la ligne du scribe 1, aucun évitement ne se voit. Après un dessin, l’épreuve ne tranche pas. La règle 6 ne change pas.
+
+On arrête de compter les lignes coupées par un dessin. Chez le scribe 1, plus des trois quarts des paires de lignes ont servi, le reste ne donnerait pas une réponse sûre, et les limites fixées d’avance ne bougeront pas. Pour savoir si le scribe évitait aussi après un dessin, il faudra une autre sorte de preuve.
+
+Un ordre entre les débuts de ligne (`y`, `d`, `q`, puis `y`) a été vu chez les scribes 1 et 2. C’est une piste : elle a été choisie après avoir regardé, et n’explique presque rien de la règle 6 chez le scribe 1. Avant de compter ces passages chez le scribe 3, il faut un protocole publié. Il devra dire que l’étude 163 a déjà donné un score global de l’ordre de ses lignes. L’[étude 174](../research/2026-12-25-ordre-des-debuts/RAPPORT.md) l’a fait ensuite : *oui*, mais fragile.
+
+## 22 décembre 2026 · But du projet et règles des scribes
+
+Le responsable du dépôt précise le but : expliquer comment le texte a été produit et prouver les règles que suivaient ses scribes, non le déchiffrer. La page [Les règles des scribes](REGLES_DES_SCRIBES.md) donne pour chaque règle ce qu’on voit, l’explication écartée et celle qui reste possible. Sept règles sur dix ont trois preuves sur quatre. Aucune n’a encore la quatrième. Cinq épreuves y sont proposées. Les quatre premières demandent une prédiction écrite d’avance et assez de cas pour conclure dans les deux sens. La cinquième dira seulement ce qu’un vrai texte peut faire. Les décisions ci-dessous restent valables.
+
 ## 20 décembre 2026 · Décision après le Round 8 bis
 
 Le [nouveau lot](../research/2026-12-20-round-8b/README.md) permet une application exploratoire du test de retouche du premier mot. Les 43 paires sur 17 bifeuillets du groupe B s’écartent du procédé précis simulé. Les deux explications concurrentes proches de zéro restent possibles. Les deux lots et le score historique sont désormais connus. Arrêt de cette piste avec ce matériel. La distinction entre un mot choisi séparément et une formule répétée demanderait une prédiction différente avec des témoins qui permettent de les départager et des observations nouvelles.
@@ -143,7 +310,7 @@ Suites directes, par ordre d'utilité :
 - Refaire le test en italien et dans d'autres langues avec un modèle de lettres construit sur plusieurs auteurs. Vérifier d'abord, sur le témoin apparié, que le test a de la puissance.
 - Autres découpages : [fait le 13 décembre](../research/2026-12-13-autres-decoupages/RAPPORT.md). Les signes composés sont écartés avec un test puissant ; le mot entier et les trois morceaux restent sans puissance.
 - Signes nuls et abréviations de deux lettres : [faits le 14 décembre](../research/2026-12-14-nuls-et-abreviations/RAPPORT.md), écartés avec des tests puissants.
-- Transposition : [faite le 15 décembre](../research/2026-12-15-transposition/RAPPORT.md). Les ordres fixes essayés échouent. Le score des anagrammes latines et italiennes ne départage pas le manuscrit du témoin sans message.
+- Transposition : [faite le 15 décembre](../research/2026-12-15-transposition/RAPPORT.md). Les ordres fixes essayés échouent. Le score des anagrammes latines et italiennes ne départage pas le manuscrit du témoin sans message. Réserve du 22 décembre 2026 : le texte de ce témoin était lu avec les commentaires de son fichier, et son score n’a pas été revérifié.
 - [Grilles par ligne de 2 à 12 colonnes](../research/2026-12-12-unites-de-lecture/grille/RAPPORT.md) testées dans les deux sens. L’ordre écrit gagne partout. Cette conclusion ne couvre pas des parcours libres entre pages ou des abréviations dépendantes du contexte.
 - L’[ancien rapport de répétitions](../research/2026-12-16-repertoire/RAPPORT.md) ne suffit pas à écarter un répertoire avec plusieurs graphies par mot. Les [conditions de l’étude 104](../research/2026-12-14-codes-et-passages/RAPPORT.md) bornent les copies exactes de textes précis.
 - Listes et nombres : [testés le 18 décembre](../research/2026-12-18-listes-et-nombres/RAPPORT.md). Table en colonnes et liste à formules écartées.
@@ -173,5 +340,7 @@ L'étude [fabrication](../research/2026-12-19-fabrication/RAPPORT.md) reproduit 
 ## Ce qui constituerait un progrès décisif
 
 Une règle courte et stable devrait produire des lectures sur des pages qui n'ont pas servi à la choisir, expliquer les variantes et les erreurs de copie, conserver une grammaire cohérente sur des passages entiers et obtenir des confirmations externes. Un exemple isolé ou un taux de mots reconnus ne suffit pas.
+
+**Note du 22 décembre 2026.** Ce critère vaut pour une lecture du texte. Pour le but du projet, un progrès décisif serait une règle de scribe qui obtient les quatre preuves de la page [Les règles des scribes](REGLES_DES_SCRIBES.md), ou un procédé d’écriture qui produit toutes ces règles sans qu’on les lui donne.
 
 Le projet n'affirme pas avoir testé tout ce qui est possible. Les échecs ne s'étendent qu'aux familles, corpus, budgets et conventions réellement exécutés.
