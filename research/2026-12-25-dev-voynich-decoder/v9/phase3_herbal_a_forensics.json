@@ -1,0 +1,1034 @@
+{
+  "ZL_strict_dot": {
+    "n_a1h_pairs": 4113,
+    "n_a1h_pages": 95,
+    "n_a1h_bifolios": 24,
+    "n_positive_pair_types": 81,
+    "total_positive_bit_per_pair": 0.01074,
+    "daiin_frac_of_positive": 0.4861,
+    "chol_chor_shol_shor_frac_of_positive": 0.299,
+    "cumulative_top_k": {
+      "top1": {
+        "bit_per_pair": 0.000727,
+        "frac_of_all_positive": 0.0677
+      },
+      "top3": {
+        "bit_per_pair": 0.001864,
+        "frac_of_all_positive": 0.1736
+      },
+      "top5": {
+        "bit_per_pair": 0.00287,
+        "frac_of_all_positive": 0.2672
+      },
+      "top10": {
+        "bit_per_pair": 0.004773,
+        "frac_of_all_positive": 0.4444
+      },
+      "top15": {
+        "bit_per_pair": 0.006216,
+        "frac_of_all_positive": 0.5787
+      },
+      "top20": {
+        "bit_per_pair": 0.007388,
+        "frac_of_all_positive": 0.6879
+      },
+      "top30": {
+        "bit_per_pair": 0.008725,
+        "frac_of_all_positive": 0.8123
+      },
+      "top50": {
+        "bit_per_pair": 0.010116,
+        "frac_of_all_positive": 0.9418
+      },
+      "top100": {
+        "bit_per_pair": 0.01074,
+        "frac_of_all_positive": 1.0
+      }
+    },
+    "ablation_drop_top_k": {
+      "drop_top0": {
+        "n_pairs_kept": 4113,
+        "n_pairs_dropped": 0,
+        "frac_pairs_dropped": 0.0,
+        "obs": -0.001263,
+        "null_mean": -0.005861,
+        "excess": 0.004597,
+        "z": 3.43,
+        "p": 0.0164
+      },
+      "drop_top3": {
+        "n_pairs_kept": 4104,
+        "n_pairs_dropped": 9,
+        "frac_pairs_dropped": 0.0022,
+        "obs": -0.002781,
+        "null_mean": -0.00587,
+        "excess": 0.003089,
+        "z": 2.28,
+        "p": 0.0328
+      },
+      "drop_top5": {
+        "n_pairs_kept": 4093,
+        "n_pairs_dropped": 20,
+        "frac_pairs_dropped": 0.0049,
+        "obs": -0.003531,
+        "null_mean": -0.005875,
+        "excess": 0.002344,
+        "z": 1.75,
+        "p": 0.0656
+      },
+      "drop_top10": {
+        "n_pairs_kept": 4080,
+        "n_pairs_dropped": 33,
+        "frac_pairs_dropped": 0.008,
+        "obs": -0.0052,
+        "null_mean": -0.005847,
+        "excess": 0.000646,
+        "z": 0.5,
+        "p": 0.2787
+      },
+      "drop_top20": {
+        "n_pairs_kept": 4026,
+        "n_pairs_dropped": 87,
+        "frac_pairs_dropped": 0.0212,
+        "obs": -0.006914,
+        "null_mean": -0.005604,
+        "excess": -0.00131,
+        "z": -1.0,
+        "p": 0.8852
+      },
+      "drop_top40": {
+        "n_pairs_kept": 3979,
+        "n_pairs_dropped": 134,
+        "frac_pairs_dropped": 0.0326,
+        "obs": -0.008968,
+        "null_mean": -0.005481,
+        "excess": -0.003487,
+        "z": -2.76,
+        "p": 1.0
+      }
+    },
+    "top25_pairs": [
+      {
+        "pair": "daiin qokor",
+        "n_scored": 3,
+        "n_total_a1h": 3,
+        "n_pages": 3,
+        "n_bifolios": 3,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 2.9921,
+        "contrib_bit_per_pair": 0.000727,
+        "pos_bins": {
+          "1": 1,
+          "2": 1,
+          "0": 1
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "chor cheky",
+        "n_scored": 2,
+        "n_total_a1h": 2,
+        "n_pages": 2,
+        "n_bifolios": 2,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 1,
+        "bits_total": 2.3928,
+        "contrib_bit_per_pair": 0.000582,
+        "pos_bins": {
+          "3": 1,
+          "1": 1
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "daiin chckhy",
+        "n_scored": 4,
+        "n_total_a1h": 4,
+        "n_pages": 4,
+        "n_bifolios": 4,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 2.2828,
+        "contrib_bit_per_pair": 0.000555,
+        "pos_bins": {
+          "0": 1,
+          "3": 1,
+          "1": 2
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "chor sheey",
+        "n_scored": 3,
+        "n_total_a1h": 3,
+        "n_pages": 3,
+        "n_bifolios": 3,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 2.1534,
+        "contrib_bit_per_pair": 0.000524,
+        "pos_bins": {
+          "2": 1,
+          "1": 2
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "daiin cthor",
+        "n_scored": 8,
+        "n_total_a1h": 8,
+        "n_pages": 7,
+        "n_bifolios": 5,
+        "pages_per_occ": 0.875,
+        "n_a1p_pharma": 0,
+        "bits_total": 1.9832,
+        "contrib_bit_per_pair": 0.000482,
+        "pos_bins": {
+          "2": 4,
+          "0": 3,
+          "3": 1
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "daiin chotaiin",
+        "n_scored": 2,
+        "n_total_a1h": 2,
+        "n_pages": 2,
+        "n_bifolios": 2,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 1.7365,
+        "contrib_bit_per_pair": 0.000422,
+        "pos_bins": {
+          "1": 1,
+          "3": 1
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "daiin chkaiin",
+        "n_scored": 3,
+        "n_total_a1h": 3,
+        "n_pages": 2,
+        "n_bifolios": 2,
+        "pages_per_occ": 0.667,
+        "n_a1p_pharma": 0,
+        "bits_total": 1.5835,
+        "contrib_bit_per_pair": 0.000385,
+        "pos_bins": {
+          "3": 1,
+          "2": 1,
+          "0": 1
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "chcthy ctho",
+        "n_scored": 2,
+        "n_total_a1h": 2,
+        "n_pages": 2,
+        "n_bifolios": 2,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 1.5644,
+        "contrib_bit_per_pair": 0.00038,
+        "pos_bins": {
+          "2": 2
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "chy choiin",
+        "n_scored": 2,
+        "n_total_a1h": 2,
+        "n_pages": 2,
+        "n_bifolios": 2,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 1.5398,
+        "contrib_bit_per_pair": 0.000374,
+        "pos_bins": {
+          "2": 1,
+          "3": 1
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "daiin chcthy",
+        "n_scored": 4,
+        "n_total_a1h": 4,
+        "n_pages": 4,
+        "n_bifolios": 4,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 1.401,
+        "contrib_bit_per_pair": 0.000341,
+        "pos_bins": {
+          "3": 2,
+          "2": 2
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "daiin chain",
+        "n_scored": 2,
+        "n_total_a1h": 2,
+        "n_pages": 2,
+        "n_bifolios": 2,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 1.2845,
+        "contrib_bit_per_pair": 0.000312,
+        "pos_bins": {
+          "2": 2
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "daiin dam",
+        "n_scored": 4,
+        "n_total_a1h": 4,
+        "n_pages": 4,
+        "n_bifolios": 4,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 1,
+        "bits_total": 1.2206,
+        "contrib_bit_per_pair": 0.000297,
+        "pos_bins": {
+          "2": 2,
+          "3": 2
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "chol daiin",
+        "n_scored": 24,
+        "n_total_a1h": 24,
+        "n_pages": 22,
+        "n_bifolios": 13,
+        "pages_per_occ": 0.917,
+        "n_a1p_pharma": 3,
+        "bits_total": 1.2125,
+        "contrib_bit_per_pair": 0.000295,
+        "pos_bins": {
+          "3": 6,
+          "2": 14,
+          "1": 4
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "daiin dal",
+        "n_scored": 4,
+        "n_total_a1h": 4,
+        "n_pages": 4,
+        "n_bifolios": 4,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 2,
+        "bits_total": 1.1278,
+        "contrib_bit_per_pair": 0.000274,
+        "pos_bins": {
+          "2": 2,
+          "3": 2
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "shol qokol",
+        "n_scored": 2,
+        "n_total_a1h": 2,
+        "n_pages": 2,
+        "n_bifolios": 2,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 1.0902,
+        "contrib_bit_per_pair": 0.000265,
+        "pos_bins": {
+          "0": 1,
+          "2": 1
+        },
+        "para_start_init": 1
+      },
+      {
+        "pair": "daiin cthain",
+        "n_scored": 2,
+        "n_total_a1h": 2,
+        "n_pages": 2,
+        "n_bifolios": 2,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 1.0602,
+        "contrib_bit_per_pair": 0.000258,
+        "pos_bins": {
+          "1": 1,
+          "2": 1
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "chol cthaiin",
+        "n_scored": 2,
+        "n_total_a1h": 2,
+        "n_pages": 2,
+        "n_bifolios": 2,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 1.0414,
+        "contrib_bit_per_pair": 0.000253,
+        "pos_bins": {
+          "2": 1,
+          "1": 1
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "chol cthy",
+        "n_scored": 5,
+        "n_total_a1h": 5,
+        "n_pages": 5,
+        "n_bifolios": 4,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 0.9285,
+        "contrib_bit_per_pair": 0.000226,
+        "pos_bins": {
+          "3": 3,
+          "1": 1,
+          "2": 1
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "daiin qokchy",
+        "n_scored": 3,
+        "n_total_a1h": 3,
+        "n_pages": 3,
+        "n_bifolios": 3,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 0.9228,
+        "contrib_bit_per_pair": 0.000224,
+        "pos_bins": {
+          "2": 2,
+          "1": 1
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "daiin cthol",
+        "n_scored": 6,
+        "n_total_a1h": 6,
+        "n_pages": 6,
+        "n_bifolios": 6,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 1,
+        "bits_total": 0.8692,
+        "contrib_bit_per_pair": 0.000211,
+        "pos_bins": {
+          "2": 4,
+          "3": 1,
+          "1": 1
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "shey tchody",
+        "n_scored": 2,
+        "n_total_a1h": 2,
+        "n_pages": 2,
+        "n_bifolios": 2,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 0.8632,
+        "contrib_bit_per_pair": 0.00021,
+        "pos_bins": {
+          "1": 1,
+          "2": 1
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "sho otor",
+        "n_scored": 2,
+        "n_total_a1h": 2,
+        "n_pages": 2,
+        "n_bifolios": 2,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 0.6294,
+        "contrib_bit_per_pair": 0.000153,
+        "pos_bins": {
+          "2": 1,
+          "0": 1
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "shor cthy",
+        "n_scored": 4,
+        "n_total_a1h": 4,
+        "n_pages": 4,
+        "n_bifolios": 4,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 0.5694,
+        "contrib_bit_per_pair": 0.000138,
+        "pos_bins": {
+          "2": 2,
+          "3": 1,
+          "0": 1
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "chol daiiin",
+        "n_scored": 2,
+        "n_total_a1h": 2,
+        "n_pages": 2,
+        "n_bifolios": 2,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 0.5547,
+        "contrib_bit_per_pair": 0.000135,
+        "pos_bins": {
+          "3": 1,
+          "0": 1
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "cthol shor",
+        "n_scored": 2,
+        "n_total_a1h": 2,
+        "n_pages": 2,
+        "n_bifolios": 2,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 0.5161,
+        "contrib_bit_per_pair": 0.000125,
+        "pos_bins": {
+          "2": 2
+        },
+        "para_start_init": 0
+      }
+    ]
+  },
+  "IT": {
+    "n_a1h_pairs": 4466,
+    "n_a1h_pages": 95,
+    "n_a1h_bifolios": 24,
+    "n_positive_pair_types": 85,
+    "total_positive_bit_per_pair": 0.010777,
+    "daiin_frac_of_positive": 0.4554,
+    "chol_chor_shol_shor_frac_of_positive": 0.3074,
+    "cumulative_top_k": {
+      "top1": {
+        "bit_per_pair": 0.000653,
+        "frac_of_all_positive": 0.0606
+      },
+      "top3": {
+        "bit_per_pair": 0.001536,
+        "frac_of_all_positive": 0.1425
+      },
+      "top5": {
+        "bit_per_pair": 0.002362,
+        "frac_of_all_positive": 0.2192
+      },
+      "top10": {
+        "bit_per_pair": 0.004137,
+        "frac_of_all_positive": 0.3839
+      },
+      "top15": {
+        "bit_per_pair": 0.005602,
+        "frac_of_all_positive": 0.5198
+      },
+      "top20": {
+        "bit_per_pair": 0.006798,
+        "frac_of_all_positive": 0.6308
+      },
+      "top30": {
+        "bit_per_pair": 0.008375,
+        "frac_of_all_positive": 0.7771
+      },
+      "top50": {
+        "bit_per_pair": 0.009947,
+        "frac_of_all_positive": 0.923
+      },
+      "top100": {
+        "bit_per_pair": 0.010777,
+        "frac_of_all_positive": 1.0
+      }
+    },
+    "ablation_drop_top_k": {
+      "drop_top0": {
+        "n_pairs_kept": 4466,
+        "n_pairs_dropped": 0,
+        "frac_pairs_dropped": 0.0,
+        "obs": -0.001883,
+        "null_mean": -0.006888,
+        "excess": 0.005004,
+        "z": 3.55,
+        "p": 0.0164
+      },
+      "drop_top3": {
+        "n_pairs_kept": 4453,
+        "n_pairs_dropped": 13,
+        "frac_pairs_dropped": 0.0029,
+        "obs": -0.003107,
+        "null_mean": -0.006861,
+        "excess": 0.003754,
+        "z": 2.73,
+        "p": 0.0328
+      },
+      "drop_top5": {
+        "n_pairs_kept": 4446,
+        "n_pairs_dropped": 20,
+        "frac_pairs_dropped": 0.0045,
+        "obs": -0.003606,
+        "null_mean": -0.006836,
+        "excess": 0.00323,
+        "z": 2.35,
+        "p": 0.0328
+      },
+      "drop_top10": {
+        "n_pairs_kept": 4406,
+        "n_pairs_dropped": 60,
+        "frac_pairs_dropped": 0.0134,
+        "obs": -0.00474,
+        "null_mean": -0.006627,
+        "excess": 0.001887,
+        "z": 1.4,
+        "p": 0.0984
+      },
+      "drop_top20": {
+        "n_pairs_kept": 4377,
+        "n_pairs_dropped": 89,
+        "frac_pairs_dropped": 0.0199,
+        "obs": -0.006969,
+        "null_mean": -0.006473,
+        "excess": -0.000495,
+        "z": -0.38,
+        "p": 0.6066
+      },
+      "drop_top40": {
+        "n_pairs_kept": 4321,
+        "n_pairs_dropped": 145,
+        "frac_pairs_dropped": 0.0325,
+        "obs": -0.009227,
+        "null_mean": -0.006295,
+        "excess": -0.002932,
+        "z": -2.35,
+        "p": 1.0
+      }
+    },
+    "top25_pairs": [
+      {
+        "pair": "daiin qokor",
+        "n_scored": 3,
+        "n_total_a1h": 3,
+        "n_pages": 3,
+        "n_bifolios": 3,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 2.9167,
+        "contrib_bit_per_pair": 0.000653,
+        "pos_bins": {
+          "1": 1,
+          "2": 1,
+          "0": 1
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "chor cheky",
+        "n_scored": 2,
+        "n_total_a1h": 2,
+        "n_pages": 2,
+        "n_bifolios": 2,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 1,
+        "bits_total": 1.9813,
+        "contrib_bit_per_pair": 0.000444,
+        "pos_bins": {
+          "3": 1,
+          "1": 1
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "daiin cthor",
+        "n_scored": 8,
+        "n_total_a1h": 8,
+        "n_pages": 7,
+        "n_bifolios": 5,
+        "pages_per_occ": 0.875,
+        "n_a1p_pharma": 0,
+        "bits_total": 1.9613,
+        "contrib_bit_per_pair": 0.000439,
+        "pos_bins": {
+          "2": 4,
+          "0": 3,
+          "3": 1
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "chor sheey",
+        "n_scored": 3,
+        "n_total_a1h": 3,
+        "n_pages": 3,
+        "n_bifolios": 3,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 1.9334,
+        "contrib_bit_per_pair": 0.000433,
+        "pos_bins": {
+          "2": 1,
+          "1": 2
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "daiin chckhy",
+        "n_scored": 4,
+        "n_total_a1h": 4,
+        "n_pages": 4,
+        "n_bifolios": 4,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 1.7566,
+        "contrib_bit_per_pair": 0.000393,
+        "pos_bins": {
+          "0": 1,
+          "3": 1,
+          "1": 2
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "daiin chkaiin",
+        "n_scored": 3,
+        "n_total_a1h": 3,
+        "n_pages": 2,
+        "n_bifolios": 2,
+        "pages_per_occ": 0.667,
+        "n_a1p_pharma": 0,
+        "bits_total": 1.7373,
+        "contrib_bit_per_pair": 0.000389,
+        "pos_bins": {
+          "3": 1,
+          "2": 1,
+          "0": 1
+        },
+        "para_start_init": 1
+      },
+      {
+        "pair": "chol daiin",
+        "n_scored": 29,
+        "n_total_a1h": 29,
+        "n_pages": 27,
+        "n_bifolios": 16,
+        "pages_per_occ": 0.931,
+        "n_a1p_pharma": 4,
+        "bits_total": 1.6757,
+        "contrib_bit_per_pair": 0.000375,
+        "pos_bins": {
+          "3": 10,
+          "2": 15,
+          "1": 4
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "daiin chcthy",
+        "n_scored": 4,
+        "n_total_a1h": 4,
+        "n_pages": 4,
+        "n_bifolios": 4,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 1.5575,
+        "contrib_bit_per_pair": 0.000349,
+        "pos_bins": {
+          "3": 2,
+          "2": 2
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "chy choiin",
+        "n_scored": 2,
+        "n_total_a1h": 2,
+        "n_pages": 2,
+        "n_bifolios": 2,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 1.5167,
+        "contrib_bit_per_pair": 0.00034,
+        "pos_bins": {
+          "2": 1,
+          "3": 1
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "daiin chotaiin",
+        "n_scored": 2,
+        "n_total_a1h": 2,
+        "n_pages": 2,
+        "n_bifolios": 2,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 1.4402,
+        "contrib_bit_per_pair": 0.000322,
+        "pos_bins": {
+          "1": 1,
+          "3": 1
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "daiin chain",
+        "n_scored": 2,
+        "n_total_a1h": 2,
+        "n_pages": 2,
+        "n_bifolios": 2,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 1.4365,
+        "contrib_bit_per_pair": 0.000322,
+        "pos_bins": {
+          "2": 2
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "daiin dam",
+        "n_scored": 4,
+        "n_total_a1h": 4,
+        "n_pages": 4,
+        "n_bifolios": 4,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 1,
+        "bits_total": 1.355,
+        "contrib_bit_per_pair": 0.000303,
+        "pos_bins": {
+          "2": 2,
+          "3": 1,
+          "1": 1
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "chcthy ctho",
+        "n_scored": 2,
+        "n_total_a1h": 2,
+        "n_pages": 2,
+        "n_bifolios": 2,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 1.2783,
+        "contrib_bit_per_pair": 0.000286,
+        "pos_bins": {
+          "2": 2
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "daiin dal",
+        "n_scored": 5,
+        "n_total_a1h": 5,
+        "n_pages": 5,
+        "n_bifolios": 5,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 2,
+        "bits_total": 1.2431,
+        "contrib_bit_per_pair": 0.000278,
+        "pos_bins": {
+          "2": 3,
+          "3": 2
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "chor chckhy",
+        "n_scored": 2,
+        "n_total_a1h": 2,
+        "n_pages": 2,
+        "n_bifolios": 2,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 1.2277,
+        "contrib_bit_per_pair": 0.000275,
+        "pos_bins": {
+          "1": 2
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "shol qokol",
+        "n_scored": 2,
+        "n_total_a1h": 2,
+        "n_pages": 2,
+        "n_bifolios": 2,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 1.1817,
+        "contrib_bit_per_pair": 0.000265,
+        "pos_bins": {
+          "0": 1,
+          "2": 1
+        },
+        "para_start_init": 1
+      },
+      {
+        "pair": "daiin cthain",
+        "n_scored": 2,
+        "n_total_a1h": 2,
+        "n_pages": 2,
+        "n_bifolios": 2,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 1.1263,
+        "contrib_bit_per_pair": 0.000252,
+        "pos_bins": {
+          "1": 1,
+          "2": 1
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "chol cthaiin",
+        "n_scored": 2,
+        "n_total_a1h": 2,
+        "n_pages": 2,
+        "n_bifolios": 2,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 1.0634,
+        "contrib_bit_per_pair": 0.000238,
+        "pos_bins": {
+          "2": 1,
+          "1": 1
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "shey tchody",
+        "n_scored": 2,
+        "n_total_a1h": 2,
+        "n_pages": 2,
+        "n_bifolios": 2,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 1.0417,
+        "contrib_bit_per_pair": 0.000233,
+        "pos_bins": {
+          "1": 1,
+          "2": 1
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "daiin cthol",
+        "n_scored": 6,
+        "n_total_a1h": 6,
+        "n_pages": 6,
+        "n_bifolios": 6,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 1,
+        "bits_total": 0.9303,
+        "contrib_bit_per_pair": 0.000208,
+        "pos_bins": {
+          "2": 4,
+          "3": 1,
+          "1": 1
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "chey teor",
+        "n_scored": 2,
+        "n_total_a1h": 2,
+        "n_pages": 2,
+        "n_bifolios": 2,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 0.9237,
+        "contrib_bit_per_pair": 0.000207,
+        "pos_bins": {
+          "1": 2
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "chol cthy",
+        "n_scored": 5,
+        "n_total_a1h": 5,
+        "n_pages": 5,
+        "n_bifolios": 4,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 0.8972,
+        "contrib_bit_per_pair": 0.000201,
+        "pos_bins": {
+          "3": 2,
+          "1": 2,
+          "2": 1
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "sho kchol",
+        "n_scored": 3,
+        "n_total_a1h": 3,
+        "n_pages": 3,
+        "n_bifolios": 3,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 0.7551,
+        "contrib_bit_per_pair": 0.000169,
+        "pos_bins": {
+          "0": 2,
+          "1": 1
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "qodaiin ckhey",
+        "n_scored": 2,
+        "n_total_a1h": 2,
+        "n_pages": 2,
+        "n_bifolios": 2,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 0.7406,
+        "contrib_bit_per_pair": 0.000166,
+        "pos_bins": {
+          "1": 1,
+          "2": 1
+        },
+        "para_start_init": 0
+      },
+      {
+        "pair": "chol chaiin",
+        "n_scored": 3,
+        "n_total_a1h": 3,
+        "n_pages": 3,
+        "n_bifolios": 3,
+        "pages_per_occ": 1.0,
+        "n_a1p_pharma": 0,
+        "bits_total": 0.7207,
+        "contrib_bit_per_pair": 0.000161,
+        "pos_bins": {
+          "2": 2,
+          "1": 1
+        },
+        "para_start_init": 0
+      }
+    ]
+  },
+  "elapsed_sec": 8.23
+}

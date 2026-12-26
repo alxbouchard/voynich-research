@@ -1,0 +1,6595 @@
+{
+  "elapsed_sec": 385.65,
+  "cluster_distributions": {
+    "ZL_full": {
+      "raw_no_lev": {
+        "n_raw_types": 8001,
+        "n_clusters": 8001,
+        "compression_ratio": 1.0,
+        "max_cluster_types": 1,
+        "p99_cluster_types": 1.0,
+        "n_clusters_ge_5": 0,
+        "n_clusters_ge_20": 0,
+        "n_singletons": 8001,
+        "raw_rare_2_4_count": 1523,
+        "raw_rare_swallowed_by_hub_df5plus": 0,
+        "raw_rare_swallowed_pct": 0.0,
+        "raw_rare_remained_self": 1523,
+        "raw_rare_merged_with_rare": 0,
+        "top_10_clusters": [
+          {
+            "rep": "daiin",
+            "n_types": 1,
+            "tokens": 848,
+            "pct_tokens": 2.2,
+            "sample_members": [
+              "daiin"
+            ]
+          },
+          {
+            "rep": "ol",
+            "n_types": 1,
+            "tokens": 560,
+            "pct_tokens": 1.45,
+            "sample_members": [
+              "ol"
+            ]
+          },
+          {
+            "rep": "chedy",
+            "n_types": 1,
+            "tokens": 506,
+            "pct_tokens": 1.31,
+            "sample_members": [
+              "chedy"
+            ]
+          },
+          {
+            "rep": "aiin",
+            "n_types": 1,
+            "tokens": 504,
+            "pct_tokens": 1.3,
+            "sample_members": [
+              "aiin"
+            ]
+          },
+          {
+            "rep": "shedy",
+            "n_types": 1,
+            "tokens": 434,
+            "pct_tokens": 1.12,
+            "sample_members": [
+              "shedy"
+            ]
+          },
+          {
+            "rep": "ar",
+            "n_types": 1,
+            "tokens": 403,
+            "pct_tokens": 1.04,
+            "sample_members": [
+              "ar"
+            ]
+          },
+          {
+            "rep": "chol",
+            "n_types": 1,
+            "tokens": 395,
+            "pct_tokens": 1.02,
+            "sample_members": [
+              "chol"
+            ]
+          },
+          {
+            "rep": "or",
+            "n_types": 1,
+            "tokens": 390,
+            "pct_tokens": 1.01,
+            "sample_members": [
+              "or"
+            ]
+          },
+          {
+            "rep": "chey",
+            "n_types": 1,
+            "tokens": 351,
+            "pct_tokens": 0.91,
+            "sample_members": [
+              "chey"
+            ]
+          },
+          {
+            "rep": "s",
+            "n_types": 1,
+            "tokens": 350,
+            "pct_tokens": 0.91,
+            "sample_members": [
+              "s"
+            ]
+          }
+        ]
+      },
+      "step2_star_lev1": {
+        "n_raw_types": 8001,
+        "n_clusters": 3293,
+        "compression_ratio": 2.43,
+        "max_cluster_types": 47,
+        "p99_cluster_types": 20.0,
+        "n_clusters_ge_5": 365,
+        "n_clusters_ge_20": 36,
+        "n_singletons": 2159,
+        "raw_rare_2_4_count": 1523,
+        "raw_rare_swallowed_by_hub_df5plus": 885,
+        "raw_rare_swallowed_pct": 58.11,
+        "raw_rare_remained_self": 430,
+        "raw_rare_merged_with_rare": 208,
+        "top_10_clusters": [
+          {
+            "rep": "chedy",
+            "n_types": 47,
+            "tokens": 2320,
+            "pct_tokens": 6.01,
+            "sample_members": [
+              "chedy",
+              "shedy",
+              "chey",
+              "cheey",
+              "chdy",
+              "lchedy",
+              "chody",
+              "cheody"
+            ]
+          },
+          {
+            "rep": "chol",
+            "n_types": 45,
+            "tokens": 1440,
+            "pct_tokens": 3.73,
+            "sample_members": [
+              "chol",
+              "chor",
+              "shol",
+              "cheol",
+              "cho",
+              "cthol",
+              "chal",
+              "chos"
+            ]
+          },
+          {
+            "rep": "dar",
+            "n_types": 41,
+            "tokens": 1168,
+            "pct_tokens": 3.02,
+            "sample_members": [
+              "dar",
+              "dal",
+              "dair",
+              "dam",
+              "sar",
+              "dor",
+              "kar",
+              "tar"
+            ]
+          },
+          {
+            "rep": "daiin",
+            "n_types": 40,
+            "tokens": 2113,
+            "pct_tokens": 5.47,
+            "sample_members": [
+              "daiin",
+              "aiin",
+              "dain",
+              "saiin",
+              "kaiin",
+              "odaiin",
+              "raiin",
+              "taiin"
+            ]
+          },
+          {
+            "rep": "shey",
+            "n_types": 38,
+            "tokens": 858,
+            "pct_tokens": 2.22,
+            "sample_members": [
+              "shey",
+              "sheey",
+              "shy",
+              "sheo",
+              "shdy",
+              "sheky",
+              "she",
+              "shed"
+            ]
+          },
+          {
+            "rep": "cheor",
+            "n_types": 37,
+            "tokens": 370,
+            "pct_tokens": 0.96,
+            "sample_members": [
+              "cheor",
+              "cheo",
+              "chear",
+              "cheos",
+              "cheeor",
+              "chdor",
+              "cheom",
+              "ycheor"
+            ]
+          },
+          {
+            "rep": "okeey",
+            "n_types": 36,
+            "tokens": 814,
+            "pct_tokens": 2.11,
+            "sample_members": [
+              "okeey",
+              "oteey",
+              "okedy",
+              "okey",
+              "ykeey",
+              "keey",
+              "lkeey",
+              "olkeey"
+            ]
+          },
+          {
+            "rep": "char",
+            "n_types": 34,
+            "tokens": 254,
+            "pct_tokens": 0.66,
+            "sample_members": [
+              "char",
+              "shar",
+              "chdar",
+              "cham",
+              "cthar",
+              "chan",
+              "chkar",
+              "chary"
+            ]
+          },
+          {
+            "rep": "chy",
+            "n_types": 33,
+            "tokens": 522,
+            "pct_tokens": 1.35,
+            "sample_members": [
+              "chy",
+              "cthy",
+              "kchy",
+              "ckhy",
+              "dchy",
+              "tchy",
+              "chky",
+              "chs"
+            ]
+          },
+          {
+            "rep": "otar",
+            "n_types": 31,
+            "tokens": 715,
+            "pct_tokens": 1.85,
+            "sample_members": [
+              "otar",
+              "okar",
+              "otal",
+              "qotar",
+              "otam",
+              "otor",
+              "otair",
+              "ytar"
+            ]
+          }
+        ]
+      },
+      "single_linkage_lev1": {
+        "n_raw_types": 8001,
+        "n_clusters": 1252,
+        "compression_ratio": 6.391,
+        "max_cluster_types": 6678,
+        "p99_cluster_types": 3.0,
+        "n_clusters_ge_5": 3,
+        "n_clusters_ge_20": 1,
+        "n_singletons": 1203,
+        "raw_rare_2_4_count": 1523,
+        "raw_rare_swallowed_by_hub_df5plus": 1484,
+        "raw_rare_swallowed_pct": 97.44,
+        "raw_rare_remained_self": 39,
+        "raw_rare_merged_with_rare": 0,
+        "top_10_clusters": [
+          {
+            "rep": "daiin",
+            "n_types": 6678,
+            "tokens": 33526,
+            "pct_tokens": 86.81,
+            "sample_members": [
+              "daiin",
+              "chedy",
+              "aiin",
+              "shedy",
+              "chol",
+              "chey",
+              "dar",
+              "qokeedy"
+            ]
+          },
+          {
+            "rep": "okalchal",
+            "n_types": 6,
+            "tokens": 6,
+            "pct_tokens": 0.02,
+            "sample_members": [
+              "okalchal",
+              "otalchal",
+              "okalchol",
+              "qokalchal",
+              "qokalcheal",
+              "qokalchar"
+            ]
+          },
+          {
+            "rep": "chckhaiin",
+            "n_types": 5,
+            "tokens": 7,
+            "pct_tokens": 0.02,
+            "sample_members": [
+              "chckhaiin",
+              "chcthaiin",
+              "chcthain",
+              "shcthaiin",
+              "shckhaiin"
+            ]
+          },
+          {
+            "rep": "chopcheod",
+            "n_types": 4,
+            "tokens": 4,
+            "pct_tokens": 0.01,
+            "sample_members": [
+              "chopcheod",
+              "chpcheod",
+              "chpcheor",
+              "chpcheos"
+            ]
+          },
+          {
+            "rep": "okchechy",
+            "n_types": 4,
+            "tokens": 4,
+            "pct_tokens": 0.01,
+            "sample_members": [
+              "okchechy",
+              "otchechy",
+              "otcheochy",
+              "okcheochy"
+            ]
+          },
+          {
+            "rep": "opaiinam",
+            "n_types": 4,
+            "tokens": 4,
+            "pct_tokens": 0.01,
+            "sample_members": [
+              "opaiinam",
+              "otaiinam",
+              "otaiikam",
+              "oraiinam"
+            ]
+          },
+          {
+            "rep": "pdsairy",
+            "n_types": 4,
+            "tokens": 4,
+            "pct_tokens": 0.01,
+            "sample_members": [
+              "pdsairy",
+              "posairy",
+              "polairy",
+              "polsairy"
+            ]
+          },
+          {
+            "rep": "aiichy",
+            "n_types": 3,
+            "tokens": 3,
+            "pct_tokens": 0.01,
+            "sample_members": [
+              "aiichy",
+              "aiicthy",
+              "airchy"
+            ]
+          },
+          {
+            "rep": "arorshy",
+            "n_types": 3,
+            "tokens": 3,
+            "pct_tokens": 0.01,
+            "sample_members": [
+              "arorshy",
+              "aroshy",
+              "saroshy"
+            ]
+          },
+          {
+            "rep": "cholcham",
+            "n_types": 3,
+            "tokens": 3,
+            "pct_tokens": 0.01,
+            "sample_members": [
+              "cholcham",
+              "cholchom",
+              "cholcthom"
+            ]
+          }
+        ]
+      },
+      "diam1_clique_lev1": {
+        "n_raw_types": 8001,
+        "n_clusters": 4410,
+        "compression_ratio": 1.814,
+        "max_cluster_types": 13,
+        "p99_cluster_types": 8.0,
+        "n_clusters_ge_5": 186,
+        "n_clusters_ge_20": 0,
+        "n_singletons": 2346,
+        "raw_rare_2_4_count": 1523,
+        "raw_rare_swallowed_by_hub_df5plus": 437,
+        "raw_rare_swallowed_pct": 28.69,
+        "raw_rare_remained_self": 681,
+        "raw_rare_merged_with_rare": 405,
+        "top_10_clusters": [
+          {
+            "rep": "chol",
+            "n_types": 13,
+            "tokens": 771,
+            "pct_tokens": 2.0,
+            "sample_members": [
+              "chol",
+              "chor",
+              "cho",
+              "chos",
+              "chom",
+              "chod",
+              "choy",
+              "chok"
+            ]
+          },
+          {
+            "rep": "dor",
+            "n_types": 13,
+            "tokens": 258,
+            "pct_tokens": 0.67,
+            "sample_members": [
+              "dor",
+              "sor",
+              "lor",
+              "kor",
+              "tor",
+              "qor",
+              "ror",
+              "por"
+            ]
+          },
+          {
+            "rep": "sar",
+            "n_types": 13,
+            "tokens": 235,
+            "pct_tokens": 0.61,
+            "sample_members": [
+              "sar",
+              "kar",
+              "tar",
+              "rar",
+              "oar",
+              "lar",
+              "par",
+              "far"
+            ]
+          },
+          {
+            "rep": "qol",
+            "n_types": 12,
+            "tokens": 485,
+            "pct_tokens": 1.26,
+            "sample_members": [
+              "qol",
+              "dol",
+              "sol",
+              "tol",
+              "kol",
+              "lol",
+              "rol",
+              "pol"
+            ]
+          },
+          {
+            "rep": "oiin",
+            "n_types": 12,
+            "tokens": 92,
+            "pct_tokens": 0.24,
+            "sample_members": [
+              "oiin",
+              "soiin",
+              "doiin",
+              "koiin",
+              "loiin",
+              "roiin",
+              "poiin",
+              "qoiin"
+            ]
+          },
+          {
+            "rep": "daiin",
+            "n_types": 11,
+            "tokens": 1720,
+            "pct_tokens": 4.45,
+            "sample_members": [
+              "daiin",
+              "aiin",
+              "saiin",
+              "kaiin",
+              "raiin",
+              "taiin",
+              "oaiin",
+              "laiin"
+            ]
+          },
+          {
+            "rep": "shol",
+            "n_types": 11,
+            "tokens": 444,
+            "pct_tokens": 1.15,
+            "sample_members": [
+              "shol",
+              "sho",
+              "shor",
+              "shod",
+              "shos",
+              "shok",
+              "shom",
+              "shot"
+            ]
+          },
+          {
+            "rep": "okaiin",
+            "n_types": 10,
+            "tokens": 551,
+            "pct_tokens": 1.43,
+            "sample_members": [
+              "okaiin",
+              "otaiin",
+              "odaiin",
+              "olaiin",
+              "oraiin",
+              "opaiin",
+              "osaiin",
+              "ofaiin"
+            ]
+          },
+          {
+            "rep": "dair",
+            "n_types": 10,
+            "tokens": 262,
+            "pct_tokens": 0.68,
+            "sample_members": [
+              "dair",
+              "air",
+              "sair",
+              "kair",
+              "tair",
+              "pair",
+              "rair",
+              "oair"
+            ]
+          },
+          {
+            "rep": "cheor",
+            "n_types": 10,
+            "tokens": 230,
+            "pct_tokens": 0.6,
+            "sample_members": [
+              "cheor",
+              "cheo",
+              "cheos",
+              "cheom",
+              "cheod",
+              "cheog",
+              "cheok",
+              "cheop"
+            ]
+          }
+        ]
+      },
+      "rare_only_diam1_lev1": {
+        "n_raw_types": 8001,
+        "n_clusters": 5270,
+        "compression_ratio": 1.518,
+        "max_cluster_types": 9,
+        "p99_cluster_types": 5.0,
+        "n_clusters_ge_5": 67,
+        "n_clusters_ge_20": 0,
+        "n_singletons": 3389,
+        "raw_rare_2_4_count": 1523,
+        "raw_rare_swallowed_by_hub_df5plus": 0,
+        "raw_rare_swallowed_pct": 0.0,
+        "raw_rare_remained_self": 906,
+        "raw_rare_merged_with_rare": 617,
+        "top_10_clusters": [
+          {
+            "rep": "koiin",
+            "n_types": 9,
+            "tokens": 25,
+            "pct_tokens": 0.06,
+            "sample_members": [
+              "koiin",
+              "roiin",
+              "loiin",
+              "poiin",
+              "qoiin",
+              "toiin",
+              "yoiin",
+              "eoiin"
+            ]
+          },
+          {
+            "rep": "chaly",
+            "n_types": 8,
+            "tokens": 17,
+            "pct_tokens": 0.04,
+            "sample_members": [
+              "chaly",
+              "chdaly",
+              "chealy",
+              "chkaly",
+              "chtaly",
+              "chfaly",
+              "chpaly",
+              "chsaly"
+            ]
+          },
+          {
+            "rep": "tchar",
+            "n_types": 8,
+            "tokens": 15,
+            "pct_tokens": 0.04,
+            "sample_members": [
+              "tchar",
+              "dchar",
+              "lchar",
+              "ychar",
+              "schar",
+              "kchar",
+              "ochar",
+              "qchar"
+            ]
+          },
+          {
+            "rep": "dchos",
+            "n_types": 8,
+            "tokens": 15,
+            "pct_tokens": 0.04,
+            "sample_members": [
+              "ychos",
+              "dchos",
+              "ochos",
+              "kchos",
+              "tchos",
+              "schos",
+              "fchos",
+              "rchos"
+            ]
+          },
+          {
+            "rep": "qorain",
+            "n_types": 8,
+            "tokens": 12,
+            "pct_tokens": 0.03,
+            "sample_members": [
+              "qorain",
+              "sorain",
+              "dorain",
+              "lorain",
+              "torain",
+              "korain",
+              "yorain",
+              "porain"
+            ]
+          },
+          {
+            "rep": "oaiir",
+            "n_types": 7,
+            "tokens": 16,
+            "pct_tokens": 0.04,
+            "sample_members": [
+              "oaiir",
+              "saiir",
+              "yaiir",
+              "kaiir",
+              "paiir",
+              "faiir",
+              "raiir"
+            ]
+          },
+          {
+            "rep": "dchaiin",
+            "n_types": 7,
+            "tokens": 14,
+            "pct_tokens": 0.04,
+            "sample_members": [
+              "dchaiin",
+              "kchaiin",
+              "ochaiin",
+              "pchaiin",
+              "fchaiin",
+              "schaiin",
+              "tchaiin"
+            ]
+          },
+          {
+            "rep": "sodar",
+            "n_types": 7,
+            "tokens": 14,
+            "pct_tokens": 0.04,
+            "sample_members": [
+              "sodar",
+              "todar",
+              "dodar",
+              "podar",
+              "eodar",
+              "kodar",
+              "lodar"
+            ]
+          },
+          {
+            "rep": "sarar",
+            "n_types": 7,
+            "tokens": 11,
+            "pct_tokens": 0.03,
+            "sample_members": [
+              "sarar",
+              "darar",
+              "tarar",
+              "farar",
+              "parar",
+              "karar",
+              "oarar"
+            ]
+          },
+          {
+            "rep": "dolor",
+            "n_types": 7,
+            "tokens": 10,
+            "pct_tokens": 0.03,
+            "sample_members": [
+              "dolor",
+              "polor",
+              "tolor",
+              "folor",
+              "solor",
+              "lolor",
+              "kolor"
+            ]
+          }
+        ]
+      },
+      "rare_only_star_lev1": {
+        "n_raw_types": 8001,
+        "n_clusters": 4420,
+        "compression_ratio": 1.81,
+        "max_cluster_types": 20,
+        "p99_cluster_types": 10.0,
+        "n_clusters_ge_5": 347,
+        "n_clusters_ge_20": 1,
+        "n_singletons": 3234,
+        "raw_rare_2_4_count": 1523,
+        "raw_rare_swallowed_by_hub_df5plus": 0,
+        "raw_rare_swallowed_pct": 0.0,
+        "raw_rare_remained_self": 742,
+        "raw_rare_merged_with_rare": 781,
+        "top_10_clusters": [
+          {
+            "rep": "oeeey",
+            "n_types": 20,
+            "tokens": 33,
+            "pct_tokens": 0.09,
+            "sample_members": [
+              "oeeey",
+              "qeeey",
+              "oleey",
+              "odeey",
+              "oreeey",
+              "oekeey",
+              "odeeey",
+              "oekey"
+            ]
+          },
+          {
+            "rep": "chochy",
+            "n_types": 19,
+            "tokens": 42,
+            "pct_tokens": 0.11,
+            "sample_members": [
+              "chopchy",
+              "chochy",
+              "chodchy",
+              "chtchy",
+              "chpchy",
+              "chocphy",
+              "chorchy",
+              "choshy"
+            ]
+          },
+          {
+            "rep": "opcheey",
+            "n_types": 18,
+            "tokens": 34,
+            "pct_tokens": 0.09,
+            "sample_members": [
+              "opcheey",
+              "qopcheey",
+              "pcheey",
+              "otcheey",
+              "ocheey",
+              "opcheedy",
+              "opchees",
+              "ypcheey"
+            ]
+          },
+          {
+            "rep": "chaly",
+            "n_types": 18,
+            "tokens": 30,
+            "pct_tokens": 0.08,
+            "sample_members": [
+              "chaly",
+              "chdaly",
+              "chealy",
+              "chals",
+              "chkaly",
+              "shaly",
+              "chady",
+              "chald"
+            ]
+          },
+          {
+            "rep": "kchody",
+            "n_types": 16,
+            "tokens": 26,
+            "pct_tokens": 0.07,
+            "sample_members": [
+              "kchody",
+              "kchod",
+              "ykchody",
+              "kchoy",
+              "ochody",
+              "lchody",
+              "schody",
+              "kdchody"
+            ]
+          },
+          {
+            "rep": "okoly",
+            "n_types": 16,
+            "tokens": 24,
+            "pct_tokens": 0.06,
+            "sample_members": [
+              "okoly",
+              "okoy",
+              "okolo",
+              "opoly",
+              "okols",
+              "ololy",
+              "okoaly",
+              "okozy"
+            ]
+          },
+          {
+            "rep": "chekchy",
+            "n_types": 15,
+            "tokens": 29,
+            "pct_tokens": 0.08,
+            "sample_members": [
+              "chekchy",
+              "chetchy",
+              "chepchy",
+              "chykchy",
+              "chefchy",
+              "chekchoy",
+              "kchekchy",
+              "ychekchy"
+            ]
+          },
+          {
+            "rep": "rchey",
+            "n_types": 14,
+            "tokens": 35,
+            "pct_tokens": 0.09,
+            "sample_members": [
+              "rchey",
+              "rcheey",
+              "orchey",
+              "rchy",
+              "rcheky",
+              "fchey",
+              "rshey",
+              "rches"
+            ]
+          },
+          {
+            "rep": "koiin",
+            "n_types": 14,
+            "tokens": 33,
+            "pct_tokens": 0.09,
+            "sample_members": [
+              "koiin",
+              "roiin",
+              "loiin",
+              "ykoiin",
+              "poiin",
+              "qoiin",
+              "kooiin",
+              "toiin"
+            ]
+          },
+          {
+            "rep": "lchal",
+            "n_types": 14,
+            "tokens": 32,
+            "pct_tokens": 0.08,
+            "sample_members": [
+              "lchal",
+              "dchal",
+              "lchol",
+              "lchar",
+              "pchal",
+              "kchal",
+              "lchdal",
+              "tchal"
+            ]
+          }
+        ]
+      },
+      "len5_star_lev1": {
+        "n_raw_types": 8001,
+        "n_clusters": 4084,
+        "compression_ratio": 1.959,
+        "max_cluster_types": 44,
+        "p99_cluster_types": 16.0,
+        "n_clusters_ge_5": 315,
+        "n_clusters_ge_20": 19,
+        "n_singletons": 3051,
+        "raw_rare_2_4_count": 1523,
+        "raw_rare_swallowed_by_hub_df5plus": 697,
+        "raw_rare_swallowed_pct": 45.76,
+        "raw_rare_remained_self": 615,
+        "raw_rare_merged_with_rare": 211,
+        "top_10_clusters": [
+          {
+            "rep": "chedy",
+            "n_types": 44,
+            "tokens": 1805,
+            "pct_tokens": 4.67,
+            "sample_members": [
+              "chedy",
+              "shedy",
+              "cheey",
+              "lchedy",
+              "chody",
+              "cheody",
+              "cheky",
+              "cheedy"
+            ]
+          },
+          {
+            "rep": "cheol",
+            "n_types": 42,
+            "tokens": 581,
+            "pct_tokens": 1.5,
+            "sample_members": [
+              "cheol",
+              "sheol",
+              "cheor",
+              "cheos",
+              "cheal",
+              "pcheol",
+              "ycheol",
+              "ctheol"
+            ]
+          },
+          {
+            "rep": "daiin",
+            "n_types": 38,
+            "tokens": 1395,
+            "pct_tokens": 3.61,
+            "sample_members": [
+              "daiin",
+              "saiin",
+              "kaiin",
+              "odaiin",
+              "raiin",
+              "taiin",
+              "oaiin",
+              "daiir"
+            ]
+          },
+          {
+            "rep": "sheey",
+            "n_types": 35,
+            "tokens": 392,
+            "pct_tokens": 1.01,
+            "sample_members": [
+              "sheey",
+              "sheedy",
+              "sheky",
+              "sheeky",
+              "sheeo",
+              "shees",
+              "shety",
+              "dsheey"
+            ]
+          },
+          {
+            "rep": "okeey",
+            "n_types": 32,
+            "tokens": 685,
+            "pct_tokens": 1.77,
+            "sample_members": [
+              "okeey",
+              "oteey",
+              "okedy",
+              "ykeey",
+              "lkeey",
+              "olkeey",
+              "okeeey",
+              "okeeo"
+            ]
+          },
+          {
+            "rep": "okaiin",
+            "n_types": 28,
+            "tokens": 653,
+            "pct_tokens": 1.69,
+            "sample_members": [
+              "okaiin",
+              "otaiin",
+              "olaiin",
+              "lkaiin",
+              "ykaiin",
+              "oraiin",
+              "olkaiin",
+              "opaiin"
+            ]
+          },
+          {
+            "rep": "chear",
+            "n_types": 27,
+            "tokens": 203,
+            "pct_tokens": 0.53,
+            "sample_members": [
+              "chear",
+              "chedar",
+              "shear",
+              "chdar",
+              "chkar",
+              "chekar",
+              "cheam",
+              "chetar"
+            ]
+          },
+          {
+            "rep": "lchey",
+            "n_types": 25,
+            "tokens": 260,
+            "pct_tokens": 0.67,
+            "sample_members": [
+              "lchey",
+              "olchey",
+              "tchey",
+              "kchey",
+              "lchdy",
+              "dchey",
+              "ychey",
+              "lshey"
+            ]
+          },
+          {
+            "rep": "chaiin",
+            "n_types": 25,
+            "tokens": 192,
+            "pct_tokens": 0.5,
+            "sample_members": [
+              "chaiin",
+              "shaiin",
+              "chain",
+              "chkaiin",
+              "chdaiin",
+              "choiin",
+              "cthaiin",
+              "choaiin"
+            ]
+          },
+          {
+            "rep": "qokain",
+            "n_types": 24,
+            "tokens": 819,
+            "pct_tokens": 2.12,
+            "sample_members": [
+              "qokain",
+              "qokaiin",
+              "okain",
+              "qotain",
+              "qokair",
+              "qodain",
+              "qokan",
+              "qoain"
+            ]
+          }
+        ]
+      },
+      "slot_ortho_norm": {
+        "n_raw_types": 8001,
+        "n_clusters": 7071,
+        "compression_ratio": 1.132,
+        "max_cluster_types": 7,
+        "p99_cluster_types": 3.0,
+        "n_clusters_ge_5": 5,
+        "n_clusters_ge_20": 0,
+        "n_singletons": 6337,
+        "raw_rare_2_4_count": 1523,
+        "raw_rare_swallowed_by_hub_df5plus": 92,
+        "raw_rare_swallowed_pct": 6.04,
+        "raw_rare_remained_self": 1074,
+        "raw_rare_merged_with_rare": 357,
+        "top_10_clusters": [
+          {
+            "rep": "dain",
+            "n_types": 7,
+            "tokens": 1100,
+            "pct_tokens": 2.85,
+            "sample_members": [
+              "daiin",
+              "dain",
+              "daiiin",
+              "daim",
+              "daiim",
+              "daig",
+              "daiig"
+            ]
+          },
+          {
+            "rep": "ain",
+            "n_types": 6,
+            "tokens": 674,
+            "pct_tokens": 1.75,
+            "sample_members": [
+              "aiin",
+              "ain",
+              "aiiin",
+              "aim",
+              "aig",
+              "aiim"
+            ]
+          },
+          {
+            "rep": "chekain",
+            "n_types": 6,
+            "tokens": 25,
+            "pct_tokens": 0.06,
+            "sample_members": [
+              "chekaiin",
+              "chekain",
+              "cheekain",
+              "cheekaiin",
+              "chekaim",
+              "chekaiiin"
+            ]
+          },
+          {
+            "rep": "sain",
+            "n_types": 5,
+            "tokens": 196,
+            "pct_tokens": 0.51,
+            "sample_members": [
+              "saiin",
+              "sain",
+              "saim",
+              "saiiin",
+              "saiim"
+            ]
+          },
+          {
+            "rep": "chedain",
+            "n_types": 5,
+            "tokens": 66,
+            "pct_tokens": 0.17,
+            "sample_members": [
+              "chedaiin",
+              "chedain",
+              "cheedaiin",
+              "cheedain",
+              "chedaiiin"
+            ]
+          },
+          {
+            "rep": "qokain",
+            "n_types": 4,
+            "tokens": 547,
+            "pct_tokens": 1.42,
+            "sample_members": [
+              "qokain",
+              "qokaiin",
+              "qokaiiin",
+              "qokaim"
+            ]
+          },
+          {
+            "rep": "okain",
+            "n_types": 4,
+            "tokens": 365,
+            "pct_tokens": 0.95,
+            "sample_members": [
+              "okaiin",
+              "okain",
+              "okaiiin",
+              "okaim"
+            ]
+          },
+          {
+            "rep": "okey",
+            "n_types": 4,
+            "tokens": 277,
+            "pct_tokens": 0.72,
+            "sample_members": [
+              "okeey",
+              "okey",
+              "okeeey",
+              "okeeeey"
+            ]
+          },
+          {
+            "rep": "otain",
+            "n_types": 4,
+            "tokens": 254,
+            "pct_tokens": 0.66,
+            "sample_members": [
+              "otaiin",
+              "otain",
+              "otaim",
+              "otaiiin"
+            ]
+          },
+          {
+            "rep": "kain",
+            "n_types": 4,
+            "tokens": 127,
+            "pct_tokens": 0.33,
+            "sample_members": [
+              "kaiin",
+              "kain",
+              "kaiiin",
+              "kaiim"
+            ]
+          }
+        ]
+      }
+    },
+    "IT": {
+      "raw_no_lev": {
+        "n_raw_types": 8026,
+        "n_clusters": 8026,
+        "compression_ratio": 1.0,
+        "max_cluster_types": 1,
+        "p99_cluster_types": 1.0,
+        "n_clusters_ge_5": 0,
+        "n_clusters_ge_20": 0,
+        "n_singletons": 8026,
+        "raw_rare_2_4_count": 1538,
+        "raw_rare_swallowed_by_hub_df5plus": 0,
+        "raw_rare_swallowed_pct": 0.0,
+        "raw_rare_remained_self": 1538,
+        "raw_rare_merged_with_rare": 0,
+        "top_10_clusters": [
+          {
+            "rep": "daiin",
+            "n_types": 1,
+            "tokens": 863,
+            "pct_tokens": 2.29,
+            "sample_members": [
+              "daiin"
+            ]
+          },
+          {
+            "rep": "ol",
+            "n_types": 1,
+            "tokens": 537,
+            "pct_tokens": 1.42,
+            "sample_members": [
+              "ol"
+            ]
+          },
+          {
+            "rep": "chedy",
+            "n_types": 1,
+            "tokens": 501,
+            "pct_tokens": 1.33,
+            "sample_members": [
+              "chedy"
+            ]
+          },
+          {
+            "rep": "aiin",
+            "n_types": 1,
+            "tokens": 469,
+            "pct_tokens": 1.24,
+            "sample_members": [
+              "aiin"
+            ]
+          },
+          {
+            "rep": "shedy",
+            "n_types": 1,
+            "tokens": 426,
+            "pct_tokens": 1.13,
+            "sample_members": [
+              "shedy"
+            ]
+          },
+          {
+            "rep": "chol",
+            "n_types": 1,
+            "tokens": 396,
+            "pct_tokens": 1.05,
+            "sample_members": [
+              "chol"
+            ]
+          },
+          {
+            "rep": "or",
+            "n_types": 1,
+            "tokens": 363,
+            "pct_tokens": 0.96,
+            "sample_members": [
+              "or"
+            ]
+          },
+          {
+            "rep": "ar",
+            "n_types": 1,
+            "tokens": 350,
+            "pct_tokens": 0.93,
+            "sample_members": [
+              "ar"
+            ]
+          },
+          {
+            "rep": "chey",
+            "n_types": 1,
+            "tokens": 344,
+            "pct_tokens": 0.91,
+            "sample_members": [
+              "chey"
+            ]
+          },
+          {
+            "rep": "dar",
+            "n_types": 1,
+            "tokens": 318,
+            "pct_tokens": 0.84,
+            "sample_members": [
+              "dar"
+            ]
+          }
+        ]
+      },
+      "step2_star_lev1": {
+        "n_raw_types": 8026,
+        "n_clusters": 3283,
+        "compression_ratio": 2.445,
+        "max_cluster_types": 50,
+        "p99_cluster_types": 20.179999999999836,
+        "n_clusters_ge_5": 360,
+        "n_clusters_ge_20": 39,
+        "n_singletons": 2180,
+        "raw_rare_2_4_count": 1538,
+        "raw_rare_swallowed_by_hub_df5plus": 897,
+        "raw_rare_swallowed_pct": 58.32,
+        "raw_rare_remained_self": 435,
+        "raw_rare_merged_with_rare": 206,
+        "top_10_clusters": [
+          {
+            "rep": "chedy",
+            "n_types": 50,
+            "tokens": 2309,
+            "pct_tokens": 6.12,
+            "sample_members": [
+              "chedy",
+              "shedy",
+              "chey",
+              "cheey",
+              "chdy",
+              "lchedy",
+              "chody",
+              "cheody"
+            ]
+          },
+          {
+            "rep": "chol",
+            "n_types": 46,
+            "tokens": 1449,
+            "pct_tokens": 3.84,
+            "sample_members": [
+              "chol",
+              "chor",
+              "shol",
+              "cheol",
+              "cho",
+              "cthol",
+              "chal",
+              "chos"
+            ]
+          },
+          {
+            "rep": "shey",
+            "n_types": 40,
+            "tokens": 869,
+            "pct_tokens": 2.3,
+            "sample_members": [
+              "shey",
+              "sheey",
+              "shy",
+              "sheo",
+              "shdy",
+              "sheky",
+              "she",
+              "lshey"
+            ]
+          },
+          {
+            "rep": "cheor",
+            "n_types": 39,
+            "tokens": 363,
+            "pct_tokens": 0.96,
+            "sample_members": [
+              "cheor",
+              "cheo",
+              "chear",
+              "cheos",
+              "cheeor",
+              "cheom",
+              "ycheor",
+              "chdor"
+            ]
+          },
+          {
+            "rep": "dar",
+            "n_types": 38,
+            "tokens": 1183,
+            "pct_tokens": 3.13,
+            "sample_members": [
+              "dar",
+              "dal",
+              "dair",
+              "dam",
+              "sar",
+              "dor",
+              "kar",
+              "tar"
+            ]
+          },
+          {
+            "rep": "daiin",
+            "n_types": 37,
+            "tokens": 2100,
+            "pct_tokens": 5.56,
+            "sample_members": [
+              "daiin",
+              "aiin",
+              "dain",
+              "saiin",
+              "raiin",
+              "kaiin",
+              "odaiin",
+              "taiin"
+            ]
+          },
+          {
+            "rep": "chy",
+            "n_types": 36,
+            "tokens": 525,
+            "pct_tokens": 1.39,
+            "sample_members": [
+              "chy",
+              "cthy",
+              "ckhy",
+              "dchy",
+              "kchy",
+              "tchy",
+              "chky",
+              "chs"
+            ]
+          },
+          {
+            "rep": "char",
+            "n_types": 36,
+            "tokens": 247,
+            "pct_tokens": 0.65,
+            "sample_members": [
+              "char",
+              "shar",
+              "cham",
+              "chdar",
+              "cthar",
+              "chkar",
+              "chan",
+              "chary"
+            ]
+          },
+          {
+            "rep": "okar",
+            "n_types": 33,
+            "tokens": 379,
+            "pct_tokens": 1.0,
+            "sample_members": [
+              "okar",
+              "ykar",
+              "okor",
+              "lkar",
+              "okam",
+              "okair",
+              "olkar",
+              "okary"
+            ]
+          },
+          {
+            "rep": "qol",
+            "n_types": 32,
+            "tokens": 611,
+            "pct_tokens": 1.62,
+            "sample_members": [
+              "qol",
+              "dol",
+              "sol",
+              "tol",
+              "lol",
+              "kol",
+              "pol",
+              "qor"
+            ]
+          }
+        ]
+      },
+      "single_linkage_lev1": {
+        "n_raw_types": 8026,
+        "n_clusters": 1245,
+        "compression_ratio": 6.447,
+        "max_cluster_types": 6715,
+        "p99_cluster_types": 2.0,
+        "n_clusters_ge_5": 2,
+        "n_clusters_ge_20": 1,
+        "n_singletons": 1194,
+        "raw_rare_2_4_count": 1538,
+        "raw_rare_swallowed_by_hub_df5plus": 1497,
+        "raw_rare_swallowed_pct": 97.33,
+        "raw_rare_remained_self": 41,
+        "raw_rare_merged_with_rare": 0,
+        "top_10_clusters": [
+          {
+            "rep": "daiin",
+            "n_types": 6715,
+            "tokens": 33477,
+            "pct_tokens": 88.66,
+            "sample_members": [
+              "daiin",
+              "chedy",
+              "aiin",
+              "shedy",
+              "chol",
+              "chey",
+              "dar",
+              "qokeey"
+            ]
+          },
+          {
+            "rep": "otolchd",
+            "n_types": 7,
+            "tokens": 7,
+            "pct_tokens": 0.02,
+            "sample_members": [
+              "otolchd",
+              "tolchd",
+              "solchd",
+              "solchyd",
+              "solpchd",
+              "qotolchd",
+              "qotolchy"
+            ]
+          },
+          {
+            "rep": "chpcheod",
+            "n_types": 4,
+            "tokens": 4,
+            "pct_tokens": 0.01,
+            "sample_members": [
+              "chpcheod",
+              "chpcheor",
+              "chpcheos",
+              "chpkcheos"
+            ]
+          },
+          {
+            "rep": "okalchal",
+            "n_types": 4,
+            "tokens": 4,
+            "pct_tokens": 0.01,
+            "sample_members": [
+              "okalchal",
+              "otalchal",
+              "qokalchal",
+              "qokalchar"
+            ]
+          },
+          {
+            "rep": "okchechy",
+            "n_types": 4,
+            "tokens": 4,
+            "pct_tokens": 0.01,
+            "sample_members": [
+              "okchechy",
+              "otchechy",
+              "otcheochy",
+              "okcheochy"
+            ]
+          },
+          {
+            "rep": "aiichy",
+            "n_types": 3,
+            "tokens": 3,
+            "pct_tokens": 0.01,
+            "sample_members": [
+              "aiichy",
+              "aiicthy",
+              "airchy"
+            ]
+          },
+          {
+            "rep": "aiinod",
+            "n_types": 3,
+            "tokens": 3,
+            "pct_tokens": 0.01,
+            "sample_members": [
+              "aiinod",
+              "aiinog",
+              "aiisod"
+            ]
+          },
+          {
+            "rep": "chdarol",
+            "n_types": 3,
+            "tokens": 3,
+            "pct_tokens": 0.01,
+            "sample_members": [
+              "chdarol",
+              "tchdarol",
+              "chkarol"
+            ]
+          },
+          {
+            "rep": "okairady",
+            "n_types": 3,
+            "tokens": 3,
+            "pct_tokens": 0.01,
+            "sample_members": [
+              "okairady",
+              "okairody",
+              "orairody"
+            ]
+          },
+          {
+            "rep": "okeoeeey",
+            "n_types": 3,
+            "tokens": 3,
+            "pct_tokens": 0.01,
+            "sample_members": [
+              "okeoeeey",
+              "okeoteey",
+              "okeyteey"
+            ]
+          }
+        ]
+      },
+      "diam1_clique_lev1": {
+        "n_raw_types": 8026,
+        "n_clusters": 4400,
+        "compression_ratio": 1.824,
+        "max_cluster_types": 14,
+        "p99_cluster_types": 8.0,
+        "n_clusters_ge_5": 194,
+        "n_clusters_ge_20": 0,
+        "n_singletons": 2344,
+        "raw_rare_2_4_count": 1538,
+        "raw_rare_swallowed_by_hub_df5plus": 449,
+        "raw_rare_swallowed_pct": 29.19,
+        "raw_rare_remained_self": 690,
+        "raw_rare_merged_with_rare": 399,
+        "top_10_clusters": [
+          {
+            "rep": "qol",
+            "n_types": 14,
+            "tokens": 525,
+            "pct_tokens": 1.39,
+            "sample_members": [
+              "qol",
+              "dol",
+              "sol",
+              "tol",
+              "lol",
+              "kol",
+              "pol",
+              "rol"
+            ]
+          },
+          {
+            "rep": "daiin",
+            "n_types": 13,
+            "tokens": 1715,
+            "pct_tokens": 4.54,
+            "sample_members": [
+              "daiin",
+              "aiin",
+              "saiin",
+              "raiin",
+              "kaiin",
+              "taiin",
+              "oaiin",
+              "laiin"
+            ]
+          },
+          {
+            "rep": "chol",
+            "n_types": 12,
+            "tokens": 771,
+            "pct_tokens": 2.04,
+            "sample_members": [
+              "chol",
+              "chor",
+              "cho",
+              "chos",
+              "chom",
+              "choy",
+              "chod",
+              "chok"
+            ]
+          },
+          {
+            "rep": "oiin",
+            "n_types": 12,
+            "tokens": 98,
+            "pct_tokens": 0.26,
+            "sample_members": [
+              "oiin",
+              "soiin",
+              "doiin",
+              "koiin",
+              "loiin",
+              "roiin",
+              "poiin",
+              "qoiin"
+            ]
+          },
+          {
+            "rep": "kar",
+            "n_types": 11,
+            "tokens": 153,
+            "pct_tokens": 0.41,
+            "sample_members": [
+              "kar",
+              "tar",
+              "rar",
+              "oar",
+              "lar",
+              "par",
+              "far",
+              "ear"
+            ]
+          },
+          {
+            "rep": "okaiin",
+            "n_types": 10,
+            "tokens": 544,
+            "pct_tokens": 1.44,
+            "sample_members": [
+              "okaiin",
+              "otaiin",
+              "odaiin",
+              "olaiin",
+              "oraiin",
+              "opaiin",
+              "osaiin",
+              "ofaiin"
+            ]
+          },
+          {
+            "rep": "shol",
+            "n_types": 10,
+            "tokens": 449,
+            "pct_tokens": 1.19,
+            "sample_members": [
+              "shol",
+              "sho",
+              "shor",
+              "shod",
+              "shos",
+              "shok",
+              "shom",
+              "shot"
+            ]
+          },
+          {
+            "rep": "okal",
+            "n_types": 10,
+            "tokens": 307,
+            "pct_tokens": 0.81,
+            "sample_members": [
+              "okal",
+              "okar",
+              "okam",
+              "okan",
+              "okai",
+              "okas",
+              "okay",
+              "oka"
+            ]
+          },
+          {
+            "rep": "dor",
+            "n_types": 10,
+            "tokens": 218,
+            "pct_tokens": 0.58,
+            "sample_members": [
+              "dor",
+              "lor",
+              "kor",
+              "tor",
+              "qor",
+              "ror",
+              "por",
+              "oor"
+            ]
+          },
+          {
+            "rep": "char",
+            "n_types": 10,
+            "tokens": 166,
+            "pct_tokens": 0.44,
+            "sample_members": [
+              "char",
+              "chear",
+              "chdar",
+              "chkar",
+              "choar",
+              "chtar",
+              "chlar",
+              "chpar"
+            ]
+          }
+        ]
+      },
+      "rare_only_diam1_lev1": {
+        "n_raw_types": 8026,
+        "n_clusters": 5283,
+        "compression_ratio": 1.519,
+        "max_cluster_types": 10,
+        "p99_cluster_types": 5.0,
+        "n_clusters_ge_5": 71,
+        "n_clusters_ge_20": 0,
+        "n_singletons": 3394,
+        "raw_rare_2_4_count": 1538,
+        "raw_rare_swallowed_by_hub_df5plus": 0,
+        "raw_rare_swallowed_pct": 0.0,
+        "raw_rare_remained_self": 918,
+        "raw_rare_merged_with_rare": 620,
+        "top_10_clusters": [
+          {
+            "rep": "dchar",
+            "n_types": 10,
+            "tokens": 23,
+            "pct_tokens": 0.06,
+            "sample_members": [
+              "dchar",
+              "tchar",
+              "pchar",
+              "lchar",
+              "ychar",
+              "kchar",
+              "ochar",
+              "schar"
+            ]
+          },
+          {
+            "rep": "loiin",
+            "n_types": 8,
+            "tokens": 20,
+            "pct_tokens": 0.05,
+            "sample_members": [
+              "loiin",
+              "roiin",
+              "poiin",
+              "qoiin",
+              "toiin",
+              "yoiin",
+              "ooiin",
+              "xoiin"
+            ]
+          },
+          {
+            "rep": "cher",
+            "n_types": 8,
+            "tokens": 19,
+            "pct_tokens": 0.05,
+            "sample_members": [
+              "cher",
+              "chep",
+              "chek",
+              "cheg",
+              "chee",
+              "chef",
+              "chet",
+              "chem"
+            ]
+          },
+          {
+            "rep": "chaly",
+            "n_types": 8,
+            "tokens": 17,
+            "pct_tokens": 0.05,
+            "sample_members": [
+              "chaly",
+              "chdaly",
+              "chealy",
+              "chkaly",
+              "chtaly",
+              "chfaly",
+              "chpaly",
+              "chsaly"
+            ]
+          },
+          {
+            "rep": "toar",
+            "n_types": 8,
+            "tokens": 13,
+            "pct_tokens": 0.03,
+            "sample_members": [
+              "toar",
+              "foar",
+              "soar",
+              "poar",
+              "koar",
+              "yoar",
+              "doar",
+              "loar"
+            ]
+          },
+          {
+            "rep": "cheed",
+            "n_types": 8,
+            "tokens": 11,
+            "pct_tokens": 0.03,
+            "sample_members": [
+              "cheef",
+              "cheer",
+              "cheed",
+              "cheet",
+              "cheem",
+              "cheel",
+              "cheeg",
+              "cheea"
+            ]
+          },
+          {
+            "rep": "pchody",
+            "n_types": 7,
+            "tokens": 17,
+            "pct_tokens": 0.05,
+            "sample_members": [
+              "pchody",
+              "lchody",
+              "schody",
+              "ochody",
+              "ychody",
+              "dchody",
+              "rchody"
+            ]
+          },
+          {
+            "rep": "kodaiin",
+            "n_types": 7,
+            "tokens": 15,
+            "pct_tokens": 0.04,
+            "sample_members": [
+              "kodaiin",
+              "rodaiin",
+              "sodaiin",
+              "lodaiin",
+              "yodaiin",
+              "dodaiin",
+              "fodaiin"
+            ]
+          },
+          {
+            "rep": "soaiin",
+            "n_types": 7,
+            "tokens": 15,
+            "pct_tokens": 0.04,
+            "sample_members": [
+              "soaiin",
+              "koaiin",
+              "doaiin",
+              "toaiin",
+              "roaiin",
+              "poaiin",
+              "loaiin"
+            ]
+          },
+          {
+            "rep": "dchaiin",
+            "n_types": 7,
+            "tokens": 13,
+            "pct_tokens": 0.03,
+            "sample_members": [
+              "dchaiin",
+              "kchaiin",
+              "ochaiin",
+              "pchaiin",
+              "schaiin",
+              "lchaiin",
+              "tchaiin"
+            ]
+          }
+        ]
+      },
+      "rare_only_star_lev1": {
+        "n_raw_types": 8026,
+        "n_clusters": 4397,
+        "compression_ratio": 1.825,
+        "max_cluster_types": 21,
+        "p99_cluster_types": 11.0,
+        "n_clusters_ge_5": 362,
+        "n_clusters_ge_20": 1,
+        "n_singletons": 3217,
+        "raw_rare_2_4_count": 1538,
+        "raw_rare_swallowed_by_hub_df5plus": 0,
+        "raw_rare_swallowed_pct": 0.0,
+        "raw_rare_remained_self": 760,
+        "raw_rare_merged_with_rare": 778,
+        "top_10_clusters": [
+          {
+            "rep": "oeeey",
+            "n_types": 21,
+            "tokens": 34,
+            "pct_tokens": 0.09,
+            "sample_members": [
+              "oeeey",
+              "oleeey",
+              "oreeey",
+              "oekey",
+              "qeeey",
+              "odeey",
+              "seeey",
+              "odeeey"
+            ]
+          },
+          {
+            "rep": "shchy",
+            "n_types": 19,
+            "tokens": 32,
+            "pct_tokens": 0.08,
+            "sample_members": [
+              "shchy",
+              "shtchy",
+              "schy",
+              "shcphy",
+              "shkchy",
+              "shchey",
+              "shechy",
+              "chchy"
+            ]
+          },
+          {
+            "rep": "chaly",
+            "n_types": 17,
+            "tokens": 27,
+            "pct_tokens": 0.07,
+            "sample_members": [
+              "chaly",
+              "chdaly",
+              "chealy",
+              "chals",
+              "chkaly",
+              "chald",
+              "tchaly",
+              "shaly"
+            ]
+          },
+          {
+            "rep": "otydy",
+            "n_types": 17,
+            "tokens": 24,
+            "pct_tokens": 0.06,
+            "sample_members": [
+              "otydy",
+              "tydy",
+              "opydy",
+              "otdy",
+              "okydy",
+              "oltydy",
+              "otyky",
+              "ytydy"
+            ]
+          },
+          {
+            "rep": "dalar",
+            "n_types": 16,
+            "tokens": 28,
+            "pct_tokens": 0.07,
+            "sample_members": [
+              "dalar",
+              "darar",
+              "dalkar",
+              "dolar",
+              "dalary",
+              "salar",
+              "dalr",
+              "dala"
+            ]
+          },
+          {
+            "rep": "okoly",
+            "n_types": 15,
+            "tokens": 30,
+            "pct_tokens": 0.08,
+            "sample_members": [
+              "okoly",
+              "okoy",
+              "okory",
+              "oroly",
+              "okoey",
+              "okolo",
+              "opoly",
+              "okols"
+            ]
+          },
+          {
+            "rep": "opcheey",
+            "n_types": 15,
+            "tokens": 27,
+            "pct_tokens": 0.07,
+            "sample_members": [
+              "opcheey",
+              "qopcheey",
+              "otcheey",
+              "opcheedy",
+              "orcheey",
+              "ypcheey",
+              "opchety",
+              "opcheeky"
+            ]
+          },
+          {
+            "rep": "eedy",
+            "n_types": 15,
+            "tokens": 24,
+            "pct_tokens": 0.06,
+            "sample_members": [
+              "eedy",
+              "dedy",
+              "deedy",
+              "qeedy",
+              "oedy",
+              "geedy",
+              "etedy",
+              "esedy"
+            ]
+          },
+          {
+            "rep": "lkchey",
+            "n_types": 14,
+            "tokens": 33,
+            "pct_tokens": 0.09,
+            "sample_members": [
+              "lkchey",
+              "lkchdy",
+              "olkchey",
+              "lkcheo",
+              "lkechey",
+              "lkshey",
+              "lkches",
+              "lochey"
+            ]
+          },
+          {
+            "rep": "kshdy",
+            "n_types": 14,
+            "tokens": 31,
+            "pct_tokens": 0.08,
+            "sample_members": [
+              "kshy",
+              "kshdy",
+              "kshody",
+              "tshdy",
+              "dshdy",
+              "lshdy",
+              "kshd",
+              "kshoy"
+            ]
+          }
+        ]
+      },
+      "len5_star_lev1": {
+        "n_raw_types": 8026,
+        "n_clusters": 4097,
+        "compression_ratio": 1.959,
+        "max_cluster_types": 47,
+        "p99_cluster_types": 16.0,
+        "n_clusters_ge_5": 304,
+        "n_clusters_ge_20": 24,
+        "n_singletons": 3078,
+        "raw_rare_2_4_count": 1538,
+        "raw_rare_swallowed_by_hub_df5plus": 695,
+        "raw_rare_swallowed_pct": 45.19,
+        "raw_rare_remained_self": 642,
+        "raw_rare_merged_with_rare": 201,
+        "top_10_clusters": [
+          {
+            "rep": "chedy",
+            "n_types": 47,
+            "tokens": 1792,
+            "pct_tokens": 4.75,
+            "sample_members": [
+              "chedy",
+              "shedy",
+              "cheey",
+              "lchedy",
+              "chody",
+              "cheody",
+              "cheky",
+              "cheedy"
+            ]
+          },
+          {
+            "rep": "cheol",
+            "n_types": 41,
+            "tokens": 594,
+            "pct_tokens": 1.57,
+            "sample_members": [
+              "cheol",
+              "sheol",
+              "cheor",
+              "cheos",
+              "cheal",
+              "ycheol",
+              "pcheol",
+              "ctheol"
+            ]
+          },
+          {
+            "rep": "sheey",
+            "n_types": 38,
+            "tokens": 395,
+            "pct_tokens": 1.05,
+            "sample_members": [
+              "sheey",
+              "sheedy",
+              "sheky",
+              "sheeky",
+              "ysheey",
+              "shees",
+              "shety",
+              "dsheey"
+            ]
+          },
+          {
+            "rep": "daiin",
+            "n_types": 35,
+            "tokens": 1420,
+            "pct_tokens": 3.76,
+            "sample_members": [
+              "daiin",
+              "saiin",
+              "raiin",
+              "kaiin",
+              "odaiin",
+              "taiin",
+              "oaiin",
+              "daiir"
+            ]
+          },
+          {
+            "rep": "qokeey",
+            "n_types": 29,
+            "tokens": 1332,
+            "pct_tokens": 3.53,
+            "sample_members": [
+              "qokeey",
+              "qokeedy",
+              "qokedy",
+              "okeey",
+              "qokey",
+              "qoteey",
+              "qokeeey",
+              "qokeeo"
+            ]
+          },
+          {
+            "rep": "chear",
+            "n_types": 29,
+            "tokens": 190,
+            "pct_tokens": 0.5,
+            "sample_members": [
+              "chear",
+              "chedar",
+              "shear",
+              "chdar",
+              "chkar",
+              "chekar",
+              "chetar",
+              "cheam"
+            ]
+          },
+          {
+            "rep": "okaiin",
+            "n_types": 28,
+            "tokens": 649,
+            "pct_tokens": 1.72,
+            "sample_members": [
+              "okaiin",
+              "otaiin",
+              "olaiin",
+              "lkaiin",
+              "ykaiin",
+              "oraiin",
+              "olkaiin",
+              "opaiin"
+            ]
+          },
+          {
+            "rep": "chaiin",
+            "n_types": 27,
+            "tokens": 188,
+            "pct_tokens": 0.5,
+            "sample_members": [
+              "chaiin",
+              "shaiin",
+              "chkaiin",
+              "chain",
+              "chdaiin",
+              "cthaiin",
+              "choiin",
+              "cphaiin"
+            ]
+          },
+          {
+            "rep": "qokain",
+            "n_types": 25,
+            "tokens": 824,
+            "pct_tokens": 2.18,
+            "sample_members": [
+              "qokain",
+              "qokaiin",
+              "okain",
+              "qotain",
+              "qokair",
+              "qodain",
+              "qokan",
+              "qoain"
+            ]
+          },
+          {
+            "rep": "opchedy",
+            "n_types": 25,
+            "tokens": 282,
+            "pct_tokens": 0.75,
+            "sample_members": [
+              "opchedy",
+              "olchedy",
+              "otchedy",
+              "qopchedy",
+              "opchey",
+              "okchedy",
+              "opchdy",
+              "ypchedy"
+            ]
+          }
+        ]
+      },
+      "slot_ortho_norm": {
+        "n_raw_types": 8026,
+        "n_clusters": 7113,
+        "compression_ratio": 1.128,
+        "max_cluster_types": 6,
+        "p99_cluster_types": 3.0,
+        "n_clusters_ge_5": 7,
+        "n_clusters_ge_20": 0,
+        "n_singletons": 6399,
+        "raw_rare_2_4_count": 1538,
+        "raw_rare_swallowed_by_hub_df5plus": 93,
+        "raw_rare_swallowed_pct": 6.05,
+        "raw_rare_remained_self": 1100,
+        "raw_rare_merged_with_rare": 345,
+        "top_10_clusters": [
+          {
+            "rep": "chedain",
+            "n_types": 6,
+            "tokens": 60,
+            "pct_tokens": 0.16,
+            "sample_members": [
+              "chedaiin",
+              "chedain",
+              "cheedaiin",
+              "cheedain",
+              "chedaiiin",
+              "cheeedaiin"
+            ]
+          },
+          {
+            "rep": "chekain",
+            "n_types": 6,
+            "tokens": 22,
+            "pct_tokens": 0.06,
+            "sample_members": [
+              "chekaiin",
+              "chekain",
+              "cheekain",
+              "cheekaiin",
+              "chekaim",
+              "chekaiiin"
+            ]
+          },
+          {
+            "rep": "chen",
+            "n_types": 6,
+            "tokens": 10,
+            "pct_tokens": 0.03,
+            "sample_members": [
+              "cheen",
+              "cheg",
+              "cheeen",
+              "cheem",
+              "chem",
+              "cheeg"
+            ]
+          },
+          {
+            "rep": "dain",
+            "n_types": 5,
+            "tokens": 1107,
+            "pct_tokens": 2.93,
+            "sample_members": [
+              "daiin",
+              "dain",
+              "daiiin",
+              "daim",
+              "daiim"
+            ]
+          },
+          {
+            "rep": "ain",
+            "n_types": 5,
+            "tokens": 609,
+            "pct_tokens": 1.61,
+            "sample_members": [
+              "aiin",
+              "ain",
+              "aiiin",
+              "aim",
+              "aiim"
+            ]
+          },
+          {
+            "rep": "sain",
+            "n_types": 5,
+            "tokens": 216,
+            "pct_tokens": 0.57,
+            "sample_members": [
+              "saiin",
+              "sain",
+              "saim",
+              "saiiin",
+              "saiim"
+            ]
+          },
+          {
+            "rep": "okedain",
+            "n_types": 5,
+            "tokens": 10,
+            "pct_tokens": 0.03,
+            "sample_members": [
+              "okedaiin",
+              "okedain",
+              "okeedain",
+              "okeedaim",
+              "okeedaiin"
+            ]
+          },
+          {
+            "rep": "qokain",
+            "n_types": 4,
+            "tokens": 545,
+            "pct_tokens": 1.44,
+            "sample_members": [
+              "qokain",
+              "qokaiin",
+              "qokaiiin",
+              "qokaim"
+            ]
+          },
+          {
+            "rep": "okain",
+            "n_types": 4,
+            "tokens": 361,
+            "pct_tokens": 0.96,
+            "sample_members": [
+              "okaiin",
+              "okain",
+              "okaiiin",
+              "okaim"
+            ]
+          },
+          {
+            "rep": "otain",
+            "n_types": 4,
+            "tokens": 253,
+            "pct_tokens": 0.67,
+            "sample_members": [
+              "otaiin",
+              "otain",
+              "otaim",
+              "otaiiin"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "ablation_2x2": {
+    "ZL_full_all": {
+      "raw_no_lev": {
+        "n_types_raw": 8001,
+        "n_clusters": 8001,
+        "n_rare_2_4": 1523,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.016555,
+          "fe_ols_unadj": 0.017368,
+          "fe_ols_morph_ctrl": 0.0182,
+          "p_stratum_centered": 0.010598,
+          "p_fe_ols_unadj": 0.012198,
+          "p_fe_ols_morph_ctrl": 0.008598,
+          "p_step2_mismatched_unadj": 0.013997
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.023287,
+          "fe_ols_unadj": 0.023558,
+          "fe_ols_morph_ctrl": 0.019705,
+          "p_stratum_centered": 0.006599,
+          "p_fe_ols_unadj": 0.009198,
+          "p_fe_ols_morph_ctrl": 0.017596,
+          "p_step2_mismatched_unadj": 0.009398
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.009889,
+          "fe_ols_unadj": -0.009889,
+          "fe_ols_morph_ctrl": -0.002471,
+          "p_stratum_centered": 0.630674,
+          "p_fe_ols_unadj": 0.630674,
+          "p_fe_ols_morph_ctrl": 0.546091,
+          "p_step2_mismatched_unadj": 0.630674
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.021476,
+          "fe_ols_unadj": 0.021476,
+          "fe_ols_morph_ctrl": 0.023335,
+          "p_stratum_centered": 0.091982,
+          "p_fe_ols_unadj": 0.091982,
+          "p_fe_ols_morph_ctrl": 0.079384,
+          "p_step2_mismatched_unadj": 0.091982
+        },
+        "fRos_cross_hand": {
+          "df_2_4_all_pages": {
+            "R_unadj": 0.02463,
+            "p_unadj": 0.011798,
+            "R_morph_ctrl": 0.02139,
+            "p_morph_ctrl": 0.019796,
+            "n_shared_rare": 5,
+            "shared_rare_sample": [
+              "oedy",
+              "otedaiin",
+              "otedam",
+              "otodar",
+              "ytedar"
+            ]
+          },
+          "df_2_4_currier_B": {
+            "R_unadj": 0.01733,
+            "p_unadj": 0.066587,
+            "R_morph_ctrl": 0.01622,
+            "p_morph_ctrl": 0.080984,
+            "n_shared_rare": 5,
+            "shared_rare_sample": [
+              "oedy",
+              "otedaiin",
+              "otedam",
+              "otodar",
+              "ytedar"
+            ]
+          },
+          "df_2_6_all_pages": {
+            "R_unadj": 0.02336,
+            "p_unadj": 0.011198,
+            "R_morph_ctrl": 0.01895,
+            "p_morph_ctrl": 0.026595,
+            "n_shared_rare": 9,
+            "shared_rare_sample": [
+              "octhey",
+              "oedy",
+              "ofar",
+              "okan",
+              "oro",
+              "otedaiin",
+              "otedam",
+              "otodar",
+              "ytedar"
+            ]
+          },
+          "df_2_6_currier_B": {
+            "R_unadj": 0.01427,
+            "p_unadj": 0.081184,
+            "R_morph_ctrl": 0.01194,
+            "p_morph_ctrl": 0.114577,
+            "n_shared_rare": 9,
+            "shared_rare_sample": [
+              "octhey",
+              "oedy",
+              "ofar",
+              "okan",
+              "oro",
+              "otedaiin",
+              "otedam",
+              "otodar",
+              "ytedar"
+            ]
+          }
+        }
+      },
+      "step2_star_lev1": {
+        "n_types_raw": 8001,
+        "n_clusters": 3293,
+        "n_rare_2_4": 713,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.001932,
+          "fe_ols_unadj": 0.002027,
+          "fe_ols_morph_ctrl": 0.001778,
+          "p_stratum_centered": 0.387922,
+          "p_fe_ols_unadj": 0.389522,
+          "p_fe_ols_morph_ctrl": 0.39932,
+          "p_step2_mismatched_unadj": 0.394321
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": -0.00123,
+          "fe_ols_unadj": -0.001245,
+          "fe_ols_morph_ctrl": -0.008112,
+          "p_stratum_centered": 0.485303,
+          "p_fe_ols_unadj": 0.480104,
+          "p_fe_ols_morph_ctrl": 0.736253,
+          "p_step2_mismatched_unadj": 0.478104
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.040367,
+          "fe_ols_unadj": -0.040367,
+          "fe_ols_morph_ctrl": -0.033429,
+          "p_stratum_centered": 0.787443,
+          "p_fe_ols_unadj": 0.787443,
+          "p_fe_ols_morph_ctrl": 0.718056,
+          "p_step2_mismatched_unadj": 0.787443
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.018495,
+          "fe_ols_unadj": 0.018495,
+          "fe_ols_morph_ctrl": 0.019939,
+          "p_stratum_centered": 0.158768,
+          "p_fe_ols_unadj": 0.158768,
+          "p_fe_ols_morph_ctrl": 0.14757,
+          "p_step2_mismatched_unadj": 0.158768
+        },
+        "fRos_cross_hand": {
+          "df_2_4_all_pages": {
+            "R_unadj": 0.01747,
+            "p_unadj": 0.113377,
+            "R_morph_ctrl": 0.01619,
+            "p_morph_ctrl": 0.125175,
+            "n_shared_rare": 4,
+            "shared_rare_sample": [
+              "chykar",
+              "cpor",
+              "ocfhhy",
+              "qotchedar"
+            ]
+          },
+          "df_2_4_currier_B": {
+            "R_unadj": 0.0082,
+            "p_unadj": 0.272745,
+            "R_morph_ctrl": 0.01373,
+            "p_morph_ctrl": 0.202759,
+            "n_shared_rare": 4,
+            "shared_rare_sample": [
+              "chykar",
+              "cpor",
+              "ocfhhy",
+              "qotchedar"
+            ]
+          },
+          "df_2_6_all_pages": {
+            "R_unadj": 0.02384,
+            "p_unadj": 0.055789,
+            "R_morph_ctrl": 0.02235,
+            "p_morph_ctrl": 0.064187,
+            "n_shared_rare": 8,
+            "shared_rare_sample": [
+              "chykar",
+              "cpor",
+              "ocfhhy",
+              "opchsd",
+              "orsheey",
+              "qotchedar",
+              "tched",
+              "toror"
+            ]
+          },
+          "df_2_6_currier_B": {
+            "R_unadj": 0.01558,
+            "p_unadj": 0.166967,
+            "R_morph_ctrl": 0.02203,
+            "p_morph_ctrl": 0.112378,
+            "n_shared_rare": 8,
+            "shared_rare_sample": [
+              "chykar",
+              "cpor",
+              "ocfhhy",
+              "opchsd",
+              "orsheey",
+              "qotchedar",
+              "tched",
+              "toror"
+            ]
+          }
+        }
+      },
+      "single_linkage_lev1": {
+        "n_types_raw": 8001,
+        "n_clusters": 1252,
+        "n_rare_2_4": 84,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.013525,
+          "fe_ols_unadj": 0.014189,
+          "fe_ols_morph_ctrl": 0.014153,
+          "p_stratum_centered": 0.135373,
+          "p_fe_ols_unadj": 0.142571,
+          "p_fe_ols_morph_ctrl": 0.144571,
+          "p_step2_mismatched_unadj": 0.152569
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.0,
+          "fe_ols_unadj": 0.0,
+          "fe_ols_morph_ctrl": 0.0,
+          "p_stratum_centered": 1.0,
+          "p_fe_ols_unadj": 1.0,
+          "p_fe_ols_morph_ctrl": 1.0,
+          "p_step2_mismatched_unadj": 1.0
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.015702,
+          "fe_ols_unadj": -0.015702,
+          "fe_ols_morph_ctrl": -0.015118,
+          "p_stratum_centered": 0.644071,
+          "p_fe_ols_unadj": 0.644071,
+          "p_fe_ols_morph_ctrl": 0.276945,
+          "p_step2_mismatched_unadj": 0.644071
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.072991,
+          "fe_ols_unadj": 0.072991,
+          "fe_ols_morph_ctrl": 0.070869,
+          "p_stratum_centered": 0.093381,
+          "p_fe_ols_unadj": 0.093381,
+          "p_fe_ols_morph_ctrl": 0.09898,
+          "p_step2_mismatched_unadj": 0.093381
+        },
+        "fRos_cross_hand": {
+          "df_2_4_all_pages": {
+            "R_unadj": -0.00642,
+            "p_unadj": 1.0,
+            "R_morph_ctrl": -0.00592,
+            "p_morph_ctrl": 0.157968,
+            "n_shared_rare": 0,
+            "shared_rare_sample": []
+          },
+          "df_2_4_currier_B": {
+            "R_unadj": -0.01186,
+            "p_unadj": 1.0,
+            "R_morph_ctrl": -0.00758,
+            "p_morph_ctrl": 0.241152,
+            "n_shared_rare": 0,
+            "shared_rare_sample": []
+          },
+          "df_2_6_all_pages": {
+            "R_unadj": -0.00637,
+            "p_unadj": 1.0,
+            "R_morph_ctrl": -0.0059,
+            "p_morph_ctrl": 0.157968,
+            "n_shared_rare": 0,
+            "shared_rare_sample": []
+          },
+          "df_2_6_currier_B": {
+            "R_unadj": -0.01181,
+            "p_unadj": 1.0,
+            "R_morph_ctrl": -0.00754,
+            "p_morph_ctrl": 0.230754,
+            "n_shared_rare": 0,
+            "shared_rare_sample": []
+          }
+        }
+      },
+      "diam1_clique_lev1": {
+        "n_types_raw": 8001,
+        "n_clusters": 4410,
+        "n_rare_2_4": 1410,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.001548,
+          "fe_ols_unadj": 0.001624,
+          "fe_ols_morph_ctrl": -0.000243,
+          "p_stratum_centered": 0.362927,
+          "p_fe_ols_unadj": 0.365927,
+          "p_fe_ols_morph_ctrl": 0.495901,
+          "p_step2_mismatched_unadj": 0.370926
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.000779,
+          "fe_ols_unadj": 0.000788,
+          "fe_ols_morph_ctrl": -0.001993,
+          "p_stratum_centered": 0.419516,
+          "p_fe_ols_unadj": 0.421516,
+          "p_fe_ols_morph_ctrl": 0.586883,
+          "p_step2_mismatched_unadj": 0.421716
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.006229,
+          "fe_ols_unadj": -0.006229,
+          "fe_ols_morph_ctrl": -0.007096,
+          "p_stratum_centered": 0.631074,
+          "p_fe_ols_unadj": 0.631074,
+          "p_fe_ols_morph_ctrl": 0.647071,
+          "p_step2_mismatched_unadj": 0.631074
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.009837,
+          "fe_ols_unadj": 0.009837,
+          "fe_ols_morph_ctrl": 0.008501,
+          "p_stratum_centered": 0.205959,
+          "p_fe_ols_unadj": 0.205959,
+          "p_fe_ols_morph_ctrl": 0.235553,
+          "p_step2_mismatched_unadj": 0.205959
+        },
+        "fRos_cross_hand": {
+          "df_2_4_all_pages": {
+            "R_unadj": 0.00073,
+            "p_unadj": 0.406919,
+            "R_morph_ctrl": -0.00217,
+            "p_morph_ctrl": 0.532893,
+            "n_shared_rare": 3,
+            "shared_rare_sample": [
+              "dchdor",
+              "otshe",
+              "qotchedar"
+            ]
+          },
+          "df_2_4_currier_B": {
+            "R_unadj": -0.00364,
+            "p_unadj": 0.556889,
+            "R_morph_ctrl": -0.00495,
+            "p_morph_ctrl": 0.613477,
+            "n_shared_rare": 3,
+            "shared_rare_sample": [
+              "dchdor",
+              "otshe",
+              "qotchedar"
+            ]
+          },
+          "df_2_6_all_pages": {
+            "R_unadj": 0.01181,
+            "p_unadj": 0.118976,
+            "R_morph_ctrl": 0.00859,
+            "p_morph_ctrl": 0.174565,
+            "n_shared_rare": 9,
+            "shared_rare_sample": [
+              "dchdor",
+              "dlar",
+              "okalol",
+              "opchd",
+              "opchedaiin",
+              "otshe",
+              "qotchedar",
+              "sail",
+              "ytedar"
+            ]
+          },
+          "df_2_6_currier_B": {
+            "R_unadj": 0.00403,
+            "p_unadj": 0.329334,
+            "R_morph_ctrl": 0.00486,
+            "p_morph_ctrl": 0.308138,
+            "n_shared_rare": 9,
+            "shared_rare_sample": [
+              "dchdor",
+              "dlar",
+              "okalol",
+              "opchd",
+              "opchedaiin",
+              "otshe",
+              "qotchedar",
+              "sail",
+              "ytedar"
+            ]
+          }
+        }
+      },
+      "rare_only_diam1_lev1": {
+        "n_types_raw": 8001,
+        "n_clusters": 5270,
+        "n_rare_2_4": 1533,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.001691,
+          "fe_ols_unadj": 0.001774,
+          "fe_ols_morph_ctrl": -0.000698,
+          "p_stratum_centered": 0.355129,
+          "p_fe_ols_unadj": 0.357728,
+          "p_fe_ols_morph_ctrl": 0.533693,
+          "p_step2_mismatched_unadj": 0.363127
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.005391,
+          "fe_ols_unadj": 0.005454,
+          "fe_ols_morph_ctrl": 0.003068,
+          "p_stratum_centered": 0.176565,
+          "p_fe_ols_unadj": 0.188562,
+          "p_fe_ols_morph_ctrl": 0.288542,
+          "p_step2_mismatched_unadj": 0.189962
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.015069,
+          "fe_ols_unadj": -0.015069,
+          "fe_ols_morph_ctrl": -0.019782,
+          "p_stratum_centered": 0.755649,
+          "p_fe_ols_unadj": 0.755649,
+          "p_fe_ols_morph_ctrl": 0.811238,
+          "p_step2_mismatched_unadj": 0.755649
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.003601,
+          "fe_ols_unadj": 0.003601,
+          "fe_ols_morph_ctrl": 0.002394,
+          "p_stratum_centered": 0.368126,
+          "p_fe_ols_unadj": 0.368126,
+          "p_fe_ols_morph_ctrl": 0.405919,
+          "p_step2_mismatched_unadj": 0.368126
+        },
+        "fRos_cross_hand": {
+          "df_2_4_all_pages": {
+            "R_unadj": 0.01027,
+            "p_unadj": 0.154169,
+            "R_morph_ctrl": 0.00747,
+            "p_morph_ctrl": 0.210158,
+            "n_shared_rare": 7,
+            "shared_rare_sample": [
+              "chkeedy",
+              "dchdor",
+              "okady",
+              "otsh",
+              "pdar",
+              "qotchedar",
+              "seedy"
+            ]
+          },
+          "df_2_4_currier_B": {
+            "R_unadj": 0.00489,
+            "p_unadj": 0.291342,
+            "R_morph_ctrl": 0.00423,
+            "p_morph_ctrl": 0.309538,
+            "n_shared_rare": 7,
+            "shared_rare_sample": [
+              "chkeedy",
+              "dchdor",
+              "okady",
+              "otsh",
+              "pdar",
+              "qotchedar",
+              "seedy"
+            ]
+          },
+          "df_2_6_all_pages": {
+            "R_unadj": 0.0221,
+            "p_unadj": 0.022995,
+            "R_morph_ctrl": 0.01712,
+            "p_morph_ctrl": 0.046191,
+            "n_shared_rare": 19,
+            "shared_rare_sample": [
+              "chkeedy",
+              "dchdor",
+              "dlar",
+              "octhey",
+              "oedy",
+              "ofar",
+              "okady",
+              "okalol",
+              "okan",
+              "opchedaiin",
+              "oro",
+              "otedam",
+              "oteedaiin",
+              "otsh",
+              "pdar"
+            ]
+          },
+          "df_2_6_currier_B": {
+            "R_unadj": 0.01287,
+            "p_unadj": 0.111178,
+            "R_morph_ctrl": 0.01223,
+            "p_morph_ctrl": 0.124375,
+            "n_shared_rare": 19,
+            "shared_rare_sample": [
+              "chkeedy",
+              "dchdor",
+              "dlar",
+              "octhey",
+              "oedy",
+              "ofar",
+              "okady",
+              "okalol",
+              "okan",
+              "opchedaiin",
+              "oro",
+              "otedam",
+              "oteedaiin",
+              "otsh",
+              "pdar"
+            ]
+          }
+        }
+      },
+      "rare_only_star_lev1": {
+        "n_types_raw": 8001,
+        "n_clusters": 4420,
+        "n_rare_2_4": 832,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.005809,
+          "fe_ols_unadj": 0.006095,
+          "fe_ols_morph_ctrl": 0.007172,
+          "p_stratum_centered": 0.227554,
+          "p_fe_ols_unadj": 0.235153,
+          "p_fe_ols_morph_ctrl": 0.19996,
+          "p_step2_mismatched_unadj": 0.243551
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.00143,
+          "fe_ols_unadj": 0.001447,
+          "fe_ols_morph_ctrl": -0.002552,
+          "p_stratum_centered": 0.39972,
+          "p_fe_ols_unadj": 0.402919,
+          "p_fe_ols_morph_ctrl": 0.581484,
+          "p_step2_mismatched_unadj": 0.403719
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.010038,
+          "fe_ols_unadj": -0.010038,
+          "fe_ols_morph_ctrl": 0.000926,
+          "p_stratum_centered": 0.60008,
+          "p_fe_ols_unadj": 0.60008,
+          "p_fe_ols_morph_ctrl": 0.478104,
+          "p_step2_mismatched_unadj": 0.60008
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.015106,
+          "fe_ols_unadj": 0.015106,
+          "fe_ols_morph_ctrl": 0.015824,
+          "p_stratum_centered": 0.178164,
+          "p_fe_ols_unadj": 0.178164,
+          "p_fe_ols_morph_ctrl": 0.173365,
+          "p_step2_mismatched_unadj": 0.178164
+        },
+        "fRos_cross_hand": {
+          "df_2_4_all_pages": {
+            "R_unadj": -0.00337,
+            "p_unadj": 0.531894,
+            "R_morph_ctrl": -0.00357,
+            "p_morph_ctrl": 0.536093,
+            "n_shared_rare": 2,
+            "shared_rare_sample": [
+              "chykar",
+              "qotchedar"
+            ]
+          },
+          "df_2_4_currier_B": {
+            "R_unadj": -0.01167,
+            "p_unadj": 0.738652,
+            "R_morph_ctrl": -0.00919,
+            "p_morph_ctrl": 0.669866,
+            "n_shared_rare": 2,
+            "shared_rare_sample": [
+              "chykar",
+              "qotchedar"
+            ]
+          },
+          "df_2_6_all_pages": {
+            "R_unadj": 0.00894,
+            "p_unadj": 0.20036,
+            "R_morph_ctrl": 0.00419,
+            "p_morph_ctrl": 0.327734,
+            "n_shared_rare": 10,
+            "shared_rare_sample": [
+              "chykar",
+              "ocfhhy",
+              "octhey",
+              "ofar",
+              "okan",
+              "oro",
+              "orsheey",
+              "pdar",
+              "qotchedar",
+              "shckhdy"
+            ]
+          },
+          "df_2_6_currier_B": {
+            "R_unadj": -0.00254,
+            "p_unadj": 0.560288,
+            "R_morph_ctrl": -0.00541,
+            "p_morph_ctrl": 0.644471,
+            "n_shared_rare": 10,
+            "shared_rare_sample": [
+              "chykar",
+              "ocfhhy",
+              "octhey",
+              "ofar",
+              "okan",
+              "oro",
+              "orsheey",
+              "pdar",
+              "qotchedar",
+              "shckhdy"
+            ]
+          }
+        }
+      },
+      "len5_star_lev1": {
+        "n_types_raw": 8001,
+        "n_clusters": 4084,
+        "n_rare_2_4": 879,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.000751,
+          "fe_ols_unadj": 0.000788,
+          "fe_ols_morph_ctrl": -0.000479,
+          "p_stratum_centered": 0.439712,
+          "p_fe_ols_unadj": 0.440912,
+          "p_fe_ols_morph_ctrl": 0.506499,
+          "p_step2_mismatched_unadj": 0.442312
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.000646,
+          "fe_ols_unadj": 0.000653,
+          "fe_ols_morph_ctrl": -0.004883,
+          "p_stratum_centered": 0.460108,
+          "p_fe_ols_unadj": 0.460708,
+          "p_fe_ols_morph_ctrl": 0.716457,
+          "p_step2_mismatched_unadj": 0.460908
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.026182,
+          "fe_ols_unadj": -0.026182,
+          "fe_ols_morph_ctrl": -0.022439,
+          "p_stratum_centered": 0.737253,
+          "p_fe_ols_unadj": 0.737253,
+          "p_fe_ols_morph_ctrl": 0.687063,
+          "p_step2_mismatched_unadj": 0.737253
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.005303,
+          "fe_ols_unadj": 0.005303,
+          "fe_ols_morph_ctrl": 0.005443,
+          "p_stratum_centered": 0.353529,
+          "p_fe_ols_unadj": 0.353529,
+          "p_fe_ols_morph_ctrl": 0.352529,
+          "p_step2_mismatched_unadj": 0.353529
+        },
+        "fRos_cross_hand": {
+          "df_2_4_all_pages": {
+            "R_unadj": 0.0059,
+            "p_unadj": 0.269346,
+            "R_morph_ctrl": 0.0025,
+            "p_morph_ctrl": 0.359128,
+            "n_shared_rare": 4,
+            "shared_rare_sample": [
+              "chykar",
+              "ocfhhy",
+              "oedy",
+              "qotchedar"
+            ]
+          },
+          "df_2_4_currier_B": {
+            "R_unadj": -0.00419,
+            "p_unadj": 0.564087,
+            "R_morph_ctrl": -0.00426,
+            "p_morph_ctrl": 0.565287,
+            "n_shared_rare": 4,
+            "shared_rare_sample": [
+              "chykar",
+              "ocfhhy",
+              "oedy",
+              "qotchedar"
+            ]
+          },
+          "df_2_6_all_pages": {
+            "R_unadj": 0.01407,
+            "p_unadj": 0.119776,
+            "R_morph_ctrl": 0.00945,
+            "p_morph_ctrl": 0.19776,
+            "n_shared_rare": 10,
+            "shared_rare_sample": [
+              "chykar",
+              "ocfhhy",
+              "oedy",
+              "ofar",
+              "okan",
+              "opchsd",
+              "oro",
+              "orsheey",
+              "qotchedar",
+              "tched"
+            ]
+          },
+          "df_2_6_currier_B": {
+            "R_unadj": 0.00381,
+            "p_unadj": 0.366327,
+            "R_morph_ctrl": 0.00262,
+            "p_morph_ctrl": 0.39852,
+            "n_shared_rare": 10,
+            "shared_rare_sample": [
+              "chykar",
+              "ocfhhy",
+              "oedy",
+              "ofar",
+              "okan",
+              "opchsd",
+              "oro",
+              "orsheey",
+              "qotchedar",
+              "tched"
+            ]
+          }
+        }
+      },
+      "slot_ortho_norm": {
+        "n_types_raw": 8001,
+        "n_clusters": 7071,
+        "n_rare_2_4": 1383,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.004352,
+          "fe_ols_unadj": 0.004566,
+          "fe_ols_morph_ctrl": 0.005234,
+          "p_stratum_centered": 0.238352,
+          "p_fe_ols_unadj": 0.243751,
+          "p_fe_ols_morph_ctrl": 0.216757,
+          "p_step2_mismatched_unadj": 0.253349
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.015003,
+          "fe_ols_unadj": 0.015177,
+          "fe_ols_morph_ctrl": 0.010711,
+          "p_stratum_centered": 0.039592,
+          "p_fe_ols_unadj": 0.046991,
+          "p_fe_ols_morph_ctrl": 0.102779,
+          "p_step2_mismatched_unadj": 0.04839
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.028583,
+          "fe_ols_unadj": -0.028583,
+          "fe_ols_morph_ctrl": -0.025597,
+          "p_stratum_centered": 0.852629,
+          "p_fe_ols_unadj": 0.852629,
+          "p_fe_ols_morph_ctrl": 0.818836,
+          "p_step2_mismatched_unadj": 0.852629
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": -0.003885,
+          "fe_ols_unadj": -0.003885,
+          "fe_ols_morph_ctrl": -0.000214,
+          "p_stratum_centered": 0.582484,
+          "p_fe_ols_unadj": 0.582484,
+          "p_fe_ols_morph_ctrl": 0.487902,
+          "p_step2_mismatched_unadj": 0.582484
+        },
+        "fRos_cross_hand": {
+          "df_2_4_all_pages": {
+            "R_unadj": 0.01263,
+            "p_unadj": 0.120376,
+            "R_morph_ctrl": 0.00895,
+            "p_morph_ctrl": 0.184363,
+            "n_shared_rare": 2,
+            "shared_rare_sample": [
+              "otodar",
+              "sedy"
+            ]
+          },
+          "df_2_4_currier_B": {
+            "R_unadj": 0.00692,
+            "p_unadj": 0.265747,
+            "R_morph_ctrl": 0.00403,
+            "p_morph_ctrl": 0.342132,
+            "n_shared_rare": 2,
+            "shared_rare_sample": [
+              "otodar",
+              "sedy"
+            ]
+          },
+          "df_2_6_all_pages": {
+            "R_unadj": 0.01951,
+            "p_unadj": 0.040392,
+            "R_morph_ctrl": 0.01475,
+            "p_morph_ctrl": 0.075185,
+            "n_shared_rare": 7,
+            "shared_rare_sample": [
+              "octhey",
+              "ofar",
+              "oro",
+              "otedan",
+              "otodar",
+              "sedy",
+              "ytedar"
+            ]
+          },
+          "df_2_6_currier_B": {
+            "R_unadj": 0.01181,
+            "p_unadj": 0.145171,
+            "R_morph_ctrl": 0.007,
+            "p_morph_ctrl": 0.238152,
+            "n_shared_rare": 7,
+            "shared_rare_sample": [
+              "octhey",
+              "ofar",
+              "oro",
+              "otedan",
+              "otodar",
+              "sedy",
+              "ytedar"
+            ]
+          }
+        }
+      }
+    },
+    "ZL_aligned_all": {
+      "raw_no_lev": {
+        "n_types_raw": 7873,
+        "n_clusters": 7873,
+        "n_rare_2_4": 1506,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.015976,
+          "fe_ols_unadj": 0.01676,
+          "fe_ols_morph_ctrl": 0.017436,
+          "p_stratum_centered": 0.012797,
+          "p_fe_ols_unadj": 0.014597,
+          "p_fe_ols_morph_ctrl": 0.012398,
+          "p_step2_mismatched_unadj": 0.016997
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.022951,
+          "fe_ols_unadj": 0.023218,
+          "fe_ols_morph_ctrl": 0.019375,
+          "p_stratum_centered": 0.006599,
+          "p_fe_ols_unadj": 0.009398,
+          "p_fe_ols_morph_ctrl": 0.017596,
+          "p_step2_mismatched_unadj": 0.009398
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.010779,
+          "fe_ols_unadj": -0.010779,
+          "fe_ols_morph_ctrl": -0.004487,
+          "p_stratum_centered": 0.638472,
+          "p_fe_ols_unadj": 0.638472,
+          "p_fe_ols_morph_ctrl": 0.564087,
+          "p_step2_mismatched_unadj": 0.638472
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.02042,
+          "fe_ols_unadj": 0.02042,
+          "fe_ols_morph_ctrl": 0.022351,
+          "p_stratum_centered": 0.10218,
+          "p_fe_ols_unadj": 0.10218,
+          "p_fe_ols_morph_ctrl": 0.086583,
+          "p_step2_mismatched_unadj": 0.10218
+        }
+      },
+      "step2_star_lev1": {
+        "n_types_raw": 7873,
+        "n_clusters": 3232,
+        "n_rare_2_4": 705,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.003899,
+          "fe_ols_unadj": 0.00409,
+          "fe_ols_morph_ctrl": 0.002952,
+          "p_stratum_centered": 0.313337,
+          "p_fe_ols_unadj": 0.317736,
+          "p_fe_ols_morph_ctrl": 0.352729,
+          "p_step2_mismatched_unadj": 0.322735
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": -0.001212,
+          "fe_ols_unadj": -0.001226,
+          "fe_ols_morph_ctrl": -0.008212,
+          "p_stratum_centered": 0.471906,
+          "p_fe_ols_unadj": 0.468106,
+          "p_fe_ols_morph_ctrl": 0.75105,
+          "p_step2_mismatched_unadj": 0.466307
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.043456,
+          "fe_ols_unadj": -0.043456,
+          "fe_ols_morph_ctrl": -0.040654,
+          "p_stratum_centered": 0.826035,
+          "p_fe_ols_unadj": 0.826035,
+          "p_fe_ols_morph_ctrl": 0.772446,
+          "p_step2_mismatched_unadj": 0.826035
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.027074,
+          "fe_ols_unadj": 0.027074,
+          "fe_ols_morph_ctrl": 0.028066,
+          "p_stratum_centered": 0.084983,
+          "p_fe_ols_unadj": 0.084983,
+          "p_fe_ols_morph_ctrl": 0.080784,
+          "p_step2_mismatched_unadj": 0.084983
+        }
+      },
+      "single_linkage_lev1": {
+        "n_types_raw": 7873,
+        "n_clusters": 1223,
+        "n_rare_2_4": 83,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.013495,
+          "fe_ols_unadj": 0.014158,
+          "fe_ols_morph_ctrl": 0.014101,
+          "p_stratum_centered": 0.136173,
+          "p_fe_ols_unadj": 0.143371,
+          "p_fe_ols_morph_ctrl": 0.144971,
+          "p_step2_mismatched_unadj": 0.152569
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.0,
+          "fe_ols_unadj": 0.0,
+          "fe_ols_morph_ctrl": 0.0,
+          "p_stratum_centered": 1.0,
+          "p_fe_ols_unadj": 1.0,
+          "p_fe_ols_morph_ctrl": 1.0,
+          "p_step2_mismatched_unadj": 1.0
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.015702,
+          "fe_ols_unadj": -0.015702,
+          "fe_ols_morph_ctrl": -0.015118,
+          "p_stratum_centered": 0.644071,
+          "p_fe_ols_unadj": 0.644071,
+          "p_fe_ols_morph_ctrl": 0.276945,
+          "p_step2_mismatched_unadj": 0.644071
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.072851,
+          "fe_ols_unadj": 0.072851,
+          "fe_ols_morph_ctrl": 0.070703,
+          "p_stratum_centered": 0.091382,
+          "p_fe_ols_unadj": 0.091382,
+          "p_fe_ols_morph_ctrl": 0.09938,
+          "p_step2_mismatched_unadj": 0.091382
+        }
+      },
+      "diam1_clique_lev1": {
+        "n_types_raw": 7873,
+        "n_clusters": 4331,
+        "n_rare_2_4": 1401,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.004112,
+          "fe_ols_unadj": 0.004314,
+          "fe_ols_morph_ctrl": 0.002548,
+          "p_stratum_centered": 0.205759,
+          "p_fe_ols_unadj": 0.212358,
+          "p_fe_ols_morph_ctrl": 0.315537,
+          "p_step2_mismatched_unadj": 0.223155
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.003135,
+          "fe_ols_unadj": 0.003171,
+          "fe_ols_morph_ctrl": 0.000496,
+          "p_stratum_centered": 0.286143,
+          "p_fe_ols_unadj": 0.293941,
+          "p_fe_ols_morph_ctrl": 0.437912,
+          "p_step2_mismatched_unadj": 0.295141
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.008211,
+          "fe_ols_unadj": -0.008211,
+          "fe_ols_morph_ctrl": -0.012303,
+          "p_stratum_centered": 0.673865,
+          "p_fe_ols_unadj": 0.673865,
+          "p_fe_ols_morph_ctrl": 0.753849,
+          "p_step2_mismatched_unadj": 0.673865
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.014963,
+          "fe_ols_unadj": 0.014963,
+          "fe_ols_morph_ctrl": 0.014607,
+          "p_stratum_centered": 0.14917,
+          "p_fe_ols_unadj": 0.14917,
+          "p_fe_ols_morph_ctrl": 0.155769,
+          "p_step2_mismatched_unadj": 0.14917
+        }
+      },
+      "rare_only_diam1_lev1": {
+        "n_types_raw": 7873,
+        "n_clusters": 5178,
+        "n_rare_2_4": 1514,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.001881,
+          "fe_ols_unadj": 0.001973,
+          "fe_ols_morph_ctrl": -5e-05,
+          "p_stratum_centered": 0.341332,
+          "p_fe_ols_unadj": 0.347331,
+          "p_fe_ols_morph_ctrl": 0.486903,
+          "p_step2_mismatched_unadj": 0.354529
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.005424,
+          "fe_ols_unadj": 0.005487,
+          "fe_ols_morph_ctrl": 0.003178,
+          "p_stratum_centered": 0.173965,
+          "p_fe_ols_unadj": 0.184963,
+          "p_fe_ols_morph_ctrl": 0.282543,
+          "p_step2_mismatched_unadj": 0.187562
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.01236,
+          "fe_ols_unadj": -0.01236,
+          "fe_ols_morph_ctrl": -0.017649,
+          "p_stratum_centered": 0.721456,
+          "p_fe_ols_unadj": 0.721456,
+          "p_fe_ols_morph_ctrl": 0.792841,
+          "p_step2_mismatched_unadj": 0.721456
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.002954,
+          "fe_ols_unadj": 0.002954,
+          "fe_ols_morph_ctrl": 0.002665,
+          "p_stratum_centered": 0.391322,
+          "p_fe_ols_unadj": 0.391322,
+          "p_fe_ols_morph_ctrl": 0.40112,
+          "p_step2_mismatched_unadj": 0.391322
+        }
+      },
+      "rare_only_star_lev1": {
+        "n_types_raw": 7873,
+        "n_clusters": 4339,
+        "n_rare_2_4": 825,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.005342,
+          "fe_ols_unadj": 0.005604,
+          "fe_ols_morph_ctrl": 0.004274,
+          "p_stratum_centered": 0.25055,
+          "p_fe_ols_unadj": 0.256149,
+          "p_fe_ols_morph_ctrl": 0.30214,
+          "p_step2_mismatched_unadj": 0.265347
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.001402,
+          "fe_ols_unadj": 0.001418,
+          "fe_ols_morph_ctrl": -0.002309,
+          "p_stratum_centered": 0.396721,
+          "p_fe_ols_unadj": 0.40032,
+          "p_fe_ols_morph_ctrl": 0.569886,
+          "p_step2_mismatched_unadj": 0.40032
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.030011,
+          "fe_ols_unadj": -0.030011,
+          "fe_ols_morph_ctrl": -0.028582,
+          "p_stratum_centered": 0.792442,
+          "p_fe_ols_unadj": 0.792442,
+          "p_fe_ols_morph_ctrl": 0.771046,
+          "p_step2_mismatched_unadj": 0.792442
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.015383,
+          "fe_ols_unadj": 0.015383,
+          "fe_ols_morph_ctrl": 0.014681,
+          "p_stratum_centered": 0.193761,
+          "p_fe_ols_unadj": 0.193761,
+          "p_fe_ols_morph_ctrl": 0.206159,
+          "p_step2_mismatched_unadj": 0.193761
+        }
+      },
+      "len5_star_lev1": {
+        "n_types_raw": 7873,
+        "n_clusters": 4007,
+        "n_rare_2_4": 873,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.002384,
+          "fe_ols_unadj": 0.002501,
+          "fe_ols_morph_ctrl": 0.001154,
+          "p_stratum_centered": 0.355729,
+          "p_fe_ols_unadj": 0.359528,
+          "p_fe_ols_morph_ctrl": 0.427315,
+          "p_step2_mismatched_unadj": 0.365127
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.000267,
+          "fe_ols_unadj": 0.00027,
+          "fe_ols_morph_ctrl": -0.005122,
+          "p_stratum_centered": 0.476905,
+          "p_fe_ols_unadj": 0.477904,
+          "p_fe_ols_morph_ctrl": 0.729254,
+          "p_step2_mismatched_unadj": 0.478304
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.025354,
+          "fe_ols_unadj": -0.025354,
+          "fe_ols_morph_ctrl": -0.021962,
+          "p_stratum_centered": 0.732454,
+          "p_fe_ols_unadj": 0.732454,
+          "p_fe_ols_morph_ctrl": 0.683063,
+          "p_step2_mismatched_unadj": 0.732454
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.012346,
+          "fe_ols_unadj": 0.012346,
+          "fe_ols_morph_ctrl": 0.012151,
+          "p_stratum_centered": 0.217756,
+          "p_fe_ols_unadj": 0.217756,
+          "p_fe_ols_morph_ctrl": 0.221356,
+          "p_step2_mismatched_unadj": 0.217756
+        }
+      },
+      "slot_ortho_norm": {
+        "n_types_raw": 7873,
+        "n_clusters": 6954,
+        "n_rare_2_4": 1363,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.004307,
+          "fe_ols_unadj": 0.004519,
+          "fe_ols_morph_ctrl": 0.005257,
+          "p_stratum_centered": 0.238552,
+          "p_fe_ols_unadj": 0.245551,
+          "p_fe_ols_morph_ctrl": 0.216157,
+          "p_step2_mismatched_unadj": 0.254749
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.014807,
+          "fe_ols_unadj": 0.01498,
+          "fe_ols_morph_ctrl": 0.010563,
+          "p_stratum_centered": 0.040792,
+          "p_fe_ols_unadj": 0.04839,
+          "p_fe_ols_morph_ctrl": 0.104179,
+          "p_step2_mismatched_unadj": 0.04919
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.028837,
+          "fe_ols_unadj": -0.028837,
+          "fe_ols_morph_ctrl": -0.025756,
+          "p_stratum_centered": 0.856229,
+          "p_fe_ols_unadj": 0.856229,
+          "p_fe_ols_morph_ctrl": 0.818836,
+          "p_step2_mismatched_unadj": 0.856229
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": -0.003394,
+          "fe_ols_unadj": -0.003394,
+          "fe_ols_morph_ctrl": 0.000297,
+          "p_stratum_centered": 0.571686,
+          "p_fe_ols_unadj": 0.571686,
+          "p_fe_ols_morph_ctrl": 0.474905,
+          "p_step2_mismatched_unadj": 0.571686
+        }
+      }
+    },
+    "IT_all": {
+      "raw_no_lev": {
+        "n_types_raw": 8026,
+        "n_clusters": 8026,
+        "n_rare_2_4": 1538,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.006934,
+          "fe_ols_unadj": 0.007274,
+          "fe_ols_morph_ctrl": 0.008421,
+          "p_stratum_centered": 0.137972,
+          "p_fe_ols_unadj": 0.145971,
+          "p_fe_ols_morph_ctrl": 0.113577,
+          "p_step2_mismatched_unadj": 0.157768
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.005839,
+          "fe_ols_unadj": 0.005907,
+          "fe_ols_morph_ctrl": 0.004314,
+          "p_stratum_centered": 0.20016,
+          "p_fe_ols_unadj": 0.211558,
+          "p_fe_ols_morph_ctrl": 0.276345,
+          "p_step2_mismatched_unadj": 0.214957
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.023746,
+          "fe_ols_unadj": -0.023746,
+          "fe_ols_morph_ctrl": -0.022715,
+          "p_stratum_centered": 0.792042,
+          "p_fe_ols_unadj": 0.792042,
+          "p_fe_ols_morph_ctrl": 0.774645,
+          "p_step2_mismatched_unadj": 0.792042
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.037038,
+          "fe_ols_unadj": 0.037038,
+          "fe_ols_morph_ctrl": 0.038747,
+          "p_stratum_centered": 0.016597,
+          "p_fe_ols_unadj": 0.016597,
+          "p_fe_ols_morph_ctrl": 0.015197,
+          "p_step2_mismatched_unadj": 0.016597
+        }
+      },
+      "step2_star_lev1": {
+        "n_types_raw": 8026,
+        "n_clusters": 3283,
+        "n_rare_2_4": 689,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.009077,
+          "fe_ols_unadj": 0.009522,
+          "fe_ols_morph_ctrl": 0.015302,
+          "p_stratum_centered": 0.196961,
+          "p_fe_ols_unadj": 0.203959,
+          "p_fe_ols_morph_ctrl": 0.113377,
+          "p_step2_mismatched_unadj": 0.214757
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": -0.0017,
+          "fe_ols_unadj": -0.00172,
+          "fe_ols_morph_ctrl": 0.004399,
+          "p_stratum_centered": 0.485503,
+          "p_fe_ols_unadj": 0.482503,
+          "p_fe_ols_morph_ctrl": 0.333133,
+          "p_step2_mismatched_unadj": 0.481104
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.017576,
+          "fe_ols_unadj": -0.017576,
+          "fe_ols_morph_ctrl": -0.001201,
+          "p_stratum_centered": 0.603679,
+          "p_fe_ols_unadj": 0.603679,
+          "p_fe_ols_morph_ctrl": 0.439712,
+          "p_step2_mismatched_unadj": 0.603679
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.043458,
+          "fe_ols_unadj": 0.043458,
+          "fe_ols_morph_ctrl": 0.043043,
+          "p_stratum_centered": 0.041992,
+          "p_fe_ols_unadj": 0.041992,
+          "p_fe_ols_morph_ctrl": 0.043391,
+          "p_step2_mismatched_unadj": 0.041992
+        }
+      },
+      "single_linkage_lev1": {
+        "n_types_raw": 8026,
+        "n_clusters": 1245,
+        "n_rare_2_4": 85,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": -0.001478,
+          "fe_ols_unadj": -0.00155,
+          "fe_ols_morph_ctrl": 0.00035,
+          "p_stratum_centered": 0.481904,
+          "p_fe_ols_unadj": 0.478504,
+          "p_fe_ols_morph_ctrl": 0.436913,
+          "p_step2_mismatched_unadj": 0.473905
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.0,
+          "fe_ols_unadj": 0.0,
+          "fe_ols_morph_ctrl": 0.0,
+          "p_stratum_centered": 1.0,
+          "p_fe_ols_unadj": 1.0,
+          "p_fe_ols_morph_ctrl": 1.0,
+          "p_step2_mismatched_unadj": 1.0
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.033748,
+          "fe_ols_unadj": -0.033748,
+          "fe_ols_morph_ctrl": -0.004254,
+          "p_stratum_centered": 0.690262,
+          "p_fe_ols_unadj": 0.690262,
+          "p_fe_ols_morph_ctrl": 0.255749,
+          "p_step2_mismatched_unadj": 0.690262
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.013009,
+          "fe_ols_unadj": 0.013009,
+          "fe_ols_morph_ctrl": 0.007634,
+          "p_stratum_centered": 0.353729,
+          "p_fe_ols_unadj": 0.353729,
+          "p_fe_ols_morph_ctrl": 0.364127,
+          "p_step2_mismatched_unadj": 0.353729
+        }
+      },
+      "diam1_clique_lev1": {
+        "n_types_raw": 8026,
+        "n_clusters": 4400,
+        "n_rare_2_4": 1392,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.007432,
+          "fe_ols_unadj": 0.007796,
+          "fe_ols_morph_ctrl": 0.007552,
+          "p_stratum_centered": 0.110578,
+          "p_fe_ols_unadj": 0.119376,
+          "p_fe_ols_morph_ctrl": 0.127774,
+          "p_step2_mismatched_unadj": 0.130374
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.000686,
+          "fe_ols_unadj": 0.000694,
+          "fe_ols_morph_ctrl": -0.005834,
+          "p_stratum_centered": 0.446711,
+          "p_fe_ols_unadj": 0.44871,
+          "p_fe_ols_morph_ctrl": 0.795641,
+          "p_step2_mismatched_unadj": 0.44911
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.039707,
+          "fe_ols_unadj": -0.039707,
+          "fe_ols_morph_ctrl": -0.036155,
+          "p_stratum_centered": 0.986803,
+          "p_fe_ols_unadj": 0.986803,
+          "p_fe_ols_morph_ctrl": 0.970606,
+          "p_step2_mismatched_unadj": 0.986803
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.046824,
+          "fe_ols_unadj": 0.046824,
+          "fe_ols_morph_ctrl": 0.048357,
+          "p_stratum_centered": 0.015597,
+          "p_fe_ols_unadj": 0.015597,
+          "p_fe_ols_morph_ctrl": 0.012997,
+          "p_step2_mismatched_unadj": 0.015597
+        }
+      },
+      "rare_only_diam1_lev1": {
+        "n_types_raw": 8026,
+        "n_clusters": 5283,
+        "n_rare_2_4": 1545,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.002042,
+          "fe_ols_unadj": 0.002142,
+          "fe_ols_morph_ctrl": 0.003922,
+          "p_stratum_centered": 0.344731,
+          "p_fe_ols_unadj": 0.34893,
+          "p_fe_ols_morph_ctrl": 0.254949,
+          "p_step2_mismatched_unadj": 0.355529
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.00698,
+          "fe_ols_unadj": 0.007062,
+          "fe_ols_morph_ctrl": 0.005081,
+          "p_stratum_centered": 0.146371,
+          "p_fe_ols_unadj": 0.155569,
+          "p_fe_ols_morph_ctrl": 0.226955,
+          "p_step2_mismatched_unadj": 0.157568
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.003117,
+          "fe_ols_unadj": -0.003117,
+          "fe_ols_morph_ctrl": 0.002072,
+          "p_stratum_centered": 0.562288,
+          "p_fe_ols_unadj": 0.562288,
+          "p_fe_ols_morph_ctrl": 0.476705,
+          "p_step2_mismatched_unadj": 0.562288
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": -0.002322,
+          "fe_ols_unadj": -0.002322,
+          "fe_ols_morph_ctrl": 0.000444,
+          "p_stratum_centered": 0.508298,
+          "p_fe_ols_unadj": 0.508298,
+          "p_fe_ols_morph_ctrl": 0.458108,
+          "p_step2_mismatched_unadj": 0.508298
+        }
+      },
+      "rare_only_star_lev1": {
+        "n_types_raw": 8026,
+        "n_clusters": 4397,
+        "n_rare_2_4": 817,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.001188,
+          "fe_ols_unadj": 0.001246,
+          "fe_ols_morph_ctrl": 0.007136,
+          "p_stratum_centered": 0.414517,
+          "p_fe_ols_unadj": 0.415317,
+          "p_fe_ols_morph_ctrl": 0.208358,
+          "p_step2_mismatched_unadj": 0.418116
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.000155,
+          "fe_ols_unadj": 0.000157,
+          "fe_ols_morph_ctrl": 0.005624,
+          "p_stratum_centered": 0.361528,
+          "p_fe_ols_unadj": 0.362328,
+          "p_fe_ols_morph_ctrl": 0.29834,
+          "p_step2_mismatched_unadj": 0.362527
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.014175,
+          "fe_ols_unadj": -0.014175,
+          "fe_ols_morph_ctrl": 0.008322,
+          "p_stratum_centered": 0.614877,
+          "p_fe_ols_unadj": 0.614877,
+          "p_fe_ols_morph_ctrl": 0.338532,
+          "p_step2_mismatched_unadj": 0.614877
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": -0.001494,
+          "fe_ols_unadj": -0.001494,
+          "fe_ols_morph_ctrl": -0.001714,
+          "p_stratum_centered": 0.5001,
+          "p_fe_ols_unadj": 0.5001,
+          "p_fe_ols_morph_ctrl": 0.504099,
+          "p_step2_mismatched_unadj": 0.5001
+        }
+      },
+      "len5_star_lev1": {
+        "n_types_raw": 8026,
+        "n_clusters": 4097,
+        "n_rare_2_4": 869,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.00837,
+          "fe_ols_unadj": 0.008781,
+          "fe_ols_morph_ctrl": 0.010815,
+          "p_stratum_centered": 0.15177,
+          "p_fe_ols_unadj": 0.158568,
+          "p_fe_ols_morph_ctrl": 0.119776,
+          "p_step2_mismatched_unadj": 0.169766
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": -0.000765,
+          "fe_ols_unadj": -0.000774,
+          "fe_ols_morph_ctrl": 0.00069,
+          "p_stratum_centered": 0.504699,
+          "p_fe_ols_unadj": 0.503099,
+          "p_fe_ols_morph_ctrl": 0.429114,
+          "p_step2_mismatched_unadj": 0.5025
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": 0.002614,
+          "fe_ols_unadj": 0.002614,
+          "fe_ols_morph_ctrl": 0.006662,
+          "p_stratum_centered": 0.424515,
+          "p_fe_ols_unadj": 0.424515,
+          "p_fe_ols_morph_ctrl": 0.387323,
+          "p_step2_mismatched_unadj": 0.424515
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.033642,
+          "fe_ols_unadj": 0.033642,
+          "fe_ols_morph_ctrl": 0.033981,
+          "p_stratum_centered": 0.047391,
+          "p_fe_ols_unadj": 0.047391,
+          "p_fe_ols_morph_ctrl": 0.047191,
+          "p_step2_mismatched_unadj": 0.047391
+        }
+      },
+      "slot_ortho_norm": {
+        "n_types_raw": 8026,
+        "n_clusters": 7113,
+        "n_rare_2_4": 1396,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": -0.000271,
+          "fe_ols_unadj": -0.000284,
+          "fe_ols_morph_ctrl": 0.002295,
+          "p_stratum_centered": 0.5025,
+          "p_fe_ols_unadj": 0.5013,
+          "p_fe_ols_morph_ctrl": 0.357329,
+          "p_step2_mismatched_unadj": 0.4997
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.000211,
+          "fe_ols_unadj": 0.000214,
+          "fe_ols_morph_ctrl": -0.002159,
+          "p_stratum_centered": 0.476705,
+          "p_fe_ols_unadj": 0.476705,
+          "p_fe_ols_morph_ctrl": 0.621876,
+          "p_step2_mismatched_unadj": 0.476705
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.022356,
+          "fe_ols_unadj": -0.022356,
+          "fe_ols_morph_ctrl": -0.01943,
+          "p_stratum_centered": 0.80104,
+          "p_fe_ols_unadj": 0.80104,
+          "p_fe_ols_morph_ctrl": 0.742851,
+          "p_step2_mismatched_unadj": 0.80104
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.024818,
+          "fe_ols_unadj": 0.024818,
+          "fe_ols_morph_ctrl": 0.028822,
+          "p_stratum_centered": 0.054389,
+          "p_fe_ols_unadj": 0.054389,
+          "p_fe_ols_morph_ctrl": 0.034193,
+          "p_step2_mismatched_unadj": 0.054389
+        }
+      }
+    },
+    "ZL_full_prose": {
+      "raw_no_lev": {
+        "n_types_raw": 6983,
+        "n_clusters": 6983,
+        "n_rare_2_4": 1368,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.013806,
+          "fe_ols_unadj": 0.014483,
+          "fe_ols_morph_ctrl": 0.015402,
+          "p_stratum_centered": 0.025995,
+          "p_fe_ols_unadj": 0.029394,
+          "p_fe_ols_morph_ctrl": 0.023995,
+          "p_step2_mismatched_unadj": 0.035993
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.021772,
+          "fe_ols_unadj": 0.022025,
+          "fe_ols_morph_ctrl": 0.019681,
+          "p_stratum_centered": 0.012198,
+          "p_fe_ols_unadj": 0.014397,
+          "p_fe_ols_morph_ctrl": 0.019796,
+          "p_step2_mismatched_unadj": 0.015397
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.015634,
+          "fe_ols_unadj": -0.015634,
+          "fe_ols_morph_ctrl": -0.007207,
+          "p_stratum_centered": 0.683863,
+          "p_fe_ols_unadj": 0.683863,
+          "p_fe_ols_morph_ctrl": 0.59928,
+          "p_step2_mismatched_unadj": 0.683863
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.017521,
+          "fe_ols_unadj": 0.017521,
+          "fe_ols_morph_ctrl": 0.018222,
+          "p_stratum_centered": 0.136173,
+          "p_fe_ols_unadj": 0.136173,
+          "p_fe_ols_morph_ctrl": 0.129374,
+          "p_step2_mismatched_unadj": 0.136173
+        }
+      },
+      "step2_star_lev1": {
+        "n_types_raw": 6983,
+        "n_clusters": 2811,
+        "n_rare_2_4": 611,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.00201,
+          "fe_ols_unadj": 0.002109,
+          "fe_ols_morph_ctrl": 0.006221,
+          "p_stratum_centered": 0.395521,
+          "p_fe_ols_unadj": 0.397121,
+          "p_fe_ols_morph_ctrl": 0.266347,
+          "p_step2_mismatched_unadj": 0.40072
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": -0.003149,
+          "fe_ols_unadj": -0.003186,
+          "fe_ols_morph_ctrl": -0.004984,
+          "p_stratum_centered": 0.583883,
+          "p_fe_ols_unadj": 0.578684,
+          "p_fe_ols_morph_ctrl": 0.640272,
+          "p_step2_mismatched_unadj": 0.577485
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.052941,
+          "fe_ols_unadj": -0.052941,
+          "fe_ols_morph_ctrl": -0.031205,
+          "p_stratum_centered": 0.983203,
+          "p_fe_ols_unadj": 0.983203,
+          "p_fe_ols_morph_ctrl": 0.75225,
+          "p_step2_mismatched_unadj": 0.983203
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.024036,
+          "fe_ols_unadj": 0.024036,
+          "fe_ols_morph_ctrl": 0.024735,
+          "p_stratum_centered": 0.126575,
+          "p_fe_ols_unadj": 0.126575,
+          "p_fe_ols_morph_ctrl": 0.122975,
+          "p_step2_mismatched_unadj": 0.126575
+        }
+      },
+      "diam1_clique_lev1": {
+        "n_types_raw": 6983,
+        "n_clusters": 3811,
+        "n_rare_2_4": 1237,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.006293,
+          "fe_ols_unadj": 0.006602,
+          "fe_ols_morph_ctrl": 0.007002,
+          "p_stratum_centered": 0.15197,
+          "p_fe_ols_unadj": 0.157768,
+          "p_fe_ols_morph_ctrl": 0.146371,
+          "p_step2_mismatched_unadj": 0.169566
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.004066,
+          "fe_ols_unadj": 0.004113,
+          "fe_ols_morph_ctrl": 0.006075,
+          "p_stratum_centered": 0.295941,
+          "p_fe_ols_unadj": 0.303139,
+          "p_fe_ols_morph_ctrl": 0.236953,
+          "p_step2_mismatched_unadj": 0.303539
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.009212,
+          "fe_ols_unadj": -0.009212,
+          "fe_ols_morph_ctrl": -0.010439,
+          "p_stratum_centered": 0.692861,
+          "p_fe_ols_unadj": 0.692861,
+          "p_fe_ols_morph_ctrl": 0.712458,
+          "p_step2_mismatched_unadj": 0.692861
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.017748,
+          "fe_ols_unadj": 0.017748,
+          "fe_ols_morph_ctrl": 0.016954,
+          "p_stratum_centered": 0.140372,
+          "p_fe_ols_unadj": 0.140372,
+          "p_fe_ols_morph_ctrl": 0.15197,
+          "p_step2_mismatched_unadj": 0.140372
+        }
+      },
+      "rare_only_diam1_lev1": {
+        "n_types_raw": 6983,
+        "n_clusters": 4588,
+        "n_rare_2_4": 1341,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.005523,
+          "fe_ols_unadj": 0.005794,
+          "fe_ols_morph_ctrl": 0.004202,
+          "p_stratum_centered": 0.180164,
+          "p_fe_ols_unadj": 0.188762,
+          "p_fe_ols_morph_ctrl": 0.24815,
+          "p_step2_mismatched_unadj": 0.20036
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.006451,
+          "fe_ols_unadj": 0.006526,
+          "fe_ols_morph_ctrl": 0.006532,
+          "p_stratum_centered": 0.212557,
+          "p_fe_ols_unadj": 0.222755,
+          "p_fe_ols_morph_ctrl": 0.225355,
+          "p_step2_mismatched_unadj": 0.224555
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.016275,
+          "fe_ols_unadj": -0.016275,
+          "fe_ols_morph_ctrl": -0.02457,
+          "p_stratum_centered": 0.787043,
+          "p_fe_ols_unadj": 0.787043,
+          "p_fe_ols_morph_ctrl": 0.873025,
+          "p_step2_mismatched_unadj": 0.787043
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.012374,
+          "fe_ols_unadj": 0.012374,
+          "fe_ols_morph_ctrl": 0.01169,
+          "p_stratum_centered": 0.182563,
+          "p_fe_ols_unadj": 0.182563,
+          "p_fe_ols_morph_ctrl": 0.196761,
+          "p_step2_mismatched_unadj": 0.182563
+        }
+      },
+      "slot_ortho_norm": {
+        "n_types_raw": 6983,
+        "n_clusters": 6144,
+        "n_rare_2_4": 1245,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.001544,
+          "fe_ols_unadj": 0.00162,
+          "fe_ols_morph_ctrl": 0.003663,
+          "p_stratum_centered": 0.392322,
+          "p_fe_ols_unadj": 0.395121,
+          "p_fe_ols_morph_ctrl": 0.29834,
+          "p_step2_mismatched_unadj": 0.39972
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.010318,
+          "fe_ols_unadj": 0.010438,
+          "fe_ols_morph_ctrl": 0.010032,
+          "p_stratum_centered": 0.117776,
+          "p_fe_ols_unadj": 0.130374,
+          "p_fe_ols_morph_ctrl": 0.140972,
+          "p_step2_mismatched_unadj": 0.133173
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.033293,
+          "fe_ols_unadj": -0.033293,
+          "fe_ols_morph_ctrl": -0.031724,
+          "p_stratum_centered": 0.904219,
+          "p_fe_ols_unadj": 0.904219,
+          "p_fe_ols_morph_ctrl": 0.875825,
+          "p_step2_mismatched_unadj": 0.904219
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": -0.001315,
+          "fe_ols_unadj": -0.001315,
+          "fe_ols_morph_ctrl": 0.002089,
+          "p_stratum_centered": 0.518896,
+          "p_fe_ols_unadj": 0.518896,
+          "p_fe_ols_morph_ctrl": 0.429714,
+          "p_step2_mismatched_unadj": 0.518896
+        }
+      }
+    },
+    "IT_prose": {
+      "raw_no_lev": {
+        "n_types_raw": 7069,
+        "n_clusters": 7069,
+        "n_rare_2_4": 1386,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.01124,
+          "fe_ols_unadj": 0.011792,
+          "fe_ols_morph_ctrl": 0.012564,
+          "p_stratum_centered": 0.042591,
+          "p_fe_ols_unadj": 0.04979,
+          "p_fe_ols_morph_ctrl": 0.039792,
+          "p_step2_mismatched_unadj": 0.057988
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.010534,
+          "fe_ols_unadj": 0.010656,
+          "fe_ols_morph_ctrl": 0.007966,
+          "p_stratum_centered": 0.085383,
+          "p_fe_ols_unadj": 0.095981,
+          "p_fe_ols_morph_ctrl": 0.158368,
+          "p_step2_mismatched_unadj": 0.09818
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.018814,
+          "fe_ols_unadj": -0.018814,
+          "fe_ols_morph_ctrl": -0.016757,
+          "p_stratum_centered": 0.713057,
+          "p_fe_ols_unadj": 0.713057,
+          "p_fe_ols_morph_ctrl": 0.692262,
+          "p_step2_mismatched_unadj": 0.713057
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.042894,
+          "fe_ols_unadj": 0.042894,
+          "fe_ols_morph_ctrl": 0.044381,
+          "p_stratum_centered": 0.006999,
+          "p_fe_ols_unadj": 0.006999,
+          "p_fe_ols_morph_ctrl": 0.005999,
+          "p_step2_mismatched_unadj": 0.006999
+        }
+      },
+      "step2_star_lev1": {
+        "n_types_raw": 7069,
+        "n_clusters": 2835,
+        "n_rare_2_4": 603,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.004019,
+          "fe_ols_unadj": 0.004216,
+          "fe_ols_morph_ctrl": 0.010429,
+          "p_stratum_centered": 0.332334,
+          "p_fe_ols_unadj": 0.337532,
+          "p_fe_ols_morph_ctrl": 0.190962,
+          "p_step2_mismatched_unadj": 0.343931
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.000326,
+          "fe_ols_unadj": 0.000329,
+          "fe_ols_morph_ctrl": 0.002669,
+          "p_stratum_centered": 0.405919,
+          "p_fe_ols_unadj": 0.406119,
+          "p_fe_ols_morph_ctrl": 0.344931,
+          "p_step2_mismatched_unadj": 0.406319
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.062772,
+          "fe_ols_unadj": -0.062772,
+          "fe_ols_morph_ctrl": -0.036373,
+          "p_stratum_centered": 0.984403,
+          "p_fe_ols_unadj": 0.984403,
+          "p_fe_ols_morph_ctrl": 0.788042,
+          "p_step2_mismatched_unadj": 0.984403
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.055624,
+          "fe_ols_unadj": 0.055624,
+          "fe_ols_morph_ctrl": 0.05532,
+          "p_stratum_centered": 0.017796,
+          "p_fe_ols_unadj": 0.017796,
+          "p_fe_ols_morph_ctrl": 0.018996,
+          "p_step2_mismatched_unadj": 0.017796
+        }
+      },
+      "diam1_clique_lev1": {
+        "n_types_raw": 7069,
+        "n_clusters": 3826,
+        "n_rare_2_4": 1218,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.009471,
+          "fe_ols_unadj": 0.009936,
+          "fe_ols_morph_ctrl": 0.011789,
+          "p_stratum_centered": 0.063587,
+          "p_fe_ols_unadj": 0.068786,
+          "p_fe_ols_morph_ctrl": 0.042791,
+          "p_step2_mismatched_unadj": 0.080384
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.006912,
+          "fe_ols_unadj": 0.006992,
+          "fe_ols_morph_ctrl": 0.003843,
+          "p_stratum_centered": 0.15117,
+          "p_fe_ols_unadj": 0.159968,
+          "p_fe_ols_morph_ctrl": 0.283743,
+          "p_step2_mismatched_unadj": 0.163167
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.046764,
+          "fe_ols_unadj": -0.046764,
+          "fe_ols_morph_ctrl": -0.038872,
+          "p_stratum_centered": 0.971206,
+          "p_fe_ols_unadj": 0.971206,
+          "p_fe_ols_morph_ctrl": 0.934213,
+          "p_step2_mismatched_unadj": 0.971206
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.050657,
+          "fe_ols_unadj": 0.050657,
+          "fe_ols_morph_ctrl": 0.052147,
+          "p_stratum_centered": 0.007798,
+          "p_fe_ols_unadj": 0.007798,
+          "p_fe_ols_morph_ctrl": 0.007598,
+          "p_step2_mismatched_unadj": 0.007798
+        }
+      },
+      "rare_only_diam1_lev1": {
+        "n_types_raw": 7069,
+        "n_clusters": 4631,
+        "n_rare_2_4": 1341,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.002105,
+          "fe_ols_unadj": 0.002208,
+          "fe_ols_morph_ctrl": 0.003146,
+          "p_stratum_centered": 0.355329,
+          "p_fe_ols_unadj": 0.358528,
+          "p_fe_ols_morph_ctrl": 0.315537,
+          "p_step2_mismatched_unadj": 0.364927
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.008105,
+          "fe_ols_unadj": 0.0082,
+          "fe_ols_morph_ctrl": 0.006248,
+          "p_stratum_centered": 0.120976,
+          "p_fe_ols_unadj": 0.127974,
+          "p_fe_ols_morph_ctrl": 0.184563,
+          "p_step2_mismatched_unadj": 0.129774
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.011777,
+          "fe_ols_unadj": -0.011777,
+          "fe_ols_morph_ctrl": -0.007055,
+          "p_stratum_centered": 0.683463,
+          "p_fe_ols_unadj": 0.683463,
+          "p_fe_ols_morph_ctrl": 0.614077,
+          "p_step2_mismatched_unadj": 0.683463
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.005914,
+          "fe_ols_unadj": 0.005914,
+          "fe_ols_morph_ctrl": 0.007322,
+          "p_stratum_centered": 0.331534,
+          "p_fe_ols_unadj": 0.331534,
+          "p_fe_ols_morph_ctrl": 0.313537,
+          "p_step2_mismatched_unadj": 0.331534
+        }
+      },
+      "slot_ortho_norm": {
+        "n_types_raw": 7069,
+        "n_clusters": 6231,
+        "n_rare_2_4": 1260,
+        "global_11": {
+          "n_conj_d2": 25,
+          "n_nonconj_d2": 149,
+          "delta_stratum_centered": 0.001791,
+          "fe_ols_unadj": 0.001879,
+          "fe_ols_morph_ctrl": 0.004633,
+          "p_stratum_centered": 0.385323,
+          "p_fe_ols_unadj": 0.389522,
+          "p_fe_ols_morph_ctrl": 0.259348,
+          "p_step2_mismatched_unadj": 0.394121
+        },
+        "herbal_A": {
+          "n_conj_d2": 14,
+          "n_nonconj_d2": 69,
+          "delta_stratum_centered": 0.003072,
+          "fe_ols_unadj": 0.003108,
+          "fe_ols_morph_ctrl": 0.000886,
+          "p_stratum_centered": 0.331934,
+          "p_fe_ols_unadj": 0.338932,
+          "p_fe_ols_morph_ctrl": 0.44931,
+          "p_step2_mismatched_unadj": 0.340532
+        },
+        "quire_M": {
+          "n_conj_d2": 3,
+          "n_nonconj_d2": 26,
+          "delta_stratum_centered": -0.022018,
+          "fe_ols_unadj": -0.022018,
+          "fe_ols_morph_ctrl": -0.01831,
+          "p_stratum_centered": 0.765847,
+          "p_fe_ols_unadj": 0.765847,
+          "p_fe_ols_morph_ctrl": 0.718456,
+          "p_step2_mismatched_unadj": 0.765847
+        },
+        "quire_T": {
+          "n_conj_d2": 5,
+          "n_nonconj_d2": 50,
+          "delta_stratum_centered": 0.028779,
+          "fe_ols_unadj": 0.028779,
+          "fe_ols_morph_ctrl": 0.032842,
+          "p_stratum_centered": 0.040192,
+          "p_fe_ols_unadj": 0.040192,
+          "p_fe_ols_morph_ctrl": 0.028594,
+          "p_step2_mismatched_unadj": 0.040192
+        }
+      }
+    }
+  },
+  "concrete_shared_rare_forensics": {
+    "ZL_full": {
+      "herbal_A": {
+        "n_shared_pair_word_events": 11,
+        "n_unique_shared_rare_words": 11,
+        "n_swallowed_by_step2_star_hub": 4,
+        "pct_swallowed_by_step2_star_hub": 36.36,
+        "n_within_lev1_of_df5_word": 9,
+        "pct_within_lev1_of_df5_word": 81.82,
+        "n_truly_isolated_from_df5": 2,
+        "records": [
+          {
+            "pair": "f3-f6",
+            "stratum": "QA/H1/LA/IH",
+            "word": "cthom",
+            "word_count": 5,
+            "word_df": 4,
+            "step2_star_rep": "cthor",
+            "step2_star_rep_df": 27,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "cthol",
+            "nearest_df5_cnt": 56,
+            "nearest_df5_df": 31
+          },
+          {
+            "pair": "f3-f6",
+            "stratum": "QA/H1/LA/IH",
+            "word": "okom",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "okor",
+            "step2_star_rep_df": 26,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "okol",
+            "nearest_df5_cnt": 78,
+            "nearest_df5_df": 44
+          },
+          {
+            "pair": "f3-f6",
+            "stratum": "QA/H1/LA/IH",
+            "word": "otcham",
+            "word_count": 5,
+            "word_df": 4,
+            "step2_star_rep": "otchar",
+            "step2_star_rep_df": 5,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "otchar",
+            "nearest_df5_cnt": 6,
+            "nearest_df5_df": 5
+          },
+          {
+            "pair": "f3-f6",
+            "stratum": "QA/H1/LA/IH",
+            "word": "ychear",
+            "word_count": 3,
+            "word_df": 3,
+            "step2_star_rep": "ychear",
+            "step2_star_rep_df": 3,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "chear",
+            "nearest_df5_cnt": 51,
+            "nearest_df5_df": 30
+          },
+          {
+            "pair": "f9-f16",
+            "stratum": "QB/H1/LA/IH",
+            "word": "chyty",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "chyty",
+            "step2_star_rep_df": 4,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "choty",
+            "nearest_df5_cnt": 39,
+            "nearest_df5_df": 29
+          },
+          {
+            "pair": "f17-f24",
+            "stratum": "QC/H1/LA/IH",
+            "word": "okchom",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "okchor",
+            "step2_star_rep_df": 16,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "okchor",
+            "nearest_df5_cnt": 18,
+            "nearest_df5_df": 16
+          },
+          {
+            "pair": "f18-f23",
+            "stratum": "QC/H1/LA/IH",
+            "word": "qokeees",
+            "word_count": 3,
+            "word_df": 3,
+            "step2_star_rep": "qoeees",
+            "step2_star_rep_df": 3,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "qokeeey",
+            "nearest_df5_cnt": 28,
+            "nearest_df5_df": 15
+          },
+          {
+            "pair": "f42-f47",
+            "stratum": "QF/H1/LA/IH",
+            "word": "chtchy",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "chtchy",
+            "step2_star_rep_df": 4,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "chotchy",
+            "nearest_df5_cnt": 12,
+            "nearest_df5_df": 7
+          },
+          {
+            "pair": "f49-f56",
+            "stratum": "QG/H1/LA/IH",
+            "word": "chokchol",
+            "word_count": 4,
+            "word_df": 3,
+            "step2_star_rep": "chokchol",
+            "step2_star_rep_df": 3,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": null,
+            "nearest_df5_cnt": null,
+            "nearest_df5_df": null
+          },
+          {
+            "pair": "f49-f56",
+            "stratum": "QG/H1/LA/IH",
+            "word": "qotcheol",
+            "word_count": 3,
+            "word_df": 3,
+            "step2_star_rep": "qotcheol",
+            "step2_star_rep_df": 3,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "qotchol",
+            "nearest_df5_cnt": 13,
+            "nearest_df5_df": 11
+          },
+          {
+            "pair": "f49-f56",
+            "stratum": "QG/H1/LA/IH",
+            "word": "qoteees",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "qoeees",
+            "step2_star_rep_df": 3,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": null,
+            "nearest_df5_cnt": null,
+            "nearest_df5_df": null
+          }
+        ]
+      },
+      "quire_T": {
+        "n_shared_pair_word_events": 34,
+        "n_unique_shared_rare_words": 34,
+        "n_swallowed_by_step2_star_hub": 23,
+        "pct_swallowed_by_step2_star_hub": 67.65,
+        "n_within_lev1_of_df5_word": 32,
+        "pct_within_lev1_of_df5_word": 94.12,
+        "n_truly_isolated_from_df5": 2,
+        "records": [
+          {
+            "pair": "f103-f116",
+            "stratum": "QT/H3/LB/IS",
+            "word": "chtain",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "chkain",
+            "step2_star_rep_df": 10,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "chain",
+            "nearest_df5_cnt": 19,
+            "nearest_df5_df": 15
+          },
+          {
+            "pair": "f103-f116",
+            "stratum": "QT/H3/LB/IS",
+            "word": "okaral",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "okalal",
+            "step2_star_rep_df": 5,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "okalal",
+            "nearest_df5_cnt": 6,
+            "nearest_df5_df": 5
+          },
+          {
+            "pair": "f103-f116",
+            "stratum": "QT/H3/LB/IS",
+            "word": "otan",
+            "word_count": 3,
+            "word_df": 3,
+            "step2_star_rep": "otar",
+            "step2_star_rep_df": 48,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "otar",
+            "nearest_df5_cnt": 152,
+            "nearest_df5_df": 48
+          },
+          {
+            "pair": "f103-f116",
+            "stratum": "QT/H3/LB/IS",
+            "word": "qorain",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "qokain",
+            "step2_star_rep_df": 29,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "qokain",
+            "nearest_df5_cnt": 279,
+            "nearest_df5_df": 29
+          },
+          {
+            "pair": "f103-f116",
+            "stratum": "QT/H3/LB/IS",
+            "word": "sheek",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "shees",
+            "step2_star_rep_df": 8,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "sheey",
+            "nearest_df5_cnt": 149,
+            "nearest_df5_df": 53
+          },
+          {
+            "pair": "f103-f116",
+            "stratum": "QT/H3/LB/IS",
+            "word": "shekain",
+            "word_count": 3,
+            "word_df": 3,
+            "step2_star_rep": "shekain",
+            "step2_star_rep_df": 3,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "shedain",
+            "nearest_df5_cnt": 12,
+            "nearest_df5_df": 9
+          },
+          {
+            "pair": "f103-f116",
+            "stratum": "QT/H3/LB/IS",
+            "word": "tokain",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "qokain",
+            "step2_star_rep_df": 29,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "qokain",
+            "nearest_df5_cnt": 279,
+            "nearest_df5_df": 29
+          },
+          {
+            "pair": "f104-f115",
+            "stratum": "QT/H3/LB/IS",
+            "word": "aky",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "ary",
+            "step2_star_rep_df": 20,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "oky",
+            "nearest_df5_cnt": 104,
+            "nearest_df5_df": 61
+          },
+          {
+            "pair": "f104-f115",
+            "stratum": "QT/H3/LB/IS",
+            "word": "dcheedy",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "lcheedy",
+            "step2_star_rep_df": 7,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "cheedy",
+            "nearest_df5_cnt": 59,
+            "nearest_df5_df": 24
+          },
+          {
+            "pair": "f104-f115",
+            "stratum": "QT/H3/LB/IS",
+            "word": "dlchd",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "dlchd",
+            "step2_star_rep_df": 2,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": null,
+            "nearest_df5_cnt": null,
+            "nearest_df5_df": null
+          },
+          {
+            "pair": "f104-f115",
+            "stratum": "QT/H3/LB/IS",
+            "word": "lcheod",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "lcheod",
+            "step2_star_rep_df": 2,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "lcheol",
+            "nearest_df5_cnt": 8,
+            "nearest_df5_df": 6
+          },
+          {
+            "pair": "f104-f115",
+            "stratum": "QT/H3/LB/IS",
+            "word": "lkechedy",
+            "word_count": 3,
+            "word_df": 3,
+            "step2_star_rep": "lkchedy",
+            "step2_star_rep_df": 8,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "lkchedy",
+            "nearest_df5_cnt": 15,
+            "nearest_df5_df": 8
+          },
+          {
+            "pair": "f104-f115",
+            "stratum": "QT/H3/LB/IS",
+            "word": "olkchedy",
+            "word_count": 5,
+            "word_df": 4,
+            "step2_star_rep": "lkchedy",
+            "step2_star_rep_df": 8,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "olchedy",
+            "nearest_df5_cnt": 39,
+            "nearest_df5_df": 18
+          },
+          {
+            "pair": "f104-f115",
+            "stratum": "QT/H3/LB/IS",
+            "word": "qokcheedy",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "qokchedy",
+            "step2_star_rep_df": 17,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "qokchedy",
+            "nearest_df5_cnt": 40,
+            "nearest_df5_df": 17
+          },
+          {
+            "pair": "f104-f115",
+            "stratum": "QT/H3/LB/IS",
+            "word": "qotched",
+            "word_count": 5,
+            "word_df": 3,
+            "step2_star_rep": "qotched",
+            "step2_star_rep_df": 3,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "qotchedy",
+            "nearest_df5_cnt": 25,
+            "nearest_df5_df": 13
+          },
+          {
+            "pair": "f104-f115",
+            "stratum": "QT/H3/LB/IS",
+            "word": "qotcheedy",
+            "word_count": 3,
+            "word_df": 3,
+            "step2_star_rep": "qotcheedy",
+            "step2_star_rep_df": 3,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "qotchedy",
+            "nearest_df5_cnt": 25,
+            "nearest_df5_df": 13
+          },
+          {
+            "pair": "f105-f114",
+            "stratum": "QT/H3/LB/IS",
+            "word": "alkam",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "alam",
+            "step2_star_rep_df": 7,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "olkam",
+            "nearest_df5_cnt": 11,
+            "nearest_df5_df": 8
+          },
+          {
+            "pair": "f105-f114",
+            "stratum": "QT/H3/LB/IS",
+            "word": "chdedy",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "chedy",
+            "step2_star_rep_df": 46,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "chedy",
+            "nearest_df5_cnt": 506,
+            "nearest_df5_df": 46
+          },
+          {
+            "pair": "f105-f114",
+            "stratum": "QT/H3/LB/IS",
+            "word": "oaiir",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "aiir",
+            "step2_star_rep_df": 14,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "aiir",
+            "nearest_df5_cnt": 29,
+            "nearest_df5_df": 14
+          },
+          {
+            "pair": "f105-f114",
+            "stratum": "QT/H3/LB/IS",
+            "word": "opair",
+            "word_count": 4,
+            "word_df": 3,
+            "step2_star_rep": "okair",
+            "step2_star_rep_df": 14,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "otair",
+            "nearest_df5_cnt": 26,
+            "nearest_df5_df": 13
+          },
+          {
+            "pair": "f105-f114",
+            "stratum": "QT/H3/LB/IS",
+            "word": "opchedaiin",
+            "word_count": 5,
+            "word_df": 4,
+            "step2_star_rep": "opchedaiin",
+            "step2_star_rep_df": 4,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": null,
+            "nearest_df5_cnt": null,
+            "nearest_df5_df": null
+          },
+          {
+            "pair": "f105-f114",
+            "stratum": "QT/H3/LB/IS",
+            "word": "qodeedy",
+            "word_count": 3,
+            "word_df": 3,
+            "step2_star_rep": "qokeedy",
+            "step2_star_rep_df": 33,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "qokeedy",
+            "nearest_df5_cnt": 307,
+            "nearest_df5_df": 33
+          },
+          {
+            "pair": "f105-f114",
+            "stratum": "QT/H3/LB/IS",
+            "word": "qoedaiin",
+            "word_count": 3,
+            "word_df": 2,
+            "step2_star_rep": "qoeedaiin",
+            "step2_star_rep_df": 4,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "qodaiin",
+            "nearest_df5_cnt": 43,
+            "nearest_df5_df": 21
+          },
+          {
+            "pair": "f105-f114",
+            "stratum": "QT/H3/LB/IS",
+            "word": "qoeeody",
+            "word_count": 3,
+            "word_df": 3,
+            "step2_star_rep": "qoteody",
+            "step2_star_rep_df": 8,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "qokeody",
+            "nearest_df5_cnt": 33,
+            "nearest_df5_df": 17
+          },
+          {
+            "pair": "f105-f114",
+            "stratum": "QT/H3/LB/IS",
+            "word": "qopcheo",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "qokcheo",
+            "step2_star_rep_df": 2,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "qopchey",
+            "nearest_df5_cnt": 10,
+            "nearest_df5_df": 9
+          },
+          {
+            "pair": "f106-f113",
+            "stratum": "QT/H3/LB/IS",
+            "word": "cheoar",
+            "word_count": 4,
+            "word_df": 3,
+            "step2_star_rep": "cheor",
+            "step2_star_rep_df": 49,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "cheor",
+            "nearest_df5_cnt": 93,
+            "nearest_df5_df": 49
+          },
+          {
+            "pair": "f106-f113",
+            "stratum": "QT/H3/LB/IS",
+            "word": "kcheeor",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "kcheeor",
+            "step2_star_rep_df": 2,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "cheeor",
+            "nearest_df5_cnt": 16,
+            "nearest_df5_df": 16
+          },
+          {
+            "pair": "f106-f113",
+            "stratum": "QT/H3/LB/IS",
+            "word": "lkshedy",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "lshedy",
+            "step2_star_rep_df": 19,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "lshedy",
+            "nearest_df5_cnt": 40,
+            "nearest_df5_df": 19
+          },
+          {
+            "pair": "f106-f113",
+            "stratum": "QT/H3/LB/IS",
+            "word": "ltal",
+            "word_count": 3,
+            "word_df": 3,
+            "step2_star_rep": "ytal",
+            "step2_star_rep_df": 11,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "otal",
+            "nearest_df5_cnt": 137,
+            "nearest_df5_df": 52
+          },
+          {
+            "pair": "f106-f113",
+            "stratum": "QT/H3/LB/IS",
+            "word": "pcheody",
+            "word_count": 5,
+            "word_df": 4,
+            "step2_star_rep": "kcheody",
+            "step2_star_rep_df": 5,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "cheody",
+            "nearest_df5_cnt": 91,
+            "nearest_df5_df": 38
+          },
+          {
+            "pair": "f107-f112",
+            "stratum": "QT/H3/LB/IS",
+            "word": "alain",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "alain",
+            "step2_star_rep_df": 4,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "olain",
+            "nearest_df5_cnt": 12,
+            "nearest_df5_df": 9
+          },
+          {
+            "pair": "f107-f112",
+            "stratum": "QT/H3/LB/IS",
+            "word": "cheedaiin",
+            "word_count": 5,
+            "word_df": 4,
+            "step2_star_rep": "cheedaiin",
+            "step2_star_rep_df": 4,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "chedaiin",
+            "nearest_df5_cnt": 39,
+            "nearest_df5_df": 20
+          },
+          {
+            "pair": "f107-f112",
+            "stratum": "QT/H3/LB/IS",
+            "word": "okeear",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "okeeor",
+            "step2_star_rep_df": 9,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "okeeor",
+            "nearest_df5_cnt": 12,
+            "nearest_df5_df": 9
+          },
+          {
+            "pair": "f107-f112",
+            "stratum": "QT/H3/LB/IS",
+            "word": "pair",
+            "word_count": 4,
+            "word_df": 3,
+            "step2_star_rep": "sair",
+            "step2_star_rep_df": 20,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "dair",
+            "nearest_df5_cnt": 111,
+            "nearest_df5_df": 56
+          }
+        ]
+      },
+      "quire_M": {
+        "n_shared_pair_word_events": 7,
+        "n_unique_shared_rare_words": 7,
+        "n_swallowed_by_step2_star_hub": 6,
+        "pct_swallowed_by_step2_star_hub": 85.71,
+        "n_within_lev1_of_df5_word": 7,
+        "pct_within_lev1_of_df5_word": 100.0,
+        "n_truly_isolated_from_df5": 0,
+        "records": [
+          {
+            "pair": "f75-f84",
+            "stratum": "QM/H2/LB/IB",
+            "word": "keed",
+            "word_count": 4,
+            "word_df": 3,
+            "step2_star_rep": "keedy",
+            "step2_star_rep_df": 26,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "keedy",
+            "nearest_df5_cnt": 62,
+            "nearest_df5_df": 26
+          },
+          {
+            "pair": "f75-f84",
+            "stratum": "QM/H2/LB/IB",
+            "word": "olshed",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "olshey",
+            "step2_star_rep_df": 8,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "olshedy",
+            "nearest_df5_cnt": 22,
+            "nearest_df5_df": 10
+          },
+          {
+            "pair": "f75-f84",
+            "stratum": "QM/H2/LB/IB",
+            "word": "qokydy",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "qokody",
+            "step2_star_rep_df": 8,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "qokedy",
+            "nearest_df5_cnt": 276,
+            "nearest_df5_df": 39
+          },
+          {
+            "pair": "f75-f84",
+            "stratum": "QM/H2/LB/IB",
+            "word": "shtol",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "sheol",
+            "step2_star_rep_df": 43,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "shol",
+            "nearest_df5_cnt": 186,
+            "nearest_df5_df": 70
+          },
+          {
+            "pair": "f77-f82",
+            "stratum": "QM/H2/LB/IB",
+            "word": "dalchedy",
+            "word_count": 5,
+            "word_df": 4,
+            "step2_star_rep": "dalchdy",
+            "step2_star_rep_df": 5,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "dalchdy",
+            "nearest_df5_cnt": 5,
+            "nearest_df5_df": 5
+          },
+          {
+            "pair": "f77-f82",
+            "stratum": "QM/H2/LB/IB",
+            "word": "rsheedy",
+            "word_count": 3,
+            "word_df": 3,
+            "step2_star_rep": "sheedy",
+            "step2_star_rep_df": 29,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "sheedy",
+            "nearest_df5_cnt": 83,
+            "nearest_df5_df": 29
+          },
+          {
+            "pair": "f78-f81",
+            "stratum": "QM/H2/LB/IB",
+            "word": "sheckhedy",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "sheckhedy",
+            "step2_star_rep_df": 4,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "shckhedy",
+            "nearest_df5_cnt": 6,
+            "nearest_df5_df": 5
+          }
+        ]
+      }
+    },
+    "IT": {
+      "herbal_A": {
+        "n_shared_pair_word_events": 6,
+        "n_unique_shared_rare_words": 6,
+        "n_swallowed_by_step2_star_hub": 1,
+        "pct_swallowed_by_step2_star_hub": 16.67,
+        "n_within_lev1_of_df5_word": 4,
+        "pct_within_lev1_of_df5_word": 66.67,
+        "n_truly_isolated_from_df5": 2,
+        "records": [
+          {
+            "pair": "f9-f16",
+            "stratum": "QB/H1/LA/IH",
+            "word": "chyty",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "chyty",
+            "step2_star_rep_df": 4,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "choty",
+            "nearest_df5_cnt": 37,
+            "nearest_df5_df": 27
+          },
+          {
+            "pair": "f17-f24",
+            "stratum": "QC/H1/LA/IH",
+            "word": "okchom",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "okchor",
+            "step2_star_rep_df": 18,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "okchor",
+            "nearest_df5_cnt": 20,
+            "nearest_df5_df": 18
+          },
+          {
+            "pair": "f18-f23",
+            "stratum": "QC/H1/LA/IH",
+            "word": "qokeees",
+            "word_count": 3,
+            "word_df": 3,
+            "step2_star_rep": "qokeees",
+            "step2_star_rep_df": 3,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "qokeeey",
+            "nearest_df5_cnt": 26,
+            "nearest_df5_df": 15
+          },
+          {
+            "pair": "f49-f56",
+            "stratum": "QG/H1/LA/IH",
+            "word": "chokchol",
+            "word_count": 4,
+            "word_df": 3,
+            "step2_star_rep": "chokchol",
+            "step2_star_rep_df": 3,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": null,
+            "nearest_df5_cnt": null,
+            "nearest_df5_df": null
+          },
+          {
+            "pair": "f49-f56",
+            "stratum": "QG/H1/LA/IH",
+            "word": "qotcheol",
+            "word_count": 3,
+            "word_df": 3,
+            "step2_star_rep": "qofcheol",
+            "step2_star_rep_df": 3,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "qotchol",
+            "nearest_df5_cnt": 13,
+            "nearest_df5_df": 11
+          },
+          {
+            "pair": "f49-f56",
+            "stratum": "QG/H1/LA/IH",
+            "word": "qoteees",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "qotees",
+            "step2_star_rep_df": 4,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": null,
+            "nearest_df5_cnt": null,
+            "nearest_df5_df": null
+          }
+        ]
+      },
+      "quire_T": {
+        "n_shared_pair_word_events": 45,
+        "n_unique_shared_rare_words": 45,
+        "n_swallowed_by_step2_star_hub": 26,
+        "pct_swallowed_by_step2_star_hub": 57.78,
+        "n_within_lev1_of_df5_word": 41,
+        "pct_within_lev1_of_df5_word": 91.11,
+        "n_truly_isolated_from_df5": 4,
+        "records": [
+          {
+            "pair": "f103-f116",
+            "stratum": "QT/H3/LB/IS",
+            "word": "chtain",
+            "word_count": 3,
+            "word_df": 3,
+            "step2_star_rep": "chkain",
+            "step2_star_rep_df": 10,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "chain",
+            "nearest_df5_cnt": 18,
+            "nearest_df5_df": 14
+          },
+          {
+            "pair": "f103-f116",
+            "stratum": "QT/H3/LB/IS",
+            "word": "loiin",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "oiin",
+            "step2_star_rep_df": 23,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "oiin",
+            "nearest_df5_cnt": 33,
+            "nearest_df5_df": 23
+          },
+          {
+            "pair": "f103-f116",
+            "stratum": "QT/H3/LB/IS",
+            "word": "otan",
+            "word_count": 5,
+            "word_df": 4,
+            "step2_star_rep": "otal",
+            "step2_star_rep_df": 50,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "otal",
+            "nearest_df5_cnt": 143,
+            "nearest_df5_df": 50
+          },
+          {
+            "pair": "f103-f116",
+            "stratum": "QT/H3/LB/IS",
+            "word": "qorain",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "qokain",
+            "step2_star_rep_df": 28,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "qokain",
+            "nearest_df5_cnt": 279,
+            "nearest_df5_df": 28
+          },
+          {
+            "pair": "f103-f116",
+            "stratum": "QT/H3/LB/IS",
+            "word": "shekain",
+            "word_count": 5,
+            "word_df": 4,
+            "step2_star_rep": "shekain",
+            "step2_star_rep_df": 4,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "shedain",
+            "nearest_df5_cnt": 11,
+            "nearest_df5_df": 8
+          },
+          {
+            "pair": "f103-f116",
+            "stratum": "QT/H3/LB/IS",
+            "word": "shkain",
+            "word_count": 3,
+            "word_df": 3,
+            "step2_star_rep": "chkain",
+            "step2_star_rep_df": 10,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "chkain",
+            "nearest_df5_cnt": 12,
+            "nearest_df5_df": 10
+          },
+          {
+            "pair": "f103-f116",
+            "stratum": "QT/H3/LB/IS",
+            "word": "tokain",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "qokain",
+            "step2_star_rep_df": 28,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "qokain",
+            "nearest_df5_cnt": 279,
+            "nearest_df5_df": 28
+          },
+          {
+            "pair": "f104-f115",
+            "stratum": "QT/H3/LB/IS",
+            "word": "as",
+            "word_count": 5,
+            "word_df": 4,
+            "step2_star_rep": "as",
+            "step2_star_rep_df": 4,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "ar",
+            "nearest_df5_cnt": 350,
+            "nearest_df5_df": 63
+          },
+          {
+            "pair": "f104-f115",
+            "stratum": "QT/H3/LB/IS",
+            "word": "dcheedy",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "lcheedy",
+            "step2_star_rep_df": 7,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "cheedy",
+            "nearest_df5_cnt": 59,
+            "nearest_df5_df": 24
+          },
+          {
+            "pair": "f104-f115",
+            "stratum": "QT/H3/LB/IS",
+            "word": "dlchd",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "dlchd",
+            "step2_star_rep_df": 2,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": null,
+            "nearest_df5_cnt": null,
+            "nearest_df5_df": null
+          },
+          {
+            "pair": "f104-f115",
+            "stratum": "QT/H3/LB/IS",
+            "word": "lcheod",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "lcheod",
+            "step2_star_rep_df": 2,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "lcheol",
+            "nearest_df5_cnt": 8,
+            "nearest_df5_df": 6
+          },
+          {
+            "pair": "f104-f115",
+            "stratum": "QT/H3/LB/IS",
+            "word": "lkechedy",
+            "word_count": 3,
+            "word_df": 3,
+            "step2_star_rep": "lkchedy",
+            "step2_star_rep_df": 8,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "lkchedy",
+            "nearest_df5_cnt": 16,
+            "nearest_df5_df": 8
+          },
+          {
+            "pair": "f104-f115",
+            "stratum": "QT/H3/LB/IS",
+            "word": "pchdair",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "pchdar",
+            "step2_star_rep_df": 5,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "pchdar",
+            "nearest_df5_cnt": 5,
+            "nearest_df5_df": 5
+          },
+          {
+            "pair": "f104-f115",
+            "stratum": "QT/H3/LB/IS",
+            "word": "qokcheedy",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "qokchedy",
+            "step2_star_rep_df": 16,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "qokchedy",
+            "nearest_df5_cnt": 39,
+            "nearest_df5_df": 16
+          },
+          {
+            "pair": "f104-f115",
+            "stratum": "QT/H3/LB/IS",
+            "word": "qotaiiin",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "qotaiin",
+            "step2_star_rep_df": 29,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "qotaiin",
+            "nearest_df5_cnt": 79,
+            "nearest_df5_df": 29
+          },
+          {
+            "pair": "f104-f115",
+            "stratum": "QT/H3/LB/IS",
+            "word": "qotched",
+            "word_count": 5,
+            "word_df": 3,
+            "step2_star_rep": "qotched",
+            "step2_star_rep_df": 3,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "qotchedy",
+            "nearest_df5_cnt": 24,
+            "nearest_df5_df": 12
+          },
+          {
+            "pair": "f104-f115",
+            "stratum": "QT/H3/LB/IS",
+            "word": "qotcheedy",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "qotcheedy",
+            "step2_star_rep_df": 4,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "qotchedy",
+            "nearest_df5_cnt": 24,
+            "nearest_df5_df": 12
+          },
+          {
+            "pair": "f104-f115",
+            "stratum": "QT/H3/LB/IS",
+            "word": "qoteeos",
+            "word_count": 3,
+            "word_df": 3,
+            "step2_star_rep": "qoteeol",
+            "step2_star_rep_df": 5,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "oteeos",
+            "nearest_df5_cnt": 10,
+            "nearest_df5_df": 8
+          },
+          {
+            "pair": "f104-f115",
+            "stratum": "QT/H3/LB/IS",
+            "word": "ysheo",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "ycheo",
+            "step2_star_rep_df": 13,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "sheo",
+            "nearest_df5_cnt": 47,
+            "nearest_df5_df": 33
+          },
+          {
+            "pair": "f105-f114",
+            "stratum": "QT/H3/LB/IS",
+            "word": "chdedy",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "chedy",
+            "step2_star_rep_df": 46,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "chedy",
+            "nearest_df5_cnt": 501,
+            "nearest_df5_df": 46
+          },
+          {
+            "pair": "f105-f114",
+            "stratum": "QT/H3/LB/IS",
+            "word": "oaiir",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "aiir",
+            "step2_star_rep_df": 14,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "oaiin",
+            "nearest_df5_cnt": 26,
+            "nearest_df5_df": 19
+          },
+          {
+            "pair": "f105-f114",
+            "stratum": "QT/H3/LB/IS",
+            "word": "oleeey",
+            "word_count": 3,
+            "word_df": 3,
+            "step2_star_rep": "olkeey",
+            "step2_star_rep_df": 21,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "olkeey",
+            "nearest_df5_cnt": 40,
+            "nearest_df5_df": 21
+          },
+          {
+            "pair": "f105-f114",
+            "stratum": "QT/H3/LB/IS",
+            "word": "opair",
+            "word_count": 4,
+            "word_df": 3,
+            "step2_star_rep": "odair",
+            "step2_star_rep_df": 5,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "okair",
+            "nearest_df5_cnt": 22,
+            "nearest_df5_df": 14
+          },
+          {
+            "pair": "f105-f114",
+            "stratum": "QT/H3/LB/IS",
+            "word": "opchedaiin",
+            "word_count": 4,
+            "word_df": 3,
+            "step2_star_rep": "opchedaiin",
+            "step2_star_rep_df": 3,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": null,
+            "nearest_df5_cnt": null,
+            "nearest_df5_df": null
+          },
+          {
+            "pair": "f105-f114",
+            "stratum": "QT/H3/LB/IS",
+            "word": "qodeedy",
+            "word_count": 3,
+            "word_df": 3,
+            "step2_star_rep": "qoteedy",
+            "step2_star_rep_df": 26,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "qokeedy",
+            "nearest_df5_cnt": 305,
+            "nearest_df5_df": 32
+          },
+          {
+            "pair": "f105-f114",
+            "stratum": "QT/H3/LB/IS",
+            "word": "qoedaiin",
+            "word_count": 3,
+            "word_df": 2,
+            "step2_star_rep": "qoedaiin",
+            "step2_star_rep_df": 2,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "qodaiin",
+            "nearest_df5_cnt": 42,
+            "nearest_df5_df": 22
+          },
+          {
+            "pair": "f105-f114",
+            "stratum": "QT/H3/LB/IS",
+            "word": "qoeeody",
+            "word_count": 3,
+            "word_df": 3,
+            "step2_star_rep": "qokeody",
+            "step2_star_rep_df": 17,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "qokeody",
+            "nearest_df5_cnt": 32,
+            "nearest_df5_df": 17
+          },
+          {
+            "pair": "f106-f113",
+            "stratum": "QT/H3/LB/IS",
+            "word": "alkeedy",
+            "word_count": 4,
+            "word_df": 3,
+            "step2_star_rep": "alkeedy",
+            "step2_star_rep_df": 3,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "olkeedy",
+            "nearest_df5_cnt": 42,
+            "nearest_df5_df": 19
+          },
+          {
+            "pair": "f106-f113",
+            "stratum": "QT/H3/LB/IS",
+            "word": "cheoar",
+            "word_count": 5,
+            "word_df": 3,
+            "step2_star_rep": "cheor",
+            "step2_star_rep_df": 52,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "cheor",
+            "nearest_df5_cnt": 100,
+            "nearest_df5_df": 52
+          },
+          {
+            "pair": "f106-f113",
+            "stratum": "QT/H3/LB/IS",
+            "word": "cholkaiin",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "cholkaiin",
+            "step2_star_rep_df": 4,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "chokaiin",
+            "nearest_df5_cnt": 17,
+            "nearest_df5_df": 15
+          },
+          {
+            "pair": "f106-f113",
+            "stratum": "QT/H3/LB/IS",
+            "word": "chosaiin",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "chodaiin",
+            "step2_star_rep_df": 33,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "chodaiin",
+            "nearest_df5_cnt": 44,
+            "nearest_df5_df": 33
+          },
+          {
+            "pair": "f106-f113",
+            "stratum": "QT/H3/LB/IS",
+            "word": "fchdy",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "kchdy",
+            "step2_star_rep_df": 13,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "chdy",
+            "nearest_df5_cnt": 150,
+            "nearest_df5_df": 47
+          },
+          {
+            "pair": "f106-f113",
+            "stratum": "QT/H3/LB/IS",
+            "word": "kcheeor",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "kcheeor",
+            "step2_star_rep_df": 2,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "cheeor",
+            "nearest_df5_cnt": 14,
+            "nearest_df5_df": 14
+          },
+          {
+            "pair": "f106-f113",
+            "stratum": "QT/H3/LB/IS",
+            "word": "lkshedy",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "lshedy",
+            "step2_star_rep_df": 18,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "lshedy",
+            "nearest_df5_cnt": 42,
+            "nearest_df5_df": 18
+          },
+          {
+            "pair": "f106-f113",
+            "stratum": "QT/H3/LB/IS",
+            "word": "ltal",
+            "word_count": 3,
+            "word_df": 3,
+            "step2_star_rep": "otal",
+            "step2_star_rep_df": 50,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "otal",
+            "nearest_df5_cnt": 143,
+            "nearest_df5_df": 50
+          },
+          {
+            "pair": "f106-f113",
+            "stratum": "QT/H3/LB/IS",
+            "word": "oporaiin",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "oporaiin",
+            "step2_star_rep_df": 2,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": null,
+            "nearest_df5_cnt": null,
+            "nearest_df5_df": null
+          },
+          {
+            "pair": "f106-f113",
+            "stratum": "QT/H3/LB/IS",
+            "word": "otches",
+            "word_count": 3,
+            "word_df": 3,
+            "step2_star_rep": "otches",
+            "step2_star_rep_df": 3,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "otchey",
+            "nearest_df5_cnt": 31,
+            "nearest_df5_df": 26
+          },
+          {
+            "pair": "f106-f113",
+            "stratum": "QT/H3/LB/IS",
+            "word": "saraiin",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "araiin",
+            "step2_star_rep_df": 7,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "araiin",
+            "nearest_df5_cnt": 10,
+            "nearest_df5_df": 7
+          },
+          {
+            "pair": "f107-f112",
+            "stratum": "QT/H3/LB/IS",
+            "word": "alain",
+            "word_count": 4,
+            "word_df": 3,
+            "step2_star_rep": "alain",
+            "step2_star_rep_df": 3,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "olain",
+            "nearest_df5_cnt": 13,
+            "nearest_df5_df": 9
+          },
+          {
+            "pair": "f107-f112",
+            "stratum": "QT/H3/LB/IS",
+            "word": "alchor",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "alchor",
+            "step2_star_rep_df": 2,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "lchor",
+            "nearest_df5_cnt": 6,
+            "nearest_df5_df": 6
+          },
+          {
+            "pair": "f107-f112",
+            "stratum": "QT/H3/LB/IS",
+            "word": "cheedaiin",
+            "word_count": 4,
+            "word_df": 3,
+            "step2_star_rep": "cheedaiin",
+            "step2_star_rep_df": 3,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "chedaiin",
+            "nearest_df5_cnt": 32,
+            "nearest_df5_df": 18
+          },
+          {
+            "pair": "f107-f112",
+            "stratum": "QT/H3/LB/IS",
+            "word": "loeey",
+            "word_count": 3,
+            "word_df": 3,
+            "step2_star_rep": "loeey",
+            "step2_star_rep_df": 3,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "lkeey",
+            "nearest_df5_cnt": 41,
+            "nearest_df5_df": 16
+          },
+          {
+            "pair": "f107-f112",
+            "stratum": "QT/H3/LB/IS",
+            "word": "okaiiin",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "okaiin",
+            "step2_star_rep_df": 62,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "okaiin",
+            "nearest_df5_cnt": 212,
+            "nearest_df5_df": 62
+          },
+          {
+            "pair": "f107-f112",
+            "stratum": "QT/H3/LB/IS",
+            "word": "okeear",
+            "word_count": 4,
+            "word_df": 3,
+            "step2_star_rep": "okeear",
+            "step2_star_rep_df": 3,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "okeeor",
+            "nearest_df5_cnt": 14,
+            "nearest_df5_df": 9
+          },
+          {
+            "pair": "f107-f112",
+            "stratum": "QT/H3/LB/IS",
+            "word": "pairar",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "pairar",
+            "step2_star_rep_df": 2,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": null,
+            "nearest_df5_cnt": null,
+            "nearest_df5_df": null
+          }
+        ]
+      },
+      "quire_M": {
+        "n_shared_pair_word_events": 7,
+        "n_unique_shared_rare_words": 7,
+        "n_swallowed_by_step2_star_hub": 4,
+        "pct_swallowed_by_step2_star_hub": 57.14,
+        "n_within_lev1_of_df5_word": 7,
+        "pct_within_lev1_of_df5_word": 100.0,
+        "n_truly_isolated_from_df5": 0,
+        "records": [
+          {
+            "pair": "f75-f84",
+            "stratum": "QM/H2/LB/IB",
+            "word": "keed",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "keeo",
+            "step2_star_rep_df": 8,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "keedy",
+            "nearest_df5_cnt": 53,
+            "nearest_df5_df": 25
+          },
+          {
+            "pair": "f75-f84",
+            "stratum": "QM/H2/LB/IB",
+            "word": "olkchy",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "olkchy",
+            "step2_star_rep_df": 4,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "okchy",
+            "nearest_df5_cnt": 39,
+            "nearest_df5_df": 30
+          },
+          {
+            "pair": "f75-f84",
+            "stratum": "QM/H2/LB/IB",
+            "word": "olshed",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "olshey",
+            "step2_star_rep_df": 7,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "olshedy",
+            "nearest_df5_cnt": 23,
+            "nearest_df5_df": 13
+          },
+          {
+            "pair": "f75-f84",
+            "stratum": "QM/H2/LB/IB",
+            "word": "qokydy",
+            "word_count": 2,
+            "word_df": 2,
+            "step2_star_rep": "qokydy",
+            "step2_star_rep_df": 2,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "qokedy",
+            "nearest_df5_cnt": 272,
+            "nearest_df5_df": 38
+          },
+          {
+            "pair": "f75-f84",
+            "stratum": "QM/H2/LB/IB",
+            "word": "rom",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "ram",
+            "step2_star_rep_df": 13,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "om",
+            "nearest_df5_cnt": 22,
+            "nearest_df5_df": 16
+          },
+          {
+            "pair": "f77-f82",
+            "stratum": "QM/H2/LB/IB",
+            "word": "rsheedy",
+            "word_count": 3,
+            "word_df": 3,
+            "step2_star_rep": "sheedy",
+            "step2_star_rep_df": 30,
+            "swallowed_by_hub": true,
+            "nearest_df5_lev1": "sheedy",
+            "nearest_df5_cnt": 84,
+            "nearest_df5_df": 30
+          },
+          {
+            "pair": "f78-f81",
+            "stratum": "QM/H2/LB/IB",
+            "word": "sheckhedy",
+            "word_count": 4,
+            "word_df": 4,
+            "step2_star_rep": "sheckhedy",
+            "step2_star_rep_df": 4,
+            "swallowed_by_hub": false,
+            "nearest_df5_lev1": "shckhedy",
+            "nearest_df5_cnt": 6,
+            "nearest_df5_df": 5
+          }
+        ]
+      }
+    }
+  },
+  "phase_b_m2_power_diagnosis": {
+    "raw_df2_4": {
+      "tau_B_p95": 0.019885,
+      "arms": {
+        "Class_B": {
+          "mean_adj": 0.00901,
+          "sd_adj": 0.00666,
+          "mean_unadj": 0.01195,
+          "mean_n_rare": 1989.6,
+          "TPR_at_B_p95": 0.05,
+          "AUC_vs_B": 0.5
+        },
+        "Class_A_Latin": {
+          "mean_adj": 0.02318,
+          "sd_adj": 0.00674,
+          "mean_unadj": 0.02427,
+          "mean_n_rare": 4815.3,
+          "TPR_at_B_p95": 0.6,
+          "AUC_vs_B": 0.9256
+        },
+        "Class_A_Italian": {
+          "mean_adj": 0.04028,
+          "sd_adj": 0.01048,
+          "mean_unadj": 0.04034,
+          "mean_n_rare": 2357.2,
+          "TPR_at_B_p95": 1.0,
+          "AUC_vs_B": 1.0
+        },
+        "Intermediate_Mix": {
+          "mean_adj": 0.05527,
+          "sd_adj": 0.02291,
+          "mean_unadj": 0.05607,
+          "mean_n_rare": 3604.2,
+          "TPR_at_B_p95": 1.0,
+          "AUC_vs_B": 0.9994
+        },
+        "Class_A_Topical_5terms": {
+          "mean_adj": 0.07856,
+          "sd_adj": 0.00589,
+          "mean_unadj": 0.07957,
+          "mean_n_rare": 4986.4,
+          "TPR_at_B_p95": 1.0,
+          "AUC_vs_B": 1.0
+        },
+        "Raw_Unencoded_Latin": {
+          "mean_adj": 0.03681,
+          "sd_adj": 0.01062,
+          "mean_unadj": 0.03822,
+          "mean_n_rare": 3484.4,
+          "TPR_at_B_p95": 1.0,
+          "AUC_vs_B": 0.997
+        },
+        "Raw_Unencoded_Italian": {
+          "mean_adj": 0.04259,
+          "sd_adj": 0.01122,
+          "mean_unadj": 0.04268,
+          "mean_n_rare": 1650.3,
+          "TPR_at_B_p95": 1.0,
+          "AUC_vs_B": 1.0
+        }
+      }
+    },
+    "step2_star_df2_4": {
+      "tau_B_p95": 0.016911,
+      "arms": {
+        "Class_B": {
+          "mean_adj": 0.00347,
+          "sd_adj": 0.0083,
+          "mean_unadj": 0.00675,
+          "mean_n_rare": 727.0,
+          "TPR_at_B_p95": 0.05,
+          "AUC_vs_B": 0.5
+        },
+        "Class_A_Latin": {
+          "mean_adj": 0.00794,
+          "sd_adj": 0.00867,
+          "mean_unadj": 0.00849,
+          "mean_n_rare": 1145.2,
+          "TPR_at_B_p95": 0.175,
+          "AUC_vs_B": 0.6362
+        },
+        "Class_A_Italian": {
+          "mean_adj": 0.02085,
+          "sd_adj": 0.01243,
+          "mean_unadj": 0.0209,
+          "mean_n_rare": 717.5,
+          "TPR_at_B_p95": 0.625,
+          "AUC_vs_B": 0.88
+        },
+        "Intermediate_Mix": {
+          "mean_adj": 0.03131,
+          "sd_adj": 0.02099,
+          "mean_unadj": 0.03188,
+          "mean_n_rare": 927.0,
+          "TPR_at_B_p95": 0.675,
+          "AUC_vs_B": 0.9044
+        },
+        "Class_A_Topical_5terms": {
+          "mean_adj": 0.09191,
+          "sd_adj": 0.01293,
+          "mean_unadj": 0.09253,
+          "mean_n_rare": 1197.2,
+          "TPR_at_B_p95": 1.0,
+          "AUC_vs_B": 1.0
+        },
+        "Raw_Unencoded_Latin": {
+          "mean_adj": 0.03575,
+          "sd_adj": 0.01078,
+          "mean_unadj": 0.03705,
+          "mean_n_rare": 2977.2,
+          "TPR_at_B_p95": 1.0,
+          "AUC_vs_B": 1.0
+        },
+        "Raw_Unencoded_Italian": {
+          "mean_adj": 0.04024,
+          "sd_adj": 0.01562,
+          "mean_unadj": 0.04027,
+          "mean_n_rare": 1269.9,
+          "TPR_at_B_p95": 1.0,
+          "AUC_vs_B": 1.0
+        }
+      }
+    },
+    "rare_only_diam1_df2_4": {
+      "tau_B_p95": 0.017815,
+      "arms": {
+        "Class_B": {
+          "mean_adj": 0.0066,
+          "sd_adj": 0.00677,
+          "mean_unadj": 0.00885,
+          "mean_n_rare": 1724.3,
+          "TPR_at_B_p95": 0.05,
+          "AUC_vs_B": 0.5
+        },
+        "Class_A_Latin": {
+          "mean_adj": 0.00728,
+          "sd_adj": 0.00497,
+          "mean_unadj": 0.00781,
+          "mean_n_rare": 2992.1,
+          "TPR_at_B_p95": 0.0,
+          "AUC_vs_B": 0.5306
+        },
+        "Class_A_Italian": {
+          "mean_adj": 0.0161,
+          "sd_adj": 0.00805,
+          "mean_unadj": 0.01622,
+          "mean_n_rare": 1710.9,
+          "TPR_at_B_p95": 0.375,
+          "AUC_vs_B": 0.8125
+        },
+        "Intermediate_Mix": {
+          "mean_adj": 0.02228,
+          "sd_adj": 0.01345,
+          "mean_unadj": 0.02282,
+          "mean_n_rare": 2357.0,
+          "TPR_at_B_p95": 0.525,
+          "AUC_vs_B": 0.8581
+        },
+        "Class_A_Topical_5terms": {
+          "mean_adj": 0.05723,
+          "sd_adj": 0.00672,
+          "mean_unadj": 0.05816,
+          "mean_n_rare": 3035.6,
+          "TPR_at_B_p95": 1.0,
+          "AUC_vs_B": 1.0
+        },
+        "Raw_Unencoded_Latin": {
+          "mean_adj": 0.03498,
+          "sd_adj": 0.0106,
+          "mean_unadj": 0.03636,
+          "mean_n_rare": 3554.0,
+          "TPR_at_B_p95": 1.0,
+          "AUC_vs_B": 0.999
+        },
+        "Raw_Unencoded_Italian": {
+          "mean_adj": 0.03729,
+          "sd_adj": 0.01248,
+          "mean_unadj": 0.0373,
+          "mean_n_rare": 1534.0,
+          "TPR_at_B_p95": 0.96,
+          "AUC_vs_B": 0.995
+        }
+      }
+    },
+    "slot_ortho_df2_4": {
+      "tau_B_p95": 0.017377,
+      "arms": {
+        "Class_B": {
+          "mean_adj": 0.00816,
+          "sd_adj": 0.0067,
+          "mean_unadj": 0.01033,
+          "mean_n_rare": 1743.5,
+          "TPR_at_B_p95": 0.05,
+          "AUC_vs_B": 0.5
+        },
+        "Class_A_Latin": {
+          "mean_adj": 0.02135,
+          "sd_adj": 0.00708,
+          "mean_unadj": 0.02239,
+          "mean_n_rare": 4545.6,
+          "TPR_at_B_p95": 0.65,
+          "AUC_vs_B": 0.915
+        },
+        "Class_A_Italian": {
+          "mean_adj": 0.03924,
+          "sd_adj": 0.011,
+          "mean_unadj": 0.03929,
+          "mean_n_rare": 2220.7,
+          "TPR_at_B_p95": 1.0,
+          "AUC_vs_B": 1.0
+        },
+        "Intermediate_Mix": {
+          "mean_adj": 0.05243,
+          "sd_adj": 0.02225,
+          "mean_unadj": 0.05322,
+          "mean_n_rare": 3391.1,
+          "TPR_at_B_p95": 0.975,
+          "AUC_vs_B": 0.9969
+        },
+        "Class_A_Topical_5terms": {
+          "mean_adj": 0.07632,
+          "sd_adj": 0.00578,
+          "mean_unadj": 0.07736,
+          "mean_n_rare": 4674.2,
+          "TPR_at_B_p95": 1.0,
+          "AUC_vs_B": 1.0
+        },
+        "Raw_Unencoded_Latin": {
+          "mean_adj": 0.03682,
+          "sd_adj": 0.01041,
+          "mean_unadj": 0.03822,
+          "mean_n_rare": 3482.8,
+          "TPR_at_B_p95": 1.0,
+          "AUC_vs_B": 0.998
+        },
+        "Raw_Unencoded_Italian": {
+          "mean_adj": 0.04259,
+          "sd_adj": 0.01126,
+          "mean_unadj": 0.04269,
+          "mean_n_rare": 1649.6,
+          "TPR_at_B_p95": 1.0,
+          "AUC_vs_B": 1.0
+        }
+      }
+    },
+    "raw_df2_6": {
+      "tau_B_p95": 0.022905,
+      "arms": {
+        "Class_B": {
+          "mean_adj": 0.01131,
+          "sd_adj": 0.00721,
+          "mean_unadj": 0.01645,
+          "mean_n_rare": 2344.2,
+          "TPR_at_B_p95": 0.05,
+          "AUC_vs_B": 0.5
+        },
+        "Class_A_Latin": {
+          "mean_adj": 0.02628,
+          "sd_adj": 0.00728,
+          "mean_unadj": 0.02753,
+          "mean_n_rare": 5303.9,
+          "TPR_at_B_p95": 0.65,
+          "AUC_vs_B": 0.9244
+        },
+        "Class_A_Italian": {
+          "mean_adj": 0.04679,
+          "sd_adj": 0.01022,
+          "mean_unadj": 0.0469,
+          "mean_n_rare": 2691.1,
+          "TPR_at_B_p95": 1.0,
+          "AUC_vs_B": 0.9994
+        },
+        "Intermediate_Mix": {
+          "mean_adj": 0.06203,
+          "sd_adj": 0.02405,
+          "mean_unadj": 0.06297,
+          "mean_n_rare": 4024.8,
+          "TPR_at_B_p95": 1.0,
+          "AUC_vs_B": 0.9975
+        },
+        "Class_A_Topical_5terms": {
+          "mean_adj": 0.07381,
+          "sd_adj": 0.00704,
+          "mean_unadj": 0.07502,
+          "mean_n_rare": 5465.6,
+          "TPR_at_B_p95": 1.0,
+          "AUC_vs_B": 1.0
+        },
+        "Raw_Unencoded_Latin": {
+          "mean_adj": 0.04065,
+          "sd_adj": 0.01103,
+          "mean_unadj": 0.04238,
+          "mean_n_rare": 3887.6,
+          "TPR_at_B_p95": 1.0,
+          "AUC_vs_B": 0.992
+        },
+        "Raw_Unencoded_Italian": {
+          "mean_adj": 0.05089,
+          "sd_adj": 0.0155,
+          "mean_unadj": 0.05095,
+          "mean_n_rare": 1911.8,
+          "TPR_at_B_p95": 1.0,
+          "AUC_vs_B": 0.995
+        }
+      }
+    },
+    "rare_only_diam1_df2_6": {
+      "tau_B_p95": 0.019816,
+      "arms": {
+        "Class_B": {
+          "mean_adj": 0.00939,
+          "sd_adj": 0.00631,
+          "mean_unadj": 0.01237,
+          "mean_n_rare": 1928.6,
+          "TPR_at_B_p95": 0.05,
+          "AUC_vs_B": 0.5
+        },
+        "Class_A_Latin": {
+          "mean_adj": 0.01123,
+          "sd_adj": 0.00513,
+          "mean_unadj": 0.01188,
+          "mean_n_rare": 3550.8,
+          "TPR_at_B_p95": 0.075,
+          "AUC_vs_B": 0.5844
+        },
+        "Class_A_Italian": {
+          "mean_adj": 0.02478,
+          "sd_adj": 0.00767,
+          "mean_unadj": 0.02495,
+          "mean_n_rare": 1990.9,
+          "TPR_at_B_p95": 0.725,
+          "AUC_vs_B": 0.9419
+        },
+        "Intermediate_Mix": {
+          "mean_adj": 0.03011,
+          "sd_adj": 0.01378,
+          "mean_unadj": 0.03076,
+          "mean_n_rare": 2786.4,
+          "TPR_at_B_p95": 0.75,
+          "AUC_vs_B": 0.9369
+        },
+        "Class_A_Topical_5terms": {
+          "mean_adj": 0.05704,
+          "sd_adj": 0.00563,
+          "mean_unadj": 0.05813,
+          "mean_n_rare": 3600.6,
+          "TPR_at_B_p95": 1.0,
+          "AUC_vs_B": 1.0
+        },
+        "Raw_Unencoded_Latin": {
+          "mean_adj": 0.04059,
+          "sd_adj": 0.01068,
+          "mean_unadj": 0.04217,
+          "mean_n_rare": 3971.4,
+          "TPR_at_B_p95": 1.0,
+          "AUC_vs_B": 0.998
+        },
+        "Raw_Unencoded_Italian": {
+          "mean_adj": 0.04801,
+          "sd_adj": 0.01735,
+          "mean_unadj": 0.04799,
+          "mean_n_rare": 1751.0,
+          "TPR_at_B_p95": 1.0,
+          "AUC_vs_B": 0.999
+        }
+      }
+    }
+  }
+}

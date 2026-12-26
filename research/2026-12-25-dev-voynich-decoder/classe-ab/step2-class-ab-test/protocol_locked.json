@@ -1,0 +1,1211 @@
+{
+  "locked_utc": "2026-12-25T16:26:31.976322+00:00",
+  "repo_head": "718162ac949b85c81b750e18c725ccce730adf2b",
+  "voynich_scored_yet": false,
+  "code_sha256": {
+    "parser_clean.py": "470ef9df811e7ff8b9a7d03ae2b12f53b1a8c4eeec393e4e2cbadcce53158f86",
+    "invariants.py": "7b24e49420ff71c840cf2e3779d71d20c1bae537cfc0b197ff680d42e3d64d1a",
+    "generators.py": "70ced550a70109924ba311ceaebf2a28703a976ac4fd3ad2b694b84a467dacce",
+    "metrics.py": "f776669e89563773645d6227611cd596bebf4b1c4db141ac01c1fdba43be6f1d",
+    "run_phase_b_calibrate_and_gate.py": "1aa9d53efba1a54f08c159c1b99b2ccb0371ee2013f5acaefacdae895266e46d"
+  },
+  "hyperparameters": {
+    "kappa_m1": 1000.0,
+    "m3_m0_prior": 20.0,
+    "m3_lam_reset": 0.15,
+    "m3_topk": 60,
+    "bifolio_drift_sigma_class_B": 0.41,
+    "class_b_echo_prob": 0.055,
+    "seeds": {
+      "class_B_cal": "10000..10099",
+      "class_B_val": "10100..10199",
+      "class_A_latin_cal": "20000..20049",
+      "class_A_latin_val": "20050..20099",
+      "class_A_italian_cal": "20100..20149",
+      "class_A_italian_val": "20150..20199",
+      "interm_latin": "30000..30024",
+      "interm_italian": "30025..30049"
+    }
+  },
+  "abstention_gate_requirement": {
+    "min_class_A_detection": 0.95,
+    "max_class_B_false_positive": 0.05
+  },
+  "global_gate_summary": {
+    "all_3_metrics_individually_passed": false,
+    "M1_G_lex_status": "CONFIRMATORY_PASS",
+    "M2_R_conj_status": "FAILED_GATE_ABSTAIN_EXPLORATORY",
+    "M3_S_clause_status": "FAILED_GATE_ABSTAIN_EXPLORATORY",
+    "confirmatory_metrics": [
+      "M1_G_lex"
+    ],
+    "abstained_exploratory_metrics": [
+      "M2_R_conj",
+      "M3_S_clause"
+    ]
+  },
+  "gates": {
+    "M1_G_lex": {
+      "metric_key": "M1_G_lex",
+      "threshold_tau": 0.00076,
+      "threshold_rule": "max_margin_midpoint(max_cal_B, min_cal_A)",
+      "gate_oos_100x100_pass": true,
+      "gate_full_200x200_pass": true,
+      "gate_both_languages_pass": true,
+      "status": "CONFIRMATORY_PASS",
+      "rates": {
+        "cal_100_class_A": {
+          "hits": 100,
+          "n": 100,
+          "rate": 1.0
+        },
+        "cal_100_class_B_fp": {
+          "hits": 0,
+          "n": 100,
+          "rate": 0.0
+        },
+        "val_100_class_A": {
+          "hits": 100,
+          "n": 100,
+          "rate": 1.0
+        },
+        "val_50_class_A_latin": {
+          "hits": 50,
+          "n": 50,
+          "rate": 1.0
+        },
+        "val_50_class_A_italian": {
+          "hits": 50,
+          "n": 50,
+          "rate": 1.0
+        },
+        "val_100_class_B_fp": {
+          "hits": 0,
+          "n": 100,
+          "rate": 0.0
+        },
+        "full_200_class_A": {
+          "hits": 200,
+          "n": 200,
+          "rate": 1.0
+        },
+        "full_100_class_A_latin": {
+          "hits": 100,
+          "n": 100,
+          "rate": 1.0
+        },
+        "full_100_class_A_italian": {
+          "hits": 100,
+          "n": 100,
+          "rate": 1.0
+        },
+        "full_200_class_B_fp": {
+          "hits": 0,
+          "n": 200,
+          "rate": 0.0
+        },
+        "full_50_intermediate_pos": {
+          "hits": 0,
+          "n": 50,
+          "rate": 0.0
+        }
+      },
+      "roc_auc": {
+        "class_A_vs_B_200x200": 1.0,
+        "class_A_latin_vs_B": 1.0,
+        "class_A_italian_vs_B": 1.0,
+        "intermediate_vs_B": 0.0
+      },
+      "distributions": {
+        "class_B_200": {
+          "n": 200,
+          "mean": -0.003511,
+          "sd": 0.000618,
+          "min": -0.004832,
+          "p05": -0.004418,
+          "p25": -0.003933,
+          "median": -0.00357,
+          "p75": -0.003129,
+          "p95": -0.002341,
+          "p99": -0.00189,
+          "max": -0.001582
+        },
+        "class_A_200": {
+          "n": 200,
+          "mean": 0.034695,
+          "sd": 0.026017,
+          "min": 0.003103,
+          "p05": 0.005849,
+          "p25": 0.009237,
+          "median": 0.033076,
+          "p75": 0.060007,
+          "p95": 0.066633,
+          "p99": 0.070078,
+          "max": 0.072714
+        },
+        "class_A_latin_100": {
+          "n": 100,
+          "mean": 0.009014,
+          "sd": 0.002282,
+          "min": 0.003103,
+          "p05": 0.00523,
+          "p25": 0.007612,
+          "median": 0.009232,
+          "p75": 0.01072,
+          "p95": 0.012455,
+          "p99": 0.013264,
+          "max": 0.017057
+        },
+        "class_A_italian_100": {
+          "n": 100,
+          "mean": 0.060376,
+          "sd": 0.004799,
+          "min": 0.049094,
+          "p05": 0.053292,
+          "p25": 0.057131,
+          "median": 0.060017,
+          "p75": 0.063401,
+          "p95": 0.06826,
+          "p99": 0.072476,
+          "max": 0.072714
+        },
+        "intermediate_50": {
+          "n": 50,
+          "mean": -0.007838,
+          "sd": 0.001624,
+          "min": -0.011731,
+          "p05": -0.010402,
+          "p25": -0.009165,
+          "median": -0.007347,
+          "p75": -0.006441,
+          "p95": -0.005831,
+          "p99": -0.005663,
+          "max": -0.005571
+        },
+        "intermediate_latin_25": {
+          "n": 25,
+          "mean": -0.006436,
+          "sd": 0.0005,
+          "min": -0.007295,
+          "p05": -0.007165,
+          "p25": -0.006802,
+          "median": -0.006436,
+          "p75": -0.006026,
+          "p95": -0.005765,
+          "p99": -0.005616,
+          "max": -0.005571
+        },
+        "intermediate_italian_25": {
+          "n": 25,
+          "mean": -0.00924,
+          "sd": 0.001019,
+          "min": -0.011731,
+          "p05": -0.010675,
+          "p25": -0.009947,
+          "median": -0.009169,
+          "p75": -0.008551,
+          "p95": -0.007756,
+          "p99": -0.007477,
+          "max": -0.007399
+        }
+      }
+    },
+    "M1_G_lex_B": {
+      "metric_key": "M1_G_lex_B",
+      "threshold_tau": 0.000998,
+      "threshold_rule": "max_margin_midpoint(max_cal_B, min_cal_A)",
+      "gate_oos_100x100_pass": true,
+      "gate_full_200x200_pass": true,
+      "gate_both_languages_pass": true,
+      "status": "CONFIRMATORY_PASS",
+      "rates": {
+        "cal_100_class_A": {
+          "hits": 100,
+          "n": 100,
+          "rate": 1.0
+        },
+        "cal_100_class_B_fp": {
+          "hits": 0,
+          "n": 100,
+          "rate": 0.0
+        },
+        "val_100_class_A": {
+          "hits": 100,
+          "n": 100,
+          "rate": 1.0
+        },
+        "val_50_class_A_latin": {
+          "hits": 50,
+          "n": 50,
+          "rate": 1.0
+        },
+        "val_50_class_A_italian": {
+          "hits": 50,
+          "n": 50,
+          "rate": 1.0
+        },
+        "val_100_class_B_fp": {
+          "hits": 0,
+          "n": 100,
+          "rate": 0.0
+        },
+        "full_200_class_A": {
+          "hits": 200,
+          "n": 200,
+          "rate": 1.0
+        },
+        "full_100_class_A_latin": {
+          "hits": 100,
+          "n": 100,
+          "rate": 1.0
+        },
+        "full_100_class_A_italian": {
+          "hits": 100,
+          "n": 100,
+          "rate": 1.0
+        },
+        "full_200_class_B_fp": {
+          "hits": 0,
+          "n": 200,
+          "rate": 0.0
+        },
+        "full_50_intermediate_pos": {
+          "hits": 0,
+          "n": 50,
+          "rate": 0.0
+        }
+      },
+      "roc_auc": {
+        "class_A_vs_B_200x200": 1.0,
+        "class_A_latin_vs_B": 1.0,
+        "class_A_italian_vs_B": 1.0,
+        "intermediate_vs_B": 0.0005
+      },
+      "distributions": {
+        "class_B_200": {
+          "n": 200,
+          "mean": -0.00354,
+          "sd": 0.000708,
+          "min": -0.005679,
+          "p05": -0.004621,
+          "p25": -0.00404,
+          "median": -0.003614,
+          "p75": -0.003054,
+          "p95": -0.002425,
+          "p99": -0.001394,
+          "max": -0.001371
+        },
+        "class_A_200": {
+          "n": 200,
+          "mean": 0.034708,
+          "sd": 0.025972,
+          "min": 0.002682,
+          "p05": 0.005897,
+          "p25": 0.00949,
+          "median": 0.032029,
+          "p75": 0.060144,
+          "p95": 0.068579,
+          "p99": 0.073443,
+          "max": 0.077638
+        },
+        "class_A_latin_100": {
+          "n": 100,
+          "mean": 0.009226,
+          "sd": 0.00284,
+          "min": 0.002682,
+          "p05": 0.003884,
+          "p25": 0.007073,
+          "median": 0.009489,
+          "p75": 0.011098,
+          "p95": 0.013246,
+          "p99": 0.015539,
+          "max": 0.015939
+        },
+        "class_A_italian_100": {
+          "n": 100,
+          "mean": 0.06019,
+          "sd": 0.006002,
+          "min": 0.048118,
+          "p05": 0.052246,
+          "p25": 0.054946,
+          "median": 0.060163,
+          "p75": 0.06356,
+          "p95": 0.07079,
+          "p99": 0.074877,
+          "max": 0.077638
+        },
+        "intermediate_50": {
+          "n": 50,
+          "mean": -0.007873,
+          "sd": 0.001839,
+          "min": -0.011807,
+          "p05": -0.011261,
+          "p25": -0.009244,
+          "median": -0.007687,
+          "p75": -0.006294,
+          "p95": -0.005694,
+          "p99": -0.005135,
+          "max": -0.004948
+        },
+        "intermediate_latin_25": {
+          "n": 25,
+          "mean": -0.006359,
+          "sd": 0.000677,
+          "min": -0.007975,
+          "p05": -0.007466,
+          "p25": -0.006799,
+          "median": -0.006293,
+          "p75": -0.005977,
+          "p95": -0.0054,
+          "p99": -0.00504,
+          "max": -0.004948
+        },
+        "intermediate_italian_25": {
+          "n": 25,
+          "mean": -0.009388,
+          "sd": 0.001292,
+          "min": -0.011807,
+          "p05": -0.011493,
+          "p25": -0.010086,
+          "median": -0.009277,
+          "p75": -0.008301,
+          "p95": -0.007884,
+          "p99": -0.007325,
+          "max": -0.007155
+        }
+      }
+    },
+    "M2_R_conj": {
+      "metric_key": "M2_R_conj",
+      "threshold_tau": 0.020079,
+      "threshold_rule": "cal_B_p96_fpr_cap",
+      "gate_oos_100x100_pass": false,
+      "gate_full_200x200_pass": false,
+      "gate_both_languages_pass": false,
+      "status": "FAILED_GATE_ABSTAIN_EXPLORATORY",
+      "rates": {
+        "cal_100_class_A": {
+          "hits": 32,
+          "n": 100,
+          "rate": 0.32
+        },
+        "cal_100_class_B_fp": {
+          "hits": 4,
+          "n": 100,
+          "rate": 0.04
+        },
+        "val_100_class_A": {
+          "hits": 30,
+          "n": 100,
+          "rate": 0.3
+        },
+        "val_50_class_A_latin": {
+          "hits": 6,
+          "n": 50,
+          "rate": 0.12
+        },
+        "val_50_class_A_italian": {
+          "hits": 24,
+          "n": 50,
+          "rate": 0.48
+        },
+        "val_100_class_B_fp": {
+          "hits": 15,
+          "n": 100,
+          "rate": 0.15
+        },
+        "full_200_class_A": {
+          "hits": 62,
+          "n": 200,
+          "rate": 0.31
+        },
+        "full_100_class_A_latin": {
+          "hits": 13,
+          "n": 100,
+          "rate": 0.13
+        },
+        "full_100_class_A_italian": {
+          "hits": 49,
+          "n": 100,
+          "rate": 0.49
+        },
+        "full_200_class_B_fp": {
+          "hits": 19,
+          "n": 200,
+          "rate": 0.095
+        },
+        "full_50_intermediate_pos": {
+          "hits": 29,
+          "n": 50,
+          "rate": 0.58
+        }
+      },
+      "roc_auc": {
+        "class_A_vs_B_200x200": 0.71791,
+        "class_A_latin_vs_B": 0.631,
+        "class_A_italian_vs_B": 0.80483,
+        "intermediate_vs_B": 0.8501
+      },
+      "distributions": {
+        "class_B_200": {
+          "n": 200,
+          "mean": 0.005603,
+          "sd": 0.010323,
+          "min": -0.01629,
+          "p05": -0.010075,
+          "p25": -0.002136,
+          "median": 0.004423,
+          "p75": 0.012153,
+          "p95": 0.024254,
+          "p99": 0.029702,
+          "max": 0.041317
+        },
+        "class_A_200": {
+          "n": 200,
+          "mean": 0.014656,
+          "sd": 0.011621,
+          "min": -0.009501,
+          "p05": -0.001481,
+          "p25": 0.006709,
+          "median": 0.013149,
+          "p75": 0.021425,
+          "p95": 0.034838,
+          "p99": 0.047238,
+          "max": 0.051558
+        },
+        "class_A_latin_100": {
+          "n": 100,
+          "mean": 0.009847,
+          "sd": 0.008344,
+          "min": -0.008359,
+          "p05": -0.003737,
+          "p25": 0.003661,
+          "median": 0.009538,
+          "p75": 0.015828,
+          "p95": 0.02403,
+          "p99": 0.027898,
+          "max": 0.028196
+        },
+        "class_A_italian_100": {
+          "n": 100,
+          "mean": 0.019466,
+          "sd": 0.012454,
+          "min": -0.009501,
+          "p05": 0.000218,
+          "p25": 0.011607,
+          "median": 0.018845,
+          "p75": 0.028266,
+          "p95": 0.039413,
+          "p99": 0.049216,
+          "max": 0.051558
+        },
+        "intermediate_50": {
+          "n": 50,
+          "mean": 0.028406,
+          "sd": 0.018536,
+          "min": -0.001647,
+          "p05": 0.002231,
+          "p25": 0.012837,
+          "median": 0.029834,
+          "p75": 0.04298,
+          "p95": 0.058473,
+          "p99": 0.061186,
+          "max": 0.061749
+        },
+        "intermediate_latin_25": {
+          "n": 25,
+          "mean": 0.014449,
+          "sd": 0.011141,
+          "min": -0.001647,
+          "p05": 0.00091,
+          "p25": 0.004595,
+          "median": 0.012865,
+          "p75": 0.020796,
+          "p95": 0.035296,
+          "p99": 0.037477,
+          "max": 0.038012
+        },
+        "intermediate_italian_25": {
+          "n": 25,
+          "mean": 0.042362,
+          "sd": 0.013099,
+          "min": 0.012562,
+          "p05": 0.016759,
+          "p25": 0.036669,
+          "median": 0.043547,
+          "p75": 0.051839,
+          "p95": 0.060468,
+          "p99": 0.061473,
+          "max": 0.061749
+        }
+      }
+    },
+    "M2_R_conj_unadj": {
+      "metric_key": "M2_R_conj_unadj",
+      "threshold_tau": 0.021389,
+      "threshold_rule": "cal_B_p96_fpr_cap",
+      "gate_oos_100x100_pass": false,
+      "gate_full_200x200_pass": false,
+      "gate_both_languages_pass": false,
+      "status": "FAILED_GATE_ABSTAIN_EXPLORATORY",
+      "rates": {
+        "cal_100_class_A": {
+          "hits": 24,
+          "n": 100,
+          "rate": 0.24
+        },
+        "cal_100_class_B_fp": {
+          "hits": 4,
+          "n": 100,
+          "rate": 0.04
+        },
+        "val_100_class_A": {
+          "hits": 22,
+          "n": 100,
+          "rate": 0.22
+        },
+        "val_50_class_A_latin": {
+          "hits": 3,
+          "n": 50,
+          "rate": 0.06
+        },
+        "val_50_class_A_italian": {
+          "hits": 19,
+          "n": 50,
+          "rate": 0.38
+        },
+        "val_100_class_B_fp": {
+          "hits": 7,
+          "n": 100,
+          "rate": 0.07
+        },
+        "full_200_class_A": {
+          "hits": 46,
+          "n": 200,
+          "rate": 0.23
+        },
+        "full_100_class_A_latin": {
+          "hits": 7,
+          "n": 100,
+          "rate": 0.07
+        },
+        "full_100_class_A_italian": {
+          "hits": 39,
+          "n": 100,
+          "rate": 0.39
+        },
+        "full_200_class_B_fp": {
+          "hits": 11,
+          "n": 200,
+          "rate": 0.055
+        },
+        "full_50_intermediate_pos": {
+          "hits": 28,
+          "n": 50,
+          "rate": 0.56
+        }
+      },
+      "roc_auc": {
+        "class_A_vs_B_200x200": 0.67484,
+        "class_A_latin_vs_B": 0.5858,
+        "class_A_italian_vs_B": 0.76387,
+        "intermediate_vs_B": 0.8375
+      },
+      "distributions": {
+        "class_B_200": {
+          "n": 200,
+          "mean": 0.007876,
+          "sd": 0.008426,
+          "min": -0.01023,
+          "p05": -0.005007,
+          "p25": 0.0015,
+          "median": 0.007738,
+          "p75": 0.012908,
+          "p95": 0.02237,
+          "p99": 0.027568,
+          "max": 0.034124
+        },
+        "class_A_200": {
+          "n": 200,
+          "mean": 0.014393,
+          "sd": 0.01085,
+          "min": -0.008973,
+          "p05": -0.000496,
+          "p25": 0.006949,
+          "median": 0.012578,
+          "p75": 0.020804,
+          "p95": 0.033504,
+          "p99": 0.045374,
+          "max": 0.047024
+        },
+        "class_A_latin_100": {
+          "n": 100,
+          "mean": 0.010242,
+          "sd": 0.007841,
+          "min": -0.00575,
+          "p05": -0.003285,
+          "p25": 0.004211,
+          "median": 0.009825,
+          "p75": 0.015862,
+          "p95": 0.022525,
+          "p99": 0.026943,
+          "max": 0.02827
+        },
+        "class_A_italian_100": {
+          "n": 100,
+          "mean": 0.018545,
+          "sd": 0.011846,
+          "min": -0.008973,
+          "p05": 0.000411,
+          "p25": 0.010234,
+          "median": 0.017581,
+          "p75": 0.026814,
+          "p95": 0.038223,
+          "p99": 0.045497,
+          "max": 0.047024
+        },
+        "intermediate_50": {
+          "n": 50,
+          "mean": 0.028081,
+          "sd": 0.017333,
+          "min": 0.000398,
+          "p05": 0.004398,
+          "p25": 0.013023,
+          "median": 0.029139,
+          "p75": 0.041681,
+          "p95": 0.057175,
+          "p99": 0.058552,
+          "max": 0.05906
+        },
+        "intermediate_latin_25": {
+          "n": 25,
+          "mean": 0.015098,
+          "sd": 0.010416,
+          "min": 0.000398,
+          "p05": 0.002493,
+          "p25": 0.006253,
+          "median": 0.013254,
+          "p75": 0.021205,
+          "p95": 0.033502,
+          "p99": 0.038064,
+          "max": 0.039225
+        },
+        "intermediate_italian_25": {
+          "n": 25,
+          "mean": 0.041064,
+          "sd": 0.012399,
+          "min": 0.011967,
+          "p05": 0.017772,
+          "p25": 0.03605,
+          "median": 0.042321,
+          "p75": 0.049704,
+          "p95": 0.057982,
+          "p99": 0.058811,
+          "max": 0.05906
+        }
+      }
+    },
+    "M3_S_clause": {
+      "metric_key": "M3_S_clause",
+      "threshold_tau": 0.00084,
+      "threshold_rule": "cal_B_p96_fpr_cap",
+      "gate_oos_100x100_pass": false,
+      "gate_full_200x200_pass": false,
+      "gate_both_languages_pass": false,
+      "status": "FAILED_GATE_ABSTAIN_EXPLORATORY",
+      "rates": {
+        "cal_100_class_A": {
+          "hits": 92,
+          "n": 100,
+          "rate": 0.92
+        },
+        "cal_100_class_B_fp": {
+          "hits": 4,
+          "n": 100,
+          "rate": 0.04
+        },
+        "val_100_class_A": {
+          "hits": 88,
+          "n": 100,
+          "rate": 0.88
+        },
+        "val_50_class_A_latin": {
+          "hits": 41,
+          "n": 50,
+          "rate": 0.82
+        },
+        "val_50_class_A_italian": {
+          "hits": 47,
+          "n": 50,
+          "rate": 0.94
+        },
+        "val_100_class_B_fp": {
+          "hits": 6,
+          "n": 100,
+          "rate": 0.06
+        },
+        "full_200_class_A": {
+          "hits": 180,
+          "n": 200,
+          "rate": 0.9
+        },
+        "full_100_class_A_latin": {
+          "hits": 87,
+          "n": 100,
+          "rate": 0.87
+        },
+        "full_100_class_A_italian": {
+          "hits": 93,
+          "n": 100,
+          "rate": 0.93
+        },
+        "full_200_class_B_fp": {
+          "hits": 10,
+          "n": 200,
+          "rate": 0.05
+        },
+        "full_50_intermediate_pos": {
+          "hits": 3,
+          "n": 50,
+          "rate": 0.06
+        }
+      },
+      "roc_auc": {
+        "class_A_vs_B_200x200": 0.92985,
+        "class_A_latin_vs_B": 0.90992,
+        "class_A_italian_vs_B": 0.94978,
+        "intermediate_vs_B": 0.5037
+      },
+      "distributions": {
+        "class_B_200": {
+          "n": 200,
+          "mean": 1.7e-05,
+          "sd": 0.000505,
+          "min": -0.001552,
+          "p05": -0.000855,
+          "p25": -0.000296,
+          "median": 2.9e-05,
+          "p75": 0.00034,
+          "p95": 0.000839,
+          "p99": 0.001188,
+          "max": 0.001259
+        },
+        "class_A_200": {
+          "n": 200,
+          "mean": 0.00433,
+          "sd": 0.004175,
+          "min": -0.021134,
+          "p05": -0.00045,
+          "p25": 0.00263,
+          "median": 0.004707,
+          "p75": 0.006556,
+          "p95": 0.009304,
+          "p99": 0.011784,
+          "max": 0.013312
+        },
+        "class_A_latin_100": {
+          "n": 100,
+          "mean": 0.003115,
+          "sd": 0.004774,
+          "min": -0.021134,
+          "p05": -0.000922,
+          "p25": 0.001766,
+          "median": 0.003433,
+          "p75": 0.005277,
+          "p95": 0.008104,
+          "p99": 0.009983,
+          "max": 0.010411
+        },
+        "class_A_italian_100": {
+          "n": 100,
+          "mean": 0.005546,
+          "sd": 0.003042,
+          "min": -0.004009,
+          "p05": 0.000245,
+          "p25": 0.004304,
+          "median": 0.005539,
+          "p75": 0.007413,
+          "p95": 0.009798,
+          "p99": 0.012024,
+          "max": 0.013312
+        },
+        "intermediate_50": {
+          "n": 50,
+          "mean": -4e-06,
+          "sd": 0.000619,
+          "min": -0.001274,
+          "p05": -0.001022,
+          "p25": -0.000566,
+          "median": 0.000121,
+          "p75": 0.000438,
+          "p95": 0.000868,
+          "p99": 0.00106,
+          "max": 0.001189
+        },
+        "intermediate_latin_25": {
+          "n": 25,
+          "mean": -7.5e-05,
+          "sd": 0.000554,
+          "min": -0.001274,
+          "p05": -0.001002,
+          "p25": -0.000567,
+          "median": 9.9e-05,
+          "p75": 0.000251,
+          "p95": 0.000651,
+          "p99": 0.000729,
+          "max": 0.000746
+        },
+        "intermediate_italian_25": {
+          "n": 25,
+          "mean": 6.7e-05,
+          "sd": 0.000682,
+          "min": -0.001092,
+          "p05": -0.000988,
+          "p25": -0.000562,
+          "median": 0.000132,
+          "p75": 0.000616,
+          "p95": 0.000925,
+          "p99": 0.001126,
+          "max": 0.001189
+        }
+      }
+    },
+    "M3_S_pi_reset": {
+      "metric_key": "M3_S_pi_reset",
+      "threshold_tau": 0.014622,
+      "threshold_rule": "cal_B_p96_fpr_cap",
+      "gate_oos_100x100_pass": false,
+      "gate_full_200x200_pass": false,
+      "gate_both_languages_pass": false,
+      "status": "FAILED_GATE_ABSTAIN_EXPLORATORY",
+      "rates": {
+        "cal_100_class_A": {
+          "hits": 64,
+          "n": 100,
+          "rate": 0.64
+        },
+        "cal_100_class_B_fp": {
+          "hits": 4,
+          "n": 100,
+          "rate": 0.04
+        },
+        "val_100_class_A": {
+          "hits": 63,
+          "n": 100,
+          "rate": 0.63
+        },
+        "val_50_class_A_latin": {
+          "hits": 19,
+          "n": 50,
+          "rate": 0.38
+        },
+        "val_50_class_A_italian": {
+          "hits": 44,
+          "n": 50,
+          "rate": 0.88
+        },
+        "val_100_class_B_fp": {
+          "hits": 4,
+          "n": 100,
+          "rate": 0.04
+        },
+        "full_200_class_A": {
+          "hits": 127,
+          "n": 200,
+          "rate": 0.635
+        },
+        "full_100_class_A_latin": {
+          "hits": 39,
+          "n": 100,
+          "rate": 0.39
+        },
+        "full_100_class_A_italian": {
+          "hits": 88,
+          "n": 100,
+          "rate": 0.88
+        },
+        "full_200_class_B_fp": {
+          "hits": 8,
+          "n": 200,
+          "rate": 0.04
+        },
+        "full_50_intermediate_pos": {
+          "hits": 2,
+          "n": 50,
+          "rate": 0.04
+        }
+      },
+      "roc_auc": {
+        "class_A_vs_B_200x200": 0.88057,
+        "class_A_latin_vs_B": 0.7845,
+        "class_A_italian_vs_B": 0.97665,
+        "intermediate_vs_B": 0.4436
+      },
+      "distributions": {
+        "class_B_200": {
+          "n": 200,
+          "mean": -0.002638,
+          "sd": 0.009591,
+          "min": -0.027193,
+          "p05": -0.018045,
+          "p25": -0.009817,
+          "median": -0.002814,
+          "p75": 0.004037,
+          "p95": 0.013009,
+          "p99": 0.019195,
+          "max": 0.023175
+        },
+        "class_A_200": {
+          "n": 200,
+          "mean": 0.022142,
+          "sd": 0.018532,
+          "min": -0.026314,
+          "p05": -0.00796,
+          "p25": 0.008778,
+          "median": 0.022734,
+          "p75": 0.036056,
+          "p95": 0.051712,
+          "p99": 0.069396,
+          "max": 0.078192
+        },
+        "class_A_latin_100": {
+          "n": 100,
+          "mean": 0.011287,
+          "sd": 0.014586,
+          "min": -0.026314,
+          "p05": -0.009987,
+          "p25": 0.000755,
+          "median": 0.01103,
+          "p75": 0.022307,
+          "p95": 0.032526,
+          "p99": 0.046298,
+          "max": 0.053055
+        },
+        "class_A_italian_100": {
+          "n": 100,
+          "mean": 0.032996,
+          "sd": 0.015478,
+          "min": 0.001414,
+          "p05": 0.006158,
+          "p25": 0.023429,
+          "median": 0.032206,
+          "p75": 0.042381,
+          "p95": 0.058598,
+          "p99": 0.071208,
+          "max": 0.078192
+        },
+        "intermediate_50": {
+          "n": 50,
+          "mean": -0.00431,
+          "sd": 0.010183,
+          "min": -0.026797,
+          "p05": -0.018464,
+          "p25": -0.011567,
+          "median": -0.005267,
+          "p75": 0.002148,
+          "p95": 0.013045,
+          "p99": 0.02025,
+          "max": 0.023007
+        },
+        "intermediate_latin_25": {
+          "n": 25,
+          "mean": -0.001144,
+          "sd": 0.009583,
+          "min": -0.012926,
+          "p05": -0.012618,
+          "p25": -0.008728,
+          "median": -0.002956,
+          "p75": 0.004243,
+          "p95": 0.016212,
+          "p99": 0.021657,
+          "max": 0.023007
+        },
+        "intermediate_italian_25": {
+          "n": 25,
+          "mean": -0.007477,
+          "sd": 0.009949,
+          "min": -0.026797,
+          "p05": -0.021528,
+          "p25": -0.014462,
+          "median": -0.007385,
+          "p75": -0.001729,
+          "p95": 0.010576,
+          "p99": 0.013209,
+          "max": 0.013397
+        }
+      }
+    },
+    "M3_S_reset_3bin": {
+      "metric_key": "M3_S_reset_3bin",
+      "threshold_tau": -0.001256,
+      "threshold_rule": "cal_B_p96_fpr_cap",
+      "gate_oos_100x100_pass": true,
+      "gate_full_200x200_pass": true,
+      "gate_both_languages_pass": true,
+      "status": "CONFIRMATORY_PASS",
+      "rates": {
+        "cal_100_class_A": {
+          "hits": 100,
+          "n": 100,
+          "rate": 1.0
+        },
+        "cal_100_class_B_fp": {
+          "hits": 4,
+          "n": 100,
+          "rate": 0.04
+        },
+        "val_100_class_A": {
+          "hits": 100,
+          "n": 100,
+          "rate": 1.0
+        },
+        "val_50_class_A_latin": {
+          "hits": 50,
+          "n": 50,
+          "rate": 1.0
+        },
+        "val_50_class_A_italian": {
+          "hits": 50,
+          "n": 50,
+          "rate": 1.0
+        },
+        "val_100_class_B_fp": {
+          "hits": 2,
+          "n": 100,
+          "rate": 0.02
+        },
+        "full_200_class_A": {
+          "hits": 200,
+          "n": 200,
+          "rate": 1.0
+        },
+        "full_100_class_A_latin": {
+          "hits": 100,
+          "n": 100,
+          "rate": 1.0
+        },
+        "full_100_class_A_italian": {
+          "hits": 100,
+          "n": 100,
+          "rate": 1.0
+        },
+        "full_200_class_B_fp": {
+          "hits": 6,
+          "n": 200,
+          "rate": 0.03
+        },
+        "full_50_intermediate_pos": {
+          "hits": 16,
+          "n": 50,
+          "rate": 0.32
+        }
+      },
+      "roc_auc": {
+        "class_A_vs_B_200x200": 0.99995,
+        "class_A_latin_vs_B": 0.99995,
+        "class_A_italian_vs_B": 0.99995,
+        "intermediate_vs_B": 0.6618
+      },
+      "distributions": {
+        "class_B_200": {
+          "n": 200,
+          "mean": -0.00177,
+          "sd": 0.000311,
+          "min": -0.002757,
+          "p05": -0.002241,
+          "p25": -0.001975,
+          "median": -0.001782,
+          "p75": -0.001519,
+          "p95": -0.001303,
+          "p99": -0.001134,
+          "max": -0.000883
+        },
+        "class_A_200": {
+          "n": 200,
+          "mean": -0.000278,
+          "sd": 0.000419,
+          "min": -0.001092,
+          "p05": -0.000788,
+          "p25": -0.000556,
+          "median": -0.000366,
+          "p75": -7.8e-05,
+          "p95": 0.00051,
+          "p99": 0.001011,
+          "max": 0.001821
+        },
+        "class_A_latin_100": {
+          "n": 100,
+          "mean": -0.000493,
+          "sd": 0.000223,
+          "min": -0.001092,
+          "p05": -0.000807,
+          "p25": -0.000636,
+          "median": -0.000509,
+          "p75": -0.000339,
+          "p95": -9.4e-05,
+          "p99": 0.000102,
+          "max": 0.000233
+        },
+        "class_A_italian_100": {
+          "n": 100,
+          "mean": -6.2e-05,
+          "sd": 0.000457,
+          "min": -0.000896,
+          "p05": -0.000667,
+          "p25": -0.000387,
+          "median": -9.4e-05,
+          "p75": 0.000173,
+          "p95": 0.000632,
+          "p99": 0.001296,
+          "max": 0.001821
+        },
+        "intermediate_50": {
+          "n": 50,
+          "mean": -0.001542,
+          "sd": 0.000421,
+          "min": -0.002493,
+          "p05": -0.002219,
+          "p25": -0.001881,
+          "median": -0.00153,
+          "p75": -0.001172,
+          "p95": -0.000968,
+          "p99": -0.000756,
+          "max": -0.000748
+        },
+        "intermediate_latin_25": {
+          "n": 25,
+          "mean": -0.001271,
+          "sd": 0.000274,
+          "min": -0.001949,
+          "p05": -0.00165,
+          "p25": -0.00143,
+          "median": -0.001246,
+          "p75": -0.001133,
+          "p95": -0.0008,
+          "p99": -0.000752,
+          "max": -0.000748
+        },
+        "intermediate_italian_25": {
+          "n": 25,
+          "mean": -0.001813,
+          "sd": 0.000366,
+          "min": -0.002493,
+          "p05": -0.002229,
+          "p25": -0.002052,
+          "median": -0.001876,
+          "p75": -0.001629,
+          "p95": -0.001085,
+          "p99": -0.001036,
+          "max": -0.001027
+        }
+      }
+    }
+  },
+  "pre_registered_decision_rules": {
+    "inter_transcription_consistency": "Primary confirmatory calls must agree in direction and decision across ZL_full, ZL_aligned, and IT2a-n; divergence triggers ABSTENTION.",
+    "CLASS_A": "M1 >= tau_M1 (confirmatory) replicated on ZL_full, ZL_aligned, IT AND concordant positive M2 (p_perm < 0.01 on ZL & IT) + fRos/f85-86 excess; if M2/M3 failed gate, M1 alone can only support sequential lexical coupling (Class A syntax) while M2/M3 remain exploratory.",
+    "INTERMEDIATE_CATALOGUE": "M1 < tau_M1 (refutes continuous Class A syntax on ZL & IT) AND M2 R_conj persists significantly (p_perm < 0.01 on both ZL and IT after Lev<=1 + morph_L1 control, plus fRos/f85-86 cross-hand excess). Note: if M2 failed the simulation gate vs Class B, an elevated M2 against permutation null alone must be qualified carefully against the Class B bifolio-drift distribution.",
+    "CLASS_B": "M1 < tau_M1 (<= p95 of Class B, replicated on ZL_full, ZL_aligned, IT) AND M2 non-significant (p_perm > 0.05) AND M3 null/within Class B distribution (p > 0.05) on ZL and IT.",
+    "ABSTENTION": "Triggered if confirmatory gate fails globally, OR if ZL and IT disagree on confirmatory decision, OR if confirmatory M1 and exploratory M2/M3 point to contradictory / non-separable regimes (e.g., M1 strictly inside Class B/Intermediate band while M2 exceeds permutation null inside or above Class B drift)."
+  }
+}
