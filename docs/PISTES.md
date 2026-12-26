@@ -2,6 +2,16 @@
 
 [Proposer un test avec des critères de décision](../.github/ISSUE_TEMPLATE/discriminating-test.md) · [Aider à retrouver une source](../sources/README.md) · [Consignes de contribution](../CONTRIBUTING.md)
 
+## 26 décembre 2026 · Décision après l’étude 180
+
+[Feuilles volantes, ou cahier déjà assemblé ?](../research/2026-12-26-feuille-ou-cahier/RAPPORT.md) *Feuille par feuille* : protocole publié avant la pesée. Les deux moitiés d’une feuille pliée se ressemblent plus que deux feuillets voisins. La réponse vient surtout du scribe 1.
+
+On arrête cette mesure : tous les feuillets qui pouvaient servir ont servi, chez les scribes 1 à 3. Elle ne sépare pas une écriture avant l’assemblage, des feuilles partagées entre plusieurs personnes et un sujet par feuille. Trois questions restent :
+
+- **Dans quel ordre le scribe prenait-il ses feuilles ?** Compté après coup, deux feuilles qui se touchent aujourd’hui se ressemblent un peu, les autres feuilles du cahier presque pas. Cette ressemblance suffit-elle à redonner un ordre de travail ? Lire d’abord [ce qui a été essayé sur l’ordre des pages](ORDRE_DES_PAGES.md), puis vérifier que l’épreuve peut trancher.
+- **Comment le scribe sentait-il la longueur du mot ?**
+- **D’où viennent les habitudes de signes ?**
+
 ## 26 décembre 2026 · Décision après l’étude 179
 
 [Quand on tourne la feuille](../research/2026-12-26-page-tournee/RAPPORT.md), la ressemblance des mots voisins baisse dans les pages de plantes et passe dans les autres : protocole publié avant la pesée. La baisse vient du scribe 1.
@@ -10,7 +20,7 @@ Nous avions écrit qu’une baisse plus nette dans l’herbier serait un indice 
 
 On arrête cette mesure : presque tous les feuillets à deux faces des scribes 1 à 3 ont servi. Trois questions restent :
 
-- **Les pages ont-elles été écrites sur des feuilles volantes, ou dans un cahier déjà assemblé ?** Sur une feuille dépliée, deux pages du même côté se suivent. Dans un cahier, ce sont les deux pages qui se font face. Laquelle ressemble le plus ? La [proposition 41](https://github.com/alxbouchard/voynich-research/pull/41), exploratoire, a déjà vu plus de mots communs dans une même feuille pliée qu’entre deux pages face à face. Il faudra d’abord vérifier que l’épreuve peut trancher.
+- **Les pages ont-elles été écrites sur des feuilles volantes, ou dans un cahier déjà assemblé ?** Sur une feuille dépliée, deux pages du même côté se suivent. Dans un cahier, ce sont les deux pages qui se font face. Laquelle ressemble le plus ? La [proposition 41](https://github.com/alxbouchard/voynich-research/pull/41), exploratoire, a déjà vu plus de mots communs dans une même feuille pliée qu’entre deux pages face à face. Il faudra d’abord vérifier que l’épreuve peut trancher. (Fait depuis : [étude 180](../research/2026-12-26-feuille-ou-cahier/RAPPORT.md).)
 - **Comment le scribe sentait-il la longueur du mot ?**
 - **D’où viennent les habitudes de signes ?**
 

@@ -1,6 +1,6 @@
 # Methods · Loose sheets, or a quire already assembled?
 
-**Published before any leaf was weighed against its true companions.** [Protocol, in French](PROTOCOLE.md) · [Program](feuille_ou_cahier.py) · [Second program](recompte.py) · [Trials](ESSAIS.json)
+**Published before any leaf was weighed against its true companions.** The sections *Results* and *After the fact*, this line, the last command and its running time were added later. [Report, in French](RAPPORT.md) · [Protocol, in French](PROTOCOLE.md) · [Program](feuille_ou_cahier.py) · [Second program](recompte.py) · [Trials](ESSAIS.json) · [Results](RESULTAT.json) · [After the fact](APRES_COUP.json)
 
 ## Idea
 
@@ -111,6 +111,54 @@ Numbers of books, of 40, with each answer (sheet by sheet, the sheet wins, assem
 
 **What the test can and cannot see.** It never took one way of working for the other. It leaves half of the books written sheet by sheet *in the order of the book* undecided. *One style per quire* gives a few false *assembled quire*. It cannot tell whether the sheet was flat or folded while it was written: in a preliminary trial, not kept here, inner against outer sides recognised booklets 15 and 23 times of 40 (medium and fast drift), and same side against back to back recognised flat sheets 13 and 23 times. The question is therefore not asked.
 
+## Results
+
+Run once at commit `03ba6aa4`, then recomputed by the second program: 283 values, 0 different. Answers need both transcriptions.
+
+| | Weighings | Sheets | Other half | Neighbours | Recto and verso | R (main dial) | P | Share that crosses | R (words) | R (habits) | Answer |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| **All hands**, ZL | 48 | 24 | 1.093 [1.060, 1.128] | 1.042 [1.020, 1.064] | 1.105 [1.070, 1.141] | 1.050 [1.021, 1.079] | 0.041 ± 0.021 | 0.89 ± 0.17 | 1.14 [1.07, 1.21] | 1.033 [1.007, 1.060] | sheet by sheet |
+| **All hands**, IT | 48 | 24 | 1.092 [1.060, 1.125] | 1.041 [1.020, 1.062] | 1.104 [1.071, 1.137] | 1.050 [1.022, 1.078] | 0.040 ± 0.020 | 0.89 ± 0.16 | 1.13 [1.06, 1.20] | 1.033 [1.007, 1.059] | sheet by sheet |
+| Hand 1, ZL | 24 | 12 | 1.141 [1.101, 1.183] | 1.061 [1.022, 1.101] | 1.143 [1.099, 1.189] | 1.076 [1.036, 1.118] | 0.070 ± 0.029 | 0.99 ± 0.22 | 1.22 [1.13, 1.31] | 1.048 [1.008, 1.088] | sheet by sheet |
+| Hand 1, IT | 24 | 12 | 1.139 [1.103, 1.176] | 1.059 [1.022, 1.098] | 1.139 [1.099, 1.180] | 1.075 [1.035, 1.116] | 0.069 ± 0.025 | 1.00 ± 0.20 | 1.20 [1.10, 1.31] | 1.047 [1.007, 1.088] | sheet by sheet |
+| Hand 2, ZL | 12 | 6 | 1.031 [0.996, 1.067] | 1.025 [0.987, 1.065] | 1.047 [0.990, 1.107] | 1.005 [0.948, 1.066] | 0.007 ± 0.028 | — | 0.99 [0.89, 1.11] | 1.008 [0.947, 1.073] | undecided |
+| Hand 2, IT | 12 | 6 | 1.030 [0.998, 1.063] | 1.024 [0.987, 1.063] | 1.048 [0.988, 1.111] | 1.006 [0.954, 1.060] | 0.006 ± 0.023 | — | 1.00 [0.91, 1.10] | 1.008 [0.954, 1.065] | undecided |
+| Hand 3, ZL | 12 | 6 | 1.060 [0.987, 1.139] | 1.019 [0.985, 1.055] | 1.085 [1.008, 1.169] | 1.040 [0.983, 1.100] | 0.018 ± 0.049 | 0.71 ± 0.59 | 1.11 [1.00, 1.23] | 1.029 [0.967, 1.095] | undecided |
+| Hand 3, IT | 12 | 6 | 1.062 [0.990, 1.139] | 1.020 [0.984, 1.057] | 1.087 [1.012, 1.168] | 1.041 [0.984, 1.102] | 0.018 ± 0.050 | 0.71 ± 0.60 | 1.11 [1.00, 1.24] | 1.030 [0.967, 1.097] | undecided |
+| All hands, strict reading, ZL | 67 | 24 | 1.085 [1.043, 1.130] | 1.057 [1.026, 1.089] | 1.103 [1.063, 1.145] | 1.027 [0.990, 1.065] | 0.034 ± 0.032 | 0.83 ± 0.29 | 1.11 [1.04, 1.19] | 1.010 [0.969, 1.052] | undecided |
+| All hands, strict reading, IT | 67 | 24 | 1.085 [1.044, 1.127] | 1.052 [1.025, 1.079] | 1.101 [1.064, 1.140] | 1.031 [0.996, 1.068] | 0.034 ± 0.031 | 0.84 ± 0.29 | 1.11 [1.04, 1.20] | 1.015 [0.975, 1.057] | undecided |
+
+- **Main answer, all hands: sheet by sheet.** The two halves of a sheet are almost as alike as the two sides of a leaf. Neighbours are surely more alike than the reference too, but less.
+- **Hand 1: sheet by sheet. Hands 2 and 3: undecided.** The strict reading is undecided.
+- Both other dials surely lean to the sheet: rare pieces (words) and everyday pairs (habits).
+- The answer was expected in the protocol.
+
+## After the fact
+
+Chosen after seeing the answer. They prove nothing. All in [APRES_COUP.json](APRES_COUP.json), made by [apres_coup.py](apres_coup.py).
+
+- **One folded sheet removed.** *Sheet by sheet* holds 24 times of 24 in both transcriptions. R stays between 1.04 and 1.06, its lower margin above 1.02.
+- **Hand 1 carries the answer.** Without it R is 1.023 [0.987, 1.059] in ZL and 1.023 [0.989, 1.059] in IT: undecided. Of 24 sheets, 17 lean to their other half in ZL and 18 in IT.
+- **Look-alike signs merged** (`a` and `o`, `ch` and `sh`, `r` and `s`, all tall letters, `m` and `g`): same answer, R 1.042 [1.018, 1.066] in ZL and 1.040 [1.016, 1.065] in IT.
+
+**Leaves in order, or sheets in order?** Neighbours are a little alike too. If the scribe followed the leaves, a leaf should resemble its neighbour and not the other half of the neighbour's own sheet. If the sheets were taken one after the other, both should resemble it equally. Both companions lie on the same sheet here. Leaves weighed, words, reference and main dial are those of the test. For each kind of simulated book: mean likeness of the first and of the second companion, then numbers of books, of 40, where the first or the second surely wins.
+
+| Balance | Manuscript, ZL: first, second, ratio | IT: ratio | Simulated, whole sheet, random order | Simulated, booklet, random order | Simulated, booklet, book order | Simulated, flat, random order | Simulated, quire | Simulated, quire, then shuffled |
+|---|---|---|---|---|---|---|---|---|
+| Neighbours against the other half of their own sheet | 1.04, 1.04, 0.995 [0.984, 1.006] | 0.994 [0.983, 1.006] | 1.00, 1.00: 3, 0 | 1.00, 1.01: 2, 5 | 1.05, 1.06: 0, 8 | 1.00, 1.00: 2, 4 | 1.08, 1.01: 40, 0 | 1.06, 1.00: 40, 0 |
+| The same, hand 1 | 1.06, 1.06, 1.002 [0.983, 1.022] | 1.001 [0.981, 1.022] | 1.00, 1.00: 3, 0 | 1.00, 1.01: 0, 4 | 1.06, 1.08: 0, 6 | 1.01, 1.01: 3, 3 | 1.11, 1.03: 37, 0 | 1.08, 1.02: 31, 0 |
+| The same, hand 2 | 1.02, 1.03, 0.996 [0.986, 1.006] | 0.996 [0.987, 1.005] | 1.00, 1.00: 1, 2 | 1.00, 1.00: 1, 3 | 1.01, 1.02: 1, 1 | 1.00, 1.00: 0, 0 | 1.04, 0.99: 30, 0 | 1.04, 1.00: 21, 0 |
+| The same, hand 3 | 1.02, 1.04, 0.979 [0.963, 0.996] | 0.978 [0.963, 0.994] | 1.00, 1.00: 4, 2 | 1.00, 1.00: 4, 4 | 1.06, 1.06: 4, 2 | 1.00, 1.00: 0, 4 | 1.07, 0.99: 36, 0 | 1.05, 0.96: 33, 0 |
+| Neighbours against the rest of the quire | 1.04, 1.00, 1.036 [0.997, 1.076] | 1.033 [0.997, 1.071] | 1.00, 1.00: 2, 4 | 1.00, 1.00: 2, 2 | 1.05, 1.01: 31, 0 | 1.00, 1.00: 6, 2 | 1.08, 1.02: 40, 0 | 1.06, 1.03: 25, 0 |
+| Facing page against the other page of the same neighbour | 1.06, 1.03, 1.026 [0.986, 1.068] | 1.020 [0.983, 1.059] | 1.00, 1.00: 0, 1 | 1.00, 1.00: 2, 0 | 1.05, 1.05: 2, 0 | 1.00, 1.00: 0, 1 | 1.10, 1.08: 17, 0 | 1.06, 1.06: 0, 1 |
+| Same side of the sheet against back to back | 1.11, 1.12, 0.997 [0.976, 1.019] | 0.998 [0.978, 1.019] | 1.11, 1.11: 1, 2 | 1.09, 1.08: 3, 0 | 1.09, 1.09: 1, 0 | 1.14, 1.11: 27, 0 | 1.02, 1.02: 1, 1 | 1.02, 1.03: 1, 1 |
+| The same, inner pages | 1.11, 1.11, 1.000 [0.967, 1.035] | 0.997 [0.964, 1.032] | 1.11, 1.11: 0, 4 | 1.11, 1.08: 16, 0 | 1.11, 1.09: 11, 0 | 1.13, 1.11: 10, 0 | 1.03, 1.02: 4, 0 | 1.04, 1.02: 7, 0 |
+| The same, outer pages | 1.11, 1.12, 0.995 [0.963, 1.027] | 1.000 [0.967, 1.033] | 1.11, 1.11: 1, 2 | 1.06, 1.08: 0, 12 | 1.06, 1.09: 0, 17 | 1.14, 1.11: 13, 0 | 1.01, 1.02: 0, 5 | 1.01, 1.03: 0, 12 |
+
+- **No trace of leaves in order, in any hand.** The neighbour never wins, while it wins 40 times of 40 in simulated quires (all hands). None of the 80 books simulated in an assembled quire, shuffled later or not, gives a ratio as low as the manuscript's. This also holds for each hand taken alone. The manuscript's numbers for these four lines were recomputed with the functions of the second program: 88 values, 0 different (working script, not kept here).
+- **Sheets nested next to each other are slightly alike**, the other sheets of the quire hardly. The difference is at the edge of the margin. Of the simulated ways, *booklet, book order* comes closest to all three likenesses. Either the scribe took the sheets roughly in this order, or someone put similar sheets together later.
+- **Flat or folded: no sign.** Two pages on the same side of a sheet are not more alike than two pages back to back. Simulated flat sheets show it 27 times of 40, simulated booklets show inner pages leaning 16 times and outer pages leaning the other way 12 times.
+
 ## Texts used
 
 The same as in [study 178](../2026-12-25-paragraphe/METHODS.md#texts-used): Pliny, book 16, and its version enciphered with the Naibbe; *Macer floridus*; two cookbooks transcribed by Ralf René Vitasek, the *Dresdner Kochbuch* (doi:10.5281/zenodo.25392783) and the *Meißnisches Küchenbuch* (doi:10.5281/zenodo.25394364), CC BY 4.0. Their texts are not copied here. See [NOTICE](../../NOTICE.md).
@@ -136,12 +184,13 @@ The same as in [study 178](../2026-12-25-paragraphe/METHODS.md#texts-used): Plin
 
 ## Commands
 
-Standard library only, Python 3.9 or later. On four cores the trials take about 4 minutes.
+Standard library only, Python 3.9 or later. On four cores the trials take about 4 minutes and the last program 1.
 
 ```sh
 python3 -B research/2026-12-26-feuille-ou-cahier/feuille_ou_cahier.py --essais --recueils FOLDER
 python3 -B research/2026-12-26-feuille-ou-cahier/feuille_ou_cahier.py
 python3 -B research/2026-12-26-feuille-ou-cahier/recompte.py
+python3 -B research/2026-12-26-feuille-ou-cahier/apres_coup.py
 ```
 
 `FOLDER` holds the two cookbooks, under the file names of their Zenodo records.

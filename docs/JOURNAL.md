@@ -2,6 +2,20 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 26 décembre 2026 UTC · Étude 180, « Feuilles volantes, ou cahier déjà assemblé ? »
+
+Seizième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md), née de l’étude 179. Faite à la demande du responsable du dépôt.
+
+- **Avant l’épreuve.** Le [protocole](../research/2026-12-26-feuille-ou-cahier/PROTOCOLE.md), deux programmes et des essais ont été publiés sur une branche au commit `03ba6aa4`. Il annonçait « feuille par feuille », déjà entrevu par la [proposition 41](https://github.com/alxbouchard/voynich-research/pull/41).
+- **Réponse.** *Feuille par feuille*. Par rapport à des pages d’autres feuilles, les deux moitiés d’une feuille pliée se ressemblent 9 % de plus, deux feuillets voisins 4 %, le recto et le verso 10 % (ZL et IT).
+- **Par scribe.** *Feuille par feuille* chez le scribe 1 : 14 % contre 6 %. *Indécis* chez les 2 et 3. Sans le scribe 1, l’épreuve ne tranche plus (compté après coup).
+- **Lecture plus stricte.** Une page contre celle du même côté de la feuille, et contre celle qui lui fait face : *indécis*.
+- **Après coup.** Un feuillet ressemble autant à son voisin qu’à l’autre moitié de la feuille de ce voisin. Le travail aurait donc avancé feuille après feuille, pas feuillet après feuillet. Rien ne dit si la feuille était à plat ou pliée.
+- **Recompté.** Le second programme retrouve les 283 valeurs.
+- **Suite.** Aucune règle ne gagne de preuve. On arrête cette mesure ([décision](PISTES.md)).
+
+Les guides comptent maintenant 180 études.
+
 ## 26 décembre 2026 UTC · Étude 179, « Quand on tourne la feuille, la ressemblance des mots passe-t-elle de l’autre côté ? »
 
 Quinzième épreuve de la page [Les règles des scribes](REGLES_DES_SCRIBES.md), née de l’étude 178. Faite à la demande du responsable du dépôt.
