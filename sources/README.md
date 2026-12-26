@@ -2,6 +2,20 @@
 
 [Accueil](../README.md) · [Reprise scientifique](../docs/REPRISE.md) · [Agents](../AGENTS.md) · [Contribuer](../CONTRIBUTING.md) · [Bibliographie](../docs/SOURCES.md) · [Crédits](../NOTICE.md)
 
+<a id="round-16"></a>
+
+## Round 16 · 26 December 2026
+
+[Download the audit ZIP](Voynich-Round-16-2026-12-26.zip) · [Result](../research/2026-12-26-round-16/SUMMARY_EN.md) · [Exact inputs and credits](../research/2026-12-26-round-16/SOURCES.md) · [Replay instructions](../research/2026-12-26-round-16/METHODS_EN.md)
+
+SHA-256 of the 300,700-byte ZIP
+
+```text
+fa4e52f286d0710b6ed051a7727f30d72dc5529f1d248f2fd40aea5cd026a658
+```
+
+Après extraction, ouvrir `research/2026-12-26-round-16/`. Avec Python 3.10 ou plus récent, `python3 -B verify.py` vérifie les 99 fichiers du [manifeste](../research/2026-12-26-round-16/SHA256SUMS), puis recalcule les scores et le témoin par bifeuillet. `python3 -B exact_space.py` recompte les rotations par couronne. Le ZIP contient les mesures, les 157 relevés de texte et les fiches du projet pour la discussion 66. Les photographies et fichiers tiers nécessaires au rejeu intégral sont référencés séparément.
+
 <a id="round-8b"></a>
 
 ## Round 8B · 20 December 2026
@@ -89,7 +103,7 @@ Les deux dernières commandes consultent les références et préparent la liste
 
 | Registre | Ce qu’il contient | Clés et précautions |
 |---|---|---|
-| [research.json](research.json) | 51 phases, 161 études, 5 notes antérieures et les dossiers R7, R8 et R8B | `id`, `report`, `report_sha256`. Les numéros P et S sont distincts. |
+| [research.json](research.json) | 51 phases, 161 études, 5 notes antérieures et les dossiers R7, R8, R8B et R16 | `id`, `report`, `report_sha256`. Les numéros P et S sont distincts. |
 | [documents.csv](documents.csv) | Protocoles, sources, notices, manifestes et méthodes repérés par leur nom | `ids` séparés par des espaces, `path`, `bytes`, `sha256`. Une ligne peut relever de plusieurs études. |
 | [links.csv](links.csv) | 4 529 occurrences de liens Markdown correspondant à 2 700 URL distinctes | `cited_in` et `line` indiquent le contexte. Les URL citées ne sont pas toutes vérifiées. Les liens privés, Drive et certains paramètres sont exclus. |
 | [references.csv](references.csv) | 22 697 couples fichier–URL dans 364 fichiers JSON, CSV et TSV, soit 13 823 URL distinctes | `first` est un pointeur JSON RFC 6901 ou `RnCm`, en comptant lignes logiques et colonnes à partir de 1, en-têtes compris. `occurrences` donne le nombre de fois que la valeur est citée dans ce fichier. |

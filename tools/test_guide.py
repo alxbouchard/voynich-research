@@ -30,6 +30,29 @@ class Navigation(unittest.TestCase):
         with self.assertRaises(ValueError):
             guide.by_id("P99999")
 
+    def test_round16_evidence_and_limits(self):
+        row = guide.by_id("R16")
+        self.assertEqual(row["folder"], "research/2026-12-26-round-16")
+        self.assertIn("R16", {r["id"] for r in guide.search("round 16")})
+        self.assertFalse(row["unresolved_programs"])
+        folder = row["folder"]
+        self.assertIn(folder + "/PROTOCOL_SPACE.md", row["documents"])
+        self.assertEqual(data(folder + "/results/space_gate.json")["complete"], 153)
+        self.assertFalse(data(folder + "/results/reg_check.json")["gate"])
+        self.assertFalse(data(folder + "/results/drawings.json")["go_to_calibration"])
+        audit = data(folder + "/results/space_audit.json")
+        for version in ("ZL", "IT"):
+            self.assertEqual(audit[version]["joint_rotation"]["tail"], "1/288")
+        for name, expected in (
+            ("PROTOCOL_SPACE.md", "1cb646924d853a7831684af60e0d0c089d528f15ebbffc1b96915443554a55ac"),
+            ("R16-releve-51.csv", "43c21d50f6781242c78679dd58b21428c5061f947fa1d0a668700e3f51135fe5"),
+            ("heads.csv", "1e4518f357971c300114e2cb49ef5b119f763f2ff8d0a7c0a2a4ab6403862605"),
+        ):
+            self.assertEqual(hashlib.sha256((ROOT / folder / name).read_bytes()).hexdigest(), expected)
+        package = ROOT / "sources/Voynich-Round-16-2026-12-26.zip"
+        self.assertEqual(hashlib.sha256(package.read_bytes()).hexdigest(),
+                         "fa4e52f286d0710b6ed051a7727f30d72dc5529f1d248f2fd40aea5cd026a658")
+
     def test_round7_record_and_frozen_inputs(self):
         row = guide.by_id("R7")
         self.assertEqual(row["report"], "research/2026-12-20-round-7/README.md")

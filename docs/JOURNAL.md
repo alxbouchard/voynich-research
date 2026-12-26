@@ -2,6 +2,12 @@
 
 Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe. Les protocoles et addenda d'origine restent les traces les plus précises de l'ordre des décisions.
 
+## 26 décembre 2026 UTC · Round 16 · La place des mots
+
+Le [bilan des sept essais](../research/2026-12-26-round-16/README.md) conserve les échecs et les limites. [Critères pour les intervalles](https://github.com/alxbouchard/voynich-research/commit/1bdcfee3c9d317c772af40d0c391da4435349e74) · [Résultat](../research/2026-12-26-round-16/results/space.json) · [Audit a posteriori](../research/2026-12-26-round-16/results/space_audit.json). Les versions intermédiaires ont été conservées dans Git local avant la proposition publique. Les expositions antérieures sont décrites dans la [méthode](../research/2026-12-26-round-16/METHODS_EN.md).
+
+**Correction de la note de f72r1, couronne 4.** Sur la [photo Yale](https://collections.library.yale.edu/iiif/2/1006203/2560,750,830,940/full/0/default.jpg), de l'encre de la feuille inférieure est visible à travers le trou. Rien ne démontre que celui-ci coupe l'inscription f72r1.13. Le [relevé d'origine](../research/2026-12-26-round-16/heads.csv) garde sa note pour l'audit. Aucune position ou longueur modifiée. Dans le volet B, l'ordre des coordonnées des boîtes a été corrigé avant classement des images.
+
 ## 20 décembre 2026 UTC · Round 8 bis · Un seuil ajusté sur 800 autres livres
 
 Sur proposition d’Alex, les 800 cas ouverts du Round 8 ont servi au choix d’un seuil unique pour une seconde épreuve interne. [Engagement du protocole et du seuil](https://github.com/alxbouchard/voynich-research/commit/9c8573d03b8689249c4ee11620b3a20a9fe0bc55) · [800 prédictions masquées](https://github.com/alxbouchard/voynich-research/commit/d879a409bd1ec76276c023345a40bc7237f02b79) · [Levée et contrôles réussis](https://github.com/alxbouchard/voynich-research/commit/affa2545182cbfbf25c294ca94cb0791d97525c2) · [Comparaison au manuscrit](https://github.com/alxbouchard/voynich-research/commit/837b2b341460dfc824f2e6e3065dd21cf31400d1).

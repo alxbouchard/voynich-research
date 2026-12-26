@@ -1,5 +1,11 @@
 # Voynich : carnet de recherche et expériences
 
+## Round 16 · 26 décembre 2026
+
+**Les inscriptions du zodiaque tendent à être plus longues là où deux têtes voisines sont plus éloignées.** La relation apparaît dans 14 des 15 couronnes étudiées. Les 153 lectures comparables tiennent sur deux bifeuillets. La mise en page ne révèle ni l'ordre des gestes ni le sens d'un mot.
+
+[Les sept décisions](research/2026-12-26-round-16/README.md) · [English summary](research/2026-12-26-round-16/SUMMARY_EN.md) · [Méthode](research/2026-12-26-round-16/METHODS_EN.md) · [Vérification sans images](sources/README.md#round-16) · [51 fiches de la discussion 66](research/2026-12-26-round-16/CARDS_EN.md)
+
 ## Round 8 bis · 20 décembre 2026
 
 **We tested the revised cutoff on 800 fresh simulated books.** It detected 198 of 200 first-word edits at book level, with no false alarms in 600 matched controls. The 43 pairs of Voynich passages fell well outside the expected range for this specific procedure. A recurring formula and a separately chosen preceding word remain compatible. No word meaning has been verified.
