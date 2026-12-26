@@ -160,6 +160,10 @@ L’[étude 178](research/2026-12-25-paragraphe/METHODS.md#texts-used) mesure de
 
 L’[étude 179](research/2026-12-26-page-tournee/METHODS.md#texts-used) mesure de nouveau Pline, *Macer floridus*, le texte chiffré par le Naibbe et les deux livres de cuisine transcrits par Ralf René Vitasek, tous crédités ci-dessus. Leurs textes ne sont pas recopiés.
 
+### Étude 180
+
+L’[étude 180](research/2026-12-26-feuille-ou-cahier/METHODS.md#texts-used) mesure de nouveau Pline, *Macer floridus*, le texte chiffré par le Naibbe et les deux livres de cuisine transcrits par Ralf René Vitasek, tous crédités ci-dessus. Leurs textes ne sont pas recopiés.
+
 ### Restauration des sources en décembre 2026
 
 - Les phases 18 à 22 proviennent de [l’arbre conservé par la contribution de Tyler Harris, PR 9](https://github.com/alxbouchard/voynich-research/tree/7542c393ad441383c0d9957a1eee999682ba1f03). Voir les [empreintes](reproduction/phase18-22.json), la [notice de la phase 22](voynich_phase22/NOTICE.md) et le [solveur de Bradley Hauer, Ryan Hayward et Greg Kondrak, COLING 2014](voynich_phase20/vendor/hhk-decipherment/README) sous [CC BY-SA 4.0](voynich_phase20/vendor/hhk-decipherment/LICENCE).
