@@ -20,7 +20,7 @@ def fetch(r):
 if __name__=='__main__':
     folder=Path(sys.argv[1]); folder.mkdir(parents=True,exist_ok=True)
     items=rows(OUT/'images.csv')
-    for extra in ['additional.csv','zodiac.csv']:
+    for extra in ['additional.csv','zodiac.csv','astronomy.csv']:
         if (OUT/extra).is_file():items+=rows(OUT/extra)
     if len(sys.argv)>2: items=[r for r in items if r['item'] in sys.argv[2:]]
     items.sort(key=lambda r:r['source']=='Yale')
