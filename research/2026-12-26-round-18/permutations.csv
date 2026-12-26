@@ -1,0 +1,97 @@
+method,channel,source,mode,labels,costs,total,worst,compatible
+END_all,rays,A,fixed,Ar Ta Ge Ca Le Vi Li Sc Sg Pi,12 12 5 15 0 5 6 15 19 16,105,19,0
+END_all,rays,A,swap,Ar Ta Ge Ca Le Vi Li Sg Sc Pi,12 12 5 15 0 5 6 3 7 16,81,16,0
+END_all,rays,A,best,Ar Ta Ge Le Vi Sc Ca Li Pi Sg,12 12 5 0 1 7 5 7 9 6,64,12,0
+END_all,rays,A,cap3,,,,,0
+END_all,rays,envelope,fixed,Ar Ta Ge Ca Le Vi Li Sc Sg Pi,12 12 5 15 0 5 6 13 16 16,100,16,0
+END_all,rays,envelope,swap,Ar Ta Ge Ca Le Vi Li Sg Sc Pi,12 12 5 15 0 5 6 3 7 16,81,16,0
+END_all,rays,envelope,best,Ar Ta Ge Le Vi Sc Ca Li Pi Sg,12 12 5 0 1 7 5 7 9 6,64,12,0
+END_all,rays,envelope,cap3,,,,,0
+END_all,any,A,fixed,Ar Ta Ge Ca Le Vi Li Sc Sg Pi,16 11 5 6 18 5 6 15 4 16,102,18,0
+END_all,any,A,swap,Ar Ta Ge Ca Le Vi Li Sg Sc Pi,16 11 5 6 18 5 6 3 16 16,102,18,0
+END_all,any,A,best,Ar Ta Ge Ca Vi Le Li Sc Sg Pi,16 11 5 6 14 1 6 15 4 16,94,16,0
+END_all,any,A,cap3,,,,,0
+END_all,any,envelope,fixed,Ar Ta Ge Ca Le Vi Li Sc Sg Pi,16 11 5 6 18 5 6 13 4 16,100,18,0
+END_all,any,envelope,swap,Ar Ta Ge Ca Le Vi Li Sg Sc Pi,16 11 5 6 18 5 6 3 14 16,100,18,0
+END_all,any,envelope,best,Ar Ta Ge Ca Vi Le Li Sc Sg Pi,16 11 5 6 14 1 6 13 4 16,92,16,0
+END_all,any,envelope,cap3,,,,,0
+END_low_free,rays,A,fixed,Ar Ta Ge Ca Le Vi Li Sc Sg Pi,12 12 5 11 0 5 4 13 12 14,88,14,0
+END_low_free,rays,A,swap,Ar Ta Ge Ca Le Vi Li Sg Sc Pi,12 12 5 11 0 5 4 1 0 14,64,14,0
+END_low_free,rays,A,best,Ar Ta Ge Vi Sc Le Ca Li Pi Sg,12 12 5 0 3 1 3 5 2 4,47,12,0
+END_low_free,rays,A,cap3,,,,,0
+END_low_free,rays,envelope,fixed,Ar Ta Ge Ca Le Vi Li Sc Sg Pi,12 12 5 11 0 5 4 11 9 14,83,14,0
+END_low_free,rays,envelope,swap,Ar Ta Ge Ca Le Vi Li Sg Sc Pi,12 12 5 11 0 5 4 1 0 14,64,14,0
+END_low_free,rays,envelope,best,Ar Ta Ge Vi Sc Le Ca Li Pi Sg,12 12 5 0 3 1 3 5 2 4,47,12,0
+END_low_free,rays,envelope,cap3,,,,,0
+END_low_free,any,A,fixed,Ar Ta Ge Ca Le Vi Li Sc Sg Pi,16 11 5 2 18 5 4 13 0 14,88,18,0
+END_low_free,any,A,swap,Ar Ta Ge Ca Le Vi Li Sg Sc Pi,16 11 5 2 18 5 4 1 9 14,85,18,0
+END_low_free,any,A,best,Ar Ta Ge Ca Vi Le Li Sc Pi Sg,16 11 5 2 14 1 4 13 7 4,77,16,0
+END_low_free,any,A,cap3,,,,,0
+END_low_free,any,envelope,fixed,Ar Ta Ge Ca Le Vi Li Sc Sg Pi,16 11 5 2 18 5 4 11 0 14,86,18,0
+END_low_free,any,envelope,swap,Ar Ta Ge Ca Le Vi Li Sg Sc Pi,16 11 5 2 18 5 4 1 7 14,83,18,0
+END_low_free,any,envelope,best,Ar Ta Ge Ca Vi Le Li Sc Pi Sg,16 11 5 2 14 1 4 11 7 4,75,16,0
+END_low_free,any,envelope,cap3,,,,,0
+cards,rays,A,fixed,Ar Ta Ge Ca Le Vi Li Sc Sg Pi,5 6 3 12 0 0 0 7 20 6,59,20,0
+cards,rays,A,swap,Ar Ta Ge Ca Le Vi Li Sg Sc Pi,5 6 3 12 0 0 0 0 8 6,40,12,0
+cards,rays,A,best,Ar Ta Ge Vi Sc Ca Li Sg Le Pi,5 6 3 1 2 0 0 0 2 6,25,6,0
+cards,rays,A,cap3,,,,,0
+cards,rays,envelope,fixed,Ar Ta Ge Ca Le Vi Li Sc Sg Pi,5 6 3 12 0 0 0 5 17 6,54,17,0
+cards,rays,envelope,swap,Ar Ta Ge Ca Le Vi Li Sg Sc Pi,5 6 3 12 0 0 0 0 8 6,40,12,0
+cards,rays,envelope,best,Ar Ta Ge Vi Sc Ca Li Sg Le Pi,5 6 3 1 2 0 0 0 2 6,25,6,0
+cards,rays,envelope,cap3,,,,,0
+hull,rays,A,fixed,Ar Ta Ge Ca Le Vi Li Sc Sg Pi,5 6 0 11 0 0 0 6 12 0,40,12,0
+hull,rays,A,swap,Ar Ta Ge Ca Le Vi Li Sg Sc Pi,5 6 0 11 0 0 0 0 0 0,22,11,0
+hull,rays,A,best,Ar Le Ta Vi Sc Ge Ca Li Pi Sg,5 0 0 0 2 0 0 0 2 0,9,5,0
+hull,rays,A,cap3,,,,,0
+hull,rays,envelope,fixed,Ar Ta Ge Ca Le Vi Li Sc Sg Pi,5 6 0 11 0 0 0 4 9 0,35,11,0
+hull,rays,envelope,swap,Ar Ta Ge Ca Le Vi Li Sg Sc Pi,5 6 0 11 0 0 0 0 0 0,22,11,0
+hull,rays,envelope,best,Ar Le Ta Vi Sc Ge Ca Li Pi Sg,5 0 0 0 2 0 0 0 2 0,9,5,0
+hull,rays,envelope,cap3,,,,,0
+cards,any,A,fixed,Ar Ta Ge Ca Le Vi Li Sc Sg Pi,0 6 0 1 16 0 0 11 5 8,47,16,0
+cards,any,A,swap,Ar Ta Ge Ca Le Vi Li Sg Sc Pi,0 6 0 1 16 0 0 0 17 8,48,17,0
+cards,any,A,best,Vi Ar Ta Ge Ca Le Sc Li Sg Pi,3 7 0 6 1 0 0 3 5 8,33,8,0
+cards,any,A,cap3,,,,,0
+cards,any,envelope,fixed,Ar Ta Ge Ca Le Vi Li Sc Sg Pi,0 6 0 1 16 0 0 9 5 8,45,16,0
+cards,any,envelope,swap,Ar Ta Ge Ca Le Vi Li Sg Sc Pi,0 6 0 1 16 0 0 0 15 8,46,16,0
+cards,any,envelope,best,Sc Ar Ta Ge Ca Le Vi Li Sg Pi,0 7 0 6 1 0 2 3 5 8,32,8,0
+cards,any,envelope,cap3,,,,,0
+hull,any,A,fixed,Ar Ta Ge Ca Le Vi Li Sc Sg Pi,0 6 0 1 16 0 0 10 0 6,39,16,0
+hull,any,A,swap,Ar Ta Ge Ca Le Vi Li Sg Sc Pi,0 6 0 1 16 0 0 0 9 6,38,16,0
+hull,any,A,best,Vi Ar Ta Ge Ca Le Sc Sg Li Pi,3 7 0 6 1 0 0 0 1 6,24,7,0
+hull,any,A,cap3,,,,,0
+hull,any,envelope,fixed,Ar Ta Ge Ca Le Vi Li Sc Sg Pi,0 6 0 1 16 0 0 8 0 6,37,16,0
+hull,any,envelope,swap,Ar Ta Ge Ca Le Vi Li Sg Sc Pi,0 6 0 1 16 0 0 0 7 6,36,16,0
+hull,any,envelope,best,Sc Ar Ta Ge Ca Le Vi Sg Li Pi,0 7 0 6 1 0 2 0 1 6,23,7,0
+hull,any,envelope,cap3,,,,,0
+review,rays,A,fixed,Ar Ta Ge Ca Le Vi Li Sc Sg Pi,5 6 3 12 0 0 0 7 19 6,58,19,0
+review,rays,A,swap,Ar Ta Ge Ca Le Vi Li Sg Sc Pi,5 6 3 12 0 0 0 0 7 6,39,12,0
+review,rays,A,best,Ar Ta Ge Vi Sc Ca Li Sg Le Pi,5 6 3 1 2 0 0 0 1 6,24,6,0
+review,rays,A,cap3,,,,,0
+review,rays,envelope,fixed,Ar Ta Ge Ca Le Vi Li Sc Sg Pi,5 6 3 12 0 0 0 5 16 6,53,16,0
+review,rays,envelope,swap,Ar Ta Ge Ca Le Vi Li Sg Sc Pi,5 6 3 12 0 0 0 0 7 6,39,12,0
+review,rays,envelope,best,Ar Ta Ge Vi Sc Ca Li Sg Le Pi,5 6 3 1 2 0 0 0 1 6,24,6,0
+review,rays,envelope,cap3,,,,,0
+hull_review,rays,A,fixed,Ar Ta Ge Ca Le Vi Li Sc Sg Pi,5 6 0 11 0 0 0 6 12 0,40,12,0
+hull_review,rays,A,swap,Ar Ta Ge Ca Le Vi Li Sg Sc Pi,5 6 0 11 0 0 0 0 0 0,22,11,0
+hull_review,rays,A,best,Ar Le Ta Vi Sc Ge Ca Li Pi Sg,5 0 0 0 2 0 0 0 2 0,9,5,0
+hull_review,rays,A,cap3,,,,,0
+hull_review,rays,envelope,fixed,Ar Ta Ge Ca Le Vi Li Sc Sg Pi,5 6 0 11 0 0 0 4 9 0,35,11,0
+hull_review,rays,envelope,swap,Ar Ta Ge Ca Le Vi Li Sg Sc Pi,5 6 0 11 0 0 0 0 0 0,22,11,0
+hull_review,rays,envelope,best,Ar Le Ta Vi Sc Ge Ca Li Pi Sg,5 0 0 0 2 0 0 0 2 0,9,5,0
+hull_review,rays,envelope,cap3,,,,,0
+review,any,A,fixed,Ar Ta Ge Ca Le Vi Li Sc Sg Pi,0 6 0 1 16 0 0 11 4 8,46,16,0
+review,any,A,swap,Ar Ta Ge Ca Le Vi Li Sg Sc Pi,0 6 0 1 16 0 0 0 16 8,47,16,0
+review,any,A,best,Vi Ar Ta Ge Ca Le Sc Li Sg Pi,3 7 0 6 1 0 0 3 4 8,32,8,0
+review,any,A,cap3,,,,,0
+review,any,envelope,fixed,Ar Ta Ge Ca Le Vi Li Sc Sg Pi,0 6 0 1 16 0 0 9 4 8,44,16,0
+review,any,envelope,swap,Ar Ta Ge Ca Le Vi Li Sg Sc Pi,0 6 0 1 16 0 0 0 14 8,45,16,0
+review,any,envelope,best,Sc Ar Ta Ge Ca Le Vi Li Sg Pi,0 7 0 6 1 0 2 3 4 8,31,8,0
+review,any,envelope,cap3,,,,,0
+hull_review,any,A,fixed,Ar Ta Ge Ca Le Vi Li Sc Sg Pi,0 6 0 1 16 0 0 10 0 6,39,16,0
+hull_review,any,A,swap,Ar Ta Ge Ca Le Vi Li Sg Sc Pi,0 6 0 1 16 0 0 0 9 6,38,16,0
+hull_review,any,A,best,Vi Ar Ta Ge Ca Le Sc Sg Li Pi,3 7 0 6 1 0 0 0 1 6,24,7,0
+hull_review,any,A,cap3,,,,,0
+hull_review,any,envelope,fixed,Ar Ta Ge Ca Le Vi Li Sc Sg Pi,0 6 0 1 16 0 0 8 0 6,37,16,0
+hull_review,any,envelope,swap,Ar Ta Ge Ca Le Vi Li Sg Sc Pi,0 6 0 1 16 0 0 0 7 6,36,16,0
+hull_review,any,envelope,best,Sc Ar Ta Ge Ca Le Vi Sg Li Pi,0 7 0 6 1 0 2 0 1 6,23,7,0
+hull_review,any,envelope,cap3,,,,,0
