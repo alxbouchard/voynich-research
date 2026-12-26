@@ -43,8 +43,9 @@ def make_sites():
     with sourcezip() as ar:
         reader=csv.DictReader(io.TextIOWrapper(ar.open('glyph-map/letters.tsv'),encoding='utf-8'),delimiter='\t')
         for t in reader:
-            if not all(t[s].isnumeric() for s in ('x0','x1','y0','y1')):continue
-            bb=tuple(int(t[s]) for s in ('x0','x1','y0','y1'))
+            if not all(t[s].isnumeric() for s in ('x0','y0','x1','y1')):continue
+            bb=tuple(int(t[s]) for s in ('x0','y0','x1','y1'))
+            if not (bb[0]<bb[2] and bb[1]<bb[3]):continue
             q=t['word_id'];k=q.rsplit('.w',1)[0];im=t['image']
             if k not in z:continue
             line_id=(k,im)
@@ -97,6 +98,7 @@ def make_sites():
                 if oy is not None and .40*step<y-oy<=1.75*step:
                     r['status']='text_above';break
     if len({t['uid'] for t in trials})!=len(trials): raise ValueError('duplicate')
+    if len(trials)!=1155 or sum(r['status']=='tiny' for r in trials)!=1: raise ValueError('source dimensions check')
     table(OUT/'eligibility.csv',trials)
     print('sites',len(trials),Counter(t['status'] for t in trials))
     return trials
