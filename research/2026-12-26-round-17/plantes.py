@@ -61,7 +61,7 @@ def eligible(r,n):
     return int(10*max(r)<=n)
 
 
-def checks(allrows, cache):
+def checks(allrows, cache, distractors=('penn','rectos')):
     pairs = csvrows(STUDY/'resultats-complets/transfer.csv')
     if len(pairs)!=15:
         raise ValueError('expected fifteen distinct comparison sequences')
@@ -74,7 +74,7 @@ def checks(allrows, cache):
             raise ValueError('overlap or gap in queries')
         v = features([query[i+j] for i in idx for j in (0,2)],cache)
         h = features([query[i+j] for i in idx for j in (1,3)],cache)
-        keys = [target,'penn','rectos']
+        keys = [target,*distractors]
         galleries = {k:table(allrows,k) for k in keys}
         f = {k:features(galleries[k],cache) for k in keys}
         rv = {k:ranks(v,f[k]) for k in keys}
@@ -124,11 +124,11 @@ def queries(rows):
             yield 'bound',i,i+1
 
 
-def selection(rows,cache):
+def selection(rows,cache,galleries=KEYS):
     r = leaves(rows,'search')
     v = features(r,cache)
     out = []
-    for key in KEYS:
+    for key in galleries:
         items = table(rows,key)
         windows = starts(items,key)
         rk = ranks(v,features(items,cache))
@@ -190,7 +190,7 @@ def disjoint(a,b):
             and set(a['proposed'].split()).isdisjoint(b['proposed'].split()))
 
 
-def test(data,cache,out,locked):
+def test(data,cache,out,locked,galleries=KEYS,tests=6):
     v=leaves(data,'search')
     h=leaves(data,'held')
     if not all(a['match']==b['match'] and a['label'][:-1]==b['label'][:-1] for a,b in zip(v,h)):
@@ -199,7 +199,7 @@ def test(data,cache,out,locked):
     visible=features(v,cache)
     hidden=features(h,cache)
     first,passed,totals,seen=[],[],[],set()
-    for key in KEYS:
+    for key in galleries:
         items=table(data,key)
         g=features(items,cache)
         rv,rh=ranks(visible,g),ranks(hidden,g)
@@ -245,7 +245,7 @@ def test(data,cache,out,locked):
                                visible_pass=sum(t['visible'] for t in cases),primary=int(z[0]),
                                disjoint=int(distinct),permutations=len(m),ge_primary=ge,
                                tail_primary=round(ge/len(m),8),mean_primary=round(float(z.mean()),8),
-                               gate=int(distinct and ge*120<=len(m)),all_hits=int(c[0]),
+                               gate=int(distinct and ge*20*tests<=len(m)),all_hits=int(c[0]),
                                ge_all=int((c>=c[0]).sum()),tail_all=round(float((c>=c[0]).mean()),8),
                                mean_all=round(float(c.mean()),8)))
     fields='gallery order rectos j first_choice yale candidates ranks n'.split()

@@ -40,6 +40,13 @@ def inventory():
     return rows
 
 
+def addition():
+    items=csvrows(HOME / 'autres.csv')
+    if len({r['item'] for r in items})!=184 or len(items)!=184:
+        raise ValueError("extension size")
+    return items
+
+
 def require(p, digest):
     if p.is_symlink() or not p.is_file() or hashlib.sha256(p.read_bytes()).hexdigest()!=digest:
         raise ValueError(f'input missing or different: {p.name}')
@@ -52,7 +59,7 @@ def run():
     parser = argparse.ArgumentParser(description=__doc__)
     for key in ('weights','study_images','penn_images','cache'):
         parser.add_argument(key,type=Path)
-    parser.add_argument('stage',choices=['witnesses','search','held'])
+    parser.add_argument('stage',choices=['witnesses','search','held','extra'])
     args = parser.parse_args()
     torch.set_num_threads(2)
     src = STUDY / 'vision90.py'
@@ -63,20 +70,22 @@ def run():
     model = module.Small(args.weights)
     args.cache.mkdir(exist_ok=True,parents=True)
     inputs = [r for r in inventory() if r['status'] == ('available' if args.stage == 'witnesses' else args.stage)]
+    if args.stage=='extra':
+        inputs = addition()
     for i in range(0,len(inputs),8):
         batch = inputs[i:i+8]
         images = []
         for r in batch:
             k = r['book']
-            if not re.fullmatch(r'(?:(?:fi|ox|yale)-\d+|l419_\d+)',r['item']):
+            if not re.fullmatch(r'(?:(?:fi|ox|yale)-\d+|(?:l419|l46|pa1078|it149)_\d+)',r['item']):
                 raise ValueError('identifier')
-            p = (args.penn_images if k=='l419' else args.study_images) / (r['item']+'.jpg')
+            p = (args.penn_images if k not in ('yale','fi','ox') else args.study_images) / (r['item']+'.jpg')
             require(p,r['sha256'])
             with Image.open(p) as im:
                 im.draft('RGB',(420,420))
                 im = im.convert('RGB')
             w,h = im.size
-            images.append(im.crop([round(a*b) for a,b in zip(MARGINS[k],(w,h,w,h))]))
+            images.append(im.crop([round(a*b) for a,b in zip(MARGINS.get(k,MARGINS['fi']),(w,h,w,h))]))
         features = model.descriptor(images)[:,0]
         if features.shape != (len(batch),384) or not np.isfinite(features).all():
             raise ValueError('features')
