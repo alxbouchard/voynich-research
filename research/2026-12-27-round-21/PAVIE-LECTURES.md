@@ -1,0 +1,7 @@
+# Dépôt des deux lectures de Pavie avant comparaison
+
+Chaque lecteur IA a reçu 34 images en ordre différent, avec le bord haut (7,6 %) et le pied (8,4 %) retirés. Les deux ont vu les noms et rubriques du corps pour constituer le relevé de référence. Aucun n’a reçu les marques ni les numéros de Florence. Les deux utilisent la même famille de modèle.
+
+Le champ « kind » a été ajouté après lecture des deux CSV et contrôle d’ensemble des photographies, avant le calcul. Il distingue les départs textuels des légendes de dessins. Le lecteur A a saisi aussi huit numéros de légendes. Le lecteur B les signale dans ses notes et laisse le champ vide. Ces deux conventions sont conservées dans les données. Les vues 92–95, 115–117 et 122–125 sont hors des débuts de notices. La vue 115 contient la suite d’une notice, puis un dessin sous lequel figure la légende de *Consolida mediana*. Les débuts des notices des trois *Consolida* sont sur d’autres pages.
+
+Au milieu de la vue 113, une nouvelle initiale sans titre ni numéro visible est signalée par A et enregistrée avec « ? » par B. Elle ne permet aucun appariement. Les deux lecteurs enregistrent deux fois 54. Ils lisent respectivement « 46? » et « 46 » à la rubrique *Palma* de la vue 109. **Cette rubrique reste sans appariement.** Ma première lecture, « 45 » d’après la ressemblance de l’unité avec un 5 moderne, est donc à réexaminer en comparant les chiffres de la même main. Une nouvelle interprétation ne modifiera pas le calcul.
