@@ -1,0 +1,432 @@
+{
+  "L01": {
+    "site": 7,
+    "n": [
+      null,
+      0
+    ],
+    "choix": {
+      "A": {
+        "source": 9,
+        "texte": "Les eaux d’une salle et celles qui longent la façade se rejoignent avant la petite annexe. Le canal y fait un coude et ressort du côté où l’on entre directement depuis l’extérieur.",
+        "n": [
+          null,
+          0
+        ]
+      },
+      "B": {
+        "source": 2,
+        "texte": "La vidange d’une cuve traverse le mur et rejoint à angle droit le canal qui longe la paroi d’une petite salle. Un passage donne accès à cette salle par le côté opposé.",
+        "n": [
+          1,
+          0
+        ]
+      },
+      "C": {
+        "source": 6,
+        "texte": "Une cuve en abside se vide par une conduite oblique dans un canal qui reçoit aussi l’eau de la place. L’accès depuis la place est large, entre l’abside et la file de locaux voisins.",
+        "n": [
+          1,
+          0
+        ]
+      },
+      "D": {
+        "source": 0,
+        "texte": "Le conduit longeant la pièce étroite se divise en deux, une branche vers la cour et l’autre vers la salle voisine. Un passage coudé depuis la galerie dessert la petite pièce.",
+        "n": [
+          null,
+          0
+        ]
+      }
+    },
+    "attendu": "X",
+    "piege": "D"
+  },
+  "L02": {
+    "site": 10,
+    "n": [
+      0,
+      0
+    ],
+    "choix": {
+      "A": {
+        "source": 9,
+        "texte": "Les eaux d’une salle et celles qui longent la façade se rejoignent avant la petite annexe. Le canal y fait un coude et ressort du côté où l’on entre directement depuis l’extérieur.",
+        "n": [
+          null,
+          0
+        ]
+      },
+      "B": {
+        "source": 8,
+        "texte": "Le canal venant du bas à droite contourne la pièce presque carrée et ressort en haut du même côté. Une galerie rejoint la porte entre les deux angles, où la fine rigole s’interrompt.",
+        "n": [
+          0,
+          0
+        ]
+      },
+      "C": {
+        "source": 14,
+        "texte": "Le double trop-plein d’un bassin se partage au milieu du côté long d’une rigole et coule vers les deux bouts. Deux portes de la salle donnent sur le même couloir.",
+        "n": [
+          null,
+          0
+        ]
+      },
+      "D": {
+        "source": 0,
+        "texte": "L’eau arrive en biais, longe trois murs dans le grand canal et quitte la salle par une branche latérale à l’autre bout. Une fine rigole intérieure se termine par une petite cuvette ronde.",
+        "n": [
+          0,
+          0
+        ]
+      }
+    },
+    "attendu": "X",
+    "piege": "D"
+  },
+  "L03": {
+    "site": 6,
+    "n": [
+      1,
+      0
+    ],
+    "choix": {
+      "A": {
+        "source": 2,
+        "texte": "La vidange d’une cuve traverse le mur et rejoint à angle droit le canal qui longe la paroi d’une petite salle. Un passage donne accès à cette salle par le côté opposé.",
+        "n": [
+          1,
+          0
+        ]
+      },
+      "B": {
+        "source": 6,
+        "texte": "Une cuve en abside se vide par une conduite oblique dans un canal qui reçoit aussi l’eau de la place. L’accès depuis la place est large, entre l’abside et la file de locaux voisins.",
+        "n": [
+          1,
+          0
+        ]
+      },
+      "C": {
+        "source": 0,
+        "texte": "Depuis le canal où arrive l’eau de la place, une conduite oblique alimente une cuve en abside. Une ouverture extérieure donne accès à l’espace situé entre l’abside et les locaux voisins.",
+        "n": [
+          1,
+          0
+        ]
+      },
+      "D": {
+        "source": 1,
+        "texte": "Le drain d’une cuve franchit une petite salle en diagonale, tourne contre le mur et le traverse. Des marches donnent accès à la cuve sur un bord latéral.",
+        "n": [
+          1,
+          0
+        ]
+      }
+    },
+    "attendu": "B",
+    "piege": "C"
+  },
+  "L04": {
+    "site": 1,
+    "n": [
+      1,
+      0
+    ],
+    "choix": {
+      "A": {
+        "source": 6,
+        "texte": "Une cuve en abside se vide par une conduite oblique dans un canal qui reçoit aussi l’eau de la place. L’accès depuis la place est large, entre l’abside et la file de locaux voisins.",
+        "n": [
+          1,
+          0
+        ]
+      },
+      "B": {
+        "source": 0,
+        "texte": "Le conduit traverse le mur, tourne et coupe la petite salle en diagonale pour alimenter une cuve. Le bassin a un accès à degrés sur un bord latéral.",
+        "n": [
+          1,
+          0
+        ]
+      },
+      "C": {
+        "source": 1,
+        "texte": "Le drain d’une cuve franchit une petite salle en diagonale, tourne contre le mur et le traverse. Des marches donnent accès à la cuve sur un bord latéral.",
+        "n": [
+          1,
+          0
+        ]
+      },
+      "D": {
+        "source": 2,
+        "texte": "La vidange d’une cuve traverse le mur et rejoint à angle droit le canal qui longe la paroi d’une petite salle. Un passage donne accès à cette salle par le côté opposé.",
+        "n": [
+          1,
+          0
+        ]
+      }
+    },
+    "attendu": "C",
+    "piege": "B"
+  },
+  "L05": {
+    "site": 5,
+    "n": [
+      4,
+      0
+    ],
+    "choix": {
+      "A": {
+        "source": 12,
+        "texte": "Deux départs voisins d’un réservoir vont vers la chauffe. Un autre rejoint séparément la fontaine de la salle. Une piste de puisage circulaire s’organise à côté du puits.",
+        "n": [
+          null,
+          0
+        ]
+      },
+      "B": {
+        "source": 4,
+        "texte": "Les vidanges des bains se rejoignent dans un collecteur extérieur. Trois cuves occupent la salle du fond, deux une autre, deux se font face dans la petite cour et une borde la cour à colonnes.",
+        "n": [
+          8,
+          0
+        ]
+      },
+      "C": {
+        "source": 3,
+        "texte": "Un distributeur mural envoie l’eau vers deux grands bains voisins, l’un rond et l’autre rectangulaire. Quatre petites cuves sont logées dans l’épaisseur du mur qui entoure le bain rond.",
+        "n": [
+          6,
+          0
+        ]
+      },
+      "D": {
+        "source": 0,
+        "texte": "Deux bains presque carrés se vident latéralement dans la même petite réserve extérieure. On y descend par des marches depuis le passage. Deux autres bains, l’un petit et l’autre rond, se trouvent à côté.",
+        "n": [
+          4,
+          0
+        ]
+      }
+    },
+    "attendu": "X",
+    "piege": "D"
+  },
+  "L06": {
+    "site": 4,
+    "n": [
+      8,
+      0
+    ],
+    "choix": {
+      "A": {
+        "source": 3,
+        "texte": "Un distributeur mural envoie l’eau vers deux grands bains voisins, l’un rond et l’autre rectangulaire. Quatre petites cuves sont logées dans l’épaisseur du mur qui entoure le bain rond.",
+        "n": [
+          6,
+          0
+        ]
+      },
+      "B": {
+        "source": 5,
+        "texte": "Une petite réserve extérieure alimente par le flanc deux bains presque carrés. Un passage commun donne accès aux deux par des marches. Un petit bain prolonge le second et un autre bain est rond.",
+        "n": [
+          4,
+          0
+        ]
+      },
+      "C": {
+        "source": 4,
+        "texte": "Les vidanges des bains se rejoignent dans un collecteur extérieur. Trois cuves occupent la salle du fond, deux une autre, deux se font face dans la petite cour et une borde la cour à colonnes.",
+        "n": [
+          8,
+          0
+        ]
+      },
+      "D": {
+        "source": 0,
+        "texte": "Un conduit extérieur se ramifie pour distribuer l’eau aux bains. Trois cuves occupent la salle éloignée, deux une seconde salle, deux se font face et une dernière est en retrait sur le bord de la cour à portique.",
+        "n": [
+          8,
+          0
+        ]
+      }
+    },
+    "attendu": "C",
+    "piege": "D"
+  },
+  "L07": {
+    "site": 8,
+    "n": [
+      0,
+      0
+    ],
+    "choix": {
+      "A": {
+        "source": 0,
+        "texte": "Le canal venant du haut à droite contourne la pièce presque carrée et ressort en bas du même côté. Une rigole mince longe le bord intérieur et s’arrête près du seuil de la galerie.",
+        "n": [
+          0,
+          0
+        ]
+      },
+      "B": {
+        "source": 10,
+        "texte": "Une arrivée latérale rejoint le grand canal qui longe trois murs et ressort en biais à l’autre bout. Une rigole plus fine longe l’intérieur et se termine par une petite cuvette ronde.",
+        "n": [
+          0,
+          0
+        ]
+      },
+      "C": {
+        "source": 9,
+        "texte": "Les eaux d’une salle et celles qui longent la façade se rejoignent avant la petite annexe. Le canal y fait un coude et ressort du côté où l’on entre directement depuis l’extérieur.",
+        "n": [
+          null,
+          0
+        ]
+      },
+      "D": {
+        "source": 8,
+        "texte": "Le canal venant du bas à droite contourne la pièce presque carrée et ressort en haut du même côté. Une galerie rejoint la porte entre les deux angles, où la fine rigole s’interrompt.",
+        "n": [
+          0,
+          0
+        ]
+      }
+    },
+    "attendu": "D",
+    "piege": "A"
+  },
+  "L08": {
+    "site": 2,
+    "n": [
+      1,
+      0
+    ],
+    "choix": {
+      "A": {
+        "source": 0,
+        "texte": "Depuis le canal longeant la paroi, une dérivation à angle droit traverse le mur pour remplir une cuve. Un passage étroit donne accès à la salle sur le côté opposé.",
+        "n": [
+          1,
+          0
+        ]
+      },
+      "B": {
+        "source": 11,
+        "texte": "Une conduite oblique apporte l’eau à une cuve sous la dalle d’un angle coupé. L’évacuation est à l’autre extrémité. Des degrés descendent dans la cuve sur les quatre côtés.",
+        "n": [
+          1,
+          0
+        ]
+      },
+      "C": {
+        "source": 6,
+        "texte": "Une cuve en abside se vide par une conduite oblique dans un canal qui reçoit aussi l’eau de la place. L’accès depuis la place est large, entre l’abside et la file de locaux voisins.",
+        "n": [
+          1,
+          0
+        ]
+      },
+      "D": {
+        "source": 1,
+        "texte": "Le drain d’une cuve franchit une petite salle en diagonale, tourne contre le mur et le traverse. Des marches donnent accès à la cuve sur un bord latéral.",
+        "n": [
+          1,
+          0
+        ]
+      }
+    },
+    "attendu": "X",
+    "piege": "A"
+  },
+  "L09": {
+    "site": 9,
+    "n": [
+      null,
+      0
+    ],
+    "choix": {
+      "A": {
+        "source": 8,
+        "texte": "Le canal venant du bas à droite contourne la pièce presque carrée et ressort en haut du même côté. Une galerie rejoint la porte entre les deux angles, où la fine rigole s’interrompt.",
+        "n": [
+          0,
+          0
+        ]
+      },
+      "B": {
+        "source": 6,
+        "texte": "Une cuve en abside se vide par une conduite oblique dans un canal qui reçoit aussi l’eau de la place. L’accès depuis la place est large, entre l’abside et la file de locaux voisins.",
+        "n": [
+          1,
+          0
+        ]
+      },
+      "C": {
+        "source": 7,
+        "texte": "Le drain de la cour et celui d’une salle voisine se rejoignent en bordure d’une pièce étroite. Depuis la galerie de la cour, un passage coudé donne accès à cette pièce.",
+        "n": [
+          null,
+          0
+        ]
+      },
+      "D": {
+        "source": 0,
+        "texte": "Le canal entre à côté de la porte extérieure, fait un coude dans la petite annexe puis se divise vers la façade et vers une salle. On y accède directement depuis l’espace extérieur.",
+        "n": [
+          null,
+          0
+        ]
+      }
+    },
+    "attendu": "X",
+    "piege": "D"
+  },
+  "L10": {
+    "site": 3,
+    "n": [
+      6,
+      0
+    ],
+    "choix": {
+      "A": {
+        "source": 0,
+        "texte": "Deux grands bains voisins, l’un rectangulaire et l’autre circulaire, se déversent dans le même collecteur mural. Quatre petites cuves sont réparties face à face dans des alcôves autour du bain circulaire.",
+        "n": [
+          6,
+          0
+        ]
+      },
+      "B": {
+        "source": 5,
+        "texte": "Une petite réserve extérieure alimente par le flanc deux bains presque carrés. Un passage commun donne accès aux deux par des marches. Un petit bain prolonge le second et un autre bain est rond.",
+        "n": [
+          4,
+          0
+        ]
+      },
+      "C": {
+        "source": 3,
+        "texte": "Un distributeur mural envoie l’eau vers deux grands bains voisins, l’un rond et l’autre rectangulaire. Quatre petites cuves sont logées dans l’épaisseur du mur qui entoure le bain rond.",
+        "n": [
+          6,
+          0
+        ]
+      },
+      "D": {
+        "source": 4,
+        "texte": "Les vidanges des bains se rejoignent dans un collecteur extérieur. Trois cuves occupent la salle du fond, deux une autre, deux se font face dans la petite cour et une borde la cour à colonnes.",
+        "n": [
+          8,
+          0
+        ]
+      }
+    },
+    "attendu": "C",
+    "piege": "A"
+  }
+}
