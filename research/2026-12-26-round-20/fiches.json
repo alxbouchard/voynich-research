@@ -1,0 +1,182 @@
+[
+  {
+    "nom": "Stahl",
+    "vue": 1,
+    "bains": 1,
+    "voisins": [
+      2,
+      6,
+      11
+    ],
+    "texte": "Le drain d’une cuve franchit une petite salle en diagonale, tourne contre le mur et le traverse. Des marches donnent accès à la cuve sur un bord latéral.",
+    "montage": "Le conduit traverse le mur, tourne et coupe la petite salle en diagonale pour alimenter une cuve. Le bassin a un accès à degrés sur un bord latéral.",
+    "ancrage": "01 + 11. Retourner la vidange oblique de la cuve. Accès par degrés, commun avec 11, emplacement de 01.",
+    "bains_montage": 1
+  },
+  {
+    "nom": "Wasserliesch",
+    "vue": 1,
+    "bains": 1,
+    "voisins": [
+      1,
+      6,
+      11
+    ],
+    "texte": "La vidange d’une cuve traverse le mur et rejoint à angle droit le canal qui longe la paroi d’une petite salle. Un passage donne accès à cette salle par le côté opposé.",
+    "montage": "Depuis le canal longeant la paroi, une dérivation à angle droit traverse le mur pour remplir une cuve. Un passage étroit donne accès à la salle sur le côté opposé.",
+    "ancrage": "02 + 01. Retourner le tuyau transversal de vidange. Passage étroit emprunté à 01, position conservée.",
+    "bains_montage": 1
+  },
+  {
+    "nom": "Khenchela",
+    "vue": 6,
+    "bains": 6,
+    "voisins": [
+      5,
+      4,
+      12
+    ],
+    "texte": "Un distributeur mural envoie l’eau vers deux grands bains voisins, l’un rond et l’autre rectangulaire. Quatre petites cuves sont logées dans l’épaisseur du mur qui entoure le bain rond.",
+    "montage": "Deux grands bains voisins, l’un rectangulaire et l’autre circulaire, se déversent dans le même collecteur mural. Quatre petites cuves sont réparties face à face dans des alcôves autour du bain circulaire.",
+    "ancrage": "03 + 04. Retourner les branches précisément situées au distributeur mural j. Alcôves en vis-à-vis de 04, nombre et forme de 03.",
+    "bains_montage": 6
+  },
+  {
+    "nom": "Taposiris Magna",
+    "vue": 8,
+    "bains": 8,
+    "voisins": [
+      3,
+      5,
+      13
+    ],
+    "texte": "Les vidanges des bains se rejoignent dans un collecteur extérieur. Trois cuves occupent la salle du fond, deux une autre, deux se font face dans la petite cour et une borde la cour à colonnes.",
+    "montage": "Un conduit extérieur se ramifie pour distribuer l’eau aux bains. Trois cuves occupent la salle éloignée, deux une seconde salle, deux se font face et une dernière est en retrait sur le bord de la cour à portique.",
+    "ancrage": "04 + 13. Retourner le collecteur extérieur commun. Cour à portique bordant un bain, motif partagé avec 13.",
+    "bains_montage": 8
+  },
+  {
+    "nom": "Barèges",
+    "vue": 4,
+    "bains": 4,
+    "voisins": [
+      3,
+      4,
+      12
+    ],
+    "texte": "Une petite réserve extérieure alimente par le flanc deux bains presque carrés. Un passage commun donne accès aux deux par des marches. Un petit bain prolonge le second et un autre bain est rond.",
+    "montage": "Deux bains presque carrés se vident latéralement dans la même petite réserve extérieure. On y descend par des marches depuis le passage. Deux autres bains, l’un petit et l’autre rond, se trouvent à côté.",
+    "ancrage": "05 + 11. Retourner l'alimentation par le flanc, canal K et tuyau C côté réservoir. Accès à degrés des bains, également attesté en 11.",
+    "bains_montage": 4
+  },
+  {
+    "nom": "Bliesbruck",
+    "vue": 1,
+    "bains": 1,
+    "voisins": [
+      1,
+      2,
+      7
+    ],
+    "texte": "Une cuve en abside se vide par une conduite oblique dans un canal qui reçoit aussi l’eau de la place. L’accès depuis la place est large, entre l’abside et la file de locaux voisins.",
+    "montage": "Depuis le canal où arrive l’eau de la place, une conduite oblique alimente une cuve en abside. Une ouverture extérieure donne accès à l’espace situé entre l’abside et les locaux voisins.",
+    "ancrage": "06 + 09. Retourner la vidange de l'abside. Accès extérieur de 09 avec le voisinage de 06.",
+    "bains_montage": 1
+  },
+  {
+    "nom": "Buoux",
+    "vue": null,
+    "bains": null,
+    "voisins": [
+      9,
+      6,
+      2
+    ],
+    "texte": "Le drain de la cour et celui d’une salle voisine se rejoignent en bordure d’une pièce étroite. Depuis la galerie de la cour, un passage coudé donne accès à cette pièce.",
+    "montage": "Le conduit longeant la pièce étroite se divise en deux, une branche vers la cour et l’autre vers la salle voisine. Un passage coudé depuis la galerie dessert la petite pièce.",
+    "ancrage": "07 + 08. Inverser la jonction des deux eaux. Accès depuis une galerie, commun avec 08, coude de 07.",
+    "bains_montage": null
+  },
+  {
+    "nom": "Chassenon",
+    "vue": 0,
+    "bains": 0,
+    "voisins": [
+      10,
+      9,
+      14
+    ],
+    "texte": "Le canal venant du bas à droite contourne la pièce presque carrée et ressort en haut du même côté. Une galerie rejoint la porte entre les deux angles, où la fine rigole s’interrompt.",
+    "montage": "Le canal venant du haut à droite contourne la pièce presque carrée et ressort en bas du même côté. Une rigole mince longe le bord intérieur et s’arrête près du seuil de la galerie.",
+    "ancrage": "08 + 10. Échanger entrée et sortie de la ceinture de la pièce, dans l'orientation du détail. Rigole intérieure de 10 et seuil de 08.",
+    "bains_montage": 0
+  },
+  {
+    "nom": "Gaujac",
+    "vue": null,
+    "bains": null,
+    "voisins": [
+      7,
+      6,
+      8
+    ],
+    "texte": "Les eaux d’une salle et celles qui longent la façade se rejoignent avant la petite annexe. Le canal y fait un coude et ressort du côté où l’on entre directement depuis l’extérieur.",
+    "montage": "Le canal entre à côté de la porte extérieure, fait un coude dans la petite annexe puis se divise vers la façade et vers une salle. On y accède directement depuis l’espace extérieur.",
+    "ancrage": "09 + 06. Inverser le passage dans l'annexe du premier état et sa jonction en amont. Ouverture sur le dehors comme en 06.",
+    "bains_montage": null
+  },
+  {
+    "nom": "Nice",
+    "vue": 0,
+    "bains": 0,
+    "voisins": [
+      8,
+      9,
+      14
+    ],
+    "texte": "Une arrivée latérale rejoint le grand canal qui longe trois murs et ressort en biais à l’autre bout. Une rigole plus fine longe l’intérieur et se termine par une petite cuvette ronde.",
+    "montage": "L’eau arrive en biais, longe trois murs dans le grand canal et quitte la salle par une branche latérale à l’autre bout. Une fine rigole intérieure se termine par une petite cuvette ronde.",
+    "ancrage": "10 + 08. Échanger amont et aval du grand canal. Reprendre la rigole intérieure de 08 et le réceptacle de 10.",
+    "bains_montage": 0
+  },
+  {
+    "nom": "Bath",
+    "vue": 1,
+    "bains": 1,
+    "voisins": [],
+    "texte": "Une conduite oblique apporte l’eau à une cuve sous la dalle d’un angle coupé. L’évacuation est à l’autre extrémité. Des degrés descendent dans la cuve sur les quatre côtés.",
+    "montage": null,
+    "ancrage": "R1, Davis, pl. V, p. 24–27.",
+    "bains_montage": null
+  },
+  {
+    "nom": "Hammam al-Sarah",
+    "vue": null,
+    "bains": null,
+    "voisins": [],
+    "texte": "Deux départs voisins d’un réservoir vont vers la chauffe. Un autre rejoint séparément la fontaine de la salle. Une piste de puisage circulaire s’organise à côté du puits.",
+    "montage": null,
+    "ancrage": "R3, Arce §50, fig. 13.",
+    "bains_montage": null
+  },
+  {
+    "nom": "Saint-Bertrand-de-Comminges",
+    "vue": 3,
+    "bains": 3,
+    "voisins": [],
+    "texte": "Deux cuves opposées et une piscine de cour se vident vers le même canal, qui tourne à angle droit dans une pièce allongée. On y entre par le petit côté depuis le portique.",
+    "montage": null,
+    "ancrage": "R5, Bouet §793 et §795, fig. 220.",
+    "bains_montage": null
+  },
+  {
+    "nom": "Saint-Romain-en-Gal",
+    "vue": null,
+    "bains": null,
+    "voisins": [],
+    "texte": "Le double trop-plein d’un bassin se partage au milieu du côté long d’une rigole et coule vers les deux bouts. Deux portes de la salle donnent sur le même couloir.",
+    "montage": null,
+    "ancrage": "R6, Bouet §§474, 480, fig. 185.",
+    "bains_montage": null
+  }
+]
