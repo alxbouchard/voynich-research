@@ -34,3 +34,7 @@ Les trois séries sont fixées sans inspection de leurs résultats et seront rap
 Les lecteurs IA partagent une technologie et ne constituent pas une expertise humaine. Séparer les champs par masques matériels et/ou par répartition entre lecteurs ne disposant que de la série à transcrire. Fixer les colonnes et les rattachements avant de calculer les scores. Identifier ce qui a pu être vu en clair et signaler les répétitions, les regroupements et les exceptions. Les corrections de pure saisie sont journalisées. Les titres approximatifs ne sont pas des éditions diplomatiques. En cas d'incertitude de cible, l'adresse ne tranche jamais.
 
 Aucun des trois recueils ordonnés ne présente des dessins de plantes avec leurs adresses. Même une réussite sur les trois ne lèverait donc pas à elle seule la condition botanique initiale.
+
+### Précision matérielle avant téléchargement du lot d'évaluation
+
+Dans W213, une ouverture montre le verso du feuillet précédent et le recto du suivant. Les exemples publics comprennent l'ouverture 167. La face gauche de 168 appartient donc au même feuillet que la droite de 167. Les quatre faces 168–169 restent documentées. La série strictement réservée sera celle des **deux feuillets entiers** (droite de 168, les deux faces de 169, gauche de 170, dont aucune face n'a été inspectée), par application de la règle des feuillets entiers. Donner aussi le résultat des quatre faces 168–169 sans le promouvoir au rang de confirmation supplémentaire. Aucun choix entre les résultats. Ne pas lire la face droite de 170 pour ce test.
