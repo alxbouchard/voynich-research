@@ -1,0 +1,679 @@
+{
+  "Trinity": {
+    "O.1.9": {
+      "earlier": [
+        0,
+        60
+      ],
+      "later": [
+        30,
+        30
+      ],
+      "multiple": 3,
+      "field_pass": true,
+      "distinct_checked": [
+        "128",
+        "155",
+        "157",
+        "159",
+        "9"
+      ],
+      "thematic": 4,
+      "lexical": 3,
+      "field_with_thematic": true,
+      "field_with_lexical": false
+    },
+    "O.2.5": {
+      "entries": 59,
+      "simple": 50,
+      "adjacent_repeats": [
+        [
+          "149",
+          "167",
+          "168"
+        ]
+      ]
+    }
+  },
+  "W7022": {
+    "entries": 81,
+    "destinations": 38,
+    "known": 80,
+    "simple": 80,
+    "abstentions": 1,
+    "pairs": {
+      "verifiable": 3160,
+      "same": 61,
+      "predicted_same": 61,
+      "matched": 61,
+      "false_merge": 0,
+      "false_split": 0,
+      "miss_abstain": 0,
+      "unknown_target": 80,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "adjacent": {
+      "verifiable": 78,
+      "unscored": 2,
+      "changes": 36,
+      "changes_found": 34,
+      "changes_invented": 0,
+      "changes_missed": 0,
+      "abstain_change": 2,
+      "abstain_same": 0,
+      "same_found": 42,
+      "same_runs": [
+        26,
+        26
+      ],
+      "change_runs": [
+        25,
+        26
+      ],
+      "multi_change_runs": 6,
+      "multi_change_hits": 5
+    },
+    "score": 0.9807692307692307,
+    "regular": 0.3269230769230769,
+    "all_change": 0.5,
+    "gain": 0.4807692307692308,
+    "null": {
+      "blocks": 38,
+      "rotation_ge": 0,
+      "rotations": 37,
+      "rotation_fraction": 0.0,
+      "shuffle_ge": 0,
+      "shuffles": 9999,
+      "shuffle_corrected": 0.0001
+    },
+    "minimum_missing": [],
+    "criteria_missed": [],
+    "decision": "pass"
+  },
+  "W7022_chapter": {
+    "entries": 81,
+    "destinations": 38,
+    "known": 80,
+    "simple": 81,
+    "abstentions": 0,
+    "pairs": {
+      "verifiable": 3160,
+      "same": 61,
+      "predicted_same": 0,
+      "matched": 0,
+      "false_merge": 0,
+      "false_split": 61,
+      "miss_abstain": 0,
+      "unknown_target": 80,
+      "precision": null,
+      "recall": 0.0
+    },
+    "adjacent": {
+      "verifiable": 78,
+      "unscored": 2,
+      "changes": 36,
+      "changes_found": 36,
+      "changes_invented": 42,
+      "changes_missed": 0,
+      "abstain_change": 0,
+      "abstain_same": 0,
+      "same_found": 0,
+      "same_runs": [
+        0,
+        26
+      ],
+      "change_runs": [
+        26,
+        26
+      ],
+      "multi_change_runs": 6,
+      "multi_change_hits": 6
+    },
+    "score": 0.5,
+    "regular": 0.3269230769230769,
+    "all_change": 0.5,
+    "gain": 0.0,
+    "null": {
+      "blocks": 81,
+      "rotation_ge": 80,
+      "rotations": 80,
+      "rotation_fraction": 1.0,
+      "shuffle_ge": 9999,
+      "shuffles": 9999,
+      "shuffle_corrected": 1.0
+    },
+    "minimum_missing": [],
+    "criteria_missed": [
+      "precision",
+      "recall",
+      "score",
+      "gain",
+      "rotations",
+      "shuffles"
+    ],
+    "decision": "fail"
+  },
+  "W213": {
+    "entries": 91,
+    "destinations": 48,
+    "known": 91,
+    "simple": 85,
+    "abstentions": 6,
+    "pairs": {
+      "verifiable": 4095,
+      "same": 55,
+      "predicted_same": 50,
+      "matched": 49,
+      "false_merge": 1,
+      "false_split": 1,
+      "miss_abstain": 5,
+      "unknown_target": 0,
+      "precision": 0.98,
+      "recall": 0.8909090909090909
+    },
+    "adjacent": {
+      "verifiable": 90,
+      "unscored": 0,
+      "changes": 47,
+      "changes_found": 39,
+      "changes_invented": 1,
+      "changes_missed": 1,
+      "abstain_change": 7,
+      "abstain_same": 4,
+      "same_found": 38,
+      "same_runs": [
+        27,
+        32
+      ],
+      "change_runs": [
+        25,
+        32
+      ],
+      "multi_change_runs": 12,
+      "multi_change_hits": 9
+    },
+    "score": 0.8125,
+    "regular": 0.453125,
+    "all_change": 0.5,
+    "gain": 0.3125,
+    "null": {
+      "blocks": 52,
+      "rotation_ge": 0,
+      "rotations": 51,
+      "rotation_fraction": 0.0,
+      "shuffle_ge": 0,
+      "shuffles": 9999,
+      "shuffle_corrected": 0.0001
+    },
+    "minimum_missing": [],
+    "criteria_missed": [],
+    "decision": "pass"
+  },
+  "W1825": {
+    "entries": 73,
+    "destinations": 42,
+    "known": 72,
+    "simple": 73,
+    "abstentions": 0,
+    "pairs": {
+      "verifiable": 2556,
+      "same": 33,
+      "predicted_same": 33,
+      "matched": 33,
+      "false_merge": 0,
+      "false_split": 0,
+      "miss_abstain": 0,
+      "unknown_target": 72,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "adjacent": {
+      "verifiable": 71,
+      "unscored": 1,
+      "changes": 43,
+      "changes_found": 43,
+      "changes_invented": 0,
+      "changes_missed": 0,
+      "abstain_change": 0,
+      "abstain_same": 0,
+      "same_found": 28,
+      "same_runs": [
+        25,
+        25
+      ],
+      "change_runs": [
+        26,
+        26
+      ],
+      "multi_change_runs": 6,
+      "multi_change_hits": 6
+    },
+    "score": 1.0,
+    "regular": 0.5676923076923077,
+    "all_change": 0.5,
+    "gain": 0.4323076923076923,
+    "null": {
+      "blocks": 45,
+      "rotation_ge": 0,
+      "rotations": 44,
+      "rotation_fraction": 0.0,
+      "shuffle_ge": 0,
+      "shuffles": 9999,
+      "shuffle_corrected": 0.0001
+    },
+    "minimum_missing": [],
+    "criteria_missed": [],
+    "decision": "pass"
+  },
+  "W702": {
+    "entries": 59,
+    "destinations": 25,
+    "known": 51,
+    "simple": 59,
+    "abstentions": 0,
+    "pairs": {
+      "verifiable": 1275,
+      "same": 54,
+      "predicted_same": 56,
+      "matched": 53,
+      "false_merge": 3,
+      "false_split": 1,
+      "miss_abstain": 0,
+      "unknown_target": 436,
+      "precision": 0.9464285714285714,
+      "recall": 0.9814814814814815
+    },
+    "minimum_missing": [
+      "targets_90"
+    ],
+    "criteria_missed": [],
+    "decision": "insufficient"
+  },
+  "Florence": {
+    "entries": 96,
+    "destinations": 29,
+    "known": 85,
+    "simple": 86,
+    "abstentions": 10,
+    "pairs": {
+      "verifiable": 3570,
+      "same": 94,
+      "predicted_same": 83,
+      "matched": 81,
+      "false_merge": 2,
+      "false_split": 3,
+      "miss_abstain": 10,
+      "unknown_target": 990,
+      "precision": 0.9759036144578314,
+      "recall": 0.8617021276595744
+    },
+    "adjacent": {
+      "verifiable": 75,
+      "unscored": 20,
+      "changes": 24,
+      "changes_found": 20,
+      "changes_invented": 1,
+      "changes_missed": 1,
+      "abstain_change": 3,
+      "abstain_same": 6,
+      "same_found": 44,
+      "same_runs": [
+        20,
+        26
+      ],
+      "change_runs": [
+        20,
+        24
+      ],
+      "multi_change_runs": 0,
+      "multi_change_hits": 0
+    },
+    "score": 0.8012820512820513,
+    "regular": 0.3173076923076923,
+    "all_change": 0.5,
+    "gain": 0.30128205128205127,
+    "null": {
+      "blocks": 45,
+      "rotation_ge": 0,
+      "rotations": 44,
+      "rotation_fraction": 0.0,
+      "shuffle_ge": 0,
+      "shuffles": 9999,
+      "shuffle_corrected": 0.0001
+    },
+    "minimum_missing": [
+      "targets_90",
+      "marks_90"
+    ],
+    "criteria_missed": [],
+    "decision": "insufficient"
+  },
+  "Florence_crop": {
+    "entries": 96,
+    "destinations": 29,
+    "known": 85,
+    "simple": 85,
+    "abstentions": 11,
+    "pairs": {
+      "verifiable": 3570,
+      "same": 94,
+      "predicted_same": 80,
+      "matched": 78,
+      "false_merge": 2,
+      "false_split": 3,
+      "miss_abstain": 13,
+      "unknown_target": 990,
+      "precision": 0.975,
+      "recall": 0.8297872340425532
+    },
+    "adjacent": {
+      "verifiable": 75,
+      "unscored": 20,
+      "changes": 24,
+      "changes_found": 20,
+      "changes_invented": 1,
+      "changes_missed": 1,
+      "abstain_change": 3,
+      "abstain_same": 8,
+      "same_found": 42,
+      "same_runs": [
+        19,
+        26
+      ],
+      "change_runs": [
+        20,
+        24
+      ],
+      "multi_change_runs": 0,
+      "multi_change_hits": 0
+    },
+    "score": 0.782051282051282,
+    "regular": 0.3173076923076923,
+    "all_change": 0.5,
+    "gain": 0.28205128205128205,
+    "null": {
+      "blocks": 49,
+      "rotation_ge": 0,
+      "rotations": 48,
+      "rotation_fraction": 0.0,
+      "shuffle_ge": 0,
+      "shuffles": 9999,
+      "shuffle_corrected": 0.0001
+    },
+    "minimum_missing": [
+      "targets_90",
+      "marks_90"
+    ],
+    "criteria_missed": [
+      "score"
+    ],
+    "decision": "insufficient"
+  },
+  "W213_openings": {
+    "entries": 90,
+    "destinations": 49,
+    "known": 90,
+    "simple": 88,
+    "abstentions": 2,
+    "pairs": {
+      "verifiable": 4005,
+      "same": 51,
+      "predicted_same": 52,
+      "matched": 49,
+      "false_merge": 3,
+      "false_split": 1,
+      "miss_abstain": 1,
+      "unknown_target": 0,
+      "precision": 0.9423076923076923,
+      "recall": 0.9607843137254902
+    },
+    "adjacent": {
+      "verifiable": 89,
+      "unscored": 0,
+      "changes": 48,
+      "changes_found": 43,
+      "changes_invented": 1,
+      "changes_missed": 2,
+      "abstain_change": 3,
+      "abstain_same": 1,
+      "same_found": 39,
+      "same_runs": [
+        30,
+        32
+      ],
+      "change_runs": [
+        29,
+        33
+      ],
+      "multi_change_runs": 11,
+      "multi_change_hits": 9
+    },
+    "score": 0.9081439393939394,
+    "regular": 0.38446969696969696,
+    "all_change": 0.5,
+    "gain": 0.4081439393939394,
+    "null": {
+      "blocks": 49,
+      "rotation_ge": 0,
+      "rotations": 48,
+      "rotation_fraction": 0.0,
+      "shuffle_ge": 0,
+      "shuffles": 9999,
+      "shuffle_corrected": 0.0001
+    },
+    "minimum_missing": [],
+    "criteria_missed": [],
+    "decision": "pass"
+  },
+  "W213_first": {
+    "entries": 91,
+    "destinations": 48,
+    "known": 91,
+    "simple": 85,
+    "abstentions": 6,
+    "pairs": {
+      "verifiable": 4095,
+      "same": 55,
+      "predicted_same": 50,
+      "matched": 49,
+      "false_merge": 1,
+      "false_split": 1,
+      "miss_abstain": 5,
+      "unknown_target": 0,
+      "precision": 0.98,
+      "recall": 0.8909090909090909
+    },
+    "adjacent": {
+      "verifiable": 90,
+      "unscored": 0,
+      "changes": 47,
+      "changes_found": 39,
+      "changes_invented": 1,
+      "changes_missed": 1,
+      "abstain_change": 7,
+      "abstain_same": 4,
+      "same_found": 38,
+      "same_runs": [
+        27,
+        32
+      ],
+      "change_runs": [
+        25,
+        32
+      ],
+      "multi_change_runs": 12,
+      "multi_change_hits": 9
+    },
+    "score": 0.8125,
+    "regular": 0.453125,
+    "all_change": 0.5,
+    "gain": 0.3125,
+    "null": {
+      "blocks": 52,
+      "rotation_ge": 0,
+      "rotations": 51,
+      "rotation_fraction": 0.0,
+      "shuffle_ge": 0,
+      "shuffles": 9999,
+      "shuffle_corrected": 0.0001
+    },
+    "minimum_missing": [],
+    "criteria_missed": [],
+    "decision": "pass"
+  },
+  "W213_exact": {
+    "entries": 91,
+    "destinations": 35,
+    "known": 56,
+    "simple": 85,
+    "abstentions": 6,
+    "pairs": {
+      "verifiable": 1540,
+      "same": 26,
+      "predicted_same": 26,
+      "matched": 26,
+      "false_merge": 0,
+      "false_split": 0,
+      "miss_abstain": 0,
+      "unknown_target": 2555,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "adjacent": {
+      "verifiable": 37,
+      "unscored": 53,
+      "changes": 18,
+      "changes_found": 18,
+      "changes_invented": 0,
+      "changes_missed": 0,
+      "abstain_change": 0,
+      "abstain_same": 0,
+      "same_found": 19,
+      "same_runs": [
+        15,
+        15
+      ],
+      "change_runs": [
+        13,
+        13
+      ],
+      "multi_change_runs": 4,
+      "multi_change_hits": 4
+    },
+    "score": 1.0,
+    "regular": 0.3871794871794872,
+    "all_change": 0.5,
+    "gain": 0.5,
+    "minimum_missing": [
+      "targets_90"
+    ],
+    "criteria_missed": [],
+    "decision": "descriptive"
+  },
+  "W1825_first": {
+    "entries": 73,
+    "destinations": 42,
+    "known": 72,
+    "simple": 73,
+    "abstentions": 0,
+    "pairs": {
+      "verifiable": 2556,
+      "same": 33,
+      "predicted_same": 33,
+      "matched": 33,
+      "false_merge": 0,
+      "false_split": 0,
+      "miss_abstain": 0,
+      "unknown_target": 72,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "adjacent": {
+      "verifiable": 71,
+      "unscored": 1,
+      "changes": 43,
+      "changes_found": 43,
+      "changes_invented": 0,
+      "changes_missed": 0,
+      "abstain_change": 0,
+      "abstain_same": 0,
+      "same_found": 28,
+      "same_runs": [
+        25,
+        25
+      ],
+      "change_runs": [
+        26,
+        26
+      ],
+      "multi_change_runs": 6,
+      "multi_change_hits": 6
+    },
+    "score": 1.0,
+    "regular": 0.5676923076923077,
+    "all_change": 0.5,
+    "gain": 0.4323076923076923,
+    "null": {
+      "blocks": 45,
+      "rotation_ge": 0,
+      "rotations": 44,
+      "rotation_fraction": 0.0,
+      "shuffle_ge": 0,
+      "shuffles": 9999,
+      "shuffle_corrected": 0.0001
+    },
+    "minimum_missing": [],
+    "criteria_missed": [],
+    "decision": "pass"
+  },
+  "W1825_exact": {
+    "entries": 73,
+    "destinations": 37,
+    "known": 57,
+    "simple": 73,
+    "abstentions": 0,
+    "pairs": {
+      "verifiable": 1596,
+      "same": 22,
+      "predicted_same": 22,
+      "matched": 22,
+      "false_merge": 0,
+      "false_split": 0,
+      "miss_abstain": 0,
+      "unknown_target": 1032,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "adjacent": {
+      "verifiable": 47,
+      "unscored": 25,
+      "changes": 27,
+      "changes_found": 27,
+      "changes_invented": 0,
+      "changes_missed": 0,
+      "abstain_change": 0,
+      "abstain_same": 0,
+      "same_found": 20,
+      "same_runs": [
+        18,
+        18
+      ],
+      "change_runs": [
+        21,
+        21
+      ],
+      "multi_change_runs": 5,
+      "multi_change_hits": 5
+    },
+    "score": 1.0,
+    "regular": 0.28174603174603174,
+    "all_change": 0.5,
+    "gain": 0.5,
+    "minimum_missing": [
+      "targets_90"
+    ],
+    "criteria_missed": [],
+    "decision": "descriptive"
+  }
+}
