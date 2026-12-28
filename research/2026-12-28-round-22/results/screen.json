@@ -1,0 +1,168 @@
+{
+  "both_page_sizes": {
+    "0": 12,
+    "1": 31,
+    "2": 19,
+    "3": 4
+  },
+  "both_pair_gap_to_96": 15,
+  "case_counts": {
+    "NAP0_JAC0": 11,
+    "NAP0_JAC1": 9,
+    "NAP1_JAC0": 31,
+    "NAP1_JAC1": 81
+  },
+  "decision": "stop_before_matching",
+  "screen": {
+    "JAC": {
+      "A_only": 27,
+      "A_yes": 273,
+      "B_only": 22,
+      "B_yes": 268,
+      "agreement": 0.872063,
+      "both_no": 88,
+      "both_yes": 246,
+      "cut_gap_gt_10": 1,
+      "kappa": 0.691713,
+      "median_cut_gap_points": 0.0,
+      "n": 383,
+      "rejection_codes": {
+        "A": {
+          "D": 4,
+          "F": 16,
+          "R": 70,
+          "U": 20
+        },
+        "B": {
+          "D": 3,
+          "F": 8,
+          "R": 79,
+          "S": 1,
+          "U": 24
+        }
+      }
+    },
+    "JAC_targets": {
+      "A_only": 10,
+      "A_yes": 100,
+      "B_only": 4,
+      "B_yes": 94,
+      "agreement": 0.893939,
+      "both_no": 28,
+      "both_yes": 90,
+      "cut_gap_gt_10": 0,
+      "kappa": 0.728555,
+      "median_cut_gap_points": 0.0,
+      "n": 132,
+      "rejection_codes": {
+        "A": {
+          "D": 3,
+          "F": 3,
+          "R": 21,
+          "U": 5
+        },
+        "B": {
+          "D": 3,
+          "F": 1,
+          "R": 26,
+          "S": 1,
+          "U": 7
+        }
+      }
+    },
+    "NAP": {
+      "A_only": 2,
+      "A_yes": 114,
+      "B_only": 5,
+      "B_yes": 117,
+      "agreement": 0.94697,
+      "both_no": 13,
+      "both_yes": 112,
+      "cut_gap_gt_10": 3,
+      "kappa": 0.757862,
+      "median_cut_gap_points": 0.0,
+      "n": 132,
+      "rejection_codes": {
+        "A": {
+          "D": 2,
+          "R": 11,
+          "U": 5
+        },
+        "B": {
+          "D": 2,
+          "F": 1,
+          "R": 8,
+          "S": 3,
+          "U": 1
+        }
+      }
+    },
+    "all": {
+      "A_only": 29,
+      "A_yes": 387,
+      "B_only": 27,
+      "B_yes": 385,
+      "agreement": 0.891262,
+      "both_no": 101,
+      "both_yes": 358,
+      "cut_gap_gt_10": 4,
+      "kappa": 0.710413,
+      "median_cut_gap_points": 0.0,
+      "n": 515,
+      "rejection_codes": {
+        "A": {
+          "D": 6,
+          "F": 16,
+          "R": 81,
+          "U": 25
+        },
+        "B": {
+          "D": 5,
+          "F": 9,
+          "R": 87,
+          "S": 4,
+          "U": 25
+        }
+      }
+    }
+  },
+  "stability": {
+    "draws": 20000,
+    "fraction": 0.613636,
+    "leave_one_page_fraction_min_max": [
+      0.604651,
+      0.627907
+    ],
+    "percentile_025_975": [
+      0.528986,
+      0.69403
+    ],
+    "unit": "NAP page"
+  },
+  "visibility": {
+    "A": {
+      "max_per_arm": 45,
+      "need_vienna": 179,
+      "pages": 56,
+      "pairs": 91,
+      "passed": false,
+      "usable_vienna": 273
+    },
+    "B": {
+      "max_per_arm": 44,
+      "need_vienna": 179,
+      "pages": 57,
+      "pairs": 89,
+      "passed": false,
+      "usable_vienna": 268
+    },
+    "both": {
+      "max_per_arm": 40,
+      "need_vienna": 179,
+      "pages": 54,
+      "pairs": 81,
+      "passed": false,
+      "usable_vienna": 246
+    }
+  }
+}
