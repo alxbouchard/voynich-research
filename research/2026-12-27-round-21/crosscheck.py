@@ -155,10 +155,51 @@ def check(name, truth, marks, ref):
     print(name, "OK", Fraction(score, denom))
 
 
+def herbal_letter_p():
+    """Alternate reconstruction from raw readings. No consumption of simples.csv."""
+    src = load("w626_table_b")
+    numbers = [r["field"] for r in src]
+    starts = [int(r["view"]) for r in load("w626_body_b") if r["kind"] == "text"]
+    link = []
+    for a, b in zip(load("w626_match_a"), load("w626_match_b")):
+        link.append(starts[int(b["body"][1:])-1] if b["body"] and a["body"] == b["body"] else None)
+    assert len(link) == len(numbers) == 40
+    assert starts == sorted(starts)
+    # Manifest view 385 = 191r. Compute absolute positions in half-leaf units.
+    # Find the preceding digit or gap directly, rather than updating a state.
+    def expand(i, enabled):
+        if not enabled and not numbers[i][0].isdigit():
+            return None
+        j = i
+        while j >= 0 and numbers[j] in ("idem", "idemv"):
+            j -= 1
+        if j < 0 or numbers[j] == "-":
+            return None
+        flag = any(v.endswith("v") for v in numbers[j:i+1])
+        return 2*int(numbers[j].rstrip("v")) + int(flag)
+
+    for skip in (False, True):
+        data = "simples_without_T038.json" if skip else "simples.json"
+        ref = json.loads((ROOT / data).read_text(encoding="utf8"))
+        if not skip:
+            ref = ref["versions"]
+        for key, record in ref.items():
+            enabled = key.endswith("expanded")
+            unit = 1 if key.startswith("side") else 2
+            truth = [(v-3)//unit if v and not (skip and i == 38) else None
+                     for i, v in enumerate(link, 1)]
+            values = [expand(i, enabled) for i in range(len(numbers))]
+            marked = [x//unit if x else None for x in values]
+            exact = sum(x == y and y is not None for x, y in zip(marked, truth))
+            assert exact == (record["correct_value"] if skip else record["exact"]["matched"])
+            check("MS626_" + key + ("_omit_T038" if skip else ""), truth, marked, record)
+
+
 def main():
     if not __debug__:
         raise SystemExit("Checks require assertions, please omit -O.")
     ref = json.loads((ROOT / "results.json").read_text(encoding="utf8"))
+    herbal_letter_p()
     truth, marks, chapters = book_of_horses("w7022")
     check("W7022", truth, marks, ref["W7022"])
     check("W7022_chapter", truth, chapters, ref["W7022_chapter"])

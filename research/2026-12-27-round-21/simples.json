@@ -1,0 +1,560 @@
+{
+  "inventory": {
+    "body": {
+      "image": 41,
+      "text": 43,
+      "none": 8
+    },
+    "image_link": {
+      "preceding": 38,
+      "multiple": 1,
+      "none": 4
+    },
+    "unassigned": [
+      "T007",
+      "T030",
+      "T037"
+    ],
+    "unused_starts": [
+      "B008",
+      "B009",
+      "B010",
+      "B025",
+      "B026",
+      "B034"
+    ],
+    "shared_starts": [],
+    "face_separations": [
+      "T006",
+      "T017",
+      "T033",
+      "T040"
+    ],
+    "explicit": 23,
+    "repeated": 16,
+    "blank": 1
+  },
+  "versions": {
+    "leaf_numeric": {
+      "entries": 40,
+      "destinations": 19,
+      "known": 37,
+      "simple": 23,
+      "abstentions": 17,
+      "pairs": {
+        "verifiable": 666,
+        "same": 25,
+        "predicted_same": 4,
+        "matched": 4,
+        "false_merge": 0,
+        "false_split": 0,
+        "miss_abstain": 21,
+        "unknown_target": 114,
+        "precision": 1.0,
+        "recall": 0.16
+      },
+      "adjacent": {
+        "verifiable": 33,
+        "unscored": 6,
+        "changes": 20,
+        "changes_found": 11,
+        "changes_invented": 0,
+        "changes_missed": 0,
+        "abstain_change": 9,
+        "abstain_same": 13,
+        "same_found": 0,
+        "same_runs": [
+          0,
+          9
+        ],
+        "change_runs": [
+          2,
+          11
+        ],
+        "multi_change_runs": 4,
+        "multi_change_hits": 1
+      },
+      "score": 0.09090909090909091,
+      "regular": 0.25757575757575757,
+      "all_change": 0.5,
+      "gain": -0.4090909090909091,
+      "null": {
+        "blocks": 40,
+        "rotation_ge": 33,
+        "rotations": 39,
+        "rotation_fraction": 0.8461538461538461,
+        "shuffle_ge": 8625,
+        "shuffles": 9999,
+        "shuffle_corrected": 0.8626
+      },
+      "minimum_missing": [
+        "marks_90"
+      ],
+      "criteria_missed": [
+        "recall",
+        "score",
+        "gain",
+        "rotations",
+        "shuffles"
+      ],
+      "decision": "insufficient",
+      "exact": {
+        "matched": 23,
+        "compared": 23,
+        "wrong": [],
+        "abstain_known": [
+          "T010",
+          "T013",
+          "T015",
+          "T018",
+          "T019",
+          "T024",
+          "T026",
+          "T027",
+          "T029",
+          "T031",
+          "T033",
+          "T034",
+          "T035",
+          "T039"
+        ]
+      },
+      "errors": [
+        [
+          "T009",
+          "T010",
+          "abstain"
+        ],
+        [
+          "T012",
+          "T013",
+          "abstain"
+        ],
+        [
+          "T014",
+          "T015",
+          "abstain"
+        ],
+        [
+          "T017",
+          "T018",
+          "abstain"
+        ],
+        [
+          "T017",
+          "T019",
+          "abstain"
+        ],
+        [
+          "T018",
+          "T019",
+          "abstain"
+        ],
+        [
+          "T023",
+          "T024",
+          "abstain"
+        ],
+        [
+          "T025",
+          "T026",
+          "abstain"
+        ],
+        [
+          "T025",
+          "T027",
+          "abstain"
+        ],
+        [
+          "T026",
+          "T027",
+          "abstain"
+        ],
+        [
+          "T028",
+          "T029",
+          "abstain"
+        ],
+        [
+          "T028",
+          "T031",
+          "abstain"
+        ],
+        [
+          "T029",
+          "T031",
+          "abstain"
+        ],
+        [
+          "T032",
+          "T033",
+          "abstain"
+        ],
+        [
+          "T032",
+          "T034",
+          "abstain"
+        ],
+        [
+          "T032",
+          "T035",
+          "abstain"
+        ],
+        [
+          "T033",
+          "T034",
+          "abstain"
+        ],
+        [
+          "T033",
+          "T035",
+          "abstain"
+        ],
+        [
+          "T034",
+          "T035",
+          "abstain"
+        ],
+        [
+          "T036",
+          "T039",
+          "abstain"
+        ],
+        [
+          "T038",
+          "T039",
+          "abstain"
+        ]
+      ]
+    },
+    "side_numeric": {
+      "entries": 40,
+      "destinations": 29,
+      "known": 37,
+      "simple": 23,
+      "abstentions": 17,
+      "pairs": {
+        "verifiable": 666,
+        "same": 10,
+        "predicted_same": 0,
+        "matched": 0,
+        "false_merge": 0,
+        "false_split": 1,
+        "miss_abstain": 9,
+        "unknown_target": 114,
+        "precision": null,
+        "recall": 0.0
+      },
+      "adjacent": {
+        "verifiable": 33,
+        "unscored": 6,
+        "changes": 26,
+        "changes_found": 11,
+        "changes_invented": 0,
+        "changes_missed": 0,
+        "abstain_change": 15,
+        "abstain_same": 7,
+        "same_found": 0,
+        "same_runs": [
+          0,
+          6
+        ],
+        "change_runs": [
+          1,
+          8
+        ],
+        "multi_change_runs": 5,
+        "multi_change_hits": 1
+      },
+      "score": 0.0625,
+      "regular": 0.3333333333333333,
+      "all_change": 0.5,
+      "gain": -0.4375,
+      "null": {
+        "blocks": 40,
+        "rotation_ge": 33,
+        "rotations": 39,
+        "rotation_fraction": 0.8461538461538461,
+        "shuffle_ge": 8371,
+        "shuffles": 9999,
+        "shuffle_corrected": 0.8372
+      },
+      "minimum_missing": [
+        "marks_90"
+      ],
+      "criteria_missed": [
+        "precision",
+        "recall",
+        "score",
+        "gain",
+        "rotations",
+        "shuffles"
+      ],
+      "decision": "insufficient",
+      "exact": {
+        "matched": 21,
+        "compared": 23,
+        "wrong": [
+          "T016",
+          "T036"
+        ],
+        "abstain_known": [
+          "T010",
+          "T013",
+          "T015",
+          "T018",
+          "T019",
+          "T024",
+          "T026",
+          "T027",
+          "T029",
+          "T031",
+          "T033",
+          "T034",
+          "T035",
+          "T039"
+        ]
+      },
+      "errors": [
+        [
+          "T014",
+          "T015",
+          "abstain"
+        ],
+        [
+          "T017",
+          "T018",
+          "abstain"
+        ],
+        [
+          "T026",
+          "T027",
+          "abstain"
+        ],
+        [
+          "T028",
+          "T029",
+          "abstain"
+        ],
+        [
+          "T033",
+          "T034",
+          "abstain"
+        ],
+        [
+          "T033",
+          "T035",
+          "abstain"
+        ],
+        [
+          "T034",
+          "T035",
+          "abstain"
+        ],
+        [
+          "T036",
+          "T038",
+          "split"
+        ],
+        [
+          "T036",
+          "T039",
+          "abstain"
+        ],
+        [
+          "T038",
+          "T039",
+          "abstain"
+        ]
+      ]
+    },
+    "leaf_expanded": {
+      "entries": 40,
+      "destinations": 19,
+      "known": 37,
+      "simple": 39,
+      "abstentions": 1,
+      "pairs": {
+        "verifiable": 666,
+        "same": 25,
+        "predicted_same": 25,
+        "matched": 25,
+        "false_merge": 0,
+        "false_split": 0,
+        "miss_abstain": 0,
+        "unknown_target": 114,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "adjacent": {
+        "verifiable": 33,
+        "unscored": 6,
+        "changes": 20,
+        "changes_found": 20,
+        "changes_invented": 0,
+        "changes_missed": 0,
+        "abstain_change": 0,
+        "abstain_same": 0,
+        "same_found": 13,
+        "same_runs": [
+          9,
+          9
+        ],
+        "change_runs": [
+          11,
+          11
+        ],
+        "multi_change_runs": 4,
+        "multi_change_hits": 4
+      },
+      "score": 1.0,
+      "regular": 0.25757575757575757,
+      "all_change": 0.5,
+      "gain": 0.5,
+      "null": {
+        "blocks": 24,
+        "rotation_ge": 0,
+        "rotations": 23,
+        "rotation_fraction": 0.0,
+        "shuffle_ge": 0,
+        "shuffles": 9999,
+        "shuffle_corrected": 0.0001
+      },
+      "minimum_missing": [],
+      "criteria_missed": [],
+      "decision": "pass",
+      "exact": {
+        "matched": 37,
+        "compared": 37,
+        "wrong": [],
+        "abstain_known": []
+      },
+      "errors": []
+    },
+    "side_expanded": {
+      "entries": 40,
+      "destinations": 29,
+      "known": 37,
+      "simple": 39,
+      "abstentions": 1,
+      "pairs": {
+        "verifiable": 666,
+        "same": 10,
+        "predicted_same": 8,
+        "matched": 8,
+        "false_merge": 0,
+        "false_split": 2,
+        "miss_abstain": 0,
+        "unknown_target": 114,
+        "precision": 1.0,
+        "recall": 0.8
+      },
+      "adjacent": {
+        "verifiable": 33,
+        "unscored": 6,
+        "changes": 26,
+        "changes_found": 26,
+        "changes_invented": 0,
+        "changes_missed": 0,
+        "abstain_change": 0,
+        "abstain_same": 0,
+        "same_found": 7,
+        "same_runs": [
+          6,
+          6
+        ],
+        "change_runs": [
+          8,
+          8
+        ],
+        "multi_change_runs": 5,
+        "multi_change_hits": 5
+      },
+      "score": 1.0,
+      "regular": 0.3333333333333333,
+      "all_change": 0.5,
+      "gain": 0.5,
+      "null": {
+        "blocks": 31,
+        "rotation_ge": 0,
+        "rotations": 30,
+        "rotation_fraction": 0.0,
+        "shuffle_ge": 0,
+        "shuffles": 9999,
+        "shuffle_corrected": 0.0001
+      },
+      "minimum_missing": [],
+      "criteria_missed": [],
+      "decision": "pass",
+      "exact": {
+        "matched": 35,
+        "compared": 37,
+        "wrong": [
+          "T016",
+          "T036"
+        ],
+        "abstain_known": []
+      },
+      "errors": [
+        [
+          "T036",
+          "T038",
+          "split"
+        ],
+        [
+          "T036",
+          "T039",
+          "split"
+        ]
+      ]
+    }
+  },
+  "attribution": {
+    "leaf_numeric": {
+      "n": 2,
+      "groups": [
+        {
+          "boundary": "202/203",
+          "entries": [
+            "T017"
+          ],
+          "outcome": "text"
+        },
+        {
+          "boundary": "210/211",
+          "entries": [
+            "T040"
+          ],
+          "outcome": "text"
+        }
+      ],
+      "counts": {
+        "text": 2
+      },
+      "decision": "insufficient"
+    },
+    "leaf_expanded": {
+      "n": 2,
+      "groups": [
+        {
+          "boundary": "202/203",
+          "entries": [
+            "T017"
+          ],
+          "outcome": "text"
+        },
+        {
+          "boundary": "210/211",
+          "entries": [
+            "T040"
+          ],
+          "outcome": "text"
+        }
+      ],
+      "counts": {
+        "text": 2
+      },
+      "decision": "insufficient"
+    }
+  }
+}
