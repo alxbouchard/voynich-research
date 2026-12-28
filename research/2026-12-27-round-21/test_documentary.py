@@ -5,6 +5,7 @@ from math import comb
 from random import Random
 import unittest
 
+from identity import counterexample
 from margins import compare
 from readings import HERE, florence, read
 
@@ -14,6 +15,46 @@ class Documents(unittest.TestCase):
     def setUpClass(cls):
         with (HERE / "sources.csv").open(encoding="utf-8", newline="") as f:
             cls.sources = {r["file"]: r for r in DictReader(f)}
+
+    def test_main_mask_orders_and_manifest(self):
+        expected = set()
+        for stem, series, seq, seed in (
+            ("w7022_body", "w7022", range(70, 146), 24339),
+            ("w213_body", "w213", range(26, 96), 24339),
+            ("w1825_body", "w1825", range(45, 116), 24339),
+            ("w702_body", "w702", range(26, 126), 24339),
+            ("pavia_a", "pavia_a", range(92, 126), 19277),
+            ("pavia_b", "pavia_b", range(92, 126), 87901),
+            ("w626_body_a", "w626", range(386, 427), 210626),
+            ("florence_corners", "corners", range(106, 137, 2), 271213)
+        ):
+            order = list(seq)
+            Random(seed).shuffle(order)
+            records = read(stem)
+            self.assertEqual({int(r.get("view", r.get("index"))) for r in records}, set(order))
+            for row in records:
+                key = row["mask"]
+                self.assertEqual(int(row.get("view", row.get("index"))), order[int(key[1:])-1])
+                expected.add((series, key))
+                if series == "w1825":
+                    expected.add((series, "top" + key))
+        rows = read("florence_table")
+        order = [int(r["index"]) for r in rows if r["label"]]
+        Random(71232).shuffle(order)
+        self.assertEqual(order, [int(r["index"]) for r in sorted(
+            (r for r in rows if r["label"]), key=lambda r: int(r["label"]))])
+        for prefix in ("AS", "BS", "AL", "BL"):
+            expected.update(("oxford", f"{prefix}{j:02d}") for j in range(1, 12))
+        expected.update(("trinity", k + side) for k in "ABCDEFGH" for side in "01")
+        expected.update(("florence", "plate" + str(k)) for k in range(4))
+        expected.update(("w702_turns", f"V{j:03d}") for j in range(1, 41))
+        expected.update(("w626_table", str(j)) for j in range(1, 4))
+        actual = read("mask_hashes")
+        self.assertEqual(len(actual), 620)
+        self.assertEqual(len(actual), len(expected))
+        self.assertEqual(expected, {(r["series"], r["mask"]) for r in actual})
+        for r in actual:
+            self.assertRegex(r["rgb_sha256"], "^[a-f0-9]{64}$")
 
     def test_oxford_same_nine_images(self):
         rows = read("oxford_archive")
@@ -81,6 +122,22 @@ class Documents(unittest.TestCase):
                          [(2 * n + 3, n) for n in range(191, 212)])
         for name, indexes in (("W551", [64, 140]), ("W458", [86, 87])):
             self.assertTrue(all(views[name, v] for v in indexes))
+
+    def test_swapping_chapter_identities_preserves_the_pages(self):
+        result, _ = counterexample()
+        body = {c: r["view"] for r in read("w7022_body") for c in r["chapters"].split()
+                if c.isdecimal()}
+        with (HERE / "identity.csv").open(encoding="utf-8", newline="") as f:
+            rows = [r for r in DictReader(f) if r["view"]]
+        self.assertEqual(len(rows), 80)
+        self.assertTrue(all(body[r["true_chapter"]] == body[r["false_assignment"]] == r["view"]
+                            for r in rows))
+        self.assertEqual(sum(r["true_chapter"] != r["false_assignment"] for r in rows), 68)
+        self.assertEqual(result["original_score"], 51/52)
+        self.assertEqual(result["altered_score"], result["original_score"])
+        self.assertEqual(result["original_pairs"], result["altered_pairs"])
+        self.assertEqual(result["possible_assignments"], 2**13 * 6**10 * 24**3)
+        self.assertEqual(result["expected_correct_in_mutable_under_uniform_permutation"], 26)
 
     def test_negative_herbal_examples(self):
         a = read("w551")
