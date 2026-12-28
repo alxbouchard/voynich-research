@@ -1,0 +1,184 @@
+{
+  "items": 96,
+  "common": 67,
+  "unexposed_common": 35,
+  "common_pairs": 2211,
+  "adjacent_common": 55,
+  "Florence": {
+    "verifiable": 2211,
+    "same": 67,
+    "predicted_same": 60,
+    "matched": 58,
+    "false_merge": 2,
+    "false_split": 3,
+    "miss_abstain": 6,
+    "unknown_target": 0,
+    "precision": 0.9666666666666667,
+    "recall": 0.8656716417910447
+  },
+  "Pavia": {
+    "verifiable": 2211,
+    "same": 78,
+    "predicted_same": 60,
+    "matched": 50,
+    "false_merge": 10,
+    "false_split": 21,
+    "miss_abstain": 7,
+    "unknown_target": 0,
+    "precision": 0.8333333333333334,
+    "recall": 0.6410256410256411
+  },
+  "disagree_pairs": {
+    "previously_exposed": {
+      "total": 18,
+      "Florence": 18,
+      "Pavia": 0,
+      "abstain": 0,
+      "mixed": 0,
+      "change_only_Florence": 12,
+      "change_only_Pavia": 6
+    },
+    "unexposed_Pavia": {
+      "total": 23,
+      "Florence": 13,
+      "Pavia": 5,
+      "abstain": 5,
+      "mixed": 0,
+      "change_only_Florence": 14,
+      "change_only_Pavia": 9
+    }
+  },
+  "disagree_adjacent": {
+    "previously_exposed": {
+      "total": 6,
+      "Florence": 6,
+      "Pavia": 0,
+      "abstain": 0,
+      "mixed": 0,
+      "change_only_Florence": 3,
+      "change_only_Pavia": 3
+    },
+    "unexposed_Pavia": {
+      "total": 11,
+      "Florence": 6,
+      "Pavia": 2,
+      "abstain": 3,
+      "mixed": 0,
+      "change_only_Florence": 6,
+      "change_only_Pavia": 5
+    }
+  },
+  "disagree_runs": {
+    "previously_exposed": {
+      "total": 4,
+      "Florence": 4,
+      "Pavia": 0,
+      "abstain": 0,
+      "mixed": 0,
+      "change_only_Florence": 3,
+      "change_only_Pavia": 3
+    },
+    "unexposed_Pavia": {
+      "total": 6,
+      "Florence": 3,
+      "Pavia": 1,
+      "abstain": 2,
+      "mixed": 0,
+      "change_only_Florence": 5,
+      "change_only_Pavia": 5
+    }
+  },
+  "runs": [
+    {
+      "start": "I012",
+      "end": "I014",
+      "size": 2,
+      "known": false,
+      "favours": "Pavia",
+      "only_f": true,
+      "only_p": true
+    },
+    {
+      "start": "I035",
+      "end": "I037",
+      "size": 2,
+      "known": true,
+      "favours": "Florence",
+      "only_f": true,
+      "only_p": true
+    },
+    {
+      "start": "I038",
+      "end": "I040",
+      "size": 2,
+      "known": false,
+      "favours": "Florence",
+      "only_f": true,
+      "only_p": true
+    },
+    {
+      "start": "I044",
+      "end": "I047",
+      "size": 3,
+      "known": false,
+      "favours": "Florence",
+      "only_f": true,
+      "only_p": true
+    },
+    {
+      "start": "I048",
+      "end": "I050",
+      "size": 2,
+      "known": false,
+      "favours": "abstain",
+      "only_f": true,
+      "only_p": true
+    },
+    {
+      "start": "I057",
+      "end": "I059",
+      "size": 2,
+      "known": true,
+      "favours": "Florence",
+      "only_f": true,
+      "only_p": true
+    },
+    {
+      "start": "I067",
+      "end": "I068",
+      "size": 1,
+      "known": false,
+      "favours": "Florence",
+      "only_f": false,
+      "only_p": true
+    },
+    {
+      "start": "I079",
+      "end": "I080",
+      "size": 1,
+      "known": false,
+      "favours": "abstain",
+      "only_f": true,
+      "only_p": false
+    },
+    {
+      "start": "I096",
+      "end": "I097",
+      "size": 1,
+      "known": true,
+      "favours": "Florence",
+      "only_f": false,
+      "only_p": true
+    },
+    {
+      "start": "I098",
+      "end": "I099",
+      "size": 1,
+      "known": true,
+      "favours": "Florence",
+      "only_f": true,
+      "only_p": false
+    }
+  ],
+  "specificity": "inconclusive"
+}
